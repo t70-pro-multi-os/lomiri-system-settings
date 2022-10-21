@@ -18,6 +18,8 @@ enable_testing()
 option(ENABLE_TESTS "Build tests" ON)
 option(ENABLE_LIBDEVICEINFO "Build with libdeviceinfo support" OFF)
 option(ENABLE_UBUNTU_ACCOUNTSSERVICE "Build with Ubuntu's fork of accountsservice" OFF)
+# TODO: drop this with migration to jammy and beyond!
+option(MODERN_PYTHON_DBUSMOCK "Adapt tst-bluetooth-device to work with python-dbusmock 0.26+" OFF)
 
 if(cmake_build_type_lower MATCHES coverage)
   set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} --coverage" )
