@@ -177,7 +177,7 @@ msgid "Downloads"
 msgstr "ດາວໂຫຼດ"
 
 #: plugins/about/Storage.qml:130
-msgid "Anbox"
+msgid "Waydroid"
 msgstr "ແອນບ໊ອກ"
 
 #: plugins/about/Storage.qml:131

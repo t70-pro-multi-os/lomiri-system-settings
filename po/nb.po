@@ -178,7 +178,7 @@ msgid "Downloads"
 msgstr "Nedlastinger"
 
 #: plugins/about/Storage.qml:130
-msgid "Anbox"
+msgid "Waydroid"
 msgstr "Anboks"
 
 #: plugins/about/Storage.qml:131

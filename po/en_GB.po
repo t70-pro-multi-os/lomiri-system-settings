@@ -183,7 +183,7 @@ msgid "Downloads"
 msgstr "Downloads"
 
 #: plugins/about/Storage.qml:130
-msgid "Anbox"
+msgid "Waydroid"
 msgstr ""
 
 #: plugins/about/Storage.qml:131

@@ -177,8 +177,8 @@ msgid "Downloads"
 msgstr "ดาวनलॉड्स = Downloads"
 
 #: plugins/about/Storage.qml:130
-msgid "Anbox"
-msgstr "अनबॉक्स (Anbox)"
+msgid "Waydroid"
+msgstr "अनबॉक्स (Waydroid)"
 
 #: plugins/about/Storage.qml:131
 msgid "Libertine"

@@ -183,8 +183,8 @@ msgstr "تنزيلات"
 
 #: plugins/about/Storage.qml:130
 #, fuzzy
-msgid "Anbox"
-msgstr "Anbox"
+msgid "Waydroid"
+msgstr "Waydroid"
 
 #: plugins/about/Storage.qml:131
 #, fuzzy

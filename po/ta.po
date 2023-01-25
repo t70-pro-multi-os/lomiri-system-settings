@@ -179,7 +179,7 @@ msgid "Downloads"
 msgstr "பதிவிறக்கங்கள்"
 
 #: plugins/about/Storage.qml:130
-msgid "Anbox"
+msgid "Waydroid"
 msgstr "ஆன்பெட்டி"
 
 #: plugins/about/Storage.qml:131
