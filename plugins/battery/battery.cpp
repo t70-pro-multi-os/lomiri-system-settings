@@ -52,8 +52,8 @@ void BatteryBackend::choosePrimaryDevice() {
     UpClient *client;
     GPtrArray *devices;
     UpDeviceKind kind;
-    UpDeviceTechnology technology;
     UpDevice *primaryDevice = nullptr;
+    gboolean hasHistory;
 
     client = up_client_new();
 
@@ -72,10 +72,8 @@ void BatteryBackend::choosePrimaryDevice() {
         UpDevice *device;
         device = (UpDevice *)g_ptr_array_index(devices, i);
         g_object_get(device, "kind", &kind, nullptr);
-        g_object_get(device, "technology", &technology, nullptr);
-        if (kind == UP_DEVICE_KIND_BATTERY &&
-            (technology == UP_DEVICE_TECHNOLOGY_LITHIUM_ION ||
-             technology == UP_DEVICE_TECHNOLOGY_LITHIUM_POLYMER))
+        g_object_get(device, "has-history", &hasHistory, nullptr);
+        if (kind == UP_DEVICE_KIND_BATTERY && hasHistory)
         {
             primaryDevice = device;
         }
