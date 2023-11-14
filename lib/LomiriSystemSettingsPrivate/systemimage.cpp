@@ -95,8 +95,6 @@ void QSystemImage::setUpInterface() {
     );
     connect(&m_iface, SIGNAL(UpdateProgress(int, double)),
                 this, SIGNAL(updateProgress(int, double)));
-    connect(&m_iface, SIGNAL(UpdateProgress(int, double)),
-                this, SIGNAL(updateProgress(int, double)));
     connect(&m_iface, SIGNAL(UpdatePaused(int)),
                 this, SIGNAL(updatePaused(int)));
     connect(&m_iface, SIGNAL(DownloadStarted()),
