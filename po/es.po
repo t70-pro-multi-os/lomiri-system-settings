@@ -9,8 +9,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-06-08 07:38+0000\n"
 "PO-Revision-Date: 2023-12-06 00:23+0000\n"
-"Last-Translator: Daniel Delgado Jiménez <danieldelgadojimenez@protonmail.com>"
-"\n"
+"Last-Translator: gallegonovato <fran-carro@hotmail.es>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings/es/>\n"
 "Language: es\n"
@@ -1579,7 +1578,7 @@ msgstr "Modo silencioso"
 
 #: plugins/sound/PageComponent.qml:100
 msgid "Ringer volume:"
-msgstr "Volumen de llamada:"
+msgstr "Volumen del timbre:"
 
 #: plugins/sound/PageComponent.qml:142
 msgid "High volume can damage your hearing."
