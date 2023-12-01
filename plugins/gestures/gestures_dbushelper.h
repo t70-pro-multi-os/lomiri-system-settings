@@ -37,16 +37,9 @@ public Q_SLOTS:
     bool isSupported();
 
     bool isDT2WSupported();
-    bool getDT2WEnabled();
-    void setDT2WEnabled(bool value);
 
 Q_SIGNALS:
     void isDT2WSupportedChanged();
-
-private Q_SLOTS:
-    void handleDT2WEnabledChanged(bool enabled);
-    void handleDT2WEnabledDone();
-    void handleDT2WEnabledError(QDBusError error);
 
 private:
     QDBusInterface* m_unityScreenInterface = nullptr;

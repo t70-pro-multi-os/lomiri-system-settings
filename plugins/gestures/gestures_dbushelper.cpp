@@ -29,8 +29,6 @@ const QString UNITY_SCREEN_SERVICE = QStringLiteral("com.canonical.Unity.Screen"
 
 /* DBus methods for interacting with DoubleTapToWake (DT2W) */
 const QString UNITY_SCREEN_METHOD_DT2W_SUPPORTED = QStringLiteral("getDoubleTapToWakeSupported");
-const QString UNITY_SCREEN_METHOD_DT2W_GET_ENABLED = QStringLiteral("getDoubleTapToWakeEnabled");
-const QString UNITY_SCREEN_METHOD_DT2W_SET_ENABLED = QStringLiteral("setDoubleTapToWakeEnabled");
 
 GesturesDbusHelper::GesturesDbusHelper(QObject *parent) : QObject(parent)
 {
@@ -43,11 +41,7 @@ GesturesDbusHelper::GesturesDbusHelper(QObject *parent) : QObject(parent)
 
     this->m_dt2wSupported = isDT2WSupported();
 
-    if (this->m_dt2wSupported) {
-        qDebug() << Q_FUNC_INFO << "DT2W enabled:" << getDT2WEnabled();
-    } else {
-        qDebug() << Q_FUNC_INFO << "DT2W is not supported";
-    }
+    qDebug() << Q_FUNC_INFO << "DT2W supported:" << this->m_dt2wSupported;
 }
 
 bool GesturesDbusHelper::isSupported()
@@ -64,30 +58,3 @@ bool GesturesDbusHelper::isDT2WSupported()
     return dt2wSupportedValue.isValid() && dt2wSupportedValue.value();
 }
 
-bool GesturesDbusHelper::getDT2WEnabled()
-{
-    QDBusReply<bool> dt2wEnabledValue =
-        this->m_unityScreenInterface->call(UNITY_SCREEN_METHOD_DT2W_GET_ENABLED);
-    return dt2wEnabledValue.isValid() && dt2wEnabledValue.value();
-}
-
-void GesturesDbusHelper::setDT2WEnabled(bool value)
-{
-    QVariantList args;
-    args.append(QVariant(value));
-
-    this->m_unityScreenInterface->callWithCallback(UNITY_SCREEN_METHOD_DT2W_SET_ENABLED,
-                                                    args, this,
-                                                    SLOT(handleDT2WEnabledDone()),
-                                                    SLOT(handleDT2WEnabledError(QDBusError)));
-}
-
-void GesturesDbusHelper::handleDT2WEnabledDone()
-{
-    qDebug() << "DT2W enable state changed";
-}
-
-void GesturesDbusHelper::handleDT2WEnabledError(QDBusError error)
-{
-    qWarning() << "Failed to change DT2W enable state," << error.message();
-}
