@@ -8,8 +8,9 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-06-08 07:38+0000\n"
-"PO-Revision-Date: 2023-11-26 08:50+0000\n"
-"Last-Translator: gallegonovato <fran-carro@hotmail.es>\n"
+"PO-Revision-Date: 2023-12-01 21:19+0000\n"
+"Last-Translator: Daniel Delgado Jiménez <danieldelgadojimenez@protonmail.com>"
+"\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings/es/>\n"
 "Language: es\n"
@@ -17,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.2.1-rc\n"
+"X-Generator: Weblate 5.3-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -296,16 +297,12 @@ msgid "Enable blur effects"
 msgstr "Activar efectos de desenfoque"
 
 #: plugins/background/MainPage.qml:100
-#, fuzzy
-#| msgid "background"
 msgid "Background image:"
-msgstr "fondo"
+msgstr "Fondo de pantalla:"
 
 #: plugins/background/MainPage.qml:111
-#, fuzzy
-#| msgid "System Art"
 msgid "System art"
-msgstr "Arte del sistema"
+msgstr "Diseño del sistema"
 
 #: plugins/background/MainPage.qml:125
 msgid "Custom"
@@ -325,11 +322,11 @@ msgstr "Definir"
 
 #: plugins/background/WallpaperGrid.qml:264
 msgid "Not possible"
-msgstr ""
+msgstr "No es posible"
 
 #: plugins/background/WallpaperGrid.qml:266
 msgid "The currently active background image cannot be deleted!"
-msgstr ""
+msgstr "¡No se puede eliminar la imagen de fondo actualmente activa!"
 
 #: plugins/background/WallpaperGrid.qml:269
 #: plugins/brightness/WifiDisplaysAlert.qml:38
@@ -397,7 +394,7 @@ msgstr "Carga completa"
 
 #: plugins/battery/PageComponent.qml:307
 msgid "Show battery percentage in indicator"
-msgstr ""
+msgstr "Mostrar porcentaje de batería en el indicador"
 
 #: plugins/battery/PageComponent.qml:311
 msgid "Ways to reduce battery use:"
@@ -714,10 +711,8 @@ msgid "Brightness"
 msgstr "Brillo"
 
 #: plugins/brightness/PageComponent.qml:77
-#, fuzzy
-#| msgid "Display brightness"
 msgid "Display brightness:"
-msgstr "Brillo de pantalla"
+msgstr "Brillo de la pantalla:"
 
 #: plugins/brightness/PageComponent.qml:115
 msgid "Adjust automatically"
@@ -728,10 +723,8 @@ msgid "Brightens and dims the display to suit the surroundings."
 msgstr "Aumenta o disminuye el brillo de la pantalla según la luz ambiental."
 
 #: plugins/brightness/PageComponent.qml:137
-#, fuzzy
-#| msgid "Display"
 msgid "Display:"
-msgstr "Pantalla"
+msgstr "Pantalla:"
 
 #: plugins/brightness/PageComponent.qml:143
 msgid "External display"
@@ -796,7 +789,7 @@ msgstr ""
 
 #: plugins/gestures/PageComponent.qml:88
 msgid "Edge drag areas width:"
-msgstr ""
+msgstr "Ancho de las áreas de arrastre en los bordes:"
 
 #: plugins/gestures/PageComponent.qml:102
 #, qt-format
@@ -808,6 +801,8 @@ msgid ""
 "With a higher value, the swipe area at the edges to trigger an action is "
 "wider. The default value is 2."
 msgstr ""
+"Con un valor más alto, el área de deslizamiento en los bordes para activar "
+"una acción es más amplia. El valor predeterminado es 2."
 
 #: plugins/hotspot/HotspotSetup.qml:61
 msgid "Change Hotspot Setup"
@@ -826,10 +821,8 @@ msgid "Choose a name"
 msgstr "Elegir un nombre"
 
 #: plugins/hotspot/HotspotSetup.qml:166
-#, fuzzy
-#| msgid "Require a password (recommended):"
 msgid "Require a password (recommended)"
-msgstr "Requerir una contraseña (recomendado):"
+msgstr "Requerir contraseña (recomendado)"
 
 #: plugins/hotspot/HotspotSetup.qml:197 plugins/wifi/NetworkDetails.qml:87
 #: plugins/wifi/OtherNetwork.qml:819
@@ -1585,10 +1578,8 @@ msgid "Silent Mode"
 msgstr "Modo silencioso"
 
 #: plugins/sound/PageComponent.qml:100
-#, fuzzy
-#| msgid "Ringer:"
 msgid "Ringer volume:"
-msgstr "Timbre:"
+msgstr "Volumen de llamada:"
 
 #: plugins/sound/PageComponent.qml:142
 msgid "High volume can damage your hearing."
@@ -1619,10 +1610,8 @@ msgid "Messages:"
 msgstr "Mensajes:"
 
 #: plugins/sound/PageComponent.qml:220 plugins/sound/PageComponent.qml:226
-#, fuzzy
-#| msgid "Custom message sound"
 msgid "Message sound"
-msgstr "Sonido de mensaje personalizado"
+msgstr "Sonido de mensaje"
 
 #: plugins/sound/PageComponent.qml:243
 msgid "Vibrate with message sound"
