@@ -21,6 +21,9 @@
 
 #include "fakebluez.h"
 
+// https://github.com/martinpitt/python-dbusmock/blob/0.30.0/dbusmock/templates/bluez5.py#L42
+#define MOCK_PHONE_CLASS 5898764
+
 namespace Bluez {
 
 FakeBluez::FakeBluez(QObject *parent) :
@@ -80,7 +83,8 @@ FakeBluez::pairDevice(const QString &address)
 {
     QDBusReply<void> reply = m_bluezMock->call("PairDevice",
                                                   m_currentAdapter,
-                                                  address);
+                                                  address,
+                                                  MOCK_PHONE_CLASS);
 
     if (!reply.isValid()) {
         qWarning() << "Failed to pair mock device:" << reply.error().message();
