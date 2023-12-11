@@ -34,6 +34,11 @@ ItemPage {
         schema.id: "com.lomiri.Shell"
     }
 
+    GSettings {
+        id: gsettings
+        schema.id: "com.lomiri.touch.system"
+    }
+
     Flickable {
         id: gesturesFlickable
         anchors.fill: parent
@@ -55,11 +60,10 @@ ItemPage {
                 Switch {
                     id: doubleTapToWakeSwitch
                     objectName: "doubleTapToWake"
-                    checked: DbusHelper.getDT2WEnabled()
-                    SlotsLayout.position: SlotsLayout.Trailing
-                    onClicked: {
-                        DbusHelper.setDT2WEnabled(checked)
-                    }
+                    property bool serverChecked: gsettings.doubleTapToWake
+                    onServerCheckedChanged: checked = serverChecked
+                    Component.onCompleted: checked = serverChecked
+                    onTriggered: gsettings.doubleTapToWake = checked
                 }
                 showDivider: false
             }
