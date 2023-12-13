@@ -41,18 +41,12 @@ Bluetooth::Bluetooth(const QDBusConnection &dbus, QObject *parent):
     if(!m_dbus.registerObject(DBUS_ADAPTER_AGENT_PATH, &m_agent))
         qCritical() << "Couldn't register agent at" << DBUS_ADAPTER_AGENT_PATH;
 
-    m_connectedDevices.filterOnConnections(Device::Connection::Connected |
-                                           Device::Connection::Connecting |
-                                           Device::Connection::Disconnecting);
+    m_connectedDevices.filterOnTrusted(true);                                       
     m_connectedDevices.setSourceModel(&m_devices);
 
     m_disconnectedDevices.filterOnConnections(Device::Connection::Disconnected);
     m_disconnectedDevices.filterOnTrusted(false);
     m_disconnectedDevices.setSourceModel(&m_devices);
-
-    m_autoconnectDevices.filterOnConnections(Device::Connection::Disconnected);
-    m_autoconnectDevices.filterOnTrusted(true);
-    m_autoconnectDevices.setSourceModel(&m_devices);
 
     QObject::connect(&m_devices, SIGNAL(poweredChanged(bool)),
                      this, SIGNAL(poweredChanged(bool)));
@@ -152,14 +146,6 @@ QAbstractItemModel * Bluetooth::getDisconnectedDevices()
     QQmlEngine::setObjectOwnership(ret, QQmlEngine::CppOwnership);
     return ret;
 }
-
-QAbstractItemModel * Bluetooth::getAutoconnectDevices()
-{
-    auto ret = &m_autoconnectDevices;
-    QQmlEngine::setObjectOwnership(ret, QQmlEngine::CppOwnership);
-    return ret;
-}
-
 
 /***
 ****

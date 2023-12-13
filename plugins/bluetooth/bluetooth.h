@@ -40,10 +40,6 @@ class Bluetooth : public QObject
                 READ getDisconnectedDevices
                 CONSTANT)
 
-    Q_PROPERTY (QAbstractItemModel* autoconnectDevices
-                READ getAutoconnectDevices
-                CONSTANT)
-
     Q_PROPERTY (QObject * selectedDevice
                 READ getSelectedDevice
                 NOTIFY selectedDeviceChanged)
@@ -105,7 +101,6 @@ public:
     Device * getSelectedDevice();
     QAbstractItemModel * getConnectedDevices();
     QAbstractItemModel * getDisconnectedDevices();
-    QAbstractItemModel * getAutoconnectDevices();
 
     bool isPowered() const { return m_devices.isPowered(); }
     bool isDiscovering() const { return m_devices.isDiscovering(); }
@@ -116,7 +111,6 @@ private:
     DeviceModel m_devices;
     DeviceFilter m_connectedDevices;
     DeviceFilter m_disconnectedDevices;
-    DeviceFilter m_autoconnectDevices;
     QSharedPointer<Device> m_selectedDevice;
 
     Agent m_agent;
