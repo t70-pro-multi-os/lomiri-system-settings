@@ -266,7 +266,7 @@ ItemPage {
 
             SettingsItemTitle {
                 id: connectedHeader
-                text: i18n.tr("Connected devices:")
+                text: i18n.tr("Paired devices:")
 
                 enabled: bluetoothActionGroup.enabled
                 visible: connectedList.visible
