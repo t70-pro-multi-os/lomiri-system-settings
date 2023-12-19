@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-06-08 07:38+0000\n"
+"POT-Creation-Date: 2023-12-19 16:36+0100\n"
 "PO-Revision-Date: 2020-09-15 17:43+0000\n"
 "Last-Translator: Neutrum N <neutro@tutanota.com>\n"
 "Language-Team: Galician <https://translate.ubports.com/projects/ubports/"
@@ -28,12 +28,12 @@ msgstr "Axustes do sistema"
 msgid "Preferences;Settings;"
 msgstr "Preferencias;Axustes;"
 
-#: lib/LomiriSystemSettingsPrivate/systemimage.cpp:233
+#: lib/LomiriSystemSettingsPrivate/systemimage.cpp:231
 msgid "Can't cancel current request (can't contact service)"
 msgstr ""
 "Non se pode cancelar a petición actual (non se pode contactar co servizo)"
 
-#: lib/LomiriSystemSettingsPrivate/systemimage.cpp:246
+#: lib/LomiriSystemSettingsPrivate/systemimage.cpp:244
 msgid "Can't pause current request (can't contact service)"
 msgstr ""
 "Non se pode pausar a petición actual (non se pode contactar co servizo)"
@@ -112,8 +112,8 @@ msgstr "SO"
 msgid "Last updated"
 msgstr "Última actualización"
 
-#: plugins/about/PageComponent.qml:182 plugins/battery/PageComponent.qml:345
-#: plugins/battery/PageComponent.qml:363 plugins/battery/SleepValues.qml:116
+#: plugins/about/PageComponent.qml:182 plugins/battery/PageComponent.qml:339
+#: plugins/battery/PageComponent.qml:357 plugins/battery/SleepValues.qml:116
 #: plugins/wifi/NetworkDetails.qml:67
 msgid "Never"
 msgstr "Nunca"
@@ -206,8 +206,8 @@ msgstr "Polo nome"
 msgid "By size"
 msgstr "Polo tamaño"
 
-#: plugins/about/Storage.qml:274 plugins/battery/PageComponent.qml:114
-#: plugins/battery/PageComponent.qml:290
+#: plugins/about/Storage.qml:274 plugins/battery/PageComponent.qml:103
+#: plugins/battery/PageComponent.qml:284
 msgid "N/A"
 msgstr "N/D"
 
@@ -255,7 +255,7 @@ msgstr "Parte da personalización da imaxe"
 msgid "Unknown title"
 msgstr "Título descoñecido"
 
-#: plugins/background/Components/AddRemove.qml:42
+#: plugins/background/Components/AddRemove.qml:43
 #: plugins/bluetooth/ConfirmPasskeyDialog.qml:49
 #: plugins/bluetooth/DisplayPasskeyDialog.qml:51
 #: plugins/bluetooth/DisplayPinCodeDialog.qml:46
@@ -270,52 +270,53 @@ msgstr "Título descoñecido"
 msgid "Cancel"
 msgstr "Cancelar"
 
-#: plugins/background/Components/AddRemove.qml:53
+#: plugins/background/Components/AddRemove.qml:54
+#: plugins/background/Components/AddRemove.qml:69
 msgid "No images selected"
 msgstr "Ningunha imaxe seleccionada"
 
-#: plugins/background/Components/AddRemove.qml:66
+#: plugins/background/Components/AddRemove.qml:72
 #, qt-format
 msgid "Remove %1 image"
 msgid_plural "Remove %1 images"
 msgstr[0] "Eliminar %1 imaxe"
 msgstr[1] "Eliminar %1 imaxes"
 
-#: plugins/background/Components/AddRemove.qml:80
+#: plugins/background/Components/AddRemove.qml:87
 msgid "Add an image…"
 msgstr "Engadir unha imaxe…"
 
-#: plugins/background/Components/AddRemove.qml:90
+#: plugins/background/Components/AddRemove.qml:97
 msgid "Remove images…"
 msgstr "Eliminar imaxes…"
 
-#: plugins/background/MainPage.qml:35
+#: plugins/background/MainPage.qml:36
 #, fuzzy
 #| msgid "Background"
 msgid "Background & Appearance"
 msgstr "Fondo"
 
-#: plugins/background/MainPage.qml:91
+#: plugins/background/MainPage.qml:92
 msgid "Enable blur effects"
 msgstr ""
 
-#: plugins/background/MainPage.qml:100
+#: plugins/background/MainPage.qml:101
 #, fuzzy
 #| msgid "background"
 msgid "Background image:"
 msgstr "fondo"
 
-#: plugins/background/MainPage.qml:111
+#: plugins/background/MainPage.qml:112
 #, fuzzy
 #| msgid "System"
 msgid "System art"
 msgstr "Sistema"
 
-#: plugins/background/MainPage.qml:125
+#: plugins/background/MainPage.qml:126
 msgid "Custom"
 msgstr "Personalizado"
 
-#: plugins/background/MainPage.qml:185
+#: plugins/background/MainPage.qml:186
 #, fuzzy
 #| msgid "Choose a connection"
 msgid "Choose application"
@@ -329,15 +330,15 @@ msgstr "Previsualizar"
 msgid "Set"
 msgstr "Estabelecer"
 
-#: plugins/background/WallpaperGrid.qml:264
+#: plugins/background/WallpaperGrid.qml:265
 msgid "Not possible"
 msgstr ""
 
-#: plugins/background/WallpaperGrid.qml:266
+#: plugins/background/WallpaperGrid.qml:267
 msgid "The currently active background image cannot be deleted!"
 msgstr ""
 
-#: plugins/background/WallpaperGrid.qml:269
+#: plugins/background/WallpaperGrid.qml:270
 #: plugins/brightness/WifiDisplaysAlert.qml:38
 #: plugins/vpn/PageComponent.qml:123
 msgid "OK"
@@ -348,7 +349,7 @@ msgid "Battery"
 msgstr "Batería"
 
 #. TRANSLATORS: %1 is the number of seconds
-#: plugins/battery/PageComponent.qml:44
+#: plugins/battery/PageComponent.qml:46
 #, qt-format
 msgid "%1 second ago"
 msgid_plural "%1 seconds ago"
@@ -356,7 +357,7 @@ msgstr[0] "Hai %1 segundo"
 msgstr[1] "Hai %1 segundos"
 
 #. TRANSLATORS: %1 is the number of minutes
-#: plugins/battery/PageComponent.qml:47
+#: plugins/battery/PageComponent.qml:49
 #, qt-format
 msgid "%1 minute ago"
 msgid_plural "%1 minutes ago"
@@ -364,65 +365,65 @@ msgstr[0] "Hai %1 minuto"
 msgstr[1] "Hai %1 minutos"
 
 #. TRANSLATORS: %1 is the number of hours
-#: plugins/battery/PageComponent.qml:50
+#: plugins/battery/PageComponent.qml:52
 #, qt-format
 msgid "%1 hour ago"
 msgid_plural "%1 hours ago"
 msgstr[0] "Hai %1 hora"
 msgstr[1] "Hai %1 horas"
 
-#: plugins/battery/PageComponent.qml:109
+#: plugins/battery/PageComponent.qml:100
 msgid "Charge level"
 msgstr "Nivel de carga"
 
 #. TRANSLATORS: %1 refers to a percentage that indicates the charging level of the battery
-#: plugins/battery/PageComponent.qml:117
+#: plugins/battery/PageComponent.qml:108
 #, qt-format
 msgid "%1%"
 msgstr "%1%"
 
-#: plugins/battery/PageComponent.qml:196 plugins/battery/PageComponent.qml:198
+#: plugins/battery/PageComponent.qml:187 plugins/battery/PageComponent.qml:189
 msgid "Yesterday"
 msgstr "Onte"
 
-#: plugins/battery/PageComponent.qml:204 plugins/battery/PageComponent.qml:206
+#: plugins/battery/PageComponent.qml:195 plugins/battery/PageComponent.qml:197
 msgid "Today"
 msgstr "Hoxe"
 
-#: plugins/battery/PageComponent.qml:276
+#: plugins/battery/PageComponent.qml:270
 msgid "Charging now"
 msgstr "Cargando"
 
-#: plugins/battery/PageComponent.qml:278
+#: plugins/battery/PageComponent.qml:272
 msgid "Last full charge"
 msgstr "Última carga completa"
 
-#: plugins/battery/PageComponent.qml:280
+#: plugins/battery/PageComponent.qml:274
 msgid "Fully charged"
 msgstr "Carga completa"
 
-#: plugins/battery/PageComponent.qml:307
+#: plugins/battery/PageComponent.qml:301
 msgid "Show battery percentage in indicator"
 msgstr ""
 
-#: plugins/battery/PageComponent.qml:311
+#: plugins/battery/PageComponent.qml:305
 msgid "Ways to reduce battery use:"
 msgstr "Formas de reducir o uso da batería:"
 
-#: plugins/battery/PageComponent.qml:315
+#: plugins/battery/PageComponent.qml:309
 msgid "Display brightness"
 msgstr "Brillo da pantalla"
 
-#: plugins/battery/PageComponent.qml:340
+#: plugins/battery/PageComponent.qml:334
 msgid "Lock when idle"
 msgstr "Bloquear se está inactivo"
 
-#: plugins/battery/PageComponent.qml:340
+#: plugins/battery/PageComponent.qml:334
 msgid "Sleep when idle"
 msgstr "Suspender se está inactivo"
 
 #. TRANSLATORS: %1 is the number of seconds
-#: plugins/battery/PageComponent.qml:348
+#: plugins/battery/PageComponent.qml:342
 #, qt-format
 msgid "After %1 second"
 msgid_plural "After %1 seconds"
@@ -430,7 +431,7 @@ msgstr[0] "Despois de %1 segundo"
 msgstr[1] "Despois de %1 segundos"
 
 #. TRANSLATORS: %1 is the number of minutes
-#: plugins/battery/PageComponent.qml:352 plugins/battery/PageComponent.qml:360
+#: plugins/battery/PageComponent.qml:346 plugins/battery/PageComponent.qml:354
 #: plugins/battery/SleepValues.qml:85 plugins/battery/SleepValues.qml:89
 #: plugins/battery/SleepValues.qml:93 plugins/battery/SleepValues.qml:97
 #: plugins/battery/SleepValues.qml:101 plugins/battery/SleepValues.qml:105
@@ -442,15 +443,15 @@ msgstr[0] "Despois de %1 minuto"
 msgstr[1] "Despois de %1 minutos"
 
 #. TRANSLATORS: “Wi-Fi used for hotspot” is hidden.
-#: plugins/battery/PageComponent.qml:391
+#: plugins/battery/PageComponent.qml:385
 msgid "Wi-Fi used for hotspot"
 msgstr "Wifi usado para punto de acceso"
 
-#: plugins/battery/PageComponent.qml:391 plugins/wifi/PageComponent.qml:28
+#: plugins/battery/PageComponent.qml:385 plugins/wifi/PageComponent.qml:28
 msgid "Wi-Fi"
 msgstr "Wifi"
 
-#: plugins/battery/PageComponent.qml:427 plugins/bluetooth/PageComponent.qml:33
+#: plugins/battery/PageComponent.qml:421 plugins/bluetooth/PageComponent.qml:33
 #: plugins/bluetooth/PageComponent.qml:235
 msgid "Bluetooth"
 msgstr "Bluetooth"
@@ -536,7 +537,7 @@ msgstr "Conectando…"
 msgid "Disconnecting…"
 msgstr "Desconectando…"
 
-#: plugins/bluetooth/DevicePage.qml:40
+#: plugins/bluetooth/DevicePage.qml:40 plugins/bluetooth/PageComponent.qml:290
 msgid "Disconnected"
 msgstr "Desconectado"
 
@@ -643,7 +644,7 @@ msgstr "Estado"
 msgid "Signal Strength"
 msgstr "Forza do sinal"
 
-#: plugins/bluetooth/DevicePage.qml:133 plugins/bluetooth/PageComponent.qml:358
+#: plugins/bluetooth/DevicePage.qml:133
 msgid "Connect automatically when detected:"
 msgstr "Conectar automaticamente ao detectar:"
 
@@ -675,23 +676,25 @@ msgid "Not discoverable"
 msgstr "Non visíbel"
 
 #: plugins/bluetooth/PageComponent.qml:260
-#: plugins/bluetooth/PageComponent.qml:319
+#: plugins/bluetooth/PageComponent.qml:318
 msgid "Searching…"
 msgstr "Buscando…"
 
 #: plugins/bluetooth/PageComponent.qml:269
-msgid "Connected devices:"
+#, fuzzy
+#| msgid "Connected devices:"
+msgid "Paired devices:"
 msgstr "Dispositivos conectados:"
 
-#: plugins/bluetooth/PageComponent.qml:309
+#: plugins/bluetooth/PageComponent.qml:308
 msgid "Connect another device:"
 msgstr "Conectar outro dispositivo:"
 
-#: plugins/bluetooth/PageComponent.qml:309
+#: plugins/bluetooth/PageComponent.qml:308
 msgid "Connect a device:"
 msgstr "Conectar un dispositivo:"
 
-#: plugins/bluetooth/PageComponent.qml:352
+#: plugins/bluetooth/PageComponent.qml:351
 msgid "None detected"
 msgstr "Non se detectou ningún"
 
@@ -790,27 +793,27 @@ msgstr "Houbo un erro descoñecido conectando a %1."
 msgid "Gestures"
 msgstr "Imaxes"
 
-#: plugins/gestures/PageComponent.qml:53
+#: plugins/gestures/PageComponent.qml:58
 #, fuzzy
 #| msgid "Tap to click"
 msgid "Tap to wake"
 msgstr "Toque para click"
 
-#: plugins/gestures/PageComponent.qml:74
+#: plugins/gestures/PageComponent.qml:78
 msgid "Double-tap anywhere on the screen to wake device."
 msgstr ""
 
-#: plugins/gestures/PageComponent.qml:88
+#: plugins/gestures/PageComponent.qml:92
 msgid "Edge drag areas width:"
 msgstr ""
 
-#: plugins/gestures/PageComponent.qml:102
+#: plugins/gestures/PageComponent.qml:106
 #, fuzzy, qt-format
 #| msgid "Current layouts:"
 msgid "Current value: %1"
 msgstr "Disposicións actuais:"
 
-#: plugins/gestures/PageComponent.qml:148
+#: plugins/gestures/PageComponent.qml:152
 msgid ""
 "With a higher value, the swipe area at the edges to trigger an action is "
 "wider. The default value is 2."

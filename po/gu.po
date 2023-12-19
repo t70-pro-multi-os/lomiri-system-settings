@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-06-08 07:38+0000\n"
+"POT-Creation-Date: 2023-12-19 16:36+0100\n"
 "PO-Revision-Date: 2020-10-02 11:10+0000\n"
 "Last-Translator: Aashrut <Aashrut99@gmail.com>\n"
 "Language-Team: Gujarati <https://translate.ubports.com/projects/ubports/"
@@ -28,11 +28,11 @@ msgstr "સિસ્ટમ સેટિંગ્સ"
 msgid "Preferences;Settings;"
 msgstr "પસંદગી;સેટિંગ્સ;"
 
-#: lib/LomiriSystemSettingsPrivate/systemimage.cpp:233
+#: lib/LomiriSystemSettingsPrivate/systemimage.cpp:231
 msgid "Can't cancel current request (can't contact service)"
 msgstr ""
 
-#: lib/LomiriSystemSettingsPrivate/systemimage.cpp:246
+#: lib/LomiriSystemSettingsPrivate/systemimage.cpp:244
 msgid "Can't pause current request (can't contact service)"
 msgstr ""
 
@@ -110,8 +110,8 @@ msgstr "OS"
 msgid "Last updated"
 msgstr "છેલ્લે સુધારેલું"
 
-#: plugins/about/PageComponent.qml:182 plugins/battery/PageComponent.qml:345
-#: plugins/battery/PageComponent.qml:363 plugins/battery/SleepValues.qml:116
+#: plugins/about/PageComponent.qml:182 plugins/battery/PageComponent.qml:339
+#: plugins/battery/PageComponent.qml:357 plugins/battery/SleepValues.qml:116
 #: plugins/wifi/NetworkDetails.qml:67
 msgid "Never"
 msgstr "ક્યારેય નહીં"
@@ -204,8 +204,8 @@ msgstr "નામ દ્વારા"
 msgid "By size"
 msgstr "કદ દ્વારા"
 
-#: plugins/about/Storage.qml:274 plugins/battery/PageComponent.qml:114
-#: plugins/battery/PageComponent.qml:290
+#: plugins/about/Storage.qml:274 plugins/battery/PageComponent.qml:103
+#: plugins/battery/PageComponent.qml:284
 msgid "N/A"
 msgstr "કંઈ નથી"
 
@@ -253,7 +253,7 @@ msgstr "કસ્ટમાઈઝેશન ઇમેજ ભાગ"
 msgid "Unknown title"
 msgstr ""
 
-#: plugins/background/Components/AddRemove.qml:42
+#: plugins/background/Components/AddRemove.qml:43
 #: plugins/bluetooth/ConfirmPasskeyDialog.qml:49
 #: plugins/bluetooth/DisplayPasskeyDialog.qml:51
 #: plugins/bluetooth/DisplayPinCodeDialog.qml:46
@@ -268,52 +268,53 @@ msgstr ""
 msgid "Cancel"
 msgstr "રદ કરો"
 
-#: plugins/background/Components/AddRemove.qml:53
+#: plugins/background/Components/AddRemove.qml:54
+#: plugins/background/Components/AddRemove.qml:69
 msgid "No images selected"
 msgstr ""
 
-#: plugins/background/Components/AddRemove.qml:66
+#: plugins/background/Components/AddRemove.qml:72
 #, qt-format
 msgid "Remove %1 image"
 msgid_plural "Remove %1 images"
 msgstr[0] ""
 msgstr[1] ""
 
-#: plugins/background/Components/AddRemove.qml:80
+#: plugins/background/Components/AddRemove.qml:87
 msgid "Add an image…"
 msgstr ""
 
-#: plugins/background/Components/AddRemove.qml:90
+#: plugins/background/Components/AddRemove.qml:97
 msgid "Remove images…"
 msgstr ""
 
-#: plugins/background/MainPage.qml:35
+#: plugins/background/MainPage.qml:36
 #, fuzzy
 #| msgid "Background"
 msgid "Background & Appearance"
 msgstr "બેકગ્રાઉન્ડ"
 
-#: plugins/background/MainPage.qml:91
+#: plugins/background/MainPage.qml:92
 msgid "Enable blur effects"
 msgstr ""
 
-#: plugins/background/MainPage.qml:100
+#: plugins/background/MainPage.qml:101
 #, fuzzy
 #| msgid "Background"
 msgid "Background image:"
 msgstr "બેકગ્રાઉન્ડ"
 
-#: plugins/background/MainPage.qml:111
+#: plugins/background/MainPage.qml:112
 #, fuzzy
 #| msgid "System"
 msgid "System art"
 msgstr "સિસ્ટમ"
 
-#: plugins/background/MainPage.qml:125
+#: plugins/background/MainPage.qml:126
 msgid "Custom"
 msgstr "વિશેષ"
 
-#: plugins/background/MainPage.qml:185
+#: plugins/background/MainPage.qml:186
 msgid "Choose application"
 msgstr ""
 
@@ -325,15 +326,15 @@ msgstr "પૂર્વદેખાવ"
 msgid "Set"
 msgstr "સેટ કરો"
 
-#: plugins/background/WallpaperGrid.qml:264
+#: plugins/background/WallpaperGrid.qml:265
 msgid "Not possible"
 msgstr ""
 
-#: plugins/background/WallpaperGrid.qml:266
+#: plugins/background/WallpaperGrid.qml:267
 msgid "The currently active background image cannot be deleted!"
 msgstr ""
 
-#: plugins/background/WallpaperGrid.qml:269
+#: plugins/background/WallpaperGrid.qml:270
 #: plugins/brightness/WifiDisplaysAlert.qml:38
 #: plugins/vpn/PageComponent.qml:123
 msgid "OK"
@@ -344,7 +345,7 @@ msgid "Battery"
 msgstr "બેટરી"
 
 #. TRANSLATORS: %1 is the number of seconds
-#: plugins/battery/PageComponent.qml:44
+#: plugins/battery/PageComponent.qml:46
 #, qt-format
 msgid "%1 second ago"
 msgid_plural "%1 seconds ago"
@@ -352,7 +353,7 @@ msgstr[0] "%૧ સેકન્ડ પહેલાં"
 msgstr[1] "%૧ સેકન્ડો પહેલાં"
 
 #. TRANSLATORS: %1 is the number of minutes
-#: plugins/battery/PageComponent.qml:47
+#: plugins/battery/PageComponent.qml:49
 #, qt-format
 msgid "%1 minute ago"
 msgid_plural "%1 minutes ago"
@@ -360,65 +361,65 @@ msgstr[0] "%૧ મિનિટ પહેલાં"
 msgstr[1] "%૧ મિનિટો પહેલાં"
 
 #. TRANSLATORS: %1 is the number of hours
-#: plugins/battery/PageComponent.qml:50
+#: plugins/battery/PageComponent.qml:52
 #, qt-format
 msgid "%1 hour ago"
 msgid_plural "%1 hours ago"
 msgstr[0] "%૧ કલાક પહેલાં"
 msgstr[1] "%૧ કલાકો પહેલાં"
 
-#: plugins/battery/PageComponent.qml:109
+#: plugins/battery/PageComponent.qml:100
 msgid "Charge level"
 msgstr "ચાર્જ સ્તર"
 
 #. TRANSLATORS: %1 refers to a percentage that indicates the charging level of the battery
-#: plugins/battery/PageComponent.qml:117
+#: plugins/battery/PageComponent.qml:108
 #, qt-format
 msgid "%1%"
 msgstr "%૧%"
 
-#: plugins/battery/PageComponent.qml:196 plugins/battery/PageComponent.qml:198
+#: plugins/battery/PageComponent.qml:187 plugins/battery/PageComponent.qml:189
 msgid "Yesterday"
 msgstr "ગઈ કાલે"
 
-#: plugins/battery/PageComponent.qml:204 plugins/battery/PageComponent.qml:206
+#: plugins/battery/PageComponent.qml:195 plugins/battery/PageComponent.qml:197
 msgid "Today"
 msgstr "આજે"
 
-#: plugins/battery/PageComponent.qml:276
+#: plugins/battery/PageComponent.qml:270
 msgid "Charging now"
 msgstr "અત્યારે ચાર્જ કરો"
 
-#: plugins/battery/PageComponent.qml:278
+#: plugins/battery/PageComponent.qml:272
 msgid "Last full charge"
 msgstr "છેલ્લે સંપૂર્ણ ચાર્જ"
 
-#: plugins/battery/PageComponent.qml:280
+#: plugins/battery/PageComponent.qml:274
 msgid "Fully charged"
 msgstr "સંપૂર્ણ ચાર્જ થયું"
 
-#: plugins/battery/PageComponent.qml:307
+#: plugins/battery/PageComponent.qml:301
 msgid "Show battery percentage in indicator"
 msgstr ""
 
-#: plugins/battery/PageComponent.qml:311
+#: plugins/battery/PageComponent.qml:305
 msgid "Ways to reduce battery use:"
 msgstr "બેટરી વપરાશ ઘટાડવા માટેના ઉપાયો:"
 
-#: plugins/battery/PageComponent.qml:315
+#: plugins/battery/PageComponent.qml:309
 msgid "Display brightness"
 msgstr "ડિસ્પ્લે બ્રાઈટનેસ"
 
-#: plugins/battery/PageComponent.qml:340
+#: plugins/battery/PageComponent.qml:334
 msgid "Lock when idle"
 msgstr "જ્યારે નિષ્ક્રિય હોય ત્યારે લોક કરો"
 
-#: plugins/battery/PageComponent.qml:340
+#: plugins/battery/PageComponent.qml:334
 msgid "Sleep when idle"
 msgstr "જ્યારે નિષ્ક્રિય હોય ત્યારે સ્લીપ કરો"
 
 #. TRANSLATORS: %1 is the number of seconds
-#: plugins/battery/PageComponent.qml:348
+#: plugins/battery/PageComponent.qml:342
 #, qt-format
 msgid "After %1 second"
 msgid_plural "After %1 seconds"
@@ -426,7 +427,7 @@ msgstr[0] "%૧ સેકન્ડ બાદ"
 msgstr[1] "%૧ સેકન્ડો બાદ"
 
 #. TRANSLATORS: %1 is the number of minutes
-#: plugins/battery/PageComponent.qml:352 plugins/battery/PageComponent.qml:360
+#: plugins/battery/PageComponent.qml:346 plugins/battery/PageComponent.qml:354
 #: plugins/battery/SleepValues.qml:85 plugins/battery/SleepValues.qml:89
 #: plugins/battery/SleepValues.qml:93 plugins/battery/SleepValues.qml:97
 #: plugins/battery/SleepValues.qml:101 plugins/battery/SleepValues.qml:105
@@ -438,15 +439,15 @@ msgstr[0] "%૧ મિનિટ બાદ"
 msgstr[1] "%૧ મિનિટો બાદ"
 
 #. TRANSLATORS: “Wi-Fi used for hotspot” is hidden.
-#: plugins/battery/PageComponent.qml:391
+#: plugins/battery/PageComponent.qml:385
 msgid "Wi-Fi used for hotspot"
 msgstr "હોટસ્પોટ માટે વાઇ-ફાઇ વપરાયું"
 
-#: plugins/battery/PageComponent.qml:391 plugins/wifi/PageComponent.qml:28
+#: plugins/battery/PageComponent.qml:385 plugins/wifi/PageComponent.qml:28
 msgid "Wi-Fi"
 msgstr "વાઇ-ફાઇ"
 
-#: plugins/battery/PageComponent.qml:427 plugins/bluetooth/PageComponent.qml:33
+#: plugins/battery/PageComponent.qml:421 plugins/bluetooth/PageComponent.qml:33
 #: plugins/bluetooth/PageComponent.qml:235
 msgid "Bluetooth"
 msgstr "બ્લૂટૂથ"
@@ -530,7 +531,7 @@ msgstr ""
 msgid "Disconnecting…"
 msgstr ""
 
-#: plugins/bluetooth/DevicePage.qml:40
+#: plugins/bluetooth/DevicePage.qml:40 plugins/bluetooth/PageComponent.qml:290
 msgid "Disconnected"
 msgstr ""
 
@@ -637,7 +638,7 @@ msgstr ""
 msgid "Signal Strength"
 msgstr ""
 
-#: plugins/bluetooth/DevicePage.qml:133 plugins/bluetooth/PageComponent.qml:358
+#: plugins/bluetooth/DevicePage.qml:133
 msgid "Connect automatically when detected:"
 msgstr ""
 
@@ -669,23 +670,23 @@ msgid "Not discoverable"
 msgstr ""
 
 #: plugins/bluetooth/PageComponent.qml:260
-#: plugins/bluetooth/PageComponent.qml:319
+#: plugins/bluetooth/PageComponent.qml:318
 msgid "Searching…"
 msgstr ""
 
 #: plugins/bluetooth/PageComponent.qml:269
-msgid "Connected devices:"
+msgid "Paired devices:"
 msgstr ""
 
-#: plugins/bluetooth/PageComponent.qml:309
+#: plugins/bluetooth/PageComponent.qml:308
 msgid "Connect another device:"
 msgstr ""
 
-#: plugins/bluetooth/PageComponent.qml:309
+#: plugins/bluetooth/PageComponent.qml:308
 msgid "Connect a device:"
 msgstr ""
 
-#: plugins/bluetooth/PageComponent.qml:352
+#: plugins/bluetooth/PageComponent.qml:351
 msgid "None detected"
 msgstr ""
 
@@ -783,24 +784,24 @@ msgstr ""
 msgid "Gestures"
 msgstr "ચિત્રો"
 
-#: plugins/gestures/PageComponent.qml:53
+#: plugins/gestures/PageComponent.qml:58
 msgid "Tap to wake"
 msgstr ""
 
-#: plugins/gestures/PageComponent.qml:74
+#: plugins/gestures/PageComponent.qml:78
 msgid "Double-tap anywhere on the screen to wake device."
 msgstr ""
 
-#: plugins/gestures/PageComponent.qml:88
+#: plugins/gestures/PageComponent.qml:92
 msgid "Edge drag areas width:"
 msgstr ""
 
-#: plugins/gestures/PageComponent.qml:102
+#: plugins/gestures/PageComponent.qml:106
 #, qt-format
 msgid "Current value: %1"
 msgstr ""
 
-#: plugins/gestures/PageComponent.qml:148
+#: plugins/gestures/PageComponent.qml:152
 msgid ""
 "With a higher value, the swipe area at the edges to trigger an action is "
 "wider. The default value is 2."

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-06-08 07:38+0000\n"
+"POT-Creation-Date: 2023-12-19 16:36+0100\n"
 "PO-Revision-Date: 2014-10-19 01:58+0000\n"
 "Last-Translator: Gheyret T.Kenji <Unknown>\n"
 "Language-Team: Uyghur Computer Science Association <UKIJ@yahoogroups.com>\n"
@@ -27,11 +27,11 @@ msgstr "سىستېما تەڭشەكلىرى"
 msgid "Preferences;Settings;"
 msgstr "Preferences;Settings;مايىللىق;تەڭشەكلەر;"
 
-#: lib/LomiriSystemSettingsPrivate/systemimage.cpp:233
+#: lib/LomiriSystemSettingsPrivate/systemimage.cpp:231
 msgid "Can't cancel current request (can't contact service)"
 msgstr "نۆۋەتتىكى ئىلتىماسنى ئەمەلدىن قالدۇرغىلى بولمايدۇ."
 
-#: lib/LomiriSystemSettingsPrivate/systemimage.cpp:246
+#: lib/LomiriSystemSettingsPrivate/systemimage.cpp:244
 msgid "Can't pause current request (can't contact service)"
 msgstr "نۆۋەتتىكى ئىلتىماسنى ۋاقىتلىق توختاتقىلى بولمايدۇ."
 
@@ -113,8 +113,8 @@ msgstr "OS"
 msgid "Last updated"
 msgstr "ئاخىرقى قېتىم يېڭىلانغىنى"
 
-#: plugins/about/PageComponent.qml:182 plugins/battery/PageComponent.qml:345
-#: plugins/battery/PageComponent.qml:363 plugins/battery/SleepValues.qml:116
+#: plugins/about/PageComponent.qml:182 plugins/battery/PageComponent.qml:339
+#: plugins/battery/PageComponent.qml:357 plugins/battery/SleepValues.qml:116
 #: plugins/wifi/NetworkDetails.qml:67
 msgid "Never"
 msgstr "بىر قېتىممۇ يېڭىلانمىغان"
@@ -207,8 +207,8 @@ msgstr "ئاتى بويىچە"
 msgid "By size"
 msgstr "چوڭلۇقى بويىچە"
 
-#: plugins/about/Storage.qml:274 plugins/battery/PageComponent.qml:114
-#: plugins/battery/PageComponent.qml:290
+#: plugins/about/Storage.qml:274 plugins/battery/PageComponent.qml:103
+#: plugins/battery/PageComponent.qml:284
 msgid "N/A"
 msgstr "N/A"
 
@@ -257,7 +257,7 @@ msgstr "ئۆزلەشتۈرۈلگەن تەسۋىر قىسمى"
 msgid "Unknown title"
 msgstr "نامەلۇم ماۋزۇ"
 
-#: plugins/background/Components/AddRemove.qml:42
+#: plugins/background/Components/AddRemove.qml:43
 #: plugins/bluetooth/ConfirmPasskeyDialog.qml:49
 #: plugins/bluetooth/DisplayPasskeyDialog.qml:51
 #: plugins/bluetooth/DisplayPinCodeDialog.qml:46
@@ -272,51 +272,52 @@ msgstr "نامەلۇم ماۋزۇ"
 msgid "Cancel"
 msgstr "ئەمەلدىن قالدۇر"
 
-#: plugins/background/Components/AddRemove.qml:53
+#: plugins/background/Components/AddRemove.qml:54
+#: plugins/background/Components/AddRemove.qml:69
 msgid "No images selected"
 msgstr "ھېچقانداق سۈرەت تاللانمىدى"
 
-#: plugins/background/Components/AddRemove.qml:66
+#: plugins/background/Components/AddRemove.qml:72
 #, qt-format
 msgid "Remove %1 image"
 msgid_plural "Remove %1 images"
 msgstr[0] "%1 دانە سۈرەت چىقىرىۋەت"
 
-#: plugins/background/Components/AddRemove.qml:80
+#: plugins/background/Components/AddRemove.qml:87
 msgid "Add an image…"
 msgstr "سۈرەت قوش…"
 
-#: plugins/background/Components/AddRemove.qml:90
+#: plugins/background/Components/AddRemove.qml:97
 msgid "Remove images…"
 msgstr "سۈرەتلەرنى چىقىرىۋەت…"
 
-#: plugins/background/MainPage.qml:35
+#: plugins/background/MainPage.qml:36
 #, fuzzy
 #| msgid "Background"
 msgid "Background & Appearance"
 msgstr "تەگلىك"
 
-#: plugins/background/MainPage.qml:91
+#: plugins/background/MainPage.qml:92
 msgid "Enable blur effects"
 msgstr ""
 
-#: plugins/background/MainPage.qml:100
+#: plugins/background/MainPage.qml:101
 #, fuzzy
 #| msgid "background"
 msgid "Background image:"
 msgstr "تەگلىك"
 
-#: plugins/background/MainPage.qml:111
+#: plugins/background/MainPage.qml:112
 #, fuzzy
 #| msgid "System"
 msgid "System art"
 msgstr "سىستېما"
 
-#: plugins/background/MainPage.qml:125
+#: plugins/background/MainPage.qml:126
 msgid "Custom"
 msgstr "ئىختىيارى"
 
-#: plugins/background/MainPage.qml:185
+#: plugins/background/MainPage.qml:186
 #, fuzzy
 msgid "Choose application"
 msgstr "ئىم جۈملىسى تاللاڭ"
@@ -329,15 +330,15 @@ msgstr "ئالدىن كۆزەت"
 msgid "Set"
 msgstr "بەلگىلە"
 
-#: plugins/background/WallpaperGrid.qml:264
+#: plugins/background/WallpaperGrid.qml:265
 msgid "Not possible"
 msgstr ""
 
-#: plugins/background/WallpaperGrid.qml:266
+#: plugins/background/WallpaperGrid.qml:267
 msgid "The currently active background image cannot be deleted!"
 msgstr ""
 
-#: plugins/background/WallpaperGrid.qml:269
+#: plugins/background/WallpaperGrid.qml:270
 #: plugins/brightness/WifiDisplaysAlert.qml:38
 #: plugins/vpn/PageComponent.qml:123
 msgid "OK"
@@ -348,85 +349,85 @@ msgid "Battery"
 msgstr "توكدان"
 
 #. TRANSLATORS: %1 is the number of seconds
-#: plugins/battery/PageComponent.qml:44
+#: plugins/battery/PageComponent.qml:46
 #, qt-format
 msgid "%1 second ago"
 msgid_plural "%1 seconds ago"
 msgstr[0] "%1 سېكۇنت بۇرۇن"
 
 #. TRANSLATORS: %1 is the number of minutes
-#: plugins/battery/PageComponent.qml:47
+#: plugins/battery/PageComponent.qml:49
 #, qt-format
 msgid "%1 minute ago"
 msgid_plural "%1 minutes ago"
 msgstr[0] "%1 مىنۇت بۇرۇن"
 
 #. TRANSLATORS: %1 is the number of hours
-#: plugins/battery/PageComponent.qml:50
+#: plugins/battery/PageComponent.qml:52
 #, qt-format
 msgid "%1 hour ago"
 msgid_plural "%1 hours ago"
 msgstr[0] "%1 سائەت بۇرۇن"
 
-#: plugins/battery/PageComponent.qml:109
+#: plugins/battery/PageComponent.qml:100
 msgid "Charge level"
 msgstr "توكلاش دەرىجىسى"
 
 #. TRANSLATORS: %1 refers to a percentage that indicates the charging level of the battery
-#: plugins/battery/PageComponent.qml:117
+#: plugins/battery/PageComponent.qml:108
 #, qt-format
 msgid "%1%"
 msgstr "%1%"
 
-#: plugins/battery/PageComponent.qml:196 plugins/battery/PageComponent.qml:198
+#: plugins/battery/PageComponent.qml:187 plugins/battery/PageComponent.qml:189
 msgid "Yesterday"
 msgstr "تۈنۈگۈن"
 
-#: plugins/battery/PageComponent.qml:204 plugins/battery/PageComponent.qml:206
+#: plugins/battery/PageComponent.qml:195 plugins/battery/PageComponent.qml:197
 msgid "Today"
 msgstr "بۈگۈن"
 
-#: plugins/battery/PageComponent.qml:276
+#: plugins/battery/PageComponent.qml:270
 msgid "Charging now"
 msgstr "ھازىر توكلا"
 
-#: plugins/battery/PageComponent.qml:278
+#: plugins/battery/PageComponent.qml:272
 msgid "Last full charge"
 msgstr "ئاخىرىغىچە تولۇق قاچىلا"
 
-#: plugins/battery/PageComponent.qml:280
+#: plugins/battery/PageComponent.qml:274
 msgid "Fully charged"
 msgstr "تولۇق توكلاندى"
 
-#: plugins/battery/PageComponent.qml:307
+#: plugins/battery/PageComponent.qml:301
 msgid "Show battery percentage in indicator"
 msgstr ""
 
-#: plugins/battery/PageComponent.qml:311
+#: plugins/battery/PageComponent.qml:305
 msgid "Ways to reduce battery use:"
 msgstr "توكداننىڭ ئىشلىتىلىشىنى ئازلىتىش ئۇسۇللىرى:"
 
-#: plugins/battery/PageComponent.qml:315
+#: plugins/battery/PageComponent.qml:309
 msgid "Display brightness"
 msgstr "كۆرسەتكۈچنىڭ يورۇقلۇقى"
 
-#: plugins/battery/PageComponent.qml:340
+#: plugins/battery/PageComponent.qml:334
 msgid "Lock when idle"
 msgstr "بوش ۋاقىتتا قۇلۇپلىسۇن"
 
-#: plugins/battery/PageComponent.qml:340
+#: plugins/battery/PageComponent.qml:334
 msgid "Sleep when idle"
 msgstr "بوش ۋاقىتتا ئۈچەككە كىرسۇن"
 
 #. TRANSLATORS: %1 is the number of seconds
-#: plugins/battery/PageComponent.qml:348
+#: plugins/battery/PageComponent.qml:342
 #, fuzzy, qt-format
 msgid "After %1 second"
 msgid_plural "After %1 seconds"
 msgstr[0] "%1 مىنۇتتىن كېيىن"
 
 #. TRANSLATORS: %1 is the number of minutes
-#: plugins/battery/PageComponent.qml:352 plugins/battery/PageComponent.qml:360
+#: plugins/battery/PageComponent.qml:346 plugins/battery/PageComponent.qml:354
 #: plugins/battery/SleepValues.qml:85 plugins/battery/SleepValues.qml:89
 #: plugins/battery/SleepValues.qml:93 plugins/battery/SleepValues.qml:97
 #: plugins/battery/SleepValues.qml:101 plugins/battery/SleepValues.qml:105
@@ -437,16 +438,16 @@ msgid_plural "After %1 minutes"
 msgstr[0] "%1 مىنۇتتىن كېيىن"
 
 #. TRANSLATORS: “Wi-Fi used for hotspot” is hidden.
-#: plugins/battery/PageComponent.qml:391
+#: plugins/battery/PageComponent.qml:385
 #, fuzzy
 msgid "Wi-Fi used for hotspot"
 msgstr "Wi-Fi قىزىق نۇقتا"
 
-#: plugins/battery/PageComponent.qml:391 plugins/wifi/PageComponent.qml:28
+#: plugins/battery/PageComponent.qml:385 plugins/wifi/PageComponent.qml:28
 msgid "Wi-Fi"
 msgstr "Wi-Fi"
 
-#: plugins/battery/PageComponent.qml:427 plugins/bluetooth/PageComponent.qml:33
+#: plugins/battery/PageComponent.qml:421 plugins/bluetooth/PageComponent.qml:33
 #: plugins/bluetooth/PageComponent.qml:235
 msgid "Bluetooth"
 msgstr "كۆكچىش"
@@ -537,7 +538,7 @@ msgstr "باغلىنىۋاتىدۇ…"
 msgid "Disconnecting…"
 msgstr "ئۈزۈۋاتىدۇ…"
 
-#: plugins/bluetooth/DevicePage.qml:40
+#: plugins/bluetooth/DevicePage.qml:40 plugins/bluetooth/PageComponent.qml:290
 msgid "Disconnected"
 msgstr "ئۈزۈلدى"
 
@@ -644,7 +645,7 @@ msgstr "ھالىتى"
 msgid "Signal Strength"
 msgstr "سىگنال كۈچلۈكلۈكى"
 
-#: plugins/bluetooth/DevicePage.qml:133 plugins/bluetooth/PageComponent.qml:358
+#: plugins/bluetooth/DevicePage.qml:133
 msgid "Connect automatically when detected:"
 msgstr "بايقىغاندا ئاپتوماتىك باغلانسۇن:"
 
@@ -676,24 +677,26 @@ msgid "Not discoverable"
 msgstr "بايقىغىلى بولمايدۇ"
 
 #: plugins/bluetooth/PageComponent.qml:260
-#: plugins/bluetooth/PageComponent.qml:319
+#: plugins/bluetooth/PageComponent.qml:318
 #, fuzzy
 msgid "Searching…"
 msgstr "قايتا قوزغىلىۋاتىدۇ…"
 
 #: plugins/bluetooth/PageComponent.qml:269
-msgid "Connected devices:"
+#, fuzzy
+#| msgid "Connected devices:"
+msgid "Paired devices:"
 msgstr "باغلانغان ئۈسكۈنىلەر"
 
-#: plugins/bluetooth/PageComponent.qml:309
+#: plugins/bluetooth/PageComponent.qml:308
 msgid "Connect another device:"
 msgstr "باشقا ئۈسكۈنىگە باغلىنالمىدى:"
 
-#: plugins/bluetooth/PageComponent.qml:309
+#: plugins/bluetooth/PageComponent.qml:308
 msgid "Connect a device:"
 msgstr "ئۈسكۈنىگە باغلىنىش:"
 
-#: plugins/bluetooth/PageComponent.qml:352
+#: plugins/bluetooth/PageComponent.qml:351
 msgid "None detected"
 msgstr "بايقالمىدى"
 
@@ -801,25 +804,25 @@ msgstr ""
 msgid "Gestures"
 msgstr "سۈرەتلەر"
 
-#: plugins/gestures/PageComponent.qml:53
+#: plugins/gestures/PageComponent.qml:58
 msgid "Tap to wake"
 msgstr ""
 
-#: plugins/gestures/PageComponent.qml:74
+#: plugins/gestures/PageComponent.qml:78
 msgid "Double-tap anywhere on the screen to wake device."
 msgstr ""
 
-#: plugins/gestures/PageComponent.qml:88
+#: plugins/gestures/PageComponent.qml:92
 msgid "Edge drag areas width:"
 msgstr ""
 
-#: plugins/gestures/PageComponent.qml:102
+#: plugins/gestures/PageComponent.qml:106
 #, fuzzy, qt-format
 #| msgid "Current layouts:"
 msgid "Current value: %1"
 msgstr "نۆۋەتتىكى ئورۇنلاشتۇرۇش:"
 
-#: plugins/gestures/PageComponent.qml:148
+#: plugins/gestures/PageComponent.qml:152
 msgid ""
 "With a higher value, the swipe area at the edges to trigger an action is "
 "wider. The default value is 2."
