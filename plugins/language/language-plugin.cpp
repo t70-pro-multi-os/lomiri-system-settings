@@ -340,9 +340,13 @@ LanguagePlugin::updateCurrentLanguage()
 
             QString formatsLocale(m_languageCodes[m_currentLanguage]);
             QString language(formatsLocale.left(formatsLocale.indexOf('.')));
+#ifdef ENABLE_UBUNTU_ACCOUNTSSERVICE
             act_user_set_language(m_user, qPrintable(language));
             act_user_set_formats_locale(m_user, qPrintable(formatsLocale));
-        } else {
+#endif
+        }
+#ifdef ENABLE_UBUNTU_ACCOUNTSSERVICE
+        else {
             QString formatsLocale(act_user_get_formats_locale(m_user));
             m_currentLanguage = indexForLocale(formatsLocale);
 
@@ -351,6 +355,7 @@ LanguagePlugin::updateCurrentLanguage()
                 m_currentLanguage = indexForLocale(language);
             }
         }
+#endif
     }
 
     if (m_currentLanguage < 0)
