@@ -266,7 +266,7 @@ ItemPage {
 
             SettingsItemTitle {
                 id: connectedHeader
-                text: i18n.tr("Connected devices:")
+                text: i18n.tr("Paired devices:")
 
                 enabled: bluetoothActionGroup.enabled
                 visible: connectedList.visible
@@ -287,9 +287,8 @@ ItemPage {
                     delegate: SettingsListItems.IconProgression {
                         iconSource: iconPath
                         text: getDisplayName(type, displayName)
-                        layout.subtitle.text: connection == Device.Connecting ? i18n.tr("Connecting…") : i18n.tr("Connected")
-                        layout.subtitle.color: theme.palette.normal.positive
-
+                        layout.subtitle.text: connection == Device.Connecting ? i18n.tr("Connecting…") : connection == Device.Connected ? i18n.tr("Connected") : i18n.tr("Disconnected")
+                        layout.subtitle.color: connection == Device.Connected ? theme.palette.normal.positive : theme.palette.normal.backgroundSecondaryText
                         ActivityIndicator {
                             visible: connection == Device.Connecting
                             running: visible
@@ -351,37 +350,6 @@ ItemPage {
                 id: disconnectedNone
                 text: i18n.tr("None detected")
                 visible: !disconnectedList.visible && disconnectedHeader.visible
-            }
-
-            SettingsItemTitle {
-                id: autoconnectHeader
-                text: i18n.tr("Connect automatically when detected:")
-                visible: autoconnectList.visible
-                enabled: bluetoothActionGroup.enabled
-            }
-            Column {
-                id: autoconnectList
-                anchors {
-                    left: parent.left
-                    right: parent.right
-                }
-
-                visible: bluetoothActionGroup.enabled && (autoconnectRepeater.count > 0)
-
-                Repeater {
-                    id: autoconnectRepeater
-                    model: backend.autoconnectDevices
-                    delegate: SettingsListItems.IconProgression {
-                        iconSource: iconPath
-                        text: getDisplayName(type, displayName)
-                        onClicked: {
-                            backend.setSelectedDevice(addressName);
-                            pageStack.addPageToNextColumn(root,
-                                Qt.resolvedUrl("DevicePage.qml"),
-                                {backend: backend, root: root});
-                        }
-                    }
-                }
             }
         }
     }
