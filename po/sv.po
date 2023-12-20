@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-12-19 16:36+0100\n"
-"PO-Revision-Date: 2023-09-07 04:54+0000\n"
+"PO-Revision-Date: 2023-12-26 12:05+0000\n"
 "Last-Translator: bittin1ddc447d824349b2 <bittin@reimu.nl>\n"
-"Language-Team: Swedish <https://hosted.weblate.org/projects/lomiri/lomiri-"
-"system-settings/sv/>\n"
+"Language-Team: Swedish <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings/sv/>\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.0.1-dev\n"
+"X-Generator: Weblate 5.4-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -670,10 +670,8 @@ msgid "Searching…"
 msgstr "Söker…"
 
 #: plugins/bluetooth/PageComponent.qml:269
-#, fuzzy
-#| msgid "Connected devices:"
 msgid "Paired devices:"
-msgstr "Anslutna enheter:"
+msgstr "Parade enheter:"
 
 #: plugins/bluetooth/PageComponent.qml:308
 msgid "Connect another device:"
