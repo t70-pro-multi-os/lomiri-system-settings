@@ -9,7 +9,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-12-19 16:36+0100\n"
 "PO-Revision-Date: 2023-12-26 12:05+0000\n"
-"Last-Translator: Adam Havelka <adam@uxes.cz>\n"
+"Last-Translator: Jozef Mlich <jmlich83@gmail.com>\n"
 "Language-Team: Czech <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings/cs/>\n"
 "Language: cs\n"
@@ -676,10 +676,8 @@ msgid "Searching…"
 msgstr "Vyhledávání…"
 
 #: plugins/bluetooth/PageComponent.qml:269
-#, fuzzy
-#| msgid "Connected devices:"
 msgid "Paired devices:"
-msgstr "Připojená zařízení:"
+msgstr "Spárované zařízení:"
 
 #: plugins/bluetooth/PageComponent.qml:308
 msgid "Connect another device:"
