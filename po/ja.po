@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-12-19 16:36+0100\n"
-"PO-Revision-Date: 2023-08-08 18:04+0000\n"
+"PO-Revision-Date: 2023-12-26 12:05+0000\n"
 "Last-Translator: NPL <alterlinuxer@gmail.com>\n"
-"Language-Team: Japanese <https://hosted.weblate.org/projects/lomiri/lomiri-"
-"system-settings/ja/>\n"
+"Language-Team: Japanese <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings/ja/>\n"
 "Language: ja\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.0-dev\n"
+"X-Generator: Weblate 5.4-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -152,7 +152,7 @@ msgstr "システム設定"
 #, fuzzy
 #| msgid "Used by apps"
 msgid "Used by system"
-msgstr "アプリで使用するファイル"
+msgstr "システムが使用中"
 
 #: plugins/about/Storage.qml:125
 msgid "Videos"
@@ -291,35 +291,28 @@ msgid "Remove images…"
 msgstr "画像を削除…"
 
 #: plugins/background/MainPage.qml:36
-#, fuzzy
-#| msgid "Background"
 msgid "Background & Appearance"
-msgstr "バックグラウンド"
+msgstr "背景と外観"
 
 #: plugins/background/MainPage.qml:92
 msgid "Enable blur effects"
 msgstr ""
 
 #: plugins/background/MainPage.qml:101
-#, fuzzy
-#| msgid "background"
 msgid "Background image:"
-msgstr "背景"
+msgstr "背景画像:"
 
 #: plugins/background/MainPage.qml:112
-#, fuzzy
-#| msgid "System"
 msgid "System art"
-msgstr "システム"
+msgstr "システムアート"
 
 #: plugins/background/MainPage.qml:126
 msgid "Custom"
 msgstr "カスタム"
 
 #: plugins/background/MainPage.qml:186
-#, fuzzy
 msgid "Choose application"
-msgstr "パスフレーズの入力"
+msgstr "アプリケーションを選択"
 
 #: plugins/background/Preview.qml:54
 msgid "Preview"
@@ -672,8 +665,6 @@ msgid "Searching…"
 msgstr "検索中…"
 
 #: plugins/bluetooth/PageComponent.qml:269
-#, fuzzy
-#| msgid "Connected devices:"
 msgid "Paired devices:"
 msgstr "接続済みのデバイス："
 
@@ -711,10 +702,8 @@ msgid "Brightness"
 msgstr "明るさ"
 
 #: plugins/brightness/PageComponent.qml:77
-#, fuzzy
-#| msgid "Display brightness"
 msgid "Display brightness:"
-msgstr "ディスプレイの輝度"
+msgstr "ディスプレイの輝度："
 
 #: plugins/brightness/PageComponent.qml:115
 msgid "Adjust automatically"
@@ -725,10 +714,8 @@ msgid "Brightens and dims the display to suit the surroundings."
 msgstr "環境に合わせてディスプレイを明るくしたり暗くします。"
 
 #: plugins/brightness/PageComponent.qml:137
-#, fuzzy
-#| msgid "Wireless Display"
 msgid "Display:"
-msgstr "ワイヤレスディスプレイ"
+msgstr "ディスプレイ："
 
 #: plugins/brightness/PageComponent.qml:143
 msgid "External display"
@@ -779,10 +766,8 @@ msgid "There was an unknown error connecting to %1."
 msgstr "%1に接続中にエラーが発生しました。"
 
 #: plugins/gestures/PageComponent.qml:29
-#, fuzzy
-#| msgid "Pictures"
 msgid "Gestures"
-msgstr "画像"
+msgstr "ジェスチャー"
 
 #: plugins/gestures/PageComponent.qml:58
 #, fuzzy
@@ -799,10 +784,9 @@ msgid "Edge drag areas width:"
 msgstr ""
 
 #: plugins/gestures/PageComponent.qml:106
-#, fuzzy, qt-format
-#| msgid "Current layouts:"
+#, qt-format
 msgid "Current value: %1"
-msgstr "現在のレイアウト:"
+msgstr "現在の値：%1"
 
 #: plugins/gestures/PageComponent.qml:152
 msgid ""
@@ -827,10 +811,8 @@ msgid "Choose a name"
 msgstr "名前を選択"
 
 #: plugins/hotspot/HotspotSetup.qml:166
-#, fuzzy
-#| msgid "Require a password (recommended):"
 msgid "Require a password (recommended)"
-msgstr "パスワードを必須にする（推奨）:"
+msgstr "パスワードを必須にする（推奨）"
 
 #: plugins/hotspot/HotspotSetup.qml:197 plugins/wifi/NetworkDetails.qml:87
 #: plugins/wifi/OtherNetwork.qml:819
@@ -1050,10 +1032,8 @@ msgid "All languages available:"
 msgstr "すべての言語が利用できます："
 
 #: plugins/launcher/PageComponent.qml:31
-#, fuzzy
-#| msgid "Reset Launcher"
 msgid "Desktop & Launcher"
-msgstr "Launcherの初期化"
+msgstr "デスクトップとランチャー"
 
 #: plugins/launcher/PageComponent.qml:65
 msgid "On large screens:"
@@ -1175,10 +1155,8 @@ msgid "Emergency Broadcast"
 msgstr ""
 
 #: plugins/notifications/CellBroadcast.qml:125
-#, fuzzy
-#| msgid "The supplicant is now available"
 msgid "Cell Broadcast is not available"
-msgstr "サプリカントは利用可能です"
+msgstr "セルブロードキャストは利用可能できません"
 
 #: plugins/notifications/CellBroadcast.qml:157
 msgid "Cell Broadcast Enabled"
@@ -1324,19 +1302,16 @@ msgstr "バブル"
 
 #: plugins/printing/AddPrinter.qml:34 plugins/printing/AddPrinterDetails.qml:54
 #: plugins/printing/PageComponent.qml:38
-#, fuzzy
 msgid "Add printer"
-msgstr "プリンター"
+msgstr "プリンターを追加"
 
 #: plugins/printing/AddPrinter.qml:65
-#, fuzzy
 msgid "Enter URI"
-msgstr "SIM PINの入力"
+msgstr "URIを入力"
 
 #: plugins/printing/AddPrinter.qml:78
-#, fuzzy
 msgid "Devices"
-msgstr "サービス"
+msgstr "デバイス"
 
 #: plugins/printing/AddPrinter.qml:133
 msgid "No devices found."
@@ -1347,26 +1322,22 @@ msgid "Describe printer"
 msgstr ""
 
 #: plugins/printing/AddPrinterDetails.qml:137
-#, fuzzy
 msgid "Connection"
-msgstr "接続しています..."
+msgstr "接続"
 
 #: plugins/printing/AddPrinterDetails.qml:139
-#, fuzzy
 msgid "Choose a connection"
-msgstr "パスフレーズの入力"
+msgstr "接続先を選択"
 
 #: plugins/printing/AddPrinterDetails.qml:165
-#, fuzzy
 msgid "Printer name"
-msgstr "プリンター"
+msgstr "プリンター名"
 
 #: plugins/printing/AddPrinterDetails.qml:202
 #: plugins/printing/printer-sub-pages/GeneralSettings.qml:32
 #: plugins/printing/printer-sub-pages/Status.qml:66
-#, fuzzy
 msgid "Description"
-msgstr "暗号化"
+msgstr "概要"
 
 #: plugins/printing/AddPrinterDetails.qml:204
 #: plugins/printing/AddPrinterDetails.qml:211
@@ -1383,9 +1354,8 @@ msgid "Driver"
 msgstr ""
 
 #: plugins/printing/AddPrinterDetails.qml:225
-#, fuzzy
 msgid "Choose driver"
-msgstr "キャリアを選択："
+msgstr "ドライバーを選択"
 
 #: plugins/printing/AddPrinterDetails.qml:227
 msgid "Select printer from database"
@@ -1437,14 +1407,12 @@ msgid "There are no printers configured yet."
 msgstr ""
 
 #: plugins/printing/Printer.qml:42
-#, fuzzy
 msgid "Printer status"
-msgstr "プリンター"
+msgstr "プリンターの状態"
 
 #: plugins/printing/Printer.qml:43
-#, fuzzy
 msgid "General settings"
-msgstr "システム設定"
+msgstr "全般設定"
 
 #: plugins/printing/Printer.qml:44
 msgid "Policies"
@@ -1453,7 +1421,7 @@ msgstr ""
 #: plugins/printing/Printer.qml:47
 #, fuzzy
 msgid "Copies and pages"
-msgstr "時刻と日付"
+msgstr "コピーとページ"
 
 #: plugins/printing/PrinterConnection.qml:67
 msgid "Host"
@@ -1472,9 +1440,8 @@ msgid "Duplex"
 msgstr ""
 
 #: plugins/printing/printer-sub-pages/GeneralSettings.qml:59
-#, fuzzy
 msgid "Color model"
-msgstr "開発者モード"
+msgstr "カラーモデル"
 
 #: plugins/printing/printer-sub-pages/GeneralSettings.qml:75
 msgid "Quality"
@@ -1525,9 +1492,8 @@ msgid "%1 — %2"
 msgstr ""
 
 #: plugins/printing/printer-sub-pages/Status.qml:43
-#, fuzzy
 msgid "No messages"
-msgstr "メッセージ受信："
+msgstr "メッセージなし"
 
 #: plugins/printing/printer-sub-pages/Status.qml:48
 msgid "Jobs"
@@ -1542,9 +1508,8 @@ msgid "Address"
 msgstr "住所"
 
 #: plugins/printing/printer-sub-pages/Status.qml:84
-#, fuzzy
 msgid "Model"
-msgstr "モデム"
+msgstr "モデル"
 
 #: plugins/printing/printer-sub-pages/Status.qml:85
 msgid "Local Raw Printer"
@@ -1568,9 +1533,8 @@ msgid "Erase & Reset Everything"
 msgstr "全てを削除してリセット"
 
 #: plugins/reset/PageComponent.qml:35
-#, fuzzy
 msgid "Reset device"
-msgstr "デバイス"
+msgstr "デバイスのリセット"
 
 #: plugins/reset/PageComponent.qml:76 plugins/reset/ResetLauncherHome.qml:44
 msgid "Reset Launcher"
@@ -1639,10 +1603,8 @@ msgid "Messages:"
 msgstr "メッセージ受信："
 
 #: plugins/sound/PageComponent.qml:220 plugins/sound/PageComponent.qml:226
-#, fuzzy
-#| msgid "Vibrate with message sound"
 msgid "Message sound"
-msgstr "メッセージ受信時にバイブする"
+msgstr "メッセージ音"
 
 #: plugins/sound/PageComponent.qml:243
 msgid "Vibrate with message sound"
@@ -1661,10 +1623,8 @@ msgid "Other vibrations"
 msgstr "その他のバイブ"
 
 #: plugins/sound/SoundsList.qml:132
-#, fuzzy
-#| msgid "Vibrate with message sound"
 msgid "Custom message sound"
-msgstr "メッセージ受信時にバイブする"
+msgstr "カスタムメッセージ音"
 
 #: plugins/sound/SoundsList.qml:132
 msgid "Custom Ringtone"
@@ -1725,9 +1685,8 @@ msgid "Date"
 msgstr "日付"
 
 #: plugins/vpn/PageComponent.qml:31
-#, fuzzy
 msgid "VPN"
-msgstr "APN"
+msgstr "VPN"
 
 #: plugins/vpn/PageComponent.qml:76
 msgid ""
@@ -1742,7 +1701,7 @@ msgstr ""
 #: plugins/vpn/PageComponent.qml:117
 #, fuzzy
 msgid "VPN reconnection required."
-msgstr "共有接続サービスが失敗しました"
+msgstr "VPNの接続が必要です。"
 
 #: plugins/vpn/PageComponent.qml:118
 #, fuzzy
@@ -2097,9 +2056,8 @@ msgid "Clear"
 msgstr "削除"
 
 #: plugins/wifi/certhandler.cpp:258
-#, fuzzy
 msgid "Private key"
-msgstr "プライバシー"
+msgstr "秘密鍵"
 
 #: plugins/wifi/certhandler.cpp:259
 msgid "Public key"
