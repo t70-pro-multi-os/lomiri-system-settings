@@ -1,0 +1,2 @@
+module Lomiri.SystemSettings.Background.Theme
+plugin LomiriThemeSettings

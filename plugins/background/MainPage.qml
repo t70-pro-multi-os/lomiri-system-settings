@@ -27,6 +27,7 @@ import Lomiri.Components.ListItems 1.3 as ListItem
 import SystemSettings.ListItems 1.0 as SettingsListItems
 import Lomiri.Components.Popups 1.3
 import Lomiri.SystemSettings.Background 1.0
+import Lomiri.SystemSettings.Background.Theme 1.0
 import "utilities.js" as Utilities
 
 ItemPage {
@@ -67,6 +68,10 @@ ItemPage {
         id: backgroundPanel
     }
 
+    LomiriThemeSettings {
+        id: themeSettings
+    }
+
     GSettings {
         id: shellSettings
         schema.id: "com.lomiri.Shell"
@@ -86,6 +91,29 @@ ItemPage {
             anchors {
                 left: parent.left
                 right: parent.right
+            }
+
+            SettingsItemTitle {
+                text: i18n.tr("Global theme settings:")
+            }
+
+            SettingsListItems.Standard {
+                text: i18n.tr("Enable dark mode")
+                Switch {
+                    checked: themeSettings.darkModeEnabled
+                    onClicked: themeSettings.darkModeEnabled = checked
+                }
+                showDivider: false
+            }
+
+            ListItem.Caption {
+                text: i18n.tr("Note: After changing dark mode settings, you need to close all apps to apply changes.")
+            }
+
+            ListItem.Divider {}
+
+            SettingsItemTitle {
+                text: i18n.tr("Visual effects:")
             }
 
             SettingsListItems.Standard {
