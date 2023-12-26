@@ -21,7 +21,7 @@
 
 Theme::Theme(QObject *parent) :
     QObject(parent),
-    m_settings("/home/phablet/.config/lomiri-ui-toolkit/theme.ini", QSettings::IniFormat)
+    m_settings((QStandardPaths::writableLocation(QStandardPaths::ConfigLocation) + QString("/lomiri-ui-toolkit/theme.ini")), QSettings::IniFormat)
 {
 }
 Theme::~Theme()

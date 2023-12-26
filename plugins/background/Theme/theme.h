@@ -19,7 +19,7 @@
 
 #include <QObject>
 #include <QSettings>
-#include <QHash>
+#include <QStandardPaths>
 #include <QDebug>
 
 #define LIGHT_THEME "Lomiri.Components.Themes.Ambiance"
