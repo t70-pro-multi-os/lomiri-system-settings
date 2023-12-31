@@ -301,6 +301,18 @@ ItemPage {
                 text: i18n.tr("Show battery percentage in indicator")
             }
 
+            SettingsListItems.Standard {
+                CheckBox {
+                    objectName: "chargingInformation"
+                    SlotsLayout.position: SlotsLayout.First
+                    property bool serverChecked: powerSettings.showChargingInformation
+                    onServerCheckedChanged: checked = serverChecked
+                    Component.onCompleted: checked = serverChecked
+                    onTriggered: powerSettings.showChargingInformation = checked
+                }
+                text: i18n.tr("Show charging information on lock screen")
+            }
+
             SettingsItemTitle {
                 text: i18n.tr("Ways to reduce battery use:")
             }
