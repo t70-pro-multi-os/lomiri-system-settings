@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-12-19 16:36+0100\n"
-"PO-Revision-Date: 2023-12-26 12:05+0000\n"
-"Last-Translator: Jozef Mlich <jmlich83@gmail.com>\n"
+"PO-Revision-Date: 2024-01-06 10:04+0000\n"
+"Last-Translator: Adam Havelka <adam@uxes.cz>\n"
 "Language-Team: Czech <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings/cs/>\n"
 "Language: cs\n"
@@ -64,7 +64,7 @@ msgstr "Tato licence nemohla být zobrazena."
 
 #: plugins/about/PageComponent.qml:33
 msgid "About"
-msgstr "O aplikaci"
+msgstr "Informace o zařízení"
 
 #: plugins/about/PageComponent.qml:97
 msgid "Serial"
