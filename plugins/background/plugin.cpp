@@ -24,7 +24,6 @@
 #include <QtQml/QQmlContext>
 #include "background.h"
 
-
 void BackendPlugin::registerTypes(const char *uri)
 {
     Q_ASSERT(uri == QLatin1String("Lomiri.SystemSettings.Background"));

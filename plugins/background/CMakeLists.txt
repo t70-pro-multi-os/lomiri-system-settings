@@ -1,4 +1,5 @@
 add_subdirectory(Components)
+add_subdirectory(Theme)
 
 set(QML_SOURCES
     MainPage.qml
