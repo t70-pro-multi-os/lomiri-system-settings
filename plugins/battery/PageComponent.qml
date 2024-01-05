@@ -305,10 +305,10 @@ ItemPage {
                 CheckBox {
                     objectName: "chargingInformation"
                     SlotsLayout.position: SlotsLayout.First
-                    property bool serverChecked: powerSettings.showChargingInformation
+                    property bool serverChecked: powerSettings.showChargingInformationWhileLocked
                     onServerCheckedChanged: checked = serverChecked
                     Component.onCompleted: checked = serverChecked
-                    onTriggered: powerSettings.showChargingInformation = checked
+                    onTriggered: powerSettings.showChargingInformationWhileLocked = checked
                 }
                 text: i18n.tr("Show charging information on lock screen")
             }
