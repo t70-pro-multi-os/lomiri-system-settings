@@ -107,7 +107,7 @@ ItemPage {
             }
 
             ListItem.Caption {
-                text: i18n.tr("Note: After changing dark mode settings, you need to close all apps to apply changes.")
+                text: i18n.tr("Note: You may have to restart the applications for the change to take effect.")
             }
 
             ListItem.Divider {}
