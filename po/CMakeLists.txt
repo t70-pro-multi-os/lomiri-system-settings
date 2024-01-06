@@ -22,6 +22,7 @@ add_custom_target(${POT_FILE} ALL
                           --language=Desktop
                           --package-name='${PROJECT_NAME}'
                           --copyright-holder='Canonical Ltd.'
+                          --keyword --keyword=Name --keyword=Keywords
                           -D ${CMAKE_BINARY_DIR}
                           ${DESKTOP_FILE}.in
                   COMMAND ${GETTEXT_XGETTEXT_EXECUTABLE} -o ${POT_FILE}
