@@ -7,11 +7,11 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-12-19 16:36+0100\n"
+"POT-Creation-Date: 2024-01-06 15:01+0700\n"
 "PO-Revision-Date: 2024-01-06 10:04+0000\n"
 "Last-Translator: Adam Havelka <adam@uxes.cz>\n"
-"Language-Team: Czech <https://hosted.weblate.org/projects/lomiri/"
-"lomiri-system-settings/cs/>\n"
+"Language-Team: Czech <https://hosted.weblate.org/projects/lomiri/lomiri-"
+"system-settings/cs/>\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -112,8 +112,8 @@ msgstr "Operační systém"
 msgid "Last updated"
 msgstr "Naposledy aktualizováno"
 
-#: plugins/about/PageComponent.qml:182 plugins/battery/PageComponent.qml:339
-#: plugins/battery/PageComponent.qml:357 plugins/battery/SleepValues.qml:116
+#: plugins/about/PageComponent.qml:182 plugins/battery/PageComponent.qml:351
+#: plugins/battery/PageComponent.qml:369 plugins/battery/SleepValues.qml:116
 #: plugins/wifi/NetworkDetails.qml:67
 msgid "Never"
 msgstr "Nikdy"
@@ -287,27 +287,50 @@ msgstr "Přidat obraz…"
 msgid "Remove images…"
 msgstr "Odebrat obrazy…"
 
-#: plugins/background/MainPage.qml:36
+#: plugins/background/MainPage.qml:37
 msgid "Background & Appearance"
 msgstr "Pozadí a vzhled"
 
-#: plugins/background/MainPage.qml:92
+#: plugins/background/MainPage.qml:97
+#, fuzzy
+#| msgid "Reset all system settings"
+msgid "Global theme settings:"
+msgstr "Vrátit veškerá nastavení systému do výchozího stavu"
+
+#: plugins/background/MainPage.qml:101
+#, fuzzy
+#| msgid "Enabled"
+msgid "Enable dark mode"
+msgstr "Povoleno"
+
+#: plugins/background/MainPage.qml:110
+#, fuzzy
+#| msgid "The device needs to restart for changes to take effect."
+msgid ""
+"Note: You may have to restart the applications for the change to take effect."
+msgstr "Pro uplatnění změn je potřeba zařízení restartovat."
+
+#: plugins/background/MainPage.qml:116
+msgid "Visual effects:"
+msgstr ""
+
+#: plugins/background/MainPage.qml:120
 msgid "Enable blur effects"
 msgstr "Povolit efekt rozmazání"
 
-#: plugins/background/MainPage.qml:101
+#: plugins/background/MainPage.qml:129
 msgid "Background image:"
 msgstr "Obrázek pozadí:"
 
-#: plugins/background/MainPage.qml:112
+#: plugins/background/MainPage.qml:140
 msgid "System art"
 msgstr "Systémové tapety"
 
-#: plugins/background/MainPage.qml:126
+#: plugins/background/MainPage.qml:154
 msgid "Custom"
 msgstr "Uživatelsky určené"
 
-#: plugins/background/MainPage.qml:186
+#: plugins/background/MainPage.qml:214
 msgid "Choose application"
 msgstr "Vyberte aplikaci"
 
@@ -398,24 +421,28 @@ msgstr "Plně nabito"
 msgid "Show battery percentage in indicator"
 msgstr "Zobrazit procento nabití baterie v indikátoru"
 
-#: plugins/battery/PageComponent.qml:305
+#: plugins/battery/PageComponent.qml:313
+msgid "Show charging information on lock screen"
+msgstr ""
+
+#: plugins/battery/PageComponent.qml:317
 msgid "Ways to reduce battery use:"
 msgstr "Možnosti snížení spotřeby energie:"
 
-#: plugins/battery/PageComponent.qml:309
+#: plugins/battery/PageComponent.qml:321
 msgid "Display brightness"
 msgstr "Jas obrazovky"
 
-#: plugins/battery/PageComponent.qml:334
+#: plugins/battery/PageComponent.qml:346
 msgid "Lock when idle"
 msgstr "Uzamknout při nečinnosti"
 
-#: plugins/battery/PageComponent.qml:334
+#: plugins/battery/PageComponent.qml:346
 msgid "Sleep when idle"
 msgstr "Uspat při nečinnosti"
 
 #. TRANSLATORS: %1 is the number of seconds
-#: plugins/battery/PageComponent.qml:342
+#: plugins/battery/PageComponent.qml:354
 #, qt-format
 msgid "After %1 second"
 msgid_plural "After %1 seconds"
@@ -424,7 +451,7 @@ msgstr[1] "Po %1 sekundách"
 msgstr[2] "Po %1 sekundách"
 
 #. TRANSLATORS: %1 is the number of minutes
-#: plugins/battery/PageComponent.qml:346 plugins/battery/PageComponent.qml:354
+#: plugins/battery/PageComponent.qml:358 plugins/battery/PageComponent.qml:366
 #: plugins/battery/SleepValues.qml:85 plugins/battery/SleepValues.qml:89
 #: plugins/battery/SleepValues.qml:93 plugins/battery/SleepValues.qml:97
 #: plugins/battery/SleepValues.qml:101 plugins/battery/SleepValues.qml:105
@@ -437,15 +464,15 @@ msgstr[1] "Po %1 minutách"
 msgstr[2] "Po %1 minutách"
 
 #. TRANSLATORS: “Wi-Fi used for hotspot” is hidden.
-#: plugins/battery/PageComponent.qml:385
+#: plugins/battery/PageComponent.qml:397
 msgid "Wi-Fi used for hotspot"
 msgstr "Wi-Fi použito pro hotspot"
 
-#: plugins/battery/PageComponent.qml:385 plugins/wifi/PageComponent.qml:28
+#: plugins/battery/PageComponent.qml:397 plugins/wifi/PageComponent.qml:28
 msgid "Wi-Fi"
 msgstr "Wi-Fi"
 
-#: plugins/battery/PageComponent.qml:421 plugins/bluetooth/PageComponent.qml:33
+#: plugins/battery/PageComponent.qml:433 plugins/bluetooth/PageComponent.qml:33
 #: plugins/bluetooth/PageComponent.qml:235
 msgid "Bluetooth"
 msgstr "Bluetooth"

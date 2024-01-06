@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-12-19 16:36+0100\n"
+"POT-Creation-Date: 2024-01-06 15:01+0700\n"
 "PO-Revision-Date: 2020-02-17 19:40+0000\n"
 "Last-Translator: Riccardo Riccio <rickyriccio@tiscali.it>\n"
 "Language-Team: Slovenian <https://translate.ubports.com/projects/ubports/"
@@ -115,8 +115,8 @@ msgstr "OS"
 msgid "Last updated"
 msgstr "Nazadnje posodobljeno"
 
-#: plugins/about/PageComponent.qml:182 plugins/battery/PageComponent.qml:339
-#: plugins/battery/PageComponent.qml:357 plugins/battery/SleepValues.qml:116
+#: plugins/about/PageComponent.qml:182 plugins/battery/PageComponent.qml:351
+#: plugins/battery/PageComponent.qml:369 plugins/battery/SleepValues.qml:116
 #: plugins/wifi/NetworkDetails.qml:67
 msgid "Never"
 msgstr "Nikoli"
@@ -296,33 +296,54 @@ msgstr "Dodaj sliko ..."
 msgid "Remove images…"
 msgstr "Odstrani slike ..."
 
-#: plugins/background/MainPage.qml:36
+#: plugins/background/MainPage.qml:37
 #, fuzzy
 #| msgid "Background"
 msgid "Background & Appearance"
 msgstr "Ozadje"
 
-#: plugins/background/MainPage.qml:92
+#: plugins/background/MainPage.qml:97
+#, fuzzy
+#| msgid "Reset all system settings"
+msgid "Global theme settings:"
+msgstr "Ponastavi vse sistemske nastavitve"
+
+#: plugins/background/MainPage.qml:101
+#, fuzzy
+msgid "Enable dark mode"
+msgstr "omogoči"
+
+#: plugins/background/MainPage.qml:110
+#, fuzzy
+msgid ""
+"Note: You may have to restart the applications for the change to take effect."
+msgstr "Za uveljavitev sprememb se mora telefon znova zagnati."
+
+#: plugins/background/MainPage.qml:116
+msgid "Visual effects:"
+msgstr ""
+
+#: plugins/background/MainPage.qml:120
 msgid "Enable blur effects"
 msgstr ""
 
-#: plugins/background/MainPage.qml:101
+#: plugins/background/MainPage.qml:129
 #, fuzzy
 #| msgid "background"
 msgid "Background image:"
 msgstr "ozadje"
 
-#: plugins/background/MainPage.qml:112
+#: plugins/background/MainPage.qml:140
 #, fuzzy
 #| msgid "System"
 msgid "System art"
 msgstr "Sistem"
 
-#: plugins/background/MainPage.qml:126
+#: plugins/background/MainPage.qml:154
 msgid "Custom"
 msgstr "Po meri"
 
-#: plugins/background/MainPage.qml:186
+#: plugins/background/MainPage.qml:214
 #, fuzzy
 msgid "Choose application"
 msgstr "Izberi šifrirno reklo"
@@ -417,24 +438,28 @@ msgstr "Popolnoma napolnjeno"
 msgid "Show battery percentage in indicator"
 msgstr ""
 
-#: plugins/battery/PageComponent.qml:305
+#: plugins/battery/PageComponent.qml:313
+msgid "Show charging information on lock screen"
+msgstr ""
+
+#: plugins/battery/PageComponent.qml:317
 msgid "Ways to reduce battery use:"
 msgstr "Načini za zmanjšanje porabe baterije:"
 
-#: plugins/battery/PageComponent.qml:309
+#: plugins/battery/PageComponent.qml:321
 msgid "Display brightness"
 msgstr "Svetlost zaslona"
 
-#: plugins/battery/PageComponent.qml:334
+#: plugins/battery/PageComponent.qml:346
 msgid "Lock when idle"
 msgstr "Zakleni med nedejavnostjo"
 
-#: plugins/battery/PageComponent.qml:334
+#: plugins/battery/PageComponent.qml:346
 msgid "Sleep when idle"
 msgstr "V pripravljenost med nedejavnostjo"
 
 #. TRANSLATORS: %1 is the number of seconds
-#: plugins/battery/PageComponent.qml:342
+#: plugins/battery/PageComponent.qml:354
 #, fuzzy, qt-format
 msgid "After %1 second"
 msgid_plural "After %1 seconds"
@@ -444,7 +469,7 @@ msgstr[2] "Po %1 minutah"
 msgstr[3] "Po %1 minutah"
 
 #. TRANSLATORS: %1 is the number of minutes
-#: plugins/battery/PageComponent.qml:346 plugins/battery/PageComponent.qml:354
+#: plugins/battery/PageComponent.qml:358 plugins/battery/PageComponent.qml:366
 #: plugins/battery/SleepValues.qml:85 plugins/battery/SleepValues.qml:89
 #: plugins/battery/SleepValues.qml:93 plugins/battery/SleepValues.qml:97
 #: plugins/battery/SleepValues.qml:101 plugins/battery/SleepValues.qml:105
@@ -458,16 +483,16 @@ msgstr[2] "Po %1 minutah"
 msgstr[3] "Po %1 minutah"
 
 #. TRANSLATORS: “Wi-Fi used for hotspot” is hidden.
-#: plugins/battery/PageComponent.qml:385
+#: plugins/battery/PageComponent.qml:397
 #, fuzzy
 msgid "Wi-Fi used for hotspot"
 msgstr "Vroča vstopna točka Wi-Fi"
 
-#: plugins/battery/PageComponent.qml:385 plugins/wifi/PageComponent.qml:28
+#: plugins/battery/PageComponent.qml:397 plugins/wifi/PageComponent.qml:28
 msgid "Wi-Fi"
 msgstr "Wi-Fi"
 
-#: plugins/battery/PageComponent.qml:421 plugins/bluetooth/PageComponent.qml:33
+#: plugins/battery/PageComponent.qml:433 plugins/bluetooth/PageComponent.qml:33
 #: plugins/bluetooth/PageComponent.qml:235
 msgid "Bluetooth"
 msgstr "Bluetooth"

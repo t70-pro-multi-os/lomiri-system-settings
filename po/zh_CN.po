@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-12-19 16:36+0100\n"
+"POT-Creation-Date: 2024-01-06 15:01+0700\n"
 "PO-Revision-Date: 2023-04-22 21:43+0000\n"
 "Last-Translator: Lu Xu <oliver_lew@outlook.com>\n"
 "Language-Team: Chinese (Simplified) <https://hosted.weblate.org/projects/"
@@ -110,8 +110,8 @@ msgstr "操作系统"
 msgid "Last updated"
 msgstr "最后更新"
 
-#: plugins/about/PageComponent.qml:182 plugins/battery/PageComponent.qml:339
-#: plugins/battery/PageComponent.qml:357 plugins/battery/SleepValues.qml:116
+#: plugins/about/PageComponent.qml:182 plugins/battery/PageComponent.qml:351
+#: plugins/battery/PageComponent.qml:369 plugins/battery/SleepValues.qml:116
 #: plugins/wifi/NetworkDetails.qml:67
 msgid "Never"
 msgstr "永不"
@@ -283,33 +283,56 @@ msgstr "添加图片…"
 msgid "Remove images…"
 msgstr "删除图片…"
 
-#: plugins/background/MainPage.qml:36
+#: plugins/background/MainPage.qml:37
 #, fuzzy
 #| msgid "Background"
 msgid "Background & Appearance"
 msgstr "背景"
 
-#: plugins/background/MainPage.qml:92
+#: plugins/background/MainPage.qml:97
+#, fuzzy
+#| msgid "Reset all system settings"
+msgid "Global theme settings:"
+msgstr "重置全部系统设置"
+
+#: plugins/background/MainPage.qml:101
+#, fuzzy
+#| msgid "Enabled"
+msgid "Enable dark mode"
+msgstr "启用"
+
+#: plugins/background/MainPage.qml:110
+#, fuzzy
+#| msgid "The device needs to restart for changes to take effect."
+msgid ""
+"Note: You may have to restart the applications for the change to take effect."
+msgstr "设备需要重启以使改动生效。"
+
+#: plugins/background/MainPage.qml:116
+msgid "Visual effects:"
+msgstr ""
+
+#: plugins/background/MainPage.qml:120
 msgid "Enable blur effects"
 msgstr ""
 
-#: plugins/background/MainPage.qml:101
+#: plugins/background/MainPage.qml:129
 #, fuzzy
 #| msgid "background"
 msgid "Background image:"
 msgstr "背景"
 
-#: plugins/background/MainPage.qml:112
+#: plugins/background/MainPage.qml:140
 #, fuzzy
 #| msgid "System"
 msgid "System art"
 msgstr "系统"
 
-#: plugins/background/MainPage.qml:126
+#: plugins/background/MainPage.qml:154
 msgid "Custom"
 msgstr "自定义"
 
-#: plugins/background/MainPage.qml:186
+#: plugins/background/MainPage.qml:214
 #, fuzzy
 #| msgid "Choose a connection"
 msgid "Choose application"
@@ -396,31 +419,35 @@ msgstr "电已充满"
 msgid "Show battery percentage in indicator"
 msgstr ""
 
-#: plugins/battery/PageComponent.qml:305
+#: plugins/battery/PageComponent.qml:313
+msgid "Show charging information on lock screen"
+msgstr ""
+
+#: plugins/battery/PageComponent.qml:317
 msgid "Ways to reduce battery use:"
 msgstr "减少使用电池方法："
 
-#: plugins/battery/PageComponent.qml:309
+#: plugins/battery/PageComponent.qml:321
 msgid "Display brightness"
 msgstr "亮度"
 
-#: plugins/battery/PageComponent.qml:334
+#: plugins/battery/PageComponent.qml:346
 msgid "Lock when idle"
 msgstr "闲置时锁屏"
 
-#: plugins/battery/PageComponent.qml:334
+#: plugins/battery/PageComponent.qml:346
 msgid "Sleep when idle"
 msgstr "闲置时休眠"
 
 #. TRANSLATORS: %1 is the number of seconds
-#: plugins/battery/PageComponent.qml:342
+#: plugins/battery/PageComponent.qml:354
 #, qt-format
 msgid "After %1 second"
 msgid_plural "After %1 seconds"
 msgstr[0] "在 ％1 秒后"
 
 #. TRANSLATORS: %1 is the number of minutes
-#: plugins/battery/PageComponent.qml:346 plugins/battery/PageComponent.qml:354
+#: plugins/battery/PageComponent.qml:358 plugins/battery/PageComponent.qml:366
 #: plugins/battery/SleepValues.qml:85 plugins/battery/SleepValues.qml:89
 #: plugins/battery/SleepValues.qml:93 plugins/battery/SleepValues.qml:97
 #: plugins/battery/SleepValues.qml:101 plugins/battery/SleepValues.qml:105
@@ -431,15 +458,15 @@ msgid_plural "After %1 minutes"
 msgstr[0] "%1分钟后"
 
 #. TRANSLATORS: “Wi-Fi used for hotspot” is hidden.
-#: plugins/battery/PageComponent.qml:385
+#: plugins/battery/PageComponent.qml:397
 msgid "Wi-Fi used for hotspot"
 msgstr "用于 Wi-Fi 热点"
 
-#: plugins/battery/PageComponent.qml:385 plugins/wifi/PageComponent.qml:28
+#: plugins/battery/PageComponent.qml:397 plugins/wifi/PageComponent.qml:28
 msgid "Wi-Fi"
 msgstr "Wi-Fi"
 
-#: plugins/battery/PageComponent.qml:421 plugins/bluetooth/PageComponent.qml:33
+#: plugins/battery/PageComponent.qml:433 plugins/bluetooth/PageComponent.qml:33
 #: plugins/bluetooth/PageComponent.qml:235
 msgid "Bluetooth"
 msgstr "蓝牙"

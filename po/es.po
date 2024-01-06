@@ -7,11 +7,11 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-12-19 16:36+0100\n"
+"POT-Creation-Date: 2024-01-06 15:01+0700\n"
 "PO-Revision-Date: 2023-12-26 12:05+0000\n"
 "Last-Translator: gallegonovato <fran-carro@hotmail.es>\n"
-"Language-Team: Spanish <https://hosted.weblate.org/projects/lomiri/"
-"lomiri-system-settings/es/>\n"
+"Language-Team: Spanish <https://hosted.weblate.org/projects/lomiri/lomiri-"
+"system-settings/es/>\n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -114,8 +114,8 @@ msgstr "SO"
 msgid "Last updated"
 msgstr "Última actualización"
 
-#: plugins/about/PageComponent.qml:182 plugins/battery/PageComponent.qml:339
-#: plugins/battery/PageComponent.qml:357 plugins/battery/SleepValues.qml:116
+#: plugins/about/PageComponent.qml:182 plugins/battery/PageComponent.qml:351
+#: plugins/battery/PageComponent.qml:369 plugins/battery/SleepValues.qml:116
 #: plugins/wifi/NetworkDetails.qml:67
 msgid "Never"
 msgstr "Nunca"
@@ -288,27 +288,50 @@ msgstr "Añadir una imagen…"
 msgid "Remove images…"
 msgstr "Eliminar imágenes…"
 
-#: plugins/background/MainPage.qml:36
+#: plugins/background/MainPage.qml:37
 msgid "Background & Appearance"
 msgstr "Fondo y apariencia"
 
-#: plugins/background/MainPage.qml:92
+#: plugins/background/MainPage.qml:97
+#, fuzzy
+#| msgid "Reset all system settings"
+msgid "Global theme settings:"
+msgstr "Restablecer toda la configuración"
+
+#: plugins/background/MainPage.qml:101
+#, fuzzy
+#| msgid "Enabled"
+msgid "Enable dark mode"
+msgstr "Habilitado"
+
+#: plugins/background/MainPage.qml:110
+#, fuzzy
+#| msgid "The device needs to restart for changes to take effect."
+msgid ""
+"Note: You may have to restart the applications for the change to take effect."
+msgstr "El dispositivo necesita reiniciarse para aplicar los cambios."
+
+#: plugins/background/MainPage.qml:116
+msgid "Visual effects:"
+msgstr ""
+
+#: plugins/background/MainPage.qml:120
 msgid "Enable blur effects"
 msgstr "Activar efectos de desenfoque"
 
-#: plugins/background/MainPage.qml:101
+#: plugins/background/MainPage.qml:129
 msgid "Background image:"
 msgstr "Fondo de pantalla:"
 
-#: plugins/background/MainPage.qml:112
+#: plugins/background/MainPage.qml:140
 msgid "System art"
 msgstr "Diseño del sistema"
 
-#: plugins/background/MainPage.qml:126
+#: plugins/background/MainPage.qml:154
 msgid "Custom"
 msgstr "Personalizado"
 
-#: plugins/background/MainPage.qml:186
+#: plugins/background/MainPage.qml:214
 msgid "Choose application"
 msgstr "Elije la aplicación"
 
@@ -396,24 +419,28 @@ msgstr "Carga completa"
 msgid "Show battery percentage in indicator"
 msgstr "Mostrar porcentaje de batería en el indicador"
 
-#: plugins/battery/PageComponent.qml:305
+#: plugins/battery/PageComponent.qml:313
+msgid "Show charging information on lock screen"
+msgstr ""
+
+#: plugins/battery/PageComponent.qml:317
 msgid "Ways to reduce battery use:"
 msgstr "Formas de reducir el uso de la batería:"
 
-#: plugins/battery/PageComponent.qml:309
+#: plugins/battery/PageComponent.qml:321
 msgid "Display brightness"
 msgstr "Brillo de pantalla"
 
-#: plugins/battery/PageComponent.qml:334
+#: plugins/battery/PageComponent.qml:346
 msgid "Lock when idle"
 msgstr "Bloquear cuando esté inactivo"
 
-#: plugins/battery/PageComponent.qml:334
+#: plugins/battery/PageComponent.qml:346
 msgid "Sleep when idle"
 msgstr "Suspender cuando esté inactivo"
 
 #. TRANSLATORS: %1 is the number of seconds
-#: plugins/battery/PageComponent.qml:342
+#: plugins/battery/PageComponent.qml:354
 #, qt-format
 msgid "After %1 second"
 msgid_plural "After %1 seconds"
@@ -421,7 +448,7 @@ msgstr[0] "Tras %1 segundo"
 msgstr[1] "Tras %1 segundos"
 
 #. TRANSLATORS: %1 is the number of minutes
-#: plugins/battery/PageComponent.qml:346 plugins/battery/PageComponent.qml:354
+#: plugins/battery/PageComponent.qml:358 plugins/battery/PageComponent.qml:366
 #: plugins/battery/SleepValues.qml:85 plugins/battery/SleepValues.qml:89
 #: plugins/battery/SleepValues.qml:93 plugins/battery/SleepValues.qml:97
 #: plugins/battery/SleepValues.qml:101 plugins/battery/SleepValues.qml:105
@@ -433,15 +460,15 @@ msgstr[0] "Tras %1 minuto"
 msgstr[1] "Tras %1 minutos"
 
 #. TRANSLATORS: “Wi-Fi used for hotspot” is hidden.
-#: plugins/battery/PageComponent.qml:385
+#: plugins/battery/PageComponent.qml:397
 msgid "Wi-Fi used for hotspot"
 msgstr "Red inalámbrica usada para el punto de acceso"
 
-#: plugins/battery/PageComponent.qml:385 plugins/wifi/PageComponent.qml:28
+#: plugins/battery/PageComponent.qml:397 plugins/wifi/PageComponent.qml:28
 msgid "Wi-Fi"
 msgstr "Wifi"
 
-#: plugins/battery/PageComponent.qml:421 plugins/bluetooth/PageComponent.qml:33
+#: plugins/battery/PageComponent.qml:433 plugins/bluetooth/PageComponent.qml:33
 #: plugins/bluetooth/PageComponent.qml:235
 msgid "Bluetooth"
 msgstr "Bluetooth"

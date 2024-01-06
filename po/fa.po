@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-12-19 16:36+0100\n"
+"POT-Creation-Date: 2024-01-06 15:01+0700\n"
 "PO-Revision-Date: 2020-02-16 01:21+0000\n"
 "Last-Translator: HSN80 <hosseinabbasi80@outlook.com>\n"
 "Language-Team: Persian <https://translate.ubports.com/projects/ubports/"
@@ -111,8 +111,8 @@ msgstr "سیستم‌عامل"
 msgid "Last updated"
 msgstr "آخرین به‌روزرسانی"
 
-#: plugins/about/PageComponent.qml:182 plugins/battery/PageComponent.qml:339
-#: plugins/battery/PageComponent.qml:357 plugins/battery/SleepValues.qml:116
+#: plugins/about/PageComponent.qml:182 plugins/battery/PageComponent.qml:351
+#: plugins/battery/PageComponent.qml:369 plugins/battery/SleepValues.qml:116
 #: plugins/wifi/NetworkDetails.qml:67
 msgid "Never"
 msgstr "هرگز"
@@ -288,33 +288,54 @@ msgstr "افزودن یک تصویر…"
 msgid "Remove images…"
 msgstr "برداشتن تصاویر…"
 
-#: plugins/background/MainPage.qml:36
+#: plugins/background/MainPage.qml:37
 #, fuzzy
 #| msgid "Background"
 msgid "Background & Appearance"
 msgstr "پس‌زمینه"
 
-#: plugins/background/MainPage.qml:92
+#: plugins/background/MainPage.qml:97
+#, fuzzy
+#| msgid "Reset all system settings"
+msgid "Global theme settings:"
+msgstr "بازنشانی همه‌ی تنظیمات سامانه"
+
+#: plugins/background/MainPage.qml:101
+#, fuzzy
+msgid "Enable dark mode"
+msgstr "فعّال"
+
+#: plugins/background/MainPage.qml:110
+#, fuzzy
+msgid ""
+"Note: You may have to restart the applications for the change to take effect."
+msgstr "تلفنم نیاز دارد برای اعمال تغییرات شروع مجدّد شود."
+
+#: plugins/background/MainPage.qml:116
+msgid "Visual effects:"
+msgstr ""
+
+#: plugins/background/MainPage.qml:120
 msgid "Enable blur effects"
 msgstr ""
 
-#: plugins/background/MainPage.qml:101
+#: plugins/background/MainPage.qml:129
 #, fuzzy
 #| msgid "background"
 msgid "Background image:"
 msgstr "پس‌زمینه"
 
-#: plugins/background/MainPage.qml:112
+#: plugins/background/MainPage.qml:140
 #, fuzzy
 #| msgid "System"
 msgid "System art"
 msgstr "سامانه"
 
-#: plugins/background/MainPage.qml:126
+#: plugins/background/MainPage.qml:154
 msgid "Custom"
 msgstr "سفارشی"
 
-#: plugins/background/MainPage.qml:186
+#: plugins/background/MainPage.qml:214
 #, fuzzy
 msgid "Choose application"
 msgstr "گزینش عبارت عبور"
@@ -400,31 +421,35 @@ msgstr "کاملاً شارژ"
 msgid "Show battery percentage in indicator"
 msgstr ""
 
-#: plugins/battery/PageComponent.qml:305
+#: plugins/battery/PageComponent.qml:313
+msgid "Show charging information on lock screen"
+msgstr ""
+
+#: plugins/battery/PageComponent.qml:317
 msgid "Ways to reduce battery use:"
 msgstr "راه های کاهش مصرف باتری:"
 
-#: plugins/battery/PageComponent.qml:309
+#: plugins/battery/PageComponent.qml:321
 msgid "Display brightness"
 msgstr "روشنایی نمایشگر"
 
-#: plugins/battery/PageComponent.qml:334
+#: plugins/battery/PageComponent.qml:346
 msgid "Lock when idle"
 msgstr "قفل کردن هنگام بی‌کاری"
 
-#: plugins/battery/PageComponent.qml:334
+#: plugins/battery/PageComponent.qml:346
 msgid "Sleep when idle"
 msgstr "خوابیدن هنگام بی‌کاری"
 
 #. TRANSLATORS: %1 is the number of seconds
-#: plugins/battery/PageComponent.qml:342
+#: plugins/battery/PageComponent.qml:354
 #, fuzzy, qt-format
 msgid "After %1 second"
 msgid_plural "After %1 seconds"
 msgstr[0] "بعد از %1 دقیقه"
 
 #. TRANSLATORS: %1 is the number of minutes
-#: plugins/battery/PageComponent.qml:346 plugins/battery/PageComponent.qml:354
+#: plugins/battery/PageComponent.qml:358 plugins/battery/PageComponent.qml:366
 #: plugins/battery/SleepValues.qml:85 plugins/battery/SleepValues.qml:89
 #: plugins/battery/SleepValues.qml:93 plugins/battery/SleepValues.qml:97
 #: plugins/battery/SleepValues.qml:101 plugins/battery/SleepValues.qml:105
@@ -435,16 +460,16 @@ msgid_plural "After %1 minutes"
 msgstr[0] "بعد از %1 دقیقه"
 
 #. TRANSLATORS: “Wi-Fi used for hotspot” is hidden.
-#: plugins/battery/PageComponent.qml:385
+#: plugins/battery/PageComponent.qml:397
 #, fuzzy
 msgid "Wi-Fi used for hotspot"
 msgstr "نقطه‌ی داغ بی‌سیم"
 
-#: plugins/battery/PageComponent.qml:385 plugins/wifi/PageComponent.qml:28
+#: plugins/battery/PageComponent.qml:397 plugins/wifi/PageComponent.qml:28
 msgid "Wi-Fi"
 msgstr "بی‌سیم"
 
-#: plugins/battery/PageComponent.qml:421 plugins/bluetooth/PageComponent.qml:33
+#: plugins/battery/PageComponent.qml:433 plugins/bluetooth/PageComponent.qml:33
 #: plugins/bluetooth/PageComponent.qml:235
 msgid "Bluetooth"
 msgstr "بلوتوث"

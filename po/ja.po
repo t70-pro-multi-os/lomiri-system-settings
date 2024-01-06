@@ -7,11 +7,11 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-12-19 16:36+0100\n"
+"POT-Creation-Date: 2024-01-06 15:01+0700\n"
 "PO-Revision-Date: 2023-12-26 12:05+0000\n"
 "Last-Translator: NPL <alterlinuxer@gmail.com>\n"
-"Language-Team: Japanese <https://hosted.weblate.org/projects/lomiri/"
-"lomiri-system-settings/ja/>\n"
+"Language-Team: Japanese <https://hosted.weblate.org/projects/lomiri/lomiri-"
+"system-settings/ja/>\n"
 "Language: ja\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -112,8 +112,8 @@ msgstr "OS"
 msgid "Last updated"
 msgstr "最終更新"
 
-#: plugins/about/PageComponent.qml:182 plugins/battery/PageComponent.qml:339
-#: plugins/battery/PageComponent.qml:357 plugins/battery/SleepValues.qml:116
+#: plugins/about/PageComponent.qml:182 plugins/battery/PageComponent.qml:351
+#: plugins/battery/PageComponent.qml:369 plugins/battery/SleepValues.qml:116
 #: plugins/wifi/NetworkDetails.qml:67
 msgid "Never"
 msgstr "繰り返さない"
@@ -290,27 +290,49 @@ msgstr "画像を追加…"
 msgid "Remove images…"
 msgstr "画像を削除…"
 
-#: plugins/background/MainPage.qml:36
+#: plugins/background/MainPage.qml:37
 msgid "Background & Appearance"
 msgstr "背景と外観"
 
-#: plugins/background/MainPage.qml:92
+#: plugins/background/MainPage.qml:97
+#, fuzzy
+#| msgid "Reset all system settings"
+msgid "Global theme settings:"
+msgstr "システム設定を全てリセット"
+
+#: plugins/background/MainPage.qml:101
+#, fuzzy
+msgid "Enable dark mode"
+msgstr "他のデバイスから検知可能"
+
+#: plugins/background/MainPage.qml:110
+#, fuzzy
+#| msgid "The device needs to restart for changes to take effect."
+msgid ""
+"Note: You may have to restart the applications for the change to take effect."
+msgstr "変更を反映するには端末の再起動が必要です。"
+
+#: plugins/background/MainPage.qml:116
+msgid "Visual effects:"
+msgstr ""
+
+#: plugins/background/MainPage.qml:120
 msgid "Enable blur effects"
 msgstr ""
 
-#: plugins/background/MainPage.qml:101
+#: plugins/background/MainPage.qml:129
 msgid "Background image:"
 msgstr "背景画像:"
 
-#: plugins/background/MainPage.qml:112
+#: plugins/background/MainPage.qml:140
 msgid "System art"
 msgstr "システムアート"
 
-#: plugins/background/MainPage.qml:126
+#: plugins/background/MainPage.qml:154
 msgid "Custom"
 msgstr "カスタム"
 
-#: plugins/background/MainPage.qml:186
+#: plugins/background/MainPage.qml:214
 msgid "Choose application"
 msgstr "アプリケーションを選択"
 
@@ -395,31 +417,35 @@ msgstr "充電完了"
 msgid "Show battery percentage in indicator"
 msgstr ""
 
-#: plugins/battery/PageComponent.qml:305
+#: plugins/battery/PageComponent.qml:313
+msgid "Show charging information on lock screen"
+msgstr ""
+
+#: plugins/battery/PageComponent.qml:317
 msgid "Ways to reduce battery use:"
 msgstr "バッテリーの消費を減らす手段:"
 
-#: plugins/battery/PageComponent.qml:309
+#: plugins/battery/PageComponent.qml:321
 msgid "Display brightness"
 msgstr "ディスプレイの輝度"
 
-#: plugins/battery/PageComponent.qml:334
+#: plugins/battery/PageComponent.qml:346
 msgid "Lock when idle"
 msgstr "無操作時にロックする"
 
-#: plugins/battery/PageComponent.qml:334
+#: plugins/battery/PageComponent.qml:346
 msgid "Sleep when idle"
 msgstr "無操作時にスリープする"
 
 #. TRANSLATORS: %1 is the number of seconds
-#: plugins/battery/PageComponent.qml:342
+#: plugins/battery/PageComponent.qml:354
 #, qt-format
 msgid "After %1 second"
 msgid_plural "After %1 seconds"
 msgstr[0] "%1秒後"
 
 #. TRANSLATORS: %1 is the number of minutes
-#: plugins/battery/PageComponent.qml:346 plugins/battery/PageComponent.qml:354
+#: plugins/battery/PageComponent.qml:358 plugins/battery/PageComponent.qml:366
 #: plugins/battery/SleepValues.qml:85 plugins/battery/SleepValues.qml:89
 #: plugins/battery/SleepValues.qml:93 plugins/battery/SleepValues.qml:97
 #: plugins/battery/SleepValues.qml:101 plugins/battery/SleepValues.qml:105
@@ -430,15 +456,15 @@ msgid_plural "After %1 minutes"
 msgstr[0] "%1分後"
 
 #. TRANSLATORS: “Wi-Fi used for hotspot” is hidden.
-#: plugins/battery/PageComponent.qml:385
+#: plugins/battery/PageComponent.qml:397
 msgid "Wi-Fi used for hotspot"
 msgstr "Wi-Fiテザリング"
 
-#: plugins/battery/PageComponent.qml:385 plugins/wifi/PageComponent.qml:28
+#: plugins/battery/PageComponent.qml:397 plugins/wifi/PageComponent.qml:28
 msgid "Wi-Fi"
 msgstr "Wi-Fi"
 
-#: plugins/battery/PageComponent.qml:421 plugins/bluetooth/PageComponent.qml:33
+#: plugins/battery/PageComponent.qml:433 plugins/bluetooth/PageComponent.qml:33
 #: plugins/bluetooth/PageComponent.qml:235
 msgid "Bluetooth"
 msgstr "Bluetooth"
