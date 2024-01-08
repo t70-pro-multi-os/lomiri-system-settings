@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-01-06 15:01+0700\n"
-"PO-Revision-Date: 2024-01-06 17:15+0000\n"
-"Last-Translator: Adam Havelka <adam@uxes.cz>\n"
+"PO-Revision-Date: 2024-01-15 14:06+0000\n"
+"Last-Translator: Jozef Mlich <jmlich83@gmail.com>\n"
 "Language-Team: Czech <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings/cs/>\n"
 "Language: cs\n"
@@ -292,27 +292,21 @@ msgid "Background & Appearance"
 msgstr "Pozadí a vzhled"
 
 #: plugins/background/MainPage.qml:97
-#, fuzzy
-#| msgid "Reset all system settings"
 msgid "Global theme settings:"
-msgstr "Vrátit veškerá nastavení systému do výchozího stavu"
+msgstr "Nastavení globálního tématu:"
 
 #: plugins/background/MainPage.qml:101
-#, fuzzy
-#| msgid "Enabled"
 msgid "Enable dark mode"
-msgstr "Povoleno"
+msgstr "Povolit tmavý režim"
 
 #: plugins/background/MainPage.qml:110
-#, fuzzy
-#| msgid "The device needs to restart for changes to take effect."
 msgid ""
 "Note: You may have to restart the applications for the change to take effect."
-msgstr "Pro uplatnění změn je potřeba zařízení restartovat."
+msgstr "Poznámka: Pro uplatnění změn může být potřeba aplikace restartovat."
 
 #: plugins/background/MainPage.qml:116
 msgid "Visual effects:"
-msgstr ""
+msgstr "Vizuální efekty:"
 
 #: plugins/background/MainPage.qml:120
 msgid "Enable blur effects"
@@ -423,7 +417,7 @@ msgstr "Zobrazit procento nabití baterie v indikátoru"
 
 #: plugins/battery/PageComponent.qml:313
 msgid "Show charging information on lock screen"
-msgstr ""
+msgstr "Zobrazit informace o nabíjení na zamykací obrazovce"
 
 #: plugins/battery/PageComponent.qml:317
 msgid "Ways to reduce battery use:"
