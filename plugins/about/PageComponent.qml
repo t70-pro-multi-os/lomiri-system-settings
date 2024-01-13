@@ -29,8 +29,7 @@ import QOfono 0.2
 ItemPage {
     id: root
     objectName: "aboutPage"
-
-    title: i18n.tr("About")
+    title: i18n.tr("System information")
     flickable: scrollWidget
     property var modemsSorted: []
 
