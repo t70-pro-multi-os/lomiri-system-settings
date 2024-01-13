@@ -8,10 +8,10 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-01-06 15:01+0700\n"
-"PO-Revision-Date: 2023-12-26 12:05+0000\n"
+"PO-Revision-Date: 2024-01-15 14:06+0000\n"
 "Last-Translator: Heimen Stoffels <vistausss@fastmail.com>\n"
-"Language-Team: Dutch <https://hosted.weblate.org/projects/lomiri/lomiri-"
-"system-settings/nl/>\n"
+"Language-Team: Dutch <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings/nl/>\n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -292,27 +292,21 @@ msgid "Background & Appearance"
 msgstr "Achtergrond en vormgeving"
 
 #: plugins/background/MainPage.qml:97
-#, fuzzy
-#| msgid "Reset all system settings"
 msgid "Global theme settings:"
-msgstr "Systeeminstellingen opnieuw instellen"
+msgstr "Globale thema-instellingen:"
 
 #: plugins/background/MainPage.qml:101
-#, fuzzy
-#| msgid "Enabled"
 msgid "Enable dark mode"
-msgstr "Ingeschakeld"
+msgstr "Donker thema gebruiken"
 
 #: plugins/background/MainPage.qml:110
-#, fuzzy
-#| msgid "The device needs to restart for changes to take effect."
 msgid ""
 "Note: You may have to restart the applications for the change to take effect."
 msgstr "Herstart je apparaat om de wijzigingen toe te passen."
 
 #: plugins/background/MainPage.qml:116
 msgid "Visual effects:"
-msgstr ""
+msgstr "Visuele effecten:"
 
 #: plugins/background/MainPage.qml:120
 msgid "Enable blur effects"
@@ -420,7 +414,7 @@ msgstr "Accupercentage op indicator tonen"
 
 #: plugins/battery/PageComponent.qml:313
 msgid "Show charging information on lock screen"
-msgstr ""
+msgstr "Oplaadinformatie op vergrendelscherm tonen"
 
 #: plugins/battery/PageComponent.qml:317
 msgid "Ways to reduce battery use:"
