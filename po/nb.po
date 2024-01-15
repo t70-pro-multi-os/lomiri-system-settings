@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-01-06 15:01+0700\n"
-"PO-Revision-Date: 2023-08-08 18:04+0000\n"
+"PO-Revision-Date: 2024-01-21 02:02+0000\n"
 "Last-Translator: Allan Nordhøy <epost@anotheragency.no>\n"
 "Language-Team: Norwegian Bokmål <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings/nb_NO/>\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.0-dev\n"
+"X-Generator: Weblate 5.4-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -301,9 +301,8 @@ msgid "Global theme settings:"
 msgstr "Tilbakestill alle systeminnstillinger"
 
 #: plugins/background/MainPage.qml:101
-#, fuzzy
 msgid "Enable dark mode"
-msgstr "Påskrudd"
+msgstr "Mørk drakt"
 
 #: plugins/background/MainPage.qml:110
 #, fuzzy
@@ -314,7 +313,7 @@ msgstr "Enheten må startes på nytt for at endringene skal tre i kraft."
 
 #: plugins/background/MainPage.qml:116
 msgid "Visual effects:"
-msgstr ""
+msgstr "Visuelle effekter:"
 
 #: plugins/background/MainPage.qml:120
 msgid "Enable blur effects"
@@ -427,8 +426,9 @@ msgid "Show battery percentage in indicator"
 msgstr "Vis batteriprosent i indikator"
 
 #: plugins/battery/PageComponent.qml:313
+#, fuzzy
 msgid "Show charging information on lock screen"
-msgstr ""
+msgstr "Vis ladeinfo på låseskjermen"
 
 #: plugins/battery/PageComponent.qml:317
 msgid "Ways to reduce battery use:"
