@@ -8,10 +8,10 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-01-06 15:01+0700\n"
-"PO-Revision-Date: 2023-12-26 12:05+0000\n"
+"PO-Revision-Date: 2024-01-21 02:02+0000\n"
 "Last-Translator: bittin1ddc447d824349b2 <bittin@reimu.nl>\n"
-"Language-Team: Swedish <https://hosted.weblate.org/projects/lomiri/lomiri-"
-"system-settings/sv/>\n"
+"Language-Team: Swedish <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings/sv/>\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -291,27 +291,23 @@ msgid "Background & Appearance"
 msgstr "Bakgrund & utseende"
 
 #: plugins/background/MainPage.qml:97
-#, fuzzy
-#| msgid "Reset all system settings"
 msgid "Global theme settings:"
-msgstr "Återställa alla systeminställningar"
+msgstr "Globala temainställningar:"
 
 #: plugins/background/MainPage.qml:101
-#, fuzzy
-#| msgid "Enabled"
 msgid "Enable dark mode"
-msgstr "Aktiverad"
+msgstr "Aktivera mörkt läge"
 
 #: plugins/background/MainPage.qml:110
-#, fuzzy
-#| msgid "The device needs to restart for changes to take effect."
 msgid ""
 "Note: You may have to restart the applications for the change to take effect."
-msgstr "Enheten behöver startas om för att ändringarna ska börja gälla."
+msgstr ""
+"Obs! Du kan behöva starta om applikationerna för att ändringen ska träda i "
+"kraft."
 
 #: plugins/background/MainPage.qml:116
 msgid "Visual effects:"
-msgstr ""
+msgstr "Visuella effekter:"
 
 #: plugins/background/MainPage.qml:120
 msgid "Enable blur effects"
@@ -411,7 +407,7 @@ msgstr "Senast fulladdad"
 
 #: plugins/battery/PageComponent.qml:274
 msgid "Fully charged"
-msgstr "Fulladdat"
+msgstr "Fulladdad"
 
 #: plugins/battery/PageComponent.qml:301
 msgid "Show battery percentage in indicator"
@@ -419,7 +415,7 @@ msgstr "Visa batteriprocent i indikator"
 
 #: plugins/battery/PageComponent.qml:313
 msgid "Show charging information on lock screen"
-msgstr ""
+msgstr "Visa laddningsinformation på låsskärmen"
 
 #: plugins/battery/PageComponent.qml:317
 msgid "Ways to reduce battery use:"
