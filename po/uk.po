@@ -9,16 +9,16 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-01-06 15:01+0700\n"
-"PO-Revision-Date: 2024-01-04 16:35+0000\n"
-"Last-Translator: Serhii Horichenko <m@sgg.im>\n"
-"Language-Team: Ukrainian <https://hosted.weblate.org/projects/lomiri/lomiri-"
-"system-settings/uk/>\n"
+"PO-Revision-Date: 2024-01-23 04:30+0000\n"
+"Last-Translator: Сергій <sergiy.goncharuk.1@gmail.com>\n"
+"Language-Team: Ukrainian <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings/uk/>\n"
 "Language: uk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
-"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "X-Generator: Weblate 5.4-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:42+0000\n"
 
@@ -295,27 +295,23 @@ msgid "Background & Appearance"
 msgstr "Тло та зовнішній вигляд"
 
 #: plugins/background/MainPage.qml:97
-#, fuzzy
-#| msgid "Reset all system settings"
 msgid "Global theme settings:"
-msgstr "Відновити початкові значення параметрів системи"
+msgstr "Глобальні налаштування теми:"
 
 #: plugins/background/MainPage.qml:101
-#, fuzzy
-#| msgid "Enabled"
 msgid "Enable dark mode"
-msgstr "Увімкнено"
+msgstr "Увімкнути темний режим"
 
 #: plugins/background/MainPage.qml:110
-#, fuzzy
-#| msgid "The device needs to restart for changes to take effect."
 msgid ""
 "Note: You may have to restart the applications for the change to take effect."
-msgstr "Щоб зміни набули чинності, пристрій потрібно перезавантажити."
+msgstr ""
+"Примітка: Можливо, вам доведеться перезапустити застосунки, щоб зміни набули "
+"чинності."
 
 #: plugins/background/MainPage.qml:116
 msgid "Visual effects:"
-msgstr ""
+msgstr "Візуальні ефекти:"
 
 #: plugins/background/MainPage.qml:120
 msgid "Enable blur effects"
@@ -418,7 +414,7 @@ msgstr "Востаннє повністю заряджено"
 
 #: plugins/battery/PageComponent.qml:274
 msgid "Fully charged"
-msgstr "Повністю заряджено"
+msgstr "Повністю заряджений"
 
 #: plugins/battery/PageComponent.qml:301
 msgid "Show battery percentage in indicator"
@@ -426,7 +422,7 @@ msgstr "Показати відсоток заряду батареї в інд�
 
 #: plugins/battery/PageComponent.qml:313
 msgid "Show charging information on lock screen"
-msgstr ""
+msgstr "Показати відсоток заряду батареї на екрані блокування"
 
 #: plugins/battery/PageComponent.qml:317
 msgid "Ways to reduce battery use:"
