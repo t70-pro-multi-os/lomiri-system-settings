@@ -8,17 +8,16 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-01-06 15:01+0700\n"
-"PO-Revision-Date: 2023-06-28 04:33+0000\n"
-"Last-Translator: \"Timothy G.\" <22472919+GTimothy@users.noreply.github."
-"com>\n"
-"Language-Team: French <https://hosted.weblate.org/projects/lomiri/lomiri-"
-"system-settings/fr/>\n"
+"PO-Revision-Date: 2024-01-26 02:44+0000\n"
+"Last-Translator: Vlad Nirky <vlad.nirky@laposte.net>\n"
+"Language-Team: French <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings/fr/>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 4.18.1\n"
+"X-Generator: Weblate 5.4-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -1699,7 +1698,7 @@ msgstr "Sonnerie personnalisée"
 
 #: plugins/sound/SoundsList.qml:213
 msgid "Choose from"
-msgstr "Choisir à partir de"
+msgstr "Choisir parmi"
 
 #: plugins/time-date/ChooseTimeZone.qml:30
 msgid "Time zone"
