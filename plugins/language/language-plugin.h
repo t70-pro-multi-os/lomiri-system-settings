@@ -25,11 +25,12 @@
 #include "subset-model.h"
 #include "sessionservice.h"
 
-typedef struct _ActUser ActUser;
-typedef struct _ActUserManager ActUserManager;
-typedef struct _GObject GObject;
-typedef struct _GParamSpec GParamSpec;
-typedef struct _GSettings GSettings;
+extern "C"
+{
+#include <act/act-user.h>
+#include <act/act-user-manager.h>
+}
+
 typedef void *gpointer;
 typedef char gchar;
 
