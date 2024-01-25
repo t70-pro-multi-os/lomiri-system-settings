@@ -1,11 +1,11 @@
 prefix=@CMAKE_INSTALL_PREFIX@
 exec_prefix=${prefix}
-libdir=${prefix}/@LIBDIR@
-includedir=${prefix}/include
-plugin_manifest_dir=${prefix}/@PLUGIN_MANIFEST_DIR_BASE@
-plugin_module_dir=${libdir}/@PLUGIN_MODULE_DIR_BASE@
-plugin_private_module_dir=${libdir}/@PLUGIN_PRIVATE_MODULE_DIR_BASE@
-plugin_qml_dir=${prefix}/@PLUGIN_QML_DIR_BASE@
+libdir=@PC_LIBDIR@
+includedir=@PC_INCLUDEDIR@
+plugin_manifest_dir=@PC_PLUGIN_MANIFEST_DIR@
+plugin_module_dir=@PC_PLUGIN_MODULE_DIR@
+plugin_private_module_dir=@PC_PLUGIN_PRIVATE_MODULE_DIR@
+plugin_qml_dir=@PC_PLUGIN_QML_DIR@
 
 Name: LomiriSystemSettings
 Description: Lomiri system settings plug-in development

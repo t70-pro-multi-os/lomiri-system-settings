@@ -24,4 +24,4 @@ target_include_directories(LomiriSystemSettingsPrivate PUBLIC
 
 install(TARGETS LomiriSystemSettingsPrivate LIBRARY DESTINATION ${LIBDIR})
 install(FILES ${HEADERS}
-        DESTINATION include/LomiriSystemSettings/private)
+        DESTINATION "${CMAKE_INSTALL_INCLUDEDIR}/LomiriSystemSettings/private")
