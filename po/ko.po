@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-01-06 15:01+0700\n"
-"PO-Revision-Date: 2020-08-04 23:58+0000\n"
-"Last-Translator: Young Kim <rsyh93@gmail.com>\n"
-"Language-Team: Korean <https://translate.ubports.com/projects/ubports/system-"
-"settings/ko/>\n"
+"PO-Revision-Date: 2024-02-11 17:32+0000\n"
+"Last-Translator: ancalina <yuntk2008@gmail.com>\n"
+"Language-Team: Korean <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings/ko/>\n"
 "Language: ko\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 3.11.3\n"
+"X-Generator: Weblate 5.4-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -142,16 +142,14 @@ msgid "Scanning"
 msgstr ""
 
 #: plugins/about/Storage.qml:123
-#, fuzzy
-#| msgid "System Settings"
 msgid "System Reserved"
-msgstr "시스템 설정"
+msgstr "시스템 예약"
 
 #: plugins/about/Storage.qml:124
 #, fuzzy
 #| msgid "Used by apps"
 msgid "Used by system"
-msgstr "애플리케이션에 의해 사용됨"
+msgstr "시스템 데이터"
 
 #: plugins/about/Storage.qml:125
 msgid "Videos"
@@ -167,11 +165,11 @@ msgstr "사진"
 
 #: plugins/about/Storage.qml:128
 msgid "Documents"
-msgstr ""
+msgstr "문서"
 
 #: plugins/about/Storage.qml:129
 msgid "Downloads"
-msgstr ""
+msgstr "다운로드"
 
 #: plugins/about/Storage.qml:130
 msgid "Anbox"
@@ -183,11 +181,12 @@ msgstr ""
 
 #: plugins/about/Storage.qml:132
 msgid "Other files"
-msgstr "다른 파일"
+msgstr "기타"
 
 #: plugins/about/Storage.qml:133
+#, fuzzy
 msgid "Used by apps"
-msgstr "애플리케이션에 의해 사용됨"
+msgstr "애플리케이션"
 
 #: plugins/about/Storage.qml:191
 msgid "Total storage"
@@ -216,7 +215,7 @@ msgstr "우분투 빌드 정보"
 
 #: plugins/about/Version.qml:60
 msgid "OS update channel"
-msgstr ""
+msgstr "OS 업데이트 채널"
 
 #: plugins/about/Version.qml:67
 msgid "OS build number"
@@ -224,7 +223,7 @@ msgstr "우분투 빌드 번호"
 
 #: plugins/about/Version.qml:74
 msgid "Kernel"
-msgstr ""
+msgstr "커널"
 
 #: plugins/about/Version.qml:80
 msgid "Build ABI"
@@ -283,48 +282,40 @@ msgstr[0] "%1 이미지 제거"
 
 #: plugins/background/Components/AddRemove.qml:87
 msgid "Add an image…"
-msgstr "이미지 추가..."
+msgstr "이미지 추가"
 
 #: plugins/background/Components/AddRemove.qml:97
 msgid "Remove images…"
-msgstr "이미지 제거..."
+msgstr "이미지 제거"
 
 #: plugins/background/MainPage.qml:37
-#, fuzzy
-#| msgid "Background"
 msgid "Background & Appearance"
-msgstr "배경"
+msgstr "배경 화면 및 모양"
 
 #: plugins/background/MainPage.qml:97
-#, fuzzy
-#| msgid "Reset all system settings"
 msgid "Global theme settings:"
-msgstr "모든 시스템 설정 초기화"
+msgstr "글로벌 테마 설정"
 
 #: plugins/background/MainPage.qml:101
-#, fuzzy
 msgid "Enable dark mode"
-msgstr "사용"
+msgstr "다크모드"
 
 #: plugins/background/MainPage.qml:110
-#, fuzzy
 msgid ""
 "Note: You may have to restart the applications for the change to take effect."
-msgstr "바꾼 내용을 적용하려면 전화를 다시 시작해야 합니다."
+msgstr "바뀐 내용을 적용하려면 앱을 재실행 해야 합니다."
 
 #: plugins/background/MainPage.qml:116
 msgid "Visual effects:"
-msgstr ""
+msgstr "시각 효과"
 
 #: plugins/background/MainPage.qml:120
 msgid "Enable blur effects"
-msgstr ""
+msgstr "흐림 효과 활성화"
 
 #: plugins/background/MainPage.qml:129
-#, fuzzy
-#| msgid "background"
 msgid "Background image:"
-msgstr "배경"
+msgstr "배경 화면"
 
 #: plugins/background/MainPage.qml:140
 #, fuzzy
@@ -337,9 +328,8 @@ msgid "Custom"
 msgstr "사용자 정의"
 
 #: plugins/background/MainPage.qml:214
-#, fuzzy
 msgid "Choose application"
-msgstr "암호문 입력"
+msgstr "앱 선택"
 
 #: plugins/background/Preview.qml:54
 msgid "Preview"
@@ -351,11 +341,11 @@ msgstr "설정"
 
 #: plugins/background/WallpaperGrid.qml:265
 msgid "Not possible"
-msgstr ""
+msgstr "불가능"
 
 #: plugins/background/WallpaperGrid.qml:267
 msgid "The currently active background image cannot be deleted!"
-msgstr ""
+msgstr "배경화면으로 설정된 이미지는 제거할 수 없습니다."
 
 #: plugins/background/WallpaperGrid.qml:270
 #: plugins/brightness/WifiDisplaysAlert.qml:38
@@ -420,11 +410,11 @@ msgstr "완전히 충전됨"
 
 #: plugins/battery/PageComponent.qml:301
 msgid "Show battery percentage in indicator"
-msgstr ""
+msgstr "인디게이터에 배터리 잔량 표시"
 
 #: plugins/battery/PageComponent.qml:313
 msgid "Show charging information on lock screen"
-msgstr ""
+msgstr "잠금화면에서 충전 상태 표시"
 
 #: plugins/battery/PageComponent.qml:317
 msgid "Ways to reduce battery use:"
@@ -628,7 +618,7 @@ msgstr "카메라"
 
 #: plugins/bluetooth/DevicePage.qml:62
 msgid "Watch"
-msgstr ""
+msgstr "시계"
 
 #: plugins/bluetooth/DevicePage.qml:63
 msgid "Other"
@@ -702,9 +692,8 @@ msgstr "검색할 수 없음"
 
 #: plugins/bluetooth/PageComponent.qml:260
 #: plugins/bluetooth/PageComponent.qml:318
-#, fuzzy
 msgid "Searching…"
-msgstr "다시 시작..."
+msgstr "검색중…"
 
 #: plugins/bluetooth/PageComponent.qml:269
 #, fuzzy
@@ -737,9 +726,8 @@ msgstr "페어링"
 
 #: plugins/brightness/PageComponent.qml:35
 #: plugins/brightness/plugin/brightness-plugin.cpp:67
-#, fuzzy
 msgid "Brightness & Display"
-msgstr "밝기"
+msgstr "화면 및 밝기"
 
 #: plugins/brightness/PageComponent.qml:35
 #: plugins/brightness/plugin/brightness-plugin.cpp:65
@@ -747,8 +735,6 @@ msgid "Brightness"
 msgstr "밝기"
 
 #: plugins/brightness/PageComponent.qml:77
-#, fuzzy
-#| msgid "Display brightness"
 msgid "Display brightness:"
 msgstr "화면 밝기"
 
@@ -758,34 +744,29 @@ msgstr "자동으로 조절하기"
 
 #: plugins/brightness/PageComponent.qml:130
 msgid "Brightens and dims the display to suit the surroundings."
-msgstr "화면의 밝은 부분과 어두운 부분을 조정해 주변 환경에 맞춥니다."
+msgstr "주변 환경에 맞게 화면 밝기를 자동으로 조절합니다."
 
 #: plugins/brightness/PageComponent.qml:137
-#, fuzzy
-#| msgid "display"
 msgid "Display:"
 msgstr "화면"
 
 #: plugins/brightness/PageComponent.qml:143
-#, fuzzy
 msgid "External display"
-msgstr "화면"
+msgstr "외부 화면"
 
 #: plugins/brightness/PageComponent.qml:160
-#, fuzzy
 msgid "Wireless display"
-msgstr "화면"
+msgstr "무선 화면"
 
 #: plugins/brightness/PageComponent.qml:161
 #: plugins/brightness/WifiDisplays.qml:140
 #: plugins/brightness/WifiDisplays.qml:184
-#, fuzzy
 msgid "Not connected"
-msgstr "마지막으로 연결"
+msgstr "연결되지 않음"
 
 #: plugins/brightness/WifiDisplays.qml:27
 msgid "Wireless Display"
-msgstr ""
+msgstr "무선 화면"
 
 #: plugins/brightness/WifiDisplays.qml:112
 #, fuzzy
@@ -793,9 +774,8 @@ msgid "No displays detected"
 msgstr "검색되지 않음"
 
 #: plugins/brightness/WifiDisplays.qml:125
-#, fuzzy
 msgid "Connected display:"
-msgstr "연결된 장치:"
+msgstr "연결된 화면"
 
 #: plugins/brightness/WifiDisplays.qml:140
 msgid "Connecting"
@@ -807,9 +787,8 @@ msgid "Use another display:"
 msgstr "다른 장치에 연결하기:"
 
 #: plugins/brightness/WifiDisplays.qml:158
-#, fuzzy
 msgid "Choose a display:"
-msgstr "암호문 입력"
+msgstr "화면 선택"
 
 #: plugins/brightness/WifiDisplaysAlert.qml:32
 #, fuzzy, qt-format
@@ -819,25 +798,23 @@ msgstr "연결 해제"
 #: plugins/brightness/WifiDisplaysAlert.qml:34
 #, qt-format
 msgid "There was an unknown error connecting to %1."
-msgstr ""
+msgstr "%1에 연결하는중 알 수 없는 오류가 발생했습니다."
 
 #: plugins/gestures/PageComponent.qml:29
-#, fuzzy
-#| msgid "Pictures"
 msgid "Gestures"
-msgstr "사진"
+msgstr "제스처"
 
 #: plugins/gestures/PageComponent.qml:58
 msgid "Tap to wake"
-msgstr ""
+msgstr "탭해 꺠우기"
 
 #: plugins/gestures/PageComponent.qml:78
 msgid "Double-tap anywhere on the screen to wake device."
-msgstr ""
+msgstr "화면을 두번 탭해 장치를 꺠웁니다."
 
 #: plugins/gestures/PageComponent.qml:92
 msgid "Edge drag areas width:"
-msgstr ""
+msgstr "엣지 드래그 영역 너비"
 
 #: plugins/gestures/PageComponent.qml:106
 #, fuzzy, qt-format
@@ -866,9 +843,8 @@ msgid "Hotspot name"
 msgstr "핫스팟 이름"
 
 #: plugins/hotspot/HotspotSetup.qml:146
-#, fuzzy
 msgid "Choose a name"
-msgstr "암호문 입력"
+msgstr "이름 입력"
 
 #: plugins/hotspot/HotspotSetup.qml:166
 msgid "Require a password (recommended)"
@@ -889,7 +865,7 @@ msgstr "바꾸기"
 
 #: plugins/hotspot/HotspotSetup.qml:250
 msgid "Start"
-msgstr ""
+msgstr "시작"
 
 #: plugins/hotspot/PageComponent.qml:33 plugins/hotspot/PageComponent.qml:85
 msgid "Hotspot"
@@ -924,16 +900,15 @@ msgstr "핫스팟 설정"
 #: plugins/hotspot/PageComponent.qml:155
 #, fuzzy
 msgid "Wi-Fi is off"
-msgstr "와이파이 핫스팟"
+msgstr "Wi-Fi가 꺼져있습니다."
 
 #: plugins/hotspot/PageComponent.qml:156
 msgid "In order to create a hotspot, you need to turn Wi-Fi on."
 msgstr ""
 
 #: plugins/hotspot/PageComponent.qml:160
-#, fuzzy
 msgid "Turn on Wi-Fi"
-msgstr "Wi-Fi에 연결되어 있을때"
+msgstr "Wi-Fi 켜기"
 
 #: plugins/language/DisplayLanguage.qml:51
 msgid "Display language"
@@ -967,7 +942,7 @@ msgstr "언어 & 글"
 
 #: plugins/language/PageComponent.qml:134
 msgid "Display language…"
-msgstr "표시 언어..."
+msgstr "표시 언어"
 
 #: plugins/language/PageComponent.qml:150
 #, fuzzy
@@ -1026,9 +1001,8 @@ msgid "On-screen keyboard theme"
 msgstr "키보드"
 
 #: plugins/language/PageComponent.qml:196
-#, fuzzy
 msgid "Keyboard theme"
-msgstr "키보드"
+msgstr "키보드 테마"
 
 #: plugins/language/PageComponent.qml:209
 #: plugins/language/PageComponent.qml:218 plugins/language/SpellChecking.qml:29
@@ -1057,15 +1031,12 @@ msgid "Auto punctuation"
 msgstr "자동 구두법"
 
 #: plugins/language/PageComponent.qml:284
-#, fuzzy
 msgid "Inserts a period when you tap Space twice."
-msgstr ""
-"스페이스 키를 두 번 누르면 사용해야 하지만 없는 쉼표나 따옴표, 괄호를 추가합"
-"니다."
+msgstr "스페이스를 두번 누르면 마침표를 삽입합니다."
 
 #: plugins/language/PageComponent.qml:291
 msgid "Key magnifier"
-msgstr ""
+msgstr "키 확대기"
 
 #: plugins/language/PageComponent.qml:302 plugins/sound/PageComponent.qml:266
 msgid "Keyboard sound"
@@ -1076,23 +1047,20 @@ msgid "Keyboard vibration"
 msgstr "키보드 진동"
 
 #: plugins/language/PageComponent.qml:324
-#, fuzzy
 msgid "Keyboard opacity"
-msgstr "키보드 레이아웃"
+msgstr "키보드 투명도"
 
 #: plugins/language/PageHardwareKeyboard.qml:33
-#, fuzzy
 msgid "Hardware keyboard"
-msgstr "키보드"
+msgstr "하드웨어 키보드"
 
 #: plugins/language/PageHardwareKeyboard.qml:63
 msgid "Layouts and other sources"
 msgstr ""
 
 #: plugins/language/RebootNecessary.qml:34
-#, fuzzy
 msgid "The device needs to restart for changes to take effect."
-msgstr "바꾼 내용을 적용하려면 전화를 다시 시작해야 합니다."
+msgstr "바꾼 내용을 적용하려면 기기를 다시 시작해야 합니다."
 
 #: plugins/language/RebootNecessary.qml:38
 msgid "Restart Now"
@@ -1107,10 +1075,8 @@ msgid "All languages available:"
 msgstr "사용 가능한 언어:"
 
 #: plugins/launcher/PageComponent.qml:31
-#, fuzzy
-#| msgid "Reset Launcher"
 msgid "Desktop & Launcher"
-msgstr "런처 초기화"
+msgstr "데스크탑 및 런처"
 
 #: plugins/launcher/PageComponent.qml:65
 msgid "On large screens:"
@@ -2179,7 +2145,7 @@ msgstr "이전에 사용한 네트워크"
 
 #: plugins/wifi/RemoveBackground.qml:28
 msgid "Clear"
-msgstr "초기화"
+msgstr "비우기"
 
 #: plugins/wifi/certhandler.cpp:258
 #, fuzzy
