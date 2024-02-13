@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-01-06 15:01+0700\n"
-"PO-Revision-Date: 2024-02-11 17:32+0000\n"
+"PO-Revision-Date: 2024-02-13 19:29+0000\n"
 "Last-Translator: ancalina <yuntk2008@gmail.com>\n"
 "Language-Team: Korean <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings/ko/>\n"
@@ -26,7 +26,7 @@ msgstr "시스템 설정"
 
 #: lomiri-system-settings.desktop.in:5
 msgid "Preferences;Settings;"
-msgstr "Preferences;기본 설정;Settings;설정"
+msgstr "기본;설정;"
 
 #: lib/LomiriSystemSettingsPrivate/systemimage.cpp:231
 msgid "Can't cancel current request (can't contact service)"
@@ -41,12 +41,10 @@ msgid "Developer Mode"
 msgstr "개발자 모드"
 
 #: plugins/about/DevMode.qml:83
-#, fuzzy
 msgid ""
 "In Developer Mode, anyone can access, change or delete anything on this "
 "device by connecting it to another device."
-msgstr ""
-"개발자 모드에서는 이 전화를 다른 장치에 연결하여 누구나 이 전화의 모든 것에 "
+msgstr "개발자 모드에서는 이 전화를 다른 장치에 연결하여 누구나 이 전화의 모든 것에 "
 "접근하고 바꿀 수 있습니다."
 
 #: plugins/about/DevMode.qml:108
@@ -139,15 +137,13 @@ msgstr "개발자 모드"
 
 #: plugins/about/Storage.qml:43
 msgid "Scanning"
-msgstr ""
+msgstr "스캔중"
 
 #: plugins/about/Storage.qml:123
 msgid "System Reserved"
 msgstr "시스템 예약"
 
 #: plugins/about/Storage.qml:124
-#, fuzzy
-#| msgid "Used by apps"
 msgid "Used by system"
 msgstr "시스템 데이터"
 
@@ -173,18 +169,17 @@ msgstr "다운로드"
 
 #: plugins/about/Storage.qml:130
 msgid "Anbox"
-msgstr ""
+msgstr "AnBox"
 
 #: plugins/about/Storage.qml:131
 msgid "Libertine"
-msgstr ""
+msgstr "Libertine"
 
 #: plugins/about/Storage.qml:132
 msgid "Other files"
 msgstr "기타"
 
 #: plugins/about/Storage.qml:133
-#, fuzzy
 msgid "Used by apps"
 msgstr "애플리케이션"
 
@@ -227,10 +222,9 @@ msgstr "커널"
 
 #: plugins/about/Version.qml:80
 msgid "Build ABI"
-msgstr ""
+msgstr "ABI 설계"
 
 #: plugins/about/Version.qml:86
-#, fuzzy
 msgid "UBports Image part"
 msgstr "우분투 이미지"
 
@@ -318,8 +312,6 @@ msgid "Background image:"
 msgstr "배경 화면"
 
 #: plugins/background/MainPage.qml:140
-#, fuzzy
-#| msgid "System"
 msgid "System art"
 msgstr "시스템"
 
@@ -434,10 +426,10 @@ msgstr "사용하지 않을때 잠자기"
 
 #. TRANSLATORS: %1 is the number of seconds
 #: plugins/battery/PageComponent.qml:354
-#, fuzzy, qt-format
+#, qt-format
 msgid "After %1 second"
 msgid_plural "After %1 seconds"
-msgstr[0] "%1 분 후"
+msgstr[0] "%1초 후"
 
 #. TRANSLATORS: %1 is the number of minutes
 #: plugins/battery/PageComponent.qml:358 plugins/battery/PageComponent.qml:366
@@ -452,9 +444,8 @@ msgstr[0] "%1 분 후"
 
 #. TRANSLATORS: “Wi-Fi used for hotspot” is hidden.
 #: plugins/battery/PageComponent.qml:397
-#, fuzzy
 msgid "Wi-Fi used for hotspot"
-msgstr "와이파이 핫스팟"
+msgstr "Wi-Fi를 핫스팟으로 사용"
 
 #: plugins/battery/PageComponent.qml:397 plugins/wifi/PageComponent.qml:28
 msgid "Wi-Fi"
@@ -466,57 +457,49 @@ msgid "Bluetooth"
 msgstr "블루투스"
 
 #: plugins/battery/SleepValues.qml:68
-#, fuzzy
 msgid "Lock the device when it's not in use:"
 msgstr "휴대전화를 사용하지 않을때 잠금:"
 
 #: plugins/battery/SleepValues.qml:69
-#, fuzzy
 msgid "Put the device to sleep when it is not in use:"
 msgstr "휴대전화를 사용하지 않을 때 잠자기 모드로 전환:"
 
 #. TRANSLATORS: %1 is the number of seconds
 #: plugins/battery/SleepValues.qml:81
-#, fuzzy, qt-format
+#, qt-format
 msgid "After %1 seconds"
 msgid_plural "After %1 seconds"
-msgstr[0] "%1 분 후"
+msgstr[0] "%1초 후"
 
 #: plugins/battery/SleepValues.qml:133
-#, fuzzy
 msgid ""
 "Shorter times are more secure. Device won't lock during calls or video "
 "playback."
-msgstr ""
-"시간이 짧을수록 더 안전합니다. 통화중이거나 동영상을 재생하고 있을 때는 휴대"
-"전화가 잠기지 않습니다."
+msgstr "시간이 짧을수록 더 안전합니다. 통화중이거나 동영상을 재생하고 있을 때는 "
+"휴대전화가 잠기지 않습니다."
 
 #: plugins/battery/SleepValues.qml:133
-#, fuzzy
 msgid "Device won’t sleep during calls or video playback."
-msgstr ""
-"통화 중이거나 동영상을 재생하고 있을때에는 잠자기모드로 전환되지 않습니다."
+msgstr "통화 중이거나 동영상을 재생하고 있을때에는 잠자기모드로 전환되지 않습니다."
 
 #: plugins/bluetooth/AuthorizationRequestDialog.qml:26
-#, fuzzy
 msgid "Bluetooth Pairing Authorization Request"
-msgstr "블루투스 페어링 요청"
+msgstr "블루투스 페어링 권한 요청"
 
 #. TRANSLATORS: %1 is the name of the bluetooth device which requires authorization
 #: plugins/bluetooth/AuthorizationRequestDialog.qml:34
 #, qt-format
 msgid ""
 "The device %1 wants to pair with this device. Do you want to allow this?"
-msgstr ""
+msgstr "장치 %1이(가) 이 장치와 페어링하려고 합니다. 허용하시겠습니까?"
 
 #: plugins/bluetooth/AuthorizationRequestDialog.qml:39
-#, fuzzy
 msgid "Allow"
 msgstr "허용"
 
 #: plugins/bluetooth/AuthorizationRequestDialog.qml:46
 msgid "Refuse"
-msgstr ""
+msgstr "거절"
 
 #: plugins/bluetooth/ConfirmPasskeyDialog.qml:28
 #: plugins/bluetooth/DisplayPasskeyDialog.qml:26
@@ -546,11 +529,11 @@ msgstr "연결함"
 
 #: plugins/bluetooth/DevicePage.qml:38 plugins/bluetooth/PageComponent.qml:290
 msgid "Connecting…"
-msgstr "연결 중..."
+msgstr "연결 중…"
 
 #: plugins/bluetooth/DevicePage.qml:39
 msgid "Disconnecting…"
-msgstr "연결 해제 중..."
+msgstr "연결 해제 중…"
 
 #: plugins/bluetooth/DevicePage.qml:40 plugins/bluetooth/PageComponent.qml:290
 msgid "Disconnected"
@@ -680,7 +663,7 @@ msgstr "이 장치 잊기"
 #: plugins/bluetooth/DisplayPinCodeDialog.qml:34
 #, qt-format
 msgid "Please enter the following PIN on %1 and press “Enter” on the keyboard:"
-msgstr ""
+msgstr "다음 PIN을 %1에 입력하고 키보드에서 'Enter'를 누르세요:"
 
 #: plugins/bluetooth/PageComponent.qml:252
 msgid "Discoverable"
@@ -696,10 +679,8 @@ msgid "Searching…"
 msgstr "검색중…"
 
 #: plugins/bluetooth/PageComponent.qml:269
-#, fuzzy
-#| msgid "Connected devices:"
 msgid "Paired devices:"
-msgstr "연결된 장치:"
+msgstr "등록된 장치:"
 
 #: plugins/bluetooth/PageComponent.qml:308
 msgid "Connect another device:"
@@ -769,7 +750,6 @@ msgid "Wireless Display"
 msgstr "무선 화면"
 
 #: plugins/brightness/WifiDisplays.qml:112
-#, fuzzy
 msgid "No displays detected"
 msgstr "검색되지 않음"
 
@@ -782,18 +762,17 @@ msgid "Connecting"
 msgstr "연결 중"
 
 #: plugins/brightness/WifiDisplays.qml:158
-#, fuzzy
 msgid "Use another display:"
-msgstr "다른 장치에 연결하기:"
+msgstr "다른 장치 사용:"
 
 #: plugins/brightness/WifiDisplays.qml:158
 msgid "Choose a display:"
-msgstr "화면 선택"
+msgstr "화면 선택:"
 
 #: plugins/brightness/WifiDisplaysAlert.qml:32
-#, fuzzy, qt-format
+#, qt-format
 msgid "This device failed to connect to %1."
-msgstr "연결 해제"
+msgstr "%1에 연결하는데 실패했습니다."
 
 #: plugins/brightness/WifiDisplaysAlert.qml:34
 #, qt-format
@@ -817,24 +796,22 @@ msgid "Edge drag areas width:"
 msgstr "엣지 드래그 영역 너비"
 
 #: plugins/gestures/PageComponent.qml:106
-#, fuzzy, qt-format
-#| msgid "Current layouts:"
+#, qt-format
 msgid "Current value: %1"
-msgstr "현재 레이아웃:"
+msgstr "현재 값: %1"
 
 #: plugins/gestures/PageComponent.qml:152
 msgid ""
 "With a higher value, the swipe area at the edges to trigger an action is "
 "wider. The default value is 2."
-msgstr ""
+msgstr "더 높은 값으로 설정하면, 액션을 트리거하기 위한 가장자리 스와이프 영역이 "
+"넓어집니다. 기본값은 2입니다."
 
 #: plugins/hotspot/HotspotSetup.qml:61
-#, fuzzy
 msgid "Change Hotspot Setup"
-msgstr "핫스팟 설정 바꾸기"
+msgstr "핫스팟 설정 변경"
 
 #: plugins/hotspot/HotspotSetup.qml:61
-#, fuzzy
 msgid "Set Up Hotspot"
 msgstr "핫스팟 설정"
 
@@ -848,7 +825,7 @@ msgstr "이름 입력"
 
 #: plugins/hotspot/HotspotSetup.qml:166
 msgid "Require a password (recommended)"
-msgstr ""
+msgstr "비밀번호 필요(권장)"
 
 #: plugins/hotspot/HotspotSetup.qml:197 plugins/wifi/NetworkDetails.qml:87
 #: plugins/wifi/OtherNetwork.qml:819
@@ -857,7 +834,7 @@ msgstr "암호 표시"
 
 #: plugins/hotspot/HotspotSetup.qml:219
 msgid "Starting the hotspot will turn on Wi-Fi."
-msgstr ""
+msgstr "핫스팟을 시작하면 Wi-Fi가 켜집니다."
 
 #: plugins/hotspot/HotspotSetup.qml:249
 msgid "Change"
@@ -888,23 +865,20 @@ msgstr ""
 "다. 일반 데이터 요금을 적용 받습니다."
 
 #: plugins/hotspot/PageComponent.qml:124
-#, fuzzy
 msgid "Change Password/Setup…"
-msgstr "패스코드 바꾸기..."
+msgstr "비밀번호 바꾸기…"
 
 #: plugins/hotspot/PageComponent.qml:124
-#, fuzzy
 msgid "Set Up Hotspot…"
-msgstr "핫스팟 설정"
+msgstr "핫스팟 설정…"
 
 #: plugins/hotspot/PageComponent.qml:155
-#, fuzzy
 msgid "Wi-Fi is off"
-msgstr "Wi-Fi가 꺼져있습니다."
+msgstr "Wi-Fi가 꺼져있습니다"
 
 #: plugins/hotspot/PageComponent.qml:156
 msgid "In order to create a hotspot, you need to turn Wi-Fi on."
-msgstr ""
+msgstr "핫스팟을 만들려면 Wi-Fi를 켜야 합니다."
 
 #: plugins/hotspot/PageComponent.qml:160
 msgid "Turn on Wi-Fi"
@@ -945,60 +919,56 @@ msgid "Display language…"
 msgstr "표시 언어"
 
 #: plugins/language/PageComponent.qml:150
-#, fuzzy
 msgid "Enable on-screen keyboard"
-msgstr "키보드"
+msgstr "온스크린 키보드 활성화"
 
 #: plugins/language/PageComponent.qml:162
-#, fuzzy
 msgid "On-screen keyboard"
-msgstr "키보드"
+msgstr "온스크린 키보드"
 
 #: plugins/language/PageComponent.qml:173
-#, fuzzy
 msgid "External keyboard"
-msgstr "키보드"
+msgstr "외장 키보드"
 
 #: plugins/language/PageComponent.qml:184
 msgid "Ambiance"
-msgstr ""
+msgstr "앰비언스"
 
 #: plugins/language/PageComponent.qml:185
 msgid "Suru Dark"
-msgstr ""
+msgstr "Suru 다크"
 
 #: plugins/language/PageComponent.qml:186
 msgid "Suru Black"
-msgstr ""
+msgstr "Suru 검정"
 
 #: plugins/language/PageComponent.qml:187
 msgid "Just White"
-msgstr ""
+msgstr "흰색"
 
 #: plugins/language/PageComponent.qml:188
 msgid "Just Black"
-msgstr ""
+msgstr "검정"
 
 #: plugins/language/PageComponent.qml:189
 msgid "Just Grey"
-msgstr ""
+msgstr "회색"
 
 #: plugins/language/PageComponent.qml:190
 msgid "Bordered White"
-msgstr ""
+msgstr "테두리 흰색"
 
 #: plugins/language/PageComponent.qml:191
 msgid "Bordered Black"
-msgstr ""
+msgstr "테두리 검정"
 
 #: plugins/language/PageComponent.qml:192
 msgid "Bordered Grey"
-msgstr ""
+msgstr "테두리 회색"
 
 #: plugins/language/PageComponent.qml:195
-#, fuzzy
 msgid "On-screen keyboard theme"
-msgstr "키보드"
+msgstr "온스크린 키보드 테마"
 
 #: plugins/language/PageComponent.qml:196
 msgid "Keyboard theme"
@@ -1012,7 +982,7 @@ msgstr "맞춤법 검사"
 
 #: plugins/language/PageComponent.qml:229
 msgid "Auto correction"
-msgstr "자동 정정"
+msgstr "자동 수정"
 
 #: plugins/language/PageComponent.qml:240
 msgid "Word suggestions"
@@ -1056,7 +1026,7 @@ msgstr "하드웨어 키보드"
 
 #: plugins/language/PageHardwareKeyboard.qml:63
 msgid "Layouts and other sources"
-msgstr ""
+msgstr "레이아웃 및 기타 소스"
 
 #: plugins/language/RebootNecessary.qml:34
 msgid "The device needs to restart for changes to take effect."
@@ -1080,72 +1050,71 @@ msgstr "데스크탑 및 런처"
 
 #: plugins/launcher/PageComponent.qml:65
 msgid "On large screens:"
-msgstr ""
+msgstr "큰 화면에서:"
 
 #: plugins/launcher/PageComponent.qml:73
 msgid "Enable workspaces"
-msgstr ""
+msgstr "작업 공간 활성화"
 
 #: plugins/launcher/PageComponent.qml:74
 msgid "Support for multiple virtual workspaces"
-msgstr ""
+msgstr "여러 가상 작업 공간 지원"
 
 #: plugins/launcher/PageComponent.qml:87
 msgid "Always show the launcher"
-msgstr ""
+msgstr "항상 런처 보이기"
 
 #: plugins/launcher/PageComponent.qml:88
 msgid "Videos and full-screen games may hide it temporarily."
-msgstr ""
+msgstr "동영상 및 전체 화면 게임에선 임시로 숨겨질 수 있습니다."
 
 #: plugins/launcher/PageComponent.qml:99
 msgid "Icon size:"
-msgstr ""
+msgstr "아이콘 크기:"
 
 #: plugins/mouse/Connected.qml:62 plugins/mouse/Connected.qml:228
 msgid "Cursor speed:"
-msgstr ""
+msgstr "커서 속도:"
 
 #: plugins/mouse/Connected.qml:98
 msgid "Wheel scrolling speed:"
-msgstr ""
+msgstr "휠 스크롤 속도:"
 
 #: plugins/mouse/Connected.qml:134 plugins/mouse/Connected.qml:301
 msgid "Double-click speed:"
-msgstr ""
+msgstr "더블 클릭 속도:"
 
 #: plugins/mouse/Connected.qml:168 plugins/mouse/Connected.qml:335
 msgid "Test double-click:"
-msgstr ""
+msgstr "더블 클릭 테스트:"
 
 #: plugins/mouse/Connected.qml:214
 msgid "Touchpad"
-msgstr ""
+msgstr "터치패드"
 
 #: plugins/mouse/Connected.qml:264
 msgid "Finger scrolling speed:"
-msgstr ""
+msgstr "손가락 스크롤 속도:"
 
 #: plugins/mouse/Connected.qml:389
 msgid "Tap to click"
-msgstr ""
+msgstr "탭해 클릭"
 
 #: plugins/mouse/Connected.qml:403
 msgid "Scroll with two fingers"
-msgstr ""
+msgstr "두 손가락으로 스크롤"
 
 #: plugins/mouse/Connected.qml:410
 msgid "Ignore touchpad when:"
-msgstr ""
+msgstr "터치패드를 무시할 경우:"
 
 #: plugins/mouse/Connected.qml:432
 msgid "Typing"
-msgstr ""
+msgstr "입력"
 
 #: plugins/mouse/Connected.qml:446
-#, fuzzy
 msgid "A mouse is connected"
-msgstr "연결 해제"
+msgstr "마우스가 연결되었습니다"
 
 #: plugins/mouse/None.qml:34
 msgid ""
@@ -1153,114 +1122,110 @@ msgid ""
 "Bluetooth device isn’t detected, make sure it is turned on and its batteries "
 "are charged."
 msgstr ""
+"USB를 통해 마우스 또는 터치패드를 연결하거나 블루투스 장치를 사용하세요. "
+"블루투스 장치가 감지되지 않으면 전원이 켜져 있는지 확인하고 배터리가 "
+"충전되어 있는지 확인하세요."
 
 #: plugins/mouse/None.qml:36
 msgid ""
 "You need to use a Bluetooth mouse or touchpad with this display. Make sure "
 "it is close to the device and its batteries are charged."
-msgstr ""
+msgstr "이 디스플레이에는 블루투스 마우스 또는 터치패드를 사용해야 합니다. 장치와 "
+"가까이 있고, 배터리가 충전되어 있는지 확인하세요."
 
 #: plugins/mouse/PageComponent.qml:29
 msgid "Mouse & Touchpad"
-msgstr ""
+msgstr "마우스 및 터치패드"
 
 #: plugins/mouse/PrimaryButtonSelector.qml:42
 msgid "Primary button:"
-msgstr ""
+msgstr "주 버튼:"
 
 #: plugins/mouse/PrimaryButtonSelector.qml:72
 msgid "Left"
-msgstr ""
+msgstr "왼쪽"
 
 #: plugins/mouse/PrimaryButtonSelector.qml:89
-#, fuzzy
 msgid "Right"
-msgstr "비행 중"
+msgstr "오른쪽"
 
 #: plugins/mouse/TapArea.qml:38
-#, fuzzy
 msgid "Not fast enough"
-msgstr "전송되지 않음"
+msgstr "충분히 빠르지 않음"
 
 #: plugins/mouse/TapArea.qml:77
 msgid "Double-clicked"
-msgstr ""
+msgstr "더블 클릭"
 
 #: plugins/nfc/PageComponent.qml:29 plugins/nfc/PageComponent.qml:47
 msgid "NFC"
-msgstr ""
+msgstr "NFC"
 
 #: plugins/notifications/CellBroadcast.qml:30
 #: plugins/notifications/CellBroadcast.qml:47
 #: plugins/notifications/PageComponent.qml:80
 msgid "Emergency Broadcast"
-msgstr ""
+msgstr "재난 문자 방송"
 
 #: plugins/notifications/CellBroadcast.qml:125
-#, fuzzy
-#| msgid "The supplicant is now available"
 msgid "Cell Broadcast is not available"
-msgstr "요청자를 사용할 수 있습니다."
+msgstr "셀 방송을 사용할 수 없습니다"
 
 #: plugins/notifications/CellBroadcast.qml:157
 msgid "Cell Broadcast Enabled"
-msgstr ""
+msgstr "셀 방송이 활성화되었습니다"
 
 #: plugins/notifications/CellBroadcast.qml:157
 msgid "Cell Broadcast Disabled"
-msgstr ""
+msgstr "셀 방송이 비활성화 되었습니다"
 
 #: plugins/notifications/CellBroadcast.qml:167
-#, fuzzy
-#| msgid "alerts"
 msgid "Alerts:"
-msgstr "경고"
+msgstr "경고:"
 
 #: plugins/notifications/CellBroadcast.qml:173
 msgid "Receive emergency notifications"
-msgstr ""
+msgstr "재난 문자 방송 받기"
 
 #: plugins/notifications/CellBroadcast.qml:186
 msgid "Extreme threats"
-msgstr ""
+msgstr "극심한 위협"
 
 #: plugins/notifications/CellBroadcast.qml:187
 msgid "Extreme threats to life and property"
-msgstr ""
+msgstr "생명과 재산에 대한 극심한 위협"
 
 #: plugins/notifications/CellBroadcast.qml:200
 msgid "Severe threats"
-msgstr ""
+msgstr "심각한 위협"
 
 #: plugins/notifications/CellBroadcast.qml:201
 msgid "Severe threats to life and property"
-msgstr ""
+msgstr "생명과 재산에 대한 심각한 위협"
 
 #: plugins/notifications/CellBroadcast.qml:214
 msgid "AMBER Alerts"
-msgstr ""
+msgstr "엠버 경고"
 
 #: plugins/notifications/CellBroadcast.qml:215
 msgid "Child abduction emergency bulletins"
-msgstr ""
+msgstr "아동 유괴 긴급 통보"
 
 #: plugins/notifications/CellBroadcast.qml:228
 msgid "Public safety messages"
-msgstr ""
+msgstr "공공 안전 메시지"
 
 #: plugins/notifications/CellBroadcast.qml:229
 msgid "Recommended actions to save life and property"
-msgstr ""
+msgstr "생명과 재산을 보호하기 위한 권장 조치"
 
 #: plugins/notifications/CellBroadcast.qml:242
 msgid "Tests"
-msgstr ""
+msgstr "테스트"
 
 #: plugins/notifications/CellBroadcast.qml:243
-#, fuzzy
-#| msgid "alerts"
 msgid "Tests alerts"
-msgstr "경고"
+msgstr "테스트 경고"
 
 #: plugins/notifications/ClickAppNotifications.qml:62
 #: plugins/notifications/PageComponent.qml:30
@@ -1269,30 +1234,26 @@ msgstr "알림"
 
 #: plugins/notifications/ClickAppNotifications.qml:81
 msgid "Let this app alert me using:"
-msgstr ""
+msgstr "앱이 알림을 보내는 방식:"
 
 #: plugins/notifications/ClickAppNotifications.qml:91
 #: plugins/notifications/PageComponent.qml:215
-#, fuzzy
 msgid "Sounds"
 msgstr "소리"
 
 #: plugins/notifications/ClickAppNotifications.qml:114
 #: plugins/notifications/PageComponent.qml:218
-#, fuzzy
 msgid "Vibrations"
 msgstr "진동"
 
 #: plugins/notifications/ClickAppNotifications.qml:137
-#, fuzzy
 msgid "Notification Bubbles"
-msgstr "알림"
+msgstr "알림 풍선"
 
 #: plugins/notifications/ClickAppNotifications.qml:160
 #: plugins/notifications/PageComponent.qml:224
-#, fuzzy
 msgid "Notification List"
-msgstr "알림"
+msgstr "알림 리스트"
 
 #: plugins/notifications/ClickAppsSoundsNotify.qml:30
 #: plugins/sound/PageComponent.qml:39
@@ -1301,113 +1262,99 @@ msgstr "소리"
 
 #: plugins/notifications/ClickAppsSoundsNotify.qml:44
 msgid "Apps that notify with sound:"
-msgstr ""
+msgstr "소리로 알림을 보내는 앱:"
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:30
 msgid "Vibration"
 msgstr "진동"
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:50
-#, fuzzy
 msgid "When in Silent mode:"
-msgstr "조용히 모드에서 진동하기"
+msgstr "무음 모드에서:"
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:69
-#, fuzzy
 msgid "Vibrate as normal"
-msgstr "전화 수신 시 진동하기"
+msgstr "평소와 같이"
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:70
-#, fuzzy
 msgid "Don't vibrate"
-msgstr "진동"
+msgstr "진동 끄기"
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:85
 msgid "Apps that notify with vibrations:"
-msgstr ""
+msgstr "진동으로 알림을 보내는 앱:"
 
 #: plugins/notifications/PageComponent.qml:91
 #: plugins/notifications/PageComponent.qml:181
-#, fuzzy
 msgid "Applications:"
-msgstr "대문자 사용"
+msgstr "애플리게이션:"
 
 #: plugins/notifications/PageComponent.qml:113
-#, fuzzy
 msgid ""
 "Apps can alert you using sounds, vibrations, notification bubbles and the "
 "Notification list."
-msgstr ""
-"알림이나 소리, 진동 그리고 알림 센터로 사용자에게 경고할 수 있는 프로그램을 "
-"선택해주십시오."
+msgstr "앱은 소리, 진동, 알림 말풍선 및 알림 목록을 사용하여 알림을 전송할 수 "
+"있습니다."
 
 #: plugins/notifications/PageComponent.qml:129
 msgid "Apps that notify with sound"
-msgstr ""
+msgstr "소리로 알림을 보내는 앱"
 
 #: plugins/notifications/PageComponent.qml:155
 msgid "Apps that notify with vibration"
-msgstr ""
+msgstr "진동으로 알림을 보내는 앱"
 
 #: plugins/notifications/PageComponent.qml:210
-#, fuzzy
 msgid "No notifications"
-msgstr "알림"
+msgstr "알림 없음"
 
 #: plugins/notifications/PageComponent.qml:221
 msgid "Bubbles"
-msgstr ""
+msgstr "알림창"
 
 #: plugins/printing/AddPrinter.qml:34 plugins/printing/AddPrinterDetails.qml:54
 #: plugins/printing/PageComponent.qml:38
-#, fuzzy
 msgid "Add printer"
-msgstr "프린터"
+msgstr "프린터 추가"
 
 #: plugins/printing/AddPrinter.qml:65
-#, fuzzy
 msgid "Enter URI"
-msgstr "심 카드의 개인 식별 번호 입력"
+msgstr "인터넷 식별자 입력"
 
 #: plugins/printing/AddPrinter.qml:78
-#, fuzzy
 msgid "Devices"
-msgstr "서비스"
+msgstr "기기"
 
 #: plugins/printing/AddPrinter.qml:133
 msgid "No devices found."
-msgstr ""
+msgstr "발견된 기기 없음."
 
 #: plugins/printing/AddPrinterDetails.qml:37
 msgid "Describe printer"
-msgstr ""
+msgstr "프린터 설명"
 
 #: plugins/printing/AddPrinterDetails.qml:137
-#, fuzzy
 msgid "Connection"
-msgstr "연결 중..."
+msgstr "연결"
 
 #: plugins/printing/AddPrinterDetails.qml:139
-#, fuzzy
 msgid "Choose a connection"
-msgstr "암호문 입력"
+msgstr "연결 방식 선택"
 
 #: plugins/printing/AddPrinterDetails.qml:165
-#, fuzzy
 msgid "Printer name"
-msgstr "프린터"
+msgstr "프린터 이름"
 
 #: plugins/printing/AddPrinterDetails.qml:202
 #: plugins/printing/printer-sub-pages/GeneralSettings.qml:32
 #: plugins/printing/printer-sub-pages/Status.qml:66
-#, fuzzy
 msgid "Description"
-msgstr "암호화"
+msgstr "설명"
 
 #: plugins/printing/AddPrinterDetails.qml:204
 #: plugins/printing/AddPrinterDetails.qml:211
 msgid "Optional"
-msgstr ""
+msgstr "선택"
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
@@ -1416,49 +1363,47 @@ msgstr "위치"
 
 #: plugins/printing/AddPrinterDetails.qml:219
 msgid "Driver"
-msgstr ""
+msgstr "드라이버"
 
 #: plugins/printing/AddPrinterDetails.qml:225
-#, fuzzy
 msgid "Choose driver"
-msgstr "네트워크 선택하기:"
+msgstr "드라이버 선택"
 
 #: plugins/printing/AddPrinterDetails.qml:227
 msgid "Select printer from database"
-msgstr ""
+msgstr "데이터 베이스에서 프린터 선택"
 
 #: plugins/printing/AddPrinterDetails.qml:228
 msgid "Provide PPD file"
-msgstr ""
+msgstr "PPD 파일 불러오기"
 
 #: plugins/printing/AddPrinterDetails.qml:235
 msgid "Filter drivers"
-msgstr ""
+msgstr "필터 드라이버"
 
 #: plugins/printing/AddPrinterDetails.qml:304
 msgid "PPD file"
-msgstr ""
+msgstr "PPD 파일"
 
 #: plugins/printing/PageComponent.qml:32
-#, fuzzy
 msgid "Printing"
-msgstr "프린터"
+msgstr "프린트중"
 
 #: plugins/printing/PageComponent.qml:45
 msgid "Manager Printer Jobs"
-msgstr ""
+msgstr "프린터 작업 관리자"
 
 #: plugins/printing/PageComponent.qml:106
 msgid "Default printer"
-msgstr ""
+msgstr "기본 프린터"
 
 #: plugins/printing/PageComponent.qml:107
 msgid "Configured printers"
-msgstr ""
+msgstr "프린터 설정"
 
 #: plugins/printing/PageComponent.qml:115
 msgid "Discovered printers"
-msgstr ""
+msgstr "발견된 프린터"
 
 #: plugins/printing/PageComponent.qml:136
 msgid "Delete"
@@ -1467,148 +1412,137 @@ msgstr "삭제"
 #: plugins/printing/PageComponent.qml:149
 #: plugins/printing/printer-sub-pages/Policies.qml:50
 msgid "Set as Default"
-msgstr ""
+msgstr "기본으로 설정"
 
 #: plugins/printing/PageComponent.qml:190
 msgid "There are no printers configured yet."
-msgstr ""
+msgstr "설정된 프린터 없음."
 
 #: plugins/printing/Printer.qml:42
-#, fuzzy
 msgid "Printer status"
-msgstr "프린터"
+msgstr "프린터 상태"
 
 #: plugins/printing/Printer.qml:43
-#, fuzzy
 msgid "General settings"
-msgstr "시스템 설정"
+msgstr "기본 설정"
 
 #: plugins/printing/Printer.qml:44
 msgid "Policies"
-msgstr ""
+msgstr "정책"
 
 #: plugins/printing/Printer.qml:47
-#, fuzzy
 msgid "Copies and pages"
-msgstr "날짜와 시간"
+msgstr "복사본 및 페이지"
 
 #: plugins/printing/PrinterConnection.qml:67
 msgid "Host"
-msgstr ""
+msgstr "호스트"
 
 #: plugins/printing/printer-sub-pages/CopiesAndPages.qml:26
 msgid "Copies"
-msgstr ""
+msgstr "복사본"
 
 #: plugins/printing/printer-sub-pages/CopiesAndPages.qml:46
 msgid "Paper size"
-msgstr ""
+msgstr "용지 크기"
 
 #: plugins/printing/printer-sub-pages/GeneralSettings.qml:43
 msgid "Duplex"
-msgstr ""
+msgstr "앙면"
 
 #: plugins/printing/printer-sub-pages/GeneralSettings.qml:59
-#, fuzzy
 msgid "Color model"
-msgstr "개발자 모드"
+msgstr "색상 모델"
 
 #: plugins/printing/printer-sub-pages/GeneralSettings.qml:75
 msgid "Quality"
-msgstr ""
+msgstr "화질"
 
 #: plugins/printing/printer-sub-pages/Policies.qml:27
-#, fuzzy
 msgid "Enabled"
-msgstr "사용"
+msgstr "활성화"
 
 #: plugins/printing/printer-sub-pages/Policies.qml:46
 msgid "Default"
-msgstr ""
+msgstr "기본"
 
 #: plugins/printing/printer-sub-pages/Policies.qml:47
 msgid "This is the default printer."
-msgstr ""
+msgstr "기본 프린터 입니다."
 
 #: plugins/printing/printer-sub-pages/Policies.qml:60
 msgid "Accepting jobs"
-msgstr ""
+msgstr "작업 수락"
 
 #: plugins/printing/printer-sub-pages/Policies.qml:69
 msgid "Shared"
-msgstr ""
+msgstr "공유됨"
 
 #: plugins/printing/printer-sub-pages/Status.qml:30
 msgid "Idle"
-msgstr ""
+msgstr "사용가능"
 
 #: plugins/printing/printer-sub-pages/Status.qml:32
 msgid "Aborted"
-msgstr ""
+msgstr "중단됨"
 
 #: plugins/printing/printer-sub-pages/Status.qml:34
-#, fuzzy
 msgid "Active"
 msgstr "활성화"
 
 #: plugins/printing/printer-sub-pages/Status.qml:36
 msgid "Stopped"
-msgstr ""
+msgstr "멈춤"
 
 #. TRANSLATORS: %1 is the overall state of the printer, %2 is a more
 #. detailed message from the printer itself.
 #: plugins/printing/printer-sub-pages/Status.qml:40
 #, qt-format
 msgid "%1 — %2"
-msgstr ""
+msgstr "%1 — %2"
 
 #: plugins/printing/printer-sub-pages/Status.qml:43
-#, fuzzy
 msgid "No messages"
-msgstr "메시지"
+msgstr "메시지 없음"
 
 #: plugins/printing/printer-sub-pages/Status.qml:48
 msgid "Jobs"
-msgstr ""
+msgstr "작업 중"
 
 #: plugins/printing/printer-sub-pages/Status.qml:53
 msgid "Manage Print Jobs"
-msgstr ""
+msgstr "프린터 작업 관리"
 
 #: plugins/printing/printer-sub-pages/Status.qml:78
-#, fuzzy
 msgid "Address"
 msgstr "주소"
 
 #: plugins/printing/printer-sub-pages/Status.qml:84
-#, fuzzy
 msgid "Model"
 msgstr "모뎀"
 
 #: plugins/printing/printer-sub-pages/Status.qml:85
 msgid "Local Raw Printer"
-msgstr ""
+msgstr "로컬 원본 프린터"
 
 #: plugins/printing/printer-sub-pages/Status.qml:88
 msgid "Print test page"
-msgstr ""
+msgstr "테스트 페이지 인쇄"
 
 #: plugins/reset/EraseEverything.qml:41 plugins/reset/PageComponent.qml:116
-#, fuzzy
 msgid ""
 "All documents, saved games, settings, and other items will be permanently "
 "deleted from this device."
-msgstr ""
-"모든 문서와 저장된 게임, 설정 그리고 기타 다른 항목들이 영구히 지워집니다."
+msgstr "이 장치에서 모든 문서, 저장된 게임, 설정 및 기타 항목이 영구적으로 "
+"삭제됩니다."
 
 #: plugins/reset/EraseEverything.qml:44
 msgid "Erase & Reset Everything"
 msgstr "전부 지우고 초기화"
 
 #: plugins/reset/PageComponent.qml:35
-#, fuzzy
 msgid "Reset device"
-msgstr "장치"
+msgstr "장치 초기화"
 
 #: plugins/reset/PageComponent.qml:76 plugins/reset/ResetLauncherHome.qml:44
 msgid "Reset Launcher"
@@ -1620,18 +1554,15 @@ msgstr "런처의 내용을 처음 상태로 초기화합니다."
 
 #: plugins/reset/PageComponent.qml:92
 msgid "Reset all system settings…"
-msgstr "모든 시스템 설정 초기화..."
+msgstr "모든 시스템 설정 초기화…"
 
 #: plugins/reset/PageComponent.qml:101 plugins/reset/ResetAllSettings.qml:29
 msgid ""
 "The contents and layout of the launcher, and the filters in the home screen "
 "will be returned to their original settings."
-msgstr ""
-"런쳐의 내용, 레이아웃, 그리고 홈스크린의 필터들이 모두 초기 설정으로 복원 됩"
-"니다."
+msgstr "런쳐의 내용, 레이아웃, 그리고 홈화면 필터들이 모두 초기 설정으로 복원 됩니다."
 
 #: plugins/reset/PageComponent.qml:108
-#, fuzzy
 msgid "Erase & Reset All"
 msgstr "전부 지우고 초기화"
 
@@ -1644,14 +1575,12 @@ msgid "Silent Mode"
 msgstr "방해 금지 모드"
 
 #: plugins/sound/PageComponent.qml:100
-#, fuzzy
-#| msgid "Ringer:"
 msgid "Ringer volume:"
-msgstr "발신자:"
+msgstr "벨소리 볼륨:"
 
 #: plugins/sound/PageComponent.qml:142
 msgid "High volume can damage your hearing."
-msgstr ""
+msgstr "높은 볼륨은 청력을 손상시킬 수 있습니다."
 
 #: plugins/sound/PageComponent.qml:150
 msgid "Phone calls:"
@@ -1662,7 +1591,6 @@ msgid "Ringtone"
 msgstr "벨소리"
 
 #: plugins/sound/PageComponent.qml:178
-#, fuzzy
 msgid "Vibrate on ring"
 msgstr "전화 수신 시 진동하기"
 
@@ -1671,23 +1599,20 @@ msgid "Vibrate in Silent Mode"
 msgstr "조용히 모드에서 진동하기"
 
 #: plugins/sound/PageComponent.qml:205
-#, fuzzy
 msgid "Dialpad tones"
-msgstr "다이얼패드 소리"
+msgstr "다이얼 소리"
 
 #: plugins/sound/PageComponent.qml:214
 msgid "Messages:"
 msgstr "메시지:"
 
 #: plugins/sound/PageComponent.qml:220 plugins/sound/PageComponent.qml:226
-#, fuzzy
-#| msgid "Vibrate with message sound"
 msgid "Message sound"
-msgstr "메세지 도착음과 같이 진동하기"
+msgstr "메시지 소리"
 
 #: plugins/sound/PageComponent.qml:243
 msgid "Vibrate with message sound"
-msgstr "메세지 도착음과 같이 진동하기"
+msgstr "메시지 도착음과 같이 진동하기"
 
 #: plugins/sound/PageComponent.qml:262
 msgid "Other sounds:"
@@ -1698,25 +1623,20 @@ msgid "Lock sound"
 msgstr "잠금 소리"
 
 #: plugins/sound/PageComponent.qml:299
-#, fuzzy
 msgid "Other vibrations"
-msgstr "진동"
+msgstr "기타 진동"
 
 #: plugins/sound/SoundsList.qml:132
-#, fuzzy
-#| msgid "Vibrate with message sound"
 msgid "Custom message sound"
-msgstr "메세지 도착음과 같이 진동하기"
+msgstr "사용자 지정 메시지 소리"
 
 #: plugins/sound/SoundsList.qml:132
-#, fuzzy
 msgid "Custom Ringtone"
-msgstr "벨소리"
+msgstr "사용자 지정 벨소리"
 
 #: plugins/sound/SoundsList.qml:213
-#, fuzzy
 msgid "Choose from"
-msgstr "네트워크 선택하기:"
+msgstr "선택하기"
 
 #: plugins/time-date/ChooseTimeZone.qml:30
 msgid "Time zone"
@@ -1742,7 +1662,7 @@ msgstr "현재 위치를 입력하십시오."
 
 #: plugins/time-date/ChooseTimeZone.qml:132
 msgid "No matching place"
-msgstr "맞는 장소가 없습니다."
+msgstr "맞는 장소가 없습니다"
 
 #: plugins/time-date/PageComponent.qml:31
 msgid "Time and Date"
@@ -1769,51 +1689,46 @@ msgid "Date"
 msgstr "날짜"
 
 #: plugins/vpn/PageComponent.qml:31
-#, fuzzy
 msgid "VPN"
-msgstr "APN"
+msgstr "VPN"
 
 #: plugins/vpn/PageComponent.qml:76
 msgid ""
 "To add a VPN configuration, download its config file or configure it "
 "manually."
-msgstr ""
+msgstr "VPN 구성을 추가하려면 구성 파일을 다운로드하거나 수동으로 구성하세요."
 
 #: plugins/vpn/PageComponent.qml:82
 msgid "Add Manual Configuration…"
-msgstr ""
+msgstr "수동 구성 추가…"
 
 #: plugins/vpn/PageComponent.qml:117
-#, fuzzy
 msgid "VPN reconnection required."
-msgstr "연결 공유 서비스 동작에 실패했습니다"
+msgstr "VPN 재연결이 필요합니다."
 
 #: plugins/vpn/PageComponent.qml:118
-#, fuzzy
 msgid "You need to reconnect for changes to have an effect."
-msgstr "바꾼 내용을 적용하려면 전화를 다시 시작해야 합니다."
+msgstr "바뀐 내용을 적용하려면 전화를 다시 시작해야 합니다."
 
 #: plugins/wifi/CertDialog.qml:22
 msgid "Add certificate?"
-msgstr ""
+msgstr "인증서를 추가합니까?"
 
 #: plugins/wifi/CertDialog.qml:24
 msgid "Add key?"
-msgstr ""
+msgstr "키를 추가합니까?"
 
 #: plugins/wifi/CertDialog.qml:26
 msgid "Add pac file?"
-msgstr ""
+msgstr "pac파일을 추가 합니까?"
 
 #: plugins/wifi/CertDialog.qml:36
-#, fuzzy
 msgid "Content:"
-msgstr "계속"
+msgstr "내용:"
 
 #: plugins/wifi/CertDialog.qml:49
-#, fuzzy
 msgid "No data available."
-msgstr "사용 가능한 업데이트"
+msgstr "데이터 없음."
 
 #: plugins/wifi/CertDialog.qml:74
 msgid "Save"
@@ -1837,7 +1752,7 @@ msgstr "장치를 관리하지 않음"
 
 #: plugins/wifi/Common.qml:44
 msgid "The device could not be readied for configuration"
-msgstr "장치를 설정할 준비를 할 수 없습니다."
+msgstr "설정을 위해 장치를 준비할 수 없습니다."
 
 #: plugins/wifi/Common.qml:46
 msgid ""
@@ -1846,11 +1761,11 @@ msgstr "IP 설정은 예약할 수 없습니다.(사용할 수 있는 주소 없
 
 #: plugins/wifi/Common.qml:48
 msgid "The IP configuration is no longer valid"
-msgstr "IP 설정이 더이상 유효하지 않습니다."
+msgstr "IP 설정이 더 이상 유효하지 않습니다"
 
 #: plugins/wifi/Common.qml:50
 msgid "Your authentication details were incorrect"
-msgstr "사용자 인증의 자세한 내용이 올바르지 않습니다."
+msgstr "인증 세부 정보가 잘못되었습니다"
 
 #: plugins/wifi/Common.qml:52
 msgid "802.1X supplicant disconnected"
@@ -1866,7 +1781,7 @@ msgstr "802.1X 요청자 실패"
 
 #: plugins/wifi/Common.qml:58
 msgid "802.1X supplicant took too long to authenticate"
-msgstr "802.1X 요청자가 인증에 너무 오래 걸렸습니다."
+msgstr "802.1X 요청자 인증하는 데 너무 오랜 시간이 걸렸습니다"
 
 #: plugins/wifi/Common.qml:60
 msgid "DHCP client failed to start"
@@ -1890,55 +1805,55 @@ msgstr "연결 공유 서비스 동작에 실패했습니다"
 
 #: plugins/wifi/Common.qml:70
 msgid "Necessary firmware for the device may be missing"
-msgstr "장치 구동에 필요한 펌웨어가 없을 수 있습니다."
+msgstr "장치에 필요한 펌웨어가 누락될 수 있습니다"
 
 #: plugins/wifi/Common.qml:72
 msgid "The device was removed"
-msgstr "장치를 제거했습니다."
+msgstr "장치를 제거했습니다"
 
 #: plugins/wifi/Common.qml:74
 msgid "NetworkManager went to sleep"
-msgstr "네트워크 관리자가 절전 모드에 들어갔습니다."
+msgstr "네트워크 관리자가 절전 모드에 들어갔습니다.\\"
 
 #: plugins/wifi/Common.qml:76
 msgid "The device's active connection disappeared"
-msgstr "장치의 활성 연결이 사라졌습니다."
+msgstr "장치의 활성 연결이 사라졌습니다"
 
 #: plugins/wifi/Common.qml:78
 msgid "Device disconnected by user or client"
-msgstr "사용자나 클라이언트가 장치 연결을 해제했습니다."
+msgstr "사용자나 클라이언트가 장치 연결을 해제했습니다"
 
 #: plugins/wifi/Common.qml:80
 msgid "The device's existing connection was assumed"
-msgstr "장치의 기존 연결이 존재하는 것으로 추정했습니다."
+msgstr "장치의 기존 연결이 존재하는 것으로 추정했습니다"
 
 #: plugins/wifi/Common.qml:82
 msgid "The supplicant is now available"
-msgstr "요청자를 사용할 수 있습니다."
+msgstr "요청자를 사용할 수 있습니다"
 
 #: plugins/wifi/Common.qml:84
 msgid "The modem could not be found"
-msgstr "모뎀을 찾을 수 없습니다."
+msgstr "모뎀을 찾을 수 없습니다"
 
 #: plugins/wifi/Common.qml:86
 msgid "The Bluetooth connection failed or timed out"
-msgstr "블루투스에 연결할 수 없거나 시간이 초과했습니다."
+msgstr "블루투스에 연결할 수 없거나 시간이 초과되었습니다"
 
 #: plugins/wifi/Common.qml:88
 msgid "A dependency of the connection failed"
-msgstr "연결 의존성을 해결할 수 없습니다."
+msgstr "연결 의존성을 해결할 수 없습니다"
 
 #: plugins/wifi/Common.qml:90
 msgid "ModemManager is unavailable"
-msgstr "모뎀 관리자를 사용할 수 없습니다."
+msgstr "모뎀 관리자를 사용할 수 없습니다"
 
 #: plugins/wifi/Common.qml:92
 msgid "The Wi-Fi network could not be found"
-msgstr "와이파이 네트워크를 찾을 수 없습니다."
+msgstr "와이파이 네트워크를 찾을 수 없습니다"
 
 #: plugins/wifi/Common.qml:94
 msgid "A secondary connection of the base connection failed"
-msgstr "기초 연결의 보조 연결을 사용할 수 없습니다."
+msgstr "기초 연결의 보조 연결을 사용할 수 없습니다"
 
 #: plugins/wifi/NetworkDetails.qml:38
 msgid "Network details"
@@ -1953,7 +1868,6 @@ msgid "Password"
 msgstr "비밀번호"
 
 #: plugins/wifi/NetworkDetails.qml:99 plugins/wifi/NetworkDetailsBrief.qml:55
-#, fuzzy
 msgid "Forget this network"
 msgstr "네트워크를 저장하지 않기"
 
@@ -1971,7 +1885,7 @@ msgstr "네트워크 이름"
 
 #: plugins/wifi/OtherNetwork.qml:296
 msgid "SSID"
-msgstr ""
+msgstr "SSID"
 
 #: plugins/wifi/OtherNetwork.qml:305
 msgid "Security"
@@ -1982,9 +1896,8 @@ msgid "WPA & WPA2 Personal"
 msgstr "WPA-개인 또는 WPA2-개인"
 
 #: plugins/wifi/OtherNetwork.qml:318
-#, fuzzy
 msgid "WPA & WPA2 Enterprise"
-msgstr "WPA-개인 또는 WPA2-개인"
+msgstr "WPA-개인 또는 WPA2-회사"
 
 #: plugins/wifi/OtherNetwork.qml:319
 msgid "WEP"
@@ -1992,28 +1905,27 @@ msgstr "WEP"
 
 #: plugins/wifi/OtherNetwork.qml:320
 msgid "Dynamic WEP (802.1x)"
-msgstr ""
+msgstr "동적 WEP (802.1x)"
 
 #: plugins/wifi/OtherNetwork.qml:321
 msgid "LEAP"
-msgstr ""
+msgstr "LEAP"
 
 #: plugins/wifi/OtherNetwork.qml:330
 msgid "This network is insecure!"
-msgstr ""
+msgstr "이 네트워크는 안전하지 않습니다!"
 
 #: plugins/wifi/OtherNetwork.qml:336
-#, fuzzy
 msgid "Authentication"
-msgstr "알림"
+msgstr "인증"
 
 #: plugins/wifi/OtherNetwork.qml:361
 msgid "Inner authentication"
-msgstr ""
+msgstr "내부 인증"
 
 #: plugins/wifi/OtherNetwork.qml:394
 msgid "CA certificate"
-msgstr ""
+msgstr "CA 인증서"
 
 #. TRANSLATORS: %1 is the name of a certificate file.
 #. The ellipsis indicates that the file name has been
@@ -2021,14 +1933,14 @@ msgstr ""
 #: plugins/wifi/OtherNetwork.qml:448
 #, qt-format
 msgid "%1…"
-msgstr ""
+msgstr "%1…"
 
 #: plugins/wifi/OtherNetwork.qml:456 plugins/wifi/OtherNetwork.qml:573
 #: plugins/wifi/certhandler.cpp:106 plugins/wifi/certhandler.cpp:141
 #: plugins/wifi/certhandler.cpp:193 plugins/wifi/certhandler.cpp:225
 #: plugins/wifi/certhandler.cpp:290 plugins/wifi/certhandler.cpp:319
 msgid "Choose…"
-msgstr ""
+msgstr "선택…"
 
 #. TRANSLATORS: The first position is the name of
 #. the organization that has issued the certificate.
@@ -2038,7 +1950,7 @@ msgstr ""
 #: plugins/wifi/OtherNetwork.qml:463
 #, qt-format
 msgid "%1…, Exp.: %2"
-msgstr ""
+msgstr "%1…, 만료일: %2"
 
 #. TRANSLATORS: The first position is the name of
 #. the organization that has issued the certificate.
@@ -2047,19 +1959,19 @@ msgstr ""
 #: plugins/wifi/OtherNetwork.qml:471
 #, qt-format
 msgid "%1, Exp.: %2"
-msgstr ""
+msgstr "%1…, 만료일: %2"
 
 #: plugins/wifi/OtherNetwork.qml:492
 msgid "Using certificates is recommended as it increases security."
-msgstr ""
+msgstr "인증서 사용은 보안을 높이기 때문에 권장됩니다."
 
 #: plugins/wifi/OtherNetwork.qml:510
 msgid "Client certificate"
-msgstr ""
+msgstr "클라이언트 인증서"
 
 #: plugins/wifi/OtherNetwork.qml:552
 msgid "User private key"
-msgstr ""
+msgstr "비밀 키 사용"
 
 #. TRANSLATORS: The first position is the type of
 #. private key, second the key algorithm, and third the
@@ -2067,60 +1979,55 @@ msgstr ""
 #: plugins/wifi/OtherNetwork.qml:577
 #, qt-format
 msgid "%1, %2, %3 bit"
-msgstr ""
+msgstr "%1, %2, %3 비트"
 
 #: plugins/wifi/OtherNetwork.qml:620
 msgid "Pac file"
-msgstr ""
+msgstr "PAC 파일"
 
 #: plugins/wifi/OtherNetwork.qml:670
 msgid "Pac provisioning"
-msgstr ""
+msgstr "PAC 프로비저닝"
 
 #: plugins/wifi/OtherNetwork.qml:684
-#, fuzzy
 msgid "Disabled"
 msgstr "사용 안 함"
 
 #: plugins/wifi/OtherNetwork.qml:685
 msgid "Anonymous"
-msgstr ""
+msgstr "익명"
 
 #: plugins/wifi/OtherNetwork.qml:686
 msgid "Authenticated"
-msgstr ""
+msgstr "인증됨"
 
 #: plugins/wifi/OtherNetwork.qml:687
 msgid "Both"
-msgstr ""
+msgstr "전부"
 
 #: plugins/wifi/OtherNetwork.qml:697
-#, fuzzy
 msgid "PEAP version"
-msgstr "버전"
+msgstr "PEAP 버전"
 
 #: plugins/wifi/OtherNetwork.qml:711
-#, fuzzy
 msgid "Version 0"
-msgstr "버전: "
+msgstr "버전 0"
 
 #: plugins/wifi/OtherNetwork.qml:712
-#, fuzzy
 msgid "Version 1"
-msgstr "버전: "
+msgstr "버전 1"
 
 #: plugins/wifi/OtherNetwork.qml:713
-#, fuzzy
 msgid "Automatic"
 msgstr "자동"
 
 #: plugins/wifi/OtherNetwork.qml:723
 msgid "Anonymous identity"
-msgstr ""
+msgstr "익명 식별"
 
 #: plugins/wifi/OtherNetwork.qml:750
 msgid "Identity"
-msgstr ""
+msgstr "식별"
 
 #: plugins/wifi/OtherNetwork.qml:752
 msgid "Username"
@@ -2128,16 +2035,15 @@ msgstr "사용자 이름"
 
 #: plugins/wifi/OtherNetwork.qml:782
 msgid "Private key password"
-msgstr ""
+msgstr "비밀 키 암호"
 
 #: plugins/wifi/OtherNetwork.qml:855
-#, fuzzy
 msgid "Remember password"
-msgstr "암호"
+msgstr "암호 기억"
 
 #: plugins/wifi/PageComponent.qml:129
 msgid "Connect to hidden network…"
-msgstr "숨긴 네트워크에 연결..."
+msgstr "숨겨진 네트워크에 연결…"
 
 #: plugins/wifi/PageComponent.qml:139 plugins/wifi/PreviousNetworks.qml:27
 msgid "Previous networks"
@@ -2148,17 +2054,16 @@ msgid "Clear"
 msgstr "비우기"
 
 #: plugins/wifi/certhandler.cpp:258
-#, fuzzy
 msgid "Private key"
-msgstr "사생활 보호"
+msgstr "비밀 키"
 
 #: plugins/wifi/certhandler.cpp:259
 msgid "Public key"
-msgstr ""
+msgstr "공개 키"
 
 #: plugins/wifi/certhandler.cpp:264
 msgid "Opaque"
-msgstr ""
+msgstr "불투명"
 
 #: src/qml/MainWindow.qml:198
 msgid "Search"
