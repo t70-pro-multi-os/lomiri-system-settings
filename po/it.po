@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-01-06 15:01+0700\n"
-"PO-Revision-Date: 2023-07-20 12:03+0000\n"
-"Last-Translator: Sylke Vicious <silkevicious@tuta.io>\n"
-"Language-Team: Italian <https://hosted.weblate.org/projects/lomiri/lomiri-"
-"system-settings/it/>\n"
+"PO-Revision-Date: 2024-03-03 21:21+0000\n"
+"Last-Translator: Ermete D'Oro <liberta-combattente@paranoici.org>\n"
+"Language-Team: Italian <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings/it/>\n"
 "Language: it\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.0-dev\n"
+"X-Generator: Weblate 5.5-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -85,7 +85,7 @@ msgstr "Numero di serie"
 #: plugins/wifi/certhandler.cpp:224 plugins/wifi/certhandler.cpp:289
 #: plugins/wifi/certhandler.cpp:318
 msgid "None"
-msgstr "Nessuna"
+msgstr "Nessuno"
 
 #: plugins/about/PageComponent.qml:128
 msgid "Wi-Fi address"
@@ -296,28 +296,23 @@ msgid "Background & Appearance"
 msgstr "Sfondo & Aspetto"
 
 #: plugins/background/MainPage.qml:97
-#, fuzzy
-#| msgid "Reset all system settings"
 msgid "Global theme settings:"
-msgstr "Ripristina tutte le impostazioni di sistema"
+msgstr "Impostazioni globali del tema:"
 
 #: plugins/background/MainPage.qml:101
-#, fuzzy
-#| msgid "Enabled"
 msgid "Enable dark mode"
-msgstr "Abilitato"
+msgstr "Abilita la modalità oscura"
 
 #: plugins/background/MainPage.qml:110
-#, fuzzy
-#| msgid "The device needs to restart for changes to take effect."
 msgid ""
 "Note: You may have to restart the applications for the change to take effect."
 msgstr ""
-"È necessario riavviare il dispositivo per rendere effettive le modifiche."
+"Nota: Potrebbe essere necessario riavviare le applicazioni affinché la "
+"modifica abbia effetto."
 
 #: plugins/background/MainPage.qml:116
 msgid "Visual effects:"
-msgstr ""
+msgstr "Effetti visivi:"
 
 #: plugins/background/MainPage.qml:120
 msgid "Enable blur effects"
@@ -417,7 +412,7 @@ msgstr "Ultima ricarica completa"
 
 #: plugins/battery/PageComponent.qml:274
 msgid "Fully charged"
-msgstr "Ricarica completa"
+msgstr "Completamente carico"
 
 #: plugins/battery/PageComponent.qml:301
 msgid "Show battery percentage in indicator"
@@ -425,7 +420,7 @@ msgstr "Mostra la percentuale della batteria nell'indicatore"
 
 #: plugins/battery/PageComponent.qml:313
 msgid "Show charging information on lock screen"
-msgstr ""
+msgstr "Mostra le informazioni sulla ricarica nella schermata di blocco"
 
 #: plugins/battery/PageComponent.qml:317
 msgid "Ways to reduce battery use:"
@@ -705,10 +700,8 @@ msgid "Searching…"
 msgstr "Ricerca in corso…"
 
 #: plugins/bluetooth/PageComponent.qml:269
-#, fuzzy
-#| msgid "Connected devices:"
 msgid "Paired devices:"
-msgstr "Dispositivi connessi:"
+msgstr "Dispositivi accoppiati:"
 
 #: plugins/bluetooth/PageComponent.qml:308
 msgid "Connect another device:"
@@ -1499,7 +1492,7 @@ msgstr "Abilitato"
 
 #: plugins/printing/printer-sub-pages/Policies.qml:46
 msgid "Default"
-msgstr "Predefinita"
+msgstr "Predefinito"
 
 #: plugins/printing/printer-sub-pages/Policies.qml:47
 msgid "This is the default printer."
