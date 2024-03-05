@@ -98,7 +98,18 @@ ItemPage {
             }
 
             SettingsListItems.Standard {
-                text: i18n.tr("Enable dark mode")
+                text: i18n.tr("Enable dark mode for the environment")
+                Switch {
+                    checked: !shellSettings.lightMode
+                    onClicked: shellSettings.lightMode = !checked
+                }
+                showDivider: false
+            }
+
+            ListItem.Divider {}
+
+            SettingsListItems.Standard {
+                text: i18n.tr("Enable dark mode for apps")
                 Switch {
                     checked: themeSettings.darkModeEnabled
                     onClicked: themeSettings.darkModeEnabled = checked
