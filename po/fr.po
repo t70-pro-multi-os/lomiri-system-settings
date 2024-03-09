@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-01-06 15:01+0700\n"
-"PO-Revision-Date: 2024-01-26 02:44+0000\n"
-"Last-Translator: Vlad Nirky <vlad.nirky@laposte.net>\n"
+"PO-Revision-Date: 2024-03-11 08:26+0000\n"
+"Last-Translator: saveurlinux <cosse@codelutin.com>\n"
 "Language-Team: French <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings/fr/>\n"
 "Language: fr\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.4-dev\n"
+"X-Generator: Weblate 5.5-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -26,7 +26,7 @@ msgstr "Paramètres du système"
 
 #: lomiri-system-settings.desktop.in:5
 msgid "Preferences;Settings;"
-msgstr "Préférences;Réglages;"
+msgstr "Préférences ;Réglages ;"
 
 #: lib/LomiriSystemSettingsPrivate/systemimage.cpp:231
 msgid "Can't cancel current request (can't contact service)"
@@ -167,19 +167,19 @@ msgstr "Photos"
 
 #: plugins/about/Storage.qml:128
 msgid "Documents"
-msgstr ""
+msgstr "Documents"
 
 #: plugins/about/Storage.qml:129
 msgid "Downloads"
-msgstr ""
+msgstr "Téléchargements"
 
 #: plugins/about/Storage.qml:130
 msgid "Anbox"
-msgstr ""
+msgstr "Anbox"
 
 #: plugins/about/Storage.qml:131
 msgid "Libertine"
-msgstr ""
+msgstr "Libertine"
 
 #: plugins/about/Storage.qml:132
 msgid "Other files"
@@ -216,7 +216,7 @@ msgstr "Détails de la version du système d'exploitation"
 
 #: plugins/about/Version.qml:60
 msgid "OS update channel"
-msgstr ""
+msgstr "Canal de mise à jour de l'OS"
 
 #: plugins/about/Version.qml:67
 msgid "OS build number"
@@ -224,7 +224,7 @@ msgstr "Numéro de la version du système d'exploitation"
 
 #: plugins/about/Version.qml:74
 msgid "Kernel"
-msgstr ""
+msgstr "Noyau"
 
 #: plugins/about/Version.qml:80
 msgid "Build ABI"
@@ -290,49 +290,39 @@ msgid "Remove images…"
 msgstr "Supprimer les images…"
 
 #: plugins/background/MainPage.qml:37
-#, fuzzy
-#| msgid "Background"
 msgid "Background & Appearance"
-msgstr "Arrière-plan"
+msgstr "Apparence & Arrière-plan"
 
 #: plugins/background/MainPage.qml:97
-#, fuzzy
-#| msgid "Reset all system settings"
 msgid "Global theme settings:"
-msgstr "Réinitialiser tous les paramètres du système"
+msgstr "Réglages globaux du thème :"
 
 #: plugins/background/MainPage.qml:101
-#, fuzzy
-#| msgid "Enabled"
 msgid "Enable dark mode"
-msgstr "Activé"
+msgstr "Activer le mode sombre"
 
 #: plugins/background/MainPage.qml:110
-#, fuzzy
-#| msgid "The device needs to restart for changes to take effect."
 msgid ""
 "Note: You may have to restart the applications for the change to take effect."
-msgstr "L'appareil doit redémarrer pour que les changements prennent effet."
+msgstr ""
+"Remarque : il se peut que vous deviez redémarrer les applications pour que "
+"les modifications soient prises en compte."
 
 #: plugins/background/MainPage.qml:116
 msgid "Visual effects:"
-msgstr ""
+msgstr "Effets spéciaux :"
 
 #: plugins/background/MainPage.qml:120
 msgid "Enable blur effects"
-msgstr ""
+msgstr "Activer l'effet de flou"
 
 #: plugins/background/MainPage.qml:129
-#, fuzzy
-#| msgid "background"
 msgid "Background image:"
-msgstr "arrière-plan"
+msgstr "Image d'arrière-plan :"
 
 #: plugins/background/MainPage.qml:140
-#, fuzzy
-#| msgid "System Art"
 msgid "System art"
-msgstr "Art Système"
+msgstr "Fond d'écran système"
 
 #: plugins/background/MainPage.qml:154
 msgid "Custom"
@@ -352,11 +342,12 @@ msgstr "Valider"
 
 #: plugins/background/WallpaperGrid.qml:265
 msgid "Not possible"
-msgstr ""
+msgstr "Impossible"
 
 #: plugins/background/WallpaperGrid.qml:267
 msgid "The currently active background image cannot be deleted!"
 msgstr ""
+"L'image d'arrière-plan actuellement utilisée ne peut pas être supprimée !"
 
 #: plugins/background/WallpaperGrid.qml:270
 #: plugins/brightness/WifiDisplaysAlert.qml:38
@@ -424,15 +415,15 @@ msgstr "Complètement chargée"
 
 #: plugins/battery/PageComponent.qml:301
 msgid "Show battery percentage in indicator"
-msgstr ""
+msgstr "Affichage du pourcentage de la batterie dans l'indicateur"
 
 #: plugins/battery/PageComponent.qml:313
 msgid "Show charging information on lock screen"
-msgstr ""
+msgstr "Afficher les informations de charge sur l'écran de verrouillage"
 
 #: plugins/battery/PageComponent.qml:317
 msgid "Ways to reduce battery use:"
-msgstr "Façons de réduire l'utilisation de la batterie :"
+msgstr "Façons de réduire l'utilisation de la batterie :"
 
 #: plugins/battery/PageComponent.qml:321
 msgid "Display brightness"
@@ -482,11 +473,11 @@ msgstr "Bluetooth"
 
 #: plugins/battery/SleepValues.qml:68
 msgid "Lock the device when it's not in use:"
-msgstr "Verrouiller l'appareil lorsqu'il n'est pas utilisé :"
+msgstr "Verrouiller l'appareil lorsqu'il n'est pas utilisé :"
 
 #: plugins/battery/SleepValues.qml:69
 msgid "Put the device to sleep when it is not in use:"
-msgstr "Mettre l'appareil en veille lorsqu'il n'est pas utilisé :"
+msgstr "Mettre l'appareil en veille lorsqu'il n'est pas utilisé :"
 
 #. TRANSLATORS: %1 is the number of seconds
 #: plugins/battery/SleepValues.qml:81
@@ -520,7 +511,7 @@ msgstr "Demande d'autorisation d'appairage via Bluetooth"
 msgid ""
 "The device %1 wants to pair with this device. Do you want to allow this?"
 msgstr ""
-"L'appareil %1 veut s’appairer avec cet appareil. Voulez-vous autoriser ceci ?"
+"L'appareil %1 veut s’appairer avec cet appareil. Voulez-vous autoriser ceci ?"
 
 #: plugins/bluetooth/AuthorizationRequestDialog.qml:39
 msgid "Allow"
@@ -714,7 +705,7 @@ msgstr "Recherche…"
 #, fuzzy
 #| msgid "Connected devices:"
 msgid "Paired devices:"
-msgstr "Appareils connectés :"
+msgstr "Appareils connectés :"
 
 #: plugins/bluetooth/PageComponent.qml:308
 msgid "Connect another device:"
@@ -750,10 +741,8 @@ msgid "Brightness"
 msgstr "Luminosité"
 
 #: plugins/brightness/PageComponent.qml:77
-#, fuzzy
-#| msgid "Display brightness"
 msgid "Display brightness:"
-msgstr "Luminosité d'affichage"
+msgstr "Luminosité d'affichage :"
 
 #: plugins/brightness/PageComponent.qml:115
 msgid "Adjust automatically"
@@ -764,10 +753,8 @@ msgid "Brightens and dims the display to suit the surroundings."
 msgstr "Augmente et diminue la luminosité pour s'adapter à l'environnement."
 
 #: plugins/brightness/PageComponent.qml:137
-#, fuzzy
-#| msgid "Display"
 msgid "Display:"
-msgstr "Affichage"
+msgstr "Affichage:"
 
 #: plugins/brightness/PageComponent.qml:143
 msgid "External display"
@@ -831,19 +818,20 @@ msgstr "Appuyez deux fois n'importe où sur l'écran pour réveiller l'appareil.
 
 #: plugins/gestures/PageComponent.qml:92
 msgid "Edge drag areas width:"
-msgstr ""
+msgstr "Largeur des zones de glissements :"
 
 #: plugins/gestures/PageComponent.qml:106
-#, fuzzy, qt-format
-#| msgid "Current layouts:"
+#, qt-format
 msgid "Current value: %1"
-msgstr "Agencements actuels :"
+msgstr "Valeur actuelle : %1"
 
 #: plugins/gestures/PageComponent.qml:152
 msgid ""
 "With a higher value, the swipe area at the edges to trigger an action is "
 "wider. The default value is 2."
 msgstr ""
+"Avec une valeur plus élevée, la zone de balayage sur les bords pour "
+"déclencher une action est plus large. La valeur par défaut est 2."
 
 #: plugins/hotspot/HotspotSetup.qml:61
 msgid "Change Hotspot Setup"
@@ -862,10 +850,8 @@ msgid "Choose a name"
 msgstr "Choisissez un nom"
 
 #: plugins/hotspot/HotspotSetup.qml:166
-#, fuzzy
-#| msgid "Require a password (recommended):"
 msgid "Require a password (recommended)"
-msgstr "Demander un mot de passe (recommandé) :"
+msgstr "Demander un mot de passe (recommandé)"
 
 #: plugins/hotspot/HotspotSetup.qml:197 plugins/wifi/NetworkDetails.qml:87
 #: plugins/wifi/OtherNetwork.qml:819
@@ -1099,11 +1085,11 @@ msgstr "Sur de grands écrans :"
 
 #: plugins/launcher/PageComponent.qml:73
 msgid "Enable workspaces"
-msgstr ""
+msgstr "Activer les espaces de travail"
 
 #: plugins/launcher/PageComponent.qml:74
 msgid "Support for multiple virtual workspaces"
-msgstr ""
+msgstr "Prise en charge de plusieurs espaces de travail virtuels"
 
 #: plugins/launcher/PageComponent.qml:87
 msgid "Always show the launcher"
@@ -1213,7 +1199,7 @@ msgstr "NFC"
 #: plugins/notifications/CellBroadcast.qml:47
 #: plugins/notifications/PageComponent.qml:80
 msgid "Emergency Broadcast"
-msgstr ""
+msgstr "Diffusion d'urgence"
 
 #: plugins/notifications/CellBroadcast.qml:125
 #, fuzzy
@@ -1223,11 +1209,11 @@ msgstr "Le demandeur est maintenant disponible"
 
 #: plugins/notifications/CellBroadcast.qml:157
 msgid "Cell Broadcast Enabled"
-msgstr ""
+msgstr "Diffusion cellulaire activée"
 
 #: plugins/notifications/CellBroadcast.qml:157
 msgid "Cell Broadcast Disabled"
-msgstr ""
+msgstr "Diffusion cellulaire désactivée"
 
 #: plugins/notifications/CellBroadcast.qml:167
 #, fuzzy
@@ -1237,11 +1223,11 @@ msgstr "alertes"
 
 #: plugins/notifications/CellBroadcast.qml:173
 msgid "Receive emergency notifications"
-msgstr ""
+msgstr "Recevoir les notifications d'urgence"
 
 #: plugins/notifications/CellBroadcast.qml:186
 msgid "Extreme threats"
-msgstr ""
+msgstr "Menaces graves"
 
 #: plugins/notifications/CellBroadcast.qml:187
 msgid "Extreme threats to life and property"
@@ -1273,7 +1259,7 @@ msgstr ""
 
 #: plugins/notifications/CellBroadcast.qml:242
 msgid "Tests"
-msgstr ""
+msgstr "Tests"
 
 #: plugins/notifications/CellBroadcast.qml:243
 #, fuzzy
@@ -1409,7 +1395,7 @@ msgstr "Description"
 #: plugins/printing/AddPrinterDetails.qml:204
 #: plugins/printing/AddPrinterDetails.qml:211
 msgid "Optional"
-msgstr "Facultatif"
+msgstr "Optionnel"
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
@@ -1519,7 +1505,7 @@ msgstr "Activé"
 
 #: plugins/printing/printer-sub-pages/Policies.qml:46
 msgid "Default"
-msgstr "Par défaut"
+msgstr "Défaut"
 
 #: plugins/printing/printer-sub-pages/Policies.qml:47
 msgid "This is the default printer."
