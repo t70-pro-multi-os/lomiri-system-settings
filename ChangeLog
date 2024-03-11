@@ -1,6 +1,339 @@
+2024-03-11 Mike Gabriel
+
+        * Release 1.1.0 (HEAD -> main, tag: 1.1.0)
+
+2024-03-09 saveurlinux
+
+        * Translated using Weblate (French) (65f91c4a)
+
+2024-03-06 Giannis Vassilopoulos
+
+        * Translated using Weblate (Greek) (c0d95bb5)
+
+2024-03-02 Ermete D'Oro
+
+        * Translated using Weblate (Italian) (e21e51a3)
+
+2024-02-18 Temuri Doghonadze
+
+        * Translated using Weblate (Georgian) (6283100e)
+
+2024-02-17 Ivo Xavier
+
+        * Translated using Weblate (Portuguese) (30d9df92)
+
+2024-02-14 ancalina
+
+        * Translated using Weblate (Korean) (6a7792d1)
+
+2024-02-13 ancalina
+
+        * Translated using Weblate (Korean) (98a0559d)
+
+2024-02-11 ancalina
+
+        * Translated using Weblate (Korean) (aec0f9a6)
+
+2024-01-28 ButterflyOfFire
+
+        * Translated using Weblate (Kabyle) (ad39d8a8)
+
+2024-01-25 Vlad Nirky
+
+        * Translated using Weblate (French) (a88bd5c4)
+
+2024-01-21 Сергій
+
+        * Translated using Weblate (Ukrainian) (8ff3989c)
+
+2024-01-17 bittin1ddc447d824349b2
+
+        * Translated using Weblate (Swedish) (a7798eb4)
+
+2024-01-15 Allan Nordhøy
+
+        * Translated using Weblate (Norwegian Bokmål) (41ce88dc)
+
+2024-01-13 Heimen Stoffels
+
+        * Translated using Weblate (Dutch) (30468eae)
+
+2024-01-08 gallegonovato
+
+        * Translated using Weblate (Spanish) (9f79a108)
+
+2024-01-08 Jozef Mlich
+
+        * Translated using Weblate (Czech) (517c2d18)
+
+2024-01-06 gallegonovato
+
+        * Translated using Weblate (Spanish) (2abbbdae)
+
+2024-01-06 Mike Gabriel
+
+        * Translated using Weblate (German) (fcaae61e)
+
+2024-01-06 Adam Havelka
+
+        * Translated using Weblate (Czech) (9c9c737c)
+
+2024-01-06 Hosted Weblate
+
+        * Update translation files (92884e1b)
+
+2024-01-04 Adam Havelka
+
+        * Translated using Weblate (Czech) (85fae46c)
+
+2024-01-06 Mike Gabriel
+
+        * Merge branch 'personal/peat-psuwit/dont-translate-icon' into 'main'
+          (7641494f)
+
+2024-01-06 Ratchanan Srirattanamet
+
+        * po: update the .pot file (8b811c9b)
+        * po: prevent gettext from extracting Icon field in .desktop
+          (24d6b78e)
+
+2024-01-05 Ratchanan Srirattanamet
+
+        * Merge branch 'main' into 'main' (be7630c7)
+        * Background: Theme: don't link with LomiriSystemSettingsPrivate
+          (f37afc48)
+        * Background: update note for dark mode toggle (610b2112)
+
+2023-12-26 Muhammad
+
+        * Background: Theme: don't hardcode home path (f5bb8b09)
+
+2023-12-25 Muhammad
+
+        * Background: Introduce dark mode switch (590a3f82)
+
+2024-01-05 Ratchanan Srirattanamet
+
+        * Merge branch 'charging-information-toggle' into 'main' (2be594ce)
+
+2024-01-05 Muhammad
+
+        * Battery: rename gsetting;  showChargingInformation ->
+          showChargingInformationWhileLocked (2dc60dc4)
+
+2023-12-31 Muhammad
+
+        * Battery: add toggle for configuring charging information (44d3e32e)
+
+2024-01-05 Ratchanan Srirattanamet
+
+        * Merge branch 'upstream-accountsservice' into 'main' (43073e3d)
+
+2023-12-18 Brandon Boese
+
+        * Add flag to compile with ubuntu accountsservice (722fc6ce)
+
+2023-12-27 Serhii Horichenko
+
+        * Translated using Weblate (Ukrainian) (8fb6c763)
+
+2023-12-28 Ivo Xavier
+
+        * Translated using Weblate (Portuguese) (01861902)
+
+2023-12-31 phlostically
+
+        * Translated using Weblate (Esperanto) (42e42d25)
+
+2023-12-27 Weblate
+
+        * Added translation using Weblate (Chinese (Simplified)
+          (zh_LATN@pinyin)) (745a715f)
+        * Added translation using Weblate (Tamil (Sri Lanka)) (5dc485ed)
+        * Added translation using Weblate (German (Walser)) (e9f692f3)
+        * Added translation using Weblate (Meadow Mari) (26d16877)
+        * Added translation using Weblate (Crimean Tatar) (3ada2057)
+        * Added translation using Weblate (Chuvash) (7f9cfd49)
+        * Added translation using Weblate (Silesian) (94a76aeb)
+        * Added translation using Weblate (Latin) (ae058811)
+        * Added translation using Weblate (Venetian) (bc1f6ea9)
+        * Added translation using Weblate (Ossetian) (ed0e7859)
+        * Added translation using Weblate (Sami (Northern)) (fc19b50a)
+        * Added translation using Weblate (Greenlandic) (ece8c289)
+        * Added translation using Weblate (Assamese) (10ff020d)
+        * Added translation using Weblate (Haitian) (f5c519de)
+        * Added translation using Weblate (Cornish) (776ef67a)
+        * Added translation using Weblate (Frisian) (4148a6ce)
+        * Added translation using Weblate (Kashubian) (2f8ce4ce)
+        * Added translation using Weblate (Aragonese) (17781feb)
+        * Added translation using Weblate (Tibetan) (3d8b4b46)
+        * Added translation using Weblate (Filipino) (459012cc)
+        * Added translation using Weblate (Tigrinya) (1a602951)
+        * Added translation using Weblate (Tatar) (ba3fb5b2)
+
+2023-12-26 Weblate
+
+        * Added translation using Weblate (Italian (it_CARES)) (aee2f145)
+
+2023-12-20 bittin1ddc447d824349b2
+
+        * Translated using Weblate (Swedish) (d0c5860b)
+
+2023-12-20 Heimen Stoffels
+
+        * Translated using Weblate (Dutch) (71129781)
+
+2023-12-22 NPL
+
+        * Translated using Weblate (Japanese) (9e3ff4a9)
+
+2023-12-20 gallegonovato
+
+        * Translated using Weblate (Spanish) (10b694f4)
+
+2023-12-20 Daniel Frost
+
+        * Translated using Weblate (German) (88ee0468)
+
+2023-12-21 Jozef Mlich
+
+        * Translated using Weblate (Czech) (d3415e01)
+
+2023-12-25 Adam Havelka
+
+        * Translated using Weblate (Czech) (92ad2cb5)
+
+2023-12-19 Hosted Weblate
+
+        * Update translation files (4009a2c1)
+
+2023-12-18 Ivo Xavier
+
+        * Translated using Weblate (Portuguese) (5197ab88)
+
+2023-12-18 Eryk Michalak
+
+        * Translated using Weblate (Polish) (13193bc8)
+
+2023-12-19 Jozef Mlich
+
+        * Translated using Weblate (Czech) (dcd5fc7b)
+
+2023-12-19 Mike Gabriel
+
+        * po/: Update translation template. (7ddc5859)
+        * Merge branch 'bluetooth_reorder' into 'main' (f67105b5)
+
+2023-12-17 Luigi311
+
+        * Plugins: Bluetooth: Rename Connected to Paired (2c21b274)
+
+2023-12-13 Luigi311
+
+        * Plugins: Bluetooth: Set connection text and color (8799965c)
+        * Plugin: Bluetooth: Remove autoconnect and move into connected
+          (b1ea7d47)
+
+2023-12-13 Ratchanan Srirattanamet
+
+        * Merge branch 'fix_battery_condition_check' into 'main' (7c7e9ff4)
+
+2023-10-03 Luigi311
+
+        * Plugins: Battery: Use has history for battery primary condition
+          check (de7b4d9d)
+
+2023-12-11 Ratchanan Srirattanamet
+
+        * Merge branch 'ubports/focal_-_dt2w_persist' into 'main' (05836950)
+
+2023-12-05 Ratchanan Srirattanamet
+
+        * debian/control: versioned-depends on lomiri-schemas with new key
+          (85f129cf)
+
+2023-12-01 Lionel Duboeuf
+
+        * make use of gsetting to store the value for dt2w so it is
+          remembered (29e2533e)
+
+2023-12-04 Reza Almanda
+
+        * Translated using Weblate (Indonesian) (f2558643)
+
+2023-12-01 gallegonovato
+
+        * Translated using Weblate (Spanish) (d760dbd8)
+
+2023-12-01 Daniel Delgado Jiménez
+
+        * Translated using Weblate (Spanish) (3dd320f9)
+
+2023-12-01 Adam Havelka
+
+        * Translated using Weblate (Czech) (b4bba7ad)
+
+2023-12-05 Ratchanan Srirattanamet
+
+        * Merge branch 'dbusmock-fix' into 'main' (87ffe4bf)
+
+2023-12-04 Luca Weiss
+
+        * Pass missing parameter to dbusmock bluez PairDevice function
+          (b9aacd88)
+
+2023-12-01 Daniel Delgado Jiménez
+
+        * Translated using Weblate (Spanish) (482f6fef)
+
+2023-11-19 gallegonovato
+
+        * Translated using Weblate (Spanish) (bfd8bc2f)
+
+2023-11-08 gallegonovato
+
+        * Translated using Weblate (Spanish) (857ab2ef)
+
+2023-11-14 Ratchanan Srirattanamet
+
+        * Merge branch 'personal/lduboeuf/duplicate_signal' into 'main'
+          (908f6cae)
+
+2023-11-13 Lionel Duboeuf
+
+        * Remove duplicate signal connection (ffc964f7)
+
+2023-10-20 Lundrin
+
+        * Translated using Weblate (Hungarian) (2968405e)
+
+2023-10-18 Weblate
+
+        * Added translation using Weblate (Manx) (d3f60142)
+        * Added translation using Weblate (Corsican) (cc125525)
+        * Added translation using Weblate (Chechen) (9bebb7e9)
+        * Added translation using Weblate (Wolof) (7469d930)
+        * Added translation using Weblate (Uzbek) (37b95c10)
+        * Added translation using Weblate (Kyrgyz) (cf98adee)
+        * Added translation using Weblate (Kurdish) (c758ff05)
+        * Added translation using Weblate (Kannada) (686b6b96)
+        * Added translation using Weblate (Kazakh) (c2b9b885)
+        * Added translation using Weblate (Faroese) (01c22d2f)
+        * Added translation using Weblate (Nepali) (75a2541f)
+        * Added translation using Weblate (Norwegian Nynorsk) (07a31592)
+        * Added translation using Weblate (Swahili) (3f6089da)
+        * Added translation using Weblate (Odia) (3a1629c0)
+        * Added translation using Weblate (Bengali) (dfd30e9e)
+        * Added translation using Weblate (Estonian) (1058fee2)
+
+2023-10-11 Serhii Horichenko
+
+        * Translated using Weblate (Ukrainian) (e638bbb4)
+        * Translated using Weblate (Russian) (98d58a29)
+
 2023-10-15 Mike Gabriel
 
-        * Release 1.0.2 (HEAD -> main, tag: 1.0.2)
+        * Release 1.0.2 (666dfa4a) (tag: 1.0.2)
 
 2023-10-03 Mike Gabriel
 
