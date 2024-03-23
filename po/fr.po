@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-01-06 15:01+0700\n"
-"PO-Revision-Date: 2024-03-11 08:26+0000\n"
-"Last-Translator: saveurlinux <cosse@codelutin.com>\n"
+"PO-Revision-Date: 2024-03-24 06:22+0000\n"
+"Last-Translator: Steve <steve.kueffer.ch@gmail.com>\n"
 "Language-Team: French <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings/fr/>\n"
 "Language: fr\n"
@@ -228,7 +228,7 @@ msgstr "Noyau"
 
 #: plugins/about/Version.qml:80
 msgid "Build ABI"
-msgstr ""
+msgstr "Construire ABI"
 
 #: plugins/about/Version.qml:86
 msgid "UBports Image part"
@@ -702,8 +702,6 @@ msgid "Searching…"
 msgstr "Recherche…"
 
 #: plugins/bluetooth/PageComponent.qml:269
-#, fuzzy
-#| msgid "Connected devices:"
 msgid "Paired devices:"
 msgstr "Appareils connectés :"
 
@@ -1074,10 +1072,8 @@ msgid "All languages available:"
 msgstr "Toutes les langues disponibles :"
 
 #: plugins/launcher/PageComponent.qml:31
-#, fuzzy
-#| msgid "Reset Launcher"
 msgid "Desktop & Launcher"
-msgstr "Réinitialiser le lanceur"
+msgstr "Bureau & Lanceur"
 
 #: plugins/launcher/PageComponent.qml:65
 msgid "On large screens:"
@@ -1202,10 +1198,8 @@ msgid "Emergency Broadcast"
 msgstr "Diffusion d'urgence"
 
 #: plugins/notifications/CellBroadcast.qml:125
-#, fuzzy
-#| msgid "The supplicant is now available"
 msgid "Cell Broadcast is not available"
-msgstr "Le demandeur est maintenant disponible"
+msgstr "La Diffusion Cellulaire est indisponible"
 
 #: plugins/notifications/CellBroadcast.qml:157
 msgid "Cell Broadcast Enabled"
@@ -1216,10 +1210,8 @@ msgid "Cell Broadcast Disabled"
 msgstr "Diffusion cellulaire désactivée"
 
 #: plugins/notifications/CellBroadcast.qml:167
-#, fuzzy
-#| msgid "alerts"
 msgid "Alerts:"
-msgstr "alertes"
+msgstr "Alertes :"
 
 #: plugins/notifications/CellBroadcast.qml:173
 msgid "Receive emergency notifications"
@@ -1231,41 +1223,39 @@ msgstr "Menaces graves"
 
 #: plugins/notifications/CellBroadcast.qml:187
 msgid "Extreme threats to life and property"
-msgstr ""
+msgstr "Menaces extrêmes pour la vie et les biens"
 
 #: plugins/notifications/CellBroadcast.qml:200
 msgid "Severe threats"
-msgstr ""
+msgstr "Menaces sévères"
 
 #: plugins/notifications/CellBroadcast.qml:201
 msgid "Severe threats to life and property"
-msgstr ""
+msgstr "Menaces graves pour la vie et les biens"
 
 #: plugins/notifications/CellBroadcast.qml:214
 msgid "AMBER Alerts"
-msgstr ""
+msgstr "Alertes AMBER"
 
 #: plugins/notifications/CellBroadcast.qml:215
 msgid "Child abduction emergency bulletins"
-msgstr ""
+msgstr "Bulletins d'urgence sur les enlèvements d'enfants"
 
 #: plugins/notifications/CellBroadcast.qml:228
 msgid "Public safety messages"
-msgstr ""
+msgstr "Messages de sécurité publique"
 
 #: plugins/notifications/CellBroadcast.qml:229
 msgid "Recommended actions to save life and property"
-msgstr ""
+msgstr "Actions recommandées pour sauver des vies et des biens"
 
 #: plugins/notifications/CellBroadcast.qml:242
 msgid "Tests"
 msgstr "Tests"
 
 #: plugins/notifications/CellBroadcast.qml:243
-#, fuzzy
-#| msgid "alerts"
 msgid "Tests alerts"
-msgstr "alertes"
+msgstr "Alertes tests"
 
 #: plugins/notifications/ClickAppNotifications.qml:62
 #: plugins/notifications/PageComponent.qml:30
@@ -1619,10 +1609,8 @@ msgid "Silent Mode"
 msgstr "Mode silencieux"
 
 #: plugins/sound/PageComponent.qml:100
-#, fuzzy
-#| msgid "Ringer:"
 msgid "Ringer volume:"
-msgstr "Sonnerie :"
+msgstr "Volume de sonnerie :"
 
 #: plugins/sound/PageComponent.qml:142
 msgid "High volume can damage your hearing."
@@ -1653,10 +1641,8 @@ msgid "Messages:"
 msgstr "Messages :"
 
 #: plugins/sound/PageComponent.qml:220 plugins/sound/PageComponent.qml:226
-#, fuzzy
-#| msgid "Custom message sound"
 msgid "Message sound"
-msgstr "Alerte sonore personnalisée"
+msgstr "Alerte sonore"
 
 #: plugins/sound/PageComponent.qml:243
 msgid "Vibrate with message sound"
@@ -1965,10 +1951,8 @@ msgid "LEAP"
 msgstr "LEAP"
 
 #: plugins/wifi/OtherNetwork.qml:330
-#, fuzzy
-#| msgid "This network is insecure."
 msgid "This network is insecure!"
-msgstr "Ce réseau n'est pas sûr."
+msgstr "Ce réseau n'est pas sûr !"
 
 #: plugins/wifi/OtherNetwork.qml:336
 msgid "Authentication"
