@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-01-06 15:01+0700\n"
-"PO-Revision-Date: 2024-03-24 06:22+0000\n"
+"PO-Revision-Date: 2024-03-24 21:15+0000\n"
 "Last-Translator: Steve <steve.kueffer.ch@gmail.com>\n"
 "Language-Team: French <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings/fr/>\n"
@@ -562,7 +562,7 @@ msgstr "Déconnecté"
 
 #: plugins/bluetooth/DevicePage.qml:41 plugins/wifi/Common.qml:96
 msgid "Unknown"
-msgstr "Inconnu"
+msgstr "Inconnu(e)"
 
 #: plugins/bluetooth/DevicePage.qml:47
 msgid "Computer"
@@ -752,7 +752,7 @@ msgstr "Augmente et diminue la luminosité pour s'adapter à l'environnement."
 
 #: plugins/brightness/PageComponent.qml:137
 msgid "Display:"
-msgstr "Affichage:"
+msgstr "Affichage :"
 
 #: plugins/brightness/PageComponent.qml:143
 msgid "External display"
