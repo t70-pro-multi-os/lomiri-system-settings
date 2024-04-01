@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-01-06 15:01+0700\n"
-"PO-Revision-Date: 2023-04-22 21:43+0000\n"
-"Last-Translator: Lu Xu <oliver_lew@outlook.com>\n"
+"PO-Revision-Date: 2024-04-01 09:53+0000\n"
+"Last-Translator: 复予 <clonewith@qq.com>\n"
 "Language-Team: Chinese (Simplified) <https://hosted.weblate.org/projects/"
 "lomiri/lomiri-system-settings/zh_Hans/>\n"
 "Language: zh_CN\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 4.18-dev\n"
+"X-Generator: Weblate 5.5-dev\n"
 "X-Launchpad-Export-Date: 2015-07-24 05:41+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -162,19 +162,19 @@ msgstr "图片"
 
 #: plugins/about/Storage.qml:128
 msgid "Documents"
-msgstr ""
+msgstr "文档"
 
 #: plugins/about/Storage.qml:129
 msgid "Downloads"
-msgstr ""
+msgstr "下载"
 
 #: plugins/about/Storage.qml:130
 msgid "Anbox"
-msgstr ""
+msgstr "Anbox"
 
 #: plugins/about/Storage.qml:131
 msgid "Libertine"
-msgstr ""
+msgstr "Libertine"
 
 #: plugins/about/Storage.qml:132
 msgid "Other files"
@@ -211,7 +211,7 @@ msgstr "系统版本详情"
 
 #: plugins/about/Version.qml:60
 msgid "OS update channel"
-msgstr ""
+msgstr "OS 更新通道"
 
 #: plugins/about/Version.qml:67
 msgid "OS build number"
@@ -219,11 +219,11 @@ msgstr "系统版本号"
 
 #: plugins/about/Version.qml:74
 msgid "Kernel"
-msgstr ""
+msgstr "内核"
 
 #: plugins/about/Version.qml:80
 msgid "Build ABI"
-msgstr ""
+msgstr "构建 ABI"
 
 #: plugins/about/Version.qml:86
 msgid "UBports Image part"
@@ -284,59 +284,45 @@ msgid "Remove images…"
 msgstr "删除图片…"
 
 #: plugins/background/MainPage.qml:37
-#, fuzzy
-#| msgid "Background"
 msgid "Background & Appearance"
-msgstr "背景"
+msgstr "背景 & 外观"
 
 #: plugins/background/MainPage.qml:97
-#, fuzzy
-#| msgid "Reset all system settings"
 msgid "Global theme settings:"
-msgstr "重置全部系统设置"
+msgstr "全局主题设置："
 
 #: plugins/background/MainPage.qml:101
-#, fuzzy
-#| msgid "Enabled"
 msgid "Enable dark mode"
-msgstr "启用"
+msgstr "启用深色模式"
 
 #: plugins/background/MainPage.qml:110
-#, fuzzy
-#| msgid "The device needs to restart for changes to take effect."
 msgid ""
 "Note: You may have to restart the applications for the change to take effect."
-msgstr "设备需要重启以使改动生效。"
+msgstr "注意：您可能需要重启设备以使改动生效。"
 
 #: plugins/background/MainPage.qml:116
 msgid "Visual effects:"
-msgstr ""
+msgstr "视觉效果："
 
 #: plugins/background/MainPage.qml:120
 msgid "Enable blur effects"
-msgstr ""
+msgstr "启用模糊效果"
 
 #: plugins/background/MainPage.qml:129
-#, fuzzy
-#| msgid "background"
 msgid "Background image:"
-msgstr "背景"
+msgstr "背景图像："
 
 #: plugins/background/MainPage.qml:140
-#, fuzzy
-#| msgid "System"
 msgid "System art"
-msgstr "系统"
+msgstr "系统美术"
 
 #: plugins/background/MainPage.qml:154
 msgid "Custom"
 msgstr "自定义"
 
 #: plugins/background/MainPage.qml:214
-#, fuzzy
-#| msgid "Choose a connection"
 msgid "Choose application"
-msgstr "选择连接"
+msgstr "选择应用"
 
 #: plugins/background/Preview.qml:54
 msgid "Preview"
@@ -348,17 +334,17 @@ msgstr "设定"
 
 #: plugins/background/WallpaperGrid.qml:265
 msgid "Not possible"
-msgstr ""
+msgstr "不可能"
 
 #: plugins/background/WallpaperGrid.qml:267
 msgid "The currently active background image cannot be deleted!"
-msgstr ""
+msgstr "无法删除正在使用的背景图像！"
 
 #: plugins/background/WallpaperGrid.qml:270
 #: plugins/brightness/WifiDisplaysAlert.qml:38
 #: plugins/vpn/PageComponent.qml:123
 msgid "OK"
-msgstr "确定"
+msgstr "好的"
 
 #: plugins/battery/PageComponent.qml:35
 msgid "Battery"
@@ -417,11 +403,11 @@ msgstr "电已充满"
 
 #: plugins/battery/PageComponent.qml:301
 msgid "Show battery percentage in indicator"
-msgstr ""
+msgstr "在指示器中显示电量百分比"
 
 #: plugins/battery/PageComponent.qml:313
 msgid "Show charging information on lock screen"
-msgstr ""
+msgstr "在锁屏界面显示充电信息"
 
 #: plugins/battery/PageComponent.qml:317
 msgid "Ways to reduce battery use:"
@@ -693,10 +679,8 @@ msgid "Searching…"
 msgstr "搜索中…"
 
 #: plugins/bluetooth/PageComponent.qml:269
-#, fuzzy
-#| msgid "Connected devices:"
 msgid "Paired devices:"
-msgstr "已连接设备："
+msgstr "已配对设备："
 
 #: plugins/bluetooth/PageComponent.qml:308
 msgid "Connect another device:"
@@ -732,10 +716,8 @@ msgid "Brightness"
 msgstr "亮度"
 
 #: plugins/brightness/PageComponent.qml:77
-#, fuzzy
-#| msgid "Display brightness"
 msgid "Display brightness:"
-msgstr "亮度"
+msgstr "亮度："
 
 #: plugins/brightness/PageComponent.qml:115
 msgid "Adjust automatically"
@@ -746,10 +728,8 @@ msgid "Brightens and dims the display to suit the surroundings."
 msgstr "显示适合周围环境的亮度和暗度。"
 
 #: plugins/brightness/PageComponent.qml:137
-#, fuzzy
-#| msgid "display"
 msgid "Display:"
-msgstr "显示"
+msgstr "显示："
 
 #: plugins/brightness/PageComponent.qml:143
 msgid "External display"
@@ -800,36 +780,31 @@ msgid "There was an unknown error connecting to %1."
 msgstr "连接到 %1 有一个未知的错误。"
 
 #: plugins/gestures/PageComponent.qml:29
-#, fuzzy
-#| msgid "Pictures"
 msgid "Gestures"
-msgstr "图片"
+msgstr "手势"
 
 #: plugins/gestures/PageComponent.qml:58
-#, fuzzy
-#| msgid "Tap to click"
 msgid "Tap to wake"
-msgstr "按下点击"
+msgstr "点击唤醒"
 
 #: plugins/gestures/PageComponent.qml:78
 msgid "Double-tap anywhere on the screen to wake device."
-msgstr ""
+msgstr "双击屏幕任意位置以唤醒设备。"
 
 #: plugins/gestures/PageComponent.qml:92
 msgid "Edge drag areas width:"
-msgstr ""
+msgstr "边缘拖动区域宽度："
 
 #: plugins/gestures/PageComponent.qml:106
-#, fuzzy, qt-format
-#| msgid "Current layouts:"
+#, qt-format
 msgid "Current value: %1"
-msgstr "当前布局："
+msgstr "当前值：%1"
 
 #: plugins/gestures/PageComponent.qml:152
 msgid ""
 "With a higher value, the swipe area at the edges to trigger an action is "
 "wider. The default value is 2."
-msgstr ""
+msgstr "数值越高，边缘滑动触发操作的范围越宽。默认值为 2。"
 
 #: plugins/hotspot/HotspotSetup.qml:61
 msgid "Change Hotspot Setup"
@@ -848,10 +823,8 @@ msgid "Choose a name"
 msgstr "选择一个名称"
 
 #: plugins/hotspot/HotspotSetup.qml:166
-#, fuzzy
-#| msgid "Require a password (recommended):"
 msgid "Require a password (recommended)"
-msgstr "需要一个密码（推荐）："
+msgstr "需要密码（推荐）"
 
 #: plugins/hotspot/HotspotSetup.qml:197 plugins/wifi/NetworkDetails.qml:87
 #: plugins/wifi/OtherNetwork.qml:819
@@ -1032,7 +1005,7 @@ msgstr "双击空格键自动输入逗号。"
 
 #: plugins/language/PageComponent.qml:291
 msgid "Key magnifier"
-msgstr ""
+msgstr "按键放大器"
 
 #: plugins/language/PageComponent.qml:302 plugins/sound/PageComponent.qml:266
 msgid "Keyboard sound"
@@ -1071,10 +1044,8 @@ msgid "All languages available:"
 msgstr "所有可用的语言："
 
 #: plugins/launcher/PageComponent.qml:31
-#, fuzzy
-#| msgid "Reset Launcher"
 msgid "Desktop & Launcher"
-msgstr "重置启动器"
+msgstr "桌面 & 启动器"
 
 #: plugins/launcher/PageComponent.qml:65
 msgid "On large screens:"
@@ -1082,11 +1053,11 @@ msgstr "大屏幕："
 
 #: plugins/launcher/PageComponent.qml:73
 msgid "Enable workspaces"
-msgstr ""
+msgstr "启用工作区"
 
 #: plugins/launcher/PageComponent.qml:74
 msgid "Support for multiple virtual workspaces"
-msgstr ""
+msgstr "支持多个虚拟工作区"
 
 #: plugins/launcher/PageComponent.qml:87
 msgid "Always show the launcher"
@@ -1185,79 +1156,73 @@ msgstr "双击"
 
 #: plugins/nfc/PageComponent.qml:29 plugins/nfc/PageComponent.qml:47
 msgid "NFC"
-msgstr ""
+msgstr "NFC"
 
 #: plugins/notifications/CellBroadcast.qml:30
 #: plugins/notifications/CellBroadcast.qml:47
 #: plugins/notifications/PageComponent.qml:80
 msgid "Emergency Broadcast"
-msgstr ""
+msgstr "紧急广播"
 
 #: plugins/notifications/CellBroadcast.qml:125
-#, fuzzy
-#| msgid "The supplicant is now available"
 msgid "Cell Broadcast is not available"
-msgstr "客户端现已可用"
+msgstr "小区广播不可用"
 
 #: plugins/notifications/CellBroadcast.qml:157
 msgid "Cell Broadcast Enabled"
-msgstr ""
+msgstr "小区广播已启用"
 
 #: plugins/notifications/CellBroadcast.qml:157
 msgid "Cell Broadcast Disabled"
-msgstr ""
+msgstr "小区广播已禁用"
 
 #: plugins/notifications/CellBroadcast.qml:167
-#, fuzzy
-#| msgid "alerts"
 msgid "Alerts:"
-msgstr "警告"
+msgstr "警报："
 
 #: plugins/notifications/CellBroadcast.qml:173
 msgid "Receive emergency notifications"
-msgstr ""
+msgstr "接收紧急通知"
 
 #: plugins/notifications/CellBroadcast.qml:186
 msgid "Extreme threats"
-msgstr ""
+msgstr "极端威胁"
 
 #: plugins/notifications/CellBroadcast.qml:187
 msgid "Extreme threats to life and property"
-msgstr ""
+msgstr "对生命与财产的极端威胁"
 
 #: plugins/notifications/CellBroadcast.qml:200
 msgid "Severe threats"
-msgstr ""
+msgstr "严重威胁"
 
 #: plugins/notifications/CellBroadcast.qml:201
 msgid "Severe threats to life and property"
-msgstr ""
+msgstr "对生命与财产的严重威胁"
 
 #: plugins/notifications/CellBroadcast.qml:214
 msgid "AMBER Alerts"
-msgstr ""
+msgstr "AMBER 警报"
 
 #: plugins/notifications/CellBroadcast.qml:215
 msgid "Child abduction emergency bulletins"
-msgstr ""
+msgstr "儿童拐骗紧急公告"
 
 #: plugins/notifications/CellBroadcast.qml:228
 msgid "Public safety messages"
-msgstr ""
+msgstr "公共安全消息"
 
 #: plugins/notifications/CellBroadcast.qml:229
 msgid "Recommended actions to save life and property"
-msgstr ""
+msgstr "为保护生命与财产的建议行动"
 
 #: plugins/notifications/CellBroadcast.qml:242
 msgid "Tests"
-msgstr ""
+msgstr "测试"
 
 #: plugins/notifications/CellBroadcast.qml:243
-#, fuzzy
-#| msgid "alerts"
 msgid "Tests alerts"
-msgstr "警告"
+msgstr "测试警报"
 
 #: plugins/notifications/ClickAppNotifications.qml:62
 #: plugins/notifications/PageComponent.qml:30
@@ -1605,10 +1570,8 @@ msgid "Silent Mode"
 msgstr "静音模式"
 
 #: plugins/sound/PageComponent.qml:100
-#, fuzzy
-#| msgid "Ringer:"
 msgid "Ringer volume:"
-msgstr "铃声："
+msgstr "铃声音量："
 
 #: plugins/sound/PageComponent.qml:142
 msgid "High volume can damage your hearing."
@@ -1639,10 +1602,8 @@ msgid "Messages:"
 msgstr "信息："
 
 #: plugins/sound/PageComponent.qml:220 plugins/sound/PageComponent.qml:226
-#, fuzzy
-#| msgid "Vibrate with message sound"
 msgid "Message sound"
-msgstr "短信提示音并震动"
+msgstr "短信提示音"
 
 #: plugins/sound/PageComponent.qml:243
 msgid "Vibrate with message sound"
@@ -1661,10 +1622,8 @@ msgid "Other vibrations"
 msgstr "其它振动"
 
 #: plugins/sound/SoundsList.qml:132
-#, fuzzy
-#| msgid "Vibrate with message sound"
 msgid "Custom message sound"
-msgstr "短信提示音并震动"
+msgstr "自定义短信提示音"
 
 #: plugins/sound/SoundsList.qml:132
 msgid "Custom Ringtone"
@@ -1948,10 +1907,8 @@ msgid "LEAP"
 msgstr "LEAP"
 
 #: plugins/wifi/OtherNetwork.qml:330
-#, fuzzy
-#| msgid "This network is insecure."
 msgid "This network is insecure!"
-msgstr "这个网络不安全。"
+msgstr "此网络不安全！"
 
 #: plugins/wifi/OtherNetwork.qml:336
 msgid "Authentication"
