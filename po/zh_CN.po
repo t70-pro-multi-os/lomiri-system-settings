@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-01-06 15:01+0700\n"
-"PO-Revision-Date: 2024-04-01 13:51+0000\n"
+"PO-Revision-Date: 2024-04-19 06:03+0000\n"
 "Last-Translator: 复予 <clonewith@qq.com>\n"
 "Language-Team: Chinese (Simplified) <https://hosted.weblate.org/projects/"
 "lomiri/lomiri-system-settings/zh_Hans/>\n"
@@ -399,7 +399,7 @@ msgstr "最后一次充满"
 
 #: plugins/battery/PageComponent.qml:274
 msgid "Fully charged"
-msgstr "电已充满"
+msgstr "已充满"
 
 #: plugins/battery/PageComponent.qml:301
 msgid "Show battery percentage in indicator"
@@ -430,7 +430,7 @@ msgstr "闲置时休眠"
 #, qt-format
 msgid "After %1 second"
 msgid_plural "After %1 seconds"
-msgstr[0] "在 ％1 秒后"
+msgstr[0] "在 %1 秒后"
 
 #. TRANSLATORS: %1 is the number of minutes
 #: plugins/battery/PageComponent.qml:358 plugins/battery/PageComponent.qml:366
@@ -1912,7 +1912,7 @@ msgstr "此网络不安全！"
 
 #: plugins/wifi/OtherNetwork.qml:336
 msgid "Authentication"
-msgstr "验证"
+msgstr "认证"
 
 #: plugins/wifi/OtherNetwork.qml:361
 msgid "Inner authentication"
