@@ -166,7 +166,7 @@ QVariant CertificateListModel::data(const QModelIndex &index, int role) const {
     }
 
     const QString &row = CERTS_PATH+p->data[index.row()];
-    QList<QSslCertificate> certificate = QSslCertificate::fromPath(row, QSsl::Pem, QRegExp::Wildcard);
+    QList<QSslCertificate> certificate = QSslCertificate::fromPath(row, QSsl::Pem, QSslCertificate::PatternSyntax::Wildcard);
 
     switch(role) {
 
