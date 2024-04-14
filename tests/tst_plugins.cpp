@@ -55,7 +55,9 @@ void PluginsTest::testCategory()
 
     QSet<QString> expectedCategories;
     expectedCategories << "phone" << "network" << "misc" << "system";
-    QCOMPARE(manager.categories().toSet(), expectedCategories);
+    QList<QString> categories = manager.categories ();
+    QSet<QString> categoriesSet (categories.begin (), categories.end ());
+    QCOMPARE(categoriesSet, expectedCategories);
 
     QMap<QString, Plugin *> plugins = manager.plugins("phone");
     QCOMPARE(plugins.count(), 1);
@@ -69,7 +71,8 @@ void PluginsTest::testCategory()
     }
     QSet<QString> expectedNames;
     expectedNames << "Bluetooth" << "Wireless";
-    QCOMPARE(names.toSet(), expectedNames);
+    QSet<QString> namesSet (names.begin (), names.end ());
+    QCOMPARE(namesSet, expectedNames);
 }
 
 void PluginsTest::testName()
