@@ -151,6 +151,12 @@ Multi-Arch: same
 Depends:
  ${misc:Depends},
  ${shlibs:Depends},
+Breaks:
+ liblomirisystemsettingsprivate0,
+Replaces:
+ liblomirisystemsettingsprivate0,
+Provides:
+ liblomirisystemsettingsprivate0,
 Description: System Settings application for Lomiri - private library
  Lomiri-system-settings is the System Settings application used in Lomiri
  operating environment. it's designed for phones, tablets and convergent
