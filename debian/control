@@ -1,5 +1,5 @@
 Source: lomiri-system-settings
-Section: gnome
+Section: misc
 Priority: optional
 Maintainer: UBports developers <devs@ubports.com>
 Build-Depends:
@@ -30,35 +30,37 @@ Build-Depends:
  libqtdbustest1-dev <!nocheck>,
  libudev-dev,
  libupower-glib-dev,
- pkg-config,
+ pkgconf,
  python3-all:any,
- python3-dbus <!nocheck>,
+ python3-dbus (>= 0.30.2) <!nocheck>,
  python3-flake8 (>= 2.2.2-1ubuntu4) | python3-flake8:native <!nocheck>,
  python3-gi <!nocheck>,
  python3-pep8 <!nocheck>,
  python3-setuptools,
  python3:any <!nocheck>,
+ qml-module-lomiri-components <!nocheck>,
+ qml-module-lomiri-settings-components <!nocheck>,
+ qml-module-lomiri-settings-fingerprint <!nocheck>,
+ qml-module-lomiri-settings-menus <!nocheck>,
+ qml-module-lomiri-settings-vpn <!nocheck>,
+ qml-module-ofono (>=0.117~) <!nocheck>,
  qml-module-qtcontacts,
  qml-module-qtquick-layouts,
  qml-module-qtquick2 <!nocheck>,
  qml-module-qtsysteminfo (>= 5.0~),
  qml-module-qttest <!nocheck>,
- qml-module-lomiri-components <!nocheck>,
- qml-module-lomiri-settings-components <!nocheck>,
- qml-module-lomiri-settings-menus <!nocheck>,
- qml-module-lomiri-settings-vpn <!nocheck>,
  qtbase5-dev,
  qtbase5-private-dev <!nocheck>,
  qtdeclarative5-dev,
  qtdeclarative5-dev-tools,
- xauth <!nocheck>,
+ suru-icon-theme,
  xvfb <!nocheck>,
-Standards-Version: 3.9.6
+ xauth <!nocheck>,
+Standards-Version: 4.6.2
+Rules-Requires-Root: no
 Homepage: https://gitlab.com/ubports/core/lomiri-system-settings
 Vcs-Git: https://gitlab.com/ubports/core/lomiri-system-settings.git
 Vcs-Browser: https://gitlab.com/ubports/core/lomiri-system-settings
-X-Python3-Version: >= 3.2
-X-Ubuntu-Use-Langpack: yes
 
 Package: lomiri-system-settings
 Architecture: any
@@ -69,31 +71,31 @@ Depends:
  click | ubuntu-snappy-cli,
  gir1.2-glib-2.0,
  gsettings-desktop-schemas,
- lomiri-schemas (>= 0.1.4~),
 # TODO: migrate to Ayatana indicators
 # indicator-bluetooth (>> 0.0.6+13.10.20131010),
 # indicator-datetime,
 # indicator-power (>= 12.10.6+15.04.20150130),
  liblomirisystemsettings1 (= ${binary:Version}),
- libdeviceinfo0,
  lomiri-indicator-network,
  lomiri-keyboard-data,
+ lomiri-schemas,
  python3,
  python3-dbus,
  python3-gi,
  qmenumodel-qml,
  qml-module-gsettings1.0,
- qml-module-ofono (>=0.90~),
- qml-module-qt-labs-folderlistmodel,
- qml-module-qtmultimedia | qml-module-qtmultimedia-gles,
- qml-module-qtsysteminfo,
  qml-module-lomiri-components,
  qml-module-lomiri-components-extras,
  qml-module-lomiri-connectivity (>= 0.7.1),
  qml-module-lomiri-content,
  qml-module-lomiri-settings-components,
+ qml-module-lomiri-settings-fingerprint,
  qml-module-lomiri-settings-menus,
  qml-module-lomiri-settings-vpn,
+ qml-module-ofono (>=0.117~),
+ qml-module-qt-labs-folderlistmodel,
+ qml-module-qtmultimedia | qml-module-qtmultimedia-gles,
+ qml-module-qtsysteminfo,
  suru-icon-theme (>= 14.04+15.04.20150813~),
  lomiri-wallpapers,
  upower,
@@ -105,18 +107,12 @@ Suggests:
  system-image-dbus (>= 3.1),
  urfkill,
 Recommends:
- repowerd,
- lomiri-system-settings-online-accounts,
  lomiri-sounds,
-Conflicts:
- ubuntu-system-settings-example,
-Breaks:
- ubuntu-push-client (<<0.61),
-Replaces:
- ubuntu-push-client (<<0.61),
+ lomiri-system-settings-online-accounts,
+ repowerd,
 Description: System Settings application for Lomiri
  Lomiri-system-settings is the System Settings application used in Lomiri
- desktop environment. it's designed for phones, tablets and convergent
+ operating environment. it's designed for phones, tablets and convergent
  devices.
 
 Package: liblomirisystemsettings1
@@ -126,12 +122,9 @@ Multi-Arch: same
 Depends:
  ${misc:Depends},
  ${shlibs:Depends},
-Pre-Depends:
- dpkg (>= 1.15.6~),
- ${misc:Pre-Depends},
 Description: System Settings application for Lomiri - plug-in library
  Lomiri-system-settings is the System Settings application used in Lomiri
- desktop environment. it's designed for phones, tablets and convergent
+ operating environment. it's designed for phones, tablets and convergent
  devices.
  .
  This package contains the library used by settings plugins.
@@ -144,29 +137,23 @@ Depends:
  liblomirisystemsettings1 (= ${binary:Version}),
  ${misc:Depends},
  ${shlibs:Depends},
-Pre-Depends:
- dpkg (>= 1.15.6~),
- ${misc:Pre-Depends},
 Description: System Settings application for Lomiri - plug-in development files
  Lomiri-system-settings is the System Settings application used in Lomiri
- desktop environment. it's designed for phones, tablets and convergent
+ operating environment. it's designed for phones, tablets and convergent
  devices.
  .
  This package contains the plug-in library's development files.
 
-Package: liblomirisystemsettingsprivate0
+Package: liblomirisystemsettingsprivate0.0
 Section: libs
 Architecture: any
 Multi-Arch: same
 Depends:
  ${misc:Depends},
  ${shlibs:Depends},
-Pre-Depends:
- dpkg (>= 1.15.6~),
- ${misc:Pre-Depends},
 Description: System Settings application for Lomiri - private library
  Lomiri-system-settings is the System Settings application used in Lomiri
- desktop environment. it's designed for phones, tablets and convergent
+ operating environment. it's designed for phones, tablets and convergent
  devices.
  .
  This package contains the private library used by some settings plugins.
@@ -176,15 +163,12 @@ Section: libdevel
 Architecture: any
 Multi-Arch: same
 Depends:
- liblomirisystemsettingsprivate0 (= ${binary:Version}),
+ liblomirisystemsettingsprivate0.0 (= ${binary:Version}),
  ${misc:Depends},
  ${shlibs:Depends},
-Pre-Depends:
- dpkg (>= 1.15.6~),
- ${misc:Pre-Depends},
 Description: System Settings application for Lomiri - private development files
  Lomiri-system-settings is the System Settings application used in Lomiri
- desktop environment. it's designed for phones, tablets and convergent
+ operating environment. it's designed for phones, tablets and convergent
  devices.
  .
  This package contains the private library's development files.
