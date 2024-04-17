@@ -1,0 +1,188 @@
+/*
+ * This file is part of system-settings
+ *
+ * Copyright (C) 2013-2016 Canonical Ltd.
+ *
+ * Contact: Iain Lane <iain.lane@canonical.com>
+ *
+ * This program is free software: you can redistribute it and/or modify it
+ * under the terms of the GNU General Public License version 3, as published
+ * by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful, but
+ * WITHOUT ANY WARRANTY; without even the implied warranties of
+ * MERCHANTABILITY, SATISFACTORY QUALITY, or FITNESS FOR A PARTICULAR
+ * PURPOSE.  See the GNU General Public License for more details.
+ *
+ * You should have received a copy of the GNU General Public License along
+ * with this program.  If not, see <http://www.gnu.org/licenses/>.
+ */
+
+import GSettings 1.0
+import QtQuick 2.4
+import SystemSettings 1.0
+import SystemSettings.ListItems 1.0 as SettingsListItems
+import Lomiri.Components 1.3
+import Lomiri.Components.ListItems 1.3 as ListItems
+import Lomiri.SystemSettings.SecurityPrivacy 1.0
+import "i18nd.js" as I18nd
+
+ItemPage {
+    id: root
+    objectName: "phoneLockingPage"
+    title: I18nd.tr("Locking and unlocking")
+    flickable: scrollWidget
+
+    property bool usePowerd
+    property var powerSettings
+
+    LomiriSecurityPrivacyPanel {
+        id: securityPrivacy
+    }
+
+    Flickable {
+        id: scrollWidget
+        anchors.fill: parent
+        contentHeight: contentItem.childrenRect.height
+        boundsBehavior: (contentHeight > root.height) ?
+                            Flickable.DragAndOvershootBounds :
+                            Flickable.StopAtBounds
+        /* Set the direction to workaround
+           https://bugreports.qt-project.org/browse/QTBUG-31905 otherwise the UI
+           might end up in a situation where scrolling doesn't work */
+        flickableDirection: Flickable.VerticalFlick
+
+        Column {
+            anchors.left: parent.left
+            anchors.right: parent.right
+
+            SettingsListItems.SingleValueProgression {
+                visible: !isSnap || showAllUI
+                property string swipe: i18n.ctr("Unlock with swipe", "None")
+                property string passcode: I18nd.tr("Passcode")
+                property string passphrase: I18nd.tr("Passphrase")
+                property string fingerprint: I18nd.tr("Fingerprint")
+
+                objectName: "lockSecurity"
+                text: I18nd.tr("Lock security")
+                value: {
+                    if (securityPrivacy.enableFingerprintIdentification)
+                        return fingerprint
+                    switch (securityPrivacy.securityType) {
+                        case LomiriSecurityPrivacyPanel.Swipe:
+                            return swipe
+                        case LomiriSecurityPrivacyPanel.Passcode:
+                            return passcode
+                        case LomiriSecurityPrivacyPanel.Passphrase:
+                            return passphrase
+                        case LomiriSecurityPrivacyPanel.Fingerprint:
+                            return fingerprint
+                    }
+                }
+                onClicked: pageStack.addPageToNextColumn(
+                    root, Qt.resolvedUrl("LockSecurity.qml"),
+                    {securityPrivacy: securityPrivacy})
+            }
+
+            SettingsListItems.SingleValueProgression {
+                objectName: "lockTimeout"
+                property bool lockOnSuspend: securityPrivacy.securityType !==
+                                                LomiriSecurityPrivacyPanel.Swipe
+                text: lockOnSuspend ? I18nd.tr("Lock when idle")
+                                    : I18nd.tr("Sleep when idle")
+                value: {
+                    if (usePowerd) {
+                        var timeout = powerSettings.activityTimeout
+                        return timeout == 0 ?
+                                    I18nd.tr("Never") :
+				    (timeout < 60) ?
+		                    // TRANSLATORS: %1 is the number of seconds
+                    	            I18nd.tr("After %1 second",
+                               	            "After %1 seconds",
+                                             timeout).arg(timeout) :
+                                    // TRANSLATORS: %1 is the number of minutes
+                                    I18nd.tr("After %1 minute",
+                                            "After %1 minutes",
+                                            Math.round(timeout/60)).arg(Math.round(timeout/60))
+                    }
+                    else {
+                        var timeout = Math.round(powerSettings.idleDelay/60)
+                        return (powerSettings.idleDelay != 0) ?
+                                    // TRANSLATORS: %1 is the number of minutes
+                                    I18nd.tr("After %1 minute",
+                                            "After %1 minutes",
+                                            timeout).arg(timeout) :
+                                    I18nd.tr("Never")
+                    }
+                }
+                onClicked:
+                    pageStack.addPageToNextColumn(root,
+                        Qt.resolvedUrl("../battery/SleepValues.qml"),
+                        { title: text, lockOnSuspend: lockOnSuspend } )
+            }
+
+            SettingsListItems.Standard {
+                CheckBox {
+                    checked: true
+                }
+                text: I18nd.tr("Sleep locks immediately")
+                visible: showAllUI
+            }
+
+            SettingsItemTitle {
+                id: lockedPermissions
+                text: I18nd.tr("When locked:")
+                visible: !isSnap || showAllUI
+            }
+
+            SettingsListItems.Standard {
+                visible: lockedPermissions.visible
+                text: I18nd.tr("Allow Launcher")
+                CheckBox {
+                    id: launcherCheck
+                    enabled: securityPrivacy.securityType !== LomiriSecurityPrivacyPanel.Swipe
+
+                    property bool serverChecked: securityPrivacy.enableLauncherWhileLocked || !enabled
+                    onServerCheckedChanged: checked = serverChecked
+                    Component.onCompleted: checked = serverChecked
+                    onTriggered: securityPrivacy.enableLauncherWhileLocked = checked
+                }
+            }
+
+            SettingsListItems.Standard {
+                visible: lockedPermissions.visible
+                text: I18nd.tr("Allow quick settings")
+                 CheckBox {
+                    id: indicatorsCheck
+                    enabled: securityPrivacy.securityType !== LomiriSecurityPrivacyPanel.Swipe
+
+                    property bool serverChecked: securityPrivacy.enableIndicatorsWhileLocked || !enabled
+                    onServerCheckedChanged: checked = serverChecked
+                    Component.onCompleted: checked = serverChecked
+                    onTriggered: securityPrivacy.enableIndicatorsWhileLocked = checked
+                }
+            }
+
+            SettingsListItems.Standard {
+                visible: lockedPermissions.visible
+                text: I18nd.tr("Hide notifications content")
+                 CheckBox {
+                    id: notificationsCheck
+                    enabled: securityPrivacy.securityType !== LomiriSecurityPrivacyPanel.Swipe
+
+                    property bool serverChecked: securityPrivacy.hideNotificationContentWhileLocked && enabled
+                    onServerCheckedChanged: checked = serverChecked
+                    Component.onCompleted: checked = serverChecked
+                    onTriggered: securityPrivacy.hideNotificationContentWhileLocked = checked
+                }
+            }
+
+            ListItems.Caption {
+                visible: lockedPermissions.visible
+                text: securityPrivacy.securityType === LomiriSecurityPrivacyPanel.Swipe ?
+                      I18nd.tr("Turn on lock security to restrict access when the device is locked.") :
+                      I18nd.tr("Other apps and functions will prompt you to unlock.")
+            }
+        }
+    }
+}
