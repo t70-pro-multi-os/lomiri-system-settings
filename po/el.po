@@ -7,11 +7,11 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-01-06 15:01+0700\n"
+"POT-Creation-Date: 2024-01-23 18:34+0000\n"
 "PO-Revision-Date: 2024-03-11 08:26+0000\n"
 "Last-Translator: Giannis Vassilopoulos <jv23040320@gmail.com>\n"
-"Language-Team: Greek <https://hosted.weblate.org/projects/lomiri/"
-"lomiri-system-settings/el/>\n"
+"Language-Team: Greek <https://hosted.weblate.org/projects/lomiri/lomiri-"
+"system-settings/el/>\n"
 "Language: el\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -67,7 +67,8 @@ msgstr "Κλείδωμα ασφαλείας"
 msgid "Sorry, this license could not be displayed."
 msgstr "Συγγνώμη, αυτή η άδεια δεν μπορούσε να εμφανιστεί."
 
-#: plugins/about/PageComponent.qml:33
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#: plugins/about/PageComponent.qml:33 plugin-strings.generated.js:2
 msgid "About"
 msgstr "Περί"
 
@@ -295,7 +296,8 @@ msgstr "Προσθήκη μιας εικόνας…"
 msgid "Remove images…"
 msgstr "Αφαίρεση εικόνων…"
 
-#: plugins/background/MainPage.qml:37
+#. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
+#: plugins/background/MainPage.qml:37 plugin-strings.generated.js:38
 #, fuzzy
 #| msgid "Background"
 msgid "Background & Appearance"
@@ -372,7 +374,8 @@ msgstr ""
 msgid "OK"
 msgstr "ΟΚ"
 
-#: plugins/battery/PageComponent.qml:35
+#. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
+#: plugins/battery/PageComponent.qml:35 plugin-strings.generated.js:58
 msgid "Battery"
 msgstr "Μπαταρία"
 
@@ -479,12 +482,15 @@ msgstr[1] "Μετά από %1 λεπτά"
 msgid "Wi-Fi used for hotspot"
 msgstr "Το Wi-Fi που χρησιμοποιείται για σημείο ασύρματης πρόσβασης"
 
+#. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
 #: plugins/battery/PageComponent.qml:397 plugins/wifi/PageComponent.qml:28
+#: plugin-strings.generated.js:318
 msgid "Wi-Fi"
 msgstr "Wi-Fi"
 
+#. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #: plugins/battery/PageComponent.qml:433 plugins/bluetooth/PageComponent.qml:33
-#: plugins/bluetooth/PageComponent.qml:235
+#: plugins/bluetooth/PageComponent.qml:235 plugin-strings.generated.js:74
 msgid "Bluetooth"
 msgstr "Bluetooth"
 
@@ -754,8 +760,10 @@ msgstr "Ταίριασμα"
 msgid "Brightness & Display"
 msgstr "Φωτεινότητα & Εμφάνιση"
 
+#. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
 #: plugins/brightness/PageComponent.qml:35
 #: plugins/brightness/plugin/brightness-plugin.cpp:65
+#: plugin-strings.generated.js:98
 msgid "Brightness"
 msgstr "Φωτεινότητα"
 
@@ -829,7 +837,8 @@ msgstr "Αυτή η συσκευή απέτυχε να συνδεθεί στο %
 msgid "There was an unknown error connecting to %1."
 msgstr "Παρουσιάστηκε ένα άγνωστο σφάλμα κατά τη σύνδεση στο %1."
 
-#: plugins/gestures/PageComponent.qml:29
+#. TRANSLATORS: This is a keyword or name for the gestures plugin which is used while searching
+#: plugins/gestures/PageComponent.qml:29 plugin-strings.generated.js:130
 #, fuzzy
 #| msgid "Pictures"
 msgid "Gestures"
@@ -900,7 +909,9 @@ msgstr "Αλλαγή"
 msgid "Start"
 msgstr "Έναρξη"
 
+#. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
 #: plugins/hotspot/PageComponent.qml:33 plugins/hotspot/PageComponent.qml:85
+#: plugin-strings.generated.js:134
 msgid "Hotspot"
 msgstr "Hotspot"
 
@@ -969,7 +980,8 @@ msgstr "Τρέχουσες διατάξεις:"
 msgid "All layouts available:"
 msgstr "Όλες οι διαθέσιμες διατάξεις:"
 
-#: plugins/language/PageComponent.qml:37
+#. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
+#: plugins/language/PageComponent.qml:37 plugin-strings.generated.js:142
 msgid "Language & Text"
 msgstr "Γλώσσα και κείμενο"
 
@@ -1104,7 +1116,8 @@ msgstr "Τρέχουσες γλώσσες με ορθογραφικό ελέγχ
 msgid "All languages available:"
 msgstr "Όλες οι διαθέσιμες γλώσσες:"
 
-#: plugins/launcher/PageComponent.qml:31
+#. TRANSLATORS: This is a keyword or name for the launcher plugin which is used while searching
+#: plugins/launcher/PageComponent.qml:31 plugin-strings.generated.js:168
 #, fuzzy
 #| msgid "Reset Launcher"
 msgid "Desktop & Launcher"
@@ -1199,7 +1212,8 @@ msgstr ""
 "την οθόνη. Βεβαιωθείτε ότι είναι κοντά στη συσκευή και ότι οι μπαταρίες "
 "είναι φορτισμένες."
 
-#: plugins/mouse/PageComponent.qml:29
+#. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
+#: plugins/mouse/PageComponent.qml:29 plugin-strings.generated.js:174
 msgid "Mouse & Touchpad"
 msgstr "Ποντίκι & επιφάνεια αφής"
 
@@ -1223,7 +1237,9 @@ msgstr "Όχι αρκετά γρήγορα"
 msgid "Double-clicked"
 msgstr "Διπλό κλικ"
 
+#. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugins/nfc/PageComponent.qml:29 plugins/nfc/PageComponent.qml:47
+#: plugin-strings.generated.js:188
 msgid "NFC"
 msgstr ""
 
@@ -1299,8 +1315,9 @@ msgstr ""
 msgid "Tests alerts"
 msgstr "ειδοποιήσεις"
 
+#. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugins/notifications/ClickAppNotifications.qml:62
-#: plugins/notifications/PageComponent.qml:30
+#: plugins/notifications/PageComponent.qml:30 plugin-strings.generated.js:198
 msgid "Notifications"
 msgstr "Ειδοποιήσεις"
 
@@ -1327,8 +1344,9 @@ msgstr "Συννεφάκια ειδοποιήσεων"
 msgid "Notification List"
 msgstr "Λίστα ειδοποιήσεων"
 
+#. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
 #: plugins/notifications/ClickAppsSoundsNotify.qml:30
-#: plugins/sound/PageComponent.qml:39
+#: plugins/sound/PageComponent.qml:39 plugin-strings.generated.js:272
 msgid "Sound"
 msgstr "Ήχος"
 
@@ -1458,7 +1476,8 @@ msgstr "Φιλτράρισμα οδηγών"
 msgid "PPD file"
 msgstr "Αρχείο PPD"
 
-#: plugins/printing/PageComponent.qml:32
+#. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
+#: plugins/printing/PageComponent.qml:32 plugin-strings.generated.js:234
 msgid "Printing"
 msgstr "Γίνεται εκτύπωση"
 
@@ -1746,7 +1765,8 @@ msgstr "Εισάγετε την τρέχουσα τοποθεσία σας."
 msgid "No matching place"
 msgstr "Δεν βρέθηκε τοποθεσία"
 
-#: plugins/time-date/PageComponent.qml:31
+#. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
+#: plugins/time-date/PageComponent.qml:31 plugin-strings.generated.js:290
 msgid "Time and Date"
 msgstr "Ώρα & ημερομηνία"
 
@@ -1770,7 +1790,8 @@ msgstr "Ώρα"
 msgid "Date"
 msgstr "Ημερομηνία"
 
-#: plugins/vpn/PageComponent.qml:31
+#. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
+#: plugins/vpn/PageComponent.qml:31 plugin-strings.generated.js:300
 msgid "VPN"
 msgstr "VPN"
 
@@ -2165,6 +2186,690 @@ msgstr "Προσωπικά"
 msgid "System"
 msgstr "Σύστημα"
 
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#: plugin-strings.generated.js:4
+msgid "about"
+msgstr "σχετικά"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
+#: plugin-strings.generated.js:6 plugin-strings.generated.js:82
+msgid "device"
+msgstr "συσκευή"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#: plugin-strings.generated.js:8
+msgid "info"
+msgstr "πληροφορίες"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#: plugin-strings.generated.js:10
+msgid "phone"
+msgstr "τηλέφωνο"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#: plugin-strings.generated.js:12
+msgid "number"
+msgstr "αριθμός"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#: plugin-strings.generated.js:14
+msgid "imei"
+msgstr "imei"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#: plugin-strings.generated.js:16
+msgid "serial"
+msgstr "σειριακός αριθμός"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
+#: plugin-strings.generated.js:18 plugin-strings.generated.js:314
+#: plugin-strings.generated.js:336
+msgid "address"
+msgstr "διεύθυνση"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#: plugin-strings.generated.js:20
+msgid "mac"
+msgstr "mac"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#: plugin-strings.generated.js:22
+msgid "licenses"
+msgstr "άδειες"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#: plugin-strings.generated.js:24
+msgid "developer"
+msgstr "ανάπτυξη"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
+#: plugin-strings.generated.js:26 plugin-strings.generated.js:200
+msgid "software"
+msgstr "λογισμικό"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#: plugin-strings.generated.js:28
+msgid "storage"
+msgstr "αποθήκευση"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#: plugin-strings.generated.js:30
+msgid "disk"
+msgstr "δίσκος"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#: plugin-strings.generated.js:32
+msgid "space"
+msgstr "χώρος"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#: plugin-strings.generated.js:34
+msgid "version"
+msgstr "έκδοση"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#: plugin-strings.generated.js:36
+msgid "revision"
+msgstr "αναθεώρηση"
+
+#. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the launcher plugin which is used while searching
+#: plugin-strings.generated.js:40 plugin-strings.generated.js:172
+msgid "appearance"
+msgstr "εμφάνιση"
+
+#. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
+#: plugin-strings.generated.js:42
+#, fuzzy
+#| msgid "Dash background"
+msgid "background"
+msgstr "Παρασκήνιο Dash"
+
+#. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
+#: plugin-strings.generated.js:44
+msgid "wallpaper"
+msgstr "ταπετσαρία"
+
+#. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
+#: plugin-strings.generated.js:46
+msgid "art"
+msgstr "εικαστικά"
+
+#. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
+#: plugin-strings.generated.js:48
+msgid "photo"
+msgstr "φωτογραφία"
+
+#. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
+#: plugin-strings.generated.js:50
+msgid "picture"
+msgstr "εικόνα"
+
+#. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
+#: plugin-strings.generated.js:52
+msgid "image"
+msgstr "εικόνα"
+
+#. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
+#: plugin-strings.generated.js:54
+msgid "theme"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
+#: plugin-strings.generated.js:56
+msgid "dark"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
+#: plugin-strings.generated.js:60
+msgid "battery"
+msgstr "μπαταρία"
+
+#. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
+#: plugin-strings.generated.js:62
+msgid "power"
+msgstr "ενέργεια"
+
+#. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
+#: plugin-strings.generated.js:64
+msgid "charge"
+msgstr "φόρτιση"
+
+#. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
+#: plugin-strings.generated.js:66
+msgid "idle"
+msgstr "αδράνεια"
+
+#. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
+#: plugin-strings.generated.js:68 plugin-strings.generated.js:228
+msgid "lock"
+msgstr "κλείδωμα"
+
+#. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
+#: plugin-strings.generated.js:70
+msgid "disable"
+msgstr "απενεργοποίηση"
+
+#. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
+#: plugin-strings.generated.js:72
+msgid "enable"
+msgstr "ενεργοποίηση"
+
+#. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
+#: plugin-strings.generated.js:76
+msgid "bluetooth"
+msgstr "bluetooth"
+
+#. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
+#: plugin-strings.generated.js:78
+msgid "headset"
+msgstr "σετ ακουστικών"
+
+#. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
+#: plugin-strings.generated.js:80
+msgid "pair"
+msgstr "ζεύγος"
+
+#. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
+#: plugin-strings.generated.js:84
+msgid "discover"
+msgstr "εντοπισμός"
+
+#. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
+#: plugin-strings.generated.js:86
+msgid "car"
+msgstr "αυτοκίνητο"
+
+#. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
+#: plugin-strings.generated.js:88
+msgid "handsfree"
+msgstr "ακουστικά"
+
+#. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
+#: plugin-strings.generated.js:90 plugin-strings.generated.js:322
+msgid "wireless"
+msgstr "ασύρματο"
+
+#. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
+#: plugin-strings.generated.js:92 plugin-strings.generated.js:304
+#: plugin-strings.generated.js:328
+msgid "connect"
+msgstr "σύνδεση"
+
+#. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
+#: plugin-strings.generated.js:94 plugin-strings.generated.js:306
+#: plugin-strings.generated.js:330
+msgid "disconnect"
+msgstr "αποσύνδεση"
+
+#. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
+#: plugin-strings.generated.js:96
+msgid "stereo"
+msgstr "στερεοφωνικό"
+
+#. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
+#: plugin-strings.generated.js:100
+msgid "brightness"
+msgstr "φωτεινότητα"
+
+#. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
+#: plugin-strings.generated.js:102 plugin-strings.generated.js:162
+msgid "display"
+msgstr "οθόνη"
+
+#. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
+#: plugin-strings.generated.js:104 plugin-strings.generated.js:230
+msgid "screen"
+msgstr "οθόνη"
+
+#. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
+#: plugin-strings.generated.js:106 plugin-strings.generated.js:150
+#: plugin-strings.generated.js:298
+msgid "automatic"
+msgstr "αυτόματα"
+
+#. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
+#: plugin-strings.generated.js:108
+msgid "adjust"
+msgstr "ρύθμιση"
+
+#. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
+#: plugin-strings.generated.js:110
+msgid "Example"
+msgstr "Παράδειγμα"
+
+#. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
+#: plugin-strings.generated.js:112
+msgid "example"
+msgstr "παράδειγμα"
+
+#. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
+#: plugin-strings.generated.js:114
+msgid "test"
+msgstr "δοκιμή"
+
+#. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
+#: plugin-strings.generated.js:116
+msgid "sample"
+msgstr "δείγμα"
+
+#. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
+#: plugin-strings.generated.js:118
+msgid "Flight Mode"
+msgstr "Λειτουργία πτήσης"
+
+#. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
+#: plugin-strings.generated.js:120
+msgid "flight"
+msgstr "πτήση"
+
+#. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
+#: plugin-strings.generated.js:122
+msgid "plane"
+msgstr "αεροπλάνο"
+
+#. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
+#: plugin-strings.generated.js:124
+msgid "offline"
+msgstr "εκτός σύνδεσης"
+
+#. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
+#: plugin-strings.generated.js:126
+msgid "airplane"
+msgstr "αεροπλάνο"
+
+#. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
+#: plugin-strings.generated.js:128 plugin-strings.generated.js:136
+#: plugin-strings.generated.js:302 plugin-strings.generated.js:320
+msgid "network"
+msgstr "δίκτυο"
+
+#. TRANSLATORS: This is a keyword or name for the gestures plugin which is used while searching
+#: plugin-strings.generated.js:132
+#, fuzzy
+#| msgid "Pictures"
+msgid "gestures"
+msgstr "Εικόνες"
+
+#. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
+#: plugin-strings.generated.js:138
+msgid "hotspot"
+msgstr "σημείο ασύρματης πρόσβασης"
+
+#. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
+#: plugin-strings.generated.js:140
+msgid "tethering"
+msgstr "tethering"
+
+#. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
+#: plugin-strings.generated.js:144
+msgid "language"
+msgstr "γλώσσα"
+
+#. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
+#: plugin-strings.generated.js:146 plugin-strings.generated.js:286
+msgid "keyboard"
+msgstr "πληκτρολόγιο"
+
+#. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
+#: plugin-strings.generated.js:148
+msgid "spellcheck"
+msgstr "έλεγχος ορθογραφίας"
+
+#. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
+#: plugin-strings.generated.js:152
+msgid "correct"
+msgstr "διόρθωση"
+
+#. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
+#: plugin-strings.generated.js:154
+msgid "suggestions"
+msgstr "προτάσεις"
+
+#. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
+#: plugin-strings.generated.js:156
+msgid "capitalization"
+msgstr "κεφαλαία"
+
+#. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
+#: plugin-strings.generated.js:158
+msgid "punctuation"
+msgstr "στίξη"
+
+#. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
+#: plugin-strings.generated.js:160
+msgid "layout"
+msgstr "διάταξη"
+
+#. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
+#: plugin-strings.generated.js:164
+msgid "words"
+msgstr "λέξεις"
+
+#. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
+#: plugin-strings.generated.js:166
+msgid "vibration"
+msgstr "δόνηση"
+
+#. TRANSLATORS: This is a keyword or name for the launcher plugin which is used while searching
+#: plugin-strings.generated.js:170
+msgid "launcher"
+msgstr "εκκινητής"
+
+#. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
+#: plugin-strings.generated.js:176
+msgid "mouse"
+msgstr "ποντίκι"
+
+#. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
+#: plugin-strings.generated.js:178
+msgid "touchpad"
+msgstr "επιφάνεια αφής"
+
+#. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
+#: plugin-strings.generated.js:180
+msgid "tap"
+msgstr "πάτημα"
+
+#. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
+#: plugin-strings.generated.js:182
+msgid "touch"
+msgstr "αφή"
+
+#. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
+#: plugin-strings.generated.js:184
+msgid "click"
+msgstr "click"
+
+#. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
+#: plugin-strings.generated.js:186
+msgid "input"
+msgstr "είσοδος"
+
+#. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
+#: plugin-strings.generated.js:190
+msgid "nfc"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
+#: plugin-strings.generated.js:192
+msgid "near"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
+#: plugin-strings.generated.js:194
+msgid "field"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
+#: plugin-strings.generated.js:196
+#, fuzzy
+#| msgid "Authentication"
+msgid "communication"
+msgstr "Πιστοποίηση"
+
+#. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
+#: plugin-strings.generated.js:202
+msgid "notifications"
+msgstr "ειδοποιήσεις"
+
+#. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
+#: plugin-strings.generated.js:204 plugin-strings.generated.js:232
+msgid "apps"
+msgstr "εφαρμογές"
+
+#. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
+#: plugin-strings.generated.js:206
+msgid "authorize"
+msgstr "εξουσιοδότηση"
+
+#. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
+#: plugin-strings.generated.js:208
+#, fuzzy
+#| msgid "alerts"
+msgid "alerts"
+msgstr "ειδοποιήσεις"
+
+#. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
+#: plugin-strings.generated.js:210
+msgid "permissions"
+msgstr "δικαιώματα"
+
+#. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
+#: plugin-strings.generated.js:212
+msgid "badges"
+msgstr "σήματα"
+
+#. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
+#: plugin-strings.generated.js:214
+msgid "facebook"
+msgstr "facebook"
+
+#. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
+#: plugin-strings.generated.js:216
+msgid "twitter"
+msgstr "twitter"
+
+#. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
+#: plugin-strings.generated.js:218
+msgid "flickr"
+msgstr "flickr"
+
+#. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
+#: plugin-strings.generated.js:220
+msgid "gmail"
+msgstr "gmail"
+
+#. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
+#: plugin-strings.generated.js:222
+msgid "Rotation Lock"
+msgstr "Κλείδωμα περιστροφής οθόνης"
+
+#. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
+#: plugin-strings.generated.js:224
+msgid "rotation"
+msgstr "περιστροφή"
+
+#. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
+#: plugin-strings.generated.js:226
+msgid "orientation"
+msgstr "προσανατολισμός"
+
+#. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
+#: plugin-strings.generated.js:236
+msgid "printer"
+msgstr "εκτυπωτής"
+
+#. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
+#: plugin-strings.generated.js:238
+msgid "printers"
+msgstr "εκτυπωτές"
+
+#. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
+#: plugin-strings.generated.js:240
+msgid "printing"
+msgstr "γίνεται εκτύπωση"
+
+#. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
+#: plugin-strings.generated.js:242
+msgid "pdf"
+msgstr "pdf"
+
+#. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
+#: plugin-strings.generated.js:244
+msgid "ppd"
+msgstr "ppd"
+
+#. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
+#: plugin-strings.generated.js:246
+msgid "collate"
+msgstr "σύγκριση"
+
+#. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
+#: plugin-strings.generated.js:248
+msgid "copies"
+msgstr "αντίγραφα"
+
+#. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
+#: plugin-strings.generated.js:250
+msgid "colormodel"
+msgstr "έγχρωμο μοντέλο"
+
+#. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
+#: plugin-strings.generated.js:252
+msgid "greyscale"
+msgstr "κλίμακα του γκρι"
+
+#. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
+#: plugin-strings.generated.js:254
+msgid "color"
+msgstr "χρώμα"
+
+#. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
+#: plugin-strings.generated.js:256
+msgid "laser"
+msgstr "λέιζερ"
+
+#. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
+#: plugin-strings.generated.js:258
+msgid "ink"
+msgstr "μελάνι"
+
+#. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
+#: plugin-strings.generated.js:260
+msgid "Reset"
+msgstr "Επαναφορά"
+
+#. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
+#: plugin-strings.generated.js:262
+msgid "reset"
+msgstr "επαναφορά"
+
+#. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
+#: plugin-strings.generated.js:264
+msgid "erase"
+msgstr "διαγραφή"
+
+#. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
+#: plugin-strings.generated.js:266
+msgid "factory"
+msgstr "εργοστασιακά"
+
+#. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
+#: plugin-strings.generated.js:268
+msgid "clear"
+msgstr "καθαρισμός"
+
+#. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
+#: plugin-strings.generated.js:270
+msgid "restore"
+msgstr "επαναφορά"
+
+#. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
+#: plugin-strings.generated.js:274
+msgid "sound"
+msgstr "ήχος"
+
+#. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
+#: plugin-strings.generated.js:276
+msgid "silent"
+msgstr "αθόρυβος"
+
+#. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
+#: plugin-strings.generated.js:278
+msgid "ringtone"
+msgstr "ήχος κλήσης"
+
+#. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
+#: plugin-strings.generated.js:280
+msgid "vibrate"
+msgstr "δόνηση"
+
+#. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
+#: plugin-strings.generated.js:282
+msgid "dialpad"
+msgstr "πλήκτρα κλήσης"
+
+#. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
+#: plugin-strings.generated.js:284
+msgid "message"
+msgstr "μήνυμα"
+
+#. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
+#: plugin-strings.generated.js:288
+msgid "volume"
+msgstr "ένταση"
+
+#. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
+#: plugin-strings.generated.js:292
+msgid "time"
+msgstr "ώρα"
+
+#. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
+#: plugin-strings.generated.js:294
+msgid "date"
+msgstr "ημερομηνία"
+
+#. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
+#: plugin-strings.generated.js:296
+msgid "timezone"
+msgstr "ζώνη ώρας"
+
+#. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
+#: plugin-strings.generated.js:308
+msgid "vpn"
+msgstr "vpn"
+
+#. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
+#: plugin-strings.generated.js:310
+msgid "openvpn"
+msgstr "openvpn"
+
+#. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
+#: plugin-strings.generated.js:312 plugin-strings.generated.js:334
+msgid "ip"
+msgstr "ip"
+
+#. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
+#: plugin-strings.generated.js:316
+msgid "routing"
+msgstr "δρομολόγηση"
+
+#. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
+#: plugin-strings.generated.js:324
+msgid "wifi"
+msgstr "wifi"
+
+#. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
+#: plugin-strings.generated.js:326
+msgid "WiFi"
+msgstr "WiFi"
+
+#. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
+#: plugin-strings.generated.js:332
+msgid "hidden"
+msgstr "κρυφό"
+
 #~ msgid "Message received"
 #~ msgstr "Ελήφθη μήνυμα"
 
@@ -2183,387 +2888,11 @@ msgstr "Σύστημα"
 #~ msgid "System;"
 #~ msgstr "Σύστημα;"
 
-#~ msgid "about"
-#~ msgstr "σχετικά"
-
-#~ msgid "device"
-#~ msgstr "συσκευή"
-
-#~ msgid "info"
-#~ msgstr "πληροφορίες"
-
-#~ msgid "phone"
-#~ msgstr "τηλέφωνο"
-
-#~ msgid "number"
-#~ msgstr "αριθμός"
-
-#~ msgid "imei"
-#~ msgstr "imei"
-
-#~ msgid "serial"
-#~ msgstr "σειριακός αριθμός"
-
-#~ msgid "address"
-#~ msgstr "διεύθυνση"
-
-#~ msgid "mac"
-#~ msgstr "mac"
-
-#~ msgid "licenses"
-#~ msgstr "άδειες"
-
-#~ msgid "developer"
-#~ msgstr "ανάπτυξη"
-
-#~ msgid "software"
-#~ msgstr "λογισμικό"
-
-#~ msgid "storage"
-#~ msgstr "αποθήκευση"
-
-#~ msgid "disk"
-#~ msgstr "δίσκος"
-
-#~ msgid "space"
-#~ msgstr "χώρος"
-
-#~ msgid "version"
-#~ msgstr "έκδοση"
-
-#~ msgid "revision"
-#~ msgstr "αναθεώρηση"
-
-#~ msgid "appearance"
-#~ msgstr "εμφάνιση"
-
-#~ msgid "wallpaper"
-#~ msgstr "ταπετσαρία"
-
-#~ msgid "art"
-#~ msgstr "εικαστικά"
-
-#~ msgid "photo"
-#~ msgstr "φωτογραφία"
-
-#~ msgid "picture"
-#~ msgstr "εικόνα"
-
-#~ msgid "image"
-#~ msgstr "εικόνα"
-
-#~ msgid "battery"
-#~ msgstr "μπαταρία"
-
-#~ msgid "power"
-#~ msgstr "ενέργεια"
-
-#~ msgid "charge"
-#~ msgstr "φόρτιση"
-
-#~ msgid "idle"
-#~ msgstr "αδράνεια"
-
-#~ msgid "lock"
-#~ msgstr "κλείδωμα"
-
-#~ msgid "disable"
-#~ msgstr "απενεργοποίηση"
-
-#~ msgid "enable"
-#~ msgstr "ενεργοποίηση"
-
-#~ msgid "bluetooth"
-#~ msgstr "bluetooth"
-
-#~ msgid "headset"
-#~ msgstr "σετ ακουστικών"
-
-#~ msgid "pair"
-#~ msgstr "ζεύγος"
-
-#~ msgid "discover"
-#~ msgstr "εντοπισμός"
-
-#~ msgid "car"
-#~ msgstr "αυτοκίνητο"
-
-#~ msgid "handsfree"
-#~ msgstr "ακουστικά"
-
-#~ msgid "wireless"
-#~ msgstr "ασύρματο"
-
-#~ msgid "connect"
-#~ msgstr "σύνδεση"
-
-#~ msgid "disconnect"
-#~ msgstr "αποσύνδεση"
-
-#~ msgid "stereo"
-#~ msgstr "στερεοφωνικό"
-
-#~ msgid "brightness"
-#~ msgstr "φωτεινότητα"
-
-#~ msgid "display"
-#~ msgstr "οθόνη"
-
-#~ msgid "screen"
-#~ msgstr "οθόνη"
-
-#~ msgid "automatic"
-#~ msgstr "αυτόματα"
-
-#~ msgid "adjust"
-#~ msgstr "ρύθμιση"
-
-#~ msgid "Example"
-#~ msgstr "Παράδειγμα"
-
-#~ msgid "example"
-#~ msgstr "παράδειγμα"
-
-#~ msgid "test"
-#~ msgstr "δοκιμή"
-
-#~ msgid "sample"
-#~ msgstr "δείγμα"
-
-#~ msgid "Flight Mode"
-#~ msgstr "Λειτουργία πτήσης"
-
-#~ msgid "flight"
-#~ msgstr "πτήση"
-
-#~ msgid "plane"
-#~ msgstr "αεροπλάνο"
-
-#~ msgid "offline"
-#~ msgstr "εκτός σύνδεσης"
-
-#~ msgid "airplane"
-#~ msgstr "αεροπλάνο"
-
-#~ msgid "network"
-#~ msgstr "δίκτυο"
-
-#, fuzzy
-#~| msgid "Pictures"
-#~ msgid "gestures"
-#~ msgstr "Εικόνες"
-
-#~ msgid "hotspot"
-#~ msgstr "σημείο ασύρματης πρόσβασης"
-
-#~ msgid "tethering"
-#~ msgstr "tethering"
-
-#~ msgid "language"
-#~ msgstr "γλώσσα"
-
-#~ msgid "keyboard"
-#~ msgstr "πληκτρολόγιο"
-
-#~ msgid "spellcheck"
-#~ msgstr "έλεγχος ορθογραφίας"
-
-#~ msgid "correct"
-#~ msgstr "διόρθωση"
-
-#~ msgid "suggestions"
-#~ msgstr "προτάσεις"
-
-#~ msgid "capitalization"
-#~ msgstr "κεφαλαία"
-
-#~ msgid "punctuation"
-#~ msgstr "στίξη"
-
-#~ msgid "layout"
-#~ msgstr "διάταξη"
-
-#~ msgid "words"
-#~ msgstr "λέξεις"
-
-#~ msgid "vibration"
-#~ msgstr "δόνηση"
-
-#~ msgid "launcher"
-#~ msgstr "εκκινητής"
-
-#~ msgid "mouse"
-#~ msgstr "ποντίκι"
-
-#~ msgid "touchpad"
-#~ msgstr "επιφάνεια αφής"
-
-#~ msgid "tap"
-#~ msgstr "πάτημα"
-
-#~ msgid "touch"
-#~ msgstr "αφή"
-
-#~ msgid "click"
-#~ msgstr "click"
-
-#~ msgid "input"
-#~ msgstr "είσοδος"
-
-#, fuzzy
-#~| msgid "Authentication"
-#~ msgid "communication"
-#~ msgstr "Πιστοποίηση"
-
-#~ msgid "notifications"
-#~ msgstr "ειδοποιήσεις"
-
-#~ msgid "apps"
-#~ msgstr "εφαρμογές"
-
-#~ msgid "authorize"
-#~ msgstr "εξουσιοδότηση"
-
-#~ msgid "permissions"
-#~ msgstr "δικαιώματα"
-
-#~ msgid "badges"
-#~ msgstr "σήματα"
-
-#~ msgid "facebook"
-#~ msgstr "facebook"
-
-#~ msgid "twitter"
-#~ msgstr "twitter"
-
-#~ msgid "flickr"
-#~ msgstr "flickr"
-
-#~ msgid "gmail"
-#~ msgstr "gmail"
-
-#~ msgid "Rotation Lock"
-#~ msgstr "Κλείδωμα περιστροφής οθόνης"
-
-#~ msgid "rotation"
-#~ msgstr "περιστροφή"
-
-#~ msgid "orientation"
-#~ msgstr "προσανατολισμός"
-
-#~ msgid "printer"
-#~ msgstr "εκτυπωτής"
-
-#~ msgid "printers"
-#~ msgstr "εκτυπωτές"
-
-#~ msgid "printing"
-#~ msgstr "γίνεται εκτύπωση"
-
-#~ msgid "pdf"
-#~ msgstr "pdf"
-
-#~ msgid "ppd"
-#~ msgstr "ppd"
-
-#~ msgid "collate"
-#~ msgstr "σύγκριση"
-
-#~ msgid "copies"
-#~ msgstr "αντίγραφα"
-
-#~ msgid "colormodel"
-#~ msgstr "έγχρωμο μοντέλο"
-
-#~ msgid "greyscale"
-#~ msgstr "κλίμακα του γκρι"
-
-#~ msgid "color"
-#~ msgstr "χρώμα"
-
-#~ msgid "laser"
-#~ msgstr "λέιζερ"
-
-#~ msgid "ink"
-#~ msgstr "μελάνι"
-
-#~ msgid "Reset"
-#~ msgstr "Επαναφορά"
-
-#~ msgid "reset"
-#~ msgstr "επαναφορά"
-
-#~ msgid "erase"
-#~ msgstr "διαγραφή"
-
-#~ msgid "factory"
-#~ msgstr "εργοστασιακά"
-
-#~ msgid "clear"
-#~ msgstr "καθαρισμός"
-
-#~ msgid "restore"
-#~ msgstr "επαναφορά"
-
-#~ msgid "sound"
-#~ msgstr "ήχος"
-
-#~ msgid "silent"
-#~ msgstr "αθόρυβος"
-
-#~ msgid "ringtone"
-#~ msgstr "ήχος κλήσης"
-
-#~ msgid "vibrate"
-#~ msgstr "δόνηση"
-
-#~ msgid "dialpad"
-#~ msgstr "πλήκτρα κλήσης"
-
-#~ msgid "message"
-#~ msgstr "μήνυμα"
-
-#~ msgid "volume"
-#~ msgstr "ένταση"
-
-#~ msgid "time"
-#~ msgstr "ώρα"
-
-#~ msgid "date"
-#~ msgstr "ημερομηνία"
-
-#~ msgid "timezone"
-#~ msgstr "ζώνη ώρας"
-
-#~ msgid "vpn"
-#~ msgstr "vpn"
-
-#~ msgid "openvpn"
-#~ msgstr "openvpn"
-
-#~ msgid "ip"
-#~ msgstr "ip"
-
-#~ msgid "routing"
-#~ msgstr "δρομολόγηση"
-
-#~ msgid "wifi"
-#~ msgstr "wifi"
-
-#~ msgid "WiFi"
-#~ msgstr "WiFi"
-
-#~ msgid "hidden"
-#~ msgstr "κρυφό"
-
 #~ msgid "Used by Ubuntu"
 #~ msgstr "Χρησιμοποιείται από το Ubuntu"
 
 #~ msgid "Ubuntu Art"
 #~ msgstr "Ubuntu Art"
-
-#~ msgid "Dash background"
-#~ msgstr "Παρασκήνιο Dash"
 
 #~ msgid "Opacity:"
 #~ msgstr "Διαφάνεια:"

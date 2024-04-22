@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-01-06 15:01+0700\n"
+"POT-Creation-Date: 2024-01-23 18:34+0000\n"
 "PO-Revision-Date: 2020-02-16 01:21+0000\n"
 "Last-Translator: HSN80 <hosseinabbasi80@outlook.com>\n"
 "Language-Team: Persian <https://translate.ubports.com/projects/ubports/"
@@ -61,7 +61,8 @@ msgstr "امنیت قفل"
 msgid "Sorry, this license could not be displayed."
 msgstr "متأسّفیم، این پروانه نمی‌تواند نمایش داده شود."
 
-#: plugins/about/PageComponent.qml:33
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#: plugins/about/PageComponent.qml:33 plugin-strings.generated.js:2
 msgid "About"
 msgstr "درباره"
 
@@ -288,7 +289,8 @@ msgstr "افزودن یک تصویر…"
 msgid "Remove images…"
 msgstr "برداشتن تصاویر…"
 
-#: plugins/background/MainPage.qml:37
+#. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
+#: plugins/background/MainPage.qml:37 plugin-strings.generated.js:38
 #, fuzzy
 #| msgid "Background"
 msgid "Background & Appearance"
@@ -362,7 +364,8 @@ msgstr ""
 msgid "OK"
 msgstr "قبول"
 
-#: plugins/battery/PageComponent.qml:35
+#. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
+#: plugins/battery/PageComponent.qml:35 plugin-strings.generated.js:58
 msgid "Battery"
 msgstr "باتری"
 
@@ -465,12 +468,15 @@ msgstr[0] "بعد از %1 دقیقه"
 msgid "Wi-Fi used for hotspot"
 msgstr "نقطه‌ی داغ بی‌سیم"
 
+#. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
 #: plugins/battery/PageComponent.qml:397 plugins/wifi/PageComponent.qml:28
+#: plugin-strings.generated.js:318
 msgid "Wi-Fi"
 msgstr "بی‌سیم"
 
+#. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #: plugins/battery/PageComponent.qml:433 plugins/bluetooth/PageComponent.qml:33
-#: plugins/bluetooth/PageComponent.qml:235
+#: plugins/bluetooth/PageComponent.qml:235 plugin-strings.generated.js:74
 msgid "Bluetooth"
 msgstr "بلوتوث"
 
@@ -737,8 +743,10 @@ msgstr "جفت کردن"
 msgid "Brightness & Display"
 msgstr "روشنایی"
 
+#. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
 #: plugins/brightness/PageComponent.qml:35
 #: plugins/brightness/plugin/brightness-plugin.cpp:65
+#: plugin-strings.generated.js:98
 msgid "Brightness"
 msgstr "روشنایی"
 
@@ -818,7 +826,8 @@ msgstr "قطع اتّصال"
 msgid "There was an unknown error connecting to %1."
 msgstr ""
 
-#: plugins/gestures/PageComponent.qml:29
+#. TRANSLATORS: This is a keyword or name for the gestures plugin which is used while searching
+#: plugins/gestures/PageComponent.qml:29 plugin-strings.generated.js:130
 #, fuzzy
 #| msgid "Pictures"
 msgid "Gestures"
@@ -888,7 +897,9 @@ msgstr "تغییر"
 msgid "Start"
 msgstr ""
 
+#. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
 #: plugins/hotspot/PageComponent.qml:33 plugins/hotspot/PageComponent.qml:85
+#: plugin-strings.generated.js:134
 msgid "Hotspot"
 msgstr "نقطه‌ی داغ"
 
@@ -958,7 +969,8 @@ msgstr "چینش‌های جاری:"
 msgid "All layouts available:"
 msgstr "همه‌ی چینش‌های موجود:"
 
-#: plugins/language/PageComponent.qml:37
+#. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
+#: plugins/language/PageComponent.qml:37 plugin-strings.generated.js:142
 msgid "Language & Text"
 msgstr "زبان و متن"
 
@@ -1103,7 +1115,8 @@ msgstr "زبان‌های املایی جاری:"
 msgid "All languages available:"
 msgstr "همه‌ی زبان‌های موجود:"
 
-#: plugins/launcher/PageComponent.qml:31
+#. TRANSLATORS: This is a keyword or name for the launcher plugin which is used while searching
+#: plugins/launcher/PageComponent.qml:31 plugin-strings.generated.js:168
 #, fuzzy
 #| msgid "Reset Launcher"
 msgid "Desktop & Launcher"
@@ -1191,7 +1204,8 @@ msgid ""
 "it is close to the device and its batteries are charged."
 msgstr ""
 
-#: plugins/mouse/PageComponent.qml:29
+#. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
+#: plugins/mouse/PageComponent.qml:29 plugin-strings.generated.js:174
 msgid "Mouse & Touchpad"
 msgstr ""
 
@@ -1217,7 +1231,9 @@ msgstr "فرستاده نشده"
 msgid "Double-clicked"
 msgstr ""
 
+#. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugins/nfc/PageComponent.qml:29 plugins/nfc/PageComponent.qml:47
+#: plugin-strings.generated.js:188
 msgid "NFC"
 msgstr ""
 
@@ -1293,8 +1309,9 @@ msgstr ""
 msgid "Tests alerts"
 msgstr "هشدارها"
 
+#. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugins/notifications/ClickAppNotifications.qml:62
-#: plugins/notifications/PageComponent.qml:30
+#: plugins/notifications/PageComponent.qml:30 plugin-strings.generated.js:198
 msgid "Notifications"
 msgstr "آگهی‌ها"
 
@@ -1325,8 +1342,9 @@ msgstr "آگهی‌ها"
 msgid "Notification List"
 msgstr "آگهی‌ها"
 
+#. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
 #: plugins/notifications/ClickAppsSoundsNotify.qml:30
-#: plugins/sound/PageComponent.qml:39
+#: plugins/sound/PageComponent.qml:39 plugin-strings.generated.js:272
 msgid "Sound"
 msgstr "صدا"
 
@@ -1471,7 +1489,8 @@ msgstr ""
 msgid "PPD file"
 msgstr ""
 
-#: plugins/printing/PageComponent.qml:32
+#. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
+#: plugins/printing/PageComponent.qml:32 plugin-strings.generated.js:234
 #, fuzzy
 msgid "Printing"
 msgstr "چاپگر"
@@ -1776,7 +1795,8 @@ msgstr "موقعیت کنونی خود را وارد کنید."
 msgid "No matching place"
 msgstr "هیچ موقعیت مطابقی یافت نشد"
 
-#: plugins/time-date/PageComponent.qml:31
+#. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
+#: plugins/time-date/PageComponent.qml:31 plugin-strings.generated.js:290
 msgid "Time and Date"
 msgstr "زمان و تاریخ"
 
@@ -1800,7 +1820,8 @@ msgstr "زمان"
 msgid "Date"
 msgstr "تاریخ"
 
-#: plugins/vpn/PageComponent.qml:31
+#. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
+#: plugins/vpn/PageComponent.qml:31 plugin-strings.generated.js:300
 #, fuzzy
 msgid "VPN"
 msgstr "APN"
@@ -2204,6 +2225,700 @@ msgstr "شخصی"
 msgid "System"
 msgstr "سامانه"
 
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#: plugin-strings.generated.js:4
+msgid "about"
+msgstr "درباره"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
+#: plugin-strings.generated.js:6 plugin-strings.generated.js:82
+msgid "device"
+msgstr "دستگاه"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#: plugin-strings.generated.js:8
+msgid "info"
+msgstr "اطّلاعات"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#: plugin-strings.generated.js:10
+msgid "phone"
+msgstr "تلفن"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#: plugin-strings.generated.js:12
+msgid "number"
+msgstr "شماره"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#: plugin-strings.generated.js:14
+msgid "imei"
+msgstr "imei"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#: plugin-strings.generated.js:16
+msgid "serial"
+msgstr "سریال"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
+#: plugin-strings.generated.js:18 plugin-strings.generated.js:314
+#: plugin-strings.generated.js:336
+msgid "address"
+msgstr "نشانی"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#: plugin-strings.generated.js:20
+msgid "mac"
+msgstr "مک"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#: plugin-strings.generated.js:22
+msgid "licenses"
+msgstr "پروانه"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#: plugin-strings.generated.js:24
+msgid "developer"
+msgstr "توسعه‌دهنده"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
+#: plugin-strings.generated.js:26 plugin-strings.generated.js:200
+msgid "software"
+msgstr "نرم‌افزار"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#: plugin-strings.generated.js:28
+msgid "storage"
+msgstr "ذخیره‌سازی"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#: plugin-strings.generated.js:30
+msgid "disk"
+msgstr "دیسک"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#: plugin-strings.generated.js:32
+msgid "space"
+msgstr "فضا"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#: plugin-strings.generated.js:34
+msgid "version"
+msgstr "نگارش"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#: plugin-strings.generated.js:36
+msgid "revision"
+msgstr "بازنگاری"
+
+#. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the launcher plugin which is used while searching
+#: plugin-strings.generated.js:40 plugin-strings.generated.js:172
+msgid "appearance"
+msgstr "ظاهر"
+
+#. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
+#: plugin-strings.generated.js:42
+#, fuzzy
+msgid "background"
+msgstr "پس‌زمینه"
+
+#. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
+#: plugin-strings.generated.js:44
+msgid "wallpaper"
+msgstr "کاغذ دیواری"
+
+#. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
+#: plugin-strings.generated.js:46
+msgid "art"
+msgstr "هنر"
+
+#. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
+#: plugin-strings.generated.js:48
+msgid "photo"
+msgstr "عکی"
+
+#. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
+#: plugin-strings.generated.js:50
+msgid "picture"
+msgstr "عکس"
+
+#. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
+#: plugin-strings.generated.js:52
+msgid "image"
+msgstr "تصویر"
+
+#. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
+#: plugin-strings.generated.js:54
+msgid "theme"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
+#: plugin-strings.generated.js:56
+msgid "dark"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
+#: plugin-strings.generated.js:60
+msgid "battery"
+msgstr "باتری"
+
+#. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
+#: plugin-strings.generated.js:62
+msgid "power"
+msgstr "توان مصرفی"
+
+#. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
+#: plugin-strings.generated.js:64
+msgid "charge"
+msgstr "شارژ"
+
+#. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
+#: plugin-strings.generated.js:66
+msgid "idle"
+msgstr "بی‌کار"
+
+#. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
+#: plugin-strings.generated.js:68 plugin-strings.generated.js:228
+msgid "lock"
+msgstr "قفل"
+
+#. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
+#: plugin-strings.generated.js:70
+msgid "disable"
+msgstr "غیرفعّال"
+
+#. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
+#: plugin-strings.generated.js:72
+msgid "enable"
+msgstr "فعّال"
+
+#. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
+#: plugin-strings.generated.js:76
+msgid "bluetooth"
+msgstr "بلوتوث"
+
+#. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
+#: plugin-strings.generated.js:78
+msgid "headset"
+msgstr "هدست"
+
+#. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
+#: plugin-strings.generated.js:80
+msgid "pair"
+msgstr "جفت"
+
+#. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
+#: plugin-strings.generated.js:84
+msgid "discover"
+msgstr "کشف کردن"
+
+#. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
+#: plugin-strings.generated.js:86
+msgid "car"
+msgstr "ماشین"
+
+#. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
+#: plugin-strings.generated.js:88
+msgid "handsfree"
+msgstr "هندزفری"
+
+#. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
+#: plugin-strings.generated.js:90 plugin-strings.generated.js:322
+msgid "wireless"
+msgstr "بدون سیم"
+
+#. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
+#: plugin-strings.generated.js:92 plugin-strings.generated.js:304
+#: plugin-strings.generated.js:328
+msgid "connect"
+msgstr "اتّصال"
+
+#. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
+#: plugin-strings.generated.js:94 plugin-strings.generated.js:306
+#: plugin-strings.generated.js:330
+msgid "disconnect"
+msgstr "قطع اتّصال"
+
+#. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
+#: plugin-strings.generated.js:96
+msgid "stereo"
+msgstr "استریو"
+
+#. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
+#: plugin-strings.generated.js:100
+msgid "brightness"
+msgstr "روشنایی"
+
+#. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
+#: plugin-strings.generated.js:102 plugin-strings.generated.js:162
+msgid "display"
+msgstr "نمایش"
+
+#. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
+#: plugin-strings.generated.js:104 plugin-strings.generated.js:230
+msgid "screen"
+msgstr "صفحه"
+
+#. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
+#: plugin-strings.generated.js:106 plugin-strings.generated.js:150
+#: plugin-strings.generated.js:298
+msgid "automatic"
+msgstr "خودکار"
+
+#. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
+#: plugin-strings.generated.js:108
+msgid "adjust"
+msgstr "تنظیم"
+
+#. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
+#: plugin-strings.generated.js:110
+msgid "Example"
+msgstr "مثال"
+
+#. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
+#: plugin-strings.generated.js:112
+msgid "example"
+msgstr "نمونه"
+
+#. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
+#: plugin-strings.generated.js:114
+msgid "test"
+msgstr "آزمایش"
+
+#. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
+#: plugin-strings.generated.js:116
+msgid "sample"
+msgstr "نمونه"
+
+#. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
+#: plugin-strings.generated.js:118
+msgid "Flight Mode"
+msgstr "حالت پرواز"
+
+#. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
+#: plugin-strings.generated.js:120
+msgid "flight"
+msgstr "پرواز"
+
+#. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
+#: plugin-strings.generated.js:122
+msgid "plane"
+msgstr "هواپیما"
+
+#. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
+#: plugin-strings.generated.js:124
+msgid "offline"
+msgstr "برون‌خط"
+
+#. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
+#: plugin-strings.generated.js:126
+msgid "airplane"
+msgstr "هواپیما"
+
+#. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
+#: plugin-strings.generated.js:128 plugin-strings.generated.js:136
+#: plugin-strings.generated.js:302 plugin-strings.generated.js:320
+msgid "network"
+msgstr "شبکه"
+
+#. TRANSLATORS: This is a keyword or name for the gestures plugin which is used while searching
+#: plugin-strings.generated.js:132
+#, fuzzy
+#| msgid "Pictures"
+msgid "gestures"
+msgstr "تصویرها"
+
+#. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
+#: plugin-strings.generated.js:138
+#, fuzzy
+msgid "hotspot"
+msgstr "نقطه‌ی داغ"
+
+#. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
+#: plugin-strings.generated.js:140
+msgid "tethering"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
+#: plugin-strings.generated.js:144
+msgid "language"
+msgstr "زبان"
+
+#. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
+#: plugin-strings.generated.js:146 plugin-strings.generated.js:286
+msgid "keyboard"
+msgstr "صفحه‌کلید"
+
+#. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
+#: plugin-strings.generated.js:148
+msgid "spellcheck"
+msgstr "بررسی املایی"
+
+#. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
+#: plugin-strings.generated.js:152
+msgid "correct"
+msgstr "صحیح"
+
+#. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
+#: plugin-strings.generated.js:154
+msgid "suggestions"
+msgstr "پیشنهادها"
+
+#. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
+#: plugin-strings.generated.js:156
+msgid "capitalization"
+msgstr "حروف بزرگ"
+
+#. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
+#: plugin-strings.generated.js:158
+msgid "punctuation"
+msgstr "علامت‌گذاری"
+
+#. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
+#: plugin-strings.generated.js:160
+msgid "layout"
+msgstr "چینش"
+
+#. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
+#: plugin-strings.generated.js:164
+msgid "words"
+msgstr "واژگان"
+
+#. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
+#: plugin-strings.generated.js:166
+msgid "vibration"
+msgstr "لرزش"
+
+#. TRANSLATORS: This is a keyword or name for the launcher plugin which is used while searching
+#: plugin-strings.generated.js:170
+#, fuzzy
+msgid "launcher"
+msgstr "اجراگر"
+
+#. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
+#: plugin-strings.generated.js:176
+#, fuzzy
+msgid "mouse"
+msgstr "موشی"
+
+#. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
+#: plugin-strings.generated.js:178
+msgid "touchpad"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
+#: plugin-strings.generated.js:180
+#, fuzzy
+msgid "tap"
+msgstr "apn"
+
+#. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
+#: plugin-strings.generated.js:182
+msgid "touch"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
+#: plugin-strings.generated.js:184
+msgid "click"
+msgstr "کلیک"
+
+#. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
+#: plugin-strings.generated.js:186
+msgid "input"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
+#: plugin-strings.generated.js:190
+msgid "nfc"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
+#: plugin-strings.generated.js:192
+msgid "near"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
+#: plugin-strings.generated.js:194
+msgid "field"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
+#: plugin-strings.generated.js:196
+#, fuzzy
+msgid "communication"
+msgstr "آگهی‌ها"
+
+#. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
+#: plugin-strings.generated.js:202
+msgid "notifications"
+msgstr "آگهی‌ها"
+
+#. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
+#: plugin-strings.generated.js:204 plugin-strings.generated.js:232
+msgid "apps"
+msgstr "اپ‌ها"
+
+#. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
+#: plugin-strings.generated.js:206
+msgid "authorize"
+msgstr "تأیید"
+
+#. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
+#: plugin-strings.generated.js:208
+#, fuzzy
+#| msgid "alerts"
+msgid "alerts"
+msgstr "هشدارها"
+
+#. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
+#: plugin-strings.generated.js:210
+msgid "permissions"
+msgstr "اجازه‌ها"
+
+#. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
+#: plugin-strings.generated.js:212
+msgid "badges"
+msgstr "مدال‌ها"
+
+#. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
+#: plugin-strings.generated.js:214
+msgid "facebook"
+msgstr "فیس بوک"
+
+#. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
+#: plugin-strings.generated.js:216
+msgid "twitter"
+msgstr "توییتر"
+
+#. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
+#: plugin-strings.generated.js:218
+msgid "flickr"
+msgstr "فلیکر"
+
+#. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
+#: plugin-strings.generated.js:220
+msgid "gmail"
+msgstr "جی‌میل"
+
+#. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
+#: plugin-strings.generated.js:222
+#, fuzzy
+msgid "Rotation Lock"
+msgstr "قفل چرخش"
+
+#. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
+#: plugin-strings.generated.js:224
+msgid "rotation"
+msgstr "گردش"
+
+#. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
+#: plugin-strings.generated.js:226
+msgid "orientation"
+msgstr "چرخش"
+
+#. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
+#: plugin-strings.generated.js:236
+#, fuzzy
+msgid "printer"
+msgstr "چاپگر"
+
+#. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
+#: plugin-strings.generated.js:238
+#, fuzzy
+msgid "printers"
+msgstr "چاپگر"
+
+#. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
+#: plugin-strings.generated.js:240
+#, fuzzy
+msgid "printing"
+msgstr "انتظار"
+
+#. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
+#: plugin-strings.generated.js:242
+msgid "pdf"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
+#: plugin-strings.generated.js:244
+msgid "ppd"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
+#: plugin-strings.generated.js:246
+msgid "collate"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
+#: plugin-strings.generated.js:248
+msgid "copies"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
+#: plugin-strings.generated.js:250
+#, fuzzy
+msgid "colormodel"
+msgstr "حالت توسعه‌دهنده"
+
+#. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
+#: plugin-strings.generated.js:252
+msgid "greyscale"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
+#: plugin-strings.generated.js:254
+msgid "color"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
+#: plugin-strings.generated.js:256
+msgid "laser"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
+#: plugin-strings.generated.js:258
+#, fuzzy
+msgid "ink"
+msgstr "pin"
+
+#. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
+#: plugin-strings.generated.js:260
+msgid "Reset"
+msgstr "بازنشانی"
+
+#. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
+#: plugin-strings.generated.js:262
+msgid "reset"
+msgstr "بازنشانی"
+
+#. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
+#: plugin-strings.generated.js:264
+msgid "erase"
+msgstr "پاک کردن"
+
+#. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
+#: plugin-strings.generated.js:266
+msgid "factory"
+msgstr "کارخانه"
+
+#. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
+#: plugin-strings.generated.js:268
+msgid "clear"
+msgstr "پاک‌سازی"
+
+#. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
+#: plugin-strings.generated.js:270
+msgid "restore"
+msgstr "بازگردانی"
+
+#. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
+#: plugin-strings.generated.js:274
+msgid "sound"
+msgstr "صدا"
+
+#. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
+#: plugin-strings.generated.js:276
+msgid "silent"
+msgstr "بی‌صدا"
+
+#. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
+#: plugin-strings.generated.js:278
+msgid "ringtone"
+msgstr "صدای زنگ"
+
+#. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
+#: plugin-strings.generated.js:280
+msgid "vibrate"
+msgstr "لرزش"
+
+#. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
+#: plugin-strings.generated.js:282
+msgid "dialpad"
+msgstr "صفحه شماره"
+
+#. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
+#: plugin-strings.generated.js:284
+msgid "message"
+msgstr "پیام"
+
+#. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
+#: plugin-strings.generated.js:288
+msgid "volume"
+msgstr "حجم"
+
+#. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
+#: plugin-strings.generated.js:292
+msgid "time"
+msgstr "زمان"
+
+#. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
+#: plugin-strings.generated.js:294
+msgid "date"
+msgstr "تاریخ"
+
+#. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
+#: plugin-strings.generated.js:296
+msgid "timezone"
+msgstr "منطقه‌ی زمانی"
+
+#. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
+#: plugin-strings.generated.js:308
+#, fuzzy
+msgid "vpn"
+msgstr "pin"
+
+#. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
+#: plugin-strings.generated.js:310
+msgid "openvpn"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
+#: plugin-strings.generated.js:312 plugin-strings.generated.js:334
+msgid "ip"
+msgstr "آی‌پی"
+
+#. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
+#: plugin-strings.generated.js:316
+#, fuzzy
+msgid "routing"
+msgstr "چاپگر"
+
+#. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
+#: plugin-strings.generated.js:324
+msgid "wifi"
+msgstr "بی‌سیم"
+
+#. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
+#: plugin-strings.generated.js:326
+msgid "WiFi"
+msgstr "بی سیم"
+
+#. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
+#: plugin-strings.generated.js:332
+msgid "hidden"
+msgstr "مخفی"
+
 #~ msgid "Message received"
 #~ msgstr "پیام رسید"
 
@@ -2223,355 +2938,11 @@ msgstr "سامانه"
 #~ msgid "System;"
 #~ msgstr "System;"
 
-#~ msgid "about"
-#~ msgstr "درباره"
-
-#~ msgid "device"
-#~ msgstr "دستگاه"
-
-#~ msgid "info"
-#~ msgstr "اطّلاعات"
-
-#~ msgid "phone"
-#~ msgstr "تلفن"
-
-#~ msgid "number"
-#~ msgstr "شماره"
-
-#~ msgid "imei"
-#~ msgstr "imei"
-
-#~ msgid "serial"
-#~ msgstr "سریال"
-
-#~ msgid "address"
-#~ msgstr "نشانی"
-
-#~ msgid "mac"
-#~ msgstr "مک"
-
-#~ msgid "licenses"
-#~ msgstr "پروانه"
-
-#~ msgid "developer"
-#~ msgstr "توسعه‌دهنده"
-
-#~ msgid "software"
-#~ msgstr "نرم‌افزار"
-
-#~ msgid "storage"
-#~ msgstr "ذخیره‌سازی"
-
-#~ msgid "disk"
-#~ msgstr "دیسک"
-
-#~ msgid "space"
-#~ msgstr "فضا"
-
-#~ msgid "version"
-#~ msgstr "نگارش"
-
-#~ msgid "revision"
-#~ msgstr "بازنگاری"
-
-#~ msgid "appearance"
-#~ msgstr "ظاهر"
-
-#~ msgid "wallpaper"
-#~ msgstr "کاغذ دیواری"
-
-#~ msgid "art"
-#~ msgstr "هنر"
-
-#~ msgid "photo"
-#~ msgstr "عکی"
-
-#~ msgid "picture"
-#~ msgstr "عکس"
-
-#~ msgid "image"
-#~ msgstr "تصویر"
-
-#~ msgid "battery"
-#~ msgstr "باتری"
-
-#~ msgid "power"
-#~ msgstr "توان مصرفی"
-
-#~ msgid "charge"
-#~ msgstr "شارژ"
-
-#~ msgid "idle"
-#~ msgstr "بی‌کار"
-
-#~ msgid "lock"
-#~ msgstr "قفل"
-
-#~ msgid "disable"
-#~ msgstr "غیرفعّال"
-
-#~ msgid "enable"
-#~ msgstr "فعّال"
-
-#~ msgid "bluetooth"
-#~ msgstr "بلوتوث"
-
-#~ msgid "headset"
-#~ msgstr "هدست"
-
-#~ msgid "pair"
-#~ msgstr "جفت"
-
-#~ msgid "discover"
-#~ msgstr "کشف کردن"
-
-#~ msgid "car"
-#~ msgstr "ماشین"
-
-#~ msgid "handsfree"
-#~ msgstr "هندزفری"
-
-#~ msgid "wireless"
-#~ msgstr "بدون سیم"
-
-#~ msgid "connect"
-#~ msgstr "اتّصال"
-
-#~ msgid "disconnect"
-#~ msgstr "قطع اتّصال"
-
-#~ msgid "stereo"
-#~ msgstr "استریو"
-
-#~ msgid "brightness"
-#~ msgstr "روشنایی"
-
-#~ msgid "display"
-#~ msgstr "نمایش"
-
-#~ msgid "screen"
-#~ msgstr "صفحه"
-
-#~ msgid "automatic"
-#~ msgstr "خودکار"
-
-#~ msgid "adjust"
-#~ msgstr "تنظیم"
-
-#~ msgid "Example"
-#~ msgstr "مثال"
-
-#~ msgid "example"
-#~ msgstr "نمونه"
-
-#~ msgid "test"
-#~ msgstr "آزمایش"
-
-#~ msgid "sample"
-#~ msgstr "نمونه"
-
-#~ msgid "Flight Mode"
-#~ msgstr "حالت پرواز"
-
-#~ msgid "flight"
-#~ msgstr "پرواز"
-
-#~ msgid "plane"
-#~ msgstr "هواپیما"
-
-#~ msgid "offline"
-#~ msgstr "برون‌خط"
-
-#~ msgid "airplane"
-#~ msgstr "هواپیما"
-
-#~ msgid "network"
-#~ msgstr "شبکه"
-
-#, fuzzy
-#~| msgid "Pictures"
-#~ msgid "gestures"
-#~ msgstr "تصویرها"
-
-#, fuzzy
-#~ msgid "hotspot"
-#~ msgstr "نقطه‌ی داغ"
-
-#~ msgid "language"
-#~ msgstr "زبان"
-
-#~ msgid "keyboard"
-#~ msgstr "صفحه‌کلید"
-
-#~ msgid "spellcheck"
-#~ msgstr "بررسی املایی"
-
-#~ msgid "correct"
-#~ msgstr "صحیح"
-
-#~ msgid "suggestions"
-#~ msgstr "پیشنهادها"
-
-#~ msgid "capitalization"
-#~ msgstr "حروف بزرگ"
-
-#~ msgid "punctuation"
-#~ msgstr "علامت‌گذاری"
-
-#~ msgid "layout"
-#~ msgstr "چینش"
-
-#~ msgid "words"
-#~ msgstr "واژگان"
-
-#~ msgid "vibration"
-#~ msgstr "لرزش"
-
-#, fuzzy
-#~ msgid "launcher"
-#~ msgstr "اجراگر"
-
-#, fuzzy
-#~ msgid "mouse"
-#~ msgstr "موشی"
-
-#, fuzzy
-#~ msgid "tap"
-#~ msgstr "apn"
-
-#~ msgid "click"
-#~ msgstr "کلیک"
-
-#, fuzzy
-#~ msgid "communication"
-#~ msgstr "آگهی‌ها"
-
-#~ msgid "notifications"
-#~ msgstr "آگهی‌ها"
-
-#~ msgid "apps"
-#~ msgstr "اپ‌ها"
-
-#~ msgid "authorize"
-#~ msgstr "تأیید"
-
-#~ msgid "permissions"
-#~ msgstr "اجازه‌ها"
-
-#~ msgid "badges"
-#~ msgstr "مدال‌ها"
-
-#~ msgid "facebook"
-#~ msgstr "فیس بوک"
-
-#~ msgid "twitter"
-#~ msgstr "توییتر"
-
-#~ msgid "flickr"
-#~ msgstr "فلیکر"
-
-#~ msgid "gmail"
-#~ msgstr "جی‌میل"
-
-#, fuzzy
-#~ msgid "Rotation Lock"
-#~ msgstr "قفل چرخش"
-
-#~ msgid "rotation"
-#~ msgstr "گردش"
-
-#~ msgid "orientation"
-#~ msgstr "چرخش"
-
-#, fuzzy
-#~ msgid "printer"
-#~ msgstr "چاپگر"
-
-#, fuzzy
-#~ msgid "printers"
-#~ msgstr "چاپگر"
-
-#, fuzzy
-#~ msgid "printing"
-#~ msgstr "انتظار"
-
-#, fuzzy
-#~ msgid "ink"
-#~ msgstr "pin"
-
-#~ msgid "Reset"
-#~ msgstr "بازنشانی"
-
-#~ msgid "reset"
-#~ msgstr "بازنشانی"
-
-#~ msgid "erase"
-#~ msgstr "پاک کردن"
-
-#~ msgid "factory"
-#~ msgstr "کارخانه"
-
-#~ msgid "clear"
-#~ msgstr "پاک‌سازی"
-
-#~ msgid "restore"
-#~ msgstr "بازگردانی"
-
-#~ msgid "sound"
-#~ msgstr "صدا"
-
-#~ msgid "silent"
-#~ msgstr "بی‌صدا"
-
-#~ msgid "ringtone"
-#~ msgstr "صدای زنگ"
-
-#~ msgid "vibrate"
-#~ msgstr "لرزش"
-
-#~ msgid "dialpad"
-#~ msgstr "صفحه شماره"
-
-#~ msgid "message"
-#~ msgstr "پیام"
-
-#~ msgid "volume"
-#~ msgstr "حجم"
-
-#~ msgid "time"
-#~ msgstr "زمان"
-
-#~ msgid "date"
-#~ msgstr "تاریخ"
-
-#~ msgid "timezone"
-#~ msgstr "منطقه‌ی زمانی"
-
-#, fuzzy
-#~ msgid "vpn"
-#~ msgstr "pin"
-
-#~ msgid "ip"
-#~ msgstr "آی‌پی"
-
-#~ msgid "wifi"
-#~ msgstr "بی‌سیم"
-
-#~ msgid "WiFi"
-#~ msgstr "بی سیم"
-
-#~ msgid "hidden"
-#~ msgstr "مخفی"
-
 #~ msgid "Used by Ubuntu"
 #~ msgstr "استفاده شده توسّط اوبونتو"
 
 #~ msgid "Ubuntu Art"
 #~ msgstr "هنر اوبونتو"
-
-#, fuzzy
-#~ msgid "Dash background"
-#~ msgstr "پس‌زمینه"
 
 #~ msgid "Edit"
 #~ msgstr "ویرایش"

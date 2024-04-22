@@ -7,11 +7,11 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-01-06 15:01+0700\n"
+"POT-Creation-Date: 2024-01-23 18:34+0000\n"
 "PO-Revision-Date: 2024-02-14 11:31+0000\n"
 "Last-Translator: ancalina <yuntk2008@gmail.com>\n"
-"Language-Team: Korean <https://hosted.weblate.org/projects/lomiri/"
-"lomiri-system-settings/ko/>\n"
+"Language-Team: Korean <https://hosted.weblate.org/projects/lomiri/lomiri-"
+"system-settings/ko/>\n"
 "Language: ko\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -44,7 +44,8 @@ msgstr "개발자 모드"
 msgid ""
 "In Developer Mode, anyone can access, change or delete anything on this "
 "device by connecting it to another device."
-msgstr "개발자 모드에서는 이 전화를 다른 장치에 연결하여 누구나 이 전화의 모든 것에 "
+msgstr ""
+"개발자 모드에서는 이 전화를 다른 장치에 연결하여 누구나 이 전화의 모든 것에 "
 "접근하고 바꿀 수 있습니다."
 
 #: plugins/about/DevMode.qml:108
@@ -59,7 +60,8 @@ msgstr "보안 잠금"
 msgid "Sorry, this license could not be displayed."
 msgstr "죄송합니다. 이 라이선스는 표시할 수 없습니다."
 
-#: plugins/about/PageComponent.qml:33
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#: plugins/about/PageComponent.qml:33 plugin-strings.generated.js:2
 msgid "About"
 msgstr "정보"
 
@@ -282,7 +284,8 @@ msgstr "이미지 추가"
 msgid "Remove images…"
 msgstr "이미지 제거"
 
-#: plugins/background/MainPage.qml:37
+#. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
+#: plugins/background/MainPage.qml:37 plugin-strings.generated.js:38
 msgid "Background & Appearance"
 msgstr "배경 화면 및 모양"
 
@@ -345,7 +348,8 @@ msgstr "배경화면으로 설정된 이미지는 제거할 수 없습니다."
 msgid "OK"
 msgstr "확인"
 
-#: plugins/battery/PageComponent.qml:35
+#. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
+#: plugins/battery/PageComponent.qml:35 plugin-strings.generated.js:58
 msgid "Battery"
 msgstr "배터리"
 
@@ -447,12 +451,15 @@ msgstr[0] "%1 분 후"
 msgid "Wi-Fi used for hotspot"
 msgstr "Wi-Fi를 핫스팟으로 사용"
 
+#. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
 #: plugins/battery/PageComponent.qml:397 plugins/wifi/PageComponent.qml:28
+#: plugin-strings.generated.js:318
 msgid "Wi-Fi"
 msgstr "Wi-Fi"
 
+#. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #: plugins/battery/PageComponent.qml:433 plugins/bluetooth/PageComponent.qml:33
-#: plugins/bluetooth/PageComponent.qml:235
+#: plugins/bluetooth/PageComponent.qml:235 plugin-strings.generated.js:74
 msgid "Bluetooth"
 msgstr "블루투스"
 
@@ -475,12 +482,14 @@ msgstr[0] "%1초 후"
 msgid ""
 "Shorter times are more secure. Device won't lock during calls or video "
 "playback."
-msgstr "시간이 짧을수록 더 안전합니다. 통화중이거나 동영상을 재생하고 있을 때는 "
-"휴대전화가 잠기지 않습니다."
+msgstr ""
+"시간이 짧을수록 더 안전합니다. 통화중이거나 동영상을 재생하고 있을 때는 휴대"
+"전화가 잠기지 않습니다."
 
 #: plugins/battery/SleepValues.qml:133
 msgid "Device won’t sleep during calls or video playback."
-msgstr "통화 중이거나 동영상을 재생하고 있을때에는 잠자기모드로 전환되지 않습니다."
+msgstr ""
+"통화 중이거나 동영상을 재생하고 있을때에는 잠자기모드로 전환되지 않습니다."
 
 #: plugins/bluetooth/AuthorizationRequestDialog.qml:26
 msgid "Bluetooth Pairing Authorization Request"
@@ -710,8 +719,10 @@ msgstr "페어링"
 msgid "Brightness & Display"
 msgstr "화면 및 밝기"
 
+#. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
 #: plugins/brightness/PageComponent.qml:35
 #: plugins/brightness/plugin/brightness-plugin.cpp:65
+#: plugin-strings.generated.js:98
 msgid "Brightness"
 msgstr "밝기"
 
@@ -779,7 +790,8 @@ msgstr "%1에 연결하는데 실패했습니다."
 msgid "There was an unknown error connecting to %1."
 msgstr "%1에 연결하는중 알 수 없는 오류가 발생했습니다."
 
-#: plugins/gestures/PageComponent.qml:29
+#. TRANSLATORS: This is a keyword or name for the gestures plugin which is used while searching
+#: plugins/gestures/PageComponent.qml:29 plugin-strings.generated.js:130
 msgid "Gestures"
 msgstr "제스처"
 
@@ -804,8 +816,9 @@ msgstr "현재 값: %1"
 msgid ""
 "With a higher value, the swipe area at the edges to trigger an action is "
 "wider. The default value is 2."
-msgstr "더 높은 값으로 설정하면, 액션을 트리거하기 위한 가장자리 스와이프 영역이 "
-"넓어집니다. 기본값은 2입니다."
+msgstr ""
+"더 높은 값으로 설정하면, 액션을 트리거하기 위한 가장자리 스와이프 영역이 넓어"
+"집니다. 기본값은 2입니다."
 
 #: plugins/hotspot/HotspotSetup.qml:61
 msgid "Change Hotspot Setup"
@@ -844,7 +857,9 @@ msgstr "바꾸기"
 msgid "Start"
 msgstr "시작"
 
+#. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
 #: plugins/hotspot/PageComponent.qml:33 plugins/hotspot/PageComponent.qml:85
+#: plugin-strings.generated.js:134
 msgid "Hotspot"
 msgstr "핫스팟"
 
@@ -910,7 +925,8 @@ msgstr "현재 레이아웃:"
 msgid "All layouts available:"
 msgstr "사용 가능한 레이아웃:"
 
-#: plugins/language/PageComponent.qml:37
+#. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
+#: plugins/language/PageComponent.qml:37 plugin-strings.generated.js:142
 msgid "Language & Text"
 msgstr "언어 & 글"
 
@@ -1044,7 +1060,8 @@ msgstr "현재 맞춤법 검사 언어:"
 msgid "All languages available:"
 msgstr "사용 가능한 언어:"
 
-#: plugins/launcher/PageComponent.qml:31
+#. TRANSLATORS: This is a keyword or name for the launcher plugin which is used while searching
+#: plugins/launcher/PageComponent.qml:31 plugin-strings.generated.js:168
 msgid "Desktop & Launcher"
 msgstr "데스크탑 및 런처"
 
@@ -1122,18 +1139,20 @@ msgid ""
 "Bluetooth device isn’t detected, make sure it is turned on and its batteries "
 "are charged."
 msgstr ""
-"USB를 통해 마우스 또는 터치패드를 연결하거나 블루투스 장치를 사용하세요. "
-"블루투스 장치가 감지되지 않으면 전원이 켜져 있는지 확인하고 배터리가 "
-"충전되어 있는지 확인하세요."
+"USB를 통해 마우스 또는 터치패드를 연결하거나 블루투스 장치를 사용하세요. 블루"
+"투스 장치가 감지되지 않으면 전원이 켜져 있는지 확인하고 배터리가 충전되어 있"
+"는지 확인하세요."
 
 #: plugins/mouse/None.qml:36
 msgid ""
 "You need to use a Bluetooth mouse or touchpad with this display. Make sure "
 "it is close to the device and its batteries are charged."
-msgstr "이 디스플레이에는 블루투스 마우스 또는 터치패드를 사용해야 합니다. 장치와 "
-"가까이 있고, 배터리가 충전되어 있는지 확인하세요."
+msgstr ""
+"이 디스플레이에는 블루투스 마우스 또는 터치패드를 사용해야 합니다. 장치와 가"
+"까이 있고, 배터리가 충전되어 있는지 확인하세요."
 
-#: plugins/mouse/PageComponent.qml:29
+#. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
+#: plugins/mouse/PageComponent.qml:29 plugin-strings.generated.js:174
 msgid "Mouse & Touchpad"
 msgstr "마우스 및 터치패드"
 
@@ -1157,7 +1176,9 @@ msgstr "충분히 빠르지 않음"
 msgid "Double-clicked"
 msgstr "더블 클릭"
 
+#. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugins/nfc/PageComponent.qml:29 plugins/nfc/PageComponent.qml:47
+#: plugin-strings.generated.js:188
 msgid "NFC"
 msgstr "NFC"
 
@@ -1227,8 +1248,9 @@ msgstr "테스트"
 msgid "Tests alerts"
 msgstr "테스트 경고"
 
+#. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugins/notifications/ClickAppNotifications.qml:62
-#: plugins/notifications/PageComponent.qml:30
+#: plugins/notifications/PageComponent.qml:30 plugin-strings.generated.js:198
 msgid "Notifications"
 msgstr "알림"
 
@@ -1255,8 +1277,9 @@ msgstr "알림 풍선"
 msgid "Notification List"
 msgstr "알림 리스트"
 
+#. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
 #: plugins/notifications/ClickAppsSoundsNotify.qml:30
-#: plugins/sound/PageComponent.qml:39
+#: plugins/sound/PageComponent.qml:39 plugin-strings.generated.js:272
 msgid "Sound"
 msgstr "소리"
 
@@ -1293,8 +1316,9 @@ msgstr "애플리게이션:"
 msgid ""
 "Apps can alert you using sounds, vibrations, notification bubbles and the "
 "Notification list."
-msgstr "앱은 소리, 진동, 알림 말풍선 및 알림 목록을 사용하여 알림을 전송할 수 "
-"있습니다."
+msgstr ""
+"앱은 소리, 진동, 알림 말풍선 및 알림 목록을 사용하여 알림을 전송할 수 있습니"
+"다."
 
 #: plugins/notifications/PageComponent.qml:129
 msgid "Apps that notify with sound"
@@ -1385,7 +1409,8 @@ msgstr "필터 드라이버"
 msgid "PPD file"
 msgstr "PPD 파일"
 
-#: plugins/printing/PageComponent.qml:32
+#. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
+#: plugins/printing/PageComponent.qml:32 plugin-strings.generated.js:234
 msgid "Printing"
 msgstr "프린트중"
 
@@ -1533,8 +1558,9 @@ msgstr "테스트 페이지 인쇄"
 msgid ""
 "All documents, saved games, settings, and other items will be permanently "
 "deleted from this device."
-msgstr "이 장치에서 모든 문서, 저장된 게임, 설정 및 기타 항목이 영구적으로 "
-"삭제됩니다."
+msgstr ""
+"이 장치에서 모든 문서, 저장된 게임, 설정 및 기타 항목이 영구적으로 삭제됩니"
+"다."
 
 #: plugins/reset/EraseEverything.qml:44
 msgid "Erase & Reset Everything"
@@ -1560,7 +1586,8 @@ msgstr "모든 시스템 설정 초기화…"
 msgid ""
 "The contents and layout of the launcher, and the filters in the home screen "
 "will be returned to their original settings."
-msgstr "런쳐의 내용, 레이아웃, 그리고 홈화면 필터들이 모두 초기 설정으로 복원 됩니다."
+msgstr ""
+"런쳐의 내용, 레이아웃, 그리고 홈화면 필터들이 모두 초기 설정으로 복원 됩니다."
 
 #: plugins/reset/PageComponent.qml:108
 msgid "Erase & Reset All"
@@ -1664,7 +1691,8 @@ msgstr "현재 위치를 입력하십시오."
 msgid "No matching place"
 msgstr "맞는 장소가 없습니다"
 
-#: plugins/time-date/PageComponent.qml:31
+#. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
+#: plugins/time-date/PageComponent.qml:31 plugin-strings.generated.js:290
 msgid "Time and Date"
 msgstr "시간 및 날짜"
 
@@ -1688,7 +1716,8 @@ msgstr "시간"
 msgid "Date"
 msgstr "날짜"
 
-#: plugins/vpn/PageComponent.qml:31
+#. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
+#: plugins/vpn/PageComponent.qml:31 plugin-strings.generated.js:300
 msgid "VPN"
 msgstr "VPN"
 
@@ -2077,6 +2106,710 @@ msgstr "개인"
 msgid "System"
 msgstr "시스템"
 
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#: plugin-strings.generated.js:4
+msgid "about"
+msgstr "정보"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
+#: plugin-strings.generated.js:6 plugin-strings.generated.js:82
+msgid "device"
+msgstr "장치"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#: plugin-strings.generated.js:8
+msgid "info"
+msgstr "정보"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#: plugin-strings.generated.js:10
+msgid "phone"
+msgstr "휴대 전화"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#: plugin-strings.generated.js:12
+msgid "number"
+msgstr "숫자"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#: plugin-strings.generated.js:14
+msgid "imei"
+msgstr "imei"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#: plugin-strings.generated.js:16
+msgid "serial"
+msgstr "시리얼"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
+#: plugin-strings.generated.js:18 plugin-strings.generated.js:314
+#: plugin-strings.generated.js:336
+msgid "address"
+msgstr "주소"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#: plugin-strings.generated.js:20
+msgid "mac"
+msgstr "맥"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#: plugin-strings.generated.js:22
+msgid "licenses"
+msgstr "라이선스"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#: plugin-strings.generated.js:24
+msgid "developer"
+msgstr "개발자"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
+#: plugin-strings.generated.js:26 plugin-strings.generated.js:200
+msgid "software"
+msgstr "소프트웨어"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#: plugin-strings.generated.js:28
+msgid "storage"
+msgstr "저장 공간"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#: plugin-strings.generated.js:30
+msgid "disk"
+msgstr "디스크"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#: plugin-strings.generated.js:32
+msgid "space"
+msgstr "스페이스"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#: plugin-strings.generated.js:34
+msgid "version"
+msgstr "버전"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#: plugin-strings.generated.js:36
+msgid "revision"
+msgstr "개정판"
+
+#. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the launcher plugin which is used while searching
+#: plugin-strings.generated.js:40 plugin-strings.generated.js:172
+msgid "appearance"
+msgstr "모양"
+
+#. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
+#: plugin-strings.generated.js:42
+#, fuzzy
+msgid "background"
+msgstr "배경"
+
+#. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
+#: plugin-strings.generated.js:44
+msgid "wallpaper"
+msgstr "배경 화면"
+
+#. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
+#: plugin-strings.generated.js:46
+msgid "art"
+msgstr "아트"
+
+#. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
+#: plugin-strings.generated.js:48
+msgid "photo"
+msgstr "사진"
+
+#. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
+#: plugin-strings.generated.js:50
+msgid "picture"
+msgstr "사진"
+
+#. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
+#: plugin-strings.generated.js:52
+msgid "image"
+msgstr "이미지"
+
+#. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
+#: plugin-strings.generated.js:54
+msgid "theme"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
+#: plugin-strings.generated.js:56
+msgid "dark"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
+#: plugin-strings.generated.js:60
+msgid "battery"
+msgstr "배터리"
+
+#. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
+#: plugin-strings.generated.js:62
+msgid "power"
+msgstr "전원"
+
+#. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
+#: plugin-strings.generated.js:64
+msgid "charge"
+msgstr "충전"
+
+#. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
+#: plugin-strings.generated.js:66
+msgid "idle"
+msgstr "대기"
+
+#. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
+#: plugin-strings.generated.js:68 plugin-strings.generated.js:228
+msgid "lock"
+msgstr "잠금"
+
+#. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
+#: plugin-strings.generated.js:70
+msgid "disable"
+msgstr "사용 안 함"
+
+#. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
+#: plugin-strings.generated.js:72
+msgid "enable"
+msgstr "사용"
+
+#. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
+#: plugin-strings.generated.js:76
+msgid "bluetooth"
+msgstr "블루투스"
+
+#. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
+#: plugin-strings.generated.js:78
+msgid "headset"
+msgstr "헤드셋"
+
+#. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
+#: plugin-strings.generated.js:80
+msgid "pair"
+msgstr "페어"
+
+#. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
+#: plugin-strings.generated.js:84
+msgid "discover"
+msgstr "발견"
+
+#. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
+#: plugin-strings.generated.js:86
+msgid "car"
+msgstr "차"
+
+#. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
+#: plugin-strings.generated.js:88
+msgid "handsfree"
+msgstr "핸즈프리"
+
+#. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
+#: plugin-strings.generated.js:90 plugin-strings.generated.js:322
+msgid "wireless"
+msgstr "무선"
+
+#. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
+#: plugin-strings.generated.js:92 plugin-strings.generated.js:304
+#: plugin-strings.generated.js:328
+msgid "connect"
+msgstr "연결"
+
+#. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
+#: plugin-strings.generated.js:94 plugin-strings.generated.js:306
+#: plugin-strings.generated.js:330
+msgid "disconnect"
+msgstr "연결 해제"
+
+#. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
+#: plugin-strings.generated.js:96
+msgid "stereo"
+msgstr "스테레오"
+
+#. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
+#: plugin-strings.generated.js:100
+msgid "brightness"
+msgstr "밝기"
+
+#. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
+#: plugin-strings.generated.js:102 plugin-strings.generated.js:162
+msgid "display"
+msgstr "화면"
+
+#. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
+#: plugin-strings.generated.js:104 plugin-strings.generated.js:230
+msgid "screen"
+msgstr "화면"
+
+#. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
+#: plugin-strings.generated.js:106 plugin-strings.generated.js:150
+#: plugin-strings.generated.js:298
+msgid "automatic"
+msgstr "자동"
+
+#. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
+#: plugin-strings.generated.js:108
+msgid "adjust"
+msgstr "조정"
+
+#. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
+#: plugin-strings.generated.js:110
+msgid "Example"
+msgstr "예시"
+
+#. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
+#: plugin-strings.generated.js:112
+msgid "example"
+msgstr "예시"
+
+#. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
+#: plugin-strings.generated.js:114
+msgid "test"
+msgstr "테스트"
+
+#. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
+#: plugin-strings.generated.js:116
+msgid "sample"
+msgstr "예제"
+
+#. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
+#: plugin-strings.generated.js:118
+msgid "Flight Mode"
+msgstr "비행 중 모드"
+
+#. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
+#: plugin-strings.generated.js:120
+msgid "flight"
+msgstr "비행 중"
+
+#. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
+#: plugin-strings.generated.js:122
+msgid "plane"
+msgstr "비행기"
+
+#. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
+#: plugin-strings.generated.js:124
+msgid "offline"
+msgstr "오프라인"
+
+#. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
+#: plugin-strings.generated.js:126
+msgid "airplane"
+msgstr "비행기"
+
+#. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
+#: plugin-strings.generated.js:128 plugin-strings.generated.js:136
+#: plugin-strings.generated.js:302 plugin-strings.generated.js:320
+msgid "network"
+msgstr "네트워크"
+
+#. TRANSLATORS: This is a keyword or name for the gestures plugin which is used while searching
+#: plugin-strings.generated.js:132
+#, fuzzy
+#| msgid "Pictures"
+msgid "gestures"
+msgstr "사진"
+
+#. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
+#: plugin-strings.generated.js:138
+#, fuzzy
+msgid "hotspot"
+msgstr "핫스팟"
+
+#. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
+#: plugin-strings.generated.js:140
+msgid "tethering"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
+#: plugin-strings.generated.js:144
+msgid "language"
+msgstr "언어"
+
+#. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
+#: plugin-strings.generated.js:146 plugin-strings.generated.js:286
+msgid "keyboard"
+msgstr "키보드"
+
+#. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
+#: plugin-strings.generated.js:148
+msgid "spellcheck"
+msgstr "철자 확인"
+
+#. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
+#: plugin-strings.generated.js:152
+msgid "correct"
+msgstr "정정"
+
+#. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
+#: plugin-strings.generated.js:154
+msgid "suggestions"
+msgstr "제안"
+
+#. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
+#: plugin-strings.generated.js:156
+msgid "capitalization"
+msgstr "대문자 사용"
+
+#. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
+#: plugin-strings.generated.js:158
+msgid "punctuation"
+msgstr "구두법"
+
+#. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
+#: plugin-strings.generated.js:160
+msgid "layout"
+msgstr "배치"
+
+#. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
+#: plugin-strings.generated.js:164
+msgid "words"
+msgstr "단어"
+
+#. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
+#: plugin-strings.generated.js:166
+msgid "vibration"
+msgstr "진동"
+
+#. TRANSLATORS: This is a keyword or name for the launcher plugin which is used while searching
+#: plugin-strings.generated.js:170
+#, fuzzy
+msgid "launcher"
+msgstr "런처"
+
+#. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
+#: plugin-strings.generated.js:176
+#, fuzzy
+msgid "mouse"
+msgstr "마우스"
+
+#. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
+#: plugin-strings.generated.js:178
+#, fuzzy
+#| msgid "Touchpad"
+msgid "touchpad"
+msgstr "터치패드"
+
+#. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
+#: plugin-strings.generated.js:180
+#, fuzzy
+msgid "tap"
+msgstr "apn"
+
+#. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
+#: plugin-strings.generated.js:182
+#, fuzzy
+#| msgid "Touchpad"
+msgid "touch"
+msgstr "터치패드"
+
+#. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
+#: plugin-strings.generated.js:184
+msgid "click"
+msgstr "누르기"
+
+#. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
+#: plugin-strings.generated.js:186
+msgid "input"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
+#: plugin-strings.generated.js:190
+msgid "nfc"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
+#: plugin-strings.generated.js:192
+msgid "near"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
+#: plugin-strings.generated.js:194
+msgid "field"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
+#: plugin-strings.generated.js:196
+#, fuzzy
+msgid "communication"
+msgstr "알림"
+
+#. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
+#: plugin-strings.generated.js:202
+msgid "notifications"
+msgstr "알림"
+
+#. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
+#: plugin-strings.generated.js:204 plugin-strings.generated.js:232
+msgid "apps"
+msgstr "앱"
+
+#. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
+#: plugin-strings.generated.js:206
+msgid "authorize"
+msgstr "인증"
+
+#. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
+#: plugin-strings.generated.js:208
+#, fuzzy
+#| msgid "Alerts:"
+msgid "alerts"
+msgstr "경고:"
+
+#. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
+#: plugin-strings.generated.js:210
+msgid "permissions"
+msgstr "권한"
+
+#. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
+#: plugin-strings.generated.js:212
+msgid "badges"
+msgstr "배지"
+
+#. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
+#: plugin-strings.generated.js:214
+msgid "facebook"
+msgstr "페이스북"
+
+#. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
+#: plugin-strings.generated.js:216
+msgid "twitter"
+msgstr "트워터"
+
+#. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
+#: plugin-strings.generated.js:218
+msgid "flickr"
+msgstr "플리커"
+
+#. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
+#: plugin-strings.generated.js:220
+msgid "gmail"
+msgstr "지메일"
+
+#. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
+#: plugin-strings.generated.js:222
+#, fuzzy
+msgid "Rotation Lock"
+msgstr "화면 방향 잠금"
+
+#. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
+#: plugin-strings.generated.js:224
+msgid "rotation"
+msgstr "회전"
+
+#. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
+#: plugin-strings.generated.js:226
+msgid "orientation"
+msgstr "방향"
+
+#. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
+#: plugin-strings.generated.js:236
+#, fuzzy
+msgid "printer"
+msgstr "프린터"
+
+#. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
+#: plugin-strings.generated.js:238
+#, fuzzy
+msgid "printers"
+msgstr "프린터"
+
+#. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
+#: plugin-strings.generated.js:240
+#, fuzzy
+msgid "printing"
+msgstr "대기"
+
+#. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
+#: plugin-strings.generated.js:242
+msgid "pdf"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
+#: plugin-strings.generated.js:244
+#, fuzzy
+#| msgid "Stopped"
+msgid "ppd"
+msgstr "멈춤"
+
+#. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
+#: plugin-strings.generated.js:246
+msgid "collate"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
+#: plugin-strings.generated.js:248
+#, fuzzy
+#| msgid "Copies"
+msgid "copies"
+msgstr "복사본"
+
+#. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
+#: plugin-strings.generated.js:250
+#, fuzzy
+#| msgid "Color model"
+msgid "colormodel"
+msgstr "색상 모델"
+
+#. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
+#: plugin-strings.generated.js:252
+msgid "greyscale"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
+#: plugin-strings.generated.js:254
+msgid "color"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
+#: plugin-strings.generated.js:256
+msgid "laser"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
+#: plugin-strings.generated.js:258
+#, fuzzy
+msgid "ink"
+msgstr "핀"
+
+#. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
+#: plugin-strings.generated.js:260
+msgid "Reset"
+msgstr "초기화"
+
+#. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
+#: plugin-strings.generated.js:262
+msgid "reset"
+msgstr "초기화"
+
+#. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
+#: plugin-strings.generated.js:264
+msgid "erase"
+msgstr "지우기"
+
+#. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
+#: plugin-strings.generated.js:266
+msgid "factory"
+msgstr "공장"
+
+#. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
+#: plugin-strings.generated.js:268
+msgid "clear"
+msgstr "지우기"
+
+#. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
+#: plugin-strings.generated.js:270
+msgid "restore"
+msgstr "복구"
+
+#. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
+#: plugin-strings.generated.js:274
+msgid "sound"
+msgstr "소리"
+
+#. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
+#: plugin-strings.generated.js:276
+msgid "silent"
+msgstr "음소거"
+
+#. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
+#: plugin-strings.generated.js:278
+msgid "ringtone"
+msgstr "신호음"
+
+#. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
+#: plugin-strings.generated.js:280
+msgid "vibrate"
+msgstr "진동"
+
+#. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
+#: plugin-strings.generated.js:282
+msgid "dialpad"
+msgstr "다이얼패드"
+
+#. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
+#: plugin-strings.generated.js:284
+msgid "message"
+msgstr "메시지"
+
+#. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
+#: plugin-strings.generated.js:288
+msgid "volume"
+msgstr "음량"
+
+#. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
+#: plugin-strings.generated.js:292
+msgid "time"
+msgstr "시간"
+
+#. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
+#: plugin-strings.generated.js:294
+msgid "date"
+msgstr "날짜"
+
+#. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
+#: plugin-strings.generated.js:296
+msgid "timezone"
+msgstr "시간대"
+
+#. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
+#: plugin-strings.generated.js:308
+#, fuzzy
+msgid "vpn"
+msgstr "핀"
+
+#. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
+#: plugin-strings.generated.js:310
+msgid "openvpn"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
+#: plugin-strings.generated.js:312 plugin-strings.generated.js:334
+msgid "ip"
+msgstr "ip"
+
+#. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
+#: plugin-strings.generated.js:316
+#, fuzzy
+#| msgid "Printing"
+msgid "routing"
+msgstr "프린트중"
+
+#. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
+#: plugin-strings.generated.js:324
+msgid "wifi"
+msgstr "와이파이"
+
+#. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
+#: plugin-strings.generated.js:326
+msgid "WiFi"
+msgstr "Wi-Fi"
+
+#. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
+#: plugin-strings.generated.js:332
+msgid "hidden"
+msgstr "숨기기"
+
 #~ msgid "Message received"
 #~ msgstr "메세지를 수신했습니다."
 
@@ -2096,355 +2829,11 @@ msgstr "시스템"
 #~ msgid "System;"
 #~ msgstr "System;시스템;"
 
-#~ msgid "about"
-#~ msgstr "정보"
-
-#~ msgid "device"
-#~ msgstr "장치"
-
-#~ msgid "info"
-#~ msgstr "정보"
-
-#~ msgid "phone"
-#~ msgstr "휴대 전화"
-
-#~ msgid "number"
-#~ msgstr "숫자"
-
-#~ msgid "imei"
-#~ msgstr "imei"
-
-#~ msgid "serial"
-#~ msgstr "시리얼"
-
-#~ msgid "address"
-#~ msgstr "주소"
-
-#~ msgid "mac"
-#~ msgstr "맥"
-
-#~ msgid "licenses"
-#~ msgstr "라이선스"
-
-#~ msgid "developer"
-#~ msgstr "개발자"
-
-#~ msgid "software"
-#~ msgstr "소프트웨어"
-
-#~ msgid "storage"
-#~ msgstr "저장 공간"
-
-#~ msgid "disk"
-#~ msgstr "디스크"
-
-#~ msgid "space"
-#~ msgstr "스페이스"
-
-#~ msgid "version"
-#~ msgstr "버전"
-
-#~ msgid "revision"
-#~ msgstr "개정판"
-
-#~ msgid "appearance"
-#~ msgstr "모양"
-
-#~ msgid "wallpaper"
-#~ msgstr "배경 화면"
-
-#~ msgid "art"
-#~ msgstr "아트"
-
-#~ msgid "photo"
-#~ msgstr "사진"
-
-#~ msgid "picture"
-#~ msgstr "사진"
-
-#~ msgid "image"
-#~ msgstr "이미지"
-
-#~ msgid "battery"
-#~ msgstr "배터리"
-
-#~ msgid "power"
-#~ msgstr "전원"
-
-#~ msgid "charge"
-#~ msgstr "충전"
-
-#~ msgid "idle"
-#~ msgstr "대기"
-
-#~ msgid "lock"
-#~ msgstr "잠금"
-
-#~ msgid "disable"
-#~ msgstr "사용 안 함"
-
-#~ msgid "enable"
-#~ msgstr "사용"
-
-#~ msgid "bluetooth"
-#~ msgstr "블루투스"
-
-#~ msgid "headset"
-#~ msgstr "헤드셋"
-
-#~ msgid "pair"
-#~ msgstr "페어"
-
-#~ msgid "discover"
-#~ msgstr "발견"
-
-#~ msgid "car"
-#~ msgstr "차"
-
-#~ msgid "handsfree"
-#~ msgstr "핸즈프리"
-
-#~ msgid "wireless"
-#~ msgstr "무선"
-
-#~ msgid "connect"
-#~ msgstr "연결"
-
-#~ msgid "disconnect"
-#~ msgstr "연결 해제"
-
-#~ msgid "stereo"
-#~ msgstr "스테레오"
-
-#~ msgid "brightness"
-#~ msgstr "밝기"
-
-#~ msgid "display"
-#~ msgstr "화면"
-
-#~ msgid "screen"
-#~ msgstr "화면"
-
-#~ msgid "automatic"
-#~ msgstr "자동"
-
-#~ msgid "adjust"
-#~ msgstr "조정"
-
-#~ msgid "Example"
-#~ msgstr "예시"
-
-#~ msgid "example"
-#~ msgstr "예시"
-
-#~ msgid "test"
-#~ msgstr "테스트"
-
-#~ msgid "sample"
-#~ msgstr "예제"
-
-#~ msgid "Flight Mode"
-#~ msgstr "비행 중 모드"
-
-#~ msgid "flight"
-#~ msgstr "비행 중"
-
-#~ msgid "plane"
-#~ msgstr "비행기"
-
-#~ msgid "offline"
-#~ msgstr "오프라인"
-
-#~ msgid "airplane"
-#~ msgstr "비행기"
-
-#~ msgid "network"
-#~ msgstr "네트워크"
-
-#, fuzzy
-#~| msgid "Pictures"
-#~ msgid "gestures"
-#~ msgstr "사진"
-
-#, fuzzy
-#~ msgid "hotspot"
-#~ msgstr "핫스팟"
-
-#~ msgid "language"
-#~ msgstr "언어"
-
-#~ msgid "keyboard"
-#~ msgstr "키보드"
-
-#~ msgid "spellcheck"
-#~ msgstr "철자 확인"
-
-#~ msgid "correct"
-#~ msgstr "정정"
-
-#~ msgid "suggestions"
-#~ msgstr "제안"
-
-#~ msgid "capitalization"
-#~ msgstr "대문자 사용"
-
-#~ msgid "punctuation"
-#~ msgstr "구두법"
-
-#~ msgid "layout"
-#~ msgstr "배치"
-
-#~ msgid "words"
-#~ msgstr "단어"
-
-#~ msgid "vibration"
-#~ msgstr "진동"
-
-#, fuzzy
-#~ msgid "launcher"
-#~ msgstr "런처"
-
-#, fuzzy
-#~ msgid "mouse"
-#~ msgstr "마우스"
-
-#, fuzzy
-#~ msgid "tap"
-#~ msgstr "apn"
-
-#~ msgid "click"
-#~ msgstr "누르기"
-
-#, fuzzy
-#~ msgid "communication"
-#~ msgstr "알림"
-
-#~ msgid "notifications"
-#~ msgstr "알림"
-
-#~ msgid "apps"
-#~ msgstr "앱"
-
-#~ msgid "authorize"
-#~ msgstr "인증"
-
-#~ msgid "permissions"
-#~ msgstr "권한"
-
-#~ msgid "badges"
-#~ msgstr "배지"
-
-#~ msgid "facebook"
-#~ msgstr "페이스북"
-
-#~ msgid "twitter"
-#~ msgstr "트워터"
-
-#~ msgid "flickr"
-#~ msgstr "플리커"
-
-#~ msgid "gmail"
-#~ msgstr "지메일"
-
-#, fuzzy
-#~ msgid "Rotation Lock"
-#~ msgstr "화면 방향 잠금"
-
-#~ msgid "rotation"
-#~ msgstr "회전"
-
-#~ msgid "orientation"
-#~ msgstr "방향"
-
-#, fuzzy
-#~ msgid "printer"
-#~ msgstr "프린터"
-
-#, fuzzy
-#~ msgid "printers"
-#~ msgstr "프린터"
-
-#, fuzzy
-#~ msgid "printing"
-#~ msgstr "대기"
-
-#, fuzzy
-#~ msgid "ink"
-#~ msgstr "핀"
-
-#~ msgid "Reset"
-#~ msgstr "초기화"
-
-#~ msgid "reset"
-#~ msgstr "초기화"
-
-#~ msgid "erase"
-#~ msgstr "지우기"
-
-#~ msgid "factory"
-#~ msgstr "공장"
-
-#~ msgid "clear"
-#~ msgstr "지우기"
-
-#~ msgid "restore"
-#~ msgstr "복구"
-
-#~ msgid "sound"
-#~ msgstr "소리"
-
-#~ msgid "silent"
-#~ msgstr "음소거"
-
-#~ msgid "ringtone"
-#~ msgstr "신호음"
-
-#~ msgid "vibrate"
-#~ msgstr "진동"
-
-#~ msgid "dialpad"
-#~ msgstr "다이얼패드"
-
-#~ msgid "message"
-#~ msgstr "메시지"
-
-#~ msgid "volume"
-#~ msgstr "음량"
-
-#~ msgid "time"
-#~ msgstr "시간"
-
-#~ msgid "date"
-#~ msgstr "날짜"
-
-#~ msgid "timezone"
-#~ msgstr "시간대"
-
-#, fuzzy
-#~ msgid "vpn"
-#~ msgstr "핀"
-
-#~ msgid "ip"
-#~ msgstr "ip"
-
-#~ msgid "wifi"
-#~ msgstr "와이파이"
-
-#~ msgid "WiFi"
-#~ msgstr "Wi-Fi"
-
-#~ msgid "hidden"
-#~ msgstr "숨기기"
-
 #~ msgid "Used by Ubuntu"
 #~ msgstr "우분투에 의해 사용됨"
 
 #~ msgid "Ubuntu Art"
 #~ msgstr "우분투 기본 배경화면"
-
-#, fuzzy
-#~ msgid "Dash background"
-#~ msgstr "배경"
 
 #~ msgid "Edit"
 #~ msgstr "편집"
