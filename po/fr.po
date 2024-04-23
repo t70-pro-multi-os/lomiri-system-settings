@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-01-23 18:34+0000\n"
+"POT-Creation-Date: 2024-04-23 07:32+0000\n"
 "PO-Revision-Date: 2024-03-24 21:15+0000\n"
 "Last-Translator: Steve <steve.kueffer.ch@gmail.com>\n"
 "Language-Team: French <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -120,9 +120,9 @@ msgstr "Dernière mise à jour"
 
 #: plugins/about/PageComponent.qml:182 plugins/battery/PageComponent.qml:351
 #: plugins/battery/PageComponent.qml:369 plugins/battery/SleepValues.qml:116
-#: plugins/wifi/NetworkDetails.qml:67
 #: plugins/security-privacy/PhoneLocking.qml:97
 #: plugins/security-privacy/PhoneLocking.qml:115
+#: plugins/wifi/NetworkDetails.qml:67
 msgid "Never"
 msgstr "Jamais"
 
@@ -269,11 +269,11 @@ msgstr "Titre inconnu"
 #: plugins/language/DisplayLanguage.qml:46
 #: plugins/language/RebootNecessary.qml:48 plugins/printing/AddPrinter.qml:41
 #: plugins/reset/EraseEverything.qml:55 plugins/reset/ResetAllSettings.qml:39
-#: plugins/reset/ResetLauncherHome.qml:56 plugins/time-date/TimePicker.qml:76
-#: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:887
+#: plugins/reset/ResetLauncherHome.qml:56
 #: plugins/security-privacy/LockSecurity.qml:365
 #: plugins/security-privacy/SimPin.qml:179
-#: plugins/security-privacy/SimPin.qml:318
+#: plugins/security-privacy/SimPin.qml:318 plugins/time-date/TimePicker.qml:76
+#: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:887
 msgid "Cancel"
 msgstr "Annuler"
 
@@ -345,8 +345,9 @@ msgstr "Choisissez une application"
 msgid "Preview"
 msgstr "Afficher un aperçu"
 
-#: plugins/background/Preview.qml:58 plugins/time-date/TimePicker.qml:85
+#: plugins/background/Preview.qml:58
 #: plugins/security-privacy/LockSecurity.qml:386
+#: plugins/time-date/TimePicker.qml:85
 msgid "Set"
 msgstr "Valider"
 
@@ -480,7 +481,7 @@ msgstr "Wi-Fi utilisé pour le point d'accès"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
 #: plugins/battery/PageComponent.qml:397 plugins/wifi/PageComponent.qml:28
-#: plugin-strings.generated.js:318
+#: plugin-strings.generated.js:342
 msgid "Wi-Fi"
 msgstr "Wi-Fi"
 
@@ -636,7 +637,6 @@ msgid "Printer"
 msgstr "Imprimante"
 
 #: plugins/bluetooth/DevicePage.qml:61
-#: plugins/security-privacy/AppAccess.qml:76
 msgid "Camera"
 msgstr "Caméra"
 
@@ -1321,7 +1321,7 @@ msgstr "Liste des notifications"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
 #: plugins/notifications/ClickAppsSoundsNotify.qml:30
-#: plugins/sound/PageComponent.qml:39 plugin-strings.generated.js:272
+#: plugins/sound/PageComponent.qml:39 plugin-strings.generated.js:296
 msgid "Sound"
 msgstr "Son"
 
@@ -1424,7 +1424,6 @@ msgstr "Optionnel"
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
-#: plugins/security-privacy/AppAccess.qml:82
 #: plugins/security-privacy/Location.qml:35
 #: plugins/security-privacy/PageComponent.qml:208
 msgid "Location"
@@ -1711,6 +1710,478 @@ msgstr "Sonnerie personnalisée"
 msgid "Choose from"
 msgstr "Choisir parmi"
 
+#: plugins/security-privacy/securityprivacy.cpp:404
+msgid "Incorrect passcode. Try again."
+msgstr "Code incorrect. Réessayez."
+
+#: plugins/security-privacy/securityprivacy.cpp:406
+msgid "Incorrect passphrase. Try again."
+msgstr "Mot de passe incorrect. Réessayez."
+
+#: plugins/security-privacy/securityprivacy.cpp:409
+msgid "Could not set security mode"
+msgstr "Impossible de définir le mode de sécurité"
+
+#: plugins/security-privacy/securityprivacy.cpp:432
+msgid "Could not set security display hint"
+msgstr "Impossible de définir l'affichage de l'indice de sécurité"
+
+#: plugins/security-privacy/securityprivacy.cpp:446
+msgid "Authentication token manipulation error"
+msgstr "Erreur de manipulation du jeton d'authentification"
+
+#: plugins/security-privacy/Location.qml:97
+msgid "Let the device detect your location:"
+msgstr "Autoriser l'appareil à détecter votre position :"
+
+#: plugins/security-privacy/Location.qml:176
+msgid "Using GPS only (less accurate)"
+msgstr "Utilisation du GPS uniquement (moins précis)"
+
+#: plugins/security-privacy/Location.qml:177
+msgid "Using GPS"
+msgstr "Utilisation du GPS"
+
+#: plugins/security-privacy/Location.qml:189
+#, qt-format
+msgid ""
+"Using GPS, anonymized Wi-Fi and cellular network info.<br>By selecting this "
+"option you accept the <a href='%1'>Nokia HERE terms and conditions</a>."
+msgstr ""
+"Utilisation des informations du GPS, du Wi-Fi anonymisé et du réseau "
+"cellulaire. <br>En sélectionnant cette option, vous acceptez les <a "
+"href='%1'>conditions d'utilisation de Nokia HERE</a>."
+
+#: plugins/security-privacy/Location.qml:190
+#, qt-format
+msgid ""
+"Using GPS and anonymized Wi-Fi info.<br>By selecting this option you accept "
+"the <a href='%1'>Nokia HERE terms and conditions</a>."
+msgstr ""
+"Utilisation du GPS et des données Wi-Fi rendues anonymes. <br>En "
+"sélectionnant cette option, vous acceptez les <a href='%1'>conditions "
+"d'utilisation de Nokia HERE</a>."
+
+#: plugins/security-privacy/Location.qml:196
+msgid "Not at all"
+msgstr "Pas du tout"
+
+#: plugins/security-privacy/Location.qml:213
+msgid ""
+"Uses GPS to detect your rough location. When off, GPS turns off to save "
+"battery."
+msgstr ""
+"Utilise le GPS afin de calculer votre position approximative. Si désactivé, "
+"le GPS est désactivé afin d'économiser la batterie."
+
+#: plugins/security-privacy/Location.qml:215
+msgid ""
+"Uses Wi-Fi and GPS to detect your rough location. Turning off location "
+"detection saves battery."
+msgstr ""
+"Utilise le Wi-Fi afin de détecter approximativement votre position. Éteindre "
+"la détection de la position économise la batterie."
+
+#: plugins/security-privacy/Location.qml:217
+msgid ""
+"Uses Wi-Fi (currently off) and GPS to detect your rough location. Turning "
+"off location detection saves battery."
+msgstr ""
+"Utilise le Wi-Fi (actuellement désactivé) et le GPS afin de détecter votre "
+"position approximative. Désactiver la détection de la position économise la "
+"batterie."
+
+#: plugins/security-privacy/Location.qml:219
+msgid ""
+"Uses Wi-Fi, cell tower locations, and GPS to detect your rough location. "
+"Turning off location detection saves battery."
+msgstr ""
+"Utilise le Wi-Fi, la position des antennes-relais de téléphonie mobile et le "
+"GPS afin de détecter votre position approximative. Désactiver la détection "
+"de la position économise la batterie."
+
+#: plugins/security-privacy/Location.qml:221
+msgid ""
+"Uses Wi-Fi, cell tower locations (no current cellular connection), and GPS "
+"to detect your rough location. Turning off location detection saves battery."
+msgstr ""
+"Utilise le Wi-Fi, la position des antennes-relais de téléphonie mobile "
+"(aucune connexion mobile actuellement) et le GPS afin de détecter votre "
+"position approximative. Désactiver la détection de la position économise la "
+"batterie."
+
+#: plugins/security-privacy/Location.qml:223
+msgid ""
+"Uses Wi-Fi (currently off), cell tower locations, and GPS to detect your "
+"rough location. Turning off location detection saves battery."
+msgstr ""
+"Utilise le Wi-Fi (actuellement désactivé), la position des antennes-relais "
+"de téléphonie mobile et le GPS afin de détecter votre position "
+"approximative. Désactiver la détection de la position économise la batterie."
+
+#: plugins/security-privacy/Location.qml:225
+msgid ""
+"Uses Wi-Fi (currently off), cell tower locations (no current cellular "
+"connection), and GPS to detect your rough location. Turning off location "
+"detection saves battery."
+msgstr ""
+"Utilise le Wi-Fi (actuellement désactivé), la position des antennes-relais "
+"de téléphonie mobile (aucune connexion mobile actuellement) et le GPS afin "
+"de détecter votre position approximative. Désactiver la détection de la "
+"position économise la batterie."
+
+#: plugins/security-privacy/Location.qml:232
+msgid "Let apps access this location:"
+msgstr "Laisser les applications suivantes accéder à cette position :"
+
+#: plugins/security-privacy/Location.qml:255
+msgid "None requested"
+msgstr "Aucune demandée"
+
+#: plugins/security-privacy/PincodePrompts.qml:12
+#: plugins/security-privacy/PincodePrompts.qml:17
+msgid "Digits passcode"
+msgstr "Code d'accès à chiffres"
+
+#: plugins/security-privacy/PincodePrompts.qml:29
+msgid "edit"
+msgstr "Éditer"
+
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Keyboard prompt"
+msgstr "Invite au clavier"
+
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Default keyboard input"
+msgstr "Saisie clavier par défaut"
+
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Circle pattern"
+msgstr "Motif circulaire"
+
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Click or swipe on digits to unlock"
+msgstr "Cliquez ou glissez sur les chiffres pour déverrouiller"
+
+#: plugins/security-privacy/PincodePrompts.qml:78
+msgid "Select pin code prompt:"
+msgstr "Sélectionnez l'invite de code PIN :"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugins/security-privacy/PageComponent.qml:39
+#: plugin-strings.generated.js:272
+msgid "Security & Privacy"
+msgstr "Sécurité et vie privée"
+
+#: plugins/security-privacy/PageComponent.qml:125
+#: plugins/wifi/OtherNetwork.qml:305
+msgid "Security"
+msgstr "Sécurité"
+
+#: plugins/security-privacy/PageComponent.qml:131
+#: plugins/security-privacy/PhoneLocking.qml:33
+msgid "Locking and unlocking"
+msgstr "Verrouillage et déverrouillage"
+
+#: plugins/security-privacy/PageComponent.qml:141
+#: plugins/security-privacy/SimPin.qml:37
+#: plugins/security-privacy/SimPin.qml:398
+msgid "SIM PIN"
+msgstr "Code PIN de la carte SIM"
+
+#: plugins/security-privacy/PageComponent.qml:144
+#: plugins/security-privacy/PageComponent.qml:216
+msgid "On"
+msgstr "Activé"
+
+#: plugins/security-privacy/PageComponent.qml:148
+#: plugins/security-privacy/PageComponent.qml:216
+msgid "Off"
+msgstr "Désactivé"
+
+#: plugins/security-privacy/PageComponent.qml:155
+msgid "Encryption"
+msgstr "Chiffrement"
+
+#: plugins/security-privacy/PageComponent.qml:165
+msgid ""
+"Encryption protects against access to phone data when the phone is connected "
+"to a PC or other device."
+msgstr ""
+"Le chiffrement protège l'accès aux données quand le téléphone est connecté à "
+"un ordinateur ou un autre périphérique."
+
+#: plugins/security-privacy/PageComponent.qml:170
+msgid "Privacy"
+msgstr "Vie privée"
+
+#: plugins/security-privacy/PageComponent.qml:174
+msgid "Stats on welcome screen"
+msgstr "Statistiques sur l'écran d'accueil"
+
+#: plugins/security-privacy/PageComponent.qml:184
+msgid "Messages on welcome screen"
+msgstr "Messages sur l'écran d'accueil"
+
+#: plugins/security-privacy/PageComponent.qml:227
+#: plugins/security-privacy/AppAccess.qml:30
+msgid "App permissions"
+msgstr "Permissions des applications"
+
+#: plugins/security-privacy/AppAccess.qml:70
+msgid "Apps that you have granted access to:"
+msgstr "Applications pour lesquelles vous avez autorisé certains accès :"
+
+#: plugins/security-privacy/AppAccess.qml:103
+#, qt-format
+msgid "%1/%2"
+msgstr "%1/%2"
+
+#: plugins/security-privacy/AppAccess.qml:104
+msgid "0"
+msgstr "0"
+
+#: plugins/security-privacy/AppAccess.qml:119
+msgid "Apps may also request access to online accounts."
+msgstr ""
+"Les applications peuvent également demander des accès aux comptes en ligne."
+
+#: plugins/security-privacy/AppAccess.qml:124
+msgid "Online Accounts…"
+msgstr "Comptes en ligne…"
+
+#: plugins/security-privacy/LockSecurity.qml:137
+#: plugins/security-privacy/LockSecurity.qml:516
+msgid "Change passcode…"
+msgstr "Modifier le code…"
+
+#: plugins/security-privacy/LockSecurity.qml:139
+#: plugins/security-privacy/LockSecurity.qml:517
+msgid "Change passphrase…"
+msgstr "Modifier le mot de passe…"
+
+#: plugins/security-privacy/LockSecurity.qml:146
+msgid "Switch to swipe"
+msgstr "Passer en verrouillage par glissement"
+
+#: plugins/security-privacy/LockSecurity.qml:148
+msgid "Switch to passcode"
+msgstr "Basculer sur le code"
+
+#: plugins/security-privacy/LockSecurity.qml:150
+msgid "Switch to passphrase"
+msgstr "Verrouiller par mot de passe"
+
+#: plugins/security-privacy/LockSecurity.qml:159
+msgid "Existing passcode"
+msgstr "Code existant"
+
+#: plugins/security-privacy/LockSecurity.qml:161
+msgid "Existing passphrase"
+msgstr "Mot de passe actuel"
+
+#: plugins/security-privacy/LockSecurity.qml:231
+msgid "Choose passcode"
+msgstr "Choisir un code"
+
+#: plugins/security-privacy/LockSecurity.qml:233
+msgid "Choose passphrase"
+msgstr "Choisissez votre mot de passe"
+
+#: plugins/security-privacy/LockSecurity.qml:291
+msgid "Confirm passcode"
+msgstr "Confirmer le code"
+
+#: plugins/security-privacy/LockSecurity.qml:293
+msgid "Confirm passphrase"
+msgstr "Confirmez votre mot de passe"
+
+#: plugins/security-privacy/LockSecurity.qml:348
+msgid "Those passcodes don't match. Try again."
+msgstr "Ces codes ne correspondent pas. Réessayez."
+
+#: plugins/security-privacy/LockSecurity.qml:351
+msgid "Those passphrases don't match. Try again."
+msgstr "Ces phrases secrètes ne correspondent pas. Veuillez réessayer."
+
+#: plugins/security-privacy/LockSecurity.qml:381
+msgid "Unset"
+msgstr "Déconfigurer"
+
+#: plugins/security-privacy/LockSecurity.qml:480
+msgid "Unlock the device using:"
+msgstr "Déverrouiller l'appareil en utilisant :"
+
+#: plugins/security-privacy/LockSecurity.qml:487
+msgid "Swipe (no security)"
+msgstr "Un glissement (aucune sécurité)"
+
+#: plugins/security-privacy/LockSecurity.qml:488
+msgid "Passcode..."
+msgstr "Code d'accès..."
+
+#: plugins/security-privacy/LockSecurity.qml:489
+msgid "Passphrase..."
+msgstr "Phrase secrète..."
+
+#: plugins/security-privacy/LockSecurity.qml:538
+msgid "Biometrics:"
+msgstr "Biométrie :"
+
+#: plugins/security-privacy/LockSecurity.qml:543
+#: plugins/security-privacy/PhoneLocking.qml:64
+msgid "Fingerprint"
+msgstr "Une empreinte digitale"
+
+#: plugins/security-privacy/LockSecurity.qml:546
+msgid "No fingerprints set"
+msgstr "Pas d'empreinte digitale définie"
+
+#: plugins/security-privacy/LockSecurity.qml:563
+msgid "Fingerprint can only be used with passcode or password unlock method"
+msgstr ""
+"L'empreinte digitale ne peut être utilisée qu'avec une méthode de "
+"déverrouillage par code d'accès ou par mot de passe"
+
+#: plugins/security-privacy/LockSecurity.qml:567
+#, fuzzy
+msgid "Fingerprint ID"
+msgstr "Identifiant de l'empreinte digitale\n"
+
+#: plugins/security-privacy/here-terms.qml:25
+#, fuzzy
+msgid "Nokia HERE"
+msgstr "Nokia HERE\n"
+
+#: plugins/security-privacy/SimPin.qml:48
+msgid "Change SIM PIN"
+msgstr "Modifier le code PIN"
+
+#: plugins/security-privacy/SimPin.qml:53
+#: plugins/security-privacy/SimPin.qml:219
+#, qt-format
+msgid "Incorrect PIN. %1 attempt remaining."
+msgid_plural "Incorrect PIN. %1 attempts remaining."
+msgstr[0] "Code PIN incorrect. %1 essai restant."
+msgstr[1] "Code PIN incorrect. %1 essais restants."
+
+#: plugins/security-privacy/SimPin.qml:58
+#: plugins/security-privacy/SimPin.qml:120
+#: plugins/security-privacy/SimPin.qml:224
+#: plugins/security-privacy/SimPin.qml:297
+msgid "No more attempts allowed"
+msgstr "Plus aucun essai n'est permis"
+
+#: plugins/security-privacy/SimPin.qml:93
+msgid "Current PIN:"
+msgstr "Code PIN actuel :"
+
+#: plugins/security-privacy/SimPin.qml:115
+#: plugins/security-privacy/SimPin.qml:292
+#, qt-format
+msgid "%1 attempt allowed."
+msgid_plural "%1 attempts allowed."
+msgstr[0] "%1 essai permis."
+msgstr[1] "%1 essais permis."
+
+#: plugins/security-privacy/SimPin.qml:135
+msgid "Choose new PIN:"
+msgstr "Choisissez un nouveau code PIN :"
+
+#: plugins/security-privacy/SimPin.qml:146
+msgid "Confirm new PIN:"
+msgstr "Confirmez le nouveau code PIN :"
+
+#: plugins/security-privacy/SimPin.qml:168
+msgid "PINs don't match. Try again."
+msgstr "Les codes PIN ne correspondent pas. Réessayez."
+
+#: plugins/security-privacy/SimPin.qml:213
+msgid "Enter SIM PIN"
+msgstr "Saisissez le code PIN de la carte SIM"
+
+#: plugins/security-privacy/SimPin.qml:214
+msgid "Enter Previous SIM PIN"
+msgstr "Saisissez le code PIN précédent de la carte SIM"
+
+#: plugins/security-privacy/SimPin.qml:334
+msgid "Unlock"
+msgstr "Déverrouiller"
+
+#: plugins/security-privacy/SimPin.qml:334
+msgid "Lock"
+msgstr "Verrouiller"
+
+#: plugins/security-privacy/SimPin.qml:413
+msgid "Unlocked"
+msgstr "Déverrouillé"
+
+#: plugins/security-privacy/SimPin.qml:416
+msgid "Change PIN…"
+msgstr "Changement de code PIN…"
+
+#: plugins/security-privacy/SimPin.qml:427
+msgid "Locked"
+msgstr "Verrouillé"
+
+#: plugins/security-privacy/SimPin.qml:431
+msgid "Unlock…"
+msgstr "Déverrouiller…"
+
+#: plugins/security-privacy/SimPin.qml:445
+msgid ""
+"When a SIM PIN is set, it must be entered to access cellular services after "
+"restarting the device or swapping the SIM."
+msgstr ""
+"Lorsqu'un code PIN de carte SIM est défini, il doit être saisi pour accéder "
+"aux services du portable après le redémarrage de l'appareil ou après "
+"l'échange de la carte SIM."
+
+#: plugins/security-privacy/SimPin.qml:449
+msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
+msgstr ""
+"La saisie d'un code PIN erroné à plusieurs reprises peut verrouiller la "
+"carte SIM de façon permanente."
+
+#: plugins/security-privacy/PhoneLocking.qml:62
+msgid "Passcode"
+msgstr "Code"
+
+#: plugins/security-privacy/PhoneLocking.qml:63
+#, fuzzy
+msgid "Passphrase"
+msgstr "Phrase secrète\n"
+
+#: plugins/security-privacy/PhoneLocking.qml:128
+msgid "Sleep locks immediately"
+msgstr "La mise en veille verrouille immédiatement"
+
+#: plugins/security-privacy/PhoneLocking.qml:134
+msgid "When locked:"
+msgstr "Une fois verrouillé :"
+
+#: plugins/security-privacy/PhoneLocking.qml:140
+msgid "Allow Launcher"
+msgstr "Autorisé le lanceur"
+
+#: plugins/security-privacy/PhoneLocking.qml:154
+msgid "Allow quick settings"
+msgstr "Autoriser les réglages rapides"
+
+#: plugins/security-privacy/PhoneLocking.qml:168
+msgid "Hide notifications content"
+msgstr "Masquer le contenu des notifications"
+
+#: plugins/security-privacy/PhoneLocking.qml:183
+msgid "Turn on lock security to restrict access when the device is locked."
+msgstr ""
+"Activer la sécurité de verrouillage pour restreindre l'accès lorsque "
+"l'appareil est verrouillé."
+
+#: plugins/security-privacy/PhoneLocking.qml:184
+msgid "Other apps and functions will prompt you to unlock."
+msgstr "Les autres applications et fonctions vous inviteront à déverrouiller."
+
 #: plugins/time-date/ChooseTimeZone.qml:30
 msgid "Time zone"
 msgstr "Fuseau horaire"
@@ -1738,7 +2209,7 @@ msgid "No matching place"
 msgstr "Aucun lieu ne correspond"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
-#: plugins/time-date/PageComponent.qml:31 plugin-strings.generated.js:290
+#: plugins/time-date/PageComponent.qml:31 plugin-strings.generated.js:314
 msgid "Time and Date"
 msgstr "Heure et date"
 
@@ -1763,7 +2234,7 @@ msgid "Date"
 msgstr "Date"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
-#: plugins/vpn/PageComponent.qml:31 plugin-strings.generated.js:300
+#: plugins/vpn/PageComponent.qml:31 plugin-strings.generated.js:324
 msgid "VPN"
 msgstr "RPV"
 
@@ -1966,11 +2437,6 @@ msgstr "Nom du réseau"
 #: plugins/wifi/OtherNetwork.qml:296
 msgid "SSID"
 msgstr "Nom du réseau sans fil"
-
-#: plugins/wifi/OtherNetwork.qml:305
-#: plugins/security-privacy/PageComponent.qml:125
-msgid "Security"
-msgstr "Sécurité"
 
 #: plugins/wifi/OtherNetwork.qml:317
 msgid "WPA & WPA2 Personal"
@@ -2198,8 +2664,8 @@ msgstr "série"
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:18 plugin-strings.generated.js:314
-#: plugin-strings.generated.js:336
+#: plugin-strings.generated.js:18 plugin-strings.generated.js:338
+#: plugin-strings.generated.js:360
 msgid "address"
 msgstr "adresse"
 
@@ -2319,7 +2785,9 @@ msgstr "inactif"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:68 plugin-strings.generated.js:228
+#: plugin-strings.generated.js:278
 msgid "lock"
 msgstr "verrouiller"
 
@@ -2365,23 +2833,23 @@ msgstr "kit mains-libres"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:90 plugin-strings.generated.js:322
+#: plugin-strings.generated.js:90 plugin-strings.generated.js:346
 msgid "wireless"
 msgstr "sans fil"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:92 plugin-strings.generated.js:304
-#: plugin-strings.generated.js:328
+#: plugin-strings.generated.js:92 plugin-strings.generated.js:328
+#: plugin-strings.generated.js:352
 msgid "connect"
 msgstr "connecter"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:94 plugin-strings.generated.js:306
-#: plugin-strings.generated.js:330
+#: plugin-strings.generated.js:94 plugin-strings.generated.js:330
+#: plugin-strings.generated.js:354
 msgid "disconnect"
 msgstr "déconnecter"
 
@@ -2411,7 +2879,7 @@ msgstr "écran"
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
 #: plugin-strings.generated.js:106 plugin-strings.generated.js:150
-#: plugin-strings.generated.js:298
+#: plugin-strings.generated.js:322
 msgid "automatic"
 msgstr "automatique"
 
@@ -2470,7 +2938,7 @@ msgstr "avion"
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
 #: plugin-strings.generated.js:128 plugin-strings.generated.js:136
-#: plugin-strings.generated.js:302 plugin-strings.generated.js:320
+#: plugin-strings.generated.js:326 plugin-strings.generated.js:344
 msgid "network"
 msgstr "réseau"
 
@@ -2498,7 +2966,7 @@ msgstr "langue"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:146 plugin-strings.generated.js:286
+#: plugin-strings.generated.js:146 plugin-strings.generated.js:310
 msgid "keyboard"
 msgstr "clavier"
 
@@ -2755,580 +3223,157 @@ msgstr "effacer"
 msgid "restore"
 msgstr "restaurer"
 
-#. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:274
+msgid "security"
+msgstr "sécurité"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:276
+msgid "privacy"
+msgstr "confidentialité"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:280
+msgid "sim"
+msgstr "sim"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:282
+msgid "pin"
+msgstr "pin"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:284
+msgid "code"
+msgstr "code"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:286
+msgid "password"
+msgstr "Mot de passe"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:288
+msgid "passphrase"
+msgstr "mot de passe"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:290
+msgid "swipe"
+msgstr "glissement"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:292
+msgid "allow"
+msgstr "autoriser"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:294
+msgid "access"
+msgstr "accès"
+
+#. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
+#: plugin-strings.generated.js:298
 msgid "sound"
 msgstr "son"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:276
+#: plugin-strings.generated.js:300
 msgid "silent"
 msgstr "Silencieux"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:278
+#: plugin-strings.generated.js:302
 msgid "ringtone"
 msgstr "sonnerie"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:280
+#: plugin-strings.generated.js:304
 msgid "vibrate"
 msgstr "vibrer"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:282
+#: plugin-strings.generated.js:306
 msgid "dialpad"
 msgstr "clavier"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:284
+#: plugin-strings.generated.js:308
 msgid "message"
 msgstr "message"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:288
+#: plugin-strings.generated.js:312
 msgid "volume"
 msgstr "volume"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
-#: plugin-strings.generated.js:292
+#: plugin-strings.generated.js:316
 msgid "time"
 msgstr "heure"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
-#: plugin-strings.generated.js:294
+#: plugin-strings.generated.js:318
 msgid "date"
 msgstr "date"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
-#: plugin-strings.generated.js:296
+#: plugin-strings.generated.js:320
 msgid "timezone"
 msgstr "fuseau horaire"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
-#: plugin-strings.generated.js:308
+#: plugin-strings.generated.js:332
 msgid "vpn"
 msgstr "rpv"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
-#: plugin-strings.generated.js:310
+#: plugin-strings.generated.js:334
 msgid "openvpn"
 msgstr "openvpn"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:312 plugin-strings.generated.js:334
+#: plugin-strings.generated.js:336 plugin-strings.generated.js:358
 msgid "ip"
 msgstr "ip"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
-#: plugin-strings.generated.js:316
+#: plugin-strings.generated.js:340
 msgid "routing"
 msgstr "routage"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:324
+#: plugin-strings.generated.js:348
 msgid "wifi"
 msgstr "wifi"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:326
+#: plugin-strings.generated.js:350
 msgid "WiFi"
 msgstr "WiFi"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:332
+#: plugin-strings.generated.js:356
 msgid "hidden"
 msgstr "caché"
 
-#: plugins/security-privacy/PageComponent.qml:148
-#: plugins/security-privacy/PageComponent.qml:216
-msgid "Off"
-msgstr "Désactivé"
+#~ msgid "Apps that have requested access to your camera"
+#~ msgstr "Applications qui disposent des accès à votre appareil photo"
 
-#: plugins/security-privacy/AppAccess.qml:30
-#: plugins/security-privacy/PageComponent.qml:227
-msgid "App permissions"
-msgstr "Permissions des applications"
+#~ msgid "Apps that have requested access to your location"
+#~ msgstr "Applications qui ont demandé l'accès à votre position"
 
-#: plugins/security-privacy/AppAccess.qml:70
-msgid "Apps that you have granted access to:"
-msgstr "Applications pour lesquelles vous avez autorisé certains accès :"
+#~ msgid "Microphone"
+#~ msgstr "Microphone"
 
-#: plugins/security-privacy/AppAccess.qml:77
-msgid "Apps that have requested access to your camera"
-msgstr "Applications qui disposent des accès à votre appareil photo"
+#~ msgid "Apps that have requested access to your microphone"
+#~ msgstr "Applications qui ont demandé l'accès à votre microphone"
 
-#: plugins/security-privacy/AppAccess.qml:83
-msgid "Apps that have requested access to your location"
-msgstr "Applications qui ont demandé l'accès à votre position"
-
-#: plugins/security-privacy/AppAccess.qml:88
-msgid "Microphone"
-msgstr "Microphone"
-
-#: plugins/security-privacy/AppAccess.qml:89
-msgid "Apps that have requested access to your microphone"
-msgstr "Applications qui ont demandé l'accès à votre microphone"
-
-#: plugins/security-privacy/AppAccess.qml:103
-#, qt-format
-msgid "%1/%2"
-msgstr "%1/%2"
-
-#: plugins/security-privacy/AppAccess.qml:104
-msgid "0"
-msgstr "0"
-
-#: plugins/security-privacy/AppAccess.qml:119
-msgid "Apps may also request access to online accounts."
-msgstr ""
-"Les applications peuvent également demander des accès aux comptes en ligne."
-
-#: plugins/security-privacy/AppAccess.qml:124
-msgid "Online Accounts…"
-msgstr "Comptes en ligne…"
-
-#: plugins/security-privacy/here-terms.qml:25
-#, fuzzy
-msgid "Nokia HERE"
-msgstr ""
-"Nokia HERE\n"
-
-#: plugins/security-privacy/Location.qml:97
-msgid "Let the device detect your location:"
-msgstr "Autoriser l'appareil à détecter votre position :"
-
-#: plugins/security-privacy/Location.qml:176
-msgid "Using GPS only (less accurate)"
-msgstr "Utilisation du GPS uniquement (moins précis)"
-
-#: plugins/security-privacy/Location.qml:177
-msgid "Using GPS"
-msgstr "Utilisation du GPS"
-
-#: plugins/security-privacy/Location.qml:189
-#, qt-format
-msgid ""
-"Using GPS, anonymized Wi-Fi and cellular network info.<br>By selecting this "
-"option you accept the <a href='%1'>Nokia HERE terms and conditions</a>."
-msgstr ""
-"Utilisation des informations du GPS, du Wi-Fi anonymisé et du réseau "
-"cellulaire. <br>En sélectionnant cette option, vous acceptez les <a "
-"href='%1'>conditions d'utilisation de Nokia HERE</a>."
-
-#: plugins/security-privacy/Location.qml:190
-#, qt-format
-msgid ""
-"Using GPS and anonymized Wi-Fi info.<br>By selecting this option you accept "
-"the <a href='%1'>Nokia HERE terms and conditions</a>."
-msgstr ""
-"Utilisation du GPS et des données Wi-Fi rendues anonymes. <br>En "
-"sélectionnant cette option, vous acceptez les <a href='%1'>conditions "
-"d'utilisation de Nokia HERE</a>."
-
-#: plugins/security-privacy/Location.qml:196
-msgid "Not at all"
-msgstr "Pas du tout"
-
-#: plugins/security-privacy/Location.qml:213
-msgid ""
-"Uses GPS to detect your rough location. When off, GPS turns off to save "
-"battery."
-msgstr ""
-"Utilise le GPS afin de calculer votre position approximative. Si désactivé, "
-"le GPS est désactivé afin d'économiser la batterie."
-
-#: plugins/security-privacy/Location.qml:232
-msgid "Let apps access this location:"
-msgstr "Laisser les applications suivantes accéder à cette position :"
-
-#: plugins/security-privacy/Location.qml:255
-msgid "None requested"
-msgstr "Aucune demandée"
-
-#: plugins/security-privacy/LockSecurity.qml:137
-#: plugins/security-privacy/LockSecurity.qml:516
-msgid "Change passcode…"
-msgstr "Modifier le code…"
-
-#: plugins/security-privacy/LockSecurity.qml:139
-#: plugins/security-privacy/LockSecurity.qml:517
-msgid "Change passphrase…"
-msgstr "Modifier le mot de passe…"
-
-#: plugins/security-privacy/LockSecurity.qml:146
-msgid "Switch to swipe"
-msgstr "Passer en verrouillage par glissement"
-
-#: plugins/security-privacy/LockSecurity.qml:148
-msgid "Switch to passcode"
-msgstr "Basculer sur le code"
-
-#: plugins/security-privacy/LockSecurity.qml:150
-msgid "Switch to passphrase"
-msgstr "Verrouiller par mot de passe"
-
-#: plugins/security-privacy/LockSecurity.qml:159
-msgid "Existing passcode"
-msgstr "Code existant"
-
-#: plugins/security-privacy/LockSecurity.qml:161
-msgid "Existing passphrase"
-msgstr "Mot de passe actuel"
-
-#: plugins/security-privacy/LockSecurity.qml:231
-msgid "Choose passcode"
-msgstr "Choisir un code"
-
-#: plugins/security-privacy/LockSecurity.qml:233
-msgid "Choose passphrase"
-msgstr "Choisissez votre mot de passe"
-
-#: plugins/security-privacy/LockSecurity.qml:291
-msgid "Confirm passcode"
-msgstr "Confirmer le code"
-
-#: plugins/security-privacy/LockSecurity.qml:293
-msgid "Confirm passphrase"
-msgstr "Confirmez votre mot de passe"
-
-#: plugins/security-privacy/LockSecurity.qml:348
-msgid "Those passcodes don't match. Try again."
-msgstr "Ces codes ne correspondent pas. Réessayez."
-
-#: plugins/security-privacy/LockSecurity.qml:351
-msgid "Those passphrases don't match. Try again."
-msgstr "Ces phrases secrètes ne correspondent pas. Veuillez réessayer."
-
-#: plugins/security-privacy/LockSecurity.qml:381
-msgid "Unset"
-msgstr "Déconfigurer"
-
-#: plugins/security-privacy/LockSecurity.qml:480
-msgid "Unlock the device using:"
-msgstr "Déverrouiller l'appareil en utilisant :"
-
-#: plugins/security-privacy/LockSecurity.qml:487
-msgid "Swipe (no security)"
-msgstr "Un glissement (aucune sécurité)"
-
-#: plugins/security-privacy/PhoneLocking.qml:63
-#, fuzzy
-msgid "Passphrase"
-msgstr ""
-"Phrase secrète\n"
-
-#: plugins/security-privacy/LockSecurity.qml:543
-#: plugins/security-privacy/PhoneLocking.qml:64
-msgid "Fingerprint"
-msgstr "Une empreinte digitale"
-
-#: plugins/security-privacy/PageComponent.qml:39
-msgid "Security & Privacy"
-msgstr "Sécurité et vie privée"
-
-#: plugins/security-privacy/LockSecurity.qml:567
-#, fuzzy
-msgid "Fingerprint ID"
-msgstr ""
-"Identifiant de l'empreinte digitale\n"
-
-#: plugins/security-privacy/PageComponent.qml:131
-#: plugins/security-privacy/PhoneLocking.qml:33
-msgid "Locking and unlocking"
-msgstr "Verrouillage et déverrouillage"
-
-#: plugins/security-privacy/PageComponent.qml:141
-#: plugins/security-privacy/SimPin.qml:37
-#: plugins/security-privacy/SimPin.qml:398
-msgid "SIM PIN"
-msgstr "Code PIN de la carte SIM"
-
-#: plugins/security-privacy/PageComponent.qml:144
-#: plugins/security-privacy/PageComponent.qml:216
-msgid "On"
-msgstr "Activé"
-
-#: plugins/security-privacy/PageComponent.qml:155
-msgid "Encryption"
-msgstr "Chiffrement"
-
-#: plugins/security-privacy/PageComponent.qml:165
-msgid ""
-"Encryption protects against access to phone data when the phone is connected "
-"to a PC or other device."
-msgstr ""
-"Le chiffrement protège l'accès aux données quand le téléphone est connecté à "
-"un ordinateur ou un autre périphérique."
-
-#: plugins/security-privacy/PageComponent.qml:170
-msgid "Privacy"
-msgstr "Vie privée"
-
-#: plugins/security-privacy/PageComponent.qml:174
-msgid "Stats on welcome screen"
-msgstr "Statistiques sur l'écran d'accueil"
-
-#: plugins/security-privacy/PageComponent.qml:184
-msgid "Messages on welcome screen"
-msgstr "Messages sur l'écran d'accueil"
-
-#: plugins/security-privacy/PhoneLocking.qml:61
-msgctxt "Unlock with swipe"
-msgid "None"
-msgstr "Aucune"
-
-#: plugins/security-privacy/PhoneLocking.qml:62
-msgid "Passcode"
-msgstr "Code"
-
-#: plugins/security-privacy/PhoneLocking.qml:128
-msgid "Sleep locks immediately"
-msgstr "La mise en veille verrouille immédiatement"
-
-#: plugins/security-privacy/PhoneLocking.qml:183
-msgid "Turn on lock security to restrict access when the device is locked."
-msgstr ""
-"Activer la sécurité de verrouillage pour restreindre l'accès lorsque "
-"l'appareil est verrouillé."
-
-#: plugins/security-privacy/PhoneLocking.qml:184
-msgid "Other apps and functions will prompt you to unlock."
-msgstr "Les autres applications et fonctions vous inviteront à déverrouiller."
-
-#: plugins/security-privacy/SimPin.qml:48
-msgid "Change SIM PIN"
-msgstr "Modifier le code PIN"
-
-#: plugins/security-privacy/SimPin.qml:53
-#: plugins/security-privacy/SimPin.qml:219
-#, qt-format
-msgid "Incorrect PIN. %1 attempt remaining."
-msgid_plural "Incorrect PIN. %1 attempts remaining."
-msgstr[0] "Code PIN incorrect. %1 essai restant."
-msgstr[1] "Code PIN incorrect. %1 essais restants."
-
-#: plugins/security-privacy/SimPin.qml:58
-#: plugins/security-privacy/SimPin.qml:120
-#: plugins/security-privacy/SimPin.qml:224
-#: plugins/security-privacy/SimPin.qml:297
-msgid "No more attempts allowed"
-msgstr "Plus aucun essai n'est permis"
-
-#: plugins/security-privacy/SimPin.qml:93
-msgid "Current PIN:"
-msgstr "Code PIN actuel :"
-
-#: plugins/security-privacy/SimPin.qml:115
-#: plugins/security-privacy/SimPin.qml:292
-#, qt-format
-msgid "%1 attempt allowed."
-msgid_plural "%1 attempts allowed."
-msgstr[0] "%1 essai permis."
-msgstr[1] "%1 essais permis."
-
-#: plugins/security-privacy/SimPin.qml:135
-msgid "Choose new PIN:"
-msgstr "Choisissez un nouveau code PIN :"
-
-#: plugins/security-privacy/SimPin.qml:146
-msgid "Confirm new PIN:"
-msgstr "Confirmez le nouveau code PIN :"
-
-#: plugins/security-privacy/SimPin.qml:168
-msgid "PINs don't match. Try again."
-msgstr "Les codes PIN ne correspondent pas. Réessayez."
-
-#: plugins/security-privacy/SimPin.qml:213
-msgid "Enter SIM PIN"
-msgstr "Saisissez le code PIN de la carte SIM"
-
-#: plugins/security-privacy/SimPin.qml:214
-msgid "Enter Previous SIM PIN"
-msgstr "Saisissez le code PIN précédent de la carte SIM"
-
-#: plugins/security-privacy/SimPin.qml:334
-msgid "Unlock"
-msgstr "Déverrouiller"
-
-#: plugins/security-privacy/SimPin.qml:334
-msgid "Lock"
-msgstr "Verrouiller"
-
-#: plugins/security-privacy/SimPin.qml:413
-msgid "Unlocked"
-msgstr "Déverrouillé"
-
-#: plugins/security-privacy/SimPin.qml:416
-msgid "Change PIN…"
-msgstr "Changement de code PIN…"
-
-#: plugins/security-privacy/SimPin.qml:427
-msgid "Locked"
-msgstr "Verrouillé"
-
-#: plugins/security-privacy/SimPin.qml:431
-msgid "Unlock…"
-msgstr "Déverrouiller…"
-
-#: plugins/security-privacy/SimPin.qml:445
-msgid ""
-"When a SIM PIN is set, it must be entered to access cellular services after "
-"restarting the device or swapping the SIM."
-msgstr ""
-"Lorsqu'un code PIN de carte SIM est défini, il doit être saisi pour accéder "
-"aux services du portable après le redémarrage de l'appareil ou après "
-"l'échange de la carte SIM."
-
-#: plugins/security-privacy/SimPin.qml:449
-msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
-msgstr ""
-"La saisie d'un code PIN erroné à plusieurs reprises peut verrouiller la "
-"carte SIM de façon permanente."
-
-#: plugins/security-privacy/securityprivacy.cpp:404
-msgid "Incorrect passcode. Try again."
-msgstr "Code incorrect. Réessayez."
-
-#: plugins/security-privacy/securityprivacy.cpp:406
-msgid "Incorrect passphrase. Try again."
-msgstr "Mot de passe incorrect. Réessayez."
-
-#: plugins/security-privacy/securityprivacy.cpp:409
-msgid "Could not set security mode"
-msgstr "Impossible de définir le mode de sécurité"
-
-#: plugins/security-privacy/securityprivacy.cpp:432
-msgid "Could not set security display hint"
-msgstr "Impossible de définir l'affichage de l'indice de sécurité"
-
-#: plugins/security-privacy/securityprivacy.cpp:446
-msgid "Authentication token manipulation error"
-msgstr "Erreur de manipulation du jeton d'authentification"
-
-#: plugins/security-privacy/Location.qml:215
-msgid ""
-"Uses Wi-Fi and GPS to detect your rough location. Turning off location "
-"detection saves battery."
-msgstr ""
-"Utilise le Wi-Fi afin de détecter approximativement votre position. Éteindre "
-"la détection de la position économise la batterie."
-
-#: plugins/security-privacy/Location.qml:217
-msgid ""
-"Uses Wi-Fi (currently off) and GPS to detect your rough location. Turning "
-"off location detection saves battery."
-msgstr ""
-"Utilise le Wi-Fi (actuellement désactivé) et le GPS afin de détecter votre "
-"position approximative. Désactiver la détection de la position économise la "
-"batterie."
-
-#: plugins/security-privacy/Location.qml:219
-msgid ""
-"Uses Wi-Fi, cell tower locations, and GPS to detect your rough location. "
-"Turning off location detection saves battery."
-msgstr ""
-"Utilise le Wi-Fi, la position des antennes-relais de téléphonie mobile et le "
-"GPS afin de détecter votre position approximative. Désactiver la détection "
-"de la position économise la batterie."
-
-#: plugins/security-privacy/Location.qml:221
-msgid ""
-"Uses Wi-Fi, cell tower locations (no current cellular connection), and GPS "
-"to detect your rough location. Turning off location detection saves battery."
-msgstr ""
-"Utilise le Wi-Fi, la position des antennes-relais de téléphonie mobile "
-"(aucune connexion mobile actuellement) et le GPS afin de détecter votre "
-"position approximative. Désactiver la détection de la position économise la "
-"batterie."
-
-#: plugins/security-privacy/Location.qml:223
-msgid ""
-"Uses Wi-Fi (currently off), cell tower locations, and GPS to detect your "
-"rough location. Turning off location detection saves battery."
-msgstr ""
-"Utilise le Wi-Fi (actuellement désactivé), la position des antennes-relais "
-"de téléphonie mobile et le GPS afin de détecter votre position "
-"approximative. Désactiver la détection de la position économise la batterie."
-
-#: plugins/security-privacy/Location.qml:225
-msgid ""
-"Uses Wi-Fi (currently off), cell tower locations (no current cellular "
-"connection), and GPS to detect your rough location. Turning off location "
-"detection saves battery."
-msgstr ""
-"Utilise le Wi-Fi (actuellement désactivé), la position des antennes-relais "
-"de téléphonie mobile (aucune connexion mobile actuellement) et le GPS afin "
-"de détecter votre position approximative. Désactiver la détection de la "
-"position économise la batterie."
-
-#: plugins/security-privacy/LockSecurity.qml:488
-msgid "Passcode..."
-msgstr "Code d'accès..."
-
-#: plugins/security-privacy/LockSecurity.qml:489
-msgid "Passphrase..."
-msgstr "Phrase secrète..."
-
-#: plugins/security-privacy/LockSecurity.qml:538
-msgid "Biometrics:"
-msgstr "Biométrie :"
-
-#: plugins/security-privacy/LockSecurity.qml:546
-msgid "No fingerprints set"
-msgstr "Pas d'empreinte digitale définie"
-
-#: plugins/security-privacy/LockSecurity.qml:563
-msgid "Fingerprint can only be used with passcode or password unlock method"
-msgstr ""
-"L'empreinte digitale ne peut être utilisée qu'avec une méthode de "
-"déverrouillage par code d'accès ou par mot de passe"
-
-#: plugins/security-privacy/PhoneLocking.qml:134
-msgid "When locked:"
-msgstr "Une fois verrouillé :"
-
-#: plugins/security-privacy/PhoneLocking.qml:140
-msgid "Allow Launcher"
-msgstr "Autorisé le lanceur"
-
-#: plugins/security-privacy/PhoneLocking.qml:154
-msgid "Allow quick settings"
-msgstr "Autoriser les réglages rapides"
-
-#: plugins/security-privacy/PhoneLocking.qml:168
-msgid "Hide notifications content"
-msgstr "Masquer le contenu des notifications"
-
-#: plugins/security-privacy/PincodePrompts.qml:12
-#: plugins/security-privacy/PincodePrompts.qml:17
-msgid "Digits passcode"
-msgstr "Code d'accès à chiffres"
-
-#: plugins/security-privacy/PincodePrompts.qml:29
-msgid "edit"
-msgstr "Éditer"
-
-#: plugins/security-privacy/PincodePrompts.qml:55
-msgid "Default keyboard input"
-msgstr "Saisie clavier par défaut"
-
-#: plugins/security-privacy/PincodePrompts.qml:55
-msgid "Keyboard prompt"
-msgstr "Invite au clavier"
-
-#: plugins/security-privacy/PincodePrompts.qml:56
-msgid "Circle pattern"
-msgstr "Motif circulaire"
-
-#: plugins/security-privacy/PincodePrompts.qml:56
-msgid "Click or swipe on digits to unlock"
-msgstr "Cliquez ou glissez sur les chiffres pour déverrouiller"
-
-#: plugins/security-privacy/PincodePrompts.qml:78
-msgid "Select pin code prompt:"
-msgstr "Sélectionnez l'invite de code PIN :"
+#~ msgctxt "Unlock with swipe"
+#~ msgid "None"
+#~ msgstr "Aucune"
 
 #~ msgid "Message received"
 #~ msgstr "Message reçu"
@@ -3773,9 +3818,6 @@ msgstr "Sélectionnez l'invite de code PIN :"
 #~ msgid "roam"
 #~ msgstr "parcourir"
 
-#~ msgid "sim"
-#~ msgstr "sim"
-
 #~ msgid "services"
 #~ msgstr "services"
 
@@ -3793,33 +3835,6 @@ msgstr "Sélectionnez l'invite de code PIN :"
 
 #~ msgid "numbers"
 #~ msgstr "numéros"
-
-#~ msgid "security"
-#~ msgstr "sécurité"
-
-#~ msgid "privacy"
-#~ msgstr "confidentialité"
-
-#~ msgid "pin"
-#~ msgstr "pin"
-
-#~ msgid "code"
-#~ msgstr "code"
-
-#~ msgid "password"
-#~ msgstr "Mot de passe"
-
-#~ msgid "passphrase"
-#~ msgstr "mot de passe"
-
-#~ msgid "swipe"
-#~ msgstr "glissement"
-
-#~ msgid "allow"
-#~ msgstr "autoriser"
-
-#~ msgid "access"
-#~ msgstr "accès"
 
 #~ msgid "Updates available"
 #~ msgstr "Mises à jour disponibles"

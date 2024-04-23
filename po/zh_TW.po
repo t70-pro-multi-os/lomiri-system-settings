@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-01-23 18:34+0000\n"
+"POT-Creation-Date: 2024-04-23 07:32+0000\n"
 "PO-Revision-Date: 2021-02-21 01:01+0000\n"
 "Last-Translator: louies0623 <louies0623@gmail.com>\n"
 "Language-Team: Chinese (Traditional) <https://translate.ubports.com/projects/"
@@ -114,9 +114,9 @@ msgstr "上次更新"
 
 #: plugins/about/PageComponent.qml:182 plugins/battery/PageComponent.qml:351
 #: plugins/battery/PageComponent.qml:369 plugins/battery/SleepValues.qml:116
-#: plugins/wifi/NetworkDetails.qml:67
 #: plugins/security-privacy/PhoneLocking.qml:97
 #: plugins/security-privacy/PhoneLocking.qml:115
+#: plugins/wifi/NetworkDetails.qml:67
 msgid "Never"
 msgstr "永不"
 
@@ -267,11 +267,11 @@ msgstr "未知標題"
 #: plugins/language/DisplayLanguage.qml:46
 #: plugins/language/RebootNecessary.qml:48 plugins/printing/AddPrinter.qml:41
 #: plugins/reset/EraseEverything.qml:55 plugins/reset/ResetAllSettings.qml:39
-#: plugins/reset/ResetLauncherHome.qml:56 plugins/time-date/TimePicker.qml:76
-#: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:887
+#: plugins/reset/ResetLauncherHome.qml:56
 #: plugins/security-privacy/LockSecurity.qml:365
 #: plugins/security-privacy/SimPin.qml:179
-#: plugins/security-privacy/SimPin.qml:318
+#: plugins/security-privacy/SimPin.qml:318 plugins/time-date/TimePicker.qml:76
+#: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:887
 msgid "Cancel"
 msgstr "取消"
 
@@ -354,8 +354,9 @@ msgstr "選擇一個來連接"
 msgid "Preview"
 msgstr "預覽"
 
-#: plugins/background/Preview.qml:58 plugins/time-date/TimePicker.qml:85
+#: plugins/background/Preview.qml:58
 #: plugins/security-privacy/LockSecurity.qml:386
+#: plugins/time-date/TimePicker.qml:85
 msgid "Set"
 msgstr "設置"
 
@@ -483,7 +484,7 @@ msgstr "Wi-Fi 熱點"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
 #: plugins/battery/PageComponent.qml:397 plugins/wifi/PageComponent.qml:28
-#: plugin-strings.generated.js:318
+#: plugin-strings.generated.js:342
 msgid "Wi-Fi"
 msgstr "Wi-Fi"
 
@@ -632,7 +633,6 @@ msgid "Printer"
 msgstr "印表機"
 
 #: plugins/bluetooth/DevicePage.qml:61
-#: plugins/security-privacy/AppAccess.qml:76
 msgid "Camera"
 msgstr "相機"
 
@@ -944,6 +944,7 @@ msgstr "顯示語言"
 
 #: plugins/language/DisplayLanguage.qml:55
 #: plugins/printing/AddPrinterDetails.qml:44
+#: plugins/security-privacy/PincodePrompts.qml:22
 msgid "Back"
 msgstr "返回"
 
@@ -1324,7 +1325,7 @@ msgstr "通知列表"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
 #: plugins/notifications/ClickAppsSoundsNotify.qml:30
-#: plugins/sound/PageComponent.qml:39 plugin-strings.generated.js:272
+#: plugins/sound/PageComponent.qml:39 plugin-strings.generated.js:296
 msgid "Sound"
 msgstr "聲音"
 
@@ -1425,7 +1426,6 @@ msgstr "可選"
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
-#: plugins/security-privacy/AppAccess.qml:82
 #: plugins/security-privacy/Location.qml:35
 #: plugins/security-privacy/PageComponent.qml:208
 msgid "Location"
@@ -1714,6 +1714,490 @@ msgstr "自訂鈴聲"
 msgid "Choose from"
 msgstr "選擇來自"
 
+#: plugins/security-privacy/securityprivacy.cpp:404
+msgid "Incorrect passcode. Try again."
+msgstr "PIN密碼不正確。 再試一次。"
+
+#: plugins/security-privacy/securityprivacy.cpp:406
+msgid "Incorrect passphrase. Try again."
+msgstr "密碼不正確。 再試一次。"
+
+#: plugins/security-privacy/securityprivacy.cpp:409
+msgid "Could not set security mode"
+msgstr "無法設置安全模式"
+
+#: plugins/security-privacy/securityprivacy.cpp:432
+msgid "Could not set security display hint"
+msgstr "無法設置安全顯示提示"
+
+#: plugins/security-privacy/securityprivacy.cpp:446
+msgid "Authentication token manipulation error"
+msgstr "身份驗證權限操作錯誤"
+
+#: plugins/security-privacy/Location.qml:97
+msgid "Let the device detect your location:"
+msgstr "讓裝置偵測您的位置："
+
+#: plugins/security-privacy/Location.qml:176
+msgid "Using GPS only (less accurate)"
+msgstr "僅使用GPS（不太準確）"
+
+#: plugins/security-privacy/Location.qml:177
+msgid "Using GPS"
+msgstr "使用 GPS"
+
+#: plugins/security-privacy/Location.qml:189
+#, qt-format
+msgid ""
+"Using GPS, anonymized Wi-Fi and cellular network info.<br>By selecting this "
+"option you accept the <a href='%1'>Nokia HERE terms and conditions</a>."
+msgstr ""
+"使用 GPS，匿名Wi-Fi和移動網絡。<br>選擇此選項即表示您同意<a href='%1'>Nokia "
+"HERE使用條款</a>。"
+
+#: plugins/security-privacy/Location.qml:190
+#, qt-format
+msgid ""
+"Using GPS and anonymized Wi-Fi info.<br>By selecting this option you accept "
+"the <a href='%1'>Nokia HERE terms and conditions</a>."
+msgstr ""
+"使用 GPS 和匿名的Wi-Fi信息。<br>選擇此選項即表示您同意<a href='%1'>Nokia HERE"
+"使用條款</a>。"
+
+#: plugins/security-privacy/Location.qml:196
+msgid "Not at all"
+msgstr "不，謝謝"
+
+#: plugins/security-privacy/Location.qml:213
+msgid ""
+"Uses GPS to detect your rough location. When off, GPS turns off to save "
+"battery."
+msgstr "使用 GPS 偵測您的大概位置。 關閉時，GPS 會關閉以節省電池計量。"
+
+#: plugins/security-privacy/Location.qml:215
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi and GPS to detect your rough location. Turning off location "
+#| "detection saves battery."
+msgid ""
+"Uses Wi-Fi and GPS to detect your rough location. Turning off location "
+"detection saves battery."
+msgstr "使用 WiFi 和 GPS 偵測您的大概位置。 關閉位置偵測可節省電池計量。"
+
+#: plugins/security-privacy/Location.qml:217
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi (currently off) and GPS to detect your rough location. Turning "
+#| "off location detection saves battery."
+msgid ""
+"Uses Wi-Fi (currently off) and GPS to detect your rough location. Turning "
+"off location detection saves battery."
+msgstr ""
+"使用 WiFi（目前關閉狀態）和 GPS 來偵測您的大概位置。 關閉位置偵測可節省電池計"
+"量。"
+
+#: plugins/security-privacy/Location.qml:219
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi, cell tower locations, and GPS to detect your rough location. "
+#| "Turning off location detection saves battery."
+msgid ""
+"Uses Wi-Fi, cell tower locations, and GPS to detect your rough location. "
+"Turning off location detection saves battery."
+msgstr ""
+"使用 WiFi，手機信號塔位置和 GPS 來偵測您的大概位置。 關閉位置偵測可節省電池計"
+"量。"
+
+#: plugins/security-privacy/Location.qml:221
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi, cell tower locations (no current cellular connection), and GPS "
+#| "to detect your rough location. Turning off location detection saves "
+#| "battery."
+msgid ""
+"Uses Wi-Fi, cell tower locations (no current cellular connection), and GPS "
+"to detect your rough location. Turning off location detection saves battery."
+msgstr ""
+"使用 WiFi，手機信號塔位置（目前沒有行動數據連線）和 GPS 來偵測您的大概位置。 "
+"關閉位置偵測可節省電池計量。"
+
+#: plugins/security-privacy/Location.qml:223
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi (currently off), cell tower locations, and GPS to detect your "
+#| "rough location. Turning off location detection saves battery."
+msgid ""
+"Uses Wi-Fi (currently off), cell tower locations, and GPS to detect your "
+"rough location. Turning off location detection saves battery."
+msgstr ""
+"使用 WiFi（目前關閉狀態），手機信號塔位置和 GPS 來偵測您的大概位置。 關閉位置"
+"偵測可節省電池計量。"
+
+#: plugins/security-privacy/Location.qml:225
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi (currently off), cell tower locations (no current cellular "
+#| "connection), and GPS to detect your rough location. Turning off location "
+#| "detection saves battery."
+msgid ""
+"Uses Wi-Fi (currently off), cell tower locations (no current cellular "
+"connection), and GPS to detect your rough location. Turning off location "
+"detection saves battery."
+msgstr ""
+"使用 WiFi (目前關閉狀態)、手機信號塔位置（目前沒有行動數據連線） 和 GPS 來偵"
+"測您的大概位置。關閉位置偵測可節省電池計量。"
+
+#: plugins/security-privacy/Location.qml:232
+msgid "Let apps access this location:"
+msgstr "允許訪問位置信息的應用程式："
+
+#: plugins/security-privacy/Location.qml:255
+msgid "None requested"
+msgstr "未請求"
+
+#: plugins/security-privacy/PincodePrompts.qml:12
+#: plugins/security-privacy/PincodePrompts.qml:17
+#, fuzzy
+#| msgid "4-digit passcode"
+msgid "Digits passcode"
+msgstr "4 位數 PIN 密碼"
+
+#: plugins/security-privacy/PincodePrompts.qml:29
+msgid "edit"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Keyboard prompt"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Default keyboard input"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Circle pattern"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Click or swipe on digits to unlock"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:78
+msgid "Select pin code prompt:"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugins/security-privacy/PageComponent.qml:39
+#: plugin-strings.generated.js:272
+msgid "Security & Privacy"
+msgstr "安全與隱私"
+
+#: plugins/security-privacy/PageComponent.qml:125
+#: plugins/wifi/OtherNetwork.qml:305
+msgid "Security"
+msgstr "安全"
+
+#: plugins/security-privacy/PageComponent.qml:131
+#: plugins/security-privacy/PhoneLocking.qml:33
+msgid "Locking and unlocking"
+msgstr "鎖定與解鎖"
+
+#: plugins/security-privacy/PageComponent.qml:141
+#: plugins/security-privacy/SimPin.qml:37
+#: plugins/security-privacy/SimPin.qml:398
+msgid "SIM PIN"
+msgstr "SIM 卡 PIN 碼"
+
+#: plugins/security-privacy/PageComponent.qml:144
+#: plugins/security-privacy/PageComponent.qml:216
+msgid "On"
+msgstr "開"
+
+#: plugins/security-privacy/PageComponent.qml:148
+#: plugins/security-privacy/PageComponent.qml:216
+msgid "Off"
+msgstr "關"
+
+#: plugins/security-privacy/PageComponent.qml:155
+msgid "Encryption"
+msgstr "加密"
+
+#: plugins/security-privacy/PageComponent.qml:165
+msgid ""
+"Encryption protects against access to phone data when the phone is connected "
+"to a PC or other device."
+msgstr "加密使得當連接到電話和電腦時，資料可以受保護不被竊取。"
+
+#: plugins/security-privacy/PageComponent.qml:170
+msgid "Privacy"
+msgstr "隱私"
+
+#: plugins/security-privacy/PageComponent.qml:174
+msgid "Stats on welcome screen"
+msgstr "在歡迎畫面上統計資訊"
+
+#: plugins/security-privacy/PageComponent.qml:184
+msgid "Messages on welcome screen"
+msgstr "在歡迎畫面上的訊息"
+
+#: plugins/security-privacy/PageComponent.qml:227
+#: plugins/security-privacy/AppAccess.qml:30
+msgid "App permissions"
+msgstr "應用程式權限"
+
+#: plugins/security-privacy/AppAccess.qml:70
+msgid "Apps that you have granted access to:"
+msgstr "您已授予存取權限的應用程式:"
+
+#: plugins/security-privacy/AppAccess.qml:103
+#, qt-format
+msgid "%1/%2"
+msgstr "%1/%2"
+
+#: plugins/security-privacy/AppAccess.qml:104
+msgid "0"
+msgstr "0"
+
+#: plugins/security-privacy/AppAccess.qml:119
+msgid "Apps may also request access to online accounts."
+msgstr "應用程式可能還需要訪問在線帳戶。"
+
+#: plugins/security-privacy/AppAccess.qml:124
+msgid "Online Accounts…"
+msgstr "線上帳戶…"
+
+#: plugins/security-privacy/LockSecurity.qml:137
+#: plugins/security-privacy/LockSecurity.qml:516
+msgid "Change passcode…"
+msgstr "更換 PIN 密碼…"
+
+#: plugins/security-privacy/LockSecurity.qml:139
+#: plugins/security-privacy/LockSecurity.qml:517
+msgid "Change passphrase…"
+msgstr "變更密碼…"
+
+#: plugins/security-privacy/LockSecurity.qml:146
+msgid "Switch to swipe"
+msgstr "切換為滑開"
+
+#: plugins/security-privacy/LockSecurity.qml:148
+msgid "Switch to passcode"
+msgstr "切換為 PIN 密碼"
+
+#: plugins/security-privacy/LockSecurity.qml:150
+msgid "Switch to passphrase"
+msgstr "切換為密碼"
+
+#: plugins/security-privacy/LockSecurity.qml:159
+msgid "Existing passcode"
+msgstr "現有 PIN 密碼"
+
+#: plugins/security-privacy/LockSecurity.qml:161
+msgid "Existing passphrase"
+msgstr "現有密碼"
+
+#: plugins/security-privacy/LockSecurity.qml:231
+msgid "Choose passcode"
+msgstr "選擇 PIN 密碼"
+
+#: plugins/security-privacy/LockSecurity.qml:233
+msgid "Choose passphrase"
+msgstr "選擇密碼"
+
+#: plugins/security-privacy/LockSecurity.qml:291
+msgid "Confirm passcode"
+msgstr "確認 PIN 密碼"
+
+#: plugins/security-privacy/LockSecurity.qml:293
+msgid "Confirm passphrase"
+msgstr "確認密碼"
+
+#: plugins/security-privacy/LockSecurity.qml:348
+msgid "Those passcodes don't match. Try again."
+msgstr "密碼不符。請重試。"
+
+#: plugins/security-privacy/LockSecurity.qml:351
+msgid "Those passphrases don't match. Try again."
+msgstr "密碼不符。請重試。"
+
+#: plugins/security-privacy/LockSecurity.qml:381
+msgid "Unset"
+msgstr "取消設置"
+
+#: plugins/security-privacy/LockSecurity.qml:480
+msgid "Unlock the device using:"
+msgstr "裝置解鎖方式："
+
+#: plugins/security-privacy/LockSecurity.qml:487
+msgid "Swipe (no security)"
+msgstr "滑開 (不安全)"
+
+#: plugins/security-privacy/LockSecurity.qml:488
+#, fuzzy
+#| msgid "Passcode"
+msgid "Passcode..."
+msgstr "PIN 密碼"
+
+#: plugins/security-privacy/LockSecurity.qml:489
+#, fuzzy
+#| msgid "Passphrase"
+msgid "Passphrase..."
+msgstr "密碼"
+
+#: plugins/security-privacy/LockSecurity.qml:538
+msgid "Biometrics:"
+msgstr ""
+
+#: plugins/security-privacy/LockSecurity.qml:543
+#: plugins/security-privacy/PhoneLocking.qml:64
+msgid "Fingerprint"
+msgstr "指紋"
+
+#: plugins/security-privacy/LockSecurity.qml:546
+#, fuzzy
+#| msgid "Fingerprint"
+msgid "No fingerprints set"
+msgstr "指紋"
+
+#: plugins/security-privacy/LockSecurity.qml:563
+msgid "Fingerprint can only be used with passcode or password unlock method"
+msgstr ""
+
+#: plugins/security-privacy/LockSecurity.qml:567
+msgid "Fingerprint ID"
+msgstr "指紋ID"
+
+#: plugins/security-privacy/here-terms.qml:25
+msgid "Nokia HERE"
+msgstr "Nokia HERE"
+
+#: plugins/security-privacy/SimPin.qml:48
+msgid "Change SIM PIN"
+msgstr "變更 SIM 卡 PIN 碼"
+
+#: plugins/security-privacy/SimPin.qml:53
+#: plugins/security-privacy/SimPin.qml:219
+#, qt-format
+msgid "Incorrect PIN. %1 attempt remaining."
+msgid_plural "Incorrect PIN. %1 attempts remaining."
+msgstr[0] "PIN 碼不正確。尚餘 %1 次重試機會。"
+
+#: plugins/security-privacy/SimPin.qml:58
+#: plugins/security-privacy/SimPin.qml:120
+#: plugins/security-privacy/SimPin.qml:224
+#: plugins/security-privacy/SimPin.qml:297
+msgid "No more attempts allowed"
+msgstr "允許嘗試已用盡"
+
+#: plugins/security-privacy/SimPin.qml:93
+msgid "Current PIN:"
+msgstr "目前的 PIN 碼："
+
+#: plugins/security-privacy/SimPin.qml:115
+#: plugins/security-privacy/SimPin.qml:292
+#, qt-format
+msgid "%1 attempt allowed."
+msgid_plural "%1 attempts allowed."
+msgstr[0] "尚餘 %1 次重試機會。"
+
+#: plugins/security-privacy/SimPin.qml:135
+msgid "Choose new PIN:"
+msgstr "選擇新的 PIN 碼："
+
+#: plugins/security-privacy/SimPin.qml:146
+msgid "Confirm new PIN:"
+msgstr "確認新 PIN 碼："
+
+#: plugins/security-privacy/SimPin.qml:168
+msgid "PINs don't match. Try again."
+msgstr "PIN 碼不符。請再輸入。"
+
+#: plugins/security-privacy/SimPin.qml:213
+msgid "Enter SIM PIN"
+msgstr "輸入 SIM 卡 PIN 碼"
+
+#: plugins/security-privacy/SimPin.qml:214
+msgid "Enter Previous SIM PIN"
+msgstr "輸入之前的 SIM 卡 PIN 碼"
+
+#: plugins/security-privacy/SimPin.qml:334
+msgid "Unlock"
+msgstr "解鎖"
+
+#: plugins/security-privacy/SimPin.qml:334
+msgid "Lock"
+msgstr "鎖定"
+
+#: plugins/security-privacy/SimPin.qml:413
+msgid "Unlocked"
+msgstr "解鎖"
+
+#: plugins/security-privacy/SimPin.qml:416
+msgid "Change PIN…"
+msgstr "變更 PIN 碼…"
+
+#: plugins/security-privacy/SimPin.qml:427
+msgid "Locked"
+msgstr "已鎖定"
+
+#: plugins/security-privacy/SimPin.qml:431
+msgid "Unlock…"
+msgstr "解鎖…"
+
+#: plugins/security-privacy/SimPin.qml:445
+msgid ""
+"When a SIM PIN is set, it must be entered to access cellular services after "
+"restarting the device or swapping the SIM."
+msgstr ""
+"設置 SIM 卡 PIN 密碼後，必須再次輸入 SIM 卡 PIN 密碼才能在重新啟動後交換 SIM "
+"卡或裝置來訪存取行動數據服務。"
+
+#: plugins/security-privacy/SimPin.qml:449
+msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
+msgstr "連續輸入不正確的 PIN 碼可能使 SIM 卡永久被鎖住。"
+
+#: plugins/security-privacy/PhoneLocking.qml:62
+msgid "Passcode"
+msgstr "PIN 密碼"
+
+#: plugins/security-privacy/PhoneLocking.qml:63
+msgid "Passphrase"
+msgstr "密碼"
+
+#: plugins/security-privacy/PhoneLocking.qml:128
+msgid "Sleep locks immediately"
+msgstr "睡眠時立刻鎖定"
+
+#: plugins/security-privacy/PhoneLocking.qml:134
+#, fuzzy
+#| msgid "When locked, allow:"
+msgid "When locked:"
+msgstr "鎖定時允許操作："
+
+#: plugins/security-privacy/PhoneLocking.qml:140
+#, fuzzy
+#| msgid "Launcher"
+msgid "Allow Launcher"
+msgstr "啟動欄"
+
+#: plugins/security-privacy/PhoneLocking.qml:154
+#, fuzzy
+#| msgid "Notifications and quick settings"
+msgid "Allow quick settings"
+msgstr "通知與快速設定"
+
+#: plugins/security-privacy/PhoneLocking.qml:168
+msgid "Hide notifications content"
+msgstr ""
+
+#: plugins/security-privacy/PhoneLocking.qml:183
+msgid "Turn on lock security to restrict access when the device is locked."
+msgstr "開啟安全鎖功能，裝置鎖定時可限制使用方式。"
+
+#: plugins/security-privacy/PhoneLocking.qml:184
+msgid "Other apps and functions will prompt you to unlock."
+msgstr "其他程式和功能會提示您解鎖。"
+
 #: plugins/time-date/ChooseTimeZone.qml:30
 msgid "Time zone"
 msgstr "時區"
@@ -1741,7 +2225,7 @@ msgid "No matching place"
 msgstr "沒有符合的地方"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
-#: plugins/time-date/PageComponent.qml:31 plugin-strings.generated.js:290
+#: plugins/time-date/PageComponent.qml:31 plugin-strings.generated.js:314
 msgid "Time and Date"
 msgstr "日期與時間"
 
@@ -1766,7 +2250,7 @@ msgid "Date"
 msgstr "日期"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
-#: plugins/vpn/PageComponent.qml:31 plugin-strings.generated.js:300
+#: plugins/vpn/PageComponent.qml:31 plugin-strings.generated.js:324
 msgid "VPN"
 msgstr "VPN"
 
@@ -1964,11 +2448,6 @@ msgstr "網路名稱"
 #: plugins/wifi/OtherNetwork.qml:296
 msgid "SSID"
 msgstr "無線基地台"
-
-#: plugins/wifi/OtherNetwork.qml:305
-#: plugins/security-privacy/PageComponent.qml:125
-msgid "Security"
-msgstr "安全"
 
 #: plugins/wifi/OtherNetwork.qml:317
 msgid "WPA & WPA2 Personal"
@@ -2197,8 +2676,8 @@ msgstr "序號"
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:18 plugin-strings.generated.js:314
-#: plugin-strings.generated.js:336
+#: plugin-strings.generated.js:18 plugin-strings.generated.js:338
+#: plugin-strings.generated.js:360
 msgid "address"
 msgstr "位址"
 
@@ -2318,7 +2797,9 @@ msgstr "閒置"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:68 plugin-strings.generated.js:228
+#: plugin-strings.generated.js:278
 msgid "lock"
 msgstr "鎖定"
 
@@ -2364,23 +2845,23 @@ msgstr "免持"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:90 plugin-strings.generated.js:322
+#: plugin-strings.generated.js:90 plugin-strings.generated.js:346
 msgid "wireless"
 msgstr "無線網路"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:92 plugin-strings.generated.js:304
-#: plugin-strings.generated.js:328
+#: plugin-strings.generated.js:92 plugin-strings.generated.js:328
+#: plugin-strings.generated.js:352
 msgid "connect"
 msgstr "連接"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:94 plugin-strings.generated.js:306
-#: plugin-strings.generated.js:330
+#: plugin-strings.generated.js:94 plugin-strings.generated.js:330
+#: plugin-strings.generated.js:354
 msgid "disconnect"
 msgstr "斷線"
 
@@ -2410,7 +2891,7 @@ msgstr "螢幕"
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
 #: plugin-strings.generated.js:106 plugin-strings.generated.js:150
-#: plugin-strings.generated.js:298
+#: plugin-strings.generated.js:322
 msgid "automatic"
 msgstr "自動"
 
@@ -2469,7 +2950,7 @@ msgstr "飛機"
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
 #: plugin-strings.generated.js:128 plugin-strings.generated.js:136
-#: plugin-strings.generated.js:302 plugin-strings.generated.js:320
+#: plugin-strings.generated.js:326 plugin-strings.generated.js:344
 msgid "network"
 msgstr "網路"
 
@@ -2497,7 +2978,7 @@ msgstr "語言"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:146 plugin-strings.generated.js:286
+#: plugin-strings.generated.js:146 plugin-strings.generated.js:310
 msgid "keyboard"
 msgstr "鍵盤"
 
@@ -2756,589 +3237,157 @@ msgstr "清除"
 msgid "restore"
 msgstr "恢復"
 
-#. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:274
+msgid "security"
+msgstr "安全"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:276
+msgid "privacy"
+msgstr "隱私"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:280
+msgid "sim"
+msgstr "SIM 卡"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:282
+msgid "pin"
+msgstr "PIN"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:284
+msgid "code"
+msgstr "碼"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:286
+msgid "password"
+msgstr "密碼"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:288
+msgid "passphrase"
+msgstr "密碼"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:290
+msgid "swipe"
+msgstr "滑開"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:292
+msgid "allow"
+msgstr "允許"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:294
+msgid "access"
+msgstr "存取"
+
+#. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
+#: plugin-strings.generated.js:298
 msgid "sound"
 msgstr "聲音"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:276
+#: plugin-strings.generated.js:300
 msgid "silent"
 msgstr "靜音"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:278
+#: plugin-strings.generated.js:302
 msgid "ringtone"
 msgstr "鈴聲"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:280
+#: plugin-strings.generated.js:304
 msgid "vibrate"
 msgstr "振動"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:282
+#: plugin-strings.generated.js:306
 msgid "dialpad"
 msgstr "撥號"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:284
+#: plugin-strings.generated.js:308
 msgid "message"
 msgstr "訊息"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:288
+#: plugin-strings.generated.js:312
 msgid "volume"
 msgstr "音量"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
-#: plugin-strings.generated.js:292
+#: plugin-strings.generated.js:316
 msgid "time"
 msgstr "時間"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
-#: plugin-strings.generated.js:294
+#: plugin-strings.generated.js:318
 msgid "date"
 msgstr "日期"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
-#: plugin-strings.generated.js:296
+#: plugin-strings.generated.js:320
 msgid "timezone"
 msgstr "時區"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
-#: plugin-strings.generated.js:308
+#: plugin-strings.generated.js:332
 msgid "vpn"
 msgstr "VPN"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
-#: plugin-strings.generated.js:310
+#: plugin-strings.generated.js:334
 msgid "openvpn"
 msgstr "openvpn"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:312 plugin-strings.generated.js:334
+#: plugin-strings.generated.js:336 plugin-strings.generated.js:358
 msgid "ip"
 msgstr "IP"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
-#: plugin-strings.generated.js:316
+#: plugin-strings.generated.js:340
 msgid "routing"
 msgstr "路由器"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:324
+#: plugin-strings.generated.js:348
 msgid "wifi"
 msgstr "wifi"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:326
+#: plugin-strings.generated.js:350
 msgid "WiFi"
 msgstr "WiFi"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:332
+#: plugin-strings.generated.js:356
 msgid "hidden"
 msgstr "隱藏"
 
-#: plugins/security-privacy/PageComponent.qml:148
-#: plugins/security-privacy/PageComponent.qml:216
-msgid "Off"
-msgstr "關"
+#~ msgid "Apps that have requested access to your camera"
+#~ msgstr "要求使用攝影機的程式"
 
-#: plugins/security-privacy/AppAccess.qml:30
-#: plugins/security-privacy/PageComponent.qml:227
-msgid "App permissions"
-msgstr "應用程式權限"
+#~ msgid "Apps that have requested access to your location"
+#~ msgstr "要求使用您所在位置的程式"
 
-#: plugins/security-privacy/AppAccess.qml:70
-msgid "Apps that you have granted access to:"
-msgstr "您已授予存取權限的應用程式:"
+#~ msgid "Microphone"
+#~ msgstr "麥克風"
 
-#: plugins/security-privacy/AppAccess.qml:77
-msgid "Apps that have requested access to your camera"
-msgstr "要求使用攝影機的程式"
+#~ msgid "Apps that have requested access to your microphone"
+#~ msgstr "要求使用麥克風的應用程式"
 
-#: plugins/security-privacy/AppAccess.qml:83
-msgid "Apps that have requested access to your location"
-msgstr "要求使用您所在位置的程式"
-
-#: plugins/security-privacy/AppAccess.qml:88
-msgid "Microphone"
-msgstr "麥克風"
-
-#: plugins/security-privacy/AppAccess.qml:89
-msgid "Apps that have requested access to your microphone"
-msgstr "要求使用麥克風的應用程式"
-
-#: plugins/security-privacy/AppAccess.qml:103
-#, qt-format
-msgid "%1/%2"
-msgstr "%1/%2"
-
-#: plugins/security-privacy/AppAccess.qml:104
-msgid "0"
-msgstr "0"
-
-#: plugins/security-privacy/AppAccess.qml:119
-msgid "Apps may also request access to online accounts."
-msgstr "應用程式可能還需要訪問在線帳戶。"
-
-#: plugins/security-privacy/AppAccess.qml:124
-msgid "Online Accounts…"
-msgstr "線上帳戶…"
-
-#: plugins/security-privacy/here-terms.qml:25
-msgid "Nokia HERE"
-msgstr "Nokia HERE"
-
-#: plugins/security-privacy/Location.qml:97
-msgid "Let the device detect your location:"
-msgstr "讓裝置偵測您的位置："
-
-#: plugins/security-privacy/Location.qml:176
-msgid "Using GPS only (less accurate)"
-msgstr "僅使用GPS（不太準確）"
-
-#: plugins/security-privacy/Location.qml:177
-msgid "Using GPS"
-msgstr "使用 GPS"
-
-#: plugins/security-privacy/Location.qml:189
-#, qt-format
-msgid ""
-"Using GPS, anonymized Wi-Fi and cellular network info.<br>By selecting this "
-"option you accept the <a href='%1'>Nokia HERE terms and conditions</a>."
-msgstr ""
-"使用 GPS，匿名Wi-Fi和移動網絡。<br>選擇此選項即表示您同意<a href='%1'>Nokia "
-"HERE使用條款</a>。"
-
-#: plugins/security-privacy/Location.qml:190
-#, qt-format
-msgid ""
-"Using GPS and anonymized Wi-Fi info.<br>By selecting this option you accept "
-"the <a href='%1'>Nokia HERE terms and conditions</a>."
-msgstr ""
-"使用 GPS 和匿名的Wi-Fi信息。<br>選擇此選項即表示您同意<a href='%1'>Nokia HERE"
-"使用條款</a>。"
-
-#: plugins/security-privacy/Location.qml:196
-msgid "Not at all"
-msgstr "不，謝謝"
-
-#: plugins/security-privacy/Location.qml:213
-msgid ""
-"Uses GPS to detect your rough location. When off, GPS turns off to save "
-"battery."
-msgstr "使用 GPS 偵測您的大概位置。 關閉時，GPS 會關閉以節省電池計量。"
-
-#: plugins/security-privacy/Location.qml:232
-msgid "Let apps access this location:"
-msgstr "允許訪問位置信息的應用程式："
-
-#: plugins/security-privacy/Location.qml:255
-msgid "None requested"
-msgstr "未請求"
-
-#: plugins/security-privacy/LockSecurity.qml:137
-#: plugins/security-privacy/LockSecurity.qml:516
-msgid "Change passcode…"
-msgstr "更換 PIN 密碼…"
-
-#: plugins/security-privacy/LockSecurity.qml:139
-#: plugins/security-privacy/LockSecurity.qml:517
-msgid "Change passphrase…"
-msgstr "變更密碼…"
-
-#: plugins/security-privacy/LockSecurity.qml:146
-msgid "Switch to swipe"
-msgstr "切換為滑開"
-
-#: plugins/security-privacy/LockSecurity.qml:148
-msgid "Switch to passcode"
-msgstr "切換為 PIN 密碼"
-
-#: plugins/security-privacy/LockSecurity.qml:150
-msgid "Switch to passphrase"
-msgstr "切換為密碼"
-
-#: plugins/security-privacy/LockSecurity.qml:159
-msgid "Existing passcode"
-msgstr "現有 PIN 密碼"
-
-#: plugins/security-privacy/LockSecurity.qml:161
-msgid "Existing passphrase"
-msgstr "現有密碼"
-
-#: plugins/security-privacy/LockSecurity.qml:231
-msgid "Choose passcode"
-msgstr "選擇 PIN 密碼"
-
-#: plugins/security-privacy/LockSecurity.qml:233
-msgid "Choose passphrase"
-msgstr "選擇密碼"
-
-#: plugins/security-privacy/LockSecurity.qml:291
-msgid "Confirm passcode"
-msgstr "確認 PIN 密碼"
-
-#: plugins/security-privacy/LockSecurity.qml:293
-msgid "Confirm passphrase"
-msgstr "確認密碼"
-
-#: plugins/security-privacy/LockSecurity.qml:348
-msgid "Those passcodes don't match. Try again."
-msgstr "密碼不符。請重試。"
-
-#: plugins/security-privacy/LockSecurity.qml:351
-msgid "Those passphrases don't match. Try again."
-msgstr "密碼不符。請重試。"
-
-#: plugins/security-privacy/LockSecurity.qml:381
-msgid "Unset"
-msgstr "取消設置"
-
-#: plugins/security-privacy/LockSecurity.qml:480
-msgid "Unlock the device using:"
-msgstr "裝置解鎖方式："
-
-#: plugins/security-privacy/LockSecurity.qml:487
-msgid "Swipe (no security)"
-msgstr "滑開 (不安全)"
-
-#: plugins/security-privacy/PhoneLocking.qml:63
-msgid "Passphrase"
-msgstr "密碼"
-
-#: plugins/security-privacy/LockSecurity.qml:543
-#: plugins/security-privacy/PhoneLocking.qml:64
-msgid "Fingerprint"
-msgstr "指紋"
-
-#: plugins/security-privacy/PageComponent.qml:39
-msgid "Security & Privacy"
-msgstr "安全與隱私"
-
-#: plugins/security-privacy/LockSecurity.qml:567
-msgid "Fingerprint ID"
-msgstr "指紋ID"
-
-#: plugins/security-privacy/PageComponent.qml:131
-#: plugins/security-privacy/PhoneLocking.qml:33
-msgid "Locking and unlocking"
-msgstr "鎖定與解鎖"
-
-#: plugins/security-privacy/PageComponent.qml:141
-#: plugins/security-privacy/SimPin.qml:37
-#: plugins/security-privacy/SimPin.qml:398
-msgid "SIM PIN"
-msgstr "SIM 卡 PIN 碼"
-
-#: plugins/security-privacy/PageComponent.qml:144
-#: plugins/security-privacy/PageComponent.qml:216
-msgid "On"
-msgstr "開"
-
-#: plugins/security-privacy/PageComponent.qml:155
-msgid "Encryption"
-msgstr "加密"
-
-#: plugins/security-privacy/PageComponent.qml:165
-msgid ""
-"Encryption protects against access to phone data when the phone is connected "
-"to a PC or other device."
-msgstr "加密使得當連接到電話和電腦時，資料可以受保護不被竊取。"
-
-#: plugins/security-privacy/PageComponent.qml:170
-msgid "Privacy"
-msgstr "隱私"
-
-#: plugins/security-privacy/PageComponent.qml:174
-msgid "Stats on welcome screen"
-msgstr "在歡迎畫面上統計資訊"
-
-#: plugins/security-privacy/PageComponent.qml:184
-msgid "Messages on welcome screen"
-msgstr "在歡迎畫面上的訊息"
-
-#: plugins/security-privacy/PhoneLocking.qml:61
-msgctxt "Unlock with swipe"
-msgid "None"
-msgstr "沒有"
-
-#: plugins/security-privacy/PhoneLocking.qml:62
-msgid "Passcode"
-msgstr "PIN 密碼"
-
-#: plugins/security-privacy/PhoneLocking.qml:128
-msgid "Sleep locks immediately"
-msgstr "睡眠時立刻鎖定"
-
-#: plugins/security-privacy/PhoneLocking.qml:183
-msgid "Turn on lock security to restrict access when the device is locked."
-msgstr "開啟安全鎖功能，裝置鎖定時可限制使用方式。"
-
-#: plugins/security-privacy/PhoneLocking.qml:184
-msgid "Other apps and functions will prompt you to unlock."
-msgstr "其他程式和功能會提示您解鎖。"
-
-#: plugins/security-privacy/SimPin.qml:48
-msgid "Change SIM PIN"
-msgstr "變更 SIM 卡 PIN 碼"
-
-#: plugins/security-privacy/SimPin.qml:53
-#: plugins/security-privacy/SimPin.qml:219
-#, qt-format
-msgid "Incorrect PIN. %1 attempt remaining."
-msgid_plural "Incorrect PIN. %1 attempts remaining."
-msgstr[0] "PIN 碼不正確。尚餘 %1 次重試機會。"
-
-#: plugins/security-privacy/SimPin.qml:58
-#: plugins/security-privacy/SimPin.qml:120
-#: plugins/security-privacy/SimPin.qml:224
-#: plugins/security-privacy/SimPin.qml:297
-msgid "No more attempts allowed"
-msgstr "允許嘗試已用盡"
-
-#: plugins/security-privacy/SimPin.qml:93
-msgid "Current PIN:"
-msgstr "目前的 PIN 碼："
-
-#: plugins/security-privacy/SimPin.qml:115
-#: plugins/security-privacy/SimPin.qml:292
-#, qt-format
-msgid "%1 attempt allowed."
-msgid_plural "%1 attempts allowed."
-msgstr[0] "尚餘 %1 次重試機會。"
-
-#: plugins/security-privacy/SimPin.qml:135
-msgid "Choose new PIN:"
-msgstr "選擇新的 PIN 碼："
-
-#: plugins/security-privacy/SimPin.qml:146
-msgid "Confirm new PIN:"
-msgstr "確認新 PIN 碼："
-
-#: plugins/security-privacy/SimPin.qml:168
-msgid "PINs don't match. Try again."
-msgstr "PIN 碼不符。請再輸入。"
-
-#: plugins/security-privacy/SimPin.qml:213
-msgid "Enter SIM PIN"
-msgstr "輸入 SIM 卡 PIN 碼"
-
-#: plugins/security-privacy/SimPin.qml:214
-msgid "Enter Previous SIM PIN"
-msgstr "輸入之前的 SIM 卡 PIN 碼"
-
-#: plugins/security-privacy/SimPin.qml:334
-msgid "Unlock"
-msgstr "解鎖"
-
-#: plugins/security-privacy/SimPin.qml:334
-msgid "Lock"
-msgstr "鎖定"
-
-#: plugins/security-privacy/SimPin.qml:413
-msgid "Unlocked"
-msgstr "解鎖"
-
-#: plugins/security-privacy/SimPin.qml:416
-msgid "Change PIN…"
-msgstr "變更 PIN 碼…"
-
-#: plugins/security-privacy/SimPin.qml:427
-msgid "Locked"
-msgstr "已鎖定"
-
-#: plugins/security-privacy/SimPin.qml:431
-msgid "Unlock…"
-msgstr "解鎖…"
-
-#: plugins/security-privacy/SimPin.qml:445
-msgid ""
-"When a SIM PIN is set, it must be entered to access cellular services after "
-"restarting the device or swapping the SIM."
-msgstr ""
-"設置 SIM 卡 PIN 密碼後，必須再次輸入 SIM 卡 PIN 密碼才能在重新啟動後交換 SIM "
-"卡或裝置來訪存取行動數據服務。"
-
-#: plugins/security-privacy/SimPin.qml:449
-msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
-msgstr "連續輸入不正確的 PIN 碼可能使 SIM 卡永久被鎖住。"
-
-#: plugins/security-privacy/securityprivacy.cpp:404
-msgid "Incorrect passcode. Try again."
-msgstr "PIN密碼不正確。 再試一次。"
-
-#: plugins/security-privacy/securityprivacy.cpp:406
-msgid "Incorrect passphrase. Try again."
-msgstr "密碼不正確。 再試一次。"
-
-#: plugins/security-privacy/securityprivacy.cpp:409
-msgid "Could not set security mode"
-msgstr "無法設置安全模式"
-
-#: plugins/security-privacy/securityprivacy.cpp:432
-msgid "Could not set security display hint"
-msgstr "無法設置安全顯示提示"
-
-#: plugins/security-privacy/securityprivacy.cpp:446
-msgid "Authentication token manipulation error"
-msgstr "身份驗證權限操作錯誤"
-
-#: plugins/security-privacy/Location.qml:215
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi and GPS to detect your rough location. Turning off location "
-#| "detection saves battery."
-msgid ""
-"Uses Wi-Fi and GPS to detect your rough location. Turning off location "
-"detection saves battery."
-msgstr "使用 WiFi 和 GPS 偵測您的大概位置。 關閉位置偵測可節省電池計量。"
-
-#: plugins/security-privacy/Location.qml:217
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi (currently off) and GPS to detect your rough location. Turning "
-#| "off location detection saves battery."
-msgid ""
-"Uses Wi-Fi (currently off) and GPS to detect your rough location. Turning "
-"off location detection saves battery."
-msgstr ""
-"使用 WiFi（目前關閉狀態）和 GPS 來偵測您的大概位置。 關閉位置偵測可節省電池計"
-"量。"
-
-#: plugins/security-privacy/Location.qml:219
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi, cell tower locations, and GPS to detect your rough location. "
-#| "Turning off location detection saves battery."
-msgid ""
-"Uses Wi-Fi, cell tower locations, and GPS to detect your rough location. "
-"Turning off location detection saves battery."
-msgstr ""
-"使用 WiFi，手機信號塔位置和 GPS 來偵測您的大概位置。 關閉位置偵測可節省電池計"
-"量。"
-
-#: plugins/security-privacy/Location.qml:221
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi, cell tower locations (no current cellular connection), and GPS "
-#| "to detect your rough location. Turning off location detection saves "
-#| "battery."
-msgid ""
-"Uses Wi-Fi, cell tower locations (no current cellular connection), and GPS "
-"to detect your rough location. Turning off location detection saves battery."
-msgstr ""
-"使用 WiFi，手機信號塔位置（目前沒有行動數據連線）和 GPS 來偵測您的大概位置。 "
-"關閉位置偵測可節省電池計量。"
-
-#: plugins/security-privacy/Location.qml:223
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi (currently off), cell tower locations, and GPS to detect your "
-#| "rough location. Turning off location detection saves battery."
-msgid ""
-"Uses Wi-Fi (currently off), cell tower locations, and GPS to detect your "
-"rough location. Turning off location detection saves battery."
-msgstr ""
-"使用 WiFi（目前關閉狀態），手機信號塔位置和 GPS 來偵測您的大概位置。 關閉位置"
-"偵測可節省電池計量。"
-
-#: plugins/security-privacy/Location.qml:225
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi (currently off), cell tower locations (no current cellular "
-#| "connection), and GPS to detect your rough location. Turning off location "
-#| "detection saves battery."
-msgid ""
-"Uses Wi-Fi (currently off), cell tower locations (no current cellular "
-"connection), and GPS to detect your rough location. Turning off location "
-"detection saves battery."
-msgstr ""
-"使用 WiFi (目前關閉狀態)、手機信號塔位置（目前沒有行動數據連線） 和 GPS 來偵"
-"測您的大概位置。關閉位置偵測可節省電池計量。"
-
-#: plugins/security-privacy/LockSecurity.qml:488
-#, fuzzy
-#| msgid "Passcode"
-msgid "Passcode..."
-msgstr "PIN 密碼"
-
-#: plugins/security-privacy/LockSecurity.qml:489
-#, fuzzy
-#| msgid "Passphrase"
-msgid "Passphrase..."
-msgstr "密碼"
-
-#: plugins/security-privacy/LockSecurity.qml:538
-msgid "Biometrics:"
-msgstr ""
-
-#: plugins/security-privacy/LockSecurity.qml:546
-#, fuzzy
-#| msgid "Fingerprint"
-msgid "No fingerprints set"
-msgstr "指紋"
-
-#: plugins/security-privacy/LockSecurity.qml:563
-msgid "Fingerprint can only be used with passcode or password unlock method"
-msgstr ""
-
-#: plugins/security-privacy/PhoneLocking.qml:134
-#, fuzzy
-#| msgid "When locked, allow:"
-msgid "When locked:"
-msgstr "鎖定時允許操作："
-
-#: plugins/security-privacy/PhoneLocking.qml:140
-#, fuzzy
-#| msgid "Launcher"
-msgid "Allow Launcher"
-msgstr "啟動欄"
-
-#: plugins/security-privacy/PhoneLocking.qml:154
-#, fuzzy
-#| msgid "Notifications and quick settings"
-msgid "Allow quick settings"
-msgstr "通知與快速設定"
-
-#: plugins/security-privacy/PhoneLocking.qml:168
-msgid "Hide notifications content"
-msgstr ""
-
-#: plugins/security-privacy/PincodePrompts.qml:12
-#: plugins/security-privacy/PincodePrompts.qml:17
-#, fuzzy
-#| msgid "4-digit passcode"
-msgid "Digits passcode"
-msgstr "4 位數 PIN 密碼"
-
-#: plugins/security-privacy/PincodePrompts.qml:29
-msgid "edit"
-msgstr ""
-
-#: plugins/security-privacy/PincodePrompts.qml:55
-msgid "Default keyboard input"
-msgstr ""
-
-#: plugins/security-privacy/PincodePrompts.qml:55
-msgid "Keyboard prompt"
-msgstr ""
-
-#: plugins/security-privacy/PincodePrompts.qml:56
-msgid "Circle pattern"
-msgstr ""
-
-#: plugins/security-privacy/PincodePrompts.qml:56
-msgid "Click or swipe on digits to unlock"
-msgstr ""
-
-#: plugins/security-privacy/PincodePrompts.qml:78
-msgid "Select pin code prompt:"
-msgstr ""
+#~ msgctxt "Unlock with swipe"
+#~ msgid "None"
+#~ msgstr "沒有"
 
 #~ msgid "Message received"
 #~ msgstr "收到訊息時"
@@ -3765,9 +3814,6 @@ msgstr ""
 #~ msgid "roam"
 #~ msgstr "漫遊"
 
-#~ msgid "sim"
-#~ msgstr "SIM 卡"
-
 #~ msgid "services"
 #~ msgstr "服務"
 
@@ -3785,33 +3831,6 @@ msgstr ""
 
 #~ msgid "numbers"
 #~ msgstr "號碼"
-
-#~ msgid "security"
-#~ msgstr "安全"
-
-#~ msgid "privacy"
-#~ msgstr "隱私"
-
-#~ msgid "pin"
-#~ msgstr "PIN"
-
-#~ msgid "code"
-#~ msgstr "碼"
-
-#~ msgid "password"
-#~ msgstr "密碼"
-
-#~ msgid "passphrase"
-#~ msgstr "密碼"
-
-#~ msgid "swipe"
-#~ msgstr "滑開"
-
-#~ msgid "allow"
-#~ msgstr "允許"
-
-#~ msgid "access"
-#~ msgstr "存取"
 
 #~ msgid "Updates available"
 #~ msgstr "有可用的更新"

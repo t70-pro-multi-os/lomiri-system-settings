@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-01-23 18:34+0000\n"
+"POT-Creation-Date: 2024-04-23 07:32+0000\n"
 "PO-Revision-Date: 2020-12-25 08:26+0000\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <https://translate.ubports.com/projects/ubports/system-"
@@ -53,9 +53,8 @@ msgstr ""
 msgid "You need a passcode or passphrase set to use Developer Mode."
 msgstr "יש צורך בקוד או מילת צופן על מנת להשתמש במצב פיתוח."
 
-#: plugins/about/DevMode.qml:115
-#: ../plugins/security-privacy/LockSecurity.qml:38
-#: ../plugins/security-privacy/PhoneLocking.qml:67
+#: plugins/about/DevMode.qml:115 plugins/security-privacy/LockSecurity.qml:38
+#: plugins/security-privacy/PhoneLocking.qml:67
 msgid "Lock security"
 msgstr "אבטחת נעילה"
 
@@ -116,9 +115,9 @@ msgstr "עדכון אחרון"
 
 #: plugins/about/PageComponent.qml:182 plugins/battery/PageComponent.qml:351
 #: plugins/battery/PageComponent.qml:369 plugins/battery/SleepValues.qml:116
+#: plugins/security-privacy/PhoneLocking.qml:97
+#: plugins/security-privacy/PhoneLocking.qml:115
 #: plugins/wifi/NetworkDetails.qml:67
-#: ../plugins/security-privacy/PhoneLocking.qml:97
-#: ../plugins/security-privacy/PhoneLocking.qml:115
 msgid "Never"
 msgstr "לעולם לא"
 
@@ -269,11 +268,11 @@ msgstr "כותרת לא ידועה"
 #: plugins/language/DisplayLanguage.qml:46
 #: plugins/language/RebootNecessary.qml:48 plugins/printing/AddPrinter.qml:41
 #: plugins/reset/EraseEverything.qml:55 plugins/reset/ResetAllSettings.qml:39
-#: plugins/reset/ResetLauncherHome.qml:56 plugins/time-date/TimePicker.qml:76
+#: plugins/reset/ResetLauncherHome.qml:56
+#: plugins/security-privacy/LockSecurity.qml:365
+#: plugins/security-privacy/SimPin.qml:179
+#: plugins/security-privacy/SimPin.qml:318 plugins/time-date/TimePicker.qml:76
 #: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:887
-#: ../plugins/security-privacy/LockSecurity.qml:365
-#: ../plugins/security-privacy/SimPin.qml:179
-#: ../plugins/security-privacy/SimPin.qml:318
 msgid "Cancel"
 msgstr "ביטול"
 
@@ -357,8 +356,9 @@ msgstr "בחר חיבור"
 msgid "Preview"
 msgstr "תצוגה מקדימה"
 
-#: plugins/background/Preview.qml:58 plugins/time-date/TimePicker.qml:85
-#: ../plugins/security-privacy/LockSecurity.qml:386
+#: plugins/background/Preview.qml:58
+#: plugins/security-privacy/LockSecurity.qml:386
+#: plugins/time-date/TimePicker.qml:85
 msgid "Set"
 msgstr "הגדר"
 
@@ -452,18 +452,18 @@ msgid "Display brightness"
 msgstr "בהירות התצוגה"
 
 #: plugins/battery/PageComponent.qml:346
-#: ../plugins/security-privacy/PhoneLocking.qml:91
+#: plugins/security-privacy/PhoneLocking.qml:91
 msgid "Lock when idle"
 msgstr "לנעול בהעדר פעילות"
 
 #: plugins/battery/PageComponent.qml:346
-#: ../plugins/security-privacy/PhoneLocking.qml:92
+#: plugins/security-privacy/PhoneLocking.qml:92
 msgid "Sleep when idle"
 msgstr "מצב שינה בהעדר פעילות"
 
 #. TRANSLATORS: %1 is the number of seconds
 #: plugins/battery/PageComponent.qml:354
-#: ../plugins/security-privacy/PhoneLocking.qml:100
+#: plugins/security-privacy/PhoneLocking.qml:100
 #, qt-format
 msgid "After %1 second"
 msgid_plural "After %1 seconds"
@@ -478,8 +478,8 @@ msgstr[3] "לאחר %1 שניות"
 #: plugins/battery/SleepValues.qml:93 plugins/battery/SleepValues.qml:97
 #: plugins/battery/SleepValues.qml:101 plugins/battery/SleepValues.qml:105
 #: plugins/battery/SleepValues.qml:109 plugins/battery/SleepValues.qml:113
-#: ../plugins/security-privacy/PhoneLocking.qml:104
-#: ../plugins/security-privacy/PhoneLocking.qml:112
+#: plugins/security-privacy/PhoneLocking.qml:104
+#: plugins/security-privacy/PhoneLocking.qml:112
 #, qt-format
 msgid "After %1 minute"
 msgid_plural "After %1 minutes"
@@ -495,7 +495,7 @@ msgstr "נקודת הגישה משתמשת ברשת האלחוטית"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
 #: plugins/battery/PageComponent.qml:397 plugins/wifi/PageComponent.qml:28
-#: plugin-strings.generated.js:318
+#: plugin-strings.generated.js:342
 msgid "Wi-Fi"
 msgstr "רשת אלחוטית"
 
@@ -649,7 +649,6 @@ msgid "Printer"
 msgstr "מדפסת"
 
 #: plugins/bluetooth/DevicePage.qml:61
-#: ../plugins/security-privacy/AppAccess.qml:76
 msgid "Camera"
 msgstr "מצלמה"
 
@@ -906,8 +905,8 @@ msgid "Starting the hotspot will turn on Wi-Fi."
 msgstr "הפעלה של נקודת הגישה תדליק את הרשת האלחוטית."
 
 #: plugins/hotspot/HotspotSetup.qml:249
-#: ../plugins/security-privacy/LockSecurity.qml:384
-#: ../plugins/security-privacy/SimPin.qml:187
+#: plugins/security-privacy/LockSecurity.qml:384
+#: plugins/security-privacy/SimPin.qml:187
 msgid "Change"
 msgstr "שינוי"
 
@@ -963,6 +962,7 @@ msgstr "שפת התצוגה"
 
 #: plugins/language/DisplayLanguage.qml:55
 #: plugins/printing/AddPrinterDetails.qml:44
+#: plugins/security-privacy/PincodePrompts.qml:22
 msgid "Back"
 msgstr "אחורה"
 
@@ -1344,7 +1344,7 @@ msgstr "רשימת התרעות"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
 #: plugins/notifications/ClickAppsSoundsNotify.qml:30
-#: plugins/sound/PageComponent.qml:39 plugin-strings.generated.js:272
+#: plugins/sound/PageComponent.qml:39 plugin-strings.generated.js:296
 msgid "Sound"
 msgstr "קול"
 
@@ -1445,9 +1445,8 @@ msgstr "אופציונאלי"
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
-#: ../plugins/security-privacy/AppAccess.qml:82
-#: ../plugins/security-privacy/Location.qml:35
-#: ../plugins/security-privacy/PageComponent.qml:208
+#: plugins/security-privacy/Location.qml:35
+#: plugins/security-privacy/PageComponent.qml:208
 msgid "Location"
 msgstr "מיקום"
 
@@ -1735,6 +1734,503 @@ msgstr "צלצול מותאם אישית"
 msgid "Choose from"
 msgstr "נא לבחור בספק"
 
+#: plugins/security-privacy/securityprivacy.cpp:404
+msgid "Incorrect passcode. Try again."
+msgstr "קוד שגוי. נסה שוב."
+
+#: plugins/security-privacy/securityprivacy.cpp:406
+msgid "Incorrect passphrase. Try again."
+msgstr "ביטוי סיסמה שגוי. נסה שוב."
+
+#: plugins/security-privacy/securityprivacy.cpp:409
+msgid "Could not set security mode"
+msgstr "לא ניתן היה להגדיר את מצב האבטחה"
+
+#: plugins/security-privacy/securityprivacy.cpp:432
+msgid "Could not set security display hint"
+msgstr "לא ניתן היה להגדיר רמז לתצוגת אבטחה"
+
+#: plugins/security-privacy/securityprivacy.cpp:446
+msgid "Authentication token manipulation error"
+msgstr "שגיאת מניפולציה של אסימון אימות"
+
+#: plugins/security-privacy/Location.qml:97
+msgid "Let the device detect your location:"
+msgstr "תן למכשיר לזהות את המיקום שלך:"
+
+#: plugins/security-privacy/Location.qml:176
+msgid "Using GPS only (less accurate)"
+msgstr "שימוש רק ב GPS ( פחות מדויק )"
+
+#: plugins/security-privacy/Location.qml:177
+msgid "Using GPS"
+msgstr "שימוש ב GPS"
+
+#: plugins/security-privacy/Location.qml:189
+#, qt-format
+msgid ""
+"Using GPS, anonymized Wi-Fi and cellular network info.<br>By selecting this "
+"option you accept the <a href='%1'>Nokia HERE terms and conditions</a>."
+msgstr ""
+"שימוש ב- GPS, Wi-Fi אנונימי ומידע ברשת הסלולרית. <br>על ידי בחירה באפשרות זו "
+"אתה מקבל את <a href='%1'>התנאים וההגבלות שלNokia HERE </a>."
+
+#: plugins/security-privacy/Location.qml:190
+#, qt-format
+msgid ""
+"Using GPS and anonymized Wi-Fi info.<br>By selecting this option you accept "
+"the <a href='%1'>Nokia HERE terms and conditions</a>."
+msgstr ""
+"שימוש ב- GPS ובמידע Wi-Fi אנונימי. <br>על ידי בחירה באפשרות זו אתה מאשר את "
+"<a href='%1'>התנאים וההגבלות של Nokia HERE </a>."
+
+#: plugins/security-privacy/Location.qml:196
+msgid "Not at all"
+msgstr "כלל לא"
+
+#: plugins/security-privacy/Location.qml:213
+msgid ""
+"Uses GPS to detect your rough location. When off, GPS turns off to save "
+"battery."
+msgstr ""
+"שימוש ב־GPS/התקן איכון כדי לזהות את מיקומך בקירוב. כאשר אפשרות זו כבויה, "
+"האיכון יכבה כדי לחסוך בסוללה."
+
+#: plugins/security-privacy/Location.qml:215
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi and GPS to detect your rough location. Turning off location "
+#| "detection saves battery."
+msgid ""
+"Uses Wi-Fi and GPS to detect your rough location. Turning off location "
+"detection saves battery."
+msgstr ""
+"שימוש ב־WiFi/רשת אלחוטית וב־GPS/התקן איכון כדי לזהות את מיקומך בקירוב. כיבוי "
+"אפשרות זו יחסוך בסוללה."
+
+#: plugins/security-privacy/Location.qml:217
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi (currently off) and GPS to detect your rough location. Turning "
+#| "off location detection saves battery."
+msgid ""
+"Uses Wi-Fi (currently off) and GPS to detect your rough location. Turning "
+"off location detection saves battery."
+msgstr ""
+"שימוש ב־WiFi/רשת אלחוטית (כבוי כרגע) וב־GPS/התקן איכון כדי לזהות את מיקומך "
+"בקירוב. כיבוי אפשרות זו יחסוך בסוללה."
+
+#: plugins/security-privacy/Location.qml:219
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi, cell tower locations, and GPS to detect your rough location. "
+#| "Turning off location detection saves battery."
+msgid ""
+"Uses Wi-Fi, cell tower locations, and GPS to detect your rough location. "
+"Turning off location detection saves battery."
+msgstr ""
+"שימוש ב־WiFi/רשת אלחוטית, מיקומי אנטנות סלולריות וב־GPS/התקן איכון כדי לזהות "
+"את מיקומך בקירוב. כיבוי אפשרות זו יחסוך בסוללה."
+
+#: plugins/security-privacy/Location.qml:221
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi, cell tower locations (no current cellular connection), and GPS "
+#| "to detect your rough location. Turning off location detection saves "
+#| "battery."
+msgid ""
+"Uses Wi-Fi, cell tower locations (no current cellular connection), and GPS "
+"to detect your rough location. Turning off location detection saves battery."
+msgstr ""
+"שימוש ב־WiFi/רשת אלחוטית, מיקומי אנטנות סלולריות (אין חיבור סלולרי כרגע) "
+"וב־GPS/התקן איכון כדי לזהות את מיקומך בקירוב. כיבוי אפשרות זו יחסוך בסוללה."
+
+#: plugins/security-privacy/Location.qml:223
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi (currently off), cell tower locations, and GPS to detect your "
+#| "rough location. Turning off location detection saves battery."
+msgid ""
+"Uses Wi-Fi (currently off), cell tower locations, and GPS to detect your "
+"rough location. Turning off location detection saves battery."
+msgstr ""
+"שימוש ב־WiFi/רשת אלחוטית (כבוי כרגע), מיקומי אנטנות סלולריות וב־GPS/התקן "
+"איכון כדי לזהות את מיקומך בקירוב. כיבוי אפשרות זו יחסוך בסוללה."
+
+#: plugins/security-privacy/Location.qml:225
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi (currently off), cell tower locations (no current cellular "
+#| "connection), and GPS to detect your rough location. Turning off location "
+#| "detection saves battery."
+msgid ""
+"Uses Wi-Fi (currently off), cell tower locations (no current cellular "
+"connection), and GPS to detect your rough location. Turning off location "
+"detection saves battery."
+msgstr ""
+"שימוש ב־WiFi/רשת אלחוטית (כבוי כרגע), מיקומי אנטנות סלולריות (אין חיבור "
+"סלולרי כרגע) וב־GPS/התקן איכון כדי לזהות את מיקומך בקירוב. כיבוי אפשרות זו "
+"יחסוך בסוללה."
+
+#: plugins/security-privacy/Location.qml:232
+msgid "Let apps access this location:"
+msgstr "תן לאפליקציות לגשת למיקום זה:"
+
+#: plugins/security-privacy/Location.qml:255
+msgid "None requested"
+msgstr "אף אחד לא ביקש"
+
+#: plugins/security-privacy/PincodePrompts.qml:12
+#: plugins/security-privacy/PincodePrompts.qml:17
+#, fuzzy
+#| msgid "4-digit passcode"
+msgid "Digits passcode"
+msgstr "קוד צופן בעל 4 ספרות"
+
+#: plugins/security-privacy/PincodePrompts.qml:29
+msgid "edit"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Keyboard prompt"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Default keyboard input"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Circle pattern"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Click or swipe on digits to unlock"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:78
+msgid "Select pin code prompt:"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugins/security-privacy/PageComponent.qml:39
+#: plugin-strings.generated.js:272
+msgid "Security & Privacy"
+msgstr "אבטחה ופרטיות"
+
+#: plugins/security-privacy/PageComponent.qml:125
+#: plugins/wifi/OtherNetwork.qml:305
+msgid "Security"
+msgstr "אבטחה"
+
+#: plugins/security-privacy/PageComponent.qml:131
+#: plugins/security-privacy/PhoneLocking.qml:33
+msgid "Locking and unlocking"
+msgstr "נעילה ושחרור"
+
+#: plugins/security-privacy/PageComponent.qml:141
+#: plugins/security-privacy/SimPin.qml:37
+#: plugins/security-privacy/SimPin.qml:398
+msgid "SIM PIN"
+msgstr "קוד ה־SIM"
+
+#: plugins/security-privacy/PageComponent.qml:144
+#: plugins/security-privacy/PageComponent.qml:216
+msgid "On"
+msgstr "מופעל"
+
+#: plugins/security-privacy/PageComponent.qml:148
+#: plugins/security-privacy/PageComponent.qml:216
+msgid "Off"
+msgstr "כבוי"
+
+#: plugins/security-privacy/PageComponent.qml:155
+msgid "Encryption"
+msgstr "הצפנה"
+
+#: plugins/security-privacy/PageComponent.qml:165
+msgid ""
+"Encryption protects against access to phone data when the phone is connected "
+"to a PC or other device."
+msgstr ""
+"הצפנה מגנה מפני גישה לנתוני הטלפון כאשר הטלפון מחובר למחשב אישי או למכשיר "
+"אחר."
+
+#: plugins/security-privacy/PageComponent.qml:170
+msgid "Privacy"
+msgstr "פרטיות"
+
+#: plugins/security-privacy/PageComponent.qml:174
+msgid "Stats on welcome screen"
+msgstr "סטטיסטיקה במסך הפתיחה"
+
+#: plugins/security-privacy/PageComponent.qml:184
+msgid "Messages on welcome screen"
+msgstr "הודעות במסך הפתיחה"
+
+#: plugins/security-privacy/PageComponent.qml:227
+#: plugins/security-privacy/AppAccess.qml:30
+msgid "App permissions"
+msgstr "הרשאות אפליקציה"
+
+#: plugins/security-privacy/AppAccess.qml:70
+msgid "Apps that you have granted access to:"
+msgstr "יישומים שהענקת להן גישה:"
+
+#: plugins/security-privacy/AppAccess.qml:103
+#, qt-format
+msgid "%1/%2"
+msgstr "%1/%2"
+
+#: plugins/security-privacy/AppAccess.qml:104
+msgid "0"
+msgstr "0"
+
+#: plugins/security-privacy/AppAccess.qml:119
+msgid "Apps may also request access to online accounts."
+msgstr "יישומים עשויות גם לבקש גישה לחשבונות מקוונים."
+
+#: plugins/security-privacy/AppAccess.qml:124
+msgid "Online Accounts…"
+msgstr "חשבונות מקוונים…"
+
+#: plugins/security-privacy/LockSecurity.qml:137
+#: plugins/security-privacy/LockSecurity.qml:516
+msgid "Change passcode…"
+msgstr "שינוי קוד צופן…"
+
+#: plugins/security-privacy/LockSecurity.qml:139
+#: plugins/security-privacy/LockSecurity.qml:517
+msgid "Change passphrase…"
+msgstr "החלפת מילת הצופן…"
+
+#: plugins/security-privacy/LockSecurity.qml:146
+msgid "Switch to swipe"
+msgstr "מעבר לגלישה"
+
+#: plugins/security-privacy/LockSecurity.qml:148
+msgid "Switch to passcode"
+msgstr "שינוי לקוד צופן"
+
+#: plugins/security-privacy/LockSecurity.qml:150
+msgid "Switch to passphrase"
+msgstr "מעבר למילת צופן"
+
+#: plugins/security-privacy/LockSecurity.qml:159
+msgid "Existing passcode"
+msgstr "יציאה מקוד צופן"
+
+#: plugins/security-privacy/LockSecurity.qml:161
+msgid "Existing passphrase"
+msgstr "מילת צופן קיימת"
+
+#: plugins/security-privacy/LockSecurity.qml:231
+msgid "Choose passcode"
+msgstr "בחירת קוד צופן"
+
+#: plugins/security-privacy/LockSecurity.qml:233
+msgid "Choose passphrase"
+msgstr "בחירת מילת צופן"
+
+#: plugins/security-privacy/LockSecurity.qml:291
+msgid "Confirm passcode"
+msgstr "אישור קוד צופן"
+
+#: plugins/security-privacy/LockSecurity.qml:293
+msgid "Confirm passphrase"
+msgstr "אישור מילת הצופן"
+
+#: plugins/security-privacy/LockSecurity.qml:348
+msgid "Those passcodes don't match. Try again."
+msgstr "קודי הצופן לא תואמים. אנא נסו שנית."
+
+#: plugins/security-privacy/LockSecurity.qml:351
+msgid "Those passphrases don't match. Try again."
+msgstr "מילות צופן אלה אינן תואמות. נא לנסות שוב."
+
+#: plugins/security-privacy/LockSecurity.qml:381
+msgid "Unset"
+msgstr "ביטול ההגדרה"
+
+#: plugins/security-privacy/LockSecurity.qml:480
+msgid "Unlock the device using:"
+msgstr "שחרור נעילת המכשיר באמצעות:"
+
+#: plugins/security-privacy/LockSecurity.qml:487
+msgid "Swipe (no security)"
+msgstr "גלישה (ללא אבטחה)"
+
+#: plugins/security-privacy/LockSecurity.qml:488
+#, fuzzy
+#| msgid "Passcode"
+msgid "Passcode..."
+msgstr "קוד צופן"
+
+#: plugins/security-privacy/LockSecurity.qml:489
+#, fuzzy
+#| msgid "Passphrase"
+msgid "Passphrase..."
+msgstr "מילת צופן"
+
+#: plugins/security-privacy/LockSecurity.qml:538
+msgid "Biometrics:"
+msgstr ""
+
+#: plugins/security-privacy/LockSecurity.qml:543
+#: plugins/security-privacy/PhoneLocking.qml:64
+msgid "Fingerprint"
+msgstr "טביעת אצבע"
+
+#: plugins/security-privacy/LockSecurity.qml:546
+#, fuzzy
+#| msgid "Fingerprint"
+msgid "No fingerprints set"
+msgstr "טביעת אצבע"
+
+#: plugins/security-privacy/LockSecurity.qml:563
+msgid "Fingerprint can only be used with passcode or password unlock method"
+msgstr ""
+
+#: plugins/security-privacy/LockSecurity.qml:567
+msgid "Fingerprint ID"
+msgstr "זיהוי ע\"י טביעת אצבע"
+
+#: plugins/security-privacy/here-terms.qml:25
+msgid "Nokia HERE"
+msgstr "Nokia HERE"
+
+#: plugins/security-privacy/SimPin.qml:48
+msgid "Change SIM PIN"
+msgstr "שנה את ה- PIN של ה- SIM"
+
+#: plugins/security-privacy/SimPin.qml:53
+#: plugins/security-privacy/SimPin.qml:219
+#, qt-format
+msgid "Incorrect PIN. %1 attempt remaining."
+msgid_plural "Incorrect PIN. %1 attempts remaining."
+msgstr[0] "קוד PIN שגוי. נותר %1 ניסיון."
+msgstr[1] "קוד PIN שגוי. נותר %1 ניסיונות."
+msgstr[2] "קוד PIN שגוי. נותר %1 ניסיונות."
+msgstr[3] "קוד PIN שגוי. נותר %1 ניסיונות."
+
+#: plugins/security-privacy/SimPin.qml:58
+#: plugins/security-privacy/SimPin.qml:120
+#: plugins/security-privacy/SimPin.qml:224
+#: plugins/security-privacy/SimPin.qml:297
+msgid "No more attempts allowed"
+msgstr "אין אפשרות לנסות יותר"
+
+#: plugins/security-privacy/SimPin.qml:93
+msgid "Current PIN:"
+msgstr "PIN נוכחי:"
+
+#: plugins/security-privacy/SimPin.qml:115
+#: plugins/security-privacy/SimPin.qml:292
+#, qt-format
+msgid "%1 attempt allowed."
+msgid_plural "%1 attempts allowed."
+msgstr[0] "מותר %1 ניסיון."
+msgstr[1] "מותר %1 ניסיונות."
+msgstr[2] "מותר %1 ניסיונות."
+msgstr[3] "מותר %1 ניסיונות."
+
+#: plugins/security-privacy/SimPin.qml:135
+msgid "Choose new PIN:"
+msgstr "בחר PIN חדש:"
+
+#: plugins/security-privacy/SimPin.qml:146
+msgid "Confirm new PIN:"
+msgstr "אשר PIN חדש:"
+
+#: plugins/security-privacy/SimPin.qml:168
+msgid "PINs don't match. Try again."
+msgstr "קוד ה- PIN אינו תואם. נסה שוב."
+
+#: plugins/security-privacy/SimPin.qml:213
+msgid "Enter SIM PIN"
+msgstr "הזן PIN של ה- SIM"
+
+#: plugins/security-privacy/SimPin.qml:214
+msgid "Enter Previous SIM PIN"
+msgstr "הזן את קוד הPIN הקודם של הSIM"
+
+#: plugins/security-privacy/SimPin.qml:334
+msgid "Unlock"
+msgstr "שחרור"
+
+#: plugins/security-privacy/SimPin.qml:334
+msgid "Lock"
+msgstr "נעילה"
+
+#: plugins/security-privacy/SimPin.qml:413
+msgid "Unlocked"
+msgstr "לא נעול"
+
+#: plugins/security-privacy/SimPin.qml:416
+msgid "Change PIN…"
+msgstr "שנה קוד PIN …"
+
+#: plugins/security-privacy/SimPin.qml:427
+msgid "Locked"
+msgstr "נעול"
+
+#: plugins/security-privacy/SimPin.qml:431
+msgid "Unlock…"
+msgstr "לבטל נעילה…"
+
+#: plugins/security-privacy/SimPin.qml:445
+msgid ""
+"When a SIM PIN is set, it must be entered to access cellular services after "
+"restarting the device or swapping the SIM."
+msgstr ""
+"כאשר מוגדר PIN של ה- SIM, יש להזין אותו כדי לגשת לשירותי הסלולר לאחר הפעלת "
+"המכשיר מחדש או החלפת ה- SIM."
+
+#: plugins/security-privacy/SimPin.qml:449
+msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
+msgstr "הזנת PIN שגויה שוב ושוב עשויה לנעול את ה- SIM לצמיתות."
+
+#: plugins/security-privacy/PhoneLocking.qml:62
+msgid "Passcode"
+msgstr "קוד צופן"
+
+#: plugins/security-privacy/PhoneLocking.qml:63
+msgid "Passphrase"
+msgstr "מילת צופן"
+
+#: plugins/security-privacy/PhoneLocking.qml:128
+msgid "Sleep locks immediately"
+msgstr "נעילה עם מצב שינה"
+
+#: plugins/security-privacy/PhoneLocking.qml:134
+#, fuzzy
+#| msgid "When locked, allow:"
+msgid "When locked:"
+msgstr "כאשר נעול, אפשר:"
+
+#: plugins/security-privacy/PhoneLocking.qml:140
+#, fuzzy
+#| msgid "Launcher"
+msgid "Allow Launcher"
+msgstr "משגר ישומים"
+
+#: plugins/security-privacy/PhoneLocking.qml:154
+#, fuzzy
+#| msgid "Notifications and quick settings"
+msgid "Allow quick settings"
+msgstr "התרעות והגדרות מהירות"
+
+#: plugins/security-privacy/PhoneLocking.qml:168
+msgid "Hide notifications content"
+msgstr ""
+
+#: plugins/security-privacy/PhoneLocking.qml:183
+msgid "Turn on lock security to restrict access when the device is locked."
+msgstr "הפעל את אבטחת הנעילה כדי להגביל את הגישה כאשר המכשיר נעול."
+
+#: plugins/security-privacy/PhoneLocking.qml:184
+msgid "Other apps and functions will prompt you to unlock."
+msgstr "יישומים ופונקציות אחרים יבקשו ממך לבטל את הנעילה."
+
 #: plugins/time-date/ChooseTimeZone.qml:30
 msgid "Time zone"
 msgstr "אזור זמן"
@@ -1762,7 +2258,7 @@ msgid "No matching place"
 msgstr "לא נמצא מיקום תואם"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
-#: plugins/time-date/PageComponent.qml:31 plugin-strings.generated.js:290
+#: plugins/time-date/PageComponent.qml:31 plugin-strings.generated.js:314
 msgid "Time and Date"
 msgstr "זמן ותאריך"
 
@@ -1787,7 +2283,7 @@ msgid "Date"
 msgstr "תאריך"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
-#: plugins/vpn/PageComponent.qml:31 plugin-strings.generated.js:300
+#: plugins/vpn/PageComponent.qml:31 plugin-strings.generated.js:324
 msgid "VPN"
 msgstr "רשת וירטואלית (VPN)"
 
@@ -1985,11 +2481,6 @@ msgstr "שם הרשת"
 #: plugins/wifi/OtherNetwork.qml:296
 msgid "SSID"
 msgstr "SSID"
-
-#: plugins/wifi/OtherNetwork.qml:305
-#: ../plugins/security-privacy/PageComponent.qml:125
-msgid "Security"
-msgstr "אבטחה"
 
 #: plugins/wifi/OtherNetwork.qml:317
 msgid "WPA & WPA2 Personal"
@@ -2218,8 +2709,8 @@ msgstr "מספר סידורי"
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:18 plugin-strings.generated.js:314
-#: plugin-strings.generated.js:336
+#: plugin-strings.generated.js:18 plugin-strings.generated.js:338
+#: plugin-strings.generated.js:360
 msgid "address"
 msgstr "כתובת"
 
@@ -2339,7 +2830,9 @@ msgstr "idle"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:68 plugin-strings.generated.js:228
+#: plugin-strings.generated.js:278
 msgid "lock"
 msgstr "נעילה"
 
@@ -2385,23 +2878,23 @@ msgstr "דיבורית"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:90 plugin-strings.generated.js:322
+#: plugin-strings.generated.js:90 plugin-strings.generated.js:346
 msgid "wireless"
 msgstr "אלחוטי"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:92 plugin-strings.generated.js:304
-#: plugin-strings.generated.js:328
+#: plugin-strings.generated.js:92 plugin-strings.generated.js:328
+#: plugin-strings.generated.js:352
 msgid "connect"
 msgstr "חבר"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:94 plugin-strings.generated.js:306
-#: plugin-strings.generated.js:330
+#: plugin-strings.generated.js:94 plugin-strings.generated.js:330
+#: plugin-strings.generated.js:354
 msgid "disconnect"
 msgstr "לנתק"
 
@@ -2431,7 +2924,7 @@ msgstr "מסך"
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
 #: plugin-strings.generated.js:106 plugin-strings.generated.js:150
-#: plugin-strings.generated.js:298
+#: plugin-strings.generated.js:322
 msgid "automatic"
 msgstr "אוטומטי"
 
@@ -2490,7 +2983,7 @@ msgstr "מטוס"
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
 #: plugin-strings.generated.js:128 plugin-strings.generated.js:136
-#: plugin-strings.generated.js:302 plugin-strings.generated.js:320
+#: plugin-strings.generated.js:326 plugin-strings.generated.js:344
 msgid "network"
 msgstr "רשת"
 
@@ -2518,7 +3011,7 @@ msgstr "שפה"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:146 plugin-strings.generated.js:286
+#: plugin-strings.generated.js:146 plugin-strings.generated.js:310
 msgid "keyboard"
 msgstr "מקלדת"
 
@@ -2777,602 +3270,157 @@ msgstr "ניקוי"
 msgid "restore"
 msgstr "שיחזור"
 
-#. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:274
+msgid "security"
+msgstr "אבטחה"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:276
+msgid "privacy"
+msgstr "פרטיות"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:280
+msgid "sim"
+msgstr "sim"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:282
+msgid "pin"
+msgstr "pin"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:284
+msgid "code"
+msgstr "קוד"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:286
+msgid "password"
+msgstr "סיסמה"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:288
+msgid "passphrase"
+msgstr "ביטוי סיסמה"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:290
+msgid "swipe"
+msgstr "החלק"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:292
+msgid "allow"
+msgstr "להתיר"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:294
+msgid "access"
+msgstr "גישה"
+
+#. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
+#: plugin-strings.generated.js:298
 msgid "sound"
 msgstr "קול"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:276
+#: plugin-strings.generated.js:300
 msgid "silent"
 msgstr "שקט"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:278
+#: plugin-strings.generated.js:302
 msgid "ringtone"
 msgstr "צלצול"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:280
+#: plugin-strings.generated.js:304
 msgid "vibrate"
 msgstr "רוטט"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:282
+#: plugin-strings.generated.js:306
 msgid "dialpad"
 msgstr "משטח חיוג"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:284
+#: plugin-strings.generated.js:308
 msgid "message"
 msgstr "הודעה"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:288
+#: plugin-strings.generated.js:312
 msgid "volume"
 msgstr "עוצמה"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
-#: plugin-strings.generated.js:292
+#: plugin-strings.generated.js:316
 msgid "time"
 msgstr "זמן"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
-#: plugin-strings.generated.js:294
+#: plugin-strings.generated.js:318
 msgid "date"
 msgstr "תאריך"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
-#: plugin-strings.generated.js:296
+#: plugin-strings.generated.js:320
 msgid "timezone"
 msgstr "אזור זמן"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
-#: plugin-strings.generated.js:308
+#: plugin-strings.generated.js:332
 msgid "vpn"
 msgstr "vpn"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
-#: plugin-strings.generated.js:310
+#: plugin-strings.generated.js:334
 msgid "openvpn"
 msgstr "openvpn"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:312 plugin-strings.generated.js:334
+#: plugin-strings.generated.js:336 plugin-strings.generated.js:358
 msgid "ip"
 msgstr "ip"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
-#: plugin-strings.generated.js:316
+#: plugin-strings.generated.js:340
 msgid "routing"
 msgstr "ניתוב"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:324
+#: plugin-strings.generated.js:348
 msgid "wifi"
 msgstr "אלחוט"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:326
+#: plugin-strings.generated.js:350
 msgid "WiFi"
 msgstr "אלחוטית"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:332
+#: plugin-strings.generated.js:356
 msgid "hidden"
 msgstr "מוסתר"
 
-#: ../plugins/security-privacy/PageComponent.qml:148
-#: ../plugins/security-privacy/PageComponent.qml:216
-msgid "Off"
-msgstr "כבוי"
+#~ msgid "Apps that have requested access to your camera"
+#~ msgstr "יישומים שביקשו לגשת למצלמה שלך"
 
-#: ../plugins/security-privacy/AppAccess.qml:30
-#: ../plugins/security-privacy/PageComponent.qml:227
-msgid "App permissions"
-msgstr "הרשאות אפליקציה"
+#~ msgid "Apps that have requested access to your location"
+#~ msgstr "יישומים שביקשו גישה למיקום שלך"
 
-#: ../plugins/security-privacy/AppAccess.qml:70
-msgid "Apps that you have granted access to:"
-msgstr "יישומים שהענקת להן גישה:"
+#~ msgid "Microphone"
+#~ msgstr "מִיקרוֹפוֹן"
 
-#: ../plugins/security-privacy/AppAccess.qml:77
-msgid "Apps that have requested access to your camera"
-msgstr "יישומים שביקשו לגשת למצלמה שלך"
+#~ msgid "Apps that have requested access to your microphone"
+#~ msgstr "יישומים שביקשו גישה למיקרופון שלך"
 
-#: ../plugins/security-privacy/AppAccess.qml:83
-msgid "Apps that have requested access to your location"
-msgstr "יישומים שביקשו גישה למיקום שלך"
-
-#: ../plugins/security-privacy/AppAccess.qml:88
-msgid "Microphone"
-msgstr "מִיקרוֹפוֹן"
-
-#: ../plugins/security-privacy/AppAccess.qml:89
-msgid "Apps that have requested access to your microphone"
-msgstr "יישומים שביקשו גישה למיקרופון שלך"
-
-#: ../plugins/security-privacy/AppAccess.qml:103
-#, qt-format
-msgid "%1/%2"
-msgstr "%1/%2"
-
-#: ../plugins/security-privacy/AppAccess.qml:104
-msgid "0"
-msgstr "0"
-
-#: ../plugins/security-privacy/AppAccess.qml:119
-msgid "Apps may also request access to online accounts."
-msgstr "יישומים עשויות גם לבקש גישה לחשבונות מקוונים."
-
-#: ../plugins/security-privacy/AppAccess.qml:124
-msgid "Online Accounts…"
-msgstr "חשבונות מקוונים…"
-
-#: ../plugins/security-privacy/here-terms.qml:25
-msgid "Nokia HERE"
-msgstr "Nokia HERE"
-
-#: ../plugins/security-privacy/Location.qml:97
-msgid "Let the device detect your location:"
-msgstr "תן למכשיר לזהות את המיקום שלך:"
-
-#: ../plugins/security-privacy/Location.qml:176
-msgid "Using GPS only (less accurate)"
-msgstr "שימוש רק ב GPS ( פחות מדויק )"
-
-#: ../plugins/security-privacy/Location.qml:177
-msgid "Using GPS"
-msgstr "שימוש ב GPS"
-
-#: ../plugins/security-privacy/Location.qml:189
-#, qt-format
-msgid ""
-"Using GPS, anonymized Wi-Fi and cellular network info.<br>By selecting this "
-"option you accept the <a href='%1'>Nokia HERE terms and conditions</a>."
-msgstr ""
-"שימוש ב- GPS, Wi-Fi אנונימי ומידע ברשת הסלולרית. <br>על ידי בחירה באפשרות זו "
-"אתה מקבל את <a href='%1'>התנאים וההגבלות שלNokia HERE </a>."
-
-#: ../plugins/security-privacy/Location.qml:190
-#, qt-format
-msgid ""
-"Using GPS and anonymized Wi-Fi info.<br>By selecting this option you accept "
-"the <a href='%1'>Nokia HERE terms and conditions</a>."
-msgstr ""
-"שימוש ב- GPS ובמידע Wi-Fi אנונימי. <br>על ידי בחירה באפשרות זו אתה מאשר את "
-"<a href='%1'>התנאים וההגבלות של Nokia HERE </a>."
-
-#: ../plugins/security-privacy/Location.qml:196
-msgid "Not at all"
-msgstr "כלל לא"
-
-#: ../plugins/security-privacy/Location.qml:213
-msgid ""
-"Uses GPS to detect your rough location. When off, GPS turns off to save "
-"battery."
-msgstr ""
-"שימוש ב־GPS/התקן איכון כדי לזהות את מיקומך בקירוב. כאשר אפשרות זו כבויה, "
-"האיכון יכבה כדי לחסוך בסוללה."
-
-#: ../plugins/security-privacy/Location.qml:232
-msgid "Let apps access this location:"
-msgstr "תן לאפליקציות לגשת למיקום זה:"
-
-#: ../plugins/security-privacy/Location.qml:255
-msgid "None requested"
-msgstr "אף אחד לא ביקש"
-
-#: ../plugins/security-privacy/LockSecurity.qml:137
-#: ../plugins/security-privacy/LockSecurity.qml:516
-msgid "Change passcode…"
-msgstr "שינוי קוד צופן…"
-
-#: ../plugins/security-privacy/LockSecurity.qml:139
-#: ../plugins/security-privacy/LockSecurity.qml:517
-msgid "Change passphrase…"
-msgstr "החלפת מילת הצופן…"
-
-#: ../plugins/security-privacy/LockSecurity.qml:146
-msgid "Switch to swipe"
-msgstr "מעבר לגלישה"
-
-#: ../plugins/security-privacy/LockSecurity.qml:148
-msgid "Switch to passcode"
-msgstr "שינוי לקוד צופן"
-
-#: ../plugins/security-privacy/LockSecurity.qml:150
-msgid "Switch to passphrase"
-msgstr "מעבר למילת צופן"
-
-#: ../plugins/security-privacy/LockSecurity.qml:159
-msgid "Existing passcode"
-msgstr "יציאה מקוד צופן"
-
-#: ../plugins/security-privacy/LockSecurity.qml:161
-msgid "Existing passphrase"
-msgstr "מילת צופן קיימת"
-
-#: ../plugins/security-privacy/LockSecurity.qml:231
-msgid "Choose passcode"
-msgstr "בחירת קוד צופן"
-
-#: ../plugins/security-privacy/LockSecurity.qml:233
-msgid "Choose passphrase"
-msgstr "בחירת מילת צופן"
-
-#: ../plugins/security-privacy/LockSecurity.qml:291
-msgid "Confirm passcode"
-msgstr "אישור קוד צופן"
-
-#: ../plugins/security-privacy/LockSecurity.qml:293
-msgid "Confirm passphrase"
-msgstr "אישור מילת הצופן"
-
-#: ../plugins/security-privacy/LockSecurity.qml:348
-msgid "Those passcodes don't match. Try again."
-msgstr "קודי הצופן לא תואמים. אנא נסו שנית."
-
-#: ../plugins/security-privacy/LockSecurity.qml:351
-msgid "Those passphrases don't match. Try again."
-msgstr "מילות צופן אלה אינן תואמות. נא לנסות שוב."
-
-#: ../plugins/security-privacy/LockSecurity.qml:381
-msgid "Unset"
-msgstr "ביטול ההגדרה"
-
-#: ../plugins/security-privacy/LockSecurity.qml:480
-msgid "Unlock the device using:"
-msgstr "שחרור נעילת המכשיר באמצעות:"
-
-#: ../plugins/security-privacy/LockSecurity.qml:487
-msgid "Swipe (no security)"
-msgstr "גלישה (ללא אבטחה)"
-
-#: ../plugins/security-privacy/PhoneLocking.qml:63
-msgid "Passphrase"
-msgstr "מילת צופן"
-
-#: ../plugins/security-privacy/LockSecurity.qml:543
-#: ../plugins/security-privacy/PhoneLocking.qml:64
-msgid "Fingerprint"
-msgstr "טביעת אצבע"
-
-#: ../plugins/security-privacy/PageComponent.qml:39
-msgid "Security & Privacy"
-msgstr "אבטחה ופרטיות"
-
-#: ../plugins/security-privacy/LockSecurity.qml:567
-msgid "Fingerprint ID"
-msgstr "זיהוי ע\"י טביעת אצבע"
-
-#: ../plugins/security-privacy/PageComponent.qml:131
-#: ../plugins/security-privacy/PhoneLocking.qml:33
-msgid "Locking and unlocking"
-msgstr "נעילה ושחרור"
-
-#: ../plugins/security-privacy/PageComponent.qml:141
-#: ../plugins/security-privacy/SimPin.qml:37
-#: ../plugins/security-privacy/SimPin.qml:398
-msgid "SIM PIN"
-msgstr "קוד ה־SIM"
-
-#: ../plugins/security-privacy/PageComponent.qml:144
-#: ../plugins/security-privacy/PageComponent.qml:216
-msgid "On"
-msgstr "מופעל"
-
-#: ../plugins/security-privacy/PageComponent.qml:155
-msgid "Encryption"
-msgstr "הצפנה"
-
-#: ../plugins/security-privacy/PageComponent.qml:165
-msgid ""
-"Encryption protects against access to phone data when the phone is connected "
-"to a PC or other device."
-msgstr ""
-"הצפנה מגנה מפני גישה לנתוני הטלפון כאשר הטלפון מחובר למחשב אישי או למכשיר "
-"אחר."
-
-#: ../plugins/security-privacy/PageComponent.qml:170
-msgid "Privacy"
-msgstr "פרטיות"
-
-#: ../plugins/security-privacy/PageComponent.qml:174
-msgid "Stats on welcome screen"
-msgstr "סטטיסטיקה במסך הפתיחה"
-
-#: ../plugins/security-privacy/PageComponent.qml:184
-msgid "Messages on welcome screen"
-msgstr "הודעות במסך הפתיחה"
-
-#: ../plugins/security-privacy/PhoneLocking.qml:61
-msgctxt "Unlock with swipe"
-msgid "None"
-msgstr "ללא"
-
-#: ../plugins/security-privacy/PhoneLocking.qml:62
-msgid "Passcode"
-msgstr "קוד צופן"
-
-#: ../plugins/security-privacy/PhoneLocking.qml:128
-msgid "Sleep locks immediately"
-msgstr "נעילה עם מצב שינה"
-
-#: ../plugins/security-privacy/PhoneLocking.qml:183
-msgid "Turn on lock security to restrict access when the device is locked."
-msgstr "הפעל את אבטחת הנעילה כדי להגביל את הגישה כאשר המכשיר נעול."
-
-#: ../plugins/security-privacy/PhoneLocking.qml:184
-msgid "Other apps and functions will prompt you to unlock."
-msgstr "יישומים ופונקציות אחרים יבקשו ממך לבטל את הנעילה."
-
-#: ../plugins/security-privacy/SimPin.qml:48
-msgid "Change SIM PIN"
-msgstr "שנה את ה- PIN של ה- SIM"
-
-#: ../plugins/security-privacy/SimPin.qml:53
-#: ../plugins/security-privacy/SimPin.qml:219
-#, qt-format
-msgid "Incorrect PIN. %1 attempt remaining."
-msgid_plural "Incorrect PIN. %1 attempts remaining."
-msgstr[0] "קוד PIN שגוי. נותר %1 ניסיון."
-msgstr[1] "קוד PIN שגוי. נותר %1 ניסיונות."
-msgstr[2] "קוד PIN שגוי. נותר %1 ניסיונות."
-msgstr[3] "קוד PIN שגוי. נותר %1 ניסיונות."
-
-#: ../plugins/security-privacy/SimPin.qml:58
-#: ../plugins/security-privacy/SimPin.qml:120
-#: ../plugins/security-privacy/SimPin.qml:224
-#: ../plugins/security-privacy/SimPin.qml:297
-msgid "No more attempts allowed"
-msgstr "אין אפשרות לנסות יותר"
-
-#: ../plugins/security-privacy/SimPin.qml:93
-msgid "Current PIN:"
-msgstr "PIN נוכחי:"
-
-#: ../plugins/security-privacy/SimPin.qml:115
-#: ../plugins/security-privacy/SimPin.qml:292
-#, qt-format
-msgid "%1 attempt allowed."
-msgid_plural "%1 attempts allowed."
-msgstr[0] "מותר %1 ניסיון."
-msgstr[1] "מותר %1 ניסיונות."
-msgstr[2] "מותר %1 ניסיונות."
-msgstr[3] "מותר %1 ניסיונות."
-
-#: ../plugins/security-privacy/SimPin.qml:135
-msgid "Choose new PIN:"
-msgstr "בחר PIN חדש:"
-
-#: ../plugins/security-privacy/SimPin.qml:146
-msgid "Confirm new PIN:"
-msgstr "אשר PIN חדש:"
-
-#: ../plugins/security-privacy/SimPin.qml:168
-msgid "PINs don't match. Try again."
-msgstr "קוד ה- PIN אינו תואם. נסה שוב."
-
-#: ../plugins/security-privacy/SimPin.qml:213
-msgid "Enter SIM PIN"
-msgstr "הזן PIN של ה- SIM"
-
-#: ../plugins/security-privacy/SimPin.qml:214
-msgid "Enter Previous SIM PIN"
-msgstr "הזן את קוד הPIN הקודם של הSIM"
-
-#: ../plugins/security-privacy/SimPin.qml:334
-msgid "Unlock"
-msgstr "שחרור"
-
-#: ../plugins/security-privacy/SimPin.qml:334
-msgid "Lock"
-msgstr "נעילה"
-
-#: ../plugins/security-privacy/SimPin.qml:413
-msgid "Unlocked"
-msgstr "לא נעול"
-
-#: ../plugins/security-privacy/SimPin.qml:416
-msgid "Change PIN…"
-msgstr "שנה קוד PIN …"
-
-#: ../plugins/security-privacy/SimPin.qml:427
-msgid "Locked"
-msgstr "נעול"
-
-#: ../plugins/security-privacy/SimPin.qml:431
-msgid "Unlock…"
-msgstr "לבטל נעילה…"
-
-#: ../plugins/security-privacy/SimPin.qml:445
-msgid ""
-"When a SIM PIN is set, it must be entered to access cellular services after "
-"restarting the device or swapping the SIM."
-msgstr ""
-"כאשר מוגדר PIN של ה- SIM, יש להזין אותו כדי לגשת לשירותי הסלולר לאחר הפעלת "
-"המכשיר מחדש או החלפת ה- SIM."
-
-#: ../plugins/security-privacy/SimPin.qml:449
-msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
-msgstr "הזנת PIN שגויה שוב ושוב עשויה לנעול את ה- SIM לצמיתות."
-
-#: ../plugins/security-privacy/securityprivacy.cpp:404
-msgid "Incorrect passcode. Try again."
-msgstr "קוד שגוי. נסה שוב."
-
-#: ../plugins/security-privacy/securityprivacy.cpp:406
-msgid "Incorrect passphrase. Try again."
-msgstr "ביטוי סיסמה שגוי. נסה שוב."
-
-#: ../plugins/security-privacy/securityprivacy.cpp:409
-msgid "Could not set security mode"
-msgstr "לא ניתן היה להגדיר את מצב האבטחה"
-
-#: ../plugins/security-privacy/securityprivacy.cpp:432
-msgid "Could not set security display hint"
-msgstr "לא ניתן היה להגדיר רמז לתצוגת אבטחה"
-
-#: ../plugins/security-privacy/securityprivacy.cpp:446
-msgid "Authentication token manipulation error"
-msgstr "שגיאת מניפולציה של אסימון אימות"
-
-#: ../plugins/security-privacy/Location.qml:215
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi and GPS to detect your rough location. Turning off location "
-#| "detection saves battery."
-msgid ""
-"Uses Wi-Fi and GPS to detect your rough location. Turning off location "
-"detection saves battery."
-msgstr ""
-"שימוש ב־WiFi/רשת אלחוטית וב־GPS/התקן איכון כדי לזהות את מיקומך בקירוב. כיבוי "
-"אפשרות זו יחסוך בסוללה."
-
-#: ../plugins/security-privacy/Location.qml:217
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi (currently off) and GPS to detect your rough location. Turning "
-#| "off location detection saves battery."
-msgid ""
-"Uses Wi-Fi (currently off) and GPS to detect your rough location. Turning "
-"off location detection saves battery."
-msgstr ""
-"שימוש ב־WiFi/רשת אלחוטית (כבוי כרגע) וב־GPS/התקן איכון כדי לזהות את מיקומך "
-"בקירוב. כיבוי אפשרות זו יחסוך בסוללה."
-
-#: ../plugins/security-privacy/Location.qml:219
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi, cell tower locations, and GPS to detect your rough location. "
-#| "Turning off location detection saves battery."
-msgid ""
-"Uses Wi-Fi, cell tower locations, and GPS to detect your rough location. "
-"Turning off location detection saves battery."
-msgstr ""
-"שימוש ב־WiFi/רשת אלחוטית, מיקומי אנטנות סלולריות וב־GPS/התקן איכון כדי לזהות "
-"את מיקומך בקירוב. כיבוי אפשרות זו יחסוך בסוללה."
-
-#: ../plugins/security-privacy/Location.qml:221
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi, cell tower locations (no current cellular connection), and GPS "
-#| "to detect your rough location. Turning off location detection saves "
-#| "battery."
-msgid ""
-"Uses Wi-Fi, cell tower locations (no current cellular connection), and GPS "
-"to detect your rough location. Turning off location detection saves battery."
-msgstr ""
-"שימוש ב־WiFi/רשת אלחוטית, מיקומי אנטנות סלולריות (אין חיבור סלולרי כרגע) "
-"וב־GPS/התקן איכון כדי לזהות את מיקומך בקירוב. כיבוי אפשרות זו יחסוך בסוללה."
-
-#: ../plugins/security-privacy/Location.qml:223
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi (currently off), cell tower locations, and GPS to detect your "
-#| "rough location. Turning off location detection saves battery."
-msgid ""
-"Uses Wi-Fi (currently off), cell tower locations, and GPS to detect your "
-"rough location. Turning off location detection saves battery."
-msgstr ""
-"שימוש ב־WiFi/רשת אלחוטית (כבוי כרגע), מיקומי אנטנות סלולריות וב־GPS/התקן "
-"איכון כדי לזהות את מיקומך בקירוב. כיבוי אפשרות זו יחסוך בסוללה."
-
-#: ../plugins/security-privacy/Location.qml:225
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi (currently off), cell tower locations (no current cellular "
-#| "connection), and GPS to detect your rough location. Turning off location "
-#| "detection saves battery."
-msgid ""
-"Uses Wi-Fi (currently off), cell tower locations (no current cellular "
-"connection), and GPS to detect your rough location. Turning off location "
-"detection saves battery."
-msgstr ""
-"שימוש ב־WiFi/רשת אלחוטית (כבוי כרגע), מיקומי אנטנות סלולריות (אין חיבור "
-"סלולרי כרגע) וב־GPS/התקן איכון כדי לזהות את מיקומך בקירוב. כיבוי אפשרות זו "
-"יחסוך בסוללה."
-
-#: ../plugins/security-privacy/LockSecurity.qml:488
-#, fuzzy
-#| msgid "Passcode"
-msgid "Passcode..."
-msgstr "קוד צופן"
-
-#: ../plugins/security-privacy/LockSecurity.qml:489
-#, fuzzy
-#| msgid "Passphrase"
-msgid "Passphrase..."
-msgstr "מילת צופן"
-
-#: ../plugins/security-privacy/LockSecurity.qml:538
-msgid "Biometrics:"
-msgstr ""
-
-#: ../plugins/security-privacy/LockSecurity.qml:546
-#, fuzzy
-#| msgid "Fingerprint"
-msgid "No fingerprints set"
-msgstr "טביעת אצבע"
-
-#: ../plugins/security-privacy/LockSecurity.qml:563
-msgid "Fingerprint can only be used with passcode or password unlock method"
-msgstr ""
-
-#: ../plugins/security-privacy/PhoneLocking.qml:134
-#, fuzzy
-#| msgid "When locked, allow:"
-msgid "When locked:"
-msgstr "כאשר נעול, אפשר:"
-
-#: ../plugins/security-privacy/PhoneLocking.qml:140
-#, fuzzy
-#| msgid "Launcher"
-msgid "Allow Launcher"
-msgstr "משגר ישומים"
-
-#: ../plugins/security-privacy/PhoneLocking.qml:154
-#, fuzzy
-#| msgid "Notifications and quick settings"
-msgid "Allow quick settings"
-msgstr "התרעות והגדרות מהירות"
-
-#: ../plugins/security-privacy/PhoneLocking.qml:168
-msgid "Hide notifications content"
-msgstr ""
-
-#: ../plugins/security-privacy/PincodePrompts.qml:12
-#: ../plugins/security-privacy/PincodePrompts.qml:17
-#, fuzzy
-#| msgid "4-digit passcode"
-msgid "Digits passcode"
-msgstr "קוד צופן בעל 4 ספרות"
-
-#: ../plugins/security-privacy/PincodePrompts.qml:29
-msgid "edit"
-msgstr ""
-
-#: ../plugins/security-privacy/PincodePrompts.qml:55
-msgid "Default keyboard input"
-msgstr ""
-
-#: ../plugins/security-privacy/PincodePrompts.qml:55
-msgid "Keyboard prompt"
-msgstr ""
-
-#: ../plugins/security-privacy/PincodePrompts.qml:56
-msgid "Circle pattern"
-msgstr ""
-
-#: ../plugins/security-privacy/PincodePrompts.qml:56
-msgid "Click or swipe on digits to unlock"
-msgstr ""
-
-#: ../plugins/security-privacy/PincodePrompts.qml:78
-msgid "Select pin code prompt:"
-msgstr ""
+#~ msgctxt "Unlock with swipe"
+#~ msgid "None"
+#~ msgstr "ללא"
 
 #~ msgid "Message received"
 #~ msgstr "הודעה התקבלה"
@@ -3802,9 +3850,6 @@ msgstr ""
 #~ msgid "roam"
 #~ msgstr "roam"
 
-#~ msgid "sim"
-#~ msgstr "sim"
-
 #~ msgid "services"
 #~ msgstr "שירותים"
 
@@ -3822,33 +3867,6 @@ msgstr ""
 
 #~ msgid "numbers"
 #~ msgstr "מספרים"
-
-#~ msgid "security"
-#~ msgstr "אבטחה"
-
-#~ msgid "privacy"
-#~ msgstr "פרטיות"
-
-#~ msgid "pin"
-#~ msgstr "pin"
-
-#~ msgid "code"
-#~ msgstr "קוד"
-
-#~ msgid "password"
-#~ msgstr "סיסמה"
-
-#~ msgid "passphrase"
-#~ msgstr "ביטוי סיסמה"
-
-#~ msgid "swipe"
-#~ msgstr "החלק"
-
-#~ msgid "allow"
-#~ msgstr "להתיר"
-
-#~ msgid "access"
-#~ msgstr "גישה"
 
 #~ msgid "Updates available"
 #~ msgstr "ישנם עדכונים זמינים"

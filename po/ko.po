@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-01-23 18:34+0000\n"
+"POT-Creation-Date: 2024-04-23 07:32+0000\n"
 "PO-Revision-Date: 2024-02-14 11:31+0000\n"
 "Last-Translator: ancalina <yuntk2008@gmail.com>\n"
 "Language-Team: Korean <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -114,9 +114,9 @@ msgstr "마지막 업데이트"
 
 #: plugins/about/PageComponent.qml:182 plugins/battery/PageComponent.qml:351
 #: plugins/battery/PageComponent.qml:369 plugins/battery/SleepValues.qml:116
-#: plugins/wifi/NetworkDetails.qml:67
 #: plugins/security-privacy/PhoneLocking.qml:97
 #: plugins/security-privacy/PhoneLocking.qml:115
+#: plugins/wifi/NetworkDetails.qml:67
 msgid "Never"
 msgstr "사용 안 함"
 
@@ -263,11 +263,11 @@ msgstr "알 수 없는 제목"
 #: plugins/language/DisplayLanguage.qml:46
 #: plugins/language/RebootNecessary.qml:48 plugins/printing/AddPrinter.qml:41
 #: plugins/reset/EraseEverything.qml:55 plugins/reset/ResetAllSettings.qml:39
-#: plugins/reset/ResetLauncherHome.qml:56 plugins/time-date/TimePicker.qml:76
-#: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:887
+#: plugins/reset/ResetLauncherHome.qml:56
 #: plugins/security-privacy/LockSecurity.qml:365
 #: plugins/security-privacy/SimPin.qml:179
-#: plugins/security-privacy/SimPin.qml:318
+#: plugins/security-privacy/SimPin.qml:318 plugins/time-date/TimePicker.qml:76
+#: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:887
 msgid "Cancel"
 msgstr "취소"
 
@@ -336,8 +336,9 @@ msgstr "앱 선택"
 msgid "Preview"
 msgstr "미리보기"
 
-#: plugins/background/Preview.qml:58 plugins/time-date/TimePicker.qml:85
+#: plugins/background/Preview.qml:58
 #: plugins/security-privacy/LockSecurity.qml:386
+#: plugins/time-date/TimePicker.qml:85
 msgid "Set"
 msgstr "설정"
 
@@ -465,7 +466,7 @@ msgstr "Wi-Fi를 핫스팟으로 사용"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
 #: plugins/battery/PageComponent.qml:397 plugins/wifi/PageComponent.qml:28
-#: plugin-strings.generated.js:318
+#: plugin-strings.generated.js:342
 msgid "Wi-Fi"
 msgstr "Wi-Fi"
 
@@ -617,7 +618,6 @@ msgid "Printer"
 msgstr "프린터"
 
 #: plugins/bluetooth/DevicePage.qml:61
-#: plugins/security-privacy/AppAccess.qml:76
 msgid "Camera"
 msgstr "카메라"
 
@@ -1295,7 +1295,7 @@ msgstr "알림 리스트"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
 #: plugins/notifications/ClickAppsSoundsNotify.qml:30
-#: plugins/sound/PageComponent.qml:39 plugin-strings.generated.js:272
+#: plugins/sound/PageComponent.qml:39 plugin-strings.generated.js:296
 msgid "Sound"
 msgstr "소리"
 
@@ -1398,7 +1398,6 @@ msgstr "선택"
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
-#: plugins/security-privacy/AppAccess.qml:82
 #: plugins/security-privacy/Location.qml:35
 #: plugins/security-privacy/PageComponent.qml:208
 msgid "Location"
@@ -1684,6 +1683,506 @@ msgstr "사용자 지정 벨소리"
 msgid "Choose from"
 msgstr "선택하기"
 
+#: plugins/security-privacy/securityprivacy.cpp:404
+msgid "Incorrect passcode. Try again."
+msgstr "패스코드가 올바르지 않습니다. 다시 시도해주십시오."
+
+#: plugins/security-privacy/securityprivacy.cpp:406
+msgid "Incorrect passphrase. Try again."
+msgstr "암호문이 올바르지 않습니다. 다시 시도해주십시오."
+
+#: plugins/security-privacy/securityprivacy.cpp:409
+msgid "Could not set security mode"
+msgstr "보안 모드를 설정할 수 없습니다."
+
+#: plugins/security-privacy/securityprivacy.cpp:432
+msgid "Could not set security display hint"
+msgstr "보안 힌트 화면을 설정할 수 없습니다."
+
+#: plugins/security-privacy/securityprivacy.cpp:446
+msgid "Authentication token manipulation error"
+msgstr "인증 토근 수정 오류"
+
+#: plugins/security-privacy/Location.qml:97
+#, fuzzy
+msgid "Let the device detect your location:"
+msgstr "마이크에 접력하려 하는 프로그램"
+
+#: plugins/security-privacy/Location.qml:176
+msgid "Using GPS only (less accurate)"
+msgstr ""
+
+#: plugins/security-privacy/Location.qml:177
+msgid "Using GPS"
+msgstr ""
+
+#: plugins/security-privacy/Location.qml:189
+#, qt-format
+msgid ""
+"Using GPS, anonymized Wi-Fi and cellular network info.<br>By selecting this "
+"option you accept the <a href='%1'>Nokia HERE terms and conditions</a>."
+msgstr ""
+
+#: plugins/security-privacy/Location.qml:190
+#, qt-format
+msgid ""
+"Using GPS and anonymized Wi-Fi info.<br>By selecting this option you accept "
+"the <a href='%1'>Nokia HERE terms and conditions</a>."
+msgstr ""
+
+#: plugins/security-privacy/Location.qml:196
+msgid "Not at all"
+msgstr ""
+
+#: plugins/security-privacy/Location.qml:213
+msgid ""
+"Uses GPS to detect your rough location. When off, GPS turns off to save "
+"battery."
+msgstr ""
+"GPS를 사용하여 대략적인 위치를 감지합니다. 이 설정을 해제하면 배터리를 절약하"
+"기 위해 GPS를 끕니다."
+
+#: plugins/security-privacy/Location.qml:215
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi and GPS to detect your rough location. Turning off location "
+#| "detection saves battery."
+msgid ""
+"Uses Wi-Fi and GPS to detect your rough location. Turning off location "
+"detection saves battery."
+msgstr ""
+"Wi-Fi와 GPS를 사용하여 대략적인 위치를 감지합니다. 이 설정을 해제하면 배터리"
+"를 절약합니다."
+
+#: plugins/security-privacy/Location.qml:217
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi (currently off) and GPS to detect your rough location. Turning "
+#| "off location detection saves battery."
+msgid ""
+"Uses Wi-Fi (currently off) and GPS to detect your rough location. Turning "
+"off location detection saves battery."
+msgstr ""
+"Wi-Fi (현재 해제됨)와 GPS를 사용하여 대략적인 위치를 감지합니다. 이 설정을 해"
+"제하면 배터리가 절약됩니다."
+
+#: plugins/security-privacy/Location.qml:219
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi, cell tower locations, and GPS to detect your rough location. "
+#| "Turning off location detection saves battery."
+msgid ""
+"Uses Wi-Fi, cell tower locations, and GPS to detect your rough location. "
+"Turning off location detection saves battery."
+msgstr ""
+"Wi-Fi, 셀타워 위치, GPS를 사용하여 대략적인 위치를 감지합니다. 이 설정을 해제"
+"하면 배터리가 절약됩니다."
+
+#: plugins/security-privacy/Location.qml:221
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi, cell tower locations (no current cellular connection), and GPS "
+#| "to detect your rough location. Turning off location detection saves "
+#| "battery."
+msgid ""
+"Uses Wi-Fi, cell tower locations (no current cellular connection), and GPS "
+"to detect your rough location. Turning off location detection saves battery."
+msgstr ""
+"Wi-Fi, 셀타워 위치 (현재 셀룰러 네트워크에 연결되지 않음), GPS를 사용하여 대"
+"략적인 위치를 감지합니다. 이 설정을 해제하면 배터리가 절약됩니다."
+
+#: plugins/security-privacy/Location.qml:223
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi (currently off), cell tower locations, and GPS to detect your "
+#| "rough location. Turning off location detection saves battery."
+msgid ""
+"Uses Wi-Fi (currently off), cell tower locations, and GPS to detect your "
+"rough location. Turning off location detection saves battery."
+msgstr ""
+"Wi-Fi (현재 해제됨), 셀타워 위치, GPS를 사용하여 대략적인 위치를 감지합니다. "
+"이 설정을 해제하면 배터리가 절약됩니다."
+
+#: plugins/security-privacy/Location.qml:225
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi (currently off), cell tower locations (no current cellular "
+#| "connection), and GPS to detect your rough location. Turning off location "
+#| "detection saves battery."
+msgid ""
+"Uses Wi-Fi (currently off), cell tower locations (no current cellular "
+"connection), and GPS to detect your rough location. Turning off location "
+"detection saves battery."
+msgstr ""
+"Wi-Fi (현재 해제됨), 셀타워 위치 (현제 셀룰러 네트워크에 연결되지 않음), GPS"
+"를 사용하여 대략적인 위치를 감지합니다. 이 설정을 해제하면 배터리가 절약됩니"
+"다."
+
+#: plugins/security-privacy/Location.qml:232
+#, fuzzy
+msgid "Let apps access this location:"
+msgstr "위치 정보에 접근 허용:"
+
+#: plugins/security-privacy/Location.qml:255
+#, fuzzy
+msgid "None requested"
+msgstr "검색되지 않음"
+
+#: plugins/security-privacy/PincodePrompts.qml:12
+#: plugins/security-privacy/PincodePrompts.qml:17
+#, fuzzy
+#| msgid "4-digit passcode"
+msgid "Digits passcode"
+msgstr "4자리 패스코드"
+
+#: plugins/security-privacy/PincodePrompts.qml:29
+msgid "edit"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Keyboard prompt"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Default keyboard input"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Circle pattern"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Click or swipe on digits to unlock"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:78
+msgid "Select pin code prompt:"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugins/security-privacy/PageComponent.qml:39
+#: plugin-strings.generated.js:272
+msgid "Security & Privacy"
+msgstr "보안 & 사생활 보호"
+
+#: plugins/security-privacy/PageComponent.qml:125
+#: plugins/wifi/OtherNetwork.qml:305
+msgid "Security"
+msgstr "보안"
+
+#: plugins/security-privacy/PageComponent.qml:131
+#: plugins/security-privacy/PhoneLocking.qml:33
+msgid "Locking and unlocking"
+msgstr ""
+
+#: plugins/security-privacy/PageComponent.qml:141
+#: plugins/security-privacy/SimPin.qml:37
+#: plugins/security-privacy/SimPin.qml:398
+msgid "SIM PIN"
+msgstr "심카드 핀"
+
+#: plugins/security-privacy/PageComponent.qml:144
+#: plugins/security-privacy/PageComponent.qml:216
+msgid "On"
+msgstr "켬"
+
+#: plugins/security-privacy/PageComponent.qml:148
+#: plugins/security-privacy/PageComponent.qml:216
+msgid "Off"
+msgstr "끔"
+
+#: plugins/security-privacy/PageComponent.qml:155
+msgid "Encryption"
+msgstr "암호화"
+
+#: plugins/security-privacy/PageComponent.qml:165
+msgid ""
+"Encryption protects against access to phone data when the phone is connected "
+"to a PC or other device."
+msgstr ""
+"전화를 암호화하면 PC 또는 기타 장치에 전화를 연결했을 때 허가 없이 자료에 접"
+"근하려는 행위를 막을 수 있습니다."
+
+#: plugins/security-privacy/PageComponent.qml:170
+msgid "Privacy"
+msgstr "사생활 보호"
+
+#: plugins/security-privacy/PageComponent.qml:174
+msgid "Stats on welcome screen"
+msgstr "환영 스크린의 정보"
+
+#: plugins/security-privacy/PageComponent.qml:184
+msgid "Messages on welcome screen"
+msgstr "환영 스크린 문구"
+
+#: plugins/security-privacy/PageComponent.qml:227
+#: plugins/security-privacy/AppAccess.qml:30
+#, fuzzy
+msgid "App permissions"
+msgstr "권한"
+
+#: plugins/security-privacy/AppAccess.qml:70
+#, fuzzy
+msgid "Apps that you have granted access to:"
+msgstr "다음 항목에 접근하려 하였고 사용자가 허가한 프로그램:"
+
+#: plugins/security-privacy/AppAccess.qml:103
+#, qt-format
+msgid "%1/%2"
+msgstr "%1/%2"
+
+#: plugins/security-privacy/AppAccess.qml:104
+msgid "0"
+msgstr "0"
+
+#: plugins/security-privacy/AppAccess.qml:119
+#, fuzzy
+msgid "Apps may also request access to online accounts."
+msgstr "마이크에 접력하려 하는 프로그램"
+
+#: plugins/security-privacy/AppAccess.qml:124
+msgid "Online Accounts…"
+msgstr ""
+
+#: plugins/security-privacy/LockSecurity.qml:137
+#: plugins/security-privacy/LockSecurity.qml:516
+msgid "Change passcode…"
+msgstr "패스코드 바꾸기..."
+
+#: plugins/security-privacy/LockSecurity.qml:139
+#: plugins/security-privacy/LockSecurity.qml:517
+msgid "Change passphrase…"
+msgstr "암호문 바꾸기.."
+
+#: plugins/security-privacy/LockSecurity.qml:146
+msgid "Switch to swipe"
+msgstr "스와이프로 바꾸기"
+
+#: plugins/security-privacy/LockSecurity.qml:148
+msgid "Switch to passcode"
+msgstr "패스코드로 바꾸기"
+
+#: plugins/security-privacy/LockSecurity.qml:150
+msgid "Switch to passphrase"
+msgstr "암호문으로 바꾸기"
+
+#: plugins/security-privacy/LockSecurity.qml:159
+msgid "Existing passcode"
+msgstr "기존 패스코드"
+
+#: plugins/security-privacy/LockSecurity.qml:161
+msgid "Existing passphrase"
+msgstr "현재 암호문"
+
+#: plugins/security-privacy/LockSecurity.qml:231
+msgid "Choose passcode"
+msgstr "패스코드 선택"
+
+#: plugins/security-privacy/LockSecurity.qml:233
+msgid "Choose passphrase"
+msgstr "암호문 입력"
+
+#: plugins/security-privacy/LockSecurity.qml:291
+msgid "Confirm passcode"
+msgstr "패스코드 확인"
+
+#: plugins/security-privacy/LockSecurity.qml:293
+msgid "Confirm passphrase"
+msgstr "암호문 확인"
+
+#: plugins/security-privacy/LockSecurity.qml:348
+msgid "Those passcodes don't match. Try again."
+msgstr "패스코드가 일치하지 않습니다. 다시 시도해주십시오."
+
+#: plugins/security-privacy/LockSecurity.qml:351
+msgid "Those passphrases don't match. Try again."
+msgstr "입력한 암호문이 다릅니다. 다시 시도해 주십시오."
+
+#: plugins/security-privacy/LockSecurity.qml:381
+msgid "Unset"
+msgstr "해제"
+
+#: plugins/security-privacy/LockSecurity.qml:480
+#, fuzzy
+msgid "Unlock the device using:"
+msgstr "다음을 이용하여 잠금 해제:"
+
+#: plugins/security-privacy/LockSecurity.qml:487
+msgid "Swipe (no security)"
+msgstr "스와이프 (보안 기능 없음)"
+
+#: plugins/security-privacy/LockSecurity.qml:488
+#, fuzzy
+#| msgid "Passcode"
+msgid "Passcode..."
+msgstr "패스코드"
+
+#: plugins/security-privacy/LockSecurity.qml:489
+#, fuzzy
+#| msgid "Passphrase"
+msgid "Passphrase..."
+msgstr "암호문"
+
+#: plugins/security-privacy/LockSecurity.qml:538
+msgid "Biometrics:"
+msgstr ""
+
+#: plugins/security-privacy/LockSecurity.qml:543
+#: plugins/security-privacy/PhoneLocking.qml:64
+msgid "Fingerprint"
+msgstr ""
+
+#: plugins/security-privacy/LockSecurity.qml:546
+msgid "No fingerprints set"
+msgstr ""
+
+#: plugins/security-privacy/LockSecurity.qml:563
+msgid "Fingerprint can only be used with passcode or password unlock method"
+msgstr ""
+
+#: plugins/security-privacy/LockSecurity.qml:567
+msgid "Fingerprint ID"
+msgstr ""
+
+#: plugins/security-privacy/here-terms.qml:25
+msgid "Nokia HERE"
+msgstr ""
+
+#: plugins/security-privacy/SimPin.qml:48
+msgid "Change SIM PIN"
+msgstr "심 카드 개인 식별 번호 바꾸기"
+
+#: plugins/security-privacy/SimPin.qml:53
+#: plugins/security-privacy/SimPin.qml:219
+#, qt-format
+msgid "Incorrect PIN. %1 attempt remaining."
+msgid_plural "Incorrect PIN. %1 attempts remaining."
+msgstr[0] "개인 식별 번호가 올바르지 않습니다. %1번 더 시도할 수 있습니다."
+
+#: plugins/security-privacy/SimPin.qml:58
+#: plugins/security-privacy/SimPin.qml:120
+#: plugins/security-privacy/SimPin.qml:224
+#: plugins/security-privacy/SimPin.qml:297
+#, fuzzy
+msgid "No more attempts allowed"
+msgstr "%1번 시도할 수 있습니다."
+
+#: plugins/security-privacy/SimPin.qml:93
+msgid "Current PIN:"
+msgstr "현재 개인 식별 번호:"
+
+#: plugins/security-privacy/SimPin.qml:115
+#: plugins/security-privacy/SimPin.qml:292
+#, qt-format
+msgid "%1 attempt allowed."
+msgid_plural "%1 attempts allowed."
+msgstr[0] "%1번 더 시도할 수 있습니다."
+
+#: plugins/security-privacy/SimPin.qml:135
+msgid "Choose new PIN:"
+msgstr "새 개인 식별 번호 입력:"
+
+#: plugins/security-privacy/SimPin.qml:146
+msgid "Confirm new PIN:"
+msgstr "새 개인 식별 번호 확인:"
+
+#: plugins/security-privacy/SimPin.qml:168
+msgid "PINs don't match. Try again."
+msgstr "새 개인 식별 번호가 일치하지 않습니다. 다시 시도해주십시오."
+
+#: plugins/security-privacy/SimPin.qml:213
+msgid "Enter SIM PIN"
+msgstr "심 카드의 개인 식별 번호 입력"
+
+#: plugins/security-privacy/SimPin.qml:214
+msgid "Enter Previous SIM PIN"
+msgstr "이전 심 카드의 개인 식별 변호 입력"
+
+#: plugins/security-privacy/SimPin.qml:334
+msgid "Unlock"
+msgstr "잠금 해제"
+
+#: plugins/security-privacy/SimPin.qml:334
+msgid "Lock"
+msgstr "잠그기"
+
+#: plugins/security-privacy/SimPin.qml:413
+#, fuzzy
+msgid "Unlocked"
+msgstr "잠금 해제"
+
+#: plugins/security-privacy/SimPin.qml:416
+msgid "Change PIN…"
+msgstr "개인 식별 번호 바꾸기..."
+
+#: plugins/security-privacy/SimPin.qml:427
+#, fuzzy
+msgid "Locked"
+msgstr "잠그기"
+
+#: plugins/security-privacy/SimPin.qml:431
+#, fuzzy
+msgid "Unlock…"
+msgstr "잠금 해제"
+
+#: plugins/security-privacy/SimPin.qml:445
+#, fuzzy
+msgid ""
+"When a SIM PIN is set, it must be entered to access cellular services after "
+"restarting the device or swapping the SIM."
+msgstr ""
+"심 카드에 개인 식별 번호를 입력하면 전화를 다시 시작하거나 심 카드를 바꾸었"
+"을 때 이 번호를 입력해야 휴대 전화 서비스를 다시 이용할 수 있습니다."
+
+#: plugins/security-privacy/SimPin.qml:449
+msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
+msgstr ""
+"반복해서 올바르지 않은 개인 식별 번호를 입력하면 심 카드가 영원히 잠깁니다."
+
+#: plugins/security-privacy/PhoneLocking.qml:62
+msgid "Passcode"
+msgstr "패스코드"
+
+#: plugins/security-privacy/PhoneLocking.qml:63
+msgid "Passphrase"
+msgstr "암호문"
+
+#: plugins/security-privacy/PhoneLocking.qml:128
+msgid "Sleep locks immediately"
+msgstr "잠자기 모드는 즉시 휴대 전화를 잠급니다."
+
+#: plugins/security-privacy/PhoneLocking.qml:134
+#, fuzzy
+#| msgid "When locked, allow:"
+msgid "When locked:"
+msgstr "전화를 잠그었을 때 허용할 기능:다"
+
+#: plugins/security-privacy/PhoneLocking.qml:140
+#, fuzzy
+#| msgid "Launcher"
+msgid "Allow Launcher"
+msgstr "런처"
+
+#: plugins/security-privacy/PhoneLocking.qml:154
+#, fuzzy
+#| msgid "Notifications and quick settings"
+msgid "Allow quick settings"
+msgstr "알림과 빠른 설정"
+
+#: plugins/security-privacy/PhoneLocking.qml:168
+msgid "Hide notifications content"
+msgstr ""
+
+#: plugins/security-privacy/PhoneLocking.qml:183
+#, fuzzy
+msgid "Turn on lock security to restrict access when the device is locked."
+msgstr ""
+"잠근 화면 보안 기능을 사용하면 전화를 잠근 후 접근을 제한할 수 있습니다."
+
+#: plugins/security-privacy/PhoneLocking.qml:184
+msgid "Other apps and functions will prompt you to unlock."
+msgstr "다른 프로그램과 기능을 사용하려 하면 잠금을 해제할 것을 알려줍니다."
+
 #: plugins/time-date/ChooseTimeZone.qml:30
 msgid "Time zone"
 msgstr "시간대"
@@ -1711,7 +2210,7 @@ msgid "No matching place"
 msgstr "맞는 장소가 없습니다"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
-#: plugins/time-date/PageComponent.qml:31 plugin-strings.generated.js:290
+#: plugins/time-date/PageComponent.qml:31 plugin-strings.generated.js:314
 msgid "Time and Date"
 msgstr "시간 및 날짜"
 
@@ -1736,7 +2235,7 @@ msgid "Date"
 msgstr "날짜"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
-#: plugins/vpn/PageComponent.qml:31 plugin-strings.generated.js:300
+#: plugins/vpn/PageComponent.qml:31 plugin-strings.generated.js:324
 msgid "VPN"
 msgstr "VPN"
 
@@ -1934,11 +2433,6 @@ msgstr "네트워크 이름"
 #: plugins/wifi/OtherNetwork.qml:296
 msgid "SSID"
 msgstr "SSID"
-
-#: plugins/wifi/OtherNetwork.qml:305
-#: plugins/security-privacy/PageComponent.qml:125
-msgid "Security"
-msgstr "보안"
 
 #: plugins/wifi/OtherNetwork.qml:317
 msgid "WPA & WPA2 Personal"
@@ -2165,8 +2659,8 @@ msgstr "시리얼"
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:18 plugin-strings.generated.js:314
-#: plugin-strings.generated.js:336
+#: plugin-strings.generated.js:18 plugin-strings.generated.js:338
+#: plugin-strings.generated.js:360
 msgid "address"
 msgstr "주소"
 
@@ -2285,7 +2779,9 @@ msgstr "대기"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:68 plugin-strings.generated.js:228
+#: plugin-strings.generated.js:278
 msgid "lock"
 msgstr "잠금"
 
@@ -2331,23 +2827,23 @@ msgstr "핸즈프리"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:90 plugin-strings.generated.js:322
+#: plugin-strings.generated.js:90 plugin-strings.generated.js:346
 msgid "wireless"
 msgstr "무선"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:92 plugin-strings.generated.js:304
-#: plugin-strings.generated.js:328
+#: plugin-strings.generated.js:92 plugin-strings.generated.js:328
+#: plugin-strings.generated.js:352
 msgid "connect"
 msgstr "연결"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:94 plugin-strings.generated.js:306
-#: plugin-strings.generated.js:330
+#: plugin-strings.generated.js:94 plugin-strings.generated.js:330
+#: plugin-strings.generated.js:354
 msgid "disconnect"
 msgstr "연결 해제"
 
@@ -2377,7 +2873,7 @@ msgstr "화면"
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
 #: plugin-strings.generated.js:106 plugin-strings.generated.js:150
-#: plugin-strings.generated.js:298
+#: plugin-strings.generated.js:322
 msgid "automatic"
 msgstr "자동"
 
@@ -2436,7 +2932,7 @@ msgstr "비행기"
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
 #: plugin-strings.generated.js:128 plugin-strings.generated.js:136
-#: plugin-strings.generated.js:302 plugin-strings.generated.js:320
+#: plugin-strings.generated.js:326 plugin-strings.generated.js:344
 msgid "network"
 msgstr "네트워크"
 
@@ -2465,7 +2961,7 @@ msgstr "언어"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:146 plugin-strings.generated.js:286
+#: plugin-strings.generated.js:146 plugin-strings.generated.js:310
 msgid "keyboard"
 msgstr "키보드"
 
@@ -2741,611 +3237,163 @@ msgstr "지우기"
 msgid "restore"
 msgstr "복구"
 
-#. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:274
+msgid "security"
+msgstr "보안"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:276
+msgid "privacy"
+msgstr "사생활 보호"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:280
+msgid "sim"
+msgstr "심"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:282
+msgid "pin"
+msgstr "핀"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:284
+msgid "code"
+msgstr "코드"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:286
+msgid "password"
+msgstr "암호"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:288
+msgid "passphrase"
+msgstr "암호문"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:290
+msgid "swipe"
+msgstr "스와이프"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:292
+msgid "allow"
+msgstr "허용"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:294
+msgid "access"
+msgstr "접근"
+
+#. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
+#: plugin-strings.generated.js:298
 msgid "sound"
 msgstr "소리"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:276
+#: plugin-strings.generated.js:300
 msgid "silent"
 msgstr "음소거"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:278
+#: plugin-strings.generated.js:302
 msgid "ringtone"
 msgstr "신호음"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:280
+#: plugin-strings.generated.js:304
 msgid "vibrate"
 msgstr "진동"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:282
+#: plugin-strings.generated.js:306
 msgid "dialpad"
 msgstr "다이얼패드"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:284
+#: plugin-strings.generated.js:308
 msgid "message"
 msgstr "메시지"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:288
+#: plugin-strings.generated.js:312
 msgid "volume"
 msgstr "음량"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
-#: plugin-strings.generated.js:292
+#: plugin-strings.generated.js:316
 msgid "time"
 msgstr "시간"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
-#: plugin-strings.generated.js:294
+#: plugin-strings.generated.js:318
 msgid "date"
 msgstr "날짜"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
-#: plugin-strings.generated.js:296
+#: plugin-strings.generated.js:320
 msgid "timezone"
 msgstr "시간대"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
-#: plugin-strings.generated.js:308
+#: plugin-strings.generated.js:332
 #, fuzzy
 msgid "vpn"
 msgstr "핀"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
-#: plugin-strings.generated.js:310
+#: plugin-strings.generated.js:334
 msgid "openvpn"
 msgstr ""
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:312 plugin-strings.generated.js:334
+#: plugin-strings.generated.js:336 plugin-strings.generated.js:358
 msgid "ip"
 msgstr "ip"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
-#: plugin-strings.generated.js:316
+#: plugin-strings.generated.js:340
 #, fuzzy
 #| msgid "Printing"
 msgid "routing"
 msgstr "프린트중"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:324
+#: plugin-strings.generated.js:348
 msgid "wifi"
 msgstr "와이파이"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:326
+#: plugin-strings.generated.js:350
 msgid "WiFi"
 msgstr "Wi-Fi"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:332
+#: plugin-strings.generated.js:356
 msgid "hidden"
 msgstr "숨기기"
 
-#: plugins/security-privacy/PageComponent.qml:148
-#: plugins/security-privacy/PageComponent.qml:216
-msgid "Off"
-msgstr "끔"
+#~ msgid "Apps that have requested access to your camera"
+#~ msgstr "카메라에 접근하려 하는 프로그램"
 
-#: plugins/security-privacy/AppAccess.qml:30
-#: plugins/security-privacy/PageComponent.qml:227
 #, fuzzy
-msgid "App permissions"
-msgstr "권한"
+#~ msgid "Apps that have requested access to your location"
+#~ msgstr "마이크에 접력하려 하는 프로그램"
 
-#: plugins/security-privacy/AppAccess.qml:70
 #, fuzzy
-msgid "Apps that you have granted access to:"
-msgstr "다음 항목에 접근하려 하였고 사용자가 허가한 프로그램:"
+#~ msgid "Microphone"
+#~ msgstr "휴대 전화"
 
-#: plugins/security-privacy/AppAccess.qml:77
-msgid "Apps that have requested access to your camera"
-msgstr "카메라에 접근하려 하는 프로그램"
-
-#: plugins/security-privacy/AppAccess.qml:83
 #, fuzzy
-msgid "Apps that have requested access to your location"
-msgstr "마이크에 접력하려 하는 프로그램"
-
-#: plugins/security-privacy/AppAccess.qml:88
-#, fuzzy
-msgid "Microphone"
-msgstr "휴대 전화"
-
-#: plugins/security-privacy/AppAccess.qml:89
-#, fuzzy
-msgid "Apps that have requested access to your microphone"
-msgstr "마이크에 접력하려 하는 프로그램"
-
-#: plugins/security-privacy/AppAccess.qml:103
-#, qt-format
-msgid "%1/%2"
-msgstr "%1/%2"
-
-#: plugins/security-privacy/AppAccess.qml:104
-msgid "0"
-msgstr "0"
-
-#: plugins/security-privacy/AppAccess.qml:119
-#, fuzzy
-msgid "Apps may also request access to online accounts."
-msgstr "마이크에 접력하려 하는 프로그램"
-
-#: plugins/security-privacy/Location.qml:97
-#, fuzzy
-msgid "Let the device detect your location:"
-msgstr "마이크에 접력하려 하는 프로그램"
-
-#: plugins/security-privacy/Location.qml:213
-msgid ""
-"Uses GPS to detect your rough location. When off, GPS turns off to save "
-"battery."
-msgstr ""
-"GPS를 사용하여 대략적인 위치를 감지합니다. 이 설정을 해제하면 배터리를 절약하"
-"기 위해 GPS를 끕니다."
-
-#: plugins/security-privacy/Location.qml:232
-#, fuzzy
-msgid "Let apps access this location:"
-msgstr "위치 정보에 접근 허용:"
-
-#: plugins/security-privacy/Location.qml:255
-#, fuzzy
-msgid "None requested"
-msgstr "검색되지 않음"
-
-#: plugins/security-privacy/LockSecurity.qml:137
-#: plugins/security-privacy/LockSecurity.qml:516
-msgid "Change passcode…"
-msgstr "패스코드 바꾸기..."
-
-#: plugins/security-privacy/LockSecurity.qml:139
-#: plugins/security-privacy/LockSecurity.qml:517
-msgid "Change passphrase…"
-msgstr "암호문 바꾸기.."
-
-#: plugins/security-privacy/LockSecurity.qml:146
-msgid "Switch to swipe"
-msgstr "스와이프로 바꾸기"
-
-#: plugins/security-privacy/LockSecurity.qml:148
-msgid "Switch to passcode"
-msgstr "패스코드로 바꾸기"
-
-#: plugins/security-privacy/LockSecurity.qml:150
-msgid "Switch to passphrase"
-msgstr "암호문으로 바꾸기"
-
-#: plugins/security-privacy/LockSecurity.qml:159
-msgid "Existing passcode"
-msgstr "기존 패스코드"
-
-#: plugins/security-privacy/LockSecurity.qml:161
-msgid "Existing passphrase"
-msgstr "현재 암호문"
-
-#: plugins/security-privacy/LockSecurity.qml:231
-msgid "Choose passcode"
-msgstr "패스코드 선택"
-
-#: plugins/security-privacy/LockSecurity.qml:233
-msgid "Choose passphrase"
-msgstr "암호문 입력"
-
-#: plugins/security-privacy/LockSecurity.qml:291
-msgid "Confirm passcode"
-msgstr "패스코드 확인"
-
-#: plugins/security-privacy/LockSecurity.qml:293
-msgid "Confirm passphrase"
-msgstr "암호문 확인"
-
-#: plugins/security-privacy/LockSecurity.qml:348
-msgid "Those passcodes don't match. Try again."
-msgstr "패스코드가 일치하지 않습니다. 다시 시도해주십시오."
-
-#: plugins/security-privacy/LockSecurity.qml:351
-msgid "Those passphrases don't match. Try again."
-msgstr "입력한 암호문이 다릅니다. 다시 시도해 주십시오."
-
-#: plugins/security-privacy/LockSecurity.qml:381
-msgid "Unset"
-msgstr "해제"
-
-#: plugins/security-privacy/LockSecurity.qml:480
-#, fuzzy
-msgid "Unlock the device using:"
-msgstr "다음을 이용하여 잠금 해제:"
-
-#: plugins/security-privacy/LockSecurity.qml:487
-msgid "Swipe (no security)"
-msgstr "스와이프 (보안 기능 없음)"
-
-#: plugins/security-privacy/PhoneLocking.qml:63
-msgid "Passphrase"
-msgstr "암호문"
-
-#: plugins/security-privacy/PageComponent.qml:39
-msgid "Security & Privacy"
-msgstr "보안 & 사생활 보호"
-
-#: plugins/security-privacy/PageComponent.qml:141
-#: plugins/security-privacy/SimPin.qml:37
-#: plugins/security-privacy/SimPin.qml:398
-msgid "SIM PIN"
-msgstr "심카드 핀"
-
-#: plugins/security-privacy/PageComponent.qml:144
-#: plugins/security-privacy/PageComponent.qml:216
-msgid "On"
-msgstr "켬"
-
-#: plugins/security-privacy/PageComponent.qml:155
-msgid "Encryption"
-msgstr "암호화"
-
-#: plugins/security-privacy/PageComponent.qml:165
-msgid ""
-"Encryption protects against access to phone data when the phone is connected "
-"to a PC or other device."
-msgstr ""
-"전화를 암호화하면 PC 또는 기타 장치에 전화를 연결했을 때 허가 없이 자료에 접"
-"근하려는 행위를 막을 수 있습니다."
-
-#: plugins/security-privacy/PageComponent.qml:170
-msgid "Privacy"
-msgstr "사생활 보호"
-
-#: plugins/security-privacy/PageComponent.qml:174
-msgid "Stats on welcome screen"
-msgstr "환영 스크린의 정보"
-
-#: plugins/security-privacy/PageComponent.qml:184
-msgid "Messages on welcome screen"
-msgstr "환영 스크린 문구"
-
-#: plugins/security-privacy/PhoneLocking.qml:61
-msgctxt "Unlock with swipe"
-msgid "None"
-msgstr "사용 안함"
-
-#: plugins/security-privacy/PhoneLocking.qml:62
-msgid "Passcode"
-msgstr "패스코드"
-
-#: plugins/security-privacy/PhoneLocking.qml:128
-msgid "Sleep locks immediately"
-msgstr "잠자기 모드는 즉시 휴대 전화를 잠급니다."
-
-#: plugins/security-privacy/PhoneLocking.qml:183
-#, fuzzy
-msgid "Turn on lock security to restrict access when the device is locked."
-msgstr ""
-"잠근 화면 보안 기능을 사용하면 전화를 잠근 후 접근을 제한할 수 있습니다."
-
-#: plugins/security-privacy/PhoneLocking.qml:184
-msgid "Other apps and functions will prompt you to unlock."
-msgstr "다른 프로그램과 기능을 사용하려 하면 잠금을 해제할 것을 알려줍니다."
-
-#: plugins/security-privacy/SimPin.qml:48
-msgid "Change SIM PIN"
-msgstr "심 카드 개인 식별 번호 바꾸기"
-
-#: plugins/security-privacy/SimPin.qml:53
-#: plugins/security-privacy/SimPin.qml:219
-#, qt-format
-msgid "Incorrect PIN. %1 attempt remaining."
-msgid_plural "Incorrect PIN. %1 attempts remaining."
-msgstr[0] "개인 식별 번호가 올바르지 않습니다. %1번 더 시도할 수 있습니다."
-
-#: plugins/security-privacy/SimPin.qml:58
-#: plugins/security-privacy/SimPin.qml:120
-#: plugins/security-privacy/SimPin.qml:224
-#: plugins/security-privacy/SimPin.qml:297
-#, fuzzy
-msgid "No more attempts allowed"
-msgstr "%1번 시도할 수 있습니다."
-
-#: plugins/security-privacy/SimPin.qml:93
-msgid "Current PIN:"
-msgstr "현재 개인 식별 번호:"
-
-#: plugins/security-privacy/SimPin.qml:115
-#: plugins/security-privacy/SimPin.qml:292
-#, qt-format
-msgid "%1 attempt allowed."
-msgid_plural "%1 attempts allowed."
-msgstr[0] "%1번 더 시도할 수 있습니다."
-
-#: plugins/security-privacy/SimPin.qml:135
-msgid "Choose new PIN:"
-msgstr "새 개인 식별 번호 입력:"
-
-#: plugins/security-privacy/SimPin.qml:146
-msgid "Confirm new PIN:"
-msgstr "새 개인 식별 번호 확인:"
-
-#: plugins/security-privacy/SimPin.qml:168
-msgid "PINs don't match. Try again."
-msgstr "새 개인 식별 번호가 일치하지 않습니다. 다시 시도해주십시오."
-
-#: plugins/security-privacy/SimPin.qml:213
-msgid "Enter SIM PIN"
-msgstr "심 카드의 개인 식별 번호 입력"
-
-#: plugins/security-privacy/SimPin.qml:214
-msgid "Enter Previous SIM PIN"
-msgstr "이전 심 카드의 개인 식별 변호 입력"
-
-#: plugins/security-privacy/SimPin.qml:334
-msgid "Unlock"
-msgstr "잠금 해제"
-
-#: plugins/security-privacy/SimPin.qml:334
-msgid "Lock"
-msgstr "잠그기"
-
-#: plugins/security-privacy/SimPin.qml:413
-#, fuzzy
-msgid "Unlocked"
-msgstr "잠금 해제"
-
-#: plugins/security-privacy/SimPin.qml:416
-msgid "Change PIN…"
-msgstr "개인 식별 번호 바꾸기..."
-
-#: plugins/security-privacy/SimPin.qml:427
-#, fuzzy
-msgid "Locked"
-msgstr "잠그기"
-
-#: plugins/security-privacy/SimPin.qml:431
-#, fuzzy
-msgid "Unlock…"
-msgstr "잠금 해제"
-
-#: plugins/security-privacy/SimPin.qml:445
-#, fuzzy
-msgid ""
-"When a SIM PIN is set, it must be entered to access cellular services after "
-"restarting the device or swapping the SIM."
-msgstr ""
-"심 카드에 개인 식별 번호를 입력하면 전화를 다시 시작하거나 심 카드를 바꾸었"
-"을 때 이 번호를 입력해야 휴대 전화 서비스를 다시 이용할 수 있습니다."
-
-#: plugins/security-privacy/SimPin.qml:449
-msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
-msgstr ""
-"반복해서 올바르지 않은 개인 식별 번호를 입력하면 심 카드가 영원히 잠깁니다."
-
-#: plugins/security-privacy/securityprivacy.cpp:404
-msgid "Incorrect passcode. Try again."
-msgstr "패스코드가 올바르지 않습니다. 다시 시도해주십시오."
-
-#: plugins/security-privacy/securityprivacy.cpp:406
-msgid "Incorrect passphrase. Try again."
-msgstr "암호문이 올바르지 않습니다. 다시 시도해주십시오."
-
-#: plugins/security-privacy/securityprivacy.cpp:409
-msgid "Could not set security mode"
-msgstr "보안 모드를 설정할 수 없습니다."
-
-#: plugins/security-privacy/securityprivacy.cpp:432
-msgid "Could not set security display hint"
-msgstr "보안 힌트 화면을 설정할 수 없습니다."
-
-#: plugins/security-privacy/securityprivacy.cpp:446
-msgid "Authentication token manipulation error"
-msgstr "인증 토근 수정 오류"
-
-#: plugins/security-privacy/AppAccess.qml:124
-msgid "Online Accounts…"
-msgstr ""
-
-#: plugins/security-privacy/Location.qml:176
-msgid "Using GPS only (less accurate)"
-msgstr ""
-
-#: plugins/security-privacy/Location.qml:177
-msgid "Using GPS"
-msgstr ""
-
-#: plugins/security-privacy/Location.qml:189
-#, qt-format
-msgid ""
-"Using GPS, anonymized Wi-Fi and cellular network info.<br>By selecting this "
-"option you accept the <a href='%1'>Nokia HERE terms and conditions</a>."
-msgstr ""
-
-#: plugins/security-privacy/Location.qml:190
-#, qt-format
-msgid ""
-"Using GPS and anonymized Wi-Fi info.<br>By selecting this option you accept "
-"the <a href='%1'>Nokia HERE terms and conditions</a>."
-msgstr ""
-
-#: plugins/security-privacy/Location.qml:196
-msgid "Not at all"
-msgstr ""
-
-#: plugins/security-privacy/Location.qml:215
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi and GPS to detect your rough location. Turning off location "
-#| "detection saves battery."
-msgid ""
-"Uses Wi-Fi and GPS to detect your rough location. Turning off location "
-"detection saves battery."
-msgstr ""
-"Wi-Fi와 GPS를 사용하여 대략적인 위치를 감지합니다. 이 설정을 해제하면 배터리"
-"를 절약합니다."
-
-#: plugins/security-privacy/Location.qml:217
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi (currently off) and GPS to detect your rough location. Turning "
-#| "off location detection saves battery."
-msgid ""
-"Uses Wi-Fi (currently off) and GPS to detect your rough location. Turning "
-"off location detection saves battery."
-msgstr ""
-"Wi-Fi (현재 해제됨)와 GPS를 사용하여 대략적인 위치를 감지합니다. 이 설정을 해"
-"제하면 배터리가 절약됩니다."
-
-#: plugins/security-privacy/Location.qml:219
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi, cell tower locations, and GPS to detect your rough location. "
-#| "Turning off location detection saves battery."
-msgid ""
-"Uses Wi-Fi, cell tower locations, and GPS to detect your rough location. "
-"Turning off location detection saves battery."
-msgstr ""
-"Wi-Fi, 셀타워 위치, GPS를 사용하여 대략적인 위치를 감지합니다. 이 설정을 해제"
-"하면 배터리가 절약됩니다."
-
-#: plugins/security-privacy/Location.qml:221
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi, cell tower locations (no current cellular connection), and GPS "
-#| "to detect your rough location. Turning off location detection saves "
-#| "battery."
-msgid ""
-"Uses Wi-Fi, cell tower locations (no current cellular connection), and GPS "
-"to detect your rough location. Turning off location detection saves battery."
-msgstr ""
-"Wi-Fi, 셀타워 위치 (현재 셀룰러 네트워크에 연결되지 않음), GPS를 사용하여 대"
-"략적인 위치를 감지합니다. 이 설정을 해제하면 배터리가 절약됩니다."
-
-#: plugins/security-privacy/Location.qml:223
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi (currently off), cell tower locations, and GPS to detect your "
-#| "rough location. Turning off location detection saves battery."
-msgid ""
-"Uses Wi-Fi (currently off), cell tower locations, and GPS to detect your "
-"rough location. Turning off location detection saves battery."
-msgstr ""
-"Wi-Fi (현재 해제됨), 셀타워 위치, GPS를 사용하여 대략적인 위치를 감지합니다. "
-"이 설정을 해제하면 배터리가 절약됩니다."
-
-#: plugins/security-privacy/Location.qml:225
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi (currently off), cell tower locations (no current cellular "
-#| "connection), and GPS to detect your rough location. Turning off location "
-#| "detection saves battery."
-msgid ""
-"Uses Wi-Fi (currently off), cell tower locations (no current cellular "
-"connection), and GPS to detect your rough location. Turning off location "
-"detection saves battery."
-msgstr ""
-"Wi-Fi (현재 해제됨), 셀타워 위치 (현제 셀룰러 네트워크에 연결되지 않음), GPS"
-"를 사용하여 대략적인 위치를 감지합니다. 이 설정을 해제하면 배터리가 절약됩니"
-"다."
-
-#: plugins/security-privacy/LockSecurity.qml:488
-#, fuzzy
-#| msgid "Passcode"
-msgid "Passcode..."
-msgstr "패스코드"
-
-#: plugins/security-privacy/LockSecurity.qml:489
-#, fuzzy
-#| msgid "Passphrase"
-msgid "Passphrase..."
-msgstr "암호문"
-
-#: plugins/security-privacy/LockSecurity.qml:538
-msgid "Biometrics:"
-msgstr ""
-
-#: plugins/security-privacy/LockSecurity.qml:543
-#: plugins/security-privacy/PhoneLocking.qml:64
-msgid "Fingerprint"
-msgstr ""
-
-#: plugins/security-privacy/LockSecurity.qml:546
-msgid "No fingerprints set"
-msgstr ""
-
-#: plugins/security-privacy/LockSecurity.qml:563
-msgid "Fingerprint can only be used with passcode or password unlock method"
-msgstr ""
-
-#: plugins/security-privacy/LockSecurity.qml:567
-msgid "Fingerprint ID"
-msgstr ""
-
-#: plugins/security-privacy/PageComponent.qml:131
-#: plugins/security-privacy/PhoneLocking.qml:33
-msgid "Locking and unlocking"
-msgstr ""
-
-#: plugins/security-privacy/PhoneLocking.qml:134
-#, fuzzy
-#| msgid "When locked, allow:"
-msgid "When locked:"
-msgstr "전화를 잠그었을 때 허용할 기능:다"
-
-#: plugins/security-privacy/PhoneLocking.qml:140
-#, fuzzy
-#| msgid "Launcher"
-msgid "Allow Launcher"
-msgstr "런처"
-
-#: plugins/security-privacy/PhoneLocking.qml:154
-#, fuzzy
-#| msgid "Notifications and quick settings"
-msgid "Allow quick settings"
-msgstr "알림과 빠른 설정"
-
-#: plugins/security-privacy/PhoneLocking.qml:168
-msgid "Hide notifications content"
-msgstr ""
-
-#: plugins/security-privacy/PincodePrompts.qml:12
-#: plugins/security-privacy/PincodePrompts.qml:17
-#, fuzzy
-#| msgid "4-digit passcode"
-msgid "Digits passcode"
-msgstr "4자리 패스코드"
-
-#: plugins/security-privacy/PincodePrompts.qml:29
-msgid "edit"
-msgstr ""
-
-#: plugins/security-privacy/PincodePrompts.qml:55
-msgid "Default keyboard input"
-msgstr ""
-
-#: plugins/security-privacy/PincodePrompts.qml:55
-msgid "Keyboard prompt"
-msgstr ""
-
-#: plugins/security-privacy/PincodePrompts.qml:56
-msgid "Circle pattern"
-msgstr ""
-
-#: plugins/security-privacy/PincodePrompts.qml:56
-msgid "Click or swipe on digits to unlock"
-msgstr ""
-
-#: plugins/security-privacy/PincodePrompts.qml:78
-msgid "Select pin code prompt:"
-msgstr ""
-
-#: plugins/security-privacy/here-terms.qml:25
-msgid "Nokia HERE"
-msgstr ""
+#~ msgid "Apps that have requested access to your microphone"
+#~ msgstr "마이크에 접력하려 하는 프로그램"
+
+#~ msgctxt "Unlock with swipe"
+#~ msgid "None"
+#~ msgstr "사용 안함"
 
 #~ msgid "Message received"
 #~ msgstr "메세지를 수신했습니다."
@@ -3721,9 +3769,6 @@ msgstr ""
 #~ msgid "roam"
 #~ msgstr "로밍"
 
-#~ msgid "sim"
-#~ msgstr "심"
-
 #~ msgid "services"
 #~ msgstr "서비스"
 
@@ -3741,33 +3786,6 @@ msgstr ""
 
 #~ msgid "numbers"
 #~ msgstr "숫자"
-
-#~ msgid "security"
-#~ msgstr "보안"
-
-#~ msgid "privacy"
-#~ msgstr "사생활 보호"
-
-#~ msgid "pin"
-#~ msgstr "핀"
-
-#~ msgid "code"
-#~ msgstr "코드"
-
-#~ msgid "password"
-#~ msgstr "암호"
-
-#~ msgid "passphrase"
-#~ msgstr "암호문"
-
-#~ msgid "swipe"
-#~ msgstr "스와이프"
-
-#~ msgid "allow"
-#~ msgstr "허용"
-
-#~ msgid "access"
-#~ msgstr "접근"
 
 #~ msgid "Updates available"
 #~ msgstr "사용 가능한 업데이트"

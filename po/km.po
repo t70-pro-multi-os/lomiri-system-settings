@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-01-23 18:34+0000\n"
+"POT-Creation-Date: 2024-04-23 07:32+0000\n"
 "PO-Revision-Date: 2014-09-02 07:48+0000\n"
 "Last-Translator: Sophea Sok <sksophea@gmail.com>\n"
 "Language-Team: Khmer <km@li.org>\n"
@@ -115,9 +115,9 @@ msgstr "បាន​​ធ្វើ​បច្ចុប្បន្នភាព
 
 #: plugins/about/PageComponent.qml:182 plugins/battery/PageComponent.qml:351
 #: plugins/battery/PageComponent.qml:369 plugins/battery/SleepValues.qml:116
-#: plugins/wifi/NetworkDetails.qml:67
 #: plugins/security-privacy/PhoneLocking.qml:97
 #: plugins/security-privacy/PhoneLocking.qml:115
+#: plugins/wifi/NetworkDetails.qml:67
 msgid "Never"
 msgstr "កុំ"
 
@@ -269,11 +269,11 @@ msgstr "មិនស្គាល់​ចំណងជើង"
 #: plugins/language/DisplayLanguage.qml:46
 #: plugins/language/RebootNecessary.qml:48 plugins/printing/AddPrinter.qml:41
 #: plugins/reset/EraseEverything.qml:55 plugins/reset/ResetAllSettings.qml:39
-#: plugins/reset/ResetLauncherHome.qml:56 plugins/time-date/TimePicker.qml:76
-#: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:887
+#: plugins/reset/ResetLauncherHome.qml:56
 #: plugins/security-privacy/LockSecurity.qml:365
 #: plugins/security-privacy/SimPin.qml:179
-#: plugins/security-privacy/SimPin.qml:318
+#: plugins/security-privacy/SimPin.qml:318 plugins/time-date/TimePicker.qml:76
+#: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:887
 msgid "Cancel"
 msgstr "បោះ​បង់"
 
@@ -353,8 +353,9 @@ msgstr "ជ្រើស​ពាក្យ​សម្ងាត់"
 msgid "Preview"
 msgstr "មើល​ជា​មុន"
 
-#: plugins/background/Preview.qml:58 plugins/time-date/TimePicker.qml:85
+#: plugins/background/Preview.qml:58
 #: plugins/security-privacy/LockSecurity.qml:386
+#: plugins/time-date/TimePicker.qml:85
 msgid "Set"
 msgstr "កំណត់"
 
@@ -483,7 +484,7 @@ msgstr "វ៉ាយហ្វាយ​ហតស្ប៉ត"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
 #: plugins/battery/PageComponent.qml:397 plugins/wifi/PageComponent.qml:28
-#: plugin-strings.generated.js:318
+#: plugin-strings.generated.js:342
 msgid "Wi-Fi"
 msgstr "វ៉ាយហ្វាយ"
 
@@ -637,7 +638,6 @@ msgid "Printer"
 msgstr "ម៉ាស៊ីន​បោះពុម្ព"
 
 #: plugins/bluetooth/DevicePage.qml:61
-#: plugins/security-privacy/AppAccess.qml:76
 msgid "Camera"
 msgstr "ម៉ាស៊ីន​ថ​ត"
 
@@ -962,6 +962,7 @@ msgstr "បង្ហាញ​ភាសា"
 
 #: plugins/language/DisplayLanguage.qml:55
 #: plugins/printing/AddPrinterDetails.qml:44
+#: plugins/security-privacy/PincodePrompts.qml:22
 msgid "Back"
 msgstr "ថយ​ក្រោយ​"
 
@@ -1346,7 +1347,7 @@ msgstr "ការ​ជូនដំណឹង"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
 #: plugins/notifications/ClickAppsSoundsNotify.qml:30
-#: plugins/sound/PageComponent.qml:39 plugin-strings.generated.js:272
+#: plugins/sound/PageComponent.qml:39 plugin-strings.generated.js:296
 msgid "Sound"
 msgstr "សំឡេង"
 
@@ -1460,7 +1461,6 @@ msgstr ""
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
-#: plugins/security-privacy/AppAccess.qml:82
 #: plugins/security-privacy/Location.qml:35
 #: plugins/security-privacy/PageComponent.qml:208
 msgid "Location"
@@ -1768,6 +1768,493 @@ msgstr "សំឡេង​រោទ៍"
 msgid "Choose from"
 msgstr "ជ្រើស​ក្រុមហ៊ុន​បញ្ជូន៖"
 
+#: plugins/security-privacy/securityprivacy.cpp:404
+msgid "Incorrect passcode. Try again."
+msgstr ""
+
+#: plugins/security-privacy/securityprivacy.cpp:406
+msgid "Incorrect passphrase. Try again."
+msgstr "ឃ្លា​សម្ងាត់​មិន​ត្រឹមត្រូវ។ ព្យាយាម​ម្ដងទៀត។"
+
+#: plugins/security-privacy/securityprivacy.cpp:409
+msgid "Could not set security mode"
+msgstr "មិន​អាច​កំណត់​របៀប​សុវត្ថិភាព"
+
+#: plugins/security-privacy/securityprivacy.cpp:432
+msgid "Could not set security display hint"
+msgstr "មិន​អាច​កំណត់​តម្រុយ​ការ​បង្ហាញ​សុវត្ថិភាព"
+
+#: plugins/security-privacy/securityprivacy.cpp:446
+msgid "Authentication token manipulation error"
+msgstr "កំហុស​រៀបចំ​ថូខឹន​ផ្ទៀងផ្ទាត់​ភាព​ត្រឹមត្រូវ"
+
+#: plugins/security-privacy/Location.qml:97
+#, fuzzy
+msgid "Let the device detect your location:"
+msgstr "កម្មវិធី​ដែល​បាន​ស្នើ​ចូល​ប្រើ​មីក្រូហ្វូន​របស់​អ្នក"
+
+#: plugins/security-privacy/Location.qml:176
+msgid "Using GPS only (less accurate)"
+msgstr ""
+
+#: plugins/security-privacy/Location.qml:177
+msgid "Using GPS"
+msgstr ""
+
+#: plugins/security-privacy/Location.qml:189
+#, qt-format
+msgid ""
+"Using GPS, anonymized Wi-Fi and cellular network info.<br>By selecting this "
+"option you accept the <a href='%1'>Nokia HERE terms and conditions</a>."
+msgstr ""
+
+#: plugins/security-privacy/Location.qml:190
+#, qt-format
+msgid ""
+"Using GPS and anonymized Wi-Fi info.<br>By selecting this option you accept "
+"the <a href='%1'>Nokia HERE terms and conditions</a>."
+msgstr ""
+
+#: plugins/security-privacy/Location.qml:196
+msgid "Not at all"
+msgstr ""
+
+#: plugins/security-privacy/Location.qml:213
+msgid ""
+"Uses GPS to detect your rough location. When off, GPS turns off to save "
+"battery."
+msgstr "ប្រើជីភីអេស ដើម្បី​រកមើល​ទីតាំង​របស់​អ្នក។ នៅ​ពេល​បិទ ជីភីអេស​បិទ​ដើម្បី​សន្សំ​ថ្ម។"
+
+#: plugins/security-privacy/Location.qml:215
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi and GPS to detect your rough location. Turning off location "
+#| "detection saves battery."
+msgid ""
+"Uses Wi-Fi and GPS to detect your rough location. Turning off location "
+"detection saves battery."
+msgstr "ប្រើ​វ៉ាយហ្វាយ និង​ជីភីអេស​ដើម្បី​រកមើល​ទីតាំង​របស់​អ្នក បិទ​ការ​រក​មើល​ទីតាំង​ដើម្បី​សន្សំ​ថ្មី។."
+
+#: plugins/security-privacy/Location.qml:217
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi (currently off) and GPS to detect your rough location. Turning "
+#| "off location detection saves battery."
+msgid ""
+"Uses Wi-Fi (currently off) and GPS to detect your rough location. Turning "
+"off location detection saves battery."
+msgstr ""
+"ការ​ប្រើ​វ៉ាយហ្វាយ (បច្ចុប្បន្ន​បិទ) ហើយ GPS រក​ឃើញ​ទីតាំង​ពិបាក​របស់​អ្នក។ បិទ​ការ​រក​ឃើញ​ទីតាំង​សន្សំ​ថ្ម។"
+
+#: plugins/security-privacy/Location.qml:219
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi, cell tower locations, and GPS to detect your rough location. "
+#| "Turning off location detection saves battery."
+msgid ""
+"Uses Wi-Fi, cell tower locations, and GPS to detect your rough location. "
+"Turning off location detection saves battery."
+msgstr ""
+"ការ​ប្រើ​វ៉ាយហ្វាយ, ទីតាំង​បង្គោល​​អង់តែន​, និង GPS ដើម្បី​រក​ឃើញ​ទីតាំង​ពិបាក​របស់​អ្នក។ បិទ​ការ​រក​ឃើញ​ទីតាំង​"
+"សន្សំ​ថ្ម។"
+
+#: plugins/security-privacy/Location.qml:221
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi, cell tower locations (no current cellular connection), and GPS "
+#| "to detect your rough location. Turning off location detection saves "
+#| "battery."
+msgid ""
+"Uses Wi-Fi, cell tower locations (no current cellular connection), and GPS "
+"to detect your rough location. Turning off location detection saves battery."
+msgstr ""
+"ប្រើ​វ៉ាយហ្វាយ, ទីតាំង​បង្គោល​អង់តែន (គ្មាន​ការ​តភ្ជាប់​ចល័ត​បច្ចុប្បន្ន), ហើយ GPS រក​ឃើញ​ទីតាំង​ពិបាក​របស់​"
+"អ្នក។ បិទ​ការ​រក​ឃើញ​ទីតាំង​សន្សំ​ថ្ម។"
+
+#: plugins/security-privacy/Location.qml:223
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi (currently off), cell tower locations, and GPS to detect your "
+#| "rough location. Turning off location detection saves battery."
+msgid ""
+"Uses Wi-Fi (currently off), cell tower locations, and GPS to detect your "
+"rough location. Turning off location detection saves battery."
+msgstr ""
+"ការ​ប្រើ​វ៉ាយហ្វាយ (បច្ចុប្បន្ន​បិទ), ទីតាំង​បង្គោល​អង់តែន ហើយ GPS រក​ឃើញ​ទីតាំង​ពិបាក​របស់​អ្នក។ បិទ​ការ​"
+"រក​ឃើញ​ទីតាំង​សន្សំ​ថ្ម។"
+
+#: plugins/security-privacy/Location.qml:225
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi (currently off), cell tower locations (no current cellular "
+#| "connection), and GPS to detect your rough location. Turning off location "
+#| "detection saves battery."
+msgid ""
+"Uses Wi-Fi (currently off), cell tower locations (no current cellular "
+"connection), and GPS to detect your rough location. Turning off location "
+"detection saves battery."
+msgstr ""
+"ការ​ប្រើ​វ៉ាយហ្វាយ (បច្ចុប្បន្ន​បិទ), ទីតាំង​បង្គោល​អង់តែន​ (គ្មាន​ការ​តភ្ជាប់​ចល័ត​បច្ចុប្បន្ន), ហើយ GPS "
+"រក​ឃើញ​ទីតាំង​ពិបាក​របស់​អ្នក។ បិទ​ការ​រក​ឃើញ​ទីតាំង​សន្សំ​ថ្ម។"
+
+#: plugins/security-privacy/Location.qml:232
+#, fuzzy
+msgid "Let apps access this location:"
+msgstr "អនុញ្ញាត​ឲ្យ​ចូល​ទៅ​ទីតាំង៖"
+
+#: plugins/security-privacy/Location.qml:255
+#, fuzzy
+msgid "None requested"
+msgstr "រក​មិន​ឃើញ"
+
+#: plugins/security-privacy/PincodePrompts.qml:12
+#: plugins/security-privacy/PincodePrompts.qml:17
+msgid "Digits passcode"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:29
+msgid "edit"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Keyboard prompt"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Default keyboard input"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Circle pattern"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Click or swipe on digits to unlock"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:78
+msgid "Select pin code prompt:"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugins/security-privacy/PageComponent.qml:39
+#: plugin-strings.generated.js:272
+msgid "Security & Privacy"
+msgstr "សុវត្ថិភាព និង​​ភាព​ឯកជន"
+
+#: plugins/security-privacy/PageComponent.qml:125
+#: plugins/wifi/OtherNetwork.qml:305
+msgid "Security"
+msgstr "សន្តិសុខ"
+
+#: plugins/security-privacy/PageComponent.qml:131
+#: plugins/security-privacy/PhoneLocking.qml:33
+msgid "Locking and unlocking"
+msgstr ""
+
+#: plugins/security-privacy/PageComponent.qml:141
+#: plugins/security-privacy/SimPin.qml:37
+#: plugins/security-privacy/SimPin.qml:398
+msgid "SIM PIN"
+msgstr "លេខ​កូដ PIN ស៊ីម"
+
+#: plugins/security-privacy/PageComponent.qml:144
+#: plugins/security-privacy/PageComponent.qml:216
+msgid "On"
+msgstr "បើក"
+
+#: plugins/security-privacy/PageComponent.qml:148
+#: plugins/security-privacy/PageComponent.qml:216
+msgid "Off"
+msgstr "បិទ"
+
+#: plugins/security-privacy/PageComponent.qml:155
+msgid "Encryption"
+msgstr "ការ​ដាក់​លេខ​កូដ"
+
+#: plugins/security-privacy/PageComponent.qml:165
+msgid ""
+"Encryption protects against access to phone data when the phone is connected "
+"to a PC or other device."
+msgstr "ការ​ដាក់​លេខ​កូដ​គឺ​ការពារ​ពី​ការ​ចូល​ប្រើ​ទិន្នន័យ​ទូរស័ព្ទ ពេល​បាន​តភ្ជាប់​ទៅ PC ឬ​ឧបករណ៍​ផ្សេង។"
+
+#: plugins/security-privacy/PageComponent.qml:170
+msgid "Privacy"
+msgstr "ភាព​ឯកជន"
+
+#: plugins/security-privacy/PageComponent.qml:174
+msgid "Stats on welcome screen"
+msgstr "ស្ថានភាព​លើ​អេក្រង់​ស្វាគមន៍"
+
+#: plugins/security-privacy/PageComponent.qml:184
+msgid "Messages on welcome screen"
+msgstr "សារ​លើអេក្រង់​ស្វាគមន៍"
+
+#: plugins/security-privacy/PageComponent.qml:227
+#: plugins/security-privacy/AppAccess.qml:30
+msgid "App permissions"
+msgstr ""
+
+#: plugins/security-privacy/AppAccess.qml:70
+#, fuzzy
+msgid "Apps that you have granted access to:"
+msgstr "កម្មវិធី​ដែល​អ្នក​បាន​ផ្ដល់​សិទ្ធិ និង​បាន​ស្នើ​ចូល​ប្រើ៖"
+
+#: plugins/security-privacy/AppAccess.qml:103
+#, qt-format
+msgid "%1/%2"
+msgstr "%1/%2"
+
+#: plugins/security-privacy/AppAccess.qml:104
+msgid "0"
+msgstr "0"
+
+#: plugins/security-privacy/AppAccess.qml:119
+#, fuzzy
+msgid "Apps may also request access to online accounts."
+msgstr "កម្មវិធី​ដែល​បាន​ស្នើ​ចូល​ប្រើ​មីក្រូហ្វូន​របស់​អ្នក"
+
+#: plugins/security-privacy/AppAccess.qml:124
+msgid "Online Accounts…"
+msgstr ""
+
+#: plugins/security-privacy/LockSecurity.qml:137
+#: plugins/security-privacy/LockSecurity.qml:516
+msgid "Change passcode…"
+msgstr ""
+
+#: plugins/security-privacy/LockSecurity.qml:139
+#: plugins/security-privacy/LockSecurity.qml:517
+msgid "Change passphrase…"
+msgstr "ប្ដូរ​ឃ្លា​សម្ងាត់..."
+
+#: plugins/security-privacy/LockSecurity.qml:146
+msgid "Switch to swipe"
+msgstr "ប្ដូរ​ដើម្បី​ត្រូវ​អូស"
+
+#: plugins/security-privacy/LockSecurity.qml:148
+msgid "Switch to passcode"
+msgstr ""
+
+#: plugins/security-privacy/LockSecurity.qml:150
+msgid "Switch to passphrase"
+msgstr "ប្ដូរ​ទៅ​ឃ្លា​សម្ងាត់"
+
+#: plugins/security-privacy/LockSecurity.qml:159
+msgid "Existing passcode"
+msgstr ""
+
+#: plugins/security-privacy/LockSecurity.qml:161
+msgid "Existing passphrase"
+msgstr "ឃ្លា​សម្ងាត់​ដែល​មាន​ស្រាប់"
+
+#: plugins/security-privacy/LockSecurity.qml:231
+msgid "Choose passcode"
+msgstr ""
+
+#: plugins/security-privacy/LockSecurity.qml:233
+msgid "Choose passphrase"
+msgstr "ជ្រើស​ពាក្យ​សម្ងាត់"
+
+#: plugins/security-privacy/LockSecurity.qml:291
+msgid "Confirm passcode"
+msgstr ""
+
+#: plugins/security-privacy/LockSecurity.qml:293
+msgid "Confirm passphrase"
+msgstr "បញ្ជាក់​ឃ្លា​សម្ងាត់"
+
+#: plugins/security-privacy/LockSecurity.qml:348
+msgid "Those passcodes don't match. Try again."
+msgstr ""
+
+#: plugins/security-privacy/LockSecurity.qml:351
+msgid "Those passphrases don't match. Try again."
+msgstr "ពាក្យ​សម្ងាត់​ទាំង​នោះ​មិន​ដូច​គ្នា។ ព្យាយាម​ម្ដងទៀត។"
+
+#: plugins/security-privacy/LockSecurity.qml:381
+msgid "Unset"
+msgstr "មិន​កំណត់"
+
+#: plugins/security-privacy/LockSecurity.qml:480
+#, fuzzy
+msgid "Unlock the device using:"
+msgstr "ដោះ​សោ​ទូរស័ព្ទ​ដោយ​ប្រើ៖"
+
+#: plugins/security-privacy/LockSecurity.qml:487
+msgid "Swipe (no security)"
+msgstr "អូស (គ្មាន​សុវត្ថិភាព)"
+
+#: plugins/security-privacy/LockSecurity.qml:488
+msgid "Passcode..."
+msgstr ""
+
+#: plugins/security-privacy/LockSecurity.qml:489
+#, fuzzy
+#| msgid "Passphrase"
+msgid "Passphrase..."
+msgstr "ឃ្លាសម្ងាត់"
+
+#: plugins/security-privacy/LockSecurity.qml:538
+msgid "Biometrics:"
+msgstr ""
+
+#: plugins/security-privacy/LockSecurity.qml:543
+#: plugins/security-privacy/PhoneLocking.qml:64
+msgid "Fingerprint"
+msgstr ""
+
+#: plugins/security-privacy/LockSecurity.qml:546
+msgid "No fingerprints set"
+msgstr ""
+
+#: plugins/security-privacy/LockSecurity.qml:563
+msgid "Fingerprint can only be used with passcode or password unlock method"
+msgstr ""
+
+#: plugins/security-privacy/LockSecurity.qml:567
+msgid "Fingerprint ID"
+msgstr ""
+
+#: plugins/security-privacy/here-terms.qml:25
+msgid "Nokia HERE"
+msgstr ""
+
+#: plugins/security-privacy/SimPin.qml:48
+msgid "Change SIM PIN"
+msgstr "ប្ដូរ​លេខ​កូដ PIN ស៊ីម"
+
+#: plugins/security-privacy/SimPin.qml:53
+#: plugins/security-privacy/SimPin.qml:219
+#, qt-format
+msgid "Incorrect PIN. %1 attempt remaining."
+msgid_plural "Incorrect PIN. %1 attempts remaining."
+msgstr[0] ""
+msgstr[1] ""
+
+#: plugins/security-privacy/SimPin.qml:58
+#: plugins/security-privacy/SimPin.qml:120
+#: plugins/security-privacy/SimPin.qml:224
+#: plugins/security-privacy/SimPin.qml:297
+#, fuzzy
+msgid "No more attempts allowed"
+msgstr "បាន​ឲ្យ​ព្យាយាម %1 ដង។"
+
+#: plugins/security-privacy/SimPin.qml:93
+msgid "Current PIN:"
+msgstr "លេខ​កូដ PIN បច្ចុប្បន្ន៖"
+
+#: plugins/security-privacy/SimPin.qml:115
+#: plugins/security-privacy/SimPin.qml:292
+#, qt-format
+msgid "%1 attempt allowed."
+msgid_plural "%1 attempts allowed."
+msgstr[0] ""
+msgstr[1] ""
+
+#: plugins/security-privacy/SimPin.qml:135
+msgid "Choose new PIN:"
+msgstr "ជ្រើស​កូដ PIN ថ្មី៖"
+
+#: plugins/security-privacy/SimPin.qml:146
+msgid "Confirm new PIN:"
+msgstr "បញ្ជាក់​លេខ​កូដ PIN ថ្មី៖"
+
+#: plugins/security-privacy/SimPin.qml:168
+msgid "PINs don't match. Try again."
+msgstr "លេខ​កូដ PIN មិន​ផ្គូផ្គង។ ព្យាយាម​ម្ដងទៀត។"
+
+#: plugins/security-privacy/SimPin.qml:213
+msgid "Enter SIM PIN"
+msgstr "បញ្ចូល​លេខ​កូដ PIN ស៊ីម"
+
+#: plugins/security-privacy/SimPin.qml:214
+msgid "Enter Previous SIM PIN"
+msgstr "បញ្ចូល​លេខ​កូដ PIN ស៊ីម​ពីមុន"
+
+#: plugins/security-privacy/SimPin.qml:334
+msgid "Unlock"
+msgstr "ដោះ​សោ"
+
+#: plugins/security-privacy/SimPin.qml:334
+msgid "Lock"
+msgstr "ចាក់សោ"
+
+#: plugins/security-privacy/SimPin.qml:413
+#, fuzzy
+msgid "Unlocked"
+msgstr "ដោះ​សោ"
+
+#: plugins/security-privacy/SimPin.qml:416
+msgid "Change PIN…"
+msgstr "ប្ដូរ​លេខ​កូដ PIN…"
+
+#: plugins/security-privacy/SimPin.qml:427
+#, fuzzy
+msgid "Locked"
+msgstr "ចាក់សោ"
+
+#: plugins/security-privacy/SimPin.qml:431
+#, fuzzy
+msgid "Unlock…"
+msgstr "ដោះ​សោ"
+
+#: plugins/security-privacy/SimPin.qml:445
+#, fuzzy
+msgid ""
+"When a SIM PIN is set, it must be entered to access cellular services after "
+"restarting the device or swapping the SIM."
+msgstr ""
+"ពេល​កំណត់​លេខ​កូដ PIN ស៊ីម, វា​ត្រូវតែ​បាន​បញ្ចូល​ដើម្បី​ដំណើរការ​សេវា​ចល័ត​បន្ទាប់ពី​ចាប់ផ្ដើម​ទូរស័ព្ទ​ឡើងវិញ ឬ​"
+"ពេល​ប្ដូរ​ស៊ីម។"
+
+#: plugins/security-privacy/SimPin.qml:449
+msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
+msgstr "ការ​បញ្ចូល​លេខ​កូដ PIN ខុស​ជា​បន្ត​បន្ទាប់ អាច​នឹង​ចាក់សោ​ស៊ីម​ជា​រៀង​រហូត"
+
+#: plugins/security-privacy/PhoneLocking.qml:62
+msgid "Passcode"
+msgstr ""
+
+#: plugins/security-privacy/PhoneLocking.qml:63
+msgid "Passphrase"
+msgstr "ឃ្លាសម្ងាត់"
+
+#: plugins/security-privacy/PhoneLocking.qml:128
+msgid "Sleep locks immediately"
+msgstr "ចាក់​សោ​ដេក​ភ្លាម​ៗ"
+
+#: plugins/security-privacy/PhoneLocking.qml:134
+#, fuzzy
+#| msgid "When locked, allow:"
+msgid "When locked:"
+msgstr "ពេល​បាន​ចាក់សោ, អនុញ្ញាត៖"
+
+#: plugins/security-privacy/PhoneLocking.qml:140
+#, fuzzy
+#| msgid "Launcher"
+msgid "Allow Launcher"
+msgstr "កម្មវិធី​ចាប់ផ្ដើម"
+
+#: plugins/security-privacy/PhoneLocking.qml:154
+#, fuzzy
+#| msgid "Notifications and quick settings"
+msgid "Allow quick settings"
+msgstr "ការ​ជូនដំណឹង និង​ការ​កំណត់​រហ័ស"
+
+#: plugins/security-privacy/PhoneLocking.qml:168
+msgid "Hide notifications content"
+msgstr ""
+
+#: plugins/security-privacy/PhoneLocking.qml:183
+#, fuzzy
+msgid "Turn on lock security to restrict access when the device is locked."
+msgstr "បើក​សុវត្ថិភាព​ចាក់សោ​ដើម្បី​ដាក់​កម្រិត​ការ​ចូល​ប្រើ ពេល​បាន​ចាក់សោ​ទូរស័ព្ទ។"
+
+#: plugins/security-privacy/PhoneLocking.qml:184
+msgid "Other apps and functions will prompt you to unlock."
+msgstr "មុខងារ និង​កម្មវិធី​ផ្សេង​នឹង​ប្រាប់​អ្នក​ឲ្យ​ដោះ​សោ។"
+
 #: plugins/time-date/ChooseTimeZone.qml:30
 msgid "Time zone"
 msgstr "តំបន់​ពេលវេលា"
@@ -1795,7 +2282,7 @@ msgid "No matching place"
 msgstr "គ្មាន​ទីតាំង​ផ្គូផ្គង"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
-#: plugins/time-date/PageComponent.qml:31 plugin-strings.generated.js:290
+#: plugins/time-date/PageComponent.qml:31 plugin-strings.generated.js:314
 msgid "Time and Date"
 msgstr "ពេលវេលា និង​កាល​បរិច្ឆេទ"
 
@@ -1820,7 +2307,7 @@ msgid "Date"
 msgstr "កាលបរិច្ឆេទ"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
-#: plugins/vpn/PageComponent.qml:31 plugin-strings.generated.js:300
+#: plugins/vpn/PageComponent.qml:31 plugin-strings.generated.js:324
 #, fuzzy
 msgid "VPN"
 msgstr "APN"
@@ -2023,11 +2510,6 @@ msgstr "ឈ្មោះ​បណ្ដាញ"
 #: plugins/wifi/OtherNetwork.qml:296
 msgid "SSID"
 msgstr ""
-
-#: plugins/wifi/OtherNetwork.qml:305
-#: plugins/security-privacy/PageComponent.qml:125
-msgid "Security"
-msgstr "សន្តិសុខ"
 
 #: plugins/wifi/OtherNetwork.qml:317
 msgid "WPA & WPA2 Personal"
@@ -2265,8 +2747,8 @@ msgstr "សៀរៀល"
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:18 plugin-strings.generated.js:314
-#: plugin-strings.generated.js:336
+#: plugin-strings.generated.js:18 plugin-strings.generated.js:338
+#: plugin-strings.generated.js:360
 msgid "address"
 msgstr ""
 
@@ -2398,7 +2880,9 @@ msgstr ""
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:68 plugin-strings.generated.js:228
+#: plugin-strings.generated.js:278
 msgid "lock"
 msgstr "ចាក់សោ"
 
@@ -2450,15 +2934,15 @@ msgstr ""
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:90 plugin-strings.generated.js:322
+#: plugin-strings.generated.js:90 plugin-strings.generated.js:346
 msgid "wireless"
 msgstr "ឥត​ខ្សែ"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:92 plugin-strings.generated.js:304
-#: plugin-strings.generated.js:328
+#: plugin-strings.generated.js:92 plugin-strings.generated.js:328
+#: plugin-strings.generated.js:352
 #, fuzzy
 #| msgid "Connect"
 msgid "connect"
@@ -2467,8 +2951,8 @@ msgstr "តភ្ជាប់"
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:94 plugin-strings.generated.js:306
-#: plugin-strings.generated.js:330
+#: plugin-strings.generated.js:94 plugin-strings.generated.js:330
+#: plugin-strings.generated.js:354
 #, fuzzy
 #| msgid "Disconnect"
 msgid "disconnect"
@@ -2502,7 +2986,7 @@ msgstr "អេក្រង់"
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
 #: plugin-strings.generated.js:106 plugin-strings.generated.js:150
-#: plugin-strings.generated.js:298
+#: plugin-strings.generated.js:322
 #, fuzzy
 msgid "automatic"
 msgstr "ស្វ័យប្រវត្តិ"
@@ -2564,7 +3048,7 @@ msgstr "យន្តហោះ"
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
 #: plugin-strings.generated.js:128 plugin-strings.generated.js:136
-#: plugin-strings.generated.js:302 plugin-strings.generated.js:320
+#: plugin-strings.generated.js:326 plugin-strings.generated.js:344
 msgid "network"
 msgstr "បណ្ដាញ"
 
@@ -2593,7 +3077,7 @@ msgstr "ភាសា"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:146 plugin-strings.generated.js:286
+#: plugin-strings.generated.js:146 plugin-strings.generated.js:310
 #, fuzzy
 #| msgid "Keyboard"
 msgid "keyboard"
@@ -2874,603 +3358,173 @@ msgstr ""
 msgid "restore"
 msgstr ""
 
-#. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:274
+msgid "security"
+msgstr "សុវត្ថិភាព"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:276
+msgid "privacy"
+msgstr "ភាព​ឯកជន"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:280
+#, fuzzy
+#| msgid "gsm"
+msgid "sim"
+msgstr "gsm"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:282
+#, fuzzy
+msgid "pin"
+msgstr "ម៉ាស៊ីន​បោះពុម្ព"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:284
+msgid "code"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:286
+#, fuzzy
+#| msgid "Password"
+msgid "password"
+msgstr "ពាក្យសម្ងាត់"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:288
+#, fuzzy
+#| msgid "Passphrase"
+msgid "passphrase"
+msgstr "ឃ្លាសម្ងាត់"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:290
+msgid "swipe"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:292
+msgid "allow"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:294
+#, fuzzy
+#| msgid "accessibility"
+msgid "access"
+msgstr "ភាព​ងាយស្រួល"
+
+#. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
+#: plugin-strings.generated.js:298
 msgid "sound"
 msgstr "សំឡេង"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:276
+#: plugin-strings.generated.js:300
 msgid "silent"
 msgstr ""
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:278
+#: plugin-strings.generated.js:302
 #, fuzzy
 #| msgid "Ringtone"
 msgid "ringtone"
 msgstr "សំឡេង​រោទ៍"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:280
+#: plugin-strings.generated.js:304
 #, fuzzy
 msgid "vibrate"
 msgstr "បង្វិល"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:282
+#: plugin-strings.generated.js:306
 #, fuzzy
 msgid "dialpad"
 msgstr "សំឡេង​បន្ទះ​លេខ"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:284
+#: plugin-strings.generated.js:308
 #, fuzzy
 msgid "message"
 msgstr "សារ៖"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:288
+#: plugin-strings.generated.js:312
 #, fuzzy
 #| msgid "Ringer:"
 msgid "volume"
 msgstr "រោទ៍៖"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
-#: plugin-strings.generated.js:292
+#: plugin-strings.generated.js:316
 msgid "time"
 msgstr "ពេល​វេលា"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
-#: plugin-strings.generated.js:294
+#: plugin-strings.generated.js:318
 msgid "date"
 msgstr "កាលបរិច្ឆេទ"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
-#: plugin-strings.generated.js:296
+#: plugin-strings.generated.js:320
 msgid "timezone"
 msgstr "តំបន់​ពេលវេលា"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
-#: plugin-strings.generated.js:308
+#: plugin-strings.generated.js:332
 msgid "vpn"
 msgstr ""
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
-#: plugin-strings.generated.js:310
+#: plugin-strings.generated.js:334
 msgid "openvpn"
 msgstr ""
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:312 plugin-strings.generated.js:334
+#: plugin-strings.generated.js:336 plugin-strings.generated.js:358
 msgid "ip"
 msgstr ""
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
-#: plugin-strings.generated.js:316
+#: plugin-strings.generated.js:340
 #, fuzzy
 msgid "routing"
 msgstr "ម៉ាស៊ីន​បោះពុម្ព"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:324
+#: plugin-strings.generated.js:348
 msgid "wifi"
 msgstr "វ៉ាយហ្វាយ"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:326
+#: plugin-strings.generated.js:350
 msgid "WiFi"
 msgstr "វ៉ាយហ្វាយ"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:332
+#: plugin-strings.generated.js:356
 msgid "hidden"
 msgstr ""
 
-#: plugins/security-privacy/PageComponent.qml:148
-#: plugins/security-privacy/PageComponent.qml:216
-msgid "Off"
-msgstr "បិទ"
+#~ msgid "Apps that have requested access to your camera"
+#~ msgstr "កម្មវិធី​ដែល​ស្នើ​ចូល​ប្រើ​ម៉ាស៊ីន​ថត​របស់​អ្នក"
 
-#: plugins/security-privacy/AppAccess.qml:70
 #, fuzzy
-msgid "Apps that you have granted access to:"
-msgstr "កម្មវិធី​ដែល​អ្នក​បាន​ផ្ដល់​សិទ្ធិ និង​បាន​ស្នើ​ចូល​ប្រើ៖"
+#~ msgid "Apps that have requested access to your location"
+#~ msgstr "កម្មវិធី​ដែល​បាន​ស្នើ​ចូល​ប្រើ​មីក្រូហ្វូន​របស់​អ្នក"
 
-#: plugins/security-privacy/AppAccess.qml:77
-msgid "Apps that have requested access to your camera"
-msgstr "កម្មវិធី​ដែល​ស្នើ​ចូល​ប្រើ​ម៉ាស៊ីន​ថត​របស់​អ្នក"
-
-#: plugins/security-privacy/AppAccess.qml:83
 #, fuzzy
-msgid "Apps that have requested access to your location"
-msgstr "កម្មវិធី​ដែល​បាន​ស្នើ​ចូល​ប្រើ​មីក្រូហ្វូន​របស់​អ្នក"
+#~ msgid "Microphone"
+#~ msgstr "ទូរស័ព្ទ"
 
-#: plugins/security-privacy/AppAccess.qml:88
 #, fuzzy
-msgid "Microphone"
-msgstr "ទូរស័ព្ទ"
-
-#: plugins/security-privacy/AppAccess.qml:89
-#, fuzzy
-msgid "Apps that have requested access to your microphone"
-msgstr "កម្មវិធី​ដែល​បាន​ស្នើ​ចូល​ប្រើ​មីក្រូហ្វូន​របស់​អ្នក"
-
-#: plugins/security-privacy/AppAccess.qml:103
-#, qt-format
-msgid "%1/%2"
-msgstr "%1/%2"
-
-#: plugins/security-privacy/AppAccess.qml:104
-msgid "0"
-msgstr "0"
-
-#: plugins/security-privacy/AppAccess.qml:119
-#, fuzzy
-msgid "Apps may also request access to online accounts."
-msgstr "កម្មវិធី​ដែល​បាន​ស្នើ​ចូល​ប្រើ​មីក្រូហ្វូន​របស់​អ្នក"
-
-#: plugins/security-privacy/Location.qml:97
-#, fuzzy
-msgid "Let the device detect your location:"
-msgstr "កម្មវិធី​ដែល​បាន​ស្នើ​ចូល​ប្រើ​មីក្រូហ្វូន​របស់​អ្នក"
-
-#: plugins/security-privacy/Location.qml:213
-msgid ""
-"Uses GPS to detect your rough location. When off, GPS turns off to save "
-"battery."
-msgstr "ប្រើជីភីអេស ដើម្បី​រកមើល​ទីតាំង​របស់​អ្នក។ នៅ​ពេល​បិទ ជីភីអេស​បិទ​ដើម្បី​សន្សំ​ថ្ម។"
-
-#: plugins/security-privacy/Location.qml:232
-#, fuzzy
-msgid "Let apps access this location:"
-msgstr "អនុញ្ញាត​ឲ្យ​ចូល​ទៅ​ទីតាំង៖"
-
-#: plugins/security-privacy/Location.qml:255
-#, fuzzy
-msgid "None requested"
-msgstr "រក​មិន​ឃើញ"
-
-#: plugins/security-privacy/LockSecurity.qml:139
-#: plugins/security-privacy/LockSecurity.qml:517
-msgid "Change passphrase…"
-msgstr "ប្ដូរ​ឃ្លា​សម្ងាត់..."
-
-#: plugins/security-privacy/LockSecurity.qml:146
-msgid "Switch to swipe"
-msgstr "ប្ដូរ​ដើម្បី​ត្រូវ​អូស"
-
-#: plugins/security-privacy/LockSecurity.qml:150
-msgid "Switch to passphrase"
-msgstr "ប្ដូរ​ទៅ​ឃ្លា​សម្ងាត់"
-
-#: plugins/security-privacy/LockSecurity.qml:161
-msgid "Existing passphrase"
-msgstr "ឃ្លា​សម្ងាត់​ដែល​មាន​ស្រាប់"
-
-#: plugins/security-privacy/LockSecurity.qml:233
-msgid "Choose passphrase"
-msgstr "ជ្រើស​ពាក្យ​សម្ងាត់"
-
-#: plugins/security-privacy/LockSecurity.qml:293
-msgid "Confirm passphrase"
-msgstr "បញ្ជាក់​ឃ្លា​សម្ងាត់"
-
-#: plugins/security-privacy/LockSecurity.qml:351
-msgid "Those passphrases don't match. Try again."
-msgstr "ពាក្យ​សម្ងាត់​ទាំង​នោះ​មិន​ដូច​គ្នា។ ព្យាយាម​ម្ដងទៀត។"
-
-#: plugins/security-privacy/LockSecurity.qml:381
-msgid "Unset"
-msgstr "មិន​កំណត់"
-
-#: plugins/security-privacy/LockSecurity.qml:480
-#, fuzzy
-msgid "Unlock the device using:"
-msgstr "ដោះ​សោ​ទូរស័ព្ទ​ដោយ​ប្រើ៖"
-
-#: plugins/security-privacy/LockSecurity.qml:487
-msgid "Swipe (no security)"
-msgstr "អូស (គ្មាន​សុវត្ថិភាព)"
-
-#: plugins/security-privacy/PhoneLocking.qml:63
-msgid "Passphrase"
-msgstr "ឃ្លាសម្ងាត់"
-
-#: plugins/security-privacy/PageComponent.qml:39
-msgid "Security & Privacy"
-msgstr "សុវត្ថិភាព និង​​ភាព​ឯកជន"
-
-#: plugins/security-privacy/PageComponent.qml:141
-#: plugins/security-privacy/SimPin.qml:37
-#: plugins/security-privacy/SimPin.qml:398
-msgid "SIM PIN"
-msgstr "លេខ​កូដ PIN ស៊ីម"
-
-#: plugins/security-privacy/PageComponent.qml:144
-#: plugins/security-privacy/PageComponent.qml:216
-msgid "On"
-msgstr "បើក"
-
-#: plugins/security-privacy/PageComponent.qml:155
-msgid "Encryption"
-msgstr "ការ​ដាក់​លេខ​កូដ"
-
-#: plugins/security-privacy/PageComponent.qml:165
-msgid ""
-"Encryption protects against access to phone data when the phone is connected "
-"to a PC or other device."
-msgstr "ការ​ដាក់​លេខ​កូដ​គឺ​ការពារ​ពី​ការ​ចូល​ប្រើ​ទិន្នន័យ​ទូរស័ព្ទ ពេល​បាន​តភ្ជាប់​ទៅ PC ឬ​ឧបករណ៍​ផ្សេង។"
-
-#: plugins/security-privacy/PageComponent.qml:170
-msgid "Privacy"
-msgstr "ភាព​ឯកជន"
-
-#: plugins/security-privacy/PageComponent.qml:174
-msgid "Stats on welcome screen"
-msgstr "ស្ថានភាព​លើ​អេក្រង់​ស្វាគមន៍"
-
-#: plugins/security-privacy/PageComponent.qml:184
-msgid "Messages on welcome screen"
-msgstr "សារ​លើអេក្រង់​ស្វាគមន៍"
-
-#: plugins/security-privacy/PhoneLocking.qml:128
-msgid "Sleep locks immediately"
-msgstr "ចាក់​សោ​ដេក​ភ្លាម​ៗ"
-
-#: plugins/security-privacy/PhoneLocking.qml:183
-#, fuzzy
-msgid "Turn on lock security to restrict access when the device is locked."
-msgstr "បើក​សុវត្ថិភាព​ចាក់សោ​ដើម្បី​ដាក់​កម្រិត​ការ​ចូល​ប្រើ ពេល​បាន​ចាក់សោ​ទូរស័ព្ទ។"
-
-#: plugins/security-privacy/PhoneLocking.qml:184
-msgid "Other apps and functions will prompt you to unlock."
-msgstr "មុខងារ និង​កម្មវិធី​ផ្សេង​នឹង​ប្រាប់​អ្នក​ឲ្យ​ដោះ​សោ។"
-
-#: plugins/security-privacy/SimPin.qml:48
-msgid "Change SIM PIN"
-msgstr "ប្ដូរ​លេខ​កូដ PIN ស៊ីម"
-
-#: plugins/security-privacy/SimPin.qml:58
-#: plugins/security-privacy/SimPin.qml:120
-#: plugins/security-privacy/SimPin.qml:224
-#: plugins/security-privacy/SimPin.qml:297
-#, fuzzy
-msgid "No more attempts allowed"
-msgstr "បាន​ឲ្យ​ព្យាយាម %1 ដង។"
-
-#: plugins/security-privacy/SimPin.qml:93
-msgid "Current PIN:"
-msgstr "លេខ​កូដ PIN បច្ចុប្បន្ន៖"
-
-#: plugins/security-privacy/SimPin.qml:135
-msgid "Choose new PIN:"
-msgstr "ជ្រើស​កូដ PIN ថ្មី៖"
-
-#: plugins/security-privacy/SimPin.qml:146
-msgid "Confirm new PIN:"
-msgstr "បញ្ជាក់​លេខ​កូដ PIN ថ្មី៖"
-
-#: plugins/security-privacy/SimPin.qml:168
-msgid "PINs don't match. Try again."
-msgstr "លេខ​កូដ PIN មិន​ផ្គូផ្គង។ ព្យាយាម​ម្ដងទៀត។"
-
-#: plugins/security-privacy/SimPin.qml:213
-msgid "Enter SIM PIN"
-msgstr "បញ្ចូល​លេខ​កូដ PIN ស៊ីម"
-
-#: plugins/security-privacy/SimPin.qml:214
-msgid "Enter Previous SIM PIN"
-msgstr "បញ្ចូល​លេខ​កូដ PIN ស៊ីម​ពីមុន"
-
-#: plugins/security-privacy/SimPin.qml:334
-msgid "Unlock"
-msgstr "ដោះ​សោ"
-
-#: plugins/security-privacy/SimPin.qml:334
-msgid "Lock"
-msgstr "ចាក់សោ"
-
-#: plugins/security-privacy/SimPin.qml:413
-#, fuzzy
-msgid "Unlocked"
-msgstr "ដោះ​សោ"
-
-#: plugins/security-privacy/SimPin.qml:416
-msgid "Change PIN…"
-msgstr "ប្ដូរ​លេខ​កូដ PIN…"
-
-#: plugins/security-privacy/SimPin.qml:427
-#, fuzzy
-msgid "Locked"
-msgstr "ចាក់សោ"
-
-#: plugins/security-privacy/SimPin.qml:431
-#, fuzzy
-msgid "Unlock…"
-msgstr "ដោះ​សោ"
-
-#: plugins/security-privacy/SimPin.qml:445
-#, fuzzy
-msgid ""
-"When a SIM PIN is set, it must be entered to access cellular services after "
-"restarting the device or swapping the SIM."
-msgstr ""
-"ពេល​កំណត់​លេខ​កូដ PIN ស៊ីម, វា​ត្រូវតែ​បាន​បញ្ចូល​ដើម្បី​ដំណើរការ​សេវា​ចល័ត​បន្ទាប់ពី​ចាប់ផ្ដើម​ទូរស័ព្ទ​ឡើងវិញ ឬ​"
-"ពេល​ប្ដូរ​ស៊ីម។"
-
-#: plugins/security-privacy/SimPin.qml:449
-msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
-msgstr "ការ​បញ្ចូល​លេខ​កូដ PIN ខុស​ជា​បន្ត​បន្ទាប់ អាច​នឹង​ចាក់សោ​ស៊ីម​ជា​រៀង​រហូត"
-
-#: plugins/security-privacy/securityprivacy.cpp:406
-msgid "Incorrect passphrase. Try again."
-msgstr "ឃ្លា​សម្ងាត់​មិន​ត្រឹមត្រូវ។ ព្យាយាម​ម្ដងទៀត។"
-
-#: plugins/security-privacy/securityprivacy.cpp:409
-msgid "Could not set security mode"
-msgstr "មិន​អាច​កំណត់​របៀប​សុវត្ថិភាព"
-
-#: plugins/security-privacy/securityprivacy.cpp:432
-msgid "Could not set security display hint"
-msgstr "មិន​អាច​កំណត់​តម្រុយ​ការ​បង្ហាញ​សុវត្ថិភាព"
-
-#: plugins/security-privacy/securityprivacy.cpp:446
-msgid "Authentication token manipulation error"
-msgstr "កំហុស​រៀបចំ​ថូខឹន​ផ្ទៀងផ្ទាត់​ភាព​ត្រឹមត្រូវ"
-
-#: plugins/security-privacy/AppAccess.qml:30
-#: plugins/security-privacy/PageComponent.qml:227
-msgid "App permissions"
-msgstr ""
-
-#: plugins/security-privacy/AppAccess.qml:124
-msgid "Online Accounts…"
-msgstr ""
-
-#: plugins/security-privacy/Location.qml:176
-msgid "Using GPS only (less accurate)"
-msgstr ""
-
-#: plugins/security-privacy/Location.qml:177
-msgid "Using GPS"
-msgstr ""
-
-#: plugins/security-privacy/Location.qml:189
-#, qt-format
-msgid ""
-"Using GPS, anonymized Wi-Fi and cellular network info.<br>By selecting this "
-"option you accept the <a href='%1'>Nokia HERE terms and conditions</a>."
-msgstr ""
-
-#: plugins/security-privacy/Location.qml:190
-#, qt-format
-msgid ""
-"Using GPS and anonymized Wi-Fi info.<br>By selecting this option you accept "
-"the <a href='%1'>Nokia HERE terms and conditions</a>."
-msgstr ""
-
-#: plugins/security-privacy/Location.qml:196
-msgid "Not at all"
-msgstr ""
-
-#: plugins/security-privacy/Location.qml:215
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi and GPS to detect your rough location. Turning off location "
-#| "detection saves battery."
-msgid ""
-"Uses Wi-Fi and GPS to detect your rough location. Turning off location "
-"detection saves battery."
-msgstr "ប្រើ​វ៉ាយហ្វាយ និង​ជីភីអេស​ដើម្បី​រកមើល​ទីតាំង​របស់​អ្នក បិទ​ការ​រក​មើល​ទីតាំង​ដើម្បី​សន្សំ​ថ្មី។."
-
-#: plugins/security-privacy/Location.qml:217
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi (currently off) and GPS to detect your rough location. Turning "
-#| "off location detection saves battery."
-msgid ""
-"Uses Wi-Fi (currently off) and GPS to detect your rough location. Turning "
-"off location detection saves battery."
-msgstr ""
-"ការ​ប្រើ​វ៉ាយហ្វាយ (បច្ចុប្បន្ន​បិទ) ហើយ GPS រក​ឃើញ​ទីតាំង​ពិបាក​របស់​អ្នក។ បិទ​ការ​រក​ឃើញ​ទីតាំង​សន្សំ​ថ្ម។"
-
-#: plugins/security-privacy/Location.qml:219
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi, cell tower locations, and GPS to detect your rough location. "
-#| "Turning off location detection saves battery."
-msgid ""
-"Uses Wi-Fi, cell tower locations, and GPS to detect your rough location. "
-"Turning off location detection saves battery."
-msgstr ""
-"ការ​ប្រើ​វ៉ាយហ្វាយ, ទីតាំង​បង្គោល​​អង់តែន​, និង GPS ដើម្បី​រក​ឃើញ​ទីតាំង​ពិបាក​របស់​អ្នក។ បិទ​ការ​រក​ឃើញ​ទីតាំង​"
-"សន្សំ​ថ្ម។"
-
-#: plugins/security-privacy/Location.qml:221
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi, cell tower locations (no current cellular connection), and GPS "
-#| "to detect your rough location. Turning off location detection saves "
-#| "battery."
-msgid ""
-"Uses Wi-Fi, cell tower locations (no current cellular connection), and GPS "
-"to detect your rough location. Turning off location detection saves battery."
-msgstr ""
-"ប្រើ​វ៉ាយហ្វាយ, ទីតាំង​បង្គោល​អង់តែន (គ្មាន​ការ​តភ្ជាប់​ចល័ត​បច្ចុប្បន្ន), ហើយ GPS រក​ឃើញ​ទីតាំង​ពិបាក​របស់​"
-"អ្នក។ បិទ​ការ​រក​ឃើញ​ទីតាំង​សន្សំ​ថ្ម។"
-
-#: plugins/security-privacy/Location.qml:223
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi (currently off), cell tower locations, and GPS to detect your "
-#| "rough location. Turning off location detection saves battery."
-msgid ""
-"Uses Wi-Fi (currently off), cell tower locations, and GPS to detect your "
-"rough location. Turning off location detection saves battery."
-msgstr ""
-"ការ​ប្រើ​វ៉ាយហ្វាយ (បច្ចុប្បន្ន​បិទ), ទីតាំង​បង្គោល​អង់តែន ហើយ GPS រក​ឃើញ​ទីតាំង​ពិបាក​របស់​អ្នក។ បិទ​ការ​"
-"រក​ឃើញ​ទីតាំង​សន្សំ​ថ្ម។"
-
-#: plugins/security-privacy/Location.qml:225
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi (currently off), cell tower locations (no current cellular "
-#| "connection), and GPS to detect your rough location. Turning off location "
-#| "detection saves battery."
-msgid ""
-"Uses Wi-Fi (currently off), cell tower locations (no current cellular "
-"connection), and GPS to detect your rough location. Turning off location "
-"detection saves battery."
-msgstr ""
-"ការ​ប្រើ​វ៉ាយហ្វាយ (បច្ចុប្បន្ន​បិទ), ទីតាំង​បង្គោល​អង់តែន​ (គ្មាន​ការ​តភ្ជាប់​ចល័ត​បច្ចុប្បន្ន), ហើយ GPS "
-"រក​ឃើញ​ទីតាំង​ពិបាក​របស់​អ្នក។ បិទ​ការ​រក​ឃើញ​ទីតាំង​សន្សំ​ថ្ម។"
-
-#: plugins/security-privacy/LockSecurity.qml:137
-#: plugins/security-privacy/LockSecurity.qml:516
-msgid "Change passcode…"
-msgstr ""
-
-#: plugins/security-privacy/LockSecurity.qml:148
-msgid "Switch to passcode"
-msgstr ""
-
-#: plugins/security-privacy/LockSecurity.qml:159
-msgid "Existing passcode"
-msgstr ""
-
-#: plugins/security-privacy/LockSecurity.qml:231
-msgid "Choose passcode"
-msgstr ""
-
-#: plugins/security-privacy/LockSecurity.qml:291
-msgid "Confirm passcode"
-msgstr ""
-
-#: plugins/security-privacy/LockSecurity.qml:348
-msgid "Those passcodes don't match. Try again."
-msgstr ""
-
-#: plugins/security-privacy/LockSecurity.qml:488
-msgid "Passcode..."
-msgstr ""
-
-#: plugins/security-privacy/LockSecurity.qml:489
-#, fuzzy
-#| msgid "Passphrase"
-msgid "Passphrase..."
-msgstr "ឃ្លាសម្ងាត់"
-
-#: plugins/security-privacy/LockSecurity.qml:538
-msgid "Biometrics:"
-msgstr ""
-
-#: plugins/security-privacy/LockSecurity.qml:543
-#: plugins/security-privacy/PhoneLocking.qml:64
-msgid "Fingerprint"
-msgstr ""
-
-#: plugins/security-privacy/LockSecurity.qml:546
-msgid "No fingerprints set"
-msgstr ""
-
-#: plugins/security-privacy/LockSecurity.qml:563
-msgid "Fingerprint can only be used with passcode or password unlock method"
-msgstr ""
-
-#: plugins/security-privacy/LockSecurity.qml:567
-msgid "Fingerprint ID"
-msgstr ""
-
-#: plugins/security-privacy/PageComponent.qml:131
-#: plugins/security-privacy/PhoneLocking.qml:33
-msgid "Locking and unlocking"
-msgstr ""
-
-#: plugins/security-privacy/PhoneLocking.qml:61
-msgctxt "Unlock with swipe"
-msgid "None"
-msgstr ""
-
-#: plugins/security-privacy/PhoneLocking.qml:62
-msgid "Passcode"
-msgstr ""
-
-#: plugins/security-privacy/PhoneLocking.qml:134
-#, fuzzy
-#| msgid "When locked, allow:"
-msgid "When locked:"
-msgstr "ពេល​បាន​ចាក់សោ, អនុញ្ញាត៖"
-
-#: plugins/security-privacy/PhoneLocking.qml:140
-#, fuzzy
-#| msgid "Launcher"
-msgid "Allow Launcher"
-msgstr "កម្មវិធី​ចាប់ផ្ដើម"
-
-#: plugins/security-privacy/PhoneLocking.qml:154
-#, fuzzy
-#| msgid "Notifications and quick settings"
-msgid "Allow quick settings"
-msgstr "ការ​ជូនដំណឹង និង​ការ​កំណត់​រហ័ស"
-
-#: plugins/security-privacy/PhoneLocking.qml:168
-msgid "Hide notifications content"
-msgstr ""
-
-#: plugins/security-privacy/PincodePrompts.qml:12
-#: plugins/security-privacy/PincodePrompts.qml:17
-msgid "Digits passcode"
-msgstr ""
-
-#: plugins/security-privacy/PincodePrompts.qml:29
-msgid "edit"
-msgstr ""
-
-#: plugins/security-privacy/PincodePrompts.qml:55
-msgid "Default keyboard input"
-msgstr ""
-
-#: plugins/security-privacy/PincodePrompts.qml:55
-msgid "Keyboard prompt"
-msgstr ""
-
-#: plugins/security-privacy/PincodePrompts.qml:56
-msgid "Circle pattern"
-msgstr ""
-
-#: plugins/security-privacy/PincodePrompts.qml:56
-msgid "Click or swipe on digits to unlock"
-msgstr ""
-
-#: plugins/security-privacy/PincodePrompts.qml:78
-msgid "Select pin code prompt:"
-msgstr ""
-
-#: plugins/security-privacy/SimPin.qml:53
-#: plugins/security-privacy/SimPin.qml:219
-#, qt-format
-msgid "Incorrect PIN. %1 attempt remaining."
-msgid_plural "Incorrect PIN. %1 attempts remaining."
-msgstr[0] ""
-msgstr[1] ""
-
-#: plugins/security-privacy/SimPin.qml:115
-#: plugins/security-privacy/SimPin.qml:292
-#, qt-format
-msgid "%1 attempt allowed."
-msgid_plural "%1 attempts allowed."
-msgstr[0] ""
-msgstr[1] ""
-
-#: plugins/security-privacy/here-terms.qml:25
-msgid "Nokia HERE"
-msgstr ""
-
-#: plugins/security-privacy/securityprivacy.cpp:404
-msgid "Incorrect passcode. Try again."
-msgstr ""
+#~ msgid "Apps that have requested access to your microphone"
+#~ msgstr "កម្មវិធី​ដែល​បាន​ស្នើ​ចូល​ប្រើ​មីក្រូហ្វូន​របស់​អ្នក"
 
 #~ msgid "Message received"
 #~ msgstr "បាន​ទទួល​សារ"
@@ -3711,9 +3765,6 @@ msgstr ""
 #~ msgid "Accessibility"
 #~ msgstr "មធ្យោបាយ​ងាយស្រួល"
 
-#~ msgid "accessibility"
-#~ msgstr "ភាព​ងាយស្រួល"
-
 #~ msgid "a11y"
 #~ msgstr "a11y"
 
@@ -3722,15 +3773,6 @@ msgstr ""
 
 #~ msgid "mobile"
 #~ msgstr "ចល័ត"
-
-#~ msgid "gsm"
-#~ msgstr "gsm"
-
-#~ msgid "security"
-#~ msgstr "សុវត្ថិភាព"
-
-#~ msgid "privacy"
-#~ msgstr "ភាព​ឯកជន"
 
 #~ msgid "Updates available"
 #~ msgstr "មាន​បច្ចុប្បន្នភាព"

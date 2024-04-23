@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-01-23 18:34+0000\n"
+"POT-Creation-Date: 2024-04-23 07:32+0000\n"
 "PO-Revision-Date: 2023-10-18 05:49+0000\n"
 "Last-Translator: Serhii Horichenko <m@sgg.im>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -117,9 +117,9 @@ msgstr "Последнее обновление"
 
 #: plugins/about/PageComponent.qml:182 plugins/battery/PageComponent.qml:351
 #: plugins/battery/PageComponent.qml:369 plugins/battery/SleepValues.qml:116
-#: plugins/wifi/NetworkDetails.qml:67
 #: plugins/security-privacy/PhoneLocking.qml:97
 #: plugins/security-privacy/PhoneLocking.qml:115
+#: plugins/wifi/NetworkDetails.qml:67
 msgid "Never"
 msgstr "Никогда"
 
@@ -266,11 +266,11 @@ msgstr "Неизвестное название"
 #: plugins/language/DisplayLanguage.qml:46
 #: plugins/language/RebootNecessary.qml:48 plugins/printing/AddPrinter.qml:41
 #: plugins/reset/EraseEverything.qml:55 plugins/reset/ResetAllSettings.qml:39
-#: plugins/reset/ResetLauncherHome.qml:56 plugins/time-date/TimePicker.qml:76
-#: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:887
+#: plugins/reset/ResetLauncherHome.qml:56
 #: plugins/security-privacy/LockSecurity.qml:365
 #: plugins/security-privacy/SimPin.qml:179
-#: plugins/security-privacy/SimPin.qml:318
+#: plugins/security-privacy/SimPin.qml:318 plugins/time-date/TimePicker.qml:76
+#: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:887
 msgid "Cancel"
 msgstr "Отмена"
 
@@ -347,8 +347,9 @@ msgstr "Выберите приложение"
 msgid "Preview"
 msgstr "Просмотреть"
 
-#: plugins/background/Preview.qml:58 plugins/time-date/TimePicker.qml:85
+#: plugins/background/Preview.qml:58
 #: plugins/security-privacy/LockSecurity.qml:386
+#: plugins/time-date/TimePicker.qml:85
 msgid "Set"
 msgstr "Выбрать"
 
@@ -486,7 +487,7 @@ msgstr "Wi-Fi используется для точки доступа"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
 #: plugins/battery/PageComponent.qml:397 plugins/wifi/PageComponent.qml:28
-#: plugin-strings.generated.js:318
+#: plugin-strings.generated.js:342
 msgid "Wi-Fi"
 msgstr "Wi-Fi"
 
@@ -641,7 +642,6 @@ msgid "Printer"
 msgstr "Принтер"
 
 #: plugins/bluetooth/DevicePage.qml:61
-#: plugins/security-privacy/AppAccess.qml:76
 msgid "Camera"
 msgstr "Камера"
 
@@ -1327,7 +1327,7 @@ msgstr "Список уведомлений"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
 #: plugins/notifications/ClickAppsSoundsNotify.qml:30
-#: plugins/sound/PageComponent.qml:39 plugin-strings.generated.js:272
+#: plugins/sound/PageComponent.qml:39 plugin-strings.generated.js:296
 msgid "Sound"
 msgstr "Звук"
 
@@ -1430,7 +1430,6 @@ msgstr "Дополнительно"
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
-#: plugins/security-privacy/AppAccess.qml:82
 #: plugins/security-privacy/Location.qml:35
 #: plugins/security-privacy/PageComponent.qml:208
 msgid "Location"
@@ -1717,6 +1716,478 @@ msgstr "Собственная мелодия вызова"
 msgid "Choose from"
 msgstr "Выберите из"
 
+#: plugins/security-privacy/securityprivacy.cpp:404
+msgid "Incorrect passcode. Try again."
+msgstr "Неправильный код. Попробуйте ещё раз."
+
+#: plugins/security-privacy/securityprivacy.cpp:406
+msgid "Incorrect passphrase. Try again."
+msgstr "Неправильная кодовая фраза. Попробуйте ещё раз."
+
+#: plugins/security-privacy/securityprivacy.cpp:409
+msgid "Could not set security mode"
+msgstr "Не удалось установить режим безопасности"
+
+#: plugins/security-privacy/securityprivacy.cpp:432
+msgid "Could not set security display hint"
+msgstr "Не удалось настроить экранную подсказку"
+
+#: plugins/security-privacy/securityprivacy.cpp:446
+msgid "Authentication token manipulation error"
+msgstr "Ошибка при операциях с маркером проверки подлинности"
+
+#: plugins/security-privacy/Location.qml:97
+msgid "Let the device detect your location:"
+msgstr "Разрешить устройству определять ваше местоположение:"
+
+#: plugins/security-privacy/Location.qml:176
+msgid "Using GPS only (less accurate)"
+msgstr "Используя только GPS (пониженная точность)"
+
+#: plugins/security-privacy/Location.qml:177
+msgid "Using GPS"
+msgstr "Используя GPS"
+
+#: plugins/security-privacy/Location.qml:189
+#, qt-format
+msgid ""
+"Using GPS, anonymized Wi-Fi and cellular network info.<br>By selecting this "
+"option you accept the <a href='%1'>Nokia HERE terms and conditions</a>."
+msgstr ""
+"Используя GPS, анонимизированную информацию Wi-Fi и мобильных сетей."
+"<br>Выбирая эту опцию вы соглашаетесь с <a href='%1'>Условиями использования "
+"Nokia HERE</a>."
+
+#: plugins/security-privacy/Location.qml:190
+#, qt-format
+msgid ""
+"Using GPS and anonymized Wi-Fi info.<br>By selecting this option you accept "
+"the <a href='%1'>Nokia HERE terms and conditions</a>."
+msgstr ""
+"Используя GPS и анонимизированную информацию Wi-Fi.<br>Выбирая эту опцию вы "
+"соглашаетесь с <a href='%1'>Условиями использования Nokia HERE</a>."
+
+#: plugins/security-privacy/Location.qml:196
+msgid "Not at all"
+msgstr "Нет"
+
+#: plugins/security-privacy/Location.qml:213
+msgid ""
+"Uses GPS to detect your rough location. When off, GPS turns off to save "
+"battery."
+msgstr ""
+"Использует GPS/ГЛОНАСС для определения вашего местоположения. Когда "
+"устройство отключено, GPS отключается для сохранения заряда батареи."
+
+#: plugins/security-privacy/Location.qml:215
+msgid ""
+"Uses Wi-Fi and GPS to detect your rough location. Turning off location "
+"detection saves battery."
+msgstr ""
+"Использует Wi-Fi и GPS/ГЛОНАСС для определения вашей вашего местоположения. "
+"Отключение этой опции позволяет продлить жизнь батареи."
+
+#: plugins/security-privacy/Location.qml:217
+msgid ""
+"Uses Wi-Fi (currently off) and GPS to detect your rough location. Turning "
+"off location detection saves battery."
+msgstr ""
+"Использует Wi-Fi (на данный момент устройство не подключено к какой-либо "
+"сети) и GPS/ГЛОНАСС для определения вашей вашего местоположения. Отключение "
+"этой опции позволяет продлить жизнь батареи."
+
+#: plugins/security-privacy/Location.qml:219
+msgid ""
+"Uses Wi-Fi, cell tower locations, and GPS to detect your rough location. "
+"Turning off location detection saves battery."
+msgstr ""
+"Использует Wi-Fi, данные сотового оператора и GPS/ГЛОНАСС для определения "
+"вашей локации. Отключение этой опции позволяет продлить жизнь батареи."
+
+#: plugins/security-privacy/Location.qml:221
+msgid ""
+"Uses Wi-Fi, cell tower locations (no current cellular connection), and GPS "
+"to detect your rough location. Turning off location detection saves battery."
+msgstr ""
+"Использует Wi-Fi, данные сотового оператора (на данный момент соединения "
+"нет) и GPS/ГЛОНАСС для определения вашей локации. Отключение этой опции "
+"позволяет продлить жизнь батареи."
+
+#: plugins/security-privacy/Location.qml:223
+msgid ""
+"Uses Wi-Fi (currently off), cell tower locations, and GPS to detect your "
+"rough location. Turning off location detection saves battery."
+msgstr ""
+"Использует Wi-Fi (сейчас он отключен), данные сотового оператора и GPS/"
+"ГЛОНАСС для определения вашей локации. Отключение этой опции позволяет "
+"продлить жизнь батареи."
+
+#: plugins/security-privacy/Location.qml:225
+msgid ""
+"Uses Wi-Fi (currently off), cell tower locations (no current cellular "
+"connection), and GPS to detect your rough location. Turning off location "
+"detection saves battery."
+msgstr ""
+"Использует Wi-Fi (сейчас он отключен), данные сотового оператора (на данный "
+"момент соединения нет) и GPS/ГЛОНАСС для определения вашей локации. "
+"Отключение этой опции позволяет продлить жизнь батареи."
+
+#: plugins/security-privacy/Location.qml:232
+msgid "Let apps access this location:"
+msgstr "Разрешить приложениям доступ к местоположению:"
+
+#: plugins/security-privacy/Location.qml:255
+msgid "None requested"
+msgstr "Не обнаружено"
+
+#: plugins/security-privacy/PincodePrompts.qml:12
+#: plugins/security-privacy/PincodePrompts.qml:17
+msgid "Digits passcode"
+msgstr "Цифровой код"
+
+#: plugins/security-privacy/PincodePrompts.qml:29
+msgid "edit"
+msgstr "редактировать"
+
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Keyboard prompt"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Default keyboard input"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Circle pattern"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Click or swipe on digits to unlock"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:78
+msgid "Select pin code prompt:"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugins/security-privacy/PageComponent.qml:39
+#: plugin-strings.generated.js:272
+msgid "Security & Privacy"
+msgstr "Безопасность и Конфиденциальность"
+
+#: plugins/security-privacy/PageComponent.qml:125
+#: plugins/wifi/OtherNetwork.qml:305
+msgid "Security"
+msgstr "Безопасность"
+
+#: plugins/security-privacy/PageComponent.qml:131
+#: plugins/security-privacy/PhoneLocking.qml:33
+msgid "Locking and unlocking"
+msgstr "Блокирование и разблокирование"
+
+#: plugins/security-privacy/PageComponent.qml:141
+#: plugins/security-privacy/SimPin.qml:37
+#: plugins/security-privacy/SimPin.qml:398
+msgid "SIM PIN"
+msgstr "ПИН-код SIM-карты"
+
+#: plugins/security-privacy/PageComponent.qml:144
+#: plugins/security-privacy/PageComponent.qml:216
+msgid "On"
+msgstr "Включено"
+
+#: plugins/security-privacy/PageComponent.qml:148
+#: plugins/security-privacy/PageComponent.qml:216
+msgid "Off"
+msgstr "Выключить"
+
+#: plugins/security-privacy/PageComponent.qml:155
+msgid "Encryption"
+msgstr "Шифрование"
+
+#: plugins/security-privacy/PageComponent.qml:165
+msgid ""
+"Encryption protects against access to phone data when the phone is connected "
+"to a PC or other device."
+msgstr ""
+"Шифрование защищает от доступа к данным телефона, когда телефон подключен к "
+"компьютеру или другому устройству."
+
+#: plugins/security-privacy/PageComponent.qml:170
+msgid "Privacy"
+msgstr "Конфиденциальность"
+
+#: plugins/security-privacy/PageComponent.qml:174
+msgid "Stats on welcome screen"
+msgstr "Статистика на домашнем экране"
+
+#: plugins/security-privacy/PageComponent.qml:184
+msgid "Messages on welcome screen"
+msgstr "Сообщения на экране приветствия"
+
+#: plugins/security-privacy/PageComponent.qml:227
+#: plugins/security-privacy/AppAccess.qml:30
+msgid "App permissions"
+msgstr "Разрешения приложений"
+
+#: plugins/security-privacy/AppAccess.qml:70
+msgid "Apps that you have granted access to:"
+msgstr "Приложения, которым вы предоставили доступ к:"
+
+#: plugins/security-privacy/AppAccess.qml:103
+#, qt-format
+msgid "%1/%2"
+msgstr "%1/%2"
+
+#: plugins/security-privacy/AppAccess.qml:104
+msgid "0"
+msgstr "0"
+
+#: plugins/security-privacy/AppAccess.qml:119
+msgid "Apps may also request access to online accounts."
+msgstr "Приложения могут также запрашивать доступ к сетевым учётным записям."
+
+#: plugins/security-privacy/AppAccess.qml:124
+msgid "Online Accounts…"
+msgstr "Сетевые учётные записи…"
+
+#: plugins/security-privacy/LockSecurity.qml:137
+#: plugins/security-privacy/LockSecurity.qml:516
+msgid "Change passcode…"
+msgstr "Изменение секретного кода…"
+
+#: plugins/security-privacy/LockSecurity.qml:139
+#: plugins/security-privacy/LockSecurity.qml:517
+msgid "Change passphrase…"
+msgstr "Изменить кодовую фразу…"
+
+#: plugins/security-privacy/LockSecurity.qml:146
+msgid "Switch to swipe"
+msgstr "Использовать сдвиг"
+
+#: plugins/security-privacy/LockSecurity.qml:148
+msgid "Switch to passcode"
+msgstr "Перейти на код"
+
+#: plugins/security-privacy/LockSecurity.qml:150
+msgid "Switch to passphrase"
+msgstr "Переключить на кодовую фразу"
+
+#: plugins/security-privacy/LockSecurity.qml:159
+msgid "Existing passcode"
+msgstr "Существующий код"
+
+#: plugins/security-privacy/LockSecurity.qml:161
+msgid "Existing passphrase"
+msgstr "Текущая кодовая фраза"
+
+#: plugins/security-privacy/LockSecurity.qml:231
+msgid "Choose passcode"
+msgstr "Выбрать код"
+
+#: plugins/security-privacy/LockSecurity.qml:233
+msgid "Choose passphrase"
+msgstr "Введите кодовую фразу"
+
+#: plugins/security-privacy/LockSecurity.qml:291
+msgid "Confirm passcode"
+msgstr "Подтвердить код"
+
+#: plugins/security-privacy/LockSecurity.qml:293
+msgid "Confirm passphrase"
+msgstr "Подтвердите кодовую фразу"
+
+#: plugins/security-privacy/LockSecurity.qml:348
+msgid "Those passcodes don't match. Try again."
+msgstr "Коды не совпадают. Попробуйте снова."
+
+#: plugins/security-privacy/LockSecurity.qml:351
+msgid "Those passphrases don't match. Try again."
+msgstr "Кодовые фразы не совпадают. Попробуйте еще раз."
+
+#: plugins/security-privacy/LockSecurity.qml:381
+msgid "Unset"
+msgstr "Отключить"
+
+#: plugins/security-privacy/LockSecurity.qml:480
+msgid "Unlock the device using:"
+msgstr "Разблокировать устройство с помощью:"
+
+#: plugins/security-privacy/LockSecurity.qml:487
+msgid "Swipe (no security)"
+msgstr "Сдвиг (не обеспечивает безопасность)"
+
+#: plugins/security-privacy/LockSecurity.qml:488
+msgid "Passcode..."
+msgstr "Секретный код..."
+
+#: plugins/security-privacy/LockSecurity.qml:489
+msgid "Passphrase..."
+msgstr "Пароль-фраза..."
+
+#: plugins/security-privacy/LockSecurity.qml:538
+msgid "Biometrics:"
+msgstr ""
+
+#: plugins/security-privacy/LockSecurity.qml:543
+#: plugins/security-privacy/PhoneLocking.qml:64
+msgid "Fingerprint"
+msgstr "Отпечаток пальца"
+
+#: plugins/security-privacy/LockSecurity.qml:546
+msgid "No fingerprints set"
+msgstr "Отпечатков пальца не установлено"
+
+#: plugins/security-privacy/LockSecurity.qml:563
+msgid "Fingerprint can only be used with passcode or password unlock method"
+msgstr ""
+"Отпечаток пальца может быть использован только с парольным или кодовым "
+"способом разблокировки"
+
+#: plugins/security-privacy/LockSecurity.qml:567
+msgid "Fingerprint ID"
+msgstr "Идентификатор отпечатка пальца"
+
+#: plugins/security-privacy/here-terms.qml:25
+msgid "Nokia HERE"
+msgstr "Nokia HERE"
+
+#: plugins/security-privacy/SimPin.qml:48
+msgid "Change SIM PIN"
+msgstr "Сменить ПИН-код SIM-карты"
+
+#: plugins/security-privacy/SimPin.qml:53
+#: plugins/security-privacy/SimPin.qml:219
+#, qt-format
+msgid "Incorrect PIN. %1 attempt remaining."
+msgid_plural "Incorrect PIN. %1 attempts remaining."
+msgstr[0] "Неверный ПИН. Осталась %1 попытка."
+msgstr[1] "Неверный ПИН. Осталось %1 попытки."
+msgstr[2] "Неверный ПИН. Осталось %1 попыток."
+
+#: plugins/security-privacy/SimPin.qml:58
+#: plugins/security-privacy/SimPin.qml:120
+#: plugins/security-privacy/SimPin.qml:224
+#: plugins/security-privacy/SimPin.qml:297
+msgid "No more attempts allowed"
+msgstr "Превышено количество разрешённых попыток"
+
+#: plugins/security-privacy/SimPin.qml:93
+msgid "Current PIN:"
+msgstr "Текущий ПИН-код:"
+
+#: plugins/security-privacy/SimPin.qml:115
+#: plugins/security-privacy/SimPin.qml:292
+#, qt-format
+msgid "%1 attempt allowed."
+msgid_plural "%1 attempts allowed."
+msgstr[0] "Допускается %1 попытка."
+msgstr[1] "Допускается %1 попытки."
+msgstr[2] "Допускается %1 попыток."
+
+#: plugins/security-privacy/SimPin.qml:135
+msgid "Choose new PIN:"
+msgstr "Введите новый ПИН-код:"
+
+#: plugins/security-privacy/SimPin.qml:146
+msgid "Confirm new PIN:"
+msgstr "Подтвердите новый ПИН-код:"
+
+#: plugins/security-privacy/SimPin.qml:168
+msgid "PINs don't match. Try again."
+msgstr "ПИН-коды не совпадают. Попробуйте ещё раз."
+
+#: plugins/security-privacy/SimPin.qml:213
+msgid "Enter SIM PIN"
+msgstr "Введите ПИН-код SIM-карты"
+
+#: plugins/security-privacy/SimPin.qml:214
+msgid "Enter Previous SIM PIN"
+msgstr "Введите предыдущий ПИН-код SIM-карты"
+
+#: plugins/security-privacy/SimPin.qml:334
+msgid "Unlock"
+msgstr "Разблокировать"
+
+#: plugins/security-privacy/SimPin.qml:334
+msgid "Lock"
+msgstr "Заблокировать"
+
+#: plugins/security-privacy/SimPin.qml:413
+msgid "Unlocked"
+msgstr "Разблокировано"
+
+#: plugins/security-privacy/SimPin.qml:416
+msgid "Change PIN…"
+msgstr "Смена PIN-кода…"
+
+#: plugins/security-privacy/SimPin.qml:427
+msgid "Locked"
+msgstr "Заблокировано"
+
+#: plugins/security-privacy/SimPin.qml:431
+msgid "Unlock…"
+msgstr "Разблокировать…"
+
+#: plugins/security-privacy/SimPin.qml:445
+msgid ""
+"When a SIM PIN is set, it must be entered to access cellular services after "
+"restarting the device or swapping the SIM."
+msgstr ""
+"Когда PIN-код SIM-карты установлен, он должен быть введен для доступа к "
+"сотовой сети после перезапуска телефона или смены SIM-карты."
+
+#: plugins/security-privacy/SimPin.qml:449
+msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
+msgstr ""
+"Неоднократный ввод неправильного PIN-кода может заблокировать SIM-карту "
+"навсегда."
+
+#: plugins/security-privacy/PhoneLocking.qml:62
+msgid "Passcode"
+msgstr "Секретный код"
+
+#: plugins/security-privacy/PhoneLocking.qml:63
+msgid "Passphrase"
+msgstr "Пароль-фраза"
+
+#: plugins/security-privacy/PhoneLocking.qml:128
+msgid "Sleep locks immediately"
+msgstr "Блокировка при выключении экрана"
+
+#: plugins/security-privacy/PhoneLocking.qml:134
+#, fuzzy
+#| msgid "When locked, allow:"
+msgid "When locked:"
+msgstr "Разрешить на заблокированном:"
+
+#: plugins/security-privacy/PhoneLocking.qml:140
+#, fuzzy
+#| msgid "Launcher"
+msgid "Allow Launcher"
+msgstr "Панель запуска"
+
+#: plugins/security-privacy/PhoneLocking.qml:154
+#, fuzzy
+#| msgid "Notifications and quick settings"
+msgid "Allow quick settings"
+msgstr "Уведомления и быстрые настройки"
+
+#: plugins/security-privacy/PhoneLocking.qml:168
+msgid "Hide notifications content"
+msgstr ""
+
+#: plugins/security-privacy/PhoneLocking.qml:183
+msgid "Turn on lock security to restrict access when the device is locked."
+msgstr ""
+"Включите блокировку с паролем для ограничения доступа, когда устройство "
+"заблокировано."
+
+#: plugins/security-privacy/PhoneLocking.qml:184
+#, fuzzy
+msgid "Other apps and functions will prompt you to unlock."
+msgstr "Другие приложения и функции запросят у вас разблокировать.\n"
+
 #: plugins/time-date/ChooseTimeZone.qml:30
 msgid "Time zone"
 msgstr "Часовой пояс"
@@ -1744,7 +2215,7 @@ msgid "No matching place"
 msgstr "Нет подходящих результатов"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
-#: plugins/time-date/PageComponent.qml:31 plugin-strings.generated.js:290
+#: plugins/time-date/PageComponent.qml:31 plugin-strings.generated.js:314
 msgid "Time and Date"
 msgstr "Время и дата"
 
@@ -1769,7 +2240,7 @@ msgid "Date"
 msgstr "Дата"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
-#: plugins/vpn/PageComponent.qml:31 plugin-strings.generated.js:300
+#: plugins/vpn/PageComponent.qml:31 plugin-strings.generated.js:324
 msgid "VPN"
 msgstr "VPN"
 
@@ -1972,11 +2443,6 @@ msgstr "Имя сети"
 #: plugins/wifi/OtherNetwork.qml:296
 msgid "SSID"
 msgstr "SSID"
-
-#: plugins/wifi/OtherNetwork.qml:305
-#: plugins/security-privacy/PageComponent.qml:125
-msgid "Security"
-msgstr "Безопасность"
 
 #: plugins/wifi/OtherNetwork.qml:317
 msgid "WPA & WPA2 Personal"
@@ -2204,8 +2670,8 @@ msgstr "серийный номер"
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:18 plugin-strings.generated.js:314
-#: plugin-strings.generated.js:336
+#: plugin-strings.generated.js:18 plugin-strings.generated.js:338
+#: plugin-strings.generated.js:360
 msgid "address"
 msgstr "адрес"
 
@@ -2325,7 +2791,9 @@ msgstr "ожидание"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:68 plugin-strings.generated.js:228
+#: plugin-strings.generated.js:278
 msgid "lock"
 msgstr "блокировкa"
 
@@ -2371,23 +2839,23 @@ msgstr "гарнитура"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:90 plugin-strings.generated.js:322
+#: plugin-strings.generated.js:90 plugin-strings.generated.js:346
 msgid "wireless"
 msgstr "беспроводная"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:92 plugin-strings.generated.js:304
-#: plugin-strings.generated.js:328
+#: plugin-strings.generated.js:92 plugin-strings.generated.js:328
+#: plugin-strings.generated.js:352
 msgid "connect"
 msgstr "подключить"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:94 plugin-strings.generated.js:306
-#: plugin-strings.generated.js:330
+#: plugin-strings.generated.js:94 plugin-strings.generated.js:330
+#: plugin-strings.generated.js:354
 msgid "disconnect"
 msgstr "отключить"
 
@@ -2417,7 +2885,7 @@ msgstr "экран"
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
 #: plugin-strings.generated.js:106 plugin-strings.generated.js:150
-#: plugin-strings.generated.js:298
+#: plugin-strings.generated.js:322
 msgid "automatic"
 msgstr "автоматический"
 
@@ -2476,7 +2944,7 @@ msgstr "автономно"
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
 #: plugin-strings.generated.js:128 plugin-strings.generated.js:136
-#: plugin-strings.generated.js:302 plugin-strings.generated.js:320
+#: plugin-strings.generated.js:326 plugin-strings.generated.js:344
 msgid "network"
 msgstr "сеть"
 
@@ -2502,7 +2970,7 @@ msgstr "язык"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:146 plugin-strings.generated.js:286
+#: plugin-strings.generated.js:146 plugin-strings.generated.js:310
 msgid "keyboard"
 msgstr "клавиатура"
 
@@ -2759,578 +3227,157 @@ msgstr "очистить"
 msgid "restore"
 msgstr "восстановить"
 
-#. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:274
+msgid "security"
+msgstr "безопасность"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:276
+msgid "privacy"
+msgstr "конфиденциальность"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:280
+msgid "sim"
+msgstr "sim"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:282
+msgid "pin"
+msgstr "пин"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:284
+msgid "code"
+msgstr "код"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:286
+msgid "password"
+msgstr "пароль"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:288
+msgid "passphrase"
+msgstr "кодовая фраза"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:290
+msgid "swipe"
+msgstr "сдвиг"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:292
+msgid "allow"
+msgstr "разрешить"
+
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugin-strings.generated.js:294
+msgid "access"
+msgstr "доступ"
+
+#. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
+#: plugin-strings.generated.js:298
 msgid "sound"
 msgstr "звук"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:276
+#: plugin-strings.generated.js:300
 msgid "silent"
 msgstr "тихий"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:278
+#: plugin-strings.generated.js:302
 msgid "ringtone"
 msgstr "рингтон"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:280
+#: plugin-strings.generated.js:304
 msgid "vibrate"
 msgstr "вибрация"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:282
+#: plugin-strings.generated.js:306
 msgid "dialpad"
 msgstr "клавиатура"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:284
+#: plugin-strings.generated.js:308
 msgid "message"
 msgstr "сообщение"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:288
+#: plugin-strings.generated.js:312
 msgid "volume"
 msgstr "громкость"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
-#: plugin-strings.generated.js:292
+#: plugin-strings.generated.js:316
 msgid "time"
 msgstr "время"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
-#: plugin-strings.generated.js:294
+#: plugin-strings.generated.js:318
 msgid "date"
 msgstr "дата"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
-#: plugin-strings.generated.js:296
+#: plugin-strings.generated.js:320
 msgid "timezone"
 msgstr "часовая зона"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
-#: plugin-strings.generated.js:308
+#: plugin-strings.generated.js:332
 msgid "vpn"
 msgstr "vpn"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
-#: plugin-strings.generated.js:310
+#: plugin-strings.generated.js:334
 msgid "openvpn"
 msgstr "openvpn"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:312 plugin-strings.generated.js:334
+#: plugin-strings.generated.js:336 plugin-strings.generated.js:358
 msgid "ip"
 msgstr "ip"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
-#: plugin-strings.generated.js:316
+#: plugin-strings.generated.js:340
 msgid "routing"
 msgstr "маршрутизация"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:324
+#: plugin-strings.generated.js:348
 msgid "wifi"
 msgstr "wifi"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:326
+#: plugin-strings.generated.js:350
 msgid "WiFi"
 msgstr "WiFi"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:332
+#: plugin-strings.generated.js:356
 msgid "hidden"
 msgstr "скрытые"
 
-#: plugins/security-privacy/PageComponent.qml:148
-#: plugins/security-privacy/PageComponent.qml:216
-msgid "Off"
-msgstr "Выключить"
+#~ msgid "Apps that have requested access to your camera"
+#~ msgstr "Приложения, запросившие доступ к камере"
 
-#: plugins/security-privacy/AppAccess.qml:30
-#: plugins/security-privacy/PageComponent.qml:227
-msgid "App permissions"
-msgstr "Разрешения приложений"
+#~ msgid "Apps that have requested access to your location"
+#~ msgstr "Приложения, запросившие доступ информации о местоположении"
 
-#: plugins/security-privacy/AppAccess.qml:70
-msgid "Apps that you have granted access to:"
-msgstr "Приложения, которым вы предоставили доступ к:"
+#~ msgid "Microphone"
+#~ msgstr "Микрофон"
 
-#: plugins/security-privacy/AppAccess.qml:77
-msgid "Apps that have requested access to your camera"
-msgstr "Приложения, запросившие доступ к камере"
+#~ msgid "Apps that have requested access to your microphone"
+#~ msgstr "Приложения, запросившие доступ к микрофону"
 
-#: plugins/security-privacy/AppAccess.qml:83
-msgid "Apps that have requested access to your location"
-msgstr "Приложения, запросившие доступ информации о местоположении"
-
-#: plugins/security-privacy/AppAccess.qml:88
-msgid "Microphone"
-msgstr "Микрофон"
-
-#: plugins/security-privacy/AppAccess.qml:89
-msgid "Apps that have requested access to your microphone"
-msgstr "Приложения, запросившие доступ к микрофону"
-
-#: plugins/security-privacy/AppAccess.qml:103
-#, qt-format
-msgid "%1/%2"
-msgstr "%1/%2"
-
-#: plugins/security-privacy/AppAccess.qml:104
-msgid "0"
-msgstr "0"
-
-#: plugins/security-privacy/AppAccess.qml:119
-msgid "Apps may also request access to online accounts."
-msgstr "Приложения могут также запрашивать доступ к сетевым учётным записям."
-
-#: plugins/security-privacy/AppAccess.qml:124
-msgid "Online Accounts…"
-msgstr "Сетевые учётные записи…"
-
-#: plugins/security-privacy/here-terms.qml:25
-msgid "Nokia HERE"
-msgstr "Nokia HERE"
-
-#: plugins/security-privacy/Location.qml:97
-msgid "Let the device detect your location:"
-msgstr "Разрешить устройству определять ваше местоположение:"
-
-#: plugins/security-privacy/Location.qml:176
-msgid "Using GPS only (less accurate)"
-msgstr "Используя только GPS (пониженная точность)"
-
-#: plugins/security-privacy/Location.qml:177
-msgid "Using GPS"
-msgstr "Используя GPS"
-
-#: plugins/security-privacy/Location.qml:189
-#, qt-format
-msgid ""
-"Using GPS, anonymized Wi-Fi and cellular network info.<br>By selecting this "
-"option you accept the <a href='%1'>Nokia HERE terms and conditions</a>."
-msgstr ""
-"Используя GPS, анонимизированную информацию Wi-Fi и мобильных сетей."
-"<br>Выбирая эту опцию вы соглашаетесь с <a href='%1'>Условиями использования "
-"Nokia HERE</a>."
-
-#: plugins/security-privacy/Location.qml:190
-#, qt-format
-msgid ""
-"Using GPS and anonymized Wi-Fi info.<br>By selecting this option you accept "
-"the <a href='%1'>Nokia HERE terms and conditions</a>."
-msgstr ""
-"Используя GPS и анонимизированную информацию Wi-Fi.<br>Выбирая эту опцию вы "
-"соглашаетесь с <a href='%1'>Условиями использования Nokia HERE</a>."
-
-#: plugins/security-privacy/Location.qml:196
-msgid "Not at all"
-msgstr "Нет"
-
-#: plugins/security-privacy/Location.qml:213
-msgid ""
-"Uses GPS to detect your rough location. When off, GPS turns off to save "
-"battery."
-msgstr ""
-"Использует GPS/ГЛОНАСС для определения вашего местоположения. Когда "
-"устройство отключено, GPS отключается для сохранения заряда батареи."
-
-#: plugins/security-privacy/Location.qml:232
-msgid "Let apps access this location:"
-msgstr "Разрешить приложениям доступ к местоположению:"
-
-#: plugins/security-privacy/Location.qml:255
-msgid "None requested"
-msgstr "Не обнаружено"
-
-#: plugins/security-privacy/LockSecurity.qml:137
-#: plugins/security-privacy/LockSecurity.qml:516
-msgid "Change passcode…"
-msgstr "Изменение секретного кода…"
-
-#: plugins/security-privacy/LockSecurity.qml:139
-#: plugins/security-privacy/LockSecurity.qml:517
-msgid "Change passphrase…"
-msgstr "Изменить кодовую фразу…"
-
-#: plugins/security-privacy/LockSecurity.qml:146
-msgid "Switch to swipe"
-msgstr "Использовать сдвиг"
-
-#: plugins/security-privacy/LockSecurity.qml:148
-msgid "Switch to passcode"
-msgstr "Перейти на код"
-
-#: plugins/security-privacy/LockSecurity.qml:150
-msgid "Switch to passphrase"
-msgstr "Переключить на кодовую фразу"
-
-#: plugins/security-privacy/LockSecurity.qml:159
-msgid "Existing passcode"
-msgstr "Существующий код"
-
-#: plugins/security-privacy/LockSecurity.qml:161
-msgid "Existing passphrase"
-msgstr "Текущая кодовая фраза"
-
-#: plugins/security-privacy/LockSecurity.qml:231
-msgid "Choose passcode"
-msgstr "Выбрать код"
-
-#: plugins/security-privacy/LockSecurity.qml:233
-msgid "Choose passphrase"
-msgstr "Введите кодовую фразу"
-
-#: plugins/security-privacy/LockSecurity.qml:291
-msgid "Confirm passcode"
-msgstr "Подтвердить код"
-
-#: plugins/security-privacy/LockSecurity.qml:293
-msgid "Confirm passphrase"
-msgstr "Подтвердите кодовую фразу"
-
-#: plugins/security-privacy/LockSecurity.qml:348
-msgid "Those passcodes don't match. Try again."
-msgstr "Коды не совпадают. Попробуйте снова."
-
-#: plugins/security-privacy/LockSecurity.qml:351
-msgid "Those passphrases don't match. Try again."
-msgstr "Кодовые фразы не совпадают. Попробуйте еще раз."
-
-#: plugins/security-privacy/LockSecurity.qml:381
-msgid "Unset"
-msgstr "Отключить"
-
-#: plugins/security-privacy/LockSecurity.qml:480
-msgid "Unlock the device using:"
-msgstr "Разблокировать устройство с помощью:"
-
-#: plugins/security-privacy/LockSecurity.qml:487
-msgid "Swipe (no security)"
-msgstr "Сдвиг (не обеспечивает безопасность)"
-
-#: plugins/security-privacy/PhoneLocking.qml:63
-msgid "Passphrase"
-msgstr "Пароль-фраза"
-
-#: plugins/security-privacy/LockSecurity.qml:543
-#: plugins/security-privacy/PhoneLocking.qml:64
-msgid "Fingerprint"
-msgstr "Отпечаток пальца"
-
-#: plugins/security-privacy/PageComponent.qml:39
-msgid "Security & Privacy"
-msgstr "Безопасность и Конфиденциальность"
-
-#: plugins/security-privacy/LockSecurity.qml:567
-msgid "Fingerprint ID"
-msgstr "Идентификатор отпечатка пальца"
-
-#: plugins/security-privacy/PageComponent.qml:131
-#: plugins/security-privacy/PhoneLocking.qml:33
-msgid "Locking and unlocking"
-msgstr "Блокирование и разблокирование"
-
-#: plugins/security-privacy/PageComponent.qml:141
-#: plugins/security-privacy/SimPin.qml:37
-#: plugins/security-privacy/SimPin.qml:398
-msgid "SIM PIN"
-msgstr "ПИН-код SIM-карты"
-
-#: plugins/security-privacy/PageComponent.qml:144
-#: plugins/security-privacy/PageComponent.qml:216
-msgid "On"
-msgstr "Включено"
-
-#: plugins/security-privacy/PageComponent.qml:155
-msgid "Encryption"
-msgstr "Шифрование"
-
-#: plugins/security-privacy/PageComponent.qml:165
-msgid ""
-"Encryption protects against access to phone data when the phone is connected "
-"to a PC or other device."
-msgstr ""
-"Шифрование защищает от доступа к данным телефона, когда телефон подключен к "
-"компьютеру или другому устройству."
-
-#: plugins/security-privacy/PageComponent.qml:170
-msgid "Privacy"
-msgstr "Конфиденциальность"
-
-#: plugins/security-privacy/PageComponent.qml:174
-msgid "Stats on welcome screen"
-msgstr "Статистика на домашнем экране"
-
-#: plugins/security-privacy/PageComponent.qml:184
-msgid "Messages on welcome screen"
-msgstr "Сообщения на экране приветствия"
-
-#: plugins/security-privacy/PhoneLocking.qml:61
-msgctxt "Unlock with swipe"
-msgid "None"
-msgstr "Нет"
-
-#: plugins/security-privacy/PhoneLocking.qml:62
-msgid "Passcode"
-msgstr "Секретный код"
-
-#: plugins/security-privacy/PhoneLocking.qml:128
-msgid "Sleep locks immediately"
-msgstr "Блокировка при выключении экрана"
-
-#: plugins/security-privacy/PhoneLocking.qml:183
-msgid "Turn on lock security to restrict access when the device is locked."
-msgstr ""
-"Включите блокировку с паролем для ограничения доступа, когда устройство "
-"заблокировано."
-
-#: plugins/security-privacy/PhoneLocking.qml:184
-#, fuzzy
-msgid "Other apps and functions will prompt you to unlock."
-msgstr ""
-"Другие приложения и функции запросят у вас разблокировать.\n"
-
-#: plugins/security-privacy/SimPin.qml:48
-msgid "Change SIM PIN"
-msgstr "Сменить ПИН-код SIM-карты"
-
-#: plugins/security-privacy/SimPin.qml:53
-#: plugins/security-privacy/SimPin.qml:219
-#, qt-format
-msgid "Incorrect PIN. %1 attempt remaining."
-msgid_plural "Incorrect PIN. %1 attempts remaining."
-msgstr[0] "Неверный ПИН. Осталась %1 попытка."
-msgstr[1] "Неверный ПИН. Осталось %1 попытки."
-msgstr[2] "Неверный ПИН. Осталось %1 попыток."
-
-#: plugins/security-privacy/SimPin.qml:58
-#: plugins/security-privacy/SimPin.qml:120
-#: plugins/security-privacy/SimPin.qml:224
-#: plugins/security-privacy/SimPin.qml:297
-msgid "No more attempts allowed"
-msgstr "Превышено количество разрешённых попыток"
-
-#: plugins/security-privacy/SimPin.qml:93
-msgid "Current PIN:"
-msgstr "Текущий ПИН-код:"
-
-#: plugins/security-privacy/SimPin.qml:115
-#: plugins/security-privacy/SimPin.qml:292
-#, qt-format
-msgid "%1 attempt allowed."
-msgid_plural "%1 attempts allowed."
-msgstr[0] "Допускается %1 попытка."
-msgstr[1] "Допускается %1 попытки."
-msgstr[2] "Допускается %1 попыток."
-
-#: plugins/security-privacy/SimPin.qml:135
-msgid "Choose new PIN:"
-msgstr "Введите новый ПИН-код:"
-
-#: plugins/security-privacy/SimPin.qml:146
-msgid "Confirm new PIN:"
-msgstr "Подтвердите новый ПИН-код:"
-
-#: plugins/security-privacy/SimPin.qml:168
-msgid "PINs don't match. Try again."
-msgstr "ПИН-коды не совпадают. Попробуйте ещё раз."
-
-#: plugins/security-privacy/SimPin.qml:213
-msgid "Enter SIM PIN"
-msgstr "Введите ПИН-код SIM-карты"
-
-#: plugins/security-privacy/SimPin.qml:214
-msgid "Enter Previous SIM PIN"
-msgstr "Введите предыдущий ПИН-код SIM-карты"
-
-#: plugins/security-privacy/SimPin.qml:334
-msgid "Unlock"
-msgstr "Разблокировать"
-
-#: plugins/security-privacy/SimPin.qml:334
-msgid "Lock"
-msgstr "Заблокировать"
-
-#: plugins/security-privacy/SimPin.qml:413
-msgid "Unlocked"
-msgstr "Разблокировано"
-
-#: plugins/security-privacy/SimPin.qml:416
-msgid "Change PIN…"
-msgstr "Смена PIN-кода…"
-
-#: plugins/security-privacy/SimPin.qml:427
-msgid "Locked"
-msgstr "Заблокировано"
-
-#: plugins/security-privacy/SimPin.qml:431
-msgid "Unlock…"
-msgstr "Разблокировать…"
-
-#: plugins/security-privacy/SimPin.qml:445
-msgid ""
-"When a SIM PIN is set, it must be entered to access cellular services after "
-"restarting the device or swapping the SIM."
-msgstr ""
-"Когда PIN-код SIM-карты установлен, он должен быть введен для доступа к "
-"сотовой сети после перезапуска телефона или смены SIM-карты."
-
-#: plugins/security-privacy/SimPin.qml:449
-msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
-msgstr ""
-"Неоднократный ввод неправильного PIN-кода может заблокировать SIM-карту "
-"навсегда."
-
-#: plugins/security-privacy/securityprivacy.cpp:404
-msgid "Incorrect passcode. Try again."
-msgstr "Неправильный код. Попробуйте ещё раз."
-
-#: plugins/security-privacy/securityprivacy.cpp:406
-msgid "Incorrect passphrase. Try again."
-msgstr "Неправильная кодовая фраза. Попробуйте ещё раз."
-
-#: plugins/security-privacy/securityprivacy.cpp:409
-msgid "Could not set security mode"
-msgstr "Не удалось установить режим безопасности"
-
-#: plugins/security-privacy/securityprivacy.cpp:432
-msgid "Could not set security display hint"
-msgstr "Не удалось настроить экранную подсказку"
-
-#: plugins/security-privacy/securityprivacy.cpp:446
-msgid "Authentication token manipulation error"
-msgstr "Ошибка при операциях с маркером проверки подлинности"
-
-#: plugins/security-privacy/Location.qml:215
-msgid ""
-"Uses Wi-Fi and GPS to detect your rough location. Turning off location "
-"detection saves battery."
-msgstr ""
-"Использует Wi-Fi и GPS/ГЛОНАСС для определения вашей вашего местоположения. "
-"Отключение этой опции позволяет продлить жизнь батареи."
-
-#: plugins/security-privacy/Location.qml:217
-msgid ""
-"Uses Wi-Fi (currently off) and GPS to detect your rough location. Turning "
-"off location detection saves battery."
-msgstr ""
-"Использует Wi-Fi (на данный момент устройство не подключено к какой-либо "
-"сети) и GPS/ГЛОНАСС для определения вашей вашего местоположения. Отключение "
-"этой опции позволяет продлить жизнь батареи."
-
-#: plugins/security-privacy/Location.qml:219
-msgid ""
-"Uses Wi-Fi, cell tower locations, and GPS to detect your rough location. "
-"Turning off location detection saves battery."
-msgstr ""
-"Использует Wi-Fi, данные сотового оператора и GPS/ГЛОНАСС для определения "
-"вашей локации. Отключение этой опции позволяет продлить жизнь батареи."
-
-#: plugins/security-privacy/Location.qml:221
-msgid ""
-"Uses Wi-Fi, cell tower locations (no current cellular connection), and GPS "
-"to detect your rough location. Turning off location detection saves battery."
-msgstr ""
-"Использует Wi-Fi, данные сотового оператора (на данный момент соединения "
-"нет) и GPS/ГЛОНАСС для определения вашей локации. Отключение этой опции "
-"позволяет продлить жизнь батареи."
-
-#: plugins/security-privacy/Location.qml:223
-msgid ""
-"Uses Wi-Fi (currently off), cell tower locations, and GPS to detect your "
-"rough location. Turning off location detection saves battery."
-msgstr ""
-"Использует Wi-Fi (сейчас он отключен), данные сотового оператора и GPS/"
-"ГЛОНАСС для определения вашей локации. Отключение этой опции позволяет "
-"продлить жизнь батареи."
-
-#: plugins/security-privacy/Location.qml:225
-msgid ""
-"Uses Wi-Fi (currently off), cell tower locations (no current cellular "
-"connection), and GPS to detect your rough location. Turning off location "
-"detection saves battery."
-msgstr ""
-"Использует Wi-Fi (сейчас он отключен), данные сотового оператора (на данный "
-"момент соединения нет) и GPS/ГЛОНАСС для определения вашей локации. "
-"Отключение этой опции позволяет продлить жизнь батареи."
-
-#: plugins/security-privacy/LockSecurity.qml:488
-msgid "Passcode..."
-msgstr "Секретный код..."
-
-#: plugins/security-privacy/LockSecurity.qml:489
-msgid "Passphrase..."
-msgstr "Пароль-фраза..."
-
-#: plugins/security-privacy/LockSecurity.qml:538
-msgid "Biometrics:"
-msgstr ""
-
-#: plugins/security-privacy/LockSecurity.qml:546
-msgid "No fingerprints set"
-msgstr "Отпечатков пальца не установлено"
-
-#: plugins/security-privacy/LockSecurity.qml:563
-msgid "Fingerprint can only be used with passcode or password unlock method"
-msgstr ""
-"Отпечаток пальца может быть использован только с парольным или кодовым "
-"способом разблокировки"
-
-#: plugins/security-privacy/PhoneLocking.qml:134
-#, fuzzy
-#| msgid "When locked, allow:"
-msgid "When locked:"
-msgstr "Разрешить на заблокированном:"
-
-#: plugins/security-privacy/PhoneLocking.qml:140
-#, fuzzy
-#| msgid "Launcher"
-msgid "Allow Launcher"
-msgstr "Панель запуска"
-
-#: plugins/security-privacy/PhoneLocking.qml:154
-#, fuzzy
-#| msgid "Notifications and quick settings"
-msgid "Allow quick settings"
-msgstr "Уведомления и быстрые настройки"
-
-#: plugins/security-privacy/PhoneLocking.qml:168
-msgid "Hide notifications content"
-msgstr ""
-
-#: plugins/security-privacy/PincodePrompts.qml:12
-#: plugins/security-privacy/PincodePrompts.qml:17
-msgid "Digits passcode"
-msgstr "Цифровой код"
-
-#: plugins/security-privacy/PincodePrompts.qml:29
-msgid "edit"
-msgstr "редактировать"
-
-#: plugins/security-privacy/PincodePrompts.qml:55
-msgid "Default keyboard input"
-msgstr ""
-
-#: plugins/security-privacy/PincodePrompts.qml:55
-msgid "Keyboard prompt"
-msgstr ""
-
-#: plugins/security-privacy/PincodePrompts.qml:56
-msgid "Circle pattern"
-msgstr ""
-
-#: plugins/security-privacy/PincodePrompts.qml:56
-msgid "Click or swipe on digits to unlock"
-msgstr ""
-
-#: plugins/security-privacy/PincodePrompts.qml:78
-msgid "Select pin code prompt:"
-msgstr ""
+#~ msgctxt "Unlock with swipe"
+#~ msgid "None"
+#~ msgstr "Нет"
 
 #~ msgid "Message received"
 #~ msgstr "Сообщение принято"
@@ -3766,9 +3813,6 @@ msgstr ""
 #~ msgid "roam"
 #~ msgstr "роуминг"
 
-#~ msgid "sim"
-#~ msgstr "sim"
-
 #~ msgid "services"
 #~ msgstr "службы"
 
@@ -3786,33 +3830,6 @@ msgstr ""
 
 #~ msgid "numbers"
 #~ msgstr "числа"
-
-#~ msgid "security"
-#~ msgstr "безопасность"
-
-#~ msgid "privacy"
-#~ msgstr "конфиденциальность"
-
-#~ msgid "pin"
-#~ msgstr "пин"
-
-#~ msgid "code"
-#~ msgstr "код"
-
-#~ msgid "password"
-#~ msgstr "пароль"
-
-#~ msgid "passphrase"
-#~ msgstr "кодовая фраза"
-
-#~ msgid "swipe"
-#~ msgstr "сдвиг"
-
-#~ msgid "allow"
-#~ msgstr "разрешить"
-
-#~ msgid "access"
-#~ msgstr "доступ"
 
 #~ msgid "Updates available"
 #~ msgstr "Доступные обновления"
