@@ -54,7 +54,8 @@ msgstr ""
 "開発者モードを使用するには、パスコードまたはパスフレーズを設定する必要があり"
 "ます。"
 
-#: plugins/about/DevMode.qml:115
+#: plugins/about/DevMode.qml:115 plugins/security-privacy/LockSecurity.qml:38
+#: plugins/security-privacy/PhoneLocking.qml:67
 msgid "Lock security"
 msgstr "ロックとセキュリティ"
 
@@ -116,6 +117,8 @@ msgstr "最終更新"
 #: plugins/about/PageComponent.qml:182 plugins/battery/PageComponent.qml:351
 #: plugins/battery/PageComponent.qml:369 plugins/battery/SleepValues.qml:116
 #: plugins/wifi/NetworkDetails.qml:67
+#: plugins/security-privacy/PhoneLocking.qml:97
+#: plugins/security-privacy/PhoneLocking.qml:115
 msgid "Never"
 msgstr "繰り返さない"
 
@@ -268,6 +271,9 @@ msgstr "タイトル不明"
 #: plugins/reset/EraseEverything.qml:55 plugins/reset/ResetAllSettings.qml:39
 #: plugins/reset/ResetLauncherHome.qml:56 plugins/time-date/TimePicker.qml:76
 #: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:887
+#: plugins/security-privacy/LockSecurity.qml:365
+#: plugins/security-privacy/SimPin.qml:179
+#: plugins/security-privacy/SimPin.qml:318
 msgid "Cancel"
 msgstr "キャンセル"
 
@@ -343,6 +349,7 @@ msgid "Preview"
 msgstr "プレビュー"
 
 #: plugins/background/Preview.qml:58 plugins/time-date/TimePicker.qml:85
+#: plugins/security-privacy/LockSecurity.qml:386
 msgid "Set"
 msgstr "設定"
 
@@ -433,15 +440,18 @@ msgid "Display brightness"
 msgstr "ディスプレイの輝度"
 
 #: plugins/battery/PageComponent.qml:346
+#: plugins/security-privacy/PhoneLocking.qml:91
 msgid "Lock when idle"
 msgstr "無操作時にロックする"
 
 #: plugins/battery/PageComponent.qml:346
+#: plugins/security-privacy/PhoneLocking.qml:92
 msgid "Sleep when idle"
 msgstr "無操作時にスリープする"
 
 #. TRANSLATORS: %1 is the number of seconds
 #: plugins/battery/PageComponent.qml:354
+#: plugins/security-privacy/PhoneLocking.qml:100
 #, qt-format
 msgid "After %1 second"
 msgid_plural "After %1 seconds"
@@ -453,6 +463,8 @@ msgstr[0] "%1秒後"
 #: plugins/battery/SleepValues.qml:93 plugins/battery/SleepValues.qml:97
 #: plugins/battery/SleepValues.qml:101 plugins/battery/SleepValues.qml:105
 #: plugins/battery/SleepValues.qml:109 plugins/battery/SleepValues.qml:113
+#: plugins/security-privacy/PhoneLocking.qml:104
+#: plugins/security-privacy/PhoneLocking.qml:112
 #, qt-format
 msgid "After %1 minute"
 msgid_plural "After %1 minutes"
@@ -614,6 +626,7 @@ msgid "Printer"
 msgstr "プリンター"
 
 #: plugins/bluetooth/DevicePage.qml:61
+#: plugins/security-privacy/AppAccess.qml:76
 msgid "Camera"
 msgstr "カメラ"
 
@@ -859,6 +872,8 @@ msgid "Starting the hotspot will turn on Wi-Fi."
 msgstr "テザリングを開始すると Wi-Fi がオンになります。"
 
 #: plugins/hotspot/HotspotSetup.qml:249
+#: plugins/security-privacy/LockSecurity.qml:384
+#: plugins/security-privacy/SimPin.qml:187
 msgid "Change"
 msgstr "変更"
 
@@ -1390,6 +1405,9 @@ msgstr ""
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
+#: plugins/security-privacy/AppAccess.qml:82
+#: plugins/security-privacy/Location.qml:35
+#: plugins/security-privacy/PageComponent.qml:208
 msgid "Location"
 msgstr "場所"
 
@@ -1934,6 +1952,7 @@ msgid "SSID"
 msgstr "SSID"
 
 #: plugins/wifi/OtherNetwork.qml:305
+#: plugins/security-privacy/PageComponent.qml:125
 msgid "Security"
 msgstr "セキュリティー"
 
@@ -2883,6 +2902,490 @@ msgstr "WiFi"
 msgid "hidden"
 msgstr "非表示"
 
+#: plugins/security-privacy/PageComponent.qml:148
+#: plugins/security-privacy/PageComponent.qml:216
+msgid "Off"
+msgstr "オフ"
+
+#: plugins/security-privacy/AppAccess.qml:70
+msgid "Apps that you have granted access to:"
+msgstr "アクセスを許可したアプリ:"
+
+#: plugins/security-privacy/AppAccess.qml:77
+msgid "Apps that have requested access to your camera"
+msgstr "カメラへのアクセスを求めているアプリ"
+
+#: plugins/security-privacy/AppAccess.qml:83
+msgid "Apps that have requested access to your location"
+msgstr "位置情報へのアクセスを求めているアプリ"
+
+#: plugins/security-privacy/AppAccess.qml:88
+msgid "Microphone"
+msgstr "マイク"
+
+#: plugins/security-privacy/AppAccess.qml:89
+msgid "Apps that have requested access to your microphone"
+msgstr "マイクへのアクセスを求めているアプリ"
+
+#: plugins/security-privacy/AppAccess.qml:103
+#, qt-format
+msgid "%1/%2"
+msgstr "%1/%2"
+
+#: plugins/security-privacy/AppAccess.qml:104
+msgid "0"
+msgstr "0"
+
+#: plugins/security-privacy/AppAccess.qml:119
+msgid "Apps may also request access to online accounts."
+msgstr "アプリがオンラインアカウントへのアクセスを要求しています。"
+
+#: plugins/security-privacy/Location.qml:97
+#, fuzzy
+msgid "Let the device detect your location:"
+msgstr ""
+"マイクへのアクセスを求めているアプリ\n"
+
+#: plugins/security-privacy/Location.qml:213
+msgid ""
+"Uses GPS to detect your rough location. When off, GPS turns off to save "
+"battery."
+msgstr ""
+"大まかな位置を推定するためにGPSを使用します。オフにすると、GPSがオフの時に"
+"バッテリーの消費を減らせます。"
+
+#: plugins/security-privacy/Location.qml:232
+#, fuzzy
+msgid "Let apps access this location:"
+msgstr "位置情報へのアクセスを許可しているアプリ："
+
+#: plugins/security-privacy/Location.qml:255
+#, fuzzy
+msgid "None requested"
+msgstr "見つかりませんでした"
+
+#: plugins/security-privacy/LockSecurity.qml:137
+#: plugins/security-privacy/LockSecurity.qml:516
+msgid "Change passcode…"
+msgstr "パスコードの変更…"
+
+#: plugins/security-privacy/LockSecurity.qml:139
+#: plugins/security-privacy/LockSecurity.qml:517
+msgid "Change passphrase…"
+msgstr "パスフレーズの変更…"
+
+#: plugins/security-privacy/LockSecurity.qml:146
+msgid "Switch to swipe"
+msgstr "スワイプへの変更"
+
+#: plugins/security-privacy/LockSecurity.qml:148
+msgid "Switch to passcode"
+msgstr "パスコードの切り替え"
+
+#: plugins/security-privacy/LockSecurity.qml:150
+msgid "Switch to passphrase"
+msgstr "パスフレーズへの変更"
+
+#: plugins/security-privacy/LockSecurity.qml:159
+msgid "Existing passcode"
+msgstr "既存のパスコード"
+
+#: plugins/security-privacy/LockSecurity.qml:161
+msgid "Existing passphrase"
+msgstr "既存のパスフレーズ"
+
+#: plugins/security-privacy/LockSecurity.qml:231
+#, fuzzy
+msgid "Choose passcode"
+msgstr ""
+"パスコードの選択\n"
+
+#: plugins/security-privacy/LockSecurity.qml:233
+msgid "Choose passphrase"
+msgstr "パスフレーズの入力"
+
+#: plugins/security-privacy/LockSecurity.qml:291
+msgid "Confirm passcode"
+msgstr "パスコードの確認"
+
+#: plugins/security-privacy/LockSecurity.qml:293
+msgid "Confirm passphrase"
+msgstr "パスフレーズの確認"
+
+#: plugins/security-privacy/LockSecurity.qml:348
+msgid "Those passcodes don't match. Try again."
+msgstr "パスコードが一致していません。再度試してください。"
+
+#: plugins/security-privacy/LockSecurity.qml:351
+msgid "Those passphrases don't match. Try again."
+msgstr "パスフレーズが一致しませんでした。再試行してください。"
+
+#: plugins/security-privacy/LockSecurity.qml:381
+msgid "Unset"
+msgstr "解除"
+
+#: plugins/security-privacy/LockSecurity.qml:480
+msgid "Unlock the device using:"
+msgstr "次の方式でデバイスのロックを解除："
+
+#: plugins/security-privacy/LockSecurity.qml:487
+msgid "Swipe (no security)"
+msgstr "スワイプ（セキュリティなし）"
+
+#: plugins/security-privacy/PhoneLocking.qml:63
+msgid "Passphrase"
+msgstr "パスフレーズ"
+
+#: plugins/security-privacy/PageComponent.qml:39
+msgid "Security & Privacy"
+msgstr "セキュリティとプライバシー"
+
+#: plugins/security-privacy/PageComponent.qml:141
+#: plugins/security-privacy/SimPin.qml:37
+#: plugins/security-privacy/SimPin.qml:398
+msgid "SIM PIN"
+msgstr "SIM PIN"
+
+#: plugins/security-privacy/PageComponent.qml:144
+#: plugins/security-privacy/PageComponent.qml:216
+msgid "On"
+msgstr "オン"
+
+#: plugins/security-privacy/PageComponent.qml:155
+msgid "Encryption"
+msgstr "暗号化"
+
+#: plugins/security-privacy/PageComponent.qml:165
+msgid ""
+"Encryption protects against access to phone data when the phone is connected "
+"to a PC or other device."
+msgstr ""
+"暗号化するとスマートフォンがPCや他のデバイスからアクセスされたときにスマート"
+"フォン上のデータを保護します。"
+
+#: plugins/security-privacy/PageComponent.qml:170
+msgid "Privacy"
+msgstr "プライバシー"
+
+#: plugins/security-privacy/PageComponent.qml:174
+msgid "Stats on welcome screen"
+msgstr "ようこそ画面の状態"
+
+#: plugins/security-privacy/PageComponent.qml:184
+msgid "Messages on welcome screen"
+msgstr "ようこそ画面のメッセージ"
+
+#: plugins/security-privacy/PhoneLocking.qml:61
+msgctxt "Unlock with swipe"
+msgid "None"
+msgstr "なし"
+
+#: plugins/security-privacy/PhoneLocking.qml:62
+msgid "Passcode"
+msgstr "パスコード"
+
+#: plugins/security-privacy/PhoneLocking.qml:128
+msgid "Sleep locks immediately"
+msgstr "スリープしたら即時にロックする"
+
+#: plugins/security-privacy/PhoneLocking.qml:183
+#, fuzzy
+msgid "Turn on lock security to restrict access when the device is locked."
+msgstr ""
+"スマートフォンがロックされたときアクセスを制限するためには、セキュリティロッ"
+"クを有功にしてください。"
+
+#: plugins/security-privacy/SimPin.qml:48
+msgid "Change SIM PIN"
+msgstr "SIM PINの変更"
+
+#: plugins/security-privacy/SimPin.qml:53
+#: plugins/security-privacy/SimPin.qml:219
+#, qt-format
+msgid "Incorrect PIN. %1 attempt remaining."
+msgid_plural "Incorrect PIN. %1 attempts remaining."
+msgstr[0] "PINが正しくありません。あと%1回試せます。"
+
+#: plugins/security-privacy/SimPin.qml:58
+#: plugins/security-privacy/SimPin.qml:120
+#: plugins/security-privacy/SimPin.qml:224
+#: plugins/security-privacy/SimPin.qml:297
+#, fuzzy
+msgid "No more attempts allowed"
+msgstr "%1回試行可能です。"
+
+#: plugins/security-privacy/SimPin.qml:93
+msgid "Current PIN:"
+msgstr "現在のPIN:"
+
+#: plugins/security-privacy/SimPin.qml:115
+#: plugins/security-privacy/SimPin.qml:292
+#, qt-format
+msgid "%1 attempt allowed."
+msgid_plural "%1 attempts allowed."
+msgstr[0] "%1回試行可能です。"
+
+#: plugins/security-privacy/SimPin.qml:135
+msgid "Choose new PIN:"
+msgstr "新しいPIN:"
+
+#: plugins/security-privacy/SimPin.qml:146
+msgid "Confirm new PIN:"
+msgstr "PINの確認:"
+
+#: plugins/security-privacy/SimPin.qml:168
+msgid "PINs don't match. Try again."
+msgstr "PINが一致しません。再度試してください。"
+
+#: plugins/security-privacy/SimPin.qml:213
+msgid "Enter SIM PIN"
+msgstr "SIM PINの入力"
+
+#: plugins/security-privacy/SimPin.qml:214
+msgid "Enter Previous SIM PIN"
+msgstr "以前のSIM PINの入力"
+
+#: plugins/security-privacy/SimPin.qml:334
+msgid "Unlock"
+msgstr "ロック解除"
+
+#: plugins/security-privacy/SimPin.qml:334
+msgid "Lock"
+msgstr "ロック"
+
+#: plugins/security-privacy/SimPin.qml:413
+#, fuzzy
+msgid "Unlocked"
+msgstr "アンロック"
+
+#: plugins/security-privacy/SimPin.qml:416
+msgid "Change PIN…"
+msgstr "PINの変更..."
+
+#: plugins/security-privacy/SimPin.qml:427
+#, fuzzy
+msgid "Locked"
+msgstr "ロック"
+
+#: plugins/security-privacy/SimPin.qml:431
+#, fuzzy
+msgid "Unlock…"
+msgstr "アンロック"
+
+#: plugins/security-privacy/SimPin.qml:445
+#, fuzzy
+msgid ""
+"When a SIM PIN is set, it must be entered to access cellular services after "
+"restarting the device or swapping the SIM."
+msgstr ""
+"SIM PINが設定されていると、スマートフォンの再起動やSIMの切り替え後に通話サー"
+"ビスにアクセスするためにSIM PINを入力する必要があります。"
+
+#: plugins/security-privacy/SimPin.qml:449
+msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
+msgstr "PINの入力に複数回失敗すると、SIMは完全にロックされます。"
+
+#: plugins/security-privacy/AppAccess.qml:30
+#: plugins/security-privacy/PageComponent.qml:227
+msgid "App permissions"
+msgstr ""
+
+#: plugins/security-privacy/AppAccess.qml:124
+msgid "Online Accounts…"
+msgstr ""
+
+#: plugins/security-privacy/Location.qml:176
+msgid "Using GPS only (less accurate)"
+msgstr ""
+
+#: plugins/security-privacy/Location.qml:177
+msgid "Using GPS"
+msgstr ""
+
+#: plugins/security-privacy/Location.qml:189
+#, qt-format
+msgid ""
+"Using GPS, anonymized Wi-Fi and cellular network info.<br>By selecting this "
+"option you accept the <a href='%1'>Nokia HERE terms and conditions</a>."
+msgstr ""
+
+#: plugins/security-privacy/Location.qml:190
+#, qt-format
+msgid ""
+"Using GPS and anonymized Wi-Fi info.<br>By selecting this option you accept "
+"the <a href='%1'>Nokia HERE terms and conditions</a>."
+msgstr ""
+
+#: plugins/security-privacy/Location.qml:196
+msgid "Not at all"
+msgstr ""
+
+#: plugins/security-privacy/Location.qml:215
+msgid ""
+"Uses Wi-Fi and GPS to detect your rough location. Turning off location "
+"detection saves battery."
+msgstr ""
+"大まかな位置を推定するためにWi-FiとGPSを使用します。位置情報の検知をオフにす"
+"るとバッテリーの消費を減らせます。"
+
+#: plugins/security-privacy/Location.qml:217
+msgid ""
+"Uses Wi-Fi (currently off) and GPS to detect your rough location. Turning "
+"off location detection saves battery."
+msgstr ""
+"大まかな位置を推定するためにWi-Fi（現在オフになっています）とGPSを使用しま"
+"す。位置情報の検知をオフにするとバッテリーの消費を減らせます。"
+
+#: plugins/security-privacy/Location.qml:219
+msgid ""
+"Uses Wi-Fi, cell tower locations, and GPS to detect your rough location. "
+"Turning off location detection saves battery."
+msgstr ""
+"大まかな位置を推定するためにWi-Fi、モバイルネットワーク、GPSを使用します。位"
+"置情報の検知をオフにするとバッテリーの消費を減らせます。"
+
+#: plugins/security-privacy/Location.qml:221
+msgid ""
+"Uses Wi-Fi, cell tower locations (no current cellular connection), and GPS "
+"to detect your rough location. Turning off location detection saves battery."
+msgstr ""
+"大まかな位置を推定するためにWi-Fi、モバイルネットワーク（現在は未接続です）、"
+"GPSを使用します。位置情報の検知をオフにするとバッテリーの消費を減らせます。"
+
+#: plugins/security-privacy/Location.qml:223
+msgid ""
+"Uses Wi-Fi (currently off), cell tower locations, and GPS to detect your "
+"rough location. Turning off location detection saves battery."
+msgstr ""
+"大まかな位置を推定するためにWi-Fi（現在オフになっています）、モバイルネット"
+"ワーク、GPSを使用します。位置情報の検知をオフにするとバッテリーの消費を減らせ"
+"ます。"
+
+#: plugins/security-privacy/Location.qml:225
+msgid ""
+"Uses Wi-Fi (currently off), cell tower locations (no current cellular "
+"connection), and GPS to detect your rough location. Turning off location "
+"detection saves battery."
+msgstr ""
+"大まかな位置を推定するためにWi-Fi（現在オフになっています）、モバイルネット"
+"ワーク（現在は未接続です）、GPSを使用します。位置情報の検知をオフにするとバッ"
+"テリーの消費を減らせます。"
+
+#: plugins/security-privacy/LockSecurity.qml:488
+msgid "Passcode..."
+msgstr "パスコード…"
+
+#: plugins/security-privacy/LockSecurity.qml:489
+msgid "Passphrase..."
+msgstr "パスフレーズ…"
+
+#: plugins/security-privacy/LockSecurity.qml:538
+msgid "Biometrics:"
+msgstr ""
+
+#: plugins/security-privacy/LockSecurity.qml:543
+#: plugins/security-privacy/PhoneLocking.qml:64
+msgid "Fingerprint"
+msgstr ""
+
+#: plugins/security-privacy/LockSecurity.qml:546
+msgid "No fingerprints set"
+msgstr "指紋が設定されていません"
+
+#: plugins/security-privacy/LockSecurity.qml:563
+msgid "Fingerprint can only be used with passcode or password unlock method"
+msgstr ""
+
+#: plugins/security-privacy/LockSecurity.qml:567
+msgid "Fingerprint ID"
+msgstr "指紋ID"
+
+#: plugins/security-privacy/PageComponent.qml:131
+#: plugins/security-privacy/PhoneLocking.qml:33
+msgid "Locking and unlocking"
+msgstr ""
+
+#: plugins/security-privacy/PhoneLocking.qml:134
+#, fuzzy
+#| msgid "When locked, allow:"
+msgid "When locked:"
+msgstr "ロック時も操作可能な機能："
+
+#: plugins/security-privacy/PhoneLocking.qml:140
+#, fuzzy
+#| msgid "Launcher"
+msgid "Allow Launcher"
+msgstr "Launcher"
+
+#: plugins/security-privacy/PhoneLocking.qml:154
+#, fuzzy
+#| msgid "Notifications and quick settings"
+msgid "Allow quick settings"
+msgstr "通知とクイック設定"
+
+#: plugins/security-privacy/PhoneLocking.qml:168
+msgid "Hide notifications content"
+msgstr ""
+
+#: plugins/security-privacy/PhoneLocking.qml:184
+msgid "Other apps and functions will prompt you to unlock."
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:12
+#: plugins/security-privacy/PincodePrompts.qml:17
+#, fuzzy
+#| msgid "4-digit passcode"
+msgid "Digits passcode"
+msgstr "4桁のパスコード"
+
+#: plugins/security-privacy/PincodePrompts.qml:29
+msgid "edit"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Default keyboard input"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Keyboard prompt"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Circle pattern"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Click or swipe on digits to unlock"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:78
+msgid "Select pin code prompt:"
+msgstr ""
+
+#: plugins/security-privacy/here-terms.qml:25
+msgid "Nokia HERE"
+msgstr ""
+
+#: plugins/security-privacy/securityprivacy.cpp:404
+msgid "Incorrect passcode. Try again."
+msgstr ""
+
+#: plugins/security-privacy/securityprivacy.cpp:406
+msgid "Incorrect passphrase. Try again."
+msgstr ""
+
+#: plugins/security-privacy/securityprivacy.cpp:409
+msgid "Could not set security mode"
+msgstr ""
+
+#: plugins/security-privacy/securityprivacy.cpp:432
+msgid "Could not set security display hint"
+msgstr ""
+
+#: plugins/security-privacy/securityprivacy.cpp:446
+msgid "Authentication token manipulation error"
+msgstr ""
+
 #~ msgid "Message received"
 #~ msgstr "メッセージ受信音"
 
@@ -3072,9 +3575,6 @@ msgstr "非表示"
 #~ msgid "Some calls"
 #~ msgstr "電話着信："
 
-#~ msgid "Off"
-#~ msgstr "オフ"
-
 #~ msgid "Forward to"
 #~ msgstr "転送先"
 
@@ -3103,47 +3603,6 @@ msgstr "非表示"
 
 #~ msgid "SIM"
 #~ msgstr "SIM"
-
-#, fuzzy
-#~ msgid "Apps that you have granted access to:"
-#~ msgstr "アプリが次のアクセスへの許可を求めています："
-
-#~ msgid "Apps that have requested access to your camera"
-#~ msgstr "カメラへのアクセスを求めているアプリ"
-
-#, fuzzy
-#~ msgid "Apps that have requested access to your location"
-#~ msgstr "マイクへのアクセスを求めているアプリ"
-
-#, fuzzy
-#~ msgid "Microphone"
-#~ msgstr "スマートフォン"
-
-#, fuzzy
-#~ msgid "Apps that have requested access to your microphone"
-#~ msgstr "マイクへのアクセスを求めているアプリ"
-
-#, qt-format
-#~ msgid "%1/%2"
-#~ msgstr "%1/%2"
-
-#~ msgid "0"
-#~ msgstr "0"
-
-#, fuzzy
-#~ msgid "Apps may also request access to online accounts."
-#~ msgstr "マイクへのアクセスを求めているアプリ"
-
-#, fuzzy
-#~ msgid "Let the device detect your location:"
-#~ msgstr "マイクへのアクセスを求めているアプリ"
-
-#~ msgid ""
-#~ "Uses GPS to detect your rough location. When off, GPS turns off to save "
-#~ "battery."
-#~ msgstr ""
-#~ "大まかな位置を推定するためにGPSを使用します。オフにすると、GPSがオフの時に"
-#~ "バッテリーの消費を減らせます。"
 
 #~ msgid ""
 #~ "Uses WiFi and GPS to detect your rough location. Turning off location "
@@ -3192,68 +3651,8 @@ msgstr "非表示"
 #~ "トワーク（現在は未接続です）、GPSを使用します。位置情報の検知をオフにする"
 #~ "とバッテリーの消費を減らせます。"
 
-#, fuzzy
-#~ msgid "Let apps access this location:"
-#~ msgstr "位置情報へのアクセスを許可しているアプリ："
-
-#, fuzzy
-#~ msgid "None requested"
-#~ msgstr "見つかりませんでした"
-
-#~ msgid "Change passcode…"
-#~ msgstr "パスコードの変更…"
-
-#~ msgid "Change passphrase…"
-#~ msgstr "パスフレーズの変更…"
-
-#~ msgid "Switch to swipe"
-#~ msgstr "スワイプへの変更"
-
-#~ msgid "Switch to passcode"
-#~ msgstr "パスコードの切り替え"
-
-#~ msgid "Switch to passphrase"
-#~ msgstr "パスフレーズへの変更"
-
-#~ msgid "Existing passcode"
-#~ msgstr "既存のパスコード"
-
-#~ msgid "Existing passphrase"
-#~ msgstr "既存のパスフレーズ"
-
-#~ msgid "Choose passcode"
-#~ msgstr "パスコードの選択"
-
-#~ msgid "Choose passphrase"
-#~ msgstr "パスフレーズの入力"
-
-#~ msgid "Confirm passcode"
-#~ msgstr "パスコードの確認"
-
-#~ msgid "Confirm passphrase"
-#~ msgstr "パスフレーズの確認"
-
-#~ msgid "Those passcodes don't match. Try again."
-#~ msgstr "パスコードが一致していません。再度試してください。"
-
-#~ msgid "Those passphrases don't match. Try again."
-#~ msgstr "パスフレーズが一致しませんでした。再試行してください。"
-
-#~ msgid "Unset"
-#~ msgstr "解除"
-
-#, fuzzy
-#~ msgid "Unlock the device using:"
-#~ msgstr "次の方式で画面をアンロック："
-
-#~ msgid "Swipe (no security)"
-#~ msgstr "スワイプ（セキュリティなし）"
-
 #~ msgid "4-digit passcode"
 #~ msgstr "4桁のパスコード"
-
-#~ msgid "Passphrase"
-#~ msgstr "パスフレーズ"
 
 #~ msgid "Swipe (no security)… "
 #~ msgstr "スワイプ(セキュリティーなし)… "
@@ -3264,128 +3663,17 @@ msgstr "非表示"
 #~ msgid "Passphrase…"
 #~ msgstr "パスフレーズ…"
 
-#~ msgid "Security & Privacy"
-#~ msgstr "セキュリティとプライバシー"
-
 #~ msgid "Phone and Internet"
 #~ msgstr "電話とインターネット"
 
 #~ msgid "Phone only"
 #~ msgstr "電話のみ"
 
-#~ msgid "SIM PIN"
-#~ msgstr "SIM PIN"
-
-#~ msgid "On"
-#~ msgstr "オン"
-
-#~ msgid "Encryption"
-#~ msgstr "暗号化"
-
-#~ msgid ""
-#~ "Encryption protects against access to phone data when the phone is "
-#~ "connected to a PC or other device."
-#~ msgstr ""
-#~ "暗号化するとスマートフォンがPCや他のデバイスからアクセスされたときにスマー"
-#~ "トフォン上のデータを保護します。"
-
-#~ msgid "Privacy"
-#~ msgstr "プライバシー"
-
-#~ msgid "Stats on welcome screen"
-#~ msgstr "ようこそ画面の状態"
-
-#~ msgid "Messages on welcome screen"
-#~ msgstr "ようこそ画面のメッセージ"
-
-#~ msgctxt "Unlock with swipe"
-#~ msgid "None"
-#~ msgstr "なし"
-
-#~ msgid "Passcode"
-#~ msgstr "パスコード"
-
-#~ msgid "Sleep locks immediately"
-#~ msgstr "スリープしたら即時にロックする"
-
 #~ msgid "When locked, allow:"
 #~ msgstr "ロック時も操作可能な機能："
 
 #~ msgid "Notifications and quick settings"
 #~ msgstr "通知とクイック設定"
-
-#, fuzzy
-#~ msgid "Turn on lock security to restrict access when the device is locked."
-#~ msgstr ""
-#~ "スマートフォンがロックされたときアクセスを制限するためには、セキュリティ"
-#~ "ロックを有功にしてください。"
-
-#~ msgid "Change SIM PIN"
-#~ msgstr "SIM PINの変更"
-
-#, qt-format
-#~ msgid "Incorrect PIN. %1 attempt remaining."
-#~ msgid_plural "Incorrect PIN. %1 attempts remaining."
-#~ msgstr[0] "PINが正しくありません。あと%1回試せます。"
-
-#, fuzzy
-#~ msgid "No more attempts allowed"
-#~ msgstr "%1回試行可能です。"
-
-#~ msgid "Current PIN:"
-#~ msgstr "現在のPIN:"
-
-#, qt-format
-#~ msgid "%1 attempt allowed."
-#~ msgid_plural "%1 attempts allowed."
-#~ msgstr[0] "%1回試行可能です。"
-
-#~ msgid "Choose new PIN:"
-#~ msgstr "新しいPIN:"
-
-#~ msgid "Confirm new PIN:"
-#~ msgstr "PINの確認:"
-
-#~ msgid "PINs don't match. Try again."
-#~ msgstr "PINが一致しません。再度試してください。"
-
-#~ msgid "Enter SIM PIN"
-#~ msgstr "SIM PINの入力"
-
-#~ msgid "Enter Previous SIM PIN"
-#~ msgstr "以前のSIM PINの入力"
-
-#~ msgid "Unlock"
-#~ msgstr "ロック解除"
-
-#~ msgid "Lock"
-#~ msgstr "ロック"
-
-#, fuzzy
-#~ msgid "Unlocked"
-#~ msgstr "アンロック"
-
-#~ msgid "Change PIN…"
-#~ msgstr "PINの変更..."
-
-#, fuzzy
-#~ msgid "Locked"
-#~ msgstr "ロック"
-
-#, fuzzy
-#~ msgid "Unlock…"
-#~ msgstr "アンロック"
-
-#, fuzzy
-#~ msgid ""
-#~ "When a SIM PIN is set, it must be entered to access cellular services "
-#~ "after restarting the device or swapping the SIM."
-#~ msgstr ""
-#~ "SIM PINが設定されていると、スマートフォンの再起動やSIMの切り替え後に通話"
-#~ "サービスにアクセスするためにSIM PINを入力する必要があります。"
-
-#~ msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
-#~ msgstr "PINの入力に複数回失敗すると、SIMは完全にロックされます。"
 
 #~ msgid "Hour"
 #~ msgstr "時"

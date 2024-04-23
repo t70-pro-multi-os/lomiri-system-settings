@@ -54,7 +54,8 @@ msgstr ""
 "‹ئىجادىيەتچىلەر ھالىتى› نى ئىشلىتىش ئۈچۈن ئىم(passcode) ياكى ئىم "
 "جۈملىسى(passphrase) ياكى ئىم كىرگۈزۈش زۆرۈر."
 
-#: plugins/about/DevMode.qml:115
+#: plugins/about/DevMode.qml:115 plugins/security-privacy/LockSecurity.qml:38
+#: plugins/security-privacy/PhoneLocking.qml:67
 msgid "Lock security"
 msgstr "قۇلۇپلاش بىخەتەرلىكى"
 
@@ -117,6 +118,8 @@ msgstr "ئاخىرقى قېتىم يېڭىلانغىنى"
 #: plugins/about/PageComponent.qml:182 plugins/battery/PageComponent.qml:351
 #: plugins/battery/PageComponent.qml:369 plugins/battery/SleepValues.qml:116
 #: plugins/wifi/NetworkDetails.qml:67
+#: plugins/security-privacy/PhoneLocking.qml:97
+#: plugins/security-privacy/PhoneLocking.qml:115
 msgid "Never"
 msgstr "بىر قېتىممۇ يېڭىلانمىغان"
 
@@ -270,6 +273,9 @@ msgstr "نامەلۇم ماۋزۇ"
 #: plugins/reset/EraseEverything.qml:55 plugins/reset/ResetAllSettings.qml:39
 #: plugins/reset/ResetLauncherHome.qml:56 plugins/time-date/TimePicker.qml:76
 #: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:887
+#: plugins/security-privacy/LockSecurity.qml:365
+#: plugins/security-privacy/SimPin.qml:179
+#: plugins/security-privacy/SimPin.qml:318
 msgid "Cancel"
 msgstr "ئەمەلدىن قالدۇر"
 
@@ -350,6 +356,7 @@ msgid "Preview"
 msgstr "ئالدىن كۆزەت"
 
 #: plugins/background/Preview.qml:58 plugins/time-date/TimePicker.qml:85
+#: plugins/security-privacy/LockSecurity.qml:386
 msgid "Set"
 msgstr "بەلگىلە"
 
@@ -440,15 +447,18 @@ msgid "Display brightness"
 msgstr "كۆرسەتكۈچنىڭ يورۇقلۇقى"
 
 #: plugins/battery/PageComponent.qml:346
+#: plugins/security-privacy/PhoneLocking.qml:91
 msgid "Lock when idle"
 msgstr "بوش ۋاقىتتا قۇلۇپلىسۇن"
 
 #: plugins/battery/PageComponent.qml:346
+#: plugins/security-privacy/PhoneLocking.qml:92
 msgid "Sleep when idle"
 msgstr "بوش ۋاقىتتا ئۈچەككە كىرسۇن"
 
 #. TRANSLATORS: %1 is the number of seconds
 #: plugins/battery/PageComponent.qml:354
+#: plugins/security-privacy/PhoneLocking.qml:100
 #, fuzzy, qt-format
 msgid "After %1 second"
 msgid_plural "After %1 seconds"
@@ -460,6 +470,8 @@ msgstr[0] "%1 مىنۇتتىن كېيىن"
 #: plugins/battery/SleepValues.qml:93 plugins/battery/SleepValues.qml:97
 #: plugins/battery/SleepValues.qml:101 plugins/battery/SleepValues.qml:105
 #: plugins/battery/SleepValues.qml:109 plugins/battery/SleepValues.qml:113
+#: plugins/security-privacy/PhoneLocking.qml:104
+#: plugins/security-privacy/PhoneLocking.qml:112
 #, qt-format
 msgid "After %1 minute"
 msgid_plural "After %1 minutes"
@@ -630,6 +642,7 @@ msgid "Printer"
 msgstr "پرىنتېر"
 
 #: plugins/bluetooth/DevicePage.qml:61
+#: plugins/security-privacy/AppAccess.qml:76
 msgid "Camera"
 msgstr "كامېرا"
 
@@ -895,6 +908,8 @@ msgid "Starting the hotspot will turn on Wi-Fi."
 msgstr ""
 
 #: plugins/hotspot/HotspotSetup.qml:249
+#: plugins/security-privacy/LockSecurity.qml:384
+#: plugins/security-privacy/SimPin.qml:187
 msgid "Change"
 msgstr "ئۆزگەرت"
 
@@ -1469,6 +1484,9 @@ msgstr ""
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
+#: plugins/security-privacy/AppAccess.qml:82
+#: plugins/security-privacy/Location.qml:35
+#: plugins/security-privacy/PageComponent.qml:208
 msgid "Location"
 msgstr "ئورنى"
 
@@ -2038,6 +2056,7 @@ msgid "SSID"
 msgstr ""
 
 #: plugins/wifi/OtherNetwork.qml:305
+#: plugins/security-privacy/PageComponent.qml:125
 msgid "Security"
 msgstr "بىخەتەرلىك"
 
@@ -2930,6 +2949,526 @@ msgstr "سىمسىز تور(WiFi)"
 msgid "hidden"
 msgstr "يوشۇرۇن"
 
+#: plugins/security-privacy/PageComponent.qml:148
+#: plugins/security-privacy/PageComponent.qml:216
+msgid "Off"
+msgstr "تاقا"
+
+#: plugins/security-privacy/AppAccess.qml:30
+#: plugins/security-privacy/PageComponent.qml:227
+#, fuzzy
+msgid "App permissions"
+msgstr "ھوقۇق"
+
+#: plugins/security-privacy/AppAccess.qml:70
+#, fuzzy
+msgid "Apps that you have granted access to:"
+msgstr ""
+"بۇلارنى زىيارەت قىلىشقا ئىجازەت بېرىلگەن ۋە ئىجازەت تەلەپ قىلغان ئەپلەر:"
+
+#: plugins/security-privacy/AppAccess.qml:77
+msgid "Apps that have requested access to your camera"
+msgstr "كامېرانى زىيارەت قىلىشنى تەلەپ قىلغان ئەپلەر:"
+
+#: plugins/security-privacy/AppAccess.qml:83
+#, fuzzy
+msgid "Apps that have requested access to your location"
+msgstr "مىكروفوننى زىيارەت قىلىشنى تەلەپ قىلغان ئەپلەر:"
+
+#: plugins/security-privacy/AppAccess.qml:88
+#, fuzzy
+msgid "Microphone"
+msgstr "تېلېفون"
+
+#: plugins/security-privacy/AppAccess.qml:89
+#, fuzzy
+msgid "Apps that have requested access to your microphone"
+msgstr "مىكروفوننى زىيارەت قىلىشنى تەلەپ قىلغان ئەپلەر:"
+
+#: plugins/security-privacy/AppAccess.qml:103
+#, qt-format
+msgid "%1/%2"
+msgstr "%1/%2"
+
+#: plugins/security-privacy/AppAccess.qml:104
+msgid "0"
+msgstr "0"
+
+#: plugins/security-privacy/AppAccess.qml:119
+#, fuzzy
+msgid "Apps may also request access to online accounts."
+msgstr "مىكروفوننى زىيارەت قىلىشنى تەلەپ قىلغان ئەپلەر:"
+
+#: plugins/security-privacy/Location.qml:97
+#, fuzzy
+msgid "Let the device detect your location:"
+msgstr "مىكروفوننى زىيارەت قىلىشنى تەلەپ قىلغان ئەپلەر:"
+
+#: plugins/security-privacy/Location.qml:213
+msgid ""
+"Uses GPS to detect your rough location. When off, GPS turns off to save "
+"battery."
+msgstr ""
+"GPS نى ئىشلىتىپ ئورنىڭىزنى ئېنىقلاڭ. ئۆچۈرۈلگەندە، GPS ئېتىلىپ توك تېجەيدۇ."
+
+#: plugins/security-privacy/Location.qml:232
+#, fuzzy
+msgid "Let apps access this location:"
+msgstr "بۇ ئورۇنلارنى زىيارەت قىلىشقا ئىجازەت:"
+
+#: plugins/security-privacy/Location.qml:255
+#, fuzzy
+msgid "None requested"
+msgstr "بايقالمىدى"
+
+#: plugins/security-privacy/LockSecurity.qml:137
+#: plugins/security-privacy/LockSecurity.qml:516
+msgid "Change passcode…"
+msgstr "ئىم ئۆزگەرتىش…"
+
+#: plugins/security-privacy/LockSecurity.qml:139
+#: plugins/security-privacy/LockSecurity.qml:517
+msgid "Change passphrase…"
+msgstr "ئىم جۈملىسى ئۆزگەرتىش…"
+
+#: plugins/security-privacy/LockSecurity.qml:146
+msgid "Switch to swipe"
+msgstr "سىيرىپ ئالماشتۇرۇش"
+
+#: plugins/security-privacy/LockSecurity.qml:148
+msgid "Switch to passcode"
+msgstr "ئىم ئالماشتۇرۇش"
+
+#: plugins/security-privacy/LockSecurity.qml:150
+msgid "Switch to passphrase"
+msgstr "ئىم جۈملىسىگە ئالماشتۇر"
+
+#: plugins/security-privacy/LockSecurity.qml:159
+msgid "Existing passcode"
+msgstr "نۆۋەتتىكى ئىم"
+
+#: plugins/security-privacy/LockSecurity.qml:161
+msgid "Existing passphrase"
+msgstr "نۆۋەتتىكى ئىم جۈملىسى"
+
+#: plugins/security-privacy/LockSecurity.qml:231
+msgid "Choose passcode"
+msgstr "ئىم تاللاڭ"
+
+#: plugins/security-privacy/LockSecurity.qml:233
+msgid "Choose passphrase"
+msgstr "ئىم جۈملىسى تاللاڭ"
+
+#: plugins/security-privacy/LockSecurity.qml:291
+msgid "Confirm passcode"
+msgstr "ئىمنى جەزملەڭ"
+
+#: plugins/security-privacy/LockSecurity.qml:293
+msgid "Confirm passphrase"
+msgstr "ئىم جۈملىسىنى جەزملەڭ"
+
+#: plugins/security-privacy/LockSecurity.qml:348
+msgid "Those passcodes don't match. Try again."
+msgstr "ئىم ماسلاشمىدى.قايتا سىناڭ"
+
+#: plugins/security-privacy/LockSecurity.qml:351
+msgid "Those passphrases don't match. Try again."
+msgstr "ئىم جۈملىسى ماسلاشمىدى، قايتا سىناڭ"
+
+#: plugins/security-privacy/LockSecurity.qml:381
+msgid "Unset"
+msgstr "بېكىتىلمىگەن"
+
+#: plugins/security-privacy/LockSecurity.qml:480
+#, fuzzy
+msgid "Unlock the device using:"
+msgstr "تېلېفوننى قۇلۇپلاش ئۈچۈن:"
+
+#: plugins/security-privacy/LockSecurity.qml:487
+msgid "Swipe (no security)"
+msgstr "سىيرىش(بىخەتەرلىكى يوق)"
+
+#: plugins/security-privacy/PhoneLocking.qml:63
+msgid "Passphrase"
+msgstr "ئىم جۈملىسى"
+
+#: plugins/security-privacy/PageComponent.qml:39
+msgid "Security & Privacy"
+msgstr "بىخەتەرلىك ۋە شەخسىيەت"
+
+#: plugins/security-privacy/PageComponent.qml:141
+#: plugins/security-privacy/SimPin.qml:37
+#: plugins/security-privacy/SimPin.qml:398
+msgid "SIM PIN"
+msgstr "SIM نىڭ ئىمى(PIN)  نومۇرى"
+
+#: plugins/security-privacy/PageComponent.qml:144
+#: plugins/security-privacy/PageComponent.qml:216
+msgid "On"
+msgstr "ئوچۇق"
+
+#: plugins/security-privacy/PageComponent.qml:155
+msgid "Encryption"
+msgstr "شىفىرلاش"
+
+#: plugins/security-privacy/PageComponent.qml:165
+msgid ""
+"Encryption protects against access to phone data when the phone is connected "
+"to a PC or other device."
+msgstr ""
+"شىفىرلىغاندا، تېلېفوننى كومپيۇتېر ياكى باشقا ئۈسكۈنىلەرگە چاتقاندا ئىچىدىكى "
+"سانلىق-مەلۇماتلارنى قوغداپ قالغىلى بولىدۇ."
+
+#: plugins/security-privacy/PageComponent.qml:170
+msgid "Privacy"
+msgstr "شەخسىيەت"
+
+#: plugins/security-privacy/PageComponent.qml:174
+msgid "Stats on welcome screen"
+msgstr "مەرھابا ئېكرانىنىڭ ھالەتلىرى"
+
+#: plugins/security-privacy/PageComponent.qml:184
+msgid "Messages on welcome screen"
+msgstr "مەرھابا ئېكرانىدىكى ئۇچۇرلار"
+
+#: plugins/security-privacy/PhoneLocking.qml:61
+msgctxt "Unlock with swipe"
+msgid "None"
+msgstr "يوق"
+
+#: plugins/security-privacy/PhoneLocking.qml:62
+msgid "Passcode"
+msgstr "ئىم"
+
+#: plugins/security-privacy/PhoneLocking.qml:128
+msgid "Sleep locks immediately"
+msgstr "دەرھال ئۈچەككە كىرسۇن"
+
+#: plugins/security-privacy/PhoneLocking.qml:183
+#, fuzzy
+msgid "Turn on lock security to restrict access when the device is locked."
+msgstr ""
+"تېلېفون قۇلۇپسىزلانغاندا زىيارەتكە چەك قويۇش ئۈچۈن قۇلۇپ زىيارىتىنى "
+"ئىناۋەتلىك قىلىدۇ."
+
+#: plugins/security-privacy/PhoneLocking.qml:184
+msgid "Other apps and functions will prompt you to unlock."
+msgstr ""
+"باشقا ئەپلەر ۋە فۇنكسىيىلەر قۇلۇپسىزلاشنى تەلەپ قىلىپ كۆرسەتمە كۆرسىتىدۇ."
+
+#: plugins/security-privacy/SimPin.qml:48
+msgid "Change SIM PIN"
+msgstr "SIM نىڭ ئىمى(PIN) نى ئۆزگەرتىش"
+
+#: plugins/security-privacy/SimPin.qml:53
+#: plugins/security-privacy/SimPin.qml:219
+#, qt-format
+msgid "Incorrect PIN. %1 attempt remaining."
+msgid_plural "Incorrect PIN. %1 attempts remaining."
+msgstr[0] "PIN كودى توغرا ئەمەس. يەنە %1 قېتىملىق پۇرسىتىڭىز قالدى."
+
+#: plugins/security-privacy/SimPin.qml:58
+#: plugins/security-privacy/SimPin.qml:120
+#: plugins/security-privacy/SimPin.qml:224
+#: plugins/security-privacy/SimPin.qml:297
+#, fuzzy
+msgid "No more attempts allowed"
+msgstr "پۇرسەت سانى %1."
+
+#: plugins/security-privacy/SimPin.qml:93
+msgid "Current PIN:"
+msgstr "نۆۋەتتىكى PIN:"
+
+#: plugins/security-privacy/SimPin.qml:115
+#: plugins/security-privacy/SimPin.qml:292
+#, qt-format
+msgid "%1 attempt allowed."
+msgid_plural "%1 attempts allowed."
+msgstr[0] "پۇرسەت سانى %1."
+
+#: plugins/security-privacy/SimPin.qml:135
+msgid "Choose new PIN:"
+msgstr "يېڭى PIN كودى:"
+
+#: plugins/security-privacy/SimPin.qml:146
+msgid "Confirm new PIN:"
+msgstr "يېڭى PIN كودى(قايتا):"
+
+#: plugins/security-privacy/SimPin.qml:168
+msgid "PINs don't match. Try again."
+msgstr "PIN ماسلاشمىدى.قايتا سىناڭ"
+
+#: plugins/security-privacy/SimPin.qml:213
+msgid "Enter SIM PIN"
+msgstr "SIM نىڭ ئىمى(PIN) نى كىرگۈزۈڭ"
+
+#: plugins/security-privacy/SimPin.qml:214
+msgid "Enter Previous SIM PIN"
+msgstr "SIM نىڭ بۇرۇنقى ئىمى(PIN) نى كىرگۈزۈڭ"
+
+#: plugins/security-privacy/SimPin.qml:334
+msgid "Unlock"
+msgstr "قۇلۇپسىزلا"
+
+#: plugins/security-privacy/SimPin.qml:334
+msgid "Lock"
+msgstr "قۇلۇپلا"
+
+#: plugins/security-privacy/SimPin.qml:413
+#, fuzzy
+msgid "Unlocked"
+msgstr "قۇلۇپسىزلا"
+
+#: plugins/security-privacy/SimPin.qml:416
+msgid "Change PIN…"
+msgstr "PIN ئۆزگەرتىش…"
+
+#: plugins/security-privacy/SimPin.qml:427
+#, fuzzy
+msgid "Locked"
+msgstr "قۇلۇپلا"
+
+#: plugins/security-privacy/SimPin.qml:431
+#, fuzzy
+msgid "Unlock…"
+msgstr "قۇلۇپسىزلا"
+
+#: plugins/security-privacy/SimPin.qml:445
+#, fuzzy
+msgid ""
+"When a SIM PIN is set, it must be entered to access cellular services after "
+"restarting the device or swapping the SIM."
+msgstr ""
+"سىم كارتىسىنىڭ PIN كودى بەلگىلەنسە، تېلېفوننى قايتا قوزغاتقاندا ياكى سىم "
+"كارتىسىنى ئالماشتۇرغاندا PIN كودىنى كىرگۈزۈش تەلەپ قىلىنىدۇ."
+
+#: plugins/security-privacy/SimPin.qml:449
+msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
+msgstr ""
+"سىم كارتىسىنىڭ PIN كودى ئۇدا بىر قانچە قېتىم خاتا كىرگۈزۈلسە، SIM كارتىسى "
+"مەڭگۈلۈك قۇلۇپلىنىپ قالىدۇ."
+
+#: plugins/security-privacy/securityprivacy.cpp:404
+msgid "Incorrect passcode. Try again."
+msgstr "ئىم ماس كەلمىدى، قايتا سىناڭ."
+
+#: plugins/security-privacy/securityprivacy.cpp:406
+msgid "Incorrect passphrase. Try again."
+msgstr "ئىم جۈملىسى خاتا، قايتا سىناڭ"
+
+#: plugins/security-privacy/securityprivacy.cpp:409
+msgid "Could not set security mode"
+msgstr "بىخەتەرلىك ھالىتىنى تەڭشىگىلى بولمىدى"
+
+#: plugins/security-privacy/securityprivacy.cpp:432
+msgid "Could not set security display hint"
+msgstr "بىخەتەرلىك كۆرسەتمىسىنى تەڭشىگىلى بولمىدى"
+
+#: plugins/security-privacy/securityprivacy.cpp:446
+msgid "Authentication token manipulation error"
+msgstr "تەمتەك دەلىللەش مەشغۇلات خاتالىقى"
+
+#: plugins/security-privacy/AppAccess.qml:124
+msgid "Online Accounts…"
+msgstr ""
+
+#: plugins/security-privacy/Location.qml:176
+msgid "Using GPS only (less accurate)"
+msgstr ""
+
+#: plugins/security-privacy/Location.qml:177
+msgid "Using GPS"
+msgstr ""
+
+#: plugins/security-privacy/Location.qml:189
+#, qt-format
+msgid ""
+"Using GPS, anonymized Wi-Fi and cellular network info.<br>By selecting this "
+"option you accept the <a href='%1'>Nokia HERE terms and conditions</a>."
+msgstr ""
+
+#: plugins/security-privacy/Location.qml:190
+#, qt-format
+msgid ""
+"Using GPS and anonymized Wi-Fi info.<br>By selecting this option you accept "
+"the <a href='%1'>Nokia HERE terms and conditions</a>."
+msgstr ""
+
+#: plugins/security-privacy/Location.qml:196
+msgid "Not at all"
+msgstr ""
+
+#: plugins/security-privacy/Location.qml:215
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi and GPS to detect your rough location. Turning off location "
+#| "detection saves battery."
+msgid ""
+"Uses Wi-Fi and GPS to detect your rough location. Turning off location "
+"detection saves battery."
+msgstr ""
+"WiFi بىلەن GPS نى ئىشلىتىپ ئورنىڭىزنى ئېنىقلاڭ. ئورۇن بەلگىلەش ئىقتىدارىنى "
+"توختاتقاندا توك تېجەيدۇ."
+
+#: plugins/security-privacy/Location.qml:217
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi (currently off) and GPS to detect your rough location. Turning "
+#| "off location detection saves battery."
+msgid ""
+"Uses Wi-Fi (currently off) and GPS to detect your rough location. Turning "
+"off location detection saves battery."
+msgstr ""
+"WiFi (ھازىر ئېتىكلىك) بىلەن GPS نى ئىشلىتىپ ئورنىڭىزنى ئېنىقلاڭ. ئورۇن "
+"بەلگىلەش ئىقتىدارىنى توختاتقاندا توك تېجەيدۇ."
+
+#: plugins/security-privacy/Location.qml:219
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi, cell tower locations, and GPS to detect your rough location. "
+#| "Turning off location detection saves battery."
+msgid ""
+"Uses Wi-Fi, cell tower locations, and GPS to detect your rough location. "
+"Turning off location detection saves battery."
+msgstr ""
+"WiFi، تارقىتىش ئانتېنناسى ۋە GPS نى ئىشلىتىپ ئورنىڭىزنى بەلگىلەيدۇ. ئورۇن "
+"بەلگىلەش ئىقتىدارىنى توختاتقاندا توك تېجەيدۇ."
+
+#: plugins/security-privacy/Location.qml:221
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi, cell tower locations (no current cellular connection), and GPS "
+#| "to detect your rough location. Turning off location detection saves "
+#| "battery."
+msgid ""
+"Uses Wi-Fi, cell tower locations (no current cellular connection), and GPS "
+"to detect your rough location. Turning off location detection saves battery."
+msgstr ""
+"WiFi، تارقىتىش ئانتېنناسى(ھازىر باغلىنىش يوق) ۋە GPS نى ئىشلىتىپ ئورنىڭىزنى "
+"بەلگىلەيدۇ. ئورۇن بەلگىلەش ئىقتىدارىنى توختاتقاندا توك تېجەيدۇ."
+
+#: plugins/security-privacy/Location.qml:223
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi (currently off), cell tower locations, and GPS to detect your "
+#| "rough location. Turning off location detection saves battery."
+msgid ""
+"Uses Wi-Fi (currently off), cell tower locations, and GPS to detect your "
+"rough location. Turning off location detection saves battery."
+msgstr ""
+"WiFi(ھازىر ئېتىك)، تارقىتىش ئانتېنناسى ۋە GPS نى ئىشلىتىپ ئورنىڭىزنى "
+"بەلگىلەيدۇ. ئورۇن بەلگىلەش ئىقتىدارىنى توختاتقاندا توك تېجەيدۇ."
+
+#: plugins/security-privacy/Location.qml:225
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi (currently off), cell tower locations (no current cellular "
+#| "connection), and GPS to detect your rough location. Turning off location "
+#| "detection saves battery."
+msgid ""
+"Uses Wi-Fi (currently off), cell tower locations (no current cellular "
+"connection), and GPS to detect your rough location. Turning off location "
+"detection saves battery."
+msgstr ""
+"WiFi(ھازىر ئېتىك)، تارقىتىش ئانتېنناسى(ھازىر باغلىنىش يوق) ۋە GPS نى "
+"ئىشلىتىپ ئورنىڭىزنى بەلگىلەيدۇ. ئورۇن بەلگىلەش ئىقتىدارىنى توختاتقاندا توك "
+"تېجەيدۇ."
+
+#: plugins/security-privacy/LockSecurity.qml:488
+#, fuzzy
+#| msgid "Passcode"
+msgid "Passcode..."
+msgstr "ئىم"
+
+#: plugins/security-privacy/LockSecurity.qml:489
+#, fuzzy
+#| msgid "Passphrase"
+msgid "Passphrase..."
+msgstr "ئىم جۈملىسى"
+
+#: plugins/security-privacy/LockSecurity.qml:538
+msgid "Biometrics:"
+msgstr ""
+
+#: plugins/security-privacy/LockSecurity.qml:543
+#: plugins/security-privacy/PhoneLocking.qml:64
+msgid "Fingerprint"
+msgstr ""
+
+#: plugins/security-privacy/LockSecurity.qml:546
+msgid "No fingerprints set"
+msgstr ""
+
+#: plugins/security-privacy/LockSecurity.qml:563
+msgid "Fingerprint can only be used with passcode or password unlock method"
+msgstr ""
+
+#: plugins/security-privacy/LockSecurity.qml:567
+msgid "Fingerprint ID"
+msgstr ""
+
+#: plugins/security-privacy/PageComponent.qml:131
+#: plugins/security-privacy/PhoneLocking.qml:33
+msgid "Locking and unlocking"
+msgstr ""
+
+#: plugins/security-privacy/PhoneLocking.qml:134
+#, fuzzy
+#| msgid "When locked, allow:"
+msgid "When locked:"
+msgstr "قۇلۇپلانغاندا تۆۋەندىكىلەرگە ئىجازەت:"
+
+#: plugins/security-privacy/PhoneLocking.qml:140
+#, fuzzy
+#| msgid "Launcher"
+msgid "Allow Launcher"
+msgstr "ئىجراچى"
+
+#: plugins/security-privacy/PhoneLocking.qml:154
+#, fuzzy
+#| msgid "Notifications and quick settings"
+msgid "Allow quick settings"
+msgstr "ئۇقتۇرۇش ۋە تېز تەڭشەكلەر"
+
+#: plugins/security-privacy/PhoneLocking.qml:168
+msgid "Hide notifications content"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:12
+#: plugins/security-privacy/PincodePrompts.qml:17
+#, fuzzy
+#| msgid "4-digit passcode"
+msgid "Digits passcode"
+msgstr "4 خانىلىق رەقەملىك ئىم"
+
+#: plugins/security-privacy/PincodePrompts.qml:29
+msgid "edit"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Default keyboard input"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Keyboard prompt"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Circle pattern"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Click or swipe on digits to unlock"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:78
+msgid "Select pin code prompt:"
+msgstr ""
+
+#: plugins/security-privacy/here-terms.qml:25
+msgid "Nokia HERE"
+msgstr ""
+
 #~ msgid "Message received"
 #~ msgstr "ئۇچۇر كەلدى"
 
@@ -3081,9 +3620,6 @@ msgstr "يوشۇرۇن"
 #~ msgid "Some calls"
 #~ msgstr "تېلېفونلار:"
 
-#~ msgid "Off"
-#~ msgstr "تاقا"
-
 #~ msgid "Forward to"
 #~ msgstr "يۆتكەل"
 
@@ -3118,52 +3654,6 @@ msgstr "يوشۇرۇن"
 
 #~ msgid "SIM"
 #~ msgstr "SIM"
-
-#, fuzzy
-#~ msgid "App permissions"
-#~ msgstr "ھوقۇق"
-
-#, fuzzy
-#~ msgid "Apps that you have granted access to:"
-#~ msgstr ""
-#~ "بۇلارنى زىيارەت قىلىشقا ئىجازەت بېرىلگەن ۋە ئىجازەت تەلەپ قىلغان ئەپلەر:"
-
-#~ msgid "Apps that have requested access to your camera"
-#~ msgstr "كامېرانى زىيارەت قىلىشنى تەلەپ قىلغان ئەپلەر:"
-
-#, fuzzy
-#~ msgid "Apps that have requested access to your location"
-#~ msgstr "مىكروفوننى زىيارەت قىلىشنى تەلەپ قىلغان ئەپلەر:"
-
-#, fuzzy
-#~ msgid "Microphone"
-#~ msgstr "تېلېفون"
-
-#, fuzzy
-#~ msgid "Apps that have requested access to your microphone"
-#~ msgstr "مىكروفوننى زىيارەت قىلىشنى تەلەپ قىلغان ئەپلەر:"
-
-#, qt-format
-#~ msgid "%1/%2"
-#~ msgstr "%1/%2"
-
-#~ msgid "0"
-#~ msgstr "0"
-
-#, fuzzy
-#~ msgid "Apps may also request access to online accounts."
-#~ msgstr "مىكروفوننى زىيارەت قىلىشنى تەلەپ قىلغان ئەپلەر:"
-
-#, fuzzy
-#~ msgid "Let the device detect your location:"
-#~ msgstr "مىكروفوننى زىيارەت قىلىشنى تەلەپ قىلغان ئەپلەر:"
-
-#~ msgid ""
-#~ "Uses GPS to detect your rough location. When off, GPS turns off to save "
-#~ "battery."
-#~ msgstr ""
-#~ "GPS نى ئىشلىتىپ ئورنىڭىزنى ئېنىقلاڭ. ئۆچۈرۈلگەندە، GPS ئېتىلىپ توك "
-#~ "تېجەيدۇ."
 
 #~ msgid ""
 #~ "Uses WiFi and GPS to detect your rough location. Turning off location "
@@ -3210,68 +3700,8 @@ msgstr "يوشۇرۇن"
 #~ "ئىشلىتىپ ئورنىڭىزنى بەلگىلەيدۇ. ئورۇن بەلگىلەش ئىقتىدارىنى توختاتقاندا "
 #~ "توك تېجەيدۇ."
 
-#, fuzzy
-#~ msgid "Let apps access this location:"
-#~ msgstr "بۇ ئورۇنلارنى زىيارەت قىلىشقا ئىجازەت:"
-
-#, fuzzy
-#~ msgid "None requested"
-#~ msgstr "بايقالمىدى"
-
-#~ msgid "Change passcode…"
-#~ msgstr "ئىم ئۆزگەرتىش…"
-
-#~ msgid "Change passphrase…"
-#~ msgstr "ئىم جۈملىسى ئۆزگەرتىش…"
-
-#~ msgid "Switch to swipe"
-#~ msgstr "سىيرىپ ئالماشتۇرۇش"
-
-#~ msgid "Switch to passcode"
-#~ msgstr "ئىم ئالماشتۇرۇش"
-
-#~ msgid "Switch to passphrase"
-#~ msgstr "ئىم جۈملىسىگە ئالماشتۇر"
-
-#~ msgid "Existing passcode"
-#~ msgstr "نۆۋەتتىكى ئىم"
-
-#~ msgid "Existing passphrase"
-#~ msgstr "نۆۋەتتىكى ئىم جۈملىسى"
-
-#~ msgid "Choose passcode"
-#~ msgstr "ئىم تاللاڭ"
-
-#~ msgid "Choose passphrase"
-#~ msgstr "ئىم جۈملىسى تاللاڭ"
-
-#~ msgid "Confirm passcode"
-#~ msgstr "ئىمنى جەزملەڭ"
-
-#~ msgid "Confirm passphrase"
-#~ msgstr "ئىم جۈملىسىنى جەزملەڭ"
-
-#~ msgid "Those passcodes don't match. Try again."
-#~ msgstr "ئىم ماسلاشمىدى.قايتا سىناڭ"
-
-#~ msgid "Those passphrases don't match. Try again."
-#~ msgstr "ئىم جۈملىسى ماسلاشمىدى، قايتا سىناڭ"
-
-#~ msgid "Unset"
-#~ msgstr "بېكىتىلمىگەن"
-
-#, fuzzy
-#~ msgid "Unlock the device using:"
-#~ msgstr "تېلېفوننى قۇلۇپلاش ئۈچۈن:"
-
-#~ msgid "Swipe (no security)"
-#~ msgstr "سىيرىش(بىخەتەرلىكى يوق)"
-
 #~ msgid "4-digit passcode"
 #~ msgstr "4 خانىلىق رەقەملىك ئىم"
-
-#~ msgid "Passphrase"
-#~ msgstr "ئىم جۈملىسى"
 
 #~ msgid "Swipe (no security)… "
 #~ msgstr "سىيرىش(بىخەتەرلىكى يوق)… "
@@ -3282,134 +3712,17 @@ msgstr "يوشۇرۇن"
 #~ msgid "Passphrase…"
 #~ msgstr "ئىم جۈملىسى..."
 
-#~ msgid "Security & Privacy"
-#~ msgstr "بىخەتەرلىك ۋە شەخسىيەت"
-
 #~ msgid "Phone and Internet"
 #~ msgstr "تېلېفون ۋە ئىنتېرنېت"
 
 #~ msgid "Phone only"
 #~ msgstr "تېلېفون"
 
-#~ msgid "SIM PIN"
-#~ msgstr "SIM نىڭ ئىمى(PIN)  نومۇرى"
-
-#~ msgid "On"
-#~ msgstr "ئوچۇق"
-
-#~ msgid "Encryption"
-#~ msgstr "شىفىرلاش"
-
-#~ msgid ""
-#~ "Encryption protects against access to phone data when the phone is "
-#~ "connected to a PC or other device."
-#~ msgstr ""
-#~ "شىفىرلىغاندا، تېلېفوننى كومپيۇتېر ياكى باشقا ئۈسكۈنىلەرگە چاتقاندا "
-#~ "ئىچىدىكى سانلىق-مەلۇماتلارنى قوغداپ قالغىلى بولىدۇ."
-
-#~ msgid "Privacy"
-#~ msgstr "شەخسىيەت"
-
-#~ msgid "Stats on welcome screen"
-#~ msgstr "مەرھابا ئېكرانىنىڭ ھالەتلىرى"
-
-#~ msgid "Messages on welcome screen"
-#~ msgstr "مەرھابا ئېكرانىدىكى ئۇچۇرلار"
-
-#~ msgctxt "Unlock with swipe"
-#~ msgid "None"
-#~ msgstr "يوق"
-
-#~ msgid "Passcode"
-#~ msgstr "ئىم"
-
-#~ msgid "Sleep locks immediately"
-#~ msgstr "دەرھال ئۈچەككە كىرسۇن"
-
 #~ msgid "When locked, allow:"
 #~ msgstr "قۇلۇپلانغاندا تۆۋەندىكىلەرگە ئىجازەت:"
 
 #~ msgid "Notifications and quick settings"
 #~ msgstr "ئۇقتۇرۇش ۋە تېز تەڭشەكلەر"
-
-#, fuzzy
-#~ msgid "Turn on lock security to restrict access when the device is locked."
-#~ msgstr ""
-#~ "تېلېفون قۇلۇپسىزلانغاندا زىيارەتكە چەك قويۇش ئۈچۈن قۇلۇپ زىيارىتىنى "
-#~ "ئىناۋەتلىك قىلىدۇ."
-
-#~ msgid "Other apps and functions will prompt you to unlock."
-#~ msgstr ""
-#~ "باشقا ئەپلەر ۋە فۇنكسىيىلەر قۇلۇپسىزلاشنى تەلەپ قىلىپ كۆرسەتمە كۆرسىتىدۇ."
-
-#~ msgid "Change SIM PIN"
-#~ msgstr "SIM نىڭ ئىمى(PIN) نى ئۆزگەرتىش"
-
-#, qt-format
-#~ msgid "Incorrect PIN. %1 attempt remaining."
-#~ msgid_plural "Incorrect PIN. %1 attempts remaining."
-#~ msgstr[0] "PIN كودى توغرا ئەمەس. يەنە %1 قېتىملىق پۇرسىتىڭىز قالدى."
-
-#, fuzzy
-#~ msgid "No more attempts allowed"
-#~ msgstr "پۇرسەت سانى %1."
-
-#~ msgid "Current PIN:"
-#~ msgstr "نۆۋەتتىكى PIN:"
-
-#, qt-format
-#~ msgid "%1 attempt allowed."
-#~ msgid_plural "%1 attempts allowed."
-#~ msgstr[0] "پۇرسەت سانى %1."
-
-#~ msgid "Choose new PIN:"
-#~ msgstr "يېڭى PIN كودى:"
-
-#~ msgid "Confirm new PIN:"
-#~ msgstr "يېڭى PIN كودى(قايتا):"
-
-#~ msgid "PINs don't match. Try again."
-#~ msgstr "PIN ماسلاشمىدى.قايتا سىناڭ"
-
-#~ msgid "Enter SIM PIN"
-#~ msgstr "SIM نىڭ ئىمى(PIN) نى كىرگۈزۈڭ"
-
-#~ msgid "Enter Previous SIM PIN"
-#~ msgstr "SIM نىڭ بۇرۇنقى ئىمى(PIN) نى كىرگۈزۈڭ"
-
-#~ msgid "Unlock"
-#~ msgstr "قۇلۇپسىزلا"
-
-#~ msgid "Lock"
-#~ msgstr "قۇلۇپلا"
-
-#, fuzzy
-#~ msgid "Unlocked"
-#~ msgstr "قۇلۇپسىزلا"
-
-#~ msgid "Change PIN…"
-#~ msgstr "PIN ئۆزگەرتىش…"
-
-#, fuzzy
-#~ msgid "Locked"
-#~ msgstr "قۇلۇپلا"
-
-#, fuzzy
-#~ msgid "Unlock…"
-#~ msgstr "قۇلۇپسىزلا"
-
-#, fuzzy
-#~ msgid ""
-#~ "When a SIM PIN is set, it must be entered to access cellular services "
-#~ "after restarting the device or swapping the SIM."
-#~ msgstr ""
-#~ "سىم كارتىسىنىڭ PIN كودى بەلگىلەنسە، تېلېفوننى قايتا قوزغاتقاندا ياكى سىم "
-#~ "كارتىسىنى ئالماشتۇرغاندا PIN كودىنى كىرگۈزۈش تەلەپ قىلىنىدۇ."
-
-#~ msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
-#~ msgstr ""
-#~ "سىم كارتىسىنىڭ PIN كودى ئۇدا بىر قانچە قېتىم خاتا كىرگۈزۈلسە، SIM كارتىسى "
-#~ "مەڭگۈلۈك قۇلۇپلىنىپ قالىدۇ."
 
 #~ msgid "Hour"
 #~ msgstr "سائەت"
@@ -3577,21 +3890,6 @@ msgstr "يوشۇرۇن"
 
 #~ msgid "Updates available"
 #~ msgstr "ئىشلەتكىلى بولىدىغان يېڭىلانمىلار بار"
-
-#~ msgid "Incorrect passcode. Try again."
-#~ msgstr "ئىم ماس كەلمىدى، قايتا سىناڭ."
-
-#~ msgid "Incorrect passphrase. Try again."
-#~ msgstr "ئىم جۈملىسى خاتا، قايتا سىناڭ"
-
-#~ msgid "Could not set security mode"
-#~ msgstr "بىخەتەرلىك ھالىتىنى تەڭشىگىلى بولمىدى"
-
-#~ msgid "Could not set security display hint"
-#~ msgstr "بىخەتەرلىك كۆرسەتمىسىنى تەڭشىگىلى بولمىدى"
-
-#~ msgid "Authentication token manipulation error"
-#~ msgstr "تەمتەك دەلىللەش مەشغۇلات خاتالىقى"
 
 #~ msgid "There's an updated system image."
 #~ msgstr "يېڭىلانغان سىستېما تەسۋىرى بار."

@@ -54,7 +54,8 @@ msgstr ""
 "Potřebujete přístupový kód nebo frázi, abyste mohli využívat režim pro "
 "vývojáře."
 
-#: plugins/about/DevMode.qml:115
+#: plugins/about/DevMode.qml:115 plugins/security-privacy/LockSecurity.qml:38
+#: plugins/security-privacy/PhoneLocking.qml:67
 msgid "Lock security"
 msgstr "Bezpečnostní zámek"
 
@@ -116,6 +117,8 @@ msgstr "Naposledy aktualizováno"
 #: plugins/about/PageComponent.qml:182 plugins/battery/PageComponent.qml:351
 #: plugins/battery/PageComponent.qml:369 plugins/battery/SleepValues.qml:116
 #: plugins/wifi/NetworkDetails.qml:67
+#: plugins/security-privacy/PhoneLocking.qml:97
+#: plugins/security-privacy/PhoneLocking.qml:115
 msgid "Never"
 msgstr "Nikdy"
 
@@ -264,6 +267,9 @@ msgstr "Neznámý titul"
 #: plugins/reset/EraseEverything.qml:55 plugins/reset/ResetAllSettings.qml:39
 #: plugins/reset/ResetLauncherHome.qml:56 plugins/time-date/TimePicker.qml:76
 #: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:887
+#: plugins/security-privacy/LockSecurity.qml:365
+#: plugins/security-privacy/SimPin.qml:179
+#: plugins/security-privacy/SimPin.qml:318
 msgid "Cancel"
 msgstr "Zrušit"
 
@@ -335,6 +341,7 @@ msgid "Preview"
 msgstr "Náhled"
 
 #: plugins/background/Preview.qml:58 plugins/time-date/TimePicker.qml:85
+#: plugins/security-privacy/LockSecurity.qml:386
 msgid "Set"
 msgstr "Vybrat"
 
@@ -431,15 +438,18 @@ msgid "Display brightness"
 msgstr "Jas obrazovky"
 
 #: plugins/battery/PageComponent.qml:346
+#: plugins/security-privacy/PhoneLocking.qml:91
 msgid "Lock when idle"
 msgstr "Uzamknout při nečinnosti"
 
 #: plugins/battery/PageComponent.qml:346
+#: plugins/security-privacy/PhoneLocking.qml:92
 msgid "Sleep when idle"
 msgstr "Uspat při nečinnosti"
 
 #. TRANSLATORS: %1 is the number of seconds
 #: plugins/battery/PageComponent.qml:354
+#: plugins/security-privacy/PhoneLocking.qml:100
 #, qt-format
 msgid "After %1 second"
 msgid_plural "After %1 seconds"
@@ -453,6 +463,8 @@ msgstr[2] "Po %1 sekundách"
 #: plugins/battery/SleepValues.qml:93 plugins/battery/SleepValues.qml:97
 #: plugins/battery/SleepValues.qml:101 plugins/battery/SleepValues.qml:105
 #: plugins/battery/SleepValues.qml:109 plugins/battery/SleepValues.qml:113
+#: plugins/security-privacy/PhoneLocking.qml:104
+#: plugins/security-privacy/PhoneLocking.qml:112
 #, qt-format
 msgid "After %1 minute"
 msgid_plural "After %1 minutes"
@@ -620,6 +632,7 @@ msgid "Printer"
 msgstr "Tiskárna"
 
 #: plugins/bluetooth/DevicePage.qml:61
+#: plugins/security-privacy/AppAccess.qml:76
 msgid "Camera"
 msgstr "Kamera"
 
@@ -863,6 +876,8 @@ msgid "Starting the hotspot will turn on Wi-Fi."
 msgstr "Spuštění hotspotu zapne Wi-Fi."
 
 #: plugins/hotspot/HotspotSetup.qml:249
+#: plugins/security-privacy/LockSecurity.qml:384
+#: plugins/security-privacy/SimPin.qml:187
 msgid "Change"
 msgstr "Změnit"
 
@@ -918,6 +933,7 @@ msgstr "Jazyk"
 
 #: plugins/language/DisplayLanguage.qml:55
 #: plugins/printing/AddPrinterDetails.qml:44
+#: plugins/security-privacy/PincodePrompts.qml:22
 msgid "Back"
 msgstr "Zpět"
 
@@ -1395,6 +1411,9 @@ msgstr "Volitelné"
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
+#: plugins/security-privacy/AppAccess.qml:82
+#: plugins/security-privacy/Location.qml:35
+#: plugins/security-privacy/PageComponent.qml:208
 msgid "Location"
 msgstr "Poloha"
 
@@ -1936,6 +1955,7 @@ msgid "SSID"
 msgstr "SSID"
 
 #: plugins/wifi/OtherNetwork.qml:305
+#: plugins/security-privacy/PageComponent.qml:125
 msgid "Security"
 msgstr "Zabezpečení"
 
@@ -2809,6 +2829,480 @@ msgstr "Wi-Fi"
 msgid "hidden"
 msgstr "skrytá"
 
+#: plugins/security-privacy/PageComponent.qml:148
+#: plugins/security-privacy/PageComponent.qml:216
+msgid "Off"
+msgstr "Vypnuto"
+
+#: plugins/security-privacy/AppAccess.qml:30
+#: plugins/security-privacy/PageComponent.qml:227
+msgid "App permissions"
+msgstr "Oprávnění aplikace"
+
+#: plugins/security-privacy/AppAccess.qml:70
+msgid "Apps that you have granted access to:"
+msgstr "Aplikace, kterým jste udělili přístup k:"
+
+#: plugins/security-privacy/AppAccess.qml:77
+msgid "Apps that have requested access to your camera"
+msgstr "Aplikace, které si vyžádaly přístup ke kameře"
+
+#: plugins/security-privacy/AppAccess.qml:83
+msgid "Apps that have requested access to your location"
+msgstr "Aplikace, které požadovaly přístup k vaší poloze"
+
+#: plugins/security-privacy/AppAccess.qml:88
+msgid "Microphone"
+msgstr "Mikrofon"
+
+#: plugins/security-privacy/AppAccess.qml:89
+msgid "Apps that have requested access to your microphone"
+msgstr "Aplikace, které požadovaly přístup k mikrofonu"
+
+#: plugins/security-privacy/AppAccess.qml:103
+#, qt-format
+msgid "%1/%2"
+msgstr "%1/%2"
+
+#: plugins/security-privacy/AppAccess.qml:104
+msgid "0"
+msgstr "0"
+
+#: plugins/security-privacy/AppAccess.qml:119
+msgid "Apps may also request access to online accounts."
+msgstr "Aplikace mohou také požadovat přístup k online účtům."
+
+#: plugins/security-privacy/AppAccess.qml:124
+msgid "Online Accounts…"
+msgstr "Online účty…"
+
+#: plugins/security-privacy/here-terms.qml:25
+msgid "Nokia HERE"
+msgstr "Nokia HERE"
+
+#: plugins/security-privacy/Location.qml:97
+msgid "Let the device detect your location:"
+msgstr "Umožnit zařízení zjistit vaši polohu:"
+
+#: plugins/security-privacy/Location.qml:176
+msgid "Using GPS only (less accurate)"
+msgstr "S využitím pouze GPS (méně přesné)"
+
+#: plugins/security-privacy/Location.qml:177
+msgid "Using GPS"
+msgstr "S použitím GPS"
+
+#: plugins/security-privacy/Location.qml:189
+#, qt-format
+msgid ""
+"Using GPS, anonymized Wi-Fi and cellular network info.<br>By selecting this "
+"option you accept the <a href='%1'>Nokia HERE terms and conditions</a>."
+msgstr ""
+"S využitím GPS, anonymní Wi-fi a informacích o mobilní síti.<br> Výběrem "
+"této možnosti přijímáte <a href='%1'> podmínky společnosti Nokia HERE </a>."
+
+#: plugins/security-privacy/Location.qml:190
+#, qt-format
+msgid ""
+"Using GPS and anonymized Wi-Fi info.<br>By selecting this option you accept "
+"the <a href='%1'>Nokia HERE terms and conditions</a>."
+msgstr ""
+"S využitím GPS a anonymizovaných informacích o Wi-Fi. <br> Výběrem této "
+"možnosti přijímáte <a href='%1'> podmínky společnosti Nokia HERE </a>."
+
+#: plugins/security-privacy/Location.qml:196
+msgid "Not at all"
+msgstr "Vůbec ne"
+
+#: plugins/security-privacy/Location.qml:213
+msgid ""
+"Uses GPS to detect your rough location. When off, GPS turns off to save "
+"battery."
+msgstr ""
+"Používá GPS ke zjištění vaší přibližné polohy. Při vypnutí se GPS vypne, aby "
+"se šetřilo energií v akumulátoru."
+
+#: plugins/security-privacy/Location.qml:232
+msgid "Let apps access this location:"
+msgstr "Povolit aplikacím přístup k této poloze:"
+
+#: plugins/security-privacy/Location.qml:255
+msgid "None requested"
+msgstr "Žádná požadována"
+
+#: plugins/security-privacy/LockSecurity.qml:137
+#: plugins/security-privacy/LockSecurity.qml:516
+msgid "Change passcode…"
+msgstr "Změnit přístupový kód…"
+
+#: plugins/security-privacy/LockSecurity.qml:139
+#: plugins/security-privacy/LockSecurity.qml:517
+msgid "Change passphrase…"
+msgstr "Změnit přístupové heslo…"
+
+#: plugins/security-privacy/LockSecurity.qml:146
+msgid "Switch to swipe"
+msgstr "Přepnout na ovládání posunem"
+
+#: plugins/security-privacy/LockSecurity.qml:148
+msgid "Switch to passcode"
+msgstr "Přepnout na číselné heslo"
+
+#: plugins/security-privacy/LockSecurity.qml:150
+msgid "Switch to passphrase"
+msgstr "Přepnout na přístupové heslo"
+
+#: plugins/security-privacy/LockSecurity.qml:159
+msgid "Existing passcode"
+msgstr "Existující číselné heslo"
+
+#: plugins/security-privacy/LockSecurity.qml:161
+msgid "Existing passphrase"
+msgstr "Existující přístupové heslo"
+
+#: plugins/security-privacy/LockSecurity.qml:231
+msgid "Choose passcode"
+msgstr "Vyberte přístupový kód"
+
+#: plugins/security-privacy/LockSecurity.qml:233
+msgid "Choose passphrase"
+msgstr "Vyberte přístupové heslo"
+
+#: plugins/security-privacy/LockSecurity.qml:291
+msgid "Confirm passcode"
+msgstr "Potvrďte číselné heslo"
+
+#: plugins/security-privacy/LockSecurity.qml:293
+msgid "Confirm passphrase"
+msgstr "Potvrďte přístupové heslo"
+
+#: plugins/security-privacy/LockSecurity.qml:348
+msgid "Those passcodes don't match. Try again."
+msgstr "Zadání přístupových kódů se neshodují. Zkuste to znovu."
+
+#: plugins/security-privacy/LockSecurity.qml:351
+msgid "Those passphrases don't match. Try again."
+msgstr "Zadání přístupových kódů se neshodují. Zkuste to znovu."
+
+#: plugins/security-privacy/LockSecurity.qml:381
+msgid "Unset"
+msgstr "Nenastaveno"
+
+#: plugins/security-privacy/LockSecurity.qml:480
+msgid "Unlock the device using:"
+msgstr "Odemknout zařízení pomocí:"
+
+#: plugins/security-privacy/LockSecurity.qml:487
+msgid "Swipe (no security)"
+msgstr "Přejetím prstem (žádné zabezpečení)"
+
+#: plugins/security-privacy/PhoneLocking.qml:63
+msgid "Passphrase"
+msgstr "Přístupové heslo"
+
+#: plugins/security-privacy/LockSecurity.qml:543
+#: plugins/security-privacy/PhoneLocking.qml:64
+msgid "Fingerprint"
+msgstr "Čtečka otisku prstu"
+
+#: plugins/security-privacy/PageComponent.qml:39
+msgid "Security & Privacy"
+msgstr "Zabezpečení a soukromí"
+
+#: plugins/security-privacy/LockSecurity.qml:567
+msgid "Fingerprint ID"
+msgstr "ID otisku prstu"
+
+#: plugins/security-privacy/PageComponent.qml:131
+#: plugins/security-privacy/PhoneLocking.qml:33
+msgid "Locking and unlocking"
+msgstr "Zamknutí a odemknutí"
+
+#: plugins/security-privacy/PageComponent.qml:141
+#: plugins/security-privacy/SimPin.qml:37
+#: plugins/security-privacy/SimPin.qml:398
+msgid "SIM PIN"
+msgstr "PIN kód SIM karty"
+
+#: plugins/security-privacy/PageComponent.qml:144
+#: plugins/security-privacy/PageComponent.qml:216
+msgid "On"
+msgstr "Zapnuto"
+
+#: plugins/security-privacy/PageComponent.qml:155
+msgid "Encryption"
+msgstr "Šifrování"
+
+#: plugins/security-privacy/PageComponent.qml:165
+msgid ""
+"Encryption protects against access to phone data when the phone is connected "
+"to a PC or other device."
+msgstr ""
+"Šifrování chrání před zneužitím dat, pokud je telefon připojen k počítači "
+"nebo jinému zařízení."
+
+#: plugins/security-privacy/PageComponent.qml:170
+msgid "Privacy"
+msgstr "Soukromí"
+
+#: plugins/security-privacy/PageComponent.qml:174
+msgid "Stats on welcome screen"
+msgstr "Statistiky na uvítací obrazovce"
+
+#: plugins/security-privacy/PageComponent.qml:184
+msgid "Messages on welcome screen"
+msgstr "Zprávy na uvítací obrazovce"
+
+#: plugins/security-privacy/PhoneLocking.qml:61
+msgctxt "Unlock with swipe"
+msgid "None"
+msgstr "Žádný"
+
+#: plugins/security-privacy/PhoneLocking.qml:62
+msgid "Passcode"
+msgstr "Přístupový kód"
+
+#: plugins/security-privacy/PhoneLocking.qml:128
+msgid "Sleep locks immediately"
+msgstr "Okamžitý zámek spánku"
+
+#: plugins/security-privacy/PhoneLocking.qml:183
+msgid "Turn on lock security to restrict access when the device is locked."
+msgstr ""
+"Zapnout bezpečnostní zámek omezeného přístupu pokud je zařízení uzamčeno."
+
+#: plugins/security-privacy/PhoneLocking.qml:184
+msgid "Other apps and functions will prompt you to unlock."
+msgstr "Ostatní aplikace a funkce budou povoleny po odemčení."
+
+#: plugins/security-privacy/SimPin.qml:48
+msgid "Change SIM PIN"
+msgstr "Změnit PIN kód SIM karty"
+
+#: plugins/security-privacy/SimPin.qml:53
+#: plugins/security-privacy/SimPin.qml:219
+#, qt-format
+msgid "Incorrect PIN. %1 attempt remaining."
+msgid_plural "Incorrect PIN. %1 attempts remaining."
+msgstr[0] "Chybný PIN. Zbývá %1 pokus."
+msgstr[1] "Chybný PIN. Zbývají %1 pokusy."
+msgstr[2] "Chybný PIN. Zbývá %1 pokusů."
+
+#: plugins/security-privacy/SimPin.qml:58
+#: plugins/security-privacy/SimPin.qml:120
+#: plugins/security-privacy/SimPin.qml:224
+#: plugins/security-privacy/SimPin.qml:297
+msgid "No more attempts allowed"
+msgstr "Nejsou povoleny žádné další pokusy"
+
+#: plugins/security-privacy/SimPin.qml:93
+msgid "Current PIN:"
+msgstr "Současný PIN:"
+
+#: plugins/security-privacy/SimPin.qml:115
+#: plugins/security-privacy/SimPin.qml:292
+#, qt-format
+msgid "%1 attempt allowed."
+msgid_plural "%1 attempts allowed."
+msgstr[0] "%1 povolený pokus."
+msgstr[1] "%1 povolené pokusy."
+msgstr[2] "%1 povolených pokusů."
+
+#: plugins/security-privacy/SimPin.qml:135
+msgid "Choose new PIN:"
+msgstr "Zvolte nový PIN:"
+
+#: plugins/security-privacy/SimPin.qml:146
+msgid "Confirm new PIN:"
+msgstr "Potvrďte nový PIN:"
+
+#: plugins/security-privacy/SimPin.qml:168
+msgid "PINs don't match. Try again."
+msgstr "Zadání nového PIN kódu nesouhlasí. Zkuste to znovu."
+
+#: plugins/security-privacy/SimPin.qml:213
+msgid "Enter SIM PIN"
+msgstr "Zadejte PIN kód SIM karty"
+
+#: plugins/security-privacy/SimPin.qml:214
+msgid "Enter Previous SIM PIN"
+msgstr "Zadejte předchozí PIN kód SIM karty"
+
+#: plugins/security-privacy/SimPin.qml:334
+msgid "Unlock"
+msgstr "Odemknout"
+
+#: plugins/security-privacy/SimPin.qml:334
+msgid "Lock"
+msgstr "Zamknout"
+
+#: plugins/security-privacy/SimPin.qml:413
+msgid "Unlocked"
+msgstr "Odemknuto"
+
+#: plugins/security-privacy/SimPin.qml:416
+msgid "Change PIN…"
+msgstr "Změnit PIN…"
+
+#: plugins/security-privacy/SimPin.qml:427
+msgid "Locked"
+msgstr "Uzamknuto"
+
+#: plugins/security-privacy/SimPin.qml:431
+msgid "Unlock…"
+msgstr "Odemknout…"
+
+#: plugins/security-privacy/SimPin.qml:445
+msgid ""
+"When a SIM PIN is set, it must be entered to access cellular services after "
+"restarting the device or swapping the SIM."
+msgstr ""
+"Je-li nastaven PIN kód pro SIM kartu, je potřeba jej zadat při každém "
+"restartování nebo výměně SIM karty."
+
+#: plugins/security-privacy/SimPin.qml:449
+msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
+msgstr ""
+"Opakované zadání nesprávného PIN kódu může natrvalo zablokovat SIM kartu."
+
+#: plugins/security-privacy/securityprivacy.cpp:404
+msgid "Incorrect passcode. Try again."
+msgstr "Nesprávný přístupový kód. Zkuste to znovu."
+
+#: plugins/security-privacy/securityprivacy.cpp:406
+msgid "Incorrect passphrase. Try again."
+msgstr "Nesprávné přístupové heslo. Zkuste to znovu."
+
+#: plugins/security-privacy/securityprivacy.cpp:409
+msgid "Could not set security mode"
+msgstr "Nelze nastavit režim zabezpečení"
+
+#: plugins/security-privacy/securityprivacy.cpp:432
+msgid "Could not set security display hint"
+msgstr "Nedaří se nastavit nápovědu k zabezpečené obrazovce"
+
+#: plugins/security-privacy/securityprivacy.cpp:446
+msgid "Authentication token manipulation error"
+msgstr "Chyba při manipulaci s tokenem ověření"
+
+#: plugins/security-privacy/Location.qml:215
+msgid ""
+"Uses Wi-Fi and GPS to detect your rough location. Turning off location "
+"detection saves battery."
+msgstr ""
+"Používá Wi-Fi a GPS ke zjištění vaší přibližné polohy. Vypnutí zjišťování "
+"polohy šetří energií v akumulátoru."
+
+#: plugins/security-privacy/Location.qml:217
+msgid ""
+"Uses Wi-Fi (currently off) and GPS to detect your rough location. Turning "
+"off location detection saves battery."
+msgstr ""
+"Používá Wi-Fi (nyní vypnuta) a GPS ke zjištění vaší přibližné polohy. Je-li "
+"zjištění polohy vypnuto, šetří se energií v akumulátoru."
+
+#: plugins/security-privacy/Location.qml:219
+msgid ""
+"Uses Wi-Fi, cell tower locations, and GPS to detect your rough location. "
+"Turning off location detection saves battery."
+msgstr ""
+"Používá Wi-Fi, mobilní síť a GPS ke zjištění vaší přibližné polohy. Je-li "
+"zjištění polohy vypnuto, šetří se baterie."
+
+#: plugins/security-privacy/Location.qml:221
+msgid ""
+"Uses Wi-Fi, cell tower locations (no current cellular connection), and GPS "
+"to detect your rough location. Turning off location detection saves battery."
+msgstr ""
+"Používá Wi-Fi, mobilní síť (mobilní připojení není dostupné) a GPS ke "
+"zjištění vaší přibližné polohy. Je-li zjištění polohy vypnuto, šetří se "
+"baterie."
+
+#: plugins/security-privacy/Location.qml:223
+msgid ""
+"Uses Wi-Fi (currently off), cell tower locations, and GPS to detect your "
+"rough location. Turning off location detection saves battery."
+msgstr ""
+"Používá Wi-Fi (nyní vypnuta), mobilní síť a GPS ke zjištění vaší přibližné "
+"polohy. Je-li zjištění polohy vypnuto, šetří se baterie."
+
+#: plugins/security-privacy/Location.qml:225
+msgid ""
+"Uses Wi-Fi (currently off), cell tower locations (no current cellular "
+"connection), and GPS to detect your rough location. Turning off location "
+"detection saves battery."
+msgstr ""
+"Používá Wi-Fi (nyní vypnuta), mobilní síť (mobilní připojení není dostupné) "
+"a GPS ke zjištění vaší přibližné polohy. Je-li zjištění polohy vypnuto, "
+"šetří se baterie."
+
+#: plugins/security-privacy/LockSecurity.qml:488
+msgid "Passcode..."
+msgstr "Přístupový kód…"
+
+#: plugins/security-privacy/LockSecurity.qml:489
+msgid "Passphrase..."
+msgstr "Přístupové heslo…"
+
+#: plugins/security-privacy/LockSecurity.qml:538
+msgid "Biometrics:"
+msgstr "Biometrie:"
+
+#: plugins/security-privacy/LockSecurity.qml:546
+msgid "No fingerprints set"
+msgstr "Nejsou nastaveny žádné otisky prstů"
+
+#: plugins/security-privacy/LockSecurity.qml:563
+msgid "Fingerprint can only be used with passcode or password unlock method"
+msgstr ""
+"Otisk prstu lze použít pouze s přístupovým kódem nebo metodou odemykání "
+"heslem"
+
+#: plugins/security-privacy/PhoneLocking.qml:134
+msgid "When locked:"
+msgstr "Při zamčení:"
+
+#: plugins/security-privacy/PhoneLocking.qml:140
+msgid "Allow Launcher"
+msgstr "Povolit spouštěč"
+
+#: plugins/security-privacy/PhoneLocking.qml:154
+msgid "Allow quick settings"
+msgstr "Povolit rychlé nastavení"
+
+#: plugins/security-privacy/PhoneLocking.qml:168
+msgid "Hide notifications content"
+msgstr "Skrýt obsah upozornění"
+
+#: plugins/security-privacy/PincodePrompts.qml:12
+#: plugins/security-privacy/PincodePrompts.qml:17
+msgid "Digits passcode"
+msgstr "Číselný přístupový kód"
+
+#: plugins/security-privacy/PincodePrompts.qml:29
+msgid "edit"
+msgstr "upravit"
+
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Default keyboard input"
+msgstr "Výchozí zadávání z klávesnice"
+
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Keyboard prompt"
+msgstr "Výzva klávesnice"
+
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Circle pattern"
+msgstr "Kruhový vzor"
+
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Click or swipe on digits to unlock"
+msgstr "Kliknutím nebo přejetím prstem po číslicích odemknete"
+
+#: plugins/security-privacy/PincodePrompts.qml:78
+msgid "Select pin code prompt:"
+msgstr "Zvolte výzvu k zadání kódu PIN:"
+
 #~ msgid "Message received"
 #~ msgstr "Přijata nová zpráva"
 
@@ -3023,9 +3517,6 @@ msgstr "skrytá"
 #~ msgid "Some calls"
 #~ msgstr "Některá volání"
 
-#~ msgid "Off"
-#~ msgstr "Vypnuto"
-
 #~ msgid "Forward to"
 #~ msgstr "Přesměrovat na"
 
@@ -3061,77 +3552,6 @@ msgstr "skrytá"
 
 #~ msgid "SIM"
 #~ msgstr "SIM"
-
-#~ msgid "App permissions"
-#~ msgstr "Oprávnění aplikace"
-
-#~ msgid "Apps that you have granted access to:"
-#~ msgstr "Aplikace, kterým jste udělili přístup k:"
-
-#~ msgid "Apps that have requested access to your camera"
-#~ msgstr "Aplikace, které si vyžádaly přístup ke kameře"
-
-#~ msgid "Apps that have requested access to your location"
-#~ msgstr "Aplikace, které požadovaly přístup k vaší poloze"
-
-#~ msgid "Microphone"
-#~ msgstr "Mikrofon"
-
-#~ msgid "Apps that have requested access to your microphone"
-#~ msgstr "Aplikace, které požadovaly přístup k mikrofonu"
-
-#, qt-format
-#~ msgid "%1/%2"
-#~ msgstr "%1/%2"
-
-#~ msgid "0"
-#~ msgstr "0"
-
-#~ msgid "Apps may also request access to online accounts."
-#~ msgstr "Aplikace mohou také požadovat přístup k online účtům."
-
-#~ msgid "Online Accounts…"
-#~ msgstr "Online účty…"
-
-#~ msgid "Nokia HERE"
-#~ msgstr "Nokia HERE"
-
-#~ msgid "Let the device detect your location:"
-#~ msgstr "Umožnit zařízení zjistit vaši polohu:"
-
-#~ msgid "Using GPS only (less accurate)"
-#~ msgstr "S využitím pouze GPS (méně přesné)"
-
-#~ msgid "Using GPS"
-#~ msgstr "S použitím GPS"
-
-#, qt-format
-#~ msgid ""
-#~ "Using GPS, anonymized Wi-Fi and cellular network info.<br>By selecting "
-#~ "this option you accept the <a href='%1'>Nokia HERE terms and conditions</"
-#~ "a>."
-#~ msgstr ""
-#~ "S využitím GPS, anonymní Wi-fi a informacích o mobilní síti.<br> Výběrem "
-#~ "této možnosti přijímáte <a href='%1'> podmínky společnosti Nokia HERE </"
-#~ "a>."
-
-#, qt-format
-#~ msgid ""
-#~ "Using GPS and anonymized Wi-Fi info.<br>By selecting this option you "
-#~ "accept the <a href='%1'>Nokia HERE terms and conditions</a>."
-#~ msgstr ""
-#~ "S využitím GPS a anonymizovaných informacích o Wi-Fi. <br> Výběrem této "
-#~ "možnosti přijímáte <a href='%1'> podmínky společnosti Nokia HERE </a>."
-
-#~ msgid "Not at all"
-#~ msgstr "Vůbec ne"
-
-#~ msgid ""
-#~ "Uses GPS to detect your rough location. When off, GPS turns off to save "
-#~ "battery."
-#~ msgstr ""
-#~ "Používá GPS ke zjištění vaší přibližné polohy. Při vypnutí se GPS vypne, "
-#~ "aby se šetřilo energií v akumulátoru."
 
 #~ msgid ""
 #~ "Uses WiFi and GPS to detect your rough location. Turning off location "
@@ -3179,68 +3599,8 @@ msgstr "skrytá"
 #~ "dostupné) a GPS ke zjištění vaší přibližné polohy. Je-li zjištění polohy "
 #~ "vypnuto, šetří se baterie."
 
-#~ msgid "Let apps access this location:"
-#~ msgstr "Povolit aplikacím přístup k této poloze:"
-
-#~ msgid "None requested"
-#~ msgstr "Žádná požadována"
-
-#~ msgid "Change passcode…"
-#~ msgstr "Změnit přístupový kód…"
-
-#~ msgid "Change passphrase…"
-#~ msgstr "Změnit přístupové heslo…"
-
-#~ msgid "Switch to swipe"
-#~ msgstr "Přepnout na ovládání posunem"
-
-#~ msgid "Switch to passcode"
-#~ msgstr "Přepnout na číselné heslo"
-
-#~ msgid "Switch to passphrase"
-#~ msgstr "Přepnout na přístupové heslo"
-
-#~ msgid "Existing passcode"
-#~ msgstr "Existující číselné heslo"
-
-#~ msgid "Existing passphrase"
-#~ msgstr "Existující přístupové heslo"
-
-#~ msgid "Choose passcode"
-#~ msgstr "Vyberte přístupový kód"
-
-#~ msgid "Choose passphrase"
-#~ msgstr "Vyberte přístupové heslo"
-
-#~ msgid "Confirm passcode"
-#~ msgstr "Potvrďte číselné heslo"
-
-#~ msgid "Confirm passphrase"
-#~ msgstr "Potvrďte přístupové heslo"
-
-#~ msgid "Those passcodes don't match. Try again."
-#~ msgstr "Zadání přístupových kódů se neshodují. Zkuste to znovu."
-
-#~ msgid "Those passphrases don't match. Try again."
-#~ msgstr "Zadání přístupových kódů se neshodují. Zkuste to znovu."
-
-#~ msgid "Unset"
-#~ msgstr "Nenastaveno"
-
-#~ msgid "Unlock the device using:"
-#~ msgstr "Odemknout zařízení pomocí:"
-
-#~ msgid "Swipe (no security)"
-#~ msgstr "Přejetím prstem (žádné zabezpečení)"
-
 #~ msgid "4-digit passcode"
 #~ msgstr "Přístupovým kódem (4 číslice)"
-
-#~ msgid "Passphrase"
-#~ msgstr "Přístupové heslo"
-
-#~ msgid "Fingerprint"
-#~ msgstr "Čtečka otisku prstu"
 
 #~ msgid "Swipe (no security)… "
 #~ msgstr "Přejetím prstem (žádné zabezpečení)… "
@@ -3251,135 +3611,17 @@ msgstr "skrytá"
 #~ msgid "Passphrase…"
 #~ msgstr "Přístupové heslo…"
 
-#~ msgid "Security & Privacy"
-#~ msgstr "Zabezpečení a soukromí"
-
 #~ msgid "Phone and Internet"
 #~ msgstr "Telefon a Internet"
 
 #~ msgid "Phone only"
 #~ msgstr "Pouze telefon"
 
-#~ msgid "Fingerprint ID"
-#~ msgstr "ID otisku prstu"
-
-#~ msgid "Locking and unlocking"
-#~ msgstr "Zamknutí a odemknutí"
-
-#~ msgid "SIM PIN"
-#~ msgstr "PIN kód SIM karty"
-
-#~ msgid "On"
-#~ msgstr "Zapnuto"
-
-#~ msgid "Encryption"
-#~ msgstr "Šifrování"
-
-#~ msgid ""
-#~ "Encryption protects against access to phone data when the phone is "
-#~ "connected to a PC or other device."
-#~ msgstr ""
-#~ "Šifrování chrání před zneužitím dat, pokud je telefon připojen k počítači "
-#~ "nebo jinému zařízení."
-
-#~ msgid "Privacy"
-#~ msgstr "Soukromí"
-
-#~ msgid "Stats on welcome screen"
-#~ msgstr "Statistiky na uvítací obrazovce"
-
-#~ msgid "Messages on welcome screen"
-#~ msgstr "Zprávy na uvítací obrazovce"
-
-#~ msgctxt "Unlock with swipe"
-#~ msgid "None"
-#~ msgstr "Žádný"
-
-#~ msgid "Passcode"
-#~ msgstr "Přístupový kód"
-
-#~ msgid "Sleep locks immediately"
-#~ msgstr "Okamžitý zámek spánku"
-
 #~ msgid "When locked, allow:"
 #~ msgstr "Při zamčení, povolit:"
 
 #~ msgid "Notifications and quick settings"
 #~ msgstr "Upozornění a rychlé nastavení"
-
-#~ msgid "Turn on lock security to restrict access when the device is locked."
-#~ msgstr ""
-#~ "Zapnout bezpečnostní zámek omezeného přístupu pokud je zařízení uzamčeno."
-
-#~ msgid "Other apps and functions will prompt you to unlock."
-#~ msgstr "Ostatní aplikace a funkce budou povoleny po odemčení."
-
-#~ msgid "Change SIM PIN"
-#~ msgstr "Změnit PIN kód SIM karty"
-
-#, qt-format
-#~ msgid "Incorrect PIN. %1 attempt remaining."
-#~ msgid_plural "Incorrect PIN. %1 attempts remaining."
-#~ msgstr[0] "Chybný PIN. Zbývá %1 pokus."
-#~ msgstr[1] "Chybný PIN. Zbývají %1 pokusy."
-#~ msgstr[2] "Chybný PIN. Zbývá %1 pokusů."
-
-#~ msgid "No more attempts allowed"
-#~ msgstr "Nejsou povoleny žádné další pokusy"
-
-#~ msgid "Current PIN:"
-#~ msgstr "Současný PIN:"
-
-#, qt-format
-#~ msgid "%1 attempt allowed."
-#~ msgid_plural "%1 attempts allowed."
-#~ msgstr[0] "%1 povolený pokus."
-#~ msgstr[1] "%1 povolené pokusy."
-#~ msgstr[2] "%1 povolených pokusů."
-
-#~ msgid "Choose new PIN:"
-#~ msgstr "Zvolte nový PIN:"
-
-#~ msgid "Confirm new PIN:"
-#~ msgstr "Potvrďte nový PIN:"
-
-#~ msgid "PINs don't match. Try again."
-#~ msgstr "Zadání nového PIN kódu nesouhlasí. Zkuste to znovu."
-
-#~ msgid "Enter SIM PIN"
-#~ msgstr "Zadejte PIN kód SIM karty"
-
-#~ msgid "Enter Previous SIM PIN"
-#~ msgstr "Zadejte předchozí PIN kód SIM karty"
-
-#~ msgid "Unlock"
-#~ msgstr "Odemknout"
-
-#~ msgid "Lock"
-#~ msgstr "Zamknout"
-
-#~ msgid "Unlocked"
-#~ msgstr "Odemknuto"
-
-#~ msgid "Change PIN…"
-#~ msgstr "Změnit PIN…"
-
-#~ msgid "Locked"
-#~ msgstr "Uzamknuto"
-
-#~ msgid "Unlock…"
-#~ msgstr "Odemknout…"
-
-#~ msgid ""
-#~ "When a SIM PIN is set, it must be entered to access cellular services "
-#~ "after restarting the device or swapping the SIM."
-#~ msgstr ""
-#~ "Je-li nastaven PIN kód pro SIM kartu, je potřeba jej zadat při každém "
-#~ "restartování nebo výměně SIM karty."
-
-#~ msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
-#~ msgstr ""
-#~ "Opakované zadání nesprávného PIN kódu může natrvalo zablokovat SIM kartu."
 
 #~ msgid "Hour"
 #~ msgstr "Hodina"
@@ -3546,21 +3788,6 @@ msgstr "skrytá"
 
 #~ msgid "Updates available"
 #~ msgstr "Jsou k dispozici aktualizace"
-
-#~ msgid "Incorrect passcode. Try again."
-#~ msgstr "Nesprávný přístupový kód. Zkuste to znovu."
-
-#~ msgid "Incorrect passphrase. Try again."
-#~ msgstr "Nesprávné přístupové heslo. Zkuste to znovu."
-
-#~ msgid "Could not set security mode"
-#~ msgstr "Nelze nastavit režim zabezpečení"
-
-#~ msgid "Could not set security display hint"
-#~ msgstr "Nedaří se nastavit nápovědu k zabezpečené obrazovce"
-
-#~ msgid "Authentication token manipulation error"
-#~ msgstr "Chyba při manipulaci s tokenem ověření"
 
 #~ msgid "There's an updated system image."
 #~ msgstr "Je k dispozici aktualizace obrazu systému."

@@ -24,10 +24,13 @@ Build-Depends:
  libgnome-desktop-3-dev,
  libgsettings-qt-dev,
  libicu-dev,
+ libpolkit-agent-1-dev,
  libqmenumodel-dev,
  libqt5sql5-sqlite <!nocheck>,
  libqtdbusmock1-dev (>= 0.2+14.04.20140724) <!nocheck>,
  libqtdbustest1-dev <!nocheck>,
+ libsystemd-dev,
+ libtrust-store-dev,
  libudev-dev,
  libupower-glib-dev,
  pkgconf,
@@ -110,6 +113,12 @@ Recommends:
  lomiri-sounds,
  lomiri-system-settings-online-accounts,
  repowerd,
+Breaks:
+ lomiri-system-settings-security-privacy,
+Replaces:
+ lomiri-system-settings-security-privacy,
+Provides:
+ lomiri-system-settings-security-privacy,
 Description: System Settings application for Lomiri
  Lomiri-system-settings is the System Settings application used in Lomiri
  operating environment. it's designed for phones, tablets and convergent
@@ -190,7 +199,6 @@ Depends:
  python3-dbusmock (>= 0.14),
  python3-evdev,
  lomiri-system-settings,
- lomiri-system-settings-security-privacy,
  lomiri-system-settings-phone,
  lomiri-system-settings-cellular,
  lomiri-ui-toolkit-autopilot,

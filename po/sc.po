@@ -3,6 +3,7 @@
 # This file is distributed under the same license as the PACKAGE package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
+#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
@@ -58,7 +59,8 @@ msgstr ""
 "Tocat a istabilire unu còdighe de atzessu o una crae pro impreare sa "
 "modalidade de isvilupu."
 
-#: plugins/about/DevMode.qml:115
+#: plugins/about/DevMode.qml:115 plugins/security-privacy/LockSecurity.qml:38
+#: plugins/security-privacy/PhoneLocking.qml:67
 msgid "Lock security"
 msgstr "Blocu de seguresa"
 
@@ -120,6 +122,8 @@ msgstr "Ùrtima atualizatzione"
 #: plugins/about/PageComponent.qml:182 plugins/battery/PageComponent.qml:351
 #: plugins/battery/PageComponent.qml:369 plugins/battery/SleepValues.qml:116
 #: plugins/wifi/NetworkDetails.qml:67
+#: plugins/security-privacy/PhoneLocking.qml:97
+#: plugins/security-privacy/PhoneLocking.qml:115
 msgid "Never"
 msgstr "Mai"
 
@@ -272,6 +276,9 @@ msgstr "Tìtulu disconnottu"
 #: plugins/reset/EraseEverything.qml:55 plugins/reset/ResetAllSettings.qml:39
 #: plugins/reset/ResetLauncherHome.qml:56 plugins/time-date/TimePicker.qml:76
 #: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:887
+#: plugins/security-privacy/LockSecurity.qml:365
+#: plugins/security-privacy/SimPin.qml:179
+#: plugins/security-privacy/SimPin.qml:318
 msgid "Cancel"
 msgstr "Annulla"
 
@@ -358,6 +365,7 @@ msgid "Preview"
 msgstr "Pre-visualizatzione"
 
 #: plugins/background/Preview.qml:58 plugins/time-date/TimePicker.qml:85
+#: plugins/security-privacy/LockSecurity.qml:386
 msgid "Set"
 msgstr "Cunfigura"
 
@@ -451,15 +459,18 @@ msgid "Display brightness"
 msgstr "Lugore de s'ischermu"
 
 #: plugins/battery/PageComponent.qml:346
+#: plugins/security-privacy/PhoneLocking.qml:91
 msgid "Lock when idle"
 msgstr "Bloca cando est inativu"
 
 #: plugins/battery/PageComponent.qml:346
+#: plugins/security-privacy/PhoneLocking.qml:92
 msgid "Sleep when idle"
 msgstr "Suspende cando est inativu"
 
 #. TRANSLATORS: %1 is the number of seconds
 #: plugins/battery/PageComponent.qml:354
+#: plugins/security-privacy/PhoneLocking.qml:100
 #, qt-format
 msgid "After %1 second"
 msgid_plural "After %1 seconds"
@@ -472,6 +483,8 @@ msgstr[1] "A pustis de %1 segundos"
 #: plugins/battery/SleepValues.qml:93 plugins/battery/SleepValues.qml:97
 #: plugins/battery/SleepValues.qml:101 plugins/battery/SleepValues.qml:105
 #: plugins/battery/SleepValues.qml:109 plugins/battery/SleepValues.qml:113
+#: plugins/security-privacy/PhoneLocking.qml:104
+#: plugins/security-privacy/PhoneLocking.qml:112
 #, qt-format
 msgid "After %1 minute"
 msgid_plural "After %1 minutes"
@@ -641,6 +654,7 @@ msgid "Printer"
 msgstr "Imprentadora"
 
 #: plugins/bluetooth/DevicePage.qml:61
+#: plugins/security-privacy/AppAccess.qml:76
 msgid "Camera"
 msgstr "Fotocàmera"
 
@@ -897,6 +911,8 @@ msgid "Starting the hotspot will turn on Wi-Fi."
 msgstr "S'ativatzione de su puntu de atzessu at a allumare su Wi-Fi."
 
 #: plugins/hotspot/HotspotSetup.qml:249
+#: plugins/security-privacy/LockSecurity.qml:384
+#: plugins/security-privacy/SimPin.qml:187
 msgid "Change"
 msgstr "Muda"
 
@@ -1446,6 +1462,9 @@ msgstr "Optzionale"
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
+#: plugins/security-privacy/AppAccess.qml:82
+#: plugins/security-privacy/Location.qml:35
+#: plugins/security-privacy/PageComponent.qml:208
 msgid "Location"
 msgstr "Positzione"
 
@@ -1995,6 +2014,7 @@ msgid "SSID"
 msgstr "SSID"
 
 #: plugins/wifi/OtherNetwork.qml:305
+#: plugins/security-privacy/PageComponent.qml:125
 msgid "Security"
 msgstr "Seguresa"
 
@@ -2870,6 +2890,524 @@ msgstr "WiFi"
 msgid "hidden"
 msgstr "cuadu"
 
+#: plugins/security-privacy/PageComponent.qml:148
+#: plugins/security-privacy/PageComponent.qml:216
+msgid "Off"
+msgstr "Inativu"
+
+#: plugins/security-privacy/AppAccess.qml:30
+#: plugins/security-privacy/PageComponent.qml:227
+msgid "App permissions"
+msgstr "Permissos de s'aplicatzione"
+
+#: plugins/security-privacy/AppAccess.qml:70
+msgid "Apps that you have granted access to:"
+msgstr "Aplicatziones a is chi as cunsentidu de atzèdere:"
+
+#: plugins/security-privacy/AppAccess.qml:77
+msgid "Apps that have requested access to your camera"
+msgstr "Aplicatziones chi ant pedidu s'atzessu a sa fotocàmera"
+
+#: plugins/security-privacy/AppAccess.qml:83
+msgid "Apps that have requested access to your location"
+msgstr "Aplicatziones chi ant pedidu s'atzessu a sa positzione"
+
+#: plugins/security-privacy/AppAccess.qml:88
+msgid "Microphone"
+msgstr "Micròfonu"
+
+#: plugins/security-privacy/AppAccess.qml:89
+msgid "Apps that have requested access to your microphone"
+msgstr "Aplicatziones chi ant pedidu s'atzessu a su micròfonu"
+
+#: plugins/security-privacy/AppAccess.qml:103
+#, qt-format
+msgid "%1/%2"
+msgstr "%1/%2"
+
+#: plugins/security-privacy/AppAccess.qml:104
+msgid "0"
+msgstr "0"
+
+#: plugins/security-privacy/AppAccess.qml:119
+msgid "Apps may also request access to online accounts."
+msgstr "Is aplicatziones puru podent pedire s'atzessu a is contos in lìnea."
+
+#: plugins/security-privacy/AppAccess.qml:124
+msgid "Online Accounts…"
+msgstr "Contos in lìnea…"
+
+#: plugins/security-privacy/here-terms.qml:25
+msgid "Nokia HERE"
+msgstr "Nokia HERE"
+
+#: plugins/security-privacy/Location.qml:97
+msgid "Let the device detect your location:"
+msgstr "Permite chi custu dispositivu rilevet sa positzione tua:"
+
+#: plugins/security-privacy/Location.qml:176
+msgid "Using GPS only (less accurate)"
+msgstr "Imprea GPS isceti (prus pagu pretzisu)"
+
+#: plugins/security-privacy/Location.qml:177
+msgid "Using GPS"
+msgstr "Cando impreat su GPS"
+
+#: plugins/security-privacy/Location.qml:189
+#, qt-format
+msgid ""
+"Using GPS, anonymized Wi-Fi and cellular network info.<br>By selecting this "
+"option you accept the <a href='%1'>Nokia HERE terms and conditions</a>."
+msgstr ""
+"Cando impreat GPS, Wi-Fi anònimu e informatzione de rete telefònica."
+"<br>Seletzionende custa optzione atzetas is <a href='%1'>cunditziones de "
+"Nokia HERE</a>."
+
+#: plugins/security-privacy/Location.qml:190
+#, qt-format
+msgid ""
+"Using GPS and anonymized Wi-Fi info.<br>By selecting this option you accept "
+"the <a href='%1'>Nokia HERE terms and conditions</a>."
+msgstr ""
+"Cando impreat su GPS e is informatziones anònimas de Wi-Fi.<br>Seletzionende "
+"custa optzione atzetas is <a href='%1'>cunditziones de Nokia HERE</a>."
+
+#: plugins/security-privacy/Location.qml:196
+msgid "Not at all"
+msgstr "Mai"
+
+#: plugins/security-privacy/Location.qml:213
+msgid ""
+"Uses GPS to detect your rough location. When off, GPS turns off to save "
+"battery."
+msgstr ""
+"Impreat su GPS pro rilevare sa positzione aprossimativa tua. Cando est "
+"inativu, su GPS si disativat pro istraviare bateria."
+
+#: plugins/security-privacy/Location.qml:232
+msgid "Let apps access this location:"
+msgstr "Permite a is aplicatziones de atzedere a custa positzione:"
+
+#: plugins/security-privacy/Location.qml:255
+msgid "None requested"
+msgstr "Niunu rechèdidu"
+
+#: plugins/security-privacy/LockSecurity.qml:137
+#: plugins/security-privacy/LockSecurity.qml:516
+msgid "Change passcode…"
+msgstr "Muda su còdighe de atzessu…"
+
+#: plugins/security-privacy/LockSecurity.qml:139
+#: plugins/security-privacy/LockSecurity.qml:517
+msgid "Change passphrase…"
+msgstr "Muda sa crae…"
+
+#: plugins/security-privacy/LockSecurity.qml:146
+msgid "Switch to swipe"
+msgstr "Cola a iscurrimentu cun su didu"
+
+#: plugins/security-privacy/LockSecurity.qml:148
+msgid "Switch to passcode"
+msgstr "Cola a còdighe de atzessu"
+
+#: plugins/security-privacy/LockSecurity.qml:150
+msgid "Switch to passphrase"
+msgstr "Cola a crae"
+
+#: plugins/security-privacy/LockSecurity.qml:159
+msgid "Existing passcode"
+msgstr "Còdighe de atzessu atuale"
+
+#: plugins/security-privacy/LockSecurity.qml:161
+msgid "Existing passphrase"
+msgstr "Crae atuale"
+
+#: plugins/security-privacy/LockSecurity.qml:231
+msgid "Choose passcode"
+msgstr "Sèbera su còdighe de atzessu"
+
+#: plugins/security-privacy/LockSecurity.qml:233
+msgid "Choose passphrase"
+msgstr "Sèbera sa crae"
+
+#: plugins/security-privacy/LockSecurity.qml:291
+msgid "Confirm passcode"
+msgstr "Cunfirma su còdighe de atzessu"
+
+#: plugins/security-privacy/LockSecurity.qml:293
+msgid "Confirm passphrase"
+msgstr "Cunfirma sa crae"
+
+#: plugins/security-privacy/LockSecurity.qml:348
+msgid "Those passcodes don't match. Try again."
+msgstr "Is còdighes de atzessu non cointzident. Torra·bi a proare."
+
+#: plugins/security-privacy/LockSecurity.qml:351
+msgid "Those passphrases don't match. Try again."
+msgstr "Is craes non cointzident. Torra·bi a proare."
+
+#: plugins/security-privacy/LockSecurity.qml:381
+msgid "Unset"
+msgstr "Iscunfigura"
+
+#: plugins/security-privacy/LockSecurity.qml:480
+msgid "Unlock the device using:"
+msgstr "Isbloca su dispositivu cun:"
+
+#: plugins/security-privacy/LockSecurity.qml:487
+msgid "Swipe (no security)"
+msgstr "Iscurrimentu de su didu (peruna seguresa)"
+
+#: plugins/security-privacy/PhoneLocking.qml:63
+msgid "Passphrase"
+msgstr "Crae"
+
+#: plugins/security-privacy/LockSecurity.qml:543
+#: plugins/security-privacy/PhoneLocking.qml:64
+msgid "Fingerprint"
+msgstr "Istampa"
+
+#: plugins/security-privacy/PageComponent.qml:39
+msgid "Security & Privacy"
+msgstr "Seguresa e riservadesa"
+
+#: plugins/security-privacy/LockSecurity.qml:567
+msgid "Fingerprint ID"
+msgstr "Identificatzione cun imprenta"
+
+#: plugins/security-privacy/PageComponent.qml:131
+#: plugins/security-privacy/PhoneLocking.qml:33
+msgid "Locking and unlocking"
+msgstr "Blocu e isblocu"
+
+#: plugins/security-privacy/PageComponent.qml:141
+#: plugins/security-privacy/SimPin.qml:37
+#: plugins/security-privacy/SimPin.qml:398
+msgid "SIM PIN"
+msgstr "PIN de sa SIM"
+
+#: plugins/security-privacy/PageComponent.qml:144
+#: plugins/security-privacy/PageComponent.qml:216
+msgid "On"
+msgstr "Ativu"
+
+#: plugins/security-privacy/PageComponent.qml:155
+msgid "Encryption"
+msgstr "Critografia"
+
+#: plugins/security-privacy/PageComponent.qml:165
+msgid ""
+"Encryption protects against access to phone data when the phone is connected "
+"to a PC or other device."
+msgstr ""
+"Sa tzifradura amparat contras s'atzessu a is datos de su telèfono cando si "
+"connete a un'elaboradore o a un'àteru dispositivu."
+
+#: plugins/security-privacy/PageComponent.qml:170
+msgid "Privacy"
+msgstr "Riservadesa"
+
+#: plugins/security-privacy/PageComponent.qml:174
+msgid "Stats on welcome screen"
+msgstr "Istatìsticas in s'ischermu de benebènnidu"
+
+#: plugins/security-privacy/PageComponent.qml:184
+msgid "Messages on welcome screen"
+msgstr "Messàgios in s'ischermu de benebènnidu"
+
+#: plugins/security-privacy/PhoneLocking.qml:61
+msgctxt "Unlock with swipe"
+msgid "None"
+msgstr "Perunu"
+
+#: plugins/security-privacy/PhoneLocking.qml:62
+msgid "Passcode"
+msgstr "Còdighe de atzessu"
+
+#: plugins/security-privacy/PhoneLocking.qml:128
+msgid "Sleep locks immediately"
+msgstr "Blocu in automàticu cando si ponet a asseliare"
+
+#: plugins/security-privacy/PhoneLocking.qml:183
+msgid "Turn on lock security to restrict access when the device is locked."
+msgstr ""
+"Ativa su blocu de seguresa pro limitare s'atzessu cando su dispositivu est "
+"blocadu."
+
+#: plugins/security-privacy/PhoneLocking.qml:184
+msgid "Other apps and functions will prompt you to unlock."
+msgstr "Àteras aplicatziones e funtziones ant a rechèdere s'isblocu."
+
+#: plugins/security-privacy/SimPin.qml:48
+msgid "Change SIM PIN"
+msgstr "Muda su PIN de s'ischeda SIM"
+
+#: plugins/security-privacy/SimPin.qml:53
+#: plugins/security-privacy/SimPin.qml:219
+#, qt-format
+msgid "Incorrect PIN. %1 attempt remaining."
+msgid_plural "Incorrect PIN. %1 attempts remaining."
+msgstr[0] "Su còdighe PIN est isballiau. Abarrat %1 tentativu."
+msgstr[1] "Su còdighe PIN est isballiau. Abarrant %1 tentativos."
+
+#: plugins/security-privacy/SimPin.qml:58
+#: plugins/security-privacy/SimPin.qml:120
+#: plugins/security-privacy/SimPin.qml:224
+#: plugins/security-privacy/SimPin.qml:297
+msgid "No more attempts allowed"
+msgstr "Non si permitint àteros tentativos"
+
+#: plugins/security-privacy/SimPin.qml:93
+msgid "Current PIN:"
+msgstr "Còdighe PIN atuale:"
+
+#: plugins/security-privacy/SimPin.qml:115
+#: plugins/security-privacy/SimPin.qml:292
+#, qt-format
+msgid "%1 attempt allowed."
+msgid_plural "%1 attempts allowed."
+msgstr[0] "Si permitit %1 tentativu."
+msgstr[1] "Si permitint %1 tentativos."
+
+#: plugins/security-privacy/SimPin.qml:135
+msgid "Choose new PIN:"
+msgstr "Sèbera su còdighe PIN nou:"
+
+#: plugins/security-privacy/SimPin.qml:146
+msgid "Confirm new PIN:"
+msgstr "Cunfirma su còdighe PIN nou:"
+
+#: plugins/security-privacy/SimPin.qml:168
+msgid "PINs don't match. Try again."
+msgstr "Is còdigos PIN non crosant. Torra a proare."
+
+#: plugins/security-privacy/SimPin.qml:213
+msgid "Enter SIM PIN"
+msgstr "Inserta su PIN de s'ischeda SIM"
+
+#: plugins/security-privacy/SimPin.qml:214
+msgid "Enter Previous SIM PIN"
+msgstr "Inserta su còdigu PIN pretzedente de s'ischeda SIM"
+
+#: plugins/security-privacy/SimPin.qml:334
+msgid "Unlock"
+msgstr "Isbloca"
+
+#: plugins/security-privacy/SimPin.qml:334
+msgid "Lock"
+msgstr "Bloca"
+
+#: plugins/security-privacy/SimPin.qml:413
+msgid "Unlocked"
+msgstr "Isblocadu"
+
+#: plugins/security-privacy/SimPin.qml:416
+msgid "Change PIN…"
+msgstr "Muda su còdighe PIN…"
+
+#: plugins/security-privacy/SimPin.qml:427
+msgid "Locked"
+msgstr "Blocadu"
+
+#: plugins/security-privacy/SimPin.qml:431
+msgid "Unlock…"
+msgstr "Isbloca…"
+
+#: plugins/security-privacy/SimPin.qml:445
+msgid ""
+"When a SIM PIN is set, it must be entered to access cellular services after "
+"restarting the device or swapping the SIM."
+msgstr ""
+"Si b'est unu còdighe PIN impostadu dae s'ischeda SIM, tocat a l'insertare "
+"pro atzèdere a is servìtzios de su mòbile a pustis de torrare a aviare su "
+"dispositivu o de iscambiare sa SIM."
+
+#: plugins/security-privacy/SimPin.qml:449
+msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
+msgstr ""
+"Insertare prus bortas unu PIN chi no est curretu diat pòdere blocare sa SIM "
+"in manera permanente."
+
+#: plugins/security-privacy/securityprivacy.cpp:404
+msgid "Incorrect passcode. Try again."
+msgstr "Su còdighe de atzessu es isballiadu, torra a proare."
+
+#: plugins/security-privacy/securityprivacy.cpp:406
+msgid "Incorrect passphrase. Try again."
+msgstr "Sa crae est isballiada. Torra a proare."
+
+#: plugins/security-privacy/securityprivacy.cpp:409
+msgid "Could not set security mode"
+msgstr "Impossìbile cunfigurare sa modalidade de seguresa"
+
+#: plugins/security-privacy/securityprivacy.cpp:432
+msgid "Could not set security display hint"
+msgstr "Impossìbile cunfigurare sa visualizatzione de su cussìgiu de seguresa"
+
+#: plugins/security-privacy/securityprivacy.cpp:446
+msgid "Authentication token manipulation error"
+msgstr "Faddina de manipulatzione de su token de autenticatzione"
+
+#: plugins/security-privacy/Location.qml:215
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi and GPS to detect your rough location. Turning off location "
+#| "detection saves battery."
+msgid ""
+"Uses Wi-Fi and GPS to detect your rough location. Turning off location "
+"detection saves battery."
+msgstr ""
+"Impreat su Wi-Fi e su GPS pro rilevare sa positzione aprossimativa. Istudare "
+"sa rilevatzione de positzione permitit de istraviare bateria."
+
+#: plugins/security-privacy/Location.qml:217
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi (currently off) and GPS to detect your rough location. Turning "
+#| "off location detection saves battery."
+msgid ""
+"Uses Wi-Fi (currently off) and GPS to detect your rough location. Turning "
+"off location detection saves battery."
+msgstr ""
+"Impreat su Wi-Fi (immoe inativu) e su GPS pro rilevare sa positzione "
+"aprossimativa. Istudare sa rilevatzione de sa positzione permitit de "
+"istraviare bateria."
+
+#: plugins/security-privacy/Location.qml:219
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi, cell tower locations, and GPS to detect your rough location. "
+#| "Turning off location detection saves battery."
+msgid ""
+"Uses Wi-Fi, cell tower locations, and GPS to detect your rough location. "
+"Turning off location detection saves battery."
+msgstr ""
+"Impreat su Wi-Fi, sa positzione de is antennas de telefonia mòbile e su GPS "
+"pro rilevare sa positzione aprossimativa. Istudare sa rilevatzione de sa "
+"positzione permitit de istraviare bateria."
+
+#: plugins/security-privacy/Location.qml:221
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi, cell tower locations (no current cellular connection), and GPS "
+#| "to detect your rough location. Turning off location detection saves "
+#| "battery."
+msgid ""
+"Uses Wi-Fi, cell tower locations (no current cellular connection), and GPS "
+"to detect your rough location. Turning off location detection saves battery."
+msgstr ""
+"Impreat su Wi-Fi, sa positzione de is antennas de telefonia mòbile (immoe "
+"sena connessione) e su GPS pro rilevare sa positzione aprossimativa. "
+"Istudare sa rilevatzione de sa positzione permitit de istraviare bateria."
+
+#: plugins/security-privacy/Location.qml:223
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi (currently off), cell tower locations, and GPS to detect your "
+#| "rough location. Turning off location detection saves battery."
+msgid ""
+"Uses Wi-Fi (currently off), cell tower locations, and GPS to detect your "
+"rough location. Turning off location detection saves battery."
+msgstr ""
+"Impreat su Wi-Fi (immoe istudadu), sa positzione de is antennas de telefonia "
+"mòbile e su GPS pro rilevare sa positzione aprossimativa. Istudare sa "
+"rilevatzione de sa positzione permitit de istraviare bateria."
+
+#: plugins/security-privacy/Location.qml:225
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi (currently off), cell tower locations (no current cellular "
+#| "connection), and GPS to detect your rough location. Turning off location "
+#| "detection saves battery."
+msgid ""
+"Uses Wi-Fi (currently off), cell tower locations (no current cellular "
+"connection), and GPS to detect your rough location. Turning off location "
+"detection saves battery."
+msgstr ""
+"Impreat su Wi-Fi (immoe istudadu), sa positzione de is antennas de telefonia "
+"mòbile (immoe sena connessione) e su GPS pro rilevare sa positzione "
+"aprossimativa. Istudare sa rilevatzione de sa positzione permitit de "
+"istraviare bateria."
+
+#: plugins/security-privacy/LockSecurity.qml:488
+#, fuzzy
+#| msgid "Passcode"
+msgid "Passcode..."
+msgstr "Còdighe de atzessu"
+
+#: plugins/security-privacy/LockSecurity.qml:489
+#, fuzzy
+#| msgid "Passphrase"
+msgid "Passphrase..."
+msgstr "Crae"
+
+#: plugins/security-privacy/LockSecurity.qml:538
+msgid "Biometrics:"
+msgstr ""
+
+#: plugins/security-privacy/LockSecurity.qml:546
+#, fuzzy
+#| msgid "Fingerprint"
+msgid "No fingerprints set"
+msgstr "Istampa"
+
+#: plugins/security-privacy/LockSecurity.qml:563
+msgid "Fingerprint can only be used with passcode or password unlock method"
+msgstr ""
+
+#: plugins/security-privacy/PhoneLocking.qml:134
+#, fuzzy
+#| msgid "When locked, allow:"
+msgid "When locked:"
+msgstr "Cando est blocadu, permite:"
+
+#: plugins/security-privacy/PhoneLocking.qml:140
+#, fuzzy
+#| msgid "Launcher"
+msgid "Allow Launcher"
+msgstr "Launcher"
+
+#: plugins/security-privacy/PhoneLocking.qml:154
+#, fuzzy
+#| msgid "Notifications and quick settings"
+msgid "Allow quick settings"
+msgstr "Notìficas e cunfiguratzione lestra"
+
+#: plugins/security-privacy/PhoneLocking.qml:168
+msgid "Hide notifications content"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:12
+#: plugins/security-privacy/PincodePrompts.qml:17
+#, fuzzy
+#| msgid "4-digit passcode"
+msgid "Digits passcode"
+msgstr "Còdighe de atzessu de 4 nùmeros"
+
+#: plugins/security-privacy/PincodePrompts.qml:29
+msgid "edit"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Default keyboard input"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Keyboard prompt"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Circle pattern"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Click or swipe on digits to unlock"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:78
+msgid "Select pin code prompt:"
+msgstr ""
+
 #~ msgid "Message received"
 #~ msgstr "Messàgiu retzidu"
 
@@ -3082,9 +3620,6 @@ msgstr "cuadu"
 #~ msgid "Some calls"
 #~ msgstr "Unas mutidas"
 
-#~ msgid "Off"
-#~ msgstr "Inativu"
-
 #~ msgid "Forward to"
 #~ msgstr "Devia a"
 
@@ -3120,78 +3655,6 @@ msgstr "cuadu"
 
 #~ msgid "SIM"
 #~ msgstr "SIM"
-
-#~ msgid "App permissions"
-#~ msgstr "Permissos de s'aplicatzione"
-
-#~ msgid "Apps that you have granted access to:"
-#~ msgstr "Aplicatziones a is chi as cunsentidu de atzèdere:"
-
-#~ msgid "Apps that have requested access to your camera"
-#~ msgstr "Aplicatziones chi ant pedidu s'atzessu a sa fotocàmera"
-
-#~ msgid "Apps that have requested access to your location"
-#~ msgstr "Aplicatziones chi ant pedidu s'atzessu a sa positzione"
-
-#~ msgid "Microphone"
-#~ msgstr "Micròfonu"
-
-#~ msgid "Apps that have requested access to your microphone"
-#~ msgstr "Aplicatziones chi ant pedidu s'atzessu a su micròfonu"
-
-#, qt-format
-#~ msgid "%1/%2"
-#~ msgstr "%1/%2"
-
-#~ msgid "0"
-#~ msgstr "0"
-
-#~ msgid "Apps may also request access to online accounts."
-#~ msgstr "Is aplicatziones puru podent pedire s'atzessu a is contos in lìnea."
-
-#~ msgid "Online Accounts…"
-#~ msgstr "Contos in lìnea…"
-
-#~ msgid "Nokia HERE"
-#~ msgstr "Nokia HERE"
-
-#~ msgid "Let the device detect your location:"
-#~ msgstr "Permite chi custu dispositivu rilevet sa positzione tua:"
-
-#~ msgid "Using GPS only (less accurate)"
-#~ msgstr "Imprea GPS isceti (prus pagu pretzisu)"
-
-#~ msgid "Using GPS"
-#~ msgstr "Cando impreat su GPS"
-
-#, qt-format
-#~ msgid ""
-#~ "Using GPS, anonymized Wi-Fi and cellular network info.<br>By selecting "
-#~ "this option you accept the <a href='%1'>Nokia HERE terms and conditions</"
-#~ "a>."
-#~ msgstr ""
-#~ "Cando impreat GPS, Wi-Fi anònimu e informatzione de rete telefònica."
-#~ "<br>Seletzionende custa optzione atzetas is <a href='%1'>cunditziones de "
-#~ "Nokia HERE</a>."
-
-#, qt-format
-#~ msgid ""
-#~ "Using GPS and anonymized Wi-Fi info.<br>By selecting this option you "
-#~ "accept the <a href='%1'>Nokia HERE terms and conditions</a>."
-#~ msgstr ""
-#~ "Cando impreat su GPS e is informatziones anònimas de Wi-Fi."
-#~ "<br>Seletzionende custa optzione atzetas is <a href='%1'>cunditziones de "
-#~ "Nokia HERE</a>."
-
-#~ msgid "Not at all"
-#~ msgstr "Mai"
-
-#~ msgid ""
-#~ "Uses GPS to detect your rough location. When off, GPS turns off to save "
-#~ "battery."
-#~ msgstr ""
-#~ "Impreat su GPS pro rilevare sa positzione aprossimativa tua. Cando est "
-#~ "inativu, su GPS si disativat pro istraviare bateria."
 
 #~ msgid ""
 #~ "Uses WiFi and GPS to detect your rough location. Turning off location "
@@ -3243,68 +3706,8 @@ msgstr "cuadu"
 #~ "positzione aprossimativa. Istudare sa rilevatzione de sa positzione "
 #~ "permitit de istraviare bateria."
 
-#~ msgid "Let apps access this location:"
-#~ msgstr "Permite a is aplicatziones de atzedere a custa positzione:"
-
-#~ msgid "None requested"
-#~ msgstr "Niunu rechèdidu"
-
-#~ msgid "Change passcode…"
-#~ msgstr "Muda su còdighe de atzessu…"
-
-#~ msgid "Change passphrase…"
-#~ msgstr "Muda sa crae…"
-
-#~ msgid "Switch to swipe"
-#~ msgstr "Cola a iscurrimentu cun su didu"
-
-#~ msgid "Switch to passcode"
-#~ msgstr "Cola a còdighe de atzessu"
-
-#~ msgid "Switch to passphrase"
-#~ msgstr "Cola a crae"
-
-#~ msgid "Existing passcode"
-#~ msgstr "Còdighe de atzessu atuale"
-
-#~ msgid "Existing passphrase"
-#~ msgstr "Crae atuale"
-
-#~ msgid "Choose passcode"
-#~ msgstr "Sèbera su còdighe de atzessu"
-
-#~ msgid "Choose passphrase"
-#~ msgstr "Sèbera sa crae"
-
-#~ msgid "Confirm passcode"
-#~ msgstr "Cunfirma su còdighe de atzessu"
-
-#~ msgid "Confirm passphrase"
-#~ msgstr "Cunfirma sa crae"
-
-#~ msgid "Those passcodes don't match. Try again."
-#~ msgstr "Is còdighes de atzessu non cointzident. Torra·bi a proare."
-
-#~ msgid "Those passphrases don't match. Try again."
-#~ msgstr "Is craes non cointzident. Torra·bi a proare."
-
-#~ msgid "Unset"
-#~ msgstr "Iscunfigura"
-
-#~ msgid "Unlock the device using:"
-#~ msgstr "Isbloca su dispositivu cun:"
-
-#~ msgid "Swipe (no security)"
-#~ msgstr "Iscurrimentu de su didu (peruna seguresa)"
-
 #~ msgid "4-digit passcode"
 #~ msgstr "Còdighe de atzessu de 4 nùmeros"
-
-#~ msgid "Passphrase"
-#~ msgstr "Crae"
-
-#~ msgid "Fingerprint"
-#~ msgstr "Istampa"
 
 #~ msgid "Swipe (no security)… "
 #~ msgstr "Iscurrimentu de su didu (peruna seguresa)... "
@@ -3315,136 +3718,17 @@ msgstr "cuadu"
 #~ msgid "Passphrase…"
 #~ msgstr "Crae…"
 
-#~ msgid "Security & Privacy"
-#~ msgstr "Seguresa e riservadesa"
-
 #~ msgid "Phone and Internet"
 #~ msgstr "Telèfonu e internet"
 
 #~ msgid "Phone only"
 #~ msgstr "Su telèfono isceti"
 
-#~ msgid "Fingerprint ID"
-#~ msgstr "Identificatzione cun imprenta"
-
-#~ msgid "Locking and unlocking"
-#~ msgstr "Blocu e isblocu"
-
-#~ msgid "SIM PIN"
-#~ msgstr "PIN de sa SIM"
-
-#~ msgid "On"
-#~ msgstr "Ativu"
-
-#~ msgid "Encryption"
-#~ msgstr "Critografia"
-
-#~ msgid ""
-#~ "Encryption protects against access to phone data when the phone is "
-#~ "connected to a PC or other device."
-#~ msgstr ""
-#~ "Sa tzifradura amparat contras s'atzessu a is datos de su telèfono cando "
-#~ "si connete a un'elaboradore o a un'àteru dispositivu."
-
-#~ msgid "Privacy"
-#~ msgstr "Riservadesa"
-
-#~ msgid "Stats on welcome screen"
-#~ msgstr "Istatìsticas in s'ischermu de benebènnidu"
-
-#~ msgid "Messages on welcome screen"
-#~ msgstr "Messàgios in s'ischermu de benebènnidu"
-
-#~ msgctxt "Unlock with swipe"
-#~ msgid "None"
-#~ msgstr "Perunu"
-
-#~ msgid "Passcode"
-#~ msgstr "Còdighe de atzessu"
-
-#~ msgid "Sleep locks immediately"
-#~ msgstr "Blocu in automàticu cando si ponet a asseliare"
-
 #~ msgid "When locked, allow:"
 #~ msgstr "Cando est blocadu, permite:"
 
 #~ msgid "Notifications and quick settings"
 #~ msgstr "Notìficas e cunfiguratzione lestra"
-
-#~ msgid "Turn on lock security to restrict access when the device is locked."
-#~ msgstr ""
-#~ "Ativa su blocu de seguresa pro limitare s'atzessu cando su dispositivu "
-#~ "est blocadu."
-
-#~ msgid "Other apps and functions will prompt you to unlock."
-#~ msgstr "Àteras aplicatziones e funtziones ant a rechèdere s'isblocu."
-
-#~ msgid "Change SIM PIN"
-#~ msgstr "Muda su PIN de s'ischeda SIM"
-
-#, qt-format
-#~ msgid "Incorrect PIN. %1 attempt remaining."
-#~ msgid_plural "Incorrect PIN. %1 attempts remaining."
-#~ msgstr[0] "Su còdighe PIN est isballiau. Abarrat %1 tentativu."
-#~ msgstr[1] "Su còdighe PIN est isballiau. Abarrant %1 tentativos."
-
-#~ msgid "No more attempts allowed"
-#~ msgstr "Non si permitint àteros tentativos"
-
-#~ msgid "Current PIN:"
-#~ msgstr "Còdighe PIN atuale:"
-
-#, qt-format
-#~ msgid "%1 attempt allowed."
-#~ msgid_plural "%1 attempts allowed."
-#~ msgstr[0] "Si permitit %1 tentativu."
-#~ msgstr[1] "Si permitint %1 tentativos."
-
-#~ msgid "Choose new PIN:"
-#~ msgstr "Sèbera su còdighe PIN nou:"
-
-#~ msgid "Confirm new PIN:"
-#~ msgstr "Cunfirma su còdighe PIN nou:"
-
-#~ msgid "PINs don't match. Try again."
-#~ msgstr "Is còdigos PIN non crosant. Torra a proare."
-
-#~ msgid "Enter SIM PIN"
-#~ msgstr "Inserta su PIN de s'ischeda SIM"
-
-#~ msgid "Enter Previous SIM PIN"
-#~ msgstr "Inserta su còdigu PIN pretzedente de s'ischeda SIM"
-
-#~ msgid "Unlock"
-#~ msgstr "Isbloca"
-
-#~ msgid "Lock"
-#~ msgstr "Bloca"
-
-#~ msgid "Unlocked"
-#~ msgstr "Isblocadu"
-
-#~ msgid "Change PIN…"
-#~ msgstr "Muda su còdighe PIN…"
-
-#~ msgid "Locked"
-#~ msgstr "Blocadu"
-
-#~ msgid "Unlock…"
-#~ msgstr "Isbloca…"
-
-#~ msgid ""
-#~ "When a SIM PIN is set, it must be entered to access cellular services "
-#~ "after restarting the device or swapping the SIM."
-#~ msgstr ""
-#~ "Si b'est unu còdighe PIN impostadu dae s'ischeda SIM, tocat a l'insertare "
-#~ "pro atzèdere a is servìtzios de su mòbile a pustis de torrare a aviare su "
-#~ "dispositivu o de iscambiare sa SIM."
-
-#~ msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
-#~ msgstr ""
-#~ "Insertare prus bortas unu PIN chi no est curretu diat pòdere blocare sa "
-#~ "SIM in manera permanente."
 
 #~ msgid "Hour"
 #~ msgstr "Ora"
@@ -3611,22 +3895,6 @@ msgstr "cuadu"
 
 #~ msgid "Updates available"
 #~ msgstr "Atualizatziones disponìbiles"
-
-#~ msgid "Incorrect passcode. Try again."
-#~ msgstr "Su còdighe de atzessu es isballiadu, torra a proare."
-
-#~ msgid "Incorrect passphrase. Try again."
-#~ msgstr "Sa crae est isballiada. Torra a proare."
-
-#~ msgid "Could not set security mode"
-#~ msgstr "Impossìbile cunfigurare sa modalidade de seguresa"
-
-#~ msgid "Could not set security display hint"
-#~ msgstr ""
-#~ "Impossìbile cunfigurare sa visualizatzione de su cussìgiu de seguresa"
-
-#~ msgid "Authentication token manipulation error"
-#~ msgstr "Faddina de manipulatzione de su token de autenticatzione"
 
 #~ msgid "There's an updated system image."
 #~ msgstr "B'est un'atualizatzione de sistema disponìbile."
