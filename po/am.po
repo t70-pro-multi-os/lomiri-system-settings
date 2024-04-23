@@ -52,7 +52,8 @@ msgstr ""
 msgid "You need a passcode or passphrase set to use Developer Mode."
 msgstr "የ ማለፊያ ኮድ ወይንም የ ማለፊያ ሀረግ ያስፈልጋል የ አበልጻጊ ዘዴ ለ ማዘጋጀት እና ለመጠቀም"
 
-#: plugins/about/DevMode.qml:115
+#: plugins/about/DevMode.qml:115 plugins/security-privacy/LockSecurity.qml:38
+#: plugins/security-privacy/PhoneLocking.qml:67
 msgid "Lock security"
 msgstr "ደህንነት መቆለፊያ"
 
@@ -114,6 +115,8 @@ msgstr "መጨረሻ የተሻሻለው"
 #: plugins/about/PageComponent.qml:182 plugins/battery/PageComponent.qml:351
 #: plugins/battery/PageComponent.qml:369 plugins/battery/SleepValues.qml:116
 #: plugins/wifi/NetworkDetails.qml:67
+#: plugins/security-privacy/PhoneLocking.qml:97
+#: plugins/security-privacy/PhoneLocking.qml:115
 msgid "Never"
 msgstr "በፍጹም"
 
@@ -267,6 +270,9 @@ msgstr "ያልታወቀ አርእስት"
 #: plugins/reset/EraseEverything.qml:55 plugins/reset/ResetAllSettings.qml:39
 #: plugins/reset/ResetLauncherHome.qml:56 plugins/time-date/TimePicker.qml:76
 #: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:887
+#: plugins/security-privacy/LockSecurity.qml:365
+#: plugins/security-privacy/SimPin.qml:179
+#: plugins/security-privacy/SimPin.qml:318
 msgid "Cancel"
 msgstr "መሰረዣ"
 
@@ -348,6 +354,7 @@ msgid "Preview"
 msgstr "ቅድመ እይታ"
 
 #: plugins/background/Preview.qml:58 plugins/time-date/TimePicker.qml:85
+#: plugins/security-privacy/LockSecurity.qml:386
 msgid "Set"
 msgstr "ማሰናጃ"
 
@@ -441,15 +448,18 @@ msgid "Display brightness"
 msgstr "ብርሁነት ማሳያ"
 
 #: plugins/battery/PageComponent.qml:346
+#: plugins/security-privacy/PhoneLocking.qml:91
 msgid "Lock when idle"
 msgstr "በማይሰራ ጊዜ መቆለፊያ"
 
 #: plugins/battery/PageComponent.qml:346
+#: plugins/security-privacy/PhoneLocking.qml:92
 msgid "Sleep when idle"
 msgstr "በማይሰራ ጊዜ ማስተኛ"
 
 #. TRANSLATORS: %1 is the number of seconds
 #: plugins/battery/PageComponent.qml:354
+#: plugins/security-privacy/PhoneLocking.qml:100
 #, qt-format
 msgid "After %1 second"
 msgid_plural "After %1 seconds"
@@ -462,6 +472,8 @@ msgstr[1] "ከ %1 ሰከንዶች በኋላ"
 #: plugins/battery/SleepValues.qml:93 plugins/battery/SleepValues.qml:97
 #: plugins/battery/SleepValues.qml:101 plugins/battery/SleepValues.qml:105
 #: plugins/battery/SleepValues.qml:109 plugins/battery/SleepValues.qml:113
+#: plugins/security-privacy/PhoneLocking.qml:104
+#: plugins/security-privacy/PhoneLocking.qml:112
 #, qt-format
 msgid "After %1 minute"
 msgid_plural "After %1 minutes"
@@ -625,6 +637,7 @@ msgid "Printer"
 msgstr "ማተሚያ"
 
 #: plugins/bluetooth/DevicePage.qml:61
+#: plugins/security-privacy/AppAccess.qml:76
 msgid "Camera"
 msgstr "ካሜራ"
 
@@ -882,6 +895,8 @@ msgid "Starting the hotspot will turn on Wi-Fi."
 msgstr ""
 
 #: plugins/hotspot/HotspotSetup.qml:249
+#: plugins/security-privacy/LockSecurity.qml:384
+#: plugins/security-privacy/SimPin.qml:187
 msgid "Change"
 msgstr "መቀየሪያ"
 
@@ -1434,6 +1449,9 @@ msgstr ""
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
+#: plugins/security-privacy/AppAccess.qml:82
+#: plugins/security-privacy/Location.qml:35
+#: plugins/security-privacy/PageComponent.qml:208
 msgid "Location"
 msgstr "አካባቢ"
 
@@ -1993,6 +2011,7 @@ msgid "SSID"
 msgstr ""
 
 #: plugins/wifi/OtherNetwork.qml:305
+#: plugins/security-privacy/PageComponent.qml:125
 msgid "Security"
 msgstr "ደህንነት"
 
@@ -2892,6 +2911,518 @@ msgstr "ዋይ-ፋይ"
 msgid "hidden"
 msgstr "የተደበቀ"
 
+#: plugins/security-privacy/PageComponent.qml:148
+#: plugins/security-privacy/PageComponent.qml:216
+msgid "Off"
+msgstr "ማጥፊያ"
+
+#: plugins/security-privacy/AppAccess.qml:30
+#: plugins/security-privacy/PageComponent.qml:227
+#, fuzzy
+msgid "App permissions"
+msgstr "ፍቃዶች"
+
+#: plugins/security-privacy/AppAccess.qml:70
+#, fuzzy
+msgid "Apps that you have granted access to:"
+msgstr "ለመጠቀም ፍቃድ የጠየቁ መተግበሪያዎች እና የተፈቀደላቸው:"
+
+#: plugins/security-privacy/AppAccess.qml:77
+msgid "Apps that have requested access to your camera"
+msgstr "የ እርስዎን ካሜራ ለመጠቀም ፍቃድ የጠየቁ መተግበሪያዎች"
+
+#: plugins/security-privacy/AppAccess.qml:83
+#, fuzzy
+msgid "Apps that have requested access to your location"
+msgstr "የ እርስዎን ማይክ ለመጠቀም ፍቃድ የጠየቁ መተግበሪያዎች"
+
+#: plugins/security-privacy/AppAccess.qml:88
+#, fuzzy
+msgid "Microphone"
+msgstr "ስልክ"
+
+#: plugins/security-privacy/AppAccess.qml:89
+#, fuzzy
+msgid "Apps that have requested access to your microphone"
+msgstr "የ እርስዎን ማይክ ለመጠቀም ፍቃድ የጠየቁ መተግበሪያዎች"
+
+#: plugins/security-privacy/AppAccess.qml:103
+#, qt-format
+msgid "%1/%2"
+msgstr "%1/%2"
+
+#: plugins/security-privacy/AppAccess.qml:104
+msgid "0"
+msgstr "0"
+
+#: plugins/security-privacy/AppAccess.qml:119
+#, fuzzy
+msgid "Apps may also request access to online accounts."
+msgstr "የ እርስዎን ማይክ ለመጠቀም ፍቃድ የጠየቁ መተግበሪያዎች"
+
+#: plugins/security-privacy/Location.qml:97
+#, fuzzy
+msgid "Let the device detect your location:"
+msgstr "የ እርስዎን ማይክ ለመጠቀም ፍቃድ የጠየቁ መተግበሪያዎች"
+
+#: plugins/security-privacy/Location.qml:213
+msgid ""
+"Uses GPS to detect your rough location. When off, GPS turns off to save "
+"battery."
+msgstr "ይጠቀሙ ጂፒኤስ ያሉበትን አካባቢ በግምት ለማወቅ: ጂፒኤስ ማጥፋት የ ባትሪውን ሐይል ይቆጥባል"
+
+#: plugins/security-privacy/Location.qml:232
+#, fuzzy
+msgid "Let apps access this location:"
+msgstr "ለ አካባቢው ፍቃድ መፍቀጃ:"
+
+#: plugins/security-privacy/Location.qml:255
+#, fuzzy
+msgid "None requested"
+msgstr "ምንም አልተገኘ"
+
+#: plugins/security-privacy/LockSecurity.qml:137
+#: plugins/security-privacy/LockSecurity.qml:516
+msgid "Change passcode…"
+msgstr "መቀየሪያ የማለፊያ ኮድ…"
+
+#: plugins/security-privacy/LockSecurity.qml:139
+#: plugins/security-privacy/LockSecurity.qml:517
+msgid "Change passphrase…"
+msgstr "የ ማለፊያ ሐረግ መቀየሪያ…"
+
+#: plugins/security-privacy/LockSecurity.qml:146
+msgid "Switch to swipe"
+msgstr "ወደ መጥረጊያ ዘዴ መቀየሪያ"
+
+#: plugins/security-privacy/LockSecurity.qml:148
+msgid "Switch to passcode"
+msgstr "የማለፊያ ኮድ መቀየሪያ"
+
+#: plugins/security-privacy/LockSecurity.qml:150
+msgid "Switch to passphrase"
+msgstr "ወደ ማለፊያ ሐረግ መቀየሪያ"
+
+#: plugins/security-privacy/LockSecurity.qml:159
+msgid "Existing passcode"
+msgstr "ከ ማለፊያ ኮድ በመውጣት ላይ"
+
+#: plugins/security-privacy/LockSecurity.qml:161
+msgid "Existing passphrase"
+msgstr "ከ ማለፊያ ሐረግ በ መውጣት ላይ"
+
+#: plugins/security-privacy/LockSecurity.qml:231
+msgid "Choose passcode"
+msgstr "የማለፊያ ኮድ ይምረጡ"
+
+#: plugins/security-privacy/LockSecurity.qml:233
+msgid "Choose passphrase"
+msgstr "የ ማለፊያ ሐረግ ይምረጡ"
+
+#: plugins/security-privacy/LockSecurity.qml:291
+msgid "Confirm passcode"
+msgstr "የማለፊያ ኮድ ማረጋገጫ"
+
+#: plugins/security-privacy/LockSecurity.qml:293
+msgid "Confirm passphrase"
+msgstr "የ ማለፊያ ሐረግ ማረጋገጫ"
+
+#: plugins/security-privacy/LockSecurity.qml:348
+msgid "Those passcodes don't match. Try again."
+msgstr "እነዚህ የማለፊያ ኮዶች አይመሳሰሉም: እባክዎን እንደገና ይሞክሩ"
+
+#: plugins/security-privacy/LockSecurity.qml:351
+msgid "Those passphrases don't match. Try again."
+msgstr "እነዚህ ማለፊያ ሐረጎች አይመሳሰሉም: እባክዎን እንደገና ይሞክሩ"
+
+#: plugins/security-privacy/LockSecurity.qml:381
+msgid "Unset"
+msgstr "ያልተዘጋጀ"
+
+#: plugins/security-privacy/LockSecurity.qml:480
+#, fuzzy
+msgid "Unlock the device using:"
+msgstr "ስልኩን መክፈቻ በመጠቀም:"
+
+#: plugins/security-privacy/LockSecurity.qml:487
+msgid "Swipe (no security)"
+msgstr "መጥረጊያ (ደህንነት የለም)"
+
+#: plugins/security-privacy/PhoneLocking.qml:63
+msgid "Passphrase"
+msgstr "የማለፊያ ሐረግ"
+
+#: plugins/security-privacy/PageComponent.qml:39
+msgid "Security & Privacy"
+msgstr "ደህንነት & የ ግል"
+
+#: plugins/security-privacy/PageComponent.qml:141
+#: plugins/security-privacy/SimPin.qml:37
+#: plugins/security-privacy/SimPin.qml:398
+msgid "SIM PIN"
+msgstr "ሲም ፒን"
+
+#: plugins/security-privacy/PageComponent.qml:144
+#: plugins/security-privacy/PageComponent.qml:216
+msgid "On"
+msgstr "ማብሪያ"
+
+#: plugins/security-privacy/PageComponent.qml:155
+msgid "Encryption"
+msgstr "ምስጢር"
+
+#: plugins/security-privacy/PageComponent.qml:165
+msgid ""
+"Encryption protects against access to phone data when the phone is connected "
+"to a PC or other device."
+msgstr ""
+"ምስጢር የሚጠብቀው የ እርስዎ ስልክ ዳታ ጋር እንዳይደረስ ነው ስልኩ ከ ኮምፒዩተር ጋር ወይንም ሌሎች አካሎች ጋር "
+"በሚሰካ ጊዜ"
+
+#: plugins/security-privacy/PageComponent.qml:170
+msgid "Privacy"
+msgstr "የ ግል"
+
+#: plugins/security-privacy/PageComponent.qml:174
+msgid "Stats on welcome screen"
+msgstr "የ እንኳን ደህና መጡ ሁኔታ መመልከቻ"
+
+#: plugins/security-privacy/PageComponent.qml:184
+msgid "Messages on welcome screen"
+msgstr "የ እንኳን ደህና መጡ መልእክቶች መመልከቻ"
+
+#: plugins/security-privacy/PhoneLocking.qml:61
+msgctxt "Unlock with swipe"
+msgid "None"
+msgstr "ምንም"
+
+#: plugins/security-privacy/PhoneLocking.qml:62
+msgid "Passcode"
+msgstr "ማለፊያ ኮድ"
+
+#: plugins/security-privacy/PhoneLocking.qml:128
+msgid "Sleep locks immediately"
+msgstr "ወዲያውኑ ማስተኛ መቆለፊያ"
+
+#: plugins/security-privacy/PhoneLocking.qml:183
+msgid "Turn on lock security to restrict access when the device is locked."
+msgstr "የ ደህንነት መቆለፊያውን ያብሩ ፍቃድ ለ መከልከል ስልኩ በተዘጋ ጊዜ"
+
+#: plugins/security-privacy/PhoneLocking.qml:184
+msgid "Other apps and functions will prompt you to unlock."
+msgstr "ሌሎች መትግበሪያዎች እና ተግባሮች እንዳይቆለፍ ይጠይቃሉ"
+
+#: plugins/security-privacy/SimPin.qml:48
+msgid "Change SIM PIN"
+msgstr "መቀየሪያ ሲም ፒን"
+
+#: plugins/security-privacy/SimPin.qml:53
+#: plugins/security-privacy/SimPin.qml:219
+#, qt-format
+msgid "Incorrect PIN. %1 attempt remaining."
+msgid_plural "Incorrect PIN. %1 attempts remaining."
+msgstr[0] "የተሳሳተ ፒን %1 ሙከራ ይቀራል"
+msgstr[1] "የተሳሳተ ፒን %1 ሙከራዎች ይቀራል"
+
+#: plugins/security-privacy/SimPin.qml:58
+#: plugins/security-privacy/SimPin.qml:120
+#: plugins/security-privacy/SimPin.qml:224
+#: plugins/security-privacy/SimPin.qml:297
+#, fuzzy
+msgid "No more attempts allowed"
+msgstr "%1 የተፈቀዱት ሙከራዎች"
+
+#: plugins/security-privacy/SimPin.qml:93
+msgid "Current PIN:"
+msgstr "የ አሁኑ ፒን:"
+
+#: plugins/security-privacy/SimPin.qml:115
+#: plugins/security-privacy/SimPin.qml:292
+#, qt-format
+msgid "%1 attempt allowed."
+msgid_plural "%1 attempts allowed."
+msgstr[0] "%1 ሙከራ ተፈቅዷል"
+msgstr[1] "%1 ሙከራዎች ተፈቅደዋል"
+
+#: plugins/security-privacy/SimPin.qml:135
+msgid "Choose new PIN:"
+msgstr "ይምረጡ አዲስ ፒን:"
+
+#: plugins/security-privacy/SimPin.qml:146
+msgid "Confirm new PIN:"
+msgstr "ማረጋገጫ አዲስ ፒን:"
+
+#: plugins/security-privacy/SimPin.qml:168
+msgid "PINs don't match. Try again."
+msgstr "ፒን አይመሳሰልም እንደገና ይሞክሩ"
+
+#: plugins/security-privacy/SimPin.qml:213
+msgid "Enter SIM PIN"
+msgstr "ሲም ፒን ያስገቡ"
+
+#: plugins/security-privacy/SimPin.qml:214
+msgid "Enter Previous SIM PIN"
+msgstr "ያስገቡ ቀደም ያለውን ሲም ፒን"
+
+#: plugins/security-privacy/SimPin.qml:334
+msgid "Unlock"
+msgstr "መክፈቻ"
+
+#: plugins/security-privacy/SimPin.qml:334
+msgid "Lock"
+msgstr "መቆለፊያ"
+
+#: plugins/security-privacy/SimPin.qml:413
+#, fuzzy
+msgid "Unlocked"
+msgstr "መክፈቻ"
+
+#: plugins/security-privacy/SimPin.qml:416
+msgid "Change PIN…"
+msgstr "መቀየሪያ ፒን…"
+
+#: plugins/security-privacy/SimPin.qml:427
+#, fuzzy
+msgid "Locked"
+msgstr "መቆለፊያ"
+
+#: plugins/security-privacy/SimPin.qml:431
+#, fuzzy
+msgid "Unlock…"
+msgstr "መክፈቻ"
+
+#: plugins/security-privacy/SimPin.qml:445
+#, fuzzy
+msgid ""
+"When a SIM PIN is set, it must be entered to access cellular services after "
+"restarting the device or swapping the SIM."
+msgstr ""
+"የ ሲም ፒን በሚዘጋጅ ጊዜ የ ሴሉላር ግልጋሎቶች ጋር እንዲደርስ መደረግ አለበት ስልኩን እንደገና ካስጀመሩ በኋላ ወይንም "
+"ሲም ከተቀየረ በኋላ"
+
+#: plugins/security-privacy/SimPin.qml:449
+msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
+msgstr "የተሳሳተ ፒን ደጋግሞ ማስገባት በቋሚነት ሲም ን ሊቆልፈው ይችላል"
+
+#: plugins/security-privacy/securityprivacy.cpp:404
+msgid "Incorrect passcode. Try again."
+msgstr "የተሳሳተ የማለፊያ ኮድ: እባክዎን እንደገና ይሞክሩ"
+
+#: plugins/security-privacy/securityprivacy.cpp:406
+msgid "Incorrect passphrase. Try again."
+msgstr "የተሳሳተ የ ማለፊያ ሐረግ እንደገና ይሞክሩ"
+
+#: plugins/security-privacy/securityprivacy.cpp:409
+msgid "Could not set security mode"
+msgstr "የ ደህንነት ዘዴ ማሰናዳት አልተቻለም"
+
+#: plugins/security-privacy/securityprivacy.cpp:432
+msgid "Could not set security display hint"
+msgstr "የ ደህንነት ፍንጭ ማሳያ ማዘጋጀት አልተቻለም"
+
+#: plugins/security-privacy/securityprivacy.cpp:446
+msgid "Authentication token manipulation error"
+msgstr "የማረጋገጫ ምልክት አስተዳዳሪ ስህተት"
+
+#: plugins/security-privacy/AppAccess.qml:124
+msgid "Online Accounts…"
+msgstr ""
+
+#: plugins/security-privacy/Location.qml:176
+msgid "Using GPS only (less accurate)"
+msgstr ""
+
+#: plugins/security-privacy/Location.qml:177
+msgid "Using GPS"
+msgstr ""
+
+#: plugins/security-privacy/Location.qml:189
+#, qt-format
+msgid ""
+"Using GPS, anonymized Wi-Fi and cellular network info.<br>By selecting this "
+"option you accept the <a href='%1'>Nokia HERE terms and conditions</a>."
+msgstr ""
+
+#: plugins/security-privacy/Location.qml:190
+#, qt-format
+msgid ""
+"Using GPS and anonymized Wi-Fi info.<br>By selecting this option you accept "
+"the <a href='%1'>Nokia HERE terms and conditions</a>."
+msgstr ""
+
+#: plugins/security-privacy/Location.qml:196
+msgid "Not at all"
+msgstr ""
+
+#: plugins/security-privacy/Location.qml:215
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi and GPS to detect your rough location. Turning off location "
+#| "detection saves battery."
+msgid ""
+"Uses Wi-Fi and GPS to detect your rough location. Turning off location "
+"detection saves battery."
+msgstr ""
+"ይጠቀሙ ዋይ-ፋይ እና ጂፒኤስ ያሉበትን አካባቢ በግምት ለማወቅ: የ አካባቢ ማግኛውን ማጥፋት የ ባትሪውን ሐይል ይቆጥባል"
+
+#: plugins/security-privacy/Location.qml:217
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi (currently off) and GPS to detect your rough location. Turning "
+#| "off location detection saves battery."
+msgid ""
+"Uses Wi-Fi (currently off) and GPS to detect your rough location. Turning "
+"off location detection saves battery."
+msgstr ""
+"ይጠቀሙ ዋይ-ፋይ (አሁን ጠፍቷል) እና ጂፒኤስ ያሉበትን አካባቢ በግምት ለማወቅ: የ አካባቢ ማግኛውን ማጥፋት የ "
+"ባትሪውን ሐይል ይቆጥባል"
+
+#: plugins/security-privacy/Location.qml:219
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi, cell tower locations, and GPS to detect your rough location. "
+#| "Turning off location detection saves battery."
+msgid ""
+"Uses Wi-Fi, cell tower locations, and GPS to detect your rough location. "
+"Turning off location detection saves battery."
+msgstr ""
+"የ ዋይ-ፋይ: የ ሴል ምሶሶ አካባቢዎችን: እና ጂፒኤስን ይጠቀማል እርስዎ ያሉበትን አካባቢ በቅርብ እርቀት ለመገመት: የ "
+"አካባቢ ፈልጎ ማግኛን ዘዴን ማጥፋት የ ባትሪውን ሀይል ይቆጥባል"
+
+#: plugins/security-privacy/Location.qml:221
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi, cell tower locations (no current cellular connection), and GPS "
+#| "to detect your rough location. Turning off location detection saves "
+#| "battery."
+msgid ""
+"Uses Wi-Fi, cell tower locations (no current cellular connection), and GPS "
+"to detect your rough location. Turning off location detection saves battery."
+msgstr ""
+"የ ዋይ-ፋይ: የ ሴል ምሶሶ አካባቢዎችን(አሁን የ ሴሉላር ግንኙነት የለም): እና ጂፒኤስን ይጠቀማል እርስዎ ያሉበትን "
+"አካባቢ በቅርብ እርቀት ለመገመት: የ አካባቢ ፈልጎ ማግኛን ዘዴን ማጥፋት የ ባትሪውን ሀይል ይቆጥባል"
+
+#: plugins/security-privacy/Location.qml:223
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi (currently off), cell tower locations, and GPS to detect your "
+#| "rough location. Turning off location detection saves battery."
+msgid ""
+"Uses Wi-Fi (currently off), cell tower locations, and GPS to detect your "
+"rough location. Turning off location detection saves battery."
+msgstr ""
+"የ ዋይ-ፋይ (አሁን ጠፍቷል): የ ሴል ምሶሶ አካባቢዎችን: እና ጂፒኤስን ይጠቀማል እርስዎ ያሉበትን አካባቢ በቅርብ "
+"እርቀት ለመገመት: የ አካባቢ ፈልጎ ማግኛን ዘዴን ማጥፋት የ ባትሪውን ሀይል ይቆጥባል"
+
+#: plugins/security-privacy/Location.qml:225
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi (currently off), cell tower locations (no current cellular "
+#| "connection), and GPS to detect your rough location. Turning off location "
+#| "detection saves battery."
+msgid ""
+"Uses Wi-Fi (currently off), cell tower locations (no current cellular "
+"connection), and GPS to detect your rough location. Turning off location "
+"detection saves battery."
+msgstr ""
+"የ ዋይ-ፋይ (አሁን ጠፍቷል): የ ሴል ምሶሶ አካባቢዎችን(አሁን የ ሴሉላር ግንኙነት የለም): እና ጂፒኤስን ይጠቀማል "
+"እርስዎ ያሉበትን አካባቢ በቅርብ እርቀት ለመገመት: የ አካባቢ ፈልጎ ማግኛን ዘዴን ማጥፋት የ ባትሪውን ሀይል ይቆጥባል"
+
+#: plugins/security-privacy/LockSecurity.qml:488
+#, fuzzy
+#| msgid "Passcode"
+msgid "Passcode..."
+msgstr "ማለፊያ ኮድ"
+
+#: plugins/security-privacy/LockSecurity.qml:489
+#, fuzzy
+#| msgid "Passphrase"
+msgid "Passphrase..."
+msgstr "የማለፊያ ሐረግ"
+
+#: plugins/security-privacy/LockSecurity.qml:538
+msgid "Biometrics:"
+msgstr ""
+
+#: plugins/security-privacy/LockSecurity.qml:543
+#: plugins/security-privacy/PhoneLocking.qml:64
+msgid "Fingerprint"
+msgstr ""
+
+#: plugins/security-privacy/LockSecurity.qml:546
+msgid "No fingerprints set"
+msgstr ""
+
+#: plugins/security-privacy/LockSecurity.qml:563
+msgid "Fingerprint can only be used with passcode or password unlock method"
+msgstr ""
+
+#: plugins/security-privacy/LockSecurity.qml:567
+msgid "Fingerprint ID"
+msgstr ""
+
+#: plugins/security-privacy/PageComponent.qml:131
+#: plugins/security-privacy/PhoneLocking.qml:33
+msgid "Locking and unlocking"
+msgstr ""
+
+#: plugins/security-privacy/PhoneLocking.qml:134
+#, fuzzy
+#| msgid "When locked, allow:"
+msgid "When locked:"
+msgstr "በሚቆለፍ ጊዜ: መፍቀጃ:"
+
+#: plugins/security-privacy/PhoneLocking.qml:140
+#, fuzzy
+#| msgid "Launcher"
+msgid "Allow Launcher"
+msgstr "ማስነሻ"
+
+#: plugins/security-privacy/PhoneLocking.qml:154
+#, fuzzy
+#| msgid "Notifications and quick settings"
+msgid "Allow quick settings"
+msgstr "ማስታወቂያዎች እና በፍጥነት ማሰናጃዎች"
+
+#: plugins/security-privacy/PhoneLocking.qml:168
+msgid "Hide notifications content"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:12
+#: plugins/security-privacy/PincodePrompts.qml:17
+#, fuzzy
+#| msgid "4-digit passcode"
+msgid "Digits passcode"
+msgstr "4-ዲጂት የማለፊያ ኮድ"
+
+#: plugins/security-privacy/PincodePrompts.qml:29
+msgid "edit"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Default keyboard input"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Keyboard prompt"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Circle pattern"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Click or swipe on digits to unlock"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:78
+msgid "Select pin code prompt:"
+msgstr ""
+
+#: plugins/security-privacy/here-terms.qml:25
+msgid "Nokia HERE"
+msgstr ""
+
 #~ msgid "Message received"
 #~ msgstr "የተቀበሉት መልእክቶች"
 
@@ -3053,9 +3584,6 @@ msgstr "የተደበቀ"
 #~ msgid "Some calls"
 #~ msgstr "የ ስልክ ጥሪዎች:"
 
-#~ msgid "Off"
-#~ msgstr "ማጥፊያ"
-
 #~ msgid "Forward to"
 #~ msgstr "ወደ ፊት ወደ"
 
@@ -3087,49 +3615,6 @@ msgstr "የተደበቀ"
 
 #~ msgid "SIM"
 #~ msgstr "ሲም"
-
-#, fuzzy
-#~ msgid "App permissions"
-#~ msgstr "ፍቃዶች"
-
-#, fuzzy
-#~ msgid "Apps that you have granted access to:"
-#~ msgstr "ለመጠቀም ፍቃድ የጠየቁ መተግበሪያዎች እና የተፈቀደላቸው:"
-
-#~ msgid "Apps that have requested access to your camera"
-#~ msgstr "የ እርስዎን ካሜራ ለመጠቀም ፍቃድ የጠየቁ መተግበሪያዎች"
-
-#, fuzzy
-#~ msgid "Apps that have requested access to your location"
-#~ msgstr "የ እርስዎን ማይክ ለመጠቀም ፍቃድ የጠየቁ መተግበሪያዎች"
-
-#, fuzzy
-#~ msgid "Microphone"
-#~ msgstr "ስልክ"
-
-#, fuzzy
-#~ msgid "Apps that have requested access to your microphone"
-#~ msgstr "የ እርስዎን ማይክ ለመጠቀም ፍቃድ የጠየቁ መተግበሪያዎች"
-
-#, qt-format
-#~ msgid "%1/%2"
-#~ msgstr "%1/%2"
-
-#~ msgid "0"
-#~ msgstr "0"
-
-#, fuzzy
-#~ msgid "Apps may also request access to online accounts."
-#~ msgstr "የ እርስዎን ማይክ ለመጠቀም ፍቃድ የጠየቁ መተግበሪያዎች"
-
-#, fuzzy
-#~ msgid "Let the device detect your location:"
-#~ msgstr "የ እርስዎን ማይክ ለመጠቀም ፍቃድ የጠየቁ መተግበሪያዎች"
-
-#~ msgid ""
-#~ "Uses GPS to detect your rough location. When off, GPS turns off to save "
-#~ "battery."
-#~ msgstr "ይጠቀሙ ጂፒኤስ ያሉበትን አካባቢ በግምት ለማወቅ: ጂፒኤስ ማጥፋት የ ባትሪውን ሐይል ይቆጥባል"
 
 #~ msgid ""
 #~ "Uses WiFi and GPS to detect your rough location. Turning off location "
@@ -3176,68 +3661,8 @@ msgstr "የተደበቀ"
 #~ "ይጠቀማል እርስዎ ያሉበትን አካባቢ በቅርብ እርቀት ለመገመት: የ አካባቢ ፈልጎ ማግኛን ዘዴን ማጥፋት የ ባትሪውን "
 #~ "ሀይል ይቆጥባል"
 
-#, fuzzy
-#~ msgid "Let apps access this location:"
-#~ msgstr "ለ አካባቢው ፍቃድ መፍቀጃ:"
-
-#, fuzzy
-#~ msgid "None requested"
-#~ msgstr "ምንም አልተገኘ"
-
-#~ msgid "Change passcode…"
-#~ msgstr "መቀየሪያ የማለፊያ ኮድ…"
-
-#~ msgid "Change passphrase…"
-#~ msgstr "የ ማለፊያ ሐረግ መቀየሪያ…"
-
-#~ msgid "Switch to swipe"
-#~ msgstr "ወደ መጥረጊያ ዘዴ መቀየሪያ"
-
-#~ msgid "Switch to passcode"
-#~ msgstr "የማለፊያ ኮድ መቀየሪያ"
-
-#~ msgid "Switch to passphrase"
-#~ msgstr "ወደ ማለፊያ ሐረግ መቀየሪያ"
-
-#~ msgid "Existing passcode"
-#~ msgstr "ከ ማለፊያ ኮድ በመውጣት ላይ"
-
-#~ msgid "Existing passphrase"
-#~ msgstr "ከ ማለፊያ ሐረግ በ መውጣት ላይ"
-
-#~ msgid "Choose passcode"
-#~ msgstr "የማለፊያ ኮድ ይምረጡ"
-
-#~ msgid "Choose passphrase"
-#~ msgstr "የ ማለፊያ ሐረግ ይምረጡ"
-
-#~ msgid "Confirm passcode"
-#~ msgstr "የማለፊያ ኮድ ማረጋገጫ"
-
-#~ msgid "Confirm passphrase"
-#~ msgstr "የ ማለፊያ ሐረግ ማረጋገጫ"
-
-#~ msgid "Those passcodes don't match. Try again."
-#~ msgstr "እነዚህ የማለፊያ ኮዶች አይመሳሰሉም: እባክዎን እንደገና ይሞክሩ"
-
-#~ msgid "Those passphrases don't match. Try again."
-#~ msgstr "እነዚህ ማለፊያ ሐረጎች አይመሳሰሉም: እባክዎን እንደገና ይሞክሩ"
-
-#~ msgid "Unset"
-#~ msgstr "ያልተዘጋጀ"
-
-#, fuzzy
-#~ msgid "Unlock the device using:"
-#~ msgstr "ስልኩን መክፈቻ በመጠቀም:"
-
-#~ msgid "Swipe (no security)"
-#~ msgstr "መጥረጊያ (ደህንነት የለም)"
-
 #~ msgid "4-digit passcode"
 #~ msgstr "4-ዲጂት የማለፊያ ኮድ"
-
-#~ msgid "Passphrase"
-#~ msgstr "የማለፊያ ሐረግ"
 
 #~ msgid "Swipe (no security)… "
 #~ msgstr "መጥረጊያ (ደህንነት የለም)… "
@@ -3248,130 +3673,17 @@ msgstr "የተደበቀ"
 #~ msgid "Passphrase…"
 #~ msgstr "የ ማለፊያ ሐረግ …"
 
-#~ msgid "Security & Privacy"
-#~ msgstr "ደህንነት & የ ግል"
-
 #~ msgid "Phone and Internet"
 #~ msgstr "ስልክ እና ኢንተርኔት"
 
 #~ msgid "Phone only"
 #~ msgstr "ስልክ ብቻ"
 
-#~ msgid "SIM PIN"
-#~ msgstr "ሲም ፒን"
-
-#~ msgid "On"
-#~ msgstr "ማብሪያ"
-
-#~ msgid "Encryption"
-#~ msgstr "ምስጢር"
-
-#~ msgid ""
-#~ "Encryption protects against access to phone data when the phone is "
-#~ "connected to a PC or other device."
-#~ msgstr ""
-#~ "ምስጢር የሚጠብቀው የ እርስዎ ስልክ ዳታ ጋር እንዳይደረስ ነው ስልኩ ከ ኮምፒዩተር ጋር ወይንም ሌሎች አካሎች ጋር "
-#~ "በሚሰካ ጊዜ"
-
-#~ msgid "Privacy"
-#~ msgstr "የ ግል"
-
-#~ msgid "Stats on welcome screen"
-#~ msgstr "የ እንኳን ደህና መጡ ሁኔታ መመልከቻ"
-
-#~ msgid "Messages on welcome screen"
-#~ msgstr "የ እንኳን ደህና መጡ መልእክቶች መመልከቻ"
-
-#~ msgctxt "Unlock with swipe"
-#~ msgid "None"
-#~ msgstr "ምንም"
-
-#~ msgid "Passcode"
-#~ msgstr "ማለፊያ ኮድ"
-
-#~ msgid "Sleep locks immediately"
-#~ msgstr "ወዲያውኑ ማስተኛ መቆለፊያ"
-
 #~ msgid "When locked, allow:"
 #~ msgstr "በሚቆለፍ ጊዜ: መፍቀጃ:"
 
 #~ msgid "Notifications and quick settings"
 #~ msgstr "ማስታወቂያዎች እና በፍጥነት ማሰናጃዎች"
-
-#~ msgid "Turn on lock security to restrict access when the device is locked."
-#~ msgstr "የ ደህንነት መቆለፊያውን ያብሩ ፍቃድ ለ መከልከል ስልኩ በተዘጋ ጊዜ"
-
-#~ msgid "Other apps and functions will prompt you to unlock."
-#~ msgstr "ሌሎች መትግበሪያዎች እና ተግባሮች እንዳይቆለፍ ይጠይቃሉ"
-
-#~ msgid "Change SIM PIN"
-#~ msgstr "መቀየሪያ ሲም ፒን"
-
-#, qt-format
-#~ msgid "Incorrect PIN. %1 attempt remaining."
-#~ msgid_plural "Incorrect PIN. %1 attempts remaining."
-#~ msgstr[0] "የተሳሳተ ፒን %1 ሙከራ ይቀራል"
-#~ msgstr[1] "የተሳሳተ ፒን %1 ሙከራዎች ይቀራል"
-
-#, fuzzy
-#~ msgid "No more attempts allowed"
-#~ msgstr "%1 የተፈቀዱት ሙከራዎች"
-
-#~ msgid "Current PIN:"
-#~ msgstr "የ አሁኑ ፒን:"
-
-#, qt-format
-#~ msgid "%1 attempt allowed."
-#~ msgid_plural "%1 attempts allowed."
-#~ msgstr[0] "%1 ሙከራ ተፈቅዷል"
-#~ msgstr[1] "%1 ሙከራዎች ተፈቅደዋል"
-
-#~ msgid "Choose new PIN:"
-#~ msgstr "ይምረጡ አዲስ ፒን:"
-
-#~ msgid "Confirm new PIN:"
-#~ msgstr "ማረጋገጫ አዲስ ፒን:"
-
-#~ msgid "PINs don't match. Try again."
-#~ msgstr "ፒን አይመሳሰልም እንደገና ይሞክሩ"
-
-#~ msgid "Enter SIM PIN"
-#~ msgstr "ሲም ፒን ያስገቡ"
-
-#~ msgid "Enter Previous SIM PIN"
-#~ msgstr "ያስገቡ ቀደም ያለውን ሲም ፒን"
-
-#~ msgid "Unlock"
-#~ msgstr "መክፈቻ"
-
-#~ msgid "Lock"
-#~ msgstr "መቆለፊያ"
-
-#, fuzzy
-#~ msgid "Unlocked"
-#~ msgstr "መክፈቻ"
-
-#~ msgid "Change PIN…"
-#~ msgstr "መቀየሪያ ፒን…"
-
-#, fuzzy
-#~ msgid "Locked"
-#~ msgstr "መቆለፊያ"
-
-#, fuzzy
-#~ msgid "Unlock…"
-#~ msgstr "መክፈቻ"
-
-#, fuzzy
-#~ msgid ""
-#~ "When a SIM PIN is set, it must be entered to access cellular services "
-#~ "after restarting the device or swapping the SIM."
-#~ msgstr ""
-#~ "የ ሲም ፒን በሚዘጋጅ ጊዜ የ ሴሉላር ግልጋሎቶች ጋር እንዲደርስ መደረግ አለበት ስልኩን እንደገና ካስጀመሩ በኋላ "
-#~ "ወይንም ሲም ከተቀየረ በኋላ"
-
-#~ msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
-#~ msgstr "የተሳሳተ ፒን ደጋግሞ ማስገባት በቋሚነት ሲም ን ሊቆልፈው ይችላል"
 
 #~ msgid "Hour"
 #~ msgstr "ሰአት"
@@ -3539,21 +3851,6 @@ msgstr "የተደበቀ"
 
 #~ msgid "Updates available"
 #~ msgstr "ማሻሻያው ዝግጁ ነው"
-
-#~ msgid "Incorrect passcode. Try again."
-#~ msgstr "የተሳሳተ የማለፊያ ኮድ: እባክዎን እንደገና ይሞክሩ"
-
-#~ msgid "Incorrect passphrase. Try again."
-#~ msgstr "የተሳሳተ የ ማለፊያ ሐረግ እንደገና ይሞክሩ"
-
-#~ msgid "Could not set security mode"
-#~ msgstr "የ ደህንነት ዘዴ ማሰናዳት አልተቻለም"
-
-#~ msgid "Could not set security display hint"
-#~ msgstr "የ ደህንነት ፍንጭ ማሳያ ማዘጋጀት አልተቻለም"
-
-#~ msgid "Authentication token manipulation error"
-#~ msgstr "የማረጋገጫ ምልክት አስተዳዳሪ ስህተት"
 
 #~ msgid "There's an updated system image."
 #~ msgstr "ለ ስርአቱ ምስል ማሻሻያ ዝግጁ ነው"

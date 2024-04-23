@@ -55,7 +55,8 @@ msgstr ""
 "Keni nevojë për një kodkalimi ose fjalëkalim të vendosur për të përdorur "
 "Modusin e Zhvilluesit."
 
-#: plugins/about/DevMode.qml:115
+#: plugins/about/DevMode.qml:115 plugins/security-privacy/LockSecurity.qml:38
+#: plugins/security-privacy/PhoneLocking.qml:67
 msgid "Lock security"
 msgstr "Bllokojeni sigurinë"
 
@@ -117,6 +118,8 @@ msgstr "Aktualizimi i fundit"
 #: plugins/about/PageComponent.qml:182 plugins/battery/PageComponent.qml:351
 #: plugins/battery/PageComponent.qml:369 plugins/battery/SleepValues.qml:116
 #: plugins/wifi/NetworkDetails.qml:67
+#: plugins/security-privacy/PhoneLocking.qml:97
+#: plugins/security-privacy/PhoneLocking.qml:115
 msgid "Never"
 msgstr "Kurrë"
 
@@ -270,6 +273,9 @@ msgstr "Titull i panjohur"
 #: plugins/reset/EraseEverything.qml:55 plugins/reset/ResetAllSettings.qml:39
 #: plugins/reset/ResetLauncherHome.qml:56 plugins/time-date/TimePicker.qml:76
 #: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:887
+#: plugins/security-privacy/LockSecurity.qml:365
+#: plugins/security-privacy/SimPin.qml:179
+#: plugins/security-privacy/SimPin.qml:318
 msgid "Cancel"
 msgstr "Anullo"
 
@@ -354,6 +360,7 @@ msgid "Preview"
 msgstr "Parapamje"
 
 #: plugins/background/Preview.qml:58 plugins/time-date/TimePicker.qml:85
+#: plugins/security-privacy/LockSecurity.qml:386
 msgid "Set"
 msgstr "Vendos"
 
@@ -447,15 +454,18 @@ msgid "Display brightness"
 msgstr "Shfaq shkëlqimin"
 
 #: plugins/battery/PageComponent.qml:346
+#: plugins/security-privacy/PhoneLocking.qml:91
 msgid "Lock when idle"
 msgstr "Blloko kur është boshe"
 
 #: plugins/battery/PageComponent.qml:346
+#: plugins/security-privacy/PhoneLocking.qml:92
 msgid "Sleep when idle"
 msgstr "Fle kur është boshe"
 
 #. TRANSLATORS: %1 is the number of seconds
 #: plugins/battery/PageComponent.qml:354
+#: plugins/security-privacy/PhoneLocking.qml:100
 #, qt-format
 msgid "After %1 second"
 msgid_plural "After %1 seconds"
@@ -468,6 +478,8 @@ msgstr[1] "Pas %1 minutave"
 #: plugins/battery/SleepValues.qml:93 plugins/battery/SleepValues.qml:97
 #: plugins/battery/SleepValues.qml:101 plugins/battery/SleepValues.qml:105
 #: plugins/battery/SleepValues.qml:109 plugins/battery/SleepValues.qml:113
+#: plugins/security-privacy/PhoneLocking.qml:104
+#: plugins/security-privacy/PhoneLocking.qml:112
 #, qt-format
 msgid "After %1 minute"
 msgid_plural "After %1 minutes"
@@ -634,6 +646,7 @@ msgid "Printer"
 msgstr "Printeri"
 
 #: plugins/bluetooth/DevicePage.qml:61
+#: plugins/security-privacy/AppAccess.qml:76
 msgid "Camera"
 msgstr "Kamera"
 
@@ -890,6 +903,8 @@ msgid "Starting the hotspot will turn on Wi-Fi."
 msgstr "Fillimi i hotspot-it do të ndizet në WiFi."
 
 #: plugins/hotspot/HotspotSetup.qml:249
+#: plugins/security-privacy/LockSecurity.qml:384
+#: plugins/security-privacy/SimPin.qml:187
 msgid "Change"
 msgstr "Ndrysho"
 
@@ -1434,6 +1449,9 @@ msgstr "Dëshirushëm"
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
+#: plugins/security-privacy/AppAccess.qml:82
+#: plugins/security-privacy/Location.qml:35
+#: plugins/security-privacy/PageComponent.qml:208
 msgid "Location"
 msgstr "Vendndodhja"
 
@@ -1980,6 +1998,7 @@ msgid "SSID"
 msgstr "SSID"
 
 #: plugins/wifi/OtherNetwork.qml:305
+#: plugins/security-privacy/PageComponent.qml:125
 msgid "Security"
 msgstr "Siguria"
 
@@ -2855,6 +2874,519 @@ msgstr "WiFi"
 msgid "hidden"
 msgstr "i fshehur"
 
+#: plugins/security-privacy/PageComponent.qml:148
+#: plugins/security-privacy/PageComponent.qml:216
+msgid "Off"
+msgstr "Fikur"
+
+#: plugins/security-privacy/AppAccess.qml:30
+#: plugins/security-privacy/PageComponent.qml:227
+msgid "App permissions"
+msgstr "Lejet e aplikacioneve"
+
+#: plugins/security-privacy/AppAccess.qml:70
+msgid "Apps that you have granted access to:"
+msgstr "Aplikacionet që keni dhënë qasje në:"
+
+#: plugins/security-privacy/AppAccess.qml:77
+msgid "Apps that have requested access to your camera"
+msgstr "Aplikacionet që kanë kërkuar qasje në Kameren tuaj"
+
+#: plugins/security-privacy/AppAccess.qml:83
+msgid "Apps that have requested access to your location"
+msgstr "Aplikacionet që kanë kërkuar qasje në vendndodhjen tënde"
+
+#: plugins/security-privacy/AppAccess.qml:88
+msgid "Microphone"
+msgstr "Mikrofoni"
+
+#: plugins/security-privacy/AppAccess.qml:89
+msgid "Apps that have requested access to your microphone"
+msgstr "Aplikacionet që kanë kërkuar qasje në mikrofonin tënd"
+
+#: plugins/security-privacy/AppAccess.qml:103
+#, qt-format
+msgid "%1/%2"
+msgstr "%1/%2"
+
+#: plugins/security-privacy/AppAccess.qml:104
+msgid "0"
+msgstr "0"
+
+#: plugins/security-privacy/AppAccess.qml:119
+msgid "Apps may also request access to online accounts."
+msgstr "Aplikacionet mund të kërkojnë gjithashtu qasje në llogaritë online."
+
+#: plugins/security-privacy/AppAccess.qml:124
+msgid "Online Accounts…"
+msgstr "Llogaritë online …"
+
+#: plugins/security-privacy/here-terms.qml:25
+msgid "Nokia HERE"
+msgstr "Nokia  HERE"
+
+#: plugins/security-privacy/Location.qml:97
+msgid "Let the device detect your location:"
+msgstr "Lëreni pajisjen të zbulojë vendndodhjen tuaj:"
+
+#: plugins/security-privacy/Location.qml:176
+msgid "Using GPS only (less accurate)"
+msgstr "Përdorimi vetëm i GPS (më pak i saktë)"
+
+#: plugins/security-privacy/Location.qml:177
+msgid "Using GPS"
+msgstr "Përdorimi i GPS"
+
+#: plugins/security-privacy/Location.qml:189
+#, qt-format
+msgid ""
+"Using GPS, anonymized Wi-Fi and cellular network info.<br>By selecting this "
+"option you accept the <a href='%1'>Nokia HERE terms and conditions</a>."
+msgstr ""
+"Përdorimi i GPS, info anonime Wi-Fi dhe rrjetit celular. <br>Duke zhgjedhur "
+"kete akcion ju akceptoni <a herf='%1'>Termat dhe kushtet e Nokia HERE</a>."
+
+#: plugins/security-privacy/Location.qml:190
+#, qt-format
+msgid ""
+"Using GPS and anonymized Wi-Fi info.<br>By selecting this option you accept "
+"the <a href='%1'>Nokia HERE terms and conditions</a>."
+msgstr ""
+"Përdorimi i GPS, info anonime Wi-Fi dhe rrjetit celular. <br>Duke zhgjedhur "
+"kete akcion ju akceptoni <a herf='%1'>Termat dhe kushtet e Nokia HERE</a>."
+
+#: plugins/security-privacy/Location.qml:196
+msgid "Not at all"
+msgstr "Aspak fare"
+
+#: plugins/security-privacy/Location.qml:213
+msgid ""
+"Uses GPS to detect your rough location. When off, GPS turns off to save "
+"battery."
+msgstr ""
+"Përdor GPS për të zbuluar vendndodhjen tuaj të përafërt. Kur fikeni, GPS "
+"fiket për të kursyer baterinë."
+
+#: plugins/security-privacy/Location.qml:232
+msgid "Let apps access this location:"
+msgstr "Lejoni që aplikacionet të kenë qasje në këtë vend:"
+
+#: plugins/security-privacy/Location.qml:255
+msgid "None requested"
+msgstr "Asnjë kërkesë"
+
+#: plugins/security-privacy/LockSecurity.qml:137
+#: plugins/security-privacy/LockSecurity.qml:516
+msgid "Change passcode…"
+msgstr "-Ndrysho Kodkalimin…"
+
+#: plugins/security-privacy/LockSecurity.qml:139
+#: plugins/security-privacy/LockSecurity.qml:517
+msgid "Change passphrase…"
+msgstr "Ndrysho farzëkalimin …"
+
+#: plugins/security-privacy/LockSecurity.qml:146
+msgid "Switch to swipe"
+msgstr "Ndërro në"
+
+#: plugins/security-privacy/LockSecurity.qml:148
+msgid "Switch to passcode"
+msgstr "Ndërro ne Kodkalim"
+
+#: plugins/security-privacy/LockSecurity.qml:150
+msgid "Switch to passphrase"
+msgstr "Ndërro në Farzëkalim"
+
+#: plugins/security-privacy/LockSecurity.qml:159
+msgid "Existing passcode"
+msgstr "Kodi kalimtar ekzistues"
+
+#: plugins/security-privacy/LockSecurity.qml:161
+msgid "Existing passphrase"
+msgstr "Frazëkalimi ekzistues"
+
+#: plugins/security-privacy/LockSecurity.qml:231
+msgid "Choose passcode"
+msgstr "Zhgjidh Kodkalimin"
+
+#: plugins/security-privacy/LockSecurity.qml:233
+msgid "Choose passphrase"
+msgstr "Zgjedh frazëkalimin"
+
+#: plugins/security-privacy/LockSecurity.qml:291
+msgid "Confirm passcode"
+msgstr "Komfirmo Kodkalimin"
+
+#: plugins/security-privacy/LockSecurity.qml:293
+msgid "Confirm passphrase"
+msgstr "Konfirmo frazëkalimin"
+
+#: plugins/security-privacy/LockSecurity.qml:348
+msgid "Those passcodes don't match. Try again."
+msgstr "Ato kode nuk përputhen. Provo sërish."
+
+#: plugins/security-privacy/LockSecurity.qml:351
+msgid "Those passphrases don't match. Try again."
+msgstr "Këto farzëkalime nuk përputhen. Provo sërish."
+
+#: plugins/security-privacy/LockSecurity.qml:381
+msgid "Unset"
+msgstr "Hiq"
+
+#: plugins/security-privacy/LockSecurity.qml:480
+msgid "Unlock the device using:"
+msgstr "Hape pajisjen duke përdorur:"
+
+#: plugins/security-privacy/LockSecurity.qml:487
+msgid "Swipe (no security)"
+msgstr "Rrëshqit (pa siguri)"
+
+#: plugins/security-privacy/PhoneLocking.qml:63
+msgid "Passphrase"
+msgstr "Frazëkalimi"
+
+#: plugins/security-privacy/LockSecurity.qml:543
+#: plugins/security-privacy/PhoneLocking.qml:64
+msgid "Fingerprint"
+msgstr "Gjurmë gishti"
+
+#: plugins/security-privacy/PageComponent.qml:39
+msgid "Security & Privacy"
+msgstr "Siguria dhe Privatësia"
+
+#: plugins/security-privacy/LockSecurity.qml:567
+msgid "Fingerprint ID"
+msgstr "ID e gjurmëve të gishtave"
+
+#: plugins/security-privacy/PageComponent.qml:131
+#: plugins/security-privacy/PhoneLocking.qml:33
+msgid "Locking and unlocking"
+msgstr "Bllokimi dhe zhbllokimi"
+
+#: plugins/security-privacy/PageComponent.qml:141
+#: plugins/security-privacy/SimPin.qml:37
+#: plugins/security-privacy/SimPin.qml:398
+msgid "SIM PIN"
+msgstr "PIN i SIM-it"
+
+#: plugins/security-privacy/PageComponent.qml:144
+#: plugins/security-privacy/PageComponent.qml:216
+msgid "On"
+msgstr "Aktiv"
+
+#: plugins/security-privacy/PageComponent.qml:155
+msgid "Encryption"
+msgstr "Kriptimi"
+
+#: plugins/security-privacy/PageComponent.qml:165
+msgid ""
+"Encryption protects against access to phone data when the phone is connected "
+"to a PC or other device."
+msgstr ""
+"Kriptimi mbron nga qasja në të dhënat e telefonit kur telefoni është i "
+"lidhur me një kompjuter ose pajisje të tjera."
+
+#: plugins/security-privacy/PageComponent.qml:170
+msgid "Privacy"
+msgstr "Privatësia"
+
+#: plugins/security-privacy/PageComponent.qml:174
+msgid "Stats on welcome screen"
+msgstr "Statistikat në ekranin e mirëseardhjes"
+
+#: plugins/security-privacy/PageComponent.qml:184
+msgid "Messages on welcome screen"
+msgstr "Mesazhet në ekranin e mirëseardhjes"
+
+#: plugins/security-privacy/PhoneLocking.qml:61
+msgctxt "Unlock with swipe"
+msgid "None"
+msgstr "Asnjë"
+
+#: plugins/security-privacy/PhoneLocking.qml:62
+msgid "Passcode"
+msgstr "Kodkalimi"
+
+#: plugins/security-privacy/PhoneLocking.qml:128
+msgid "Sleep locks immediately"
+msgstr "Modus gjumi menjëherë"
+
+#: plugins/security-privacy/PhoneLocking.qml:183
+msgid "Turn on lock security to restrict access when the device is locked."
+msgstr ""
+"Aktivizo sigurinë e bllokimit për të kufizuar qasjen kur pajisja është e "
+"bllokuar."
+
+#: plugins/security-privacy/PhoneLocking.qml:184
+msgid "Other apps and functions will prompt you to unlock."
+msgstr "Aplikacione dhe funksione të tjera do t'ju kërkojnë të zhbllokoni."
+
+#: plugins/security-privacy/SimPin.qml:48
+msgid "Change SIM PIN"
+msgstr "Ndrysho PIN-in e SIM-it"
+
+#: plugins/security-privacy/SimPin.qml:53
+#: plugins/security-privacy/SimPin.qml:219
+#, qt-format
+msgid "Incorrect PIN. %1 attempt remaining."
+msgid_plural "Incorrect PIN. %1 attempts remaining."
+msgstr[0] "PIN-i i pasaktë. % 1 përpjekje e mbetur."
+msgstr[1] "PIN-i i pasaktë. % 1 përpjekje të mbetura."
+
+#: plugins/security-privacy/SimPin.qml:58
+#: plugins/security-privacy/SimPin.qml:120
+#: plugins/security-privacy/SimPin.qml:224
+#: plugins/security-privacy/SimPin.qml:297
+msgid "No more attempts allowed"
+msgstr "Asnjë përpjekje nuk lejohet"
+
+#: plugins/security-privacy/SimPin.qml:93
+msgid "Current PIN:"
+msgstr "PIN-i aktual:"
+
+#: plugins/security-privacy/SimPin.qml:115
+#: plugins/security-privacy/SimPin.qml:292
+#, qt-format
+msgid "%1 attempt allowed."
+msgid_plural "%1 attempts allowed."
+msgstr[0] "% 1 përpjekje e lejuar."
+msgstr[1] "% 1 përpjekje te lejuara."
+
+#: plugins/security-privacy/SimPin.qml:135
+msgid "Choose new PIN:"
+msgstr "Zgjidh PIN-in e ri:"
+
+#: plugins/security-privacy/SimPin.qml:146
+msgid "Confirm new PIN:"
+msgstr "Konfirmo PIN-in e ri:"
+
+#: plugins/security-privacy/SimPin.qml:168
+msgid "PINs don't match. Try again."
+msgstr "PIN-et nuk përputhen. Provo përsëri."
+
+#: plugins/security-privacy/SimPin.qml:213
+msgid "Enter SIM PIN"
+msgstr "Shtyp PIN-in e SIM-it"
+
+#: plugins/security-privacy/SimPin.qml:214
+msgid "Enter Previous SIM PIN"
+msgstr "Shkruani PIN-in e mëparshme SIM"
+
+#: plugins/security-privacy/SimPin.qml:334
+msgid "Unlock"
+msgstr "Zhblloko"
+
+#: plugins/security-privacy/SimPin.qml:334
+msgid "Lock"
+msgstr "Blloko"
+
+#: plugins/security-privacy/SimPin.qml:413
+msgid "Unlocked"
+msgstr "Zhbllokuar"
+
+#: plugins/security-privacy/SimPin.qml:416
+msgid "Change PIN…"
+msgstr "Ndrysho PIN-in…"
+
+#: plugins/security-privacy/SimPin.qml:427
+msgid "Locked"
+msgstr "Bllokuar"
+
+#: plugins/security-privacy/SimPin.qml:431
+msgid "Unlock…"
+msgstr "Zhblloko…"
+
+#: plugins/security-privacy/SimPin.qml:445
+msgid ""
+"When a SIM PIN is set, it must be entered to access cellular services after "
+"restarting the device or swapping the SIM."
+msgstr ""
+"Kur një PIN PIN është vendosur, duhet të futet për të hyrë në shërbimet "
+"celulare pasi ta rinisni pajisjen ose shkëmbyer SIM."
+
+#: plugins/security-privacy/SimPin.qml:449
+msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
+msgstr ""
+"Futja e një PIN-i të pasaktë në mënyrë të përsëritur mund të bllokon SIM-in "
+"përgjithmonë."
+
+#: plugins/security-privacy/securityprivacy.cpp:404
+msgid "Incorrect passcode. Try again."
+msgstr "Kodëkalim i pasaktë. Provo përsëri."
+
+#: plugins/security-privacy/securityprivacy.cpp:406
+msgid "Incorrect passphrase. Try again."
+msgstr "Farzëkalim i pasaktë. Provo përsëri."
+
+#: plugins/security-privacy/securityprivacy.cpp:409
+msgid "Could not set security mode"
+msgstr "Nuk mundi të vendoste mënyrën e sigurisë"
+
+#: plugins/security-privacy/securityprivacy.cpp:432
+msgid "Could not set security display hint"
+msgstr "Nuk mund të caktoja aluzionin e shfaqjes së sigurisë"
+
+#: plugins/security-privacy/securityprivacy.cpp:446
+msgid "Authentication token manipulation error"
+msgstr "Gabim në manipulimin e token të identifikimit"
+
+#: plugins/security-privacy/Location.qml:215
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi and GPS to detect your rough location. Turning off location "
+#| "detection saves battery."
+msgid ""
+"Uses Wi-Fi and GPS to detect your rough location. Turning off location "
+"detection saves battery."
+msgstr ""
+"Përdor Wi-Fi dhe GPS për të zbuluar vendndodhjen tuaj të përafërt. "
+"Çaktivizimi i zbulimit të vendndodhjes kursen baterinë."
+
+#: plugins/security-privacy/Location.qml:217
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi (currently off) and GPS to detect your rough location. Turning "
+#| "off location detection saves battery."
+msgid ""
+"Uses Wi-Fi (currently off) and GPS to detect your rough location. Turning "
+"off location detection saves battery."
+msgstr ""
+"Përdor Wi-Fi (aktualisht i fikur) dhe GPS për të zbuluar vendndodhjen tuaj "
+"të përafërt. Çaktivizimi i zbulimit të vendndodhjes kursen baterinë."
+
+#: plugins/security-privacy/Location.qml:219
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi, cell tower locations, and GPS to detect your rough location. "
+#| "Turning off location detection saves battery."
+msgid ""
+"Uses Wi-Fi, cell tower locations, and GPS to detect your rough location. "
+"Turning off location detection saves battery."
+msgstr ""
+"Përdor zonat WiFi, kullë qelizore dhe GPS për të zbuluar vendndodhjen tuaj "
+"të përafërt. Çaktivizimi i zbulimit të vendndodhjes kursen baterinë."
+
+#: plugins/security-privacy/Location.qml:221
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi, cell tower locations (no current cellular connection), and GPS "
+#| "to detect your rough location. Turning off location detection saves "
+#| "battery."
+msgid ""
+"Uses Wi-Fi, cell tower locations (no current cellular connection), and GPS "
+"to detect your rough location. Turning off location detection saves battery."
+msgstr ""
+"Përdor WiFi, vendndodhjet e kullave qelizore (nuk ka lidhje celulare "
+"aktuale), dhe GPS për të zbuluar vendndodhjen tuaj të përafërt. Çaktivizimi "
+"i zbulimit të vendndodhjes kursen baterinë."
+
+#: plugins/security-privacy/Location.qml:223
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi (currently off), cell tower locations, and GPS to detect your "
+#| "rough location. Turning off location detection saves battery."
+msgid ""
+"Uses Wi-Fi (currently off), cell tower locations, and GPS to detect your "
+"rough location. Turning off location detection saves battery."
+msgstr ""
+"Përdor WiFi (aktualisht i fikur), vendndodhjet e kullave qelizore dhe GPS "
+"për të zbuluar vendndodhjen tuaj të përafërt. Çaktivizimi i zbulimit të "
+"vendndodhjes kursen baterinë."
+
+#: plugins/security-privacy/Location.qml:225
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi (currently off), cell tower locations (no current cellular "
+#| "connection), and GPS to detect your rough location. Turning off location "
+#| "detection saves battery."
+msgid ""
+"Uses Wi-Fi (currently off), cell tower locations (no current cellular "
+"connection), and GPS to detect your rough location. Turning off location "
+"detection saves battery."
+msgstr ""
+"Përdor WiFi (aktualisht i fikur), vendndodhjet e kullave të qelizore (pa "
+"lidhje aktuale celulare) dhe GPS për të zbuluar vendndodhjen tuaj të "
+"përafërt. Çaktivizimi i zbulimit të vendndodhjes kursen baterinë."
+
+#: plugins/security-privacy/LockSecurity.qml:488
+#, fuzzy
+#| msgid "Passcode"
+msgid "Passcode..."
+msgstr "Kodkalimi"
+
+#: plugins/security-privacy/LockSecurity.qml:489
+#, fuzzy
+#| msgid "Passphrase"
+msgid "Passphrase..."
+msgstr "Frazëkalimi"
+
+#: plugins/security-privacy/LockSecurity.qml:538
+msgid "Biometrics:"
+msgstr ""
+
+#: plugins/security-privacy/LockSecurity.qml:546
+#, fuzzy
+#| msgid "Fingerprint"
+msgid "No fingerprints set"
+msgstr "Gjurmë gishti"
+
+#: plugins/security-privacy/LockSecurity.qml:563
+msgid "Fingerprint can only be used with passcode or password unlock method"
+msgstr ""
+
+#: plugins/security-privacy/PhoneLocking.qml:134
+#, fuzzy
+#| msgid "When locked, allow:"
+msgid "When locked:"
+msgstr "Kur të jetë i bllokuar, lejo:"
+
+#: plugins/security-privacy/PhoneLocking.qml:140
+#, fuzzy
+#| msgid "Launcher"
+msgid "Allow Launcher"
+msgstr "Lëshuesi"
+
+#: plugins/security-privacy/PhoneLocking.qml:154
+#, fuzzy
+#| msgid "Notifications and quick settings"
+msgid "Allow quick settings"
+msgstr "Njoftime dhe konfigurime të shpejta"
+
+#: plugins/security-privacy/PhoneLocking.qml:168
+msgid "Hide notifications content"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:12
+#: plugins/security-privacy/PincodePrompts.qml:17
+#, fuzzy
+#| msgid "4-digit passcode"
+msgid "Digits passcode"
+msgstr "4-shifëror kodkalues"
+
+#: plugins/security-privacy/PincodePrompts.qml:29
+msgid "edit"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Default keyboard input"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Keyboard prompt"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Circle pattern"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Click or swipe on digits to unlock"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:78
+msgid "Select pin code prompt:"
+msgstr ""
+
 #~ msgid "Message received"
 #~ msgstr "Mesazhi u pranua"
 
@@ -3066,9 +3598,6 @@ msgstr "i fshehur"
 #~ msgid "Some calls"
 #~ msgstr "Disa thirrje"
 
-#~ msgid "Off"
-#~ msgstr "Fikur"
-
 #~ msgid "Forward to"
 #~ msgstr "Përpara"
 
@@ -3104,78 +3633,6 @@ msgstr "i fshehur"
 
 #~ msgid "SIM"
 #~ msgstr "SIM"
-
-#~ msgid "App permissions"
-#~ msgstr "Lejet e aplikacioneve"
-
-#~ msgid "Apps that you have granted access to:"
-#~ msgstr "Aplikacionet që keni dhënë qasje në:"
-
-#~ msgid "Apps that have requested access to your camera"
-#~ msgstr "Aplikacionet që kanë kërkuar qasje në Kameren tuaj"
-
-#~ msgid "Apps that have requested access to your location"
-#~ msgstr "Aplikacionet që kanë kërkuar qasje në vendndodhjen tënde"
-
-#~ msgid "Microphone"
-#~ msgstr "Mikrofoni"
-
-#~ msgid "Apps that have requested access to your microphone"
-#~ msgstr "Aplikacionet që kanë kërkuar qasje në mikrofonin tënd"
-
-#, qt-format
-#~ msgid "%1/%2"
-#~ msgstr "%1/%2"
-
-#~ msgid "0"
-#~ msgstr "0"
-
-#~ msgid "Apps may also request access to online accounts."
-#~ msgstr "Aplikacionet mund të kërkojnë gjithashtu qasje në llogaritë online."
-
-#~ msgid "Online Accounts…"
-#~ msgstr "Llogaritë online …"
-
-#~ msgid "Nokia HERE"
-#~ msgstr "Nokia  HERE"
-
-#~ msgid "Let the device detect your location:"
-#~ msgstr "Lëreni pajisjen të zbulojë vendndodhjen tuaj:"
-
-#~ msgid "Using GPS only (less accurate)"
-#~ msgstr "Përdorimi vetëm i GPS (më pak i saktë)"
-
-#~ msgid "Using GPS"
-#~ msgstr "Përdorimi i GPS"
-
-#, qt-format
-#~ msgid ""
-#~ "Using GPS, anonymized Wi-Fi and cellular network info.<br>By selecting "
-#~ "this option you accept the <a href='%1'>Nokia HERE terms and conditions</"
-#~ "a>."
-#~ msgstr ""
-#~ "Përdorimi i GPS, info anonime Wi-Fi dhe rrjetit celular. <br>Duke "
-#~ "zhgjedhur kete akcion ju akceptoni <a herf='%1'>Termat dhe kushtet e "
-#~ "Nokia HERE</a>."
-
-#, qt-format
-#~ msgid ""
-#~ "Using GPS and anonymized Wi-Fi info.<br>By selecting this option you "
-#~ "accept the <a href='%1'>Nokia HERE terms and conditions</a>."
-#~ msgstr ""
-#~ "Përdorimi i GPS, info anonime Wi-Fi dhe rrjetit celular. <br>Duke "
-#~ "zhgjedhur kete akcion ju akceptoni <a herf='%1'>Termat dhe kushtet e "
-#~ "Nokia HERE</a>."
-
-#~ msgid "Not at all"
-#~ msgstr "Aspak fare"
-
-#~ msgid ""
-#~ "Uses GPS to detect your rough location. When off, GPS turns off to save "
-#~ "battery."
-#~ msgstr ""
-#~ "Përdor GPS për të zbuluar vendndodhjen tuaj të përafërt. Kur fikeni, GPS "
-#~ "fiket për të kursyer baterinë."
 
 #~ msgid ""
 #~ "Uses WiFi and GPS to detect your rough location. Turning off location "
@@ -3224,68 +3681,8 @@ msgstr "i fshehur"
 #~ "lidhje aktuale celulare) dhe GPS për të zbuluar vendndodhjen tuaj të "
 #~ "përafërt. Çaktivizimi i zbulimit të vendndodhjes kursen baterinë."
 
-#~ msgid "Let apps access this location:"
-#~ msgstr "Lejoni që aplikacionet të kenë qasje në këtë vend:"
-
-#~ msgid "None requested"
-#~ msgstr "Asnjë kërkesë"
-
-#~ msgid "Change passcode…"
-#~ msgstr "-Ndrysho Kodkalimin…"
-
-#~ msgid "Change passphrase…"
-#~ msgstr "Ndrysho farzëkalimin …"
-
-#~ msgid "Switch to swipe"
-#~ msgstr "Ndërro në"
-
-#~ msgid "Switch to passcode"
-#~ msgstr "Ndërro ne Kodkalim"
-
-#~ msgid "Switch to passphrase"
-#~ msgstr "Ndërro në Farzëkalim"
-
-#~ msgid "Existing passcode"
-#~ msgstr "Kodi kalimtar ekzistues"
-
-#~ msgid "Existing passphrase"
-#~ msgstr "Frazëkalimi ekzistues"
-
-#~ msgid "Choose passcode"
-#~ msgstr "Zhgjidh Kodkalimin"
-
-#~ msgid "Choose passphrase"
-#~ msgstr "Zgjedh frazëkalimin"
-
-#~ msgid "Confirm passcode"
-#~ msgstr "Komfirmo Kodkalimin"
-
-#~ msgid "Confirm passphrase"
-#~ msgstr "Konfirmo frazëkalimin"
-
-#~ msgid "Those passcodes don't match. Try again."
-#~ msgstr "Ato kode nuk përputhen. Provo sërish."
-
-#~ msgid "Those passphrases don't match. Try again."
-#~ msgstr "Këto farzëkalime nuk përputhen. Provo sërish."
-
-#~ msgid "Unset"
-#~ msgstr "Hiq"
-
-#~ msgid "Unlock the device using:"
-#~ msgstr "Hape pajisjen duke përdorur:"
-
-#~ msgid "Swipe (no security)"
-#~ msgstr "Rrëshqit (pa siguri)"
-
 #~ msgid "4-digit passcode"
 #~ msgstr "4-shifëror kodkalues"
-
-#~ msgid "Passphrase"
-#~ msgstr "Frazëkalimi"
-
-#~ msgid "Fingerprint"
-#~ msgstr "Gjurmë gishti"
 
 #~ msgid "Swipe (no security)… "
 #~ msgstr "Rrëshqit (pa siguri) ... "
@@ -3296,135 +3693,17 @@ msgstr "i fshehur"
 #~ msgid "Passphrase…"
 #~ msgstr "Farzëkalim…"
 
-#~ msgid "Security & Privacy"
-#~ msgstr "Siguria dhe Privatësia"
-
 #~ msgid "Phone and Internet"
 #~ msgstr "Telefon dhe internet"
 
 #~ msgid "Phone only"
 #~ msgstr "Vetëm telefon"
 
-#~ msgid "Fingerprint ID"
-#~ msgstr "ID e gjurmëve të gishtave"
-
-#~ msgid "Locking and unlocking"
-#~ msgstr "Bllokimi dhe zhbllokimi"
-
-#~ msgid "SIM PIN"
-#~ msgstr "PIN i SIM-it"
-
-#~ msgid "On"
-#~ msgstr "Aktiv"
-
-#~ msgid "Encryption"
-#~ msgstr "Kriptimi"
-
-#~ msgid ""
-#~ "Encryption protects against access to phone data when the phone is "
-#~ "connected to a PC or other device."
-#~ msgstr ""
-#~ "Kriptimi mbron nga qasja në të dhënat e telefonit kur telefoni është i "
-#~ "lidhur me një kompjuter ose pajisje të tjera."
-
-#~ msgid "Privacy"
-#~ msgstr "Privatësia"
-
-#~ msgid "Stats on welcome screen"
-#~ msgstr "Statistikat në ekranin e mirëseardhjes"
-
-#~ msgid "Messages on welcome screen"
-#~ msgstr "Mesazhet në ekranin e mirëseardhjes"
-
-#~ msgctxt "Unlock with swipe"
-#~ msgid "None"
-#~ msgstr "Asnjë"
-
-#~ msgid "Passcode"
-#~ msgstr "Kodkalimi"
-
-#~ msgid "Sleep locks immediately"
-#~ msgstr "Modus gjumi menjëherë"
-
 #~ msgid "When locked, allow:"
 #~ msgstr "Kur të jetë i bllokuar, lejo:"
 
 #~ msgid "Notifications and quick settings"
 #~ msgstr "Njoftime dhe konfigurime të shpejta"
-
-#~ msgid "Turn on lock security to restrict access when the device is locked."
-#~ msgstr ""
-#~ "Aktivizo sigurinë e bllokimit për të kufizuar qasjen kur pajisja është e "
-#~ "bllokuar."
-
-#~ msgid "Other apps and functions will prompt you to unlock."
-#~ msgstr "Aplikacione dhe funksione të tjera do t'ju kërkojnë të zhbllokoni."
-
-#~ msgid "Change SIM PIN"
-#~ msgstr "Ndrysho PIN-in e SIM-it"
-
-#, qt-format
-#~ msgid "Incorrect PIN. %1 attempt remaining."
-#~ msgid_plural "Incorrect PIN. %1 attempts remaining."
-#~ msgstr[0] "PIN-i i pasaktë. % 1 përpjekje e mbetur."
-#~ msgstr[1] "PIN-i i pasaktë. % 1 përpjekje të mbetura."
-
-#~ msgid "No more attempts allowed"
-#~ msgstr "Asnjë përpjekje nuk lejohet"
-
-#~ msgid "Current PIN:"
-#~ msgstr "PIN-i aktual:"
-
-#, qt-format
-#~ msgid "%1 attempt allowed."
-#~ msgid_plural "%1 attempts allowed."
-#~ msgstr[0] "% 1 përpjekje e lejuar."
-#~ msgstr[1] "% 1 përpjekje te lejuara."
-
-#~ msgid "Choose new PIN:"
-#~ msgstr "Zgjidh PIN-in e ri:"
-
-#~ msgid "Confirm new PIN:"
-#~ msgstr "Konfirmo PIN-in e ri:"
-
-#~ msgid "PINs don't match. Try again."
-#~ msgstr "PIN-et nuk përputhen. Provo përsëri."
-
-#~ msgid "Enter SIM PIN"
-#~ msgstr "Shtyp PIN-in e SIM-it"
-
-#~ msgid "Enter Previous SIM PIN"
-#~ msgstr "Shkruani PIN-in e mëparshme SIM"
-
-#~ msgid "Unlock"
-#~ msgstr "Zhblloko"
-
-#~ msgid "Lock"
-#~ msgstr "Blloko"
-
-#~ msgid "Unlocked"
-#~ msgstr "Zhbllokuar"
-
-#~ msgid "Change PIN…"
-#~ msgstr "Ndrysho PIN-in…"
-
-#~ msgid "Locked"
-#~ msgstr "Bllokuar"
-
-#~ msgid "Unlock…"
-#~ msgstr "Zhblloko…"
-
-#~ msgid ""
-#~ "When a SIM PIN is set, it must be entered to access cellular services "
-#~ "after restarting the device or swapping the SIM."
-#~ msgstr ""
-#~ "Kur një PIN PIN është vendosur, duhet të futet për të hyrë në shërbimet "
-#~ "celulare pasi ta rinisni pajisjen ose shkëmbyer SIM."
-
-#~ msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
-#~ msgstr ""
-#~ "Futja e një PIN-i të pasaktë në mënyrë të përsëritur mund të bllokon SIM-"
-#~ "in përgjithmonë."
 
 #~ msgid "Hour"
 #~ msgstr "Orë"
@@ -3591,21 +3870,6 @@ msgstr "i fshehur"
 
 #~ msgid "Updates available"
 #~ msgstr "Ka aktualizime të disponueshme"
-
-#~ msgid "Incorrect passcode. Try again."
-#~ msgstr "Kodëkalim i pasaktë. Provo përsëri."
-
-#~ msgid "Incorrect passphrase. Try again."
-#~ msgstr "Farzëkalim i pasaktë. Provo përsëri."
-
-#~ msgid "Could not set security mode"
-#~ msgstr "Nuk mundi të vendoste mënyrën e sigurisë"
-
-#~ msgid "Could not set security display hint"
-#~ msgstr "Nuk mund të caktoja aluzionin e shfaqjes së sigurisë"
-
-#~ msgid "Authentication token manipulation error"
-#~ msgstr "Gabim në manipulimin e token të identifikimit"
 
 #~ msgid "There's an updated system image."
 #~ msgstr "Ka një imazh të aktualizimit të sistemit."

@@ -55,7 +55,8 @@ msgstr ""
 "Stel een toegangscode of wachtwoordzin in om de ontwikkelaarsmodus in te "
 "schakelen."
 
-#: plugins/about/DevMode.qml:115
+#: plugins/about/DevMode.qml:115 plugins/security-privacy/LockSecurity.qml:38
+#: plugins/security-privacy/PhoneLocking.qml:67
 msgid "Lock security"
 msgstr "Ontgrendelbeveiliging"
 
@@ -117,6 +118,8 @@ msgstr "Bijgewerkt op"
 #: plugins/about/PageComponent.qml:182 plugins/battery/PageComponent.qml:351
 #: plugins/battery/PageComponent.qml:369 plugins/battery/SleepValues.qml:116
 #: plugins/wifi/NetworkDetails.qml:67
+#: plugins/security-privacy/PhoneLocking.qml:97
+#: plugins/security-privacy/PhoneLocking.qml:115
 msgid "Never"
 msgstr "Nooit"
 
@@ -265,6 +268,9 @@ msgstr "Onbekende naam"
 #: plugins/reset/EraseEverything.qml:55 plugins/reset/ResetAllSettings.qml:39
 #: plugins/reset/ResetLauncherHome.qml:56 plugins/time-date/TimePicker.qml:76
 #: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:887
+#: plugins/security-privacy/LockSecurity.qml:365
+#: plugins/security-privacy/SimPin.qml:179
+#: plugins/security-privacy/SimPin.qml:318
 msgid "Cancel"
 msgstr "Annuleren"
 
@@ -335,6 +341,7 @@ msgid "Preview"
 msgstr "Voorvertoning"
 
 #: plugins/background/Preview.qml:58 plugins/time-date/TimePicker.qml:85
+#: plugins/security-privacy/LockSecurity.qml:386
 msgid "Set"
 msgstr "Instellen"
 
@@ -428,15 +435,18 @@ msgid "Display brightness"
 msgstr "Schermhelderheid"
 
 #: plugins/battery/PageComponent.qml:346
+#: plugins/security-privacy/PhoneLocking.qml:91
 msgid "Lock when idle"
 msgstr "Vergrendelen bij inactiviteit"
 
 #: plugins/battery/PageComponent.qml:346
+#: plugins/security-privacy/PhoneLocking.qml:92
 msgid "Sleep when idle"
 msgstr "Slaapstand bij inactiviteit"
 
 #. TRANSLATORS: %1 is the number of seconds
 #: plugins/battery/PageComponent.qml:354
+#: plugins/security-privacy/PhoneLocking.qml:100
 #, qt-format
 msgid "After %1 second"
 msgid_plural "After %1 seconds"
@@ -449,6 +459,8 @@ msgstr[1] "Na %1 seconden"
 #: plugins/battery/SleepValues.qml:93 plugins/battery/SleepValues.qml:97
 #: plugins/battery/SleepValues.qml:101 plugins/battery/SleepValues.qml:105
 #: plugins/battery/SleepValues.qml:109 plugins/battery/SleepValues.qml:113
+#: plugins/security-privacy/PhoneLocking.qml:104
+#: plugins/security-privacy/PhoneLocking.qml:112
 #, qt-format
 msgid "After %1 minute"
 msgid_plural "After %1 minutes"
@@ -614,6 +626,7 @@ msgid "Printer"
 msgstr "Printer"
 
 #: plugins/bluetooth/DevicePage.qml:61
+#: plugins/security-privacy/AppAccess.qml:76
 msgid "Camera"
 msgstr "Camera"
 
@@ -861,6 +874,8 @@ msgid "Starting the hotspot will turn on Wi-Fi."
 msgstr "Wifi wordt ingeschakeld zodra je de hotspot aanzet."
 
 #: plugins/hotspot/HotspotSetup.qml:249
+#: plugins/security-privacy/LockSecurity.qml:384
+#: plugins/security-privacy/SimPin.qml:187
 msgid "Change"
 msgstr "Wijzigen"
 
@@ -917,6 +932,7 @@ msgstr "Weergavetaal"
 
 #: plugins/language/DisplayLanguage.qml:55
 #: plugins/printing/AddPrinterDetails.qml:44
+#: plugins/security-privacy/PincodePrompts.qml:22
 msgid "Back"
 msgstr "Terug"
 
@@ -1397,6 +1413,9 @@ msgstr "Optioneel"
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
+#: plugins/security-privacy/AppAccess.qml:82
+#: plugins/security-privacy/Location.qml:35
+#: plugins/security-privacy/PageComponent.qml:208
 msgid "Location"
 msgstr "Locatie"
 
@@ -1937,6 +1956,7 @@ msgid "SSID"
 msgstr "Wifinaam (SSID)"
 
 #: plugins/wifi/OtherNetwork.qml:305
+#: plugins/security-privacy/PageComponent.qml:125
 msgid "Security"
 msgstr "Beveiliging"
 
@@ -2810,6 +2830,490 @@ msgstr "Wifi"
 msgid "hidden"
 msgstr "verborgen"
 
+#: plugins/security-privacy/PageComponent.qml:148
+#: plugins/security-privacy/PageComponent.qml:216
+msgid "Off"
+msgstr "Uit"
+
+#: plugins/security-privacy/AppAccess.qml:30
+#: plugins/security-privacy/PageComponent.qml:227
+msgid "App permissions"
+msgstr "App-bevoegdheden"
+
+#: plugins/security-privacy/AppAccess.qml:70
+msgid "Apps that you have granted access to:"
+msgstr "Apps die toegang hebben gekregen tot:"
+
+#: plugins/security-privacy/AppAccess.qml:77
+msgid "Apps that have requested access to your camera"
+msgstr "Apps die toegang hebben gevraagd tot je camera"
+
+#: plugins/security-privacy/AppAccess.qml:83
+msgid "Apps that have requested access to your location"
+msgstr "Apps die toegang hebben gevraagd tot je locatie"
+
+#: plugins/security-privacy/AppAccess.qml:88
+msgid "Microphone"
+msgstr "Microfoon"
+
+#: plugins/security-privacy/AppAccess.qml:89
+msgid "Apps that have requested access to your microphone"
+msgstr "Apps die toegang hebben gevraagd tot je microfoon"
+
+#: plugins/security-privacy/AppAccess.qml:103
+#, qt-format
+msgid "%1/%2"
+msgstr "%1/%2"
+
+#: plugins/security-privacy/AppAccess.qml:104
+msgid "0"
+msgstr "0"
+
+#: plugins/security-privacy/AppAccess.qml:119
+msgid "Apps may also request access to online accounts."
+msgstr "Apps kunnen ook toegang vragen tot je online-account(s)."
+
+#: plugins/security-privacy/AppAccess.qml:124
+msgid "Online Accounts…"
+msgstr "Online-accounts…"
+
+#: plugins/security-privacy/here-terms.qml:25
+msgid "Nokia HERE"
+msgstr "Nokia HERE"
+
+#: plugins/security-privacy/Location.qml:97
+msgid "Let the device detect your location:"
+msgstr "Geef het apparaat toegang tot je locatie:"
+
+#: plugins/security-privacy/Location.qml:176
+msgid "Using GPS only (less accurate)"
+msgstr "Via gps (minder nauwkeurig)"
+
+#: plugins/security-privacy/Location.qml:177
+msgid "Using GPS"
+msgstr "Via gps"
+
+#: plugins/security-privacy/Location.qml:189
+#, qt-format
+msgid ""
+"Using GPS, anonymized Wi-Fi and cellular network info.<br>By selecting this "
+"option you accept the <a href='%1'>Nokia HERE terms and conditions</a>."
+msgstr ""
+"Via gps, geanonimiseerde wifi- en mobiele netwerkinformatie.<br>Als je deze "
+"optie kiest, ga je akkoord met de <a href='%1'>algemene voorwaarden van "
+"Nokia HERE</a>."
+
+#: plugins/security-privacy/Location.qml:190
+#, qt-format
+msgid ""
+"Using GPS and anonymized Wi-Fi info.<br>By selecting this option you accept "
+"the <a href='%1'>Nokia HERE terms and conditions</a>."
+msgstr ""
+"Via gps en geanonimiseerde wifi-informatie.<br>Als je deze optie kiest, ga "
+"je akkoord met de <a href='%1'>algemene voorwaarden van Nokia HERE</a>."
+
+#: plugins/security-privacy/Location.qml:196
+msgid "Not at all"
+msgstr "Niet gebruiken"
+
+#: plugins/security-privacy/Location.qml:213
+#, fuzzy
+msgid ""
+"Uses GPS to detect your rough location. When off, GPS turns off to save "
+"battery."
+msgstr ""
+"GPS wordt gebruikt om je locatie bij benadering te bepalen. Schakel gps uit "
+"om het accuverbruik te verminderen.\n"
+
+#: plugins/security-privacy/Location.qml:232
+msgid "Let apps access this location:"
+msgstr "Geef apps toegang tot deze locatie:"
+
+#: plugins/security-privacy/Location.qml:255
+msgid "None requested"
+msgstr "Geen aanvragen"
+
+#: plugins/security-privacy/LockSecurity.qml:137
+#: plugins/security-privacy/LockSecurity.qml:516
+msgid "Change passcode…"
+msgstr "Toegangscode wijzigen…"
+
+#: plugins/security-privacy/LockSecurity.qml:139
+#: plugins/security-privacy/LockSecurity.qml:517
+msgid "Change passphrase…"
+msgstr "Wachtwoordzin wijzigen…"
+
+#: plugins/security-privacy/LockSecurity.qml:146
+msgid "Switch to swipe"
+msgstr "Vegen om te ontgrendelen"
+
+#: plugins/security-privacy/LockSecurity.qml:148
+msgid "Switch to passcode"
+msgstr "Toegangscode om te ontgrendelen"
+
+#: plugins/security-privacy/LockSecurity.qml:150
+msgid "Switch to passphrase"
+msgstr "Wachtwoordzin om te ontgrendelen"
+
+#: plugins/security-privacy/LockSecurity.qml:159
+msgid "Existing passcode"
+msgstr "Huidige toegangscode"
+
+#: plugins/security-privacy/LockSecurity.qml:161
+msgid "Existing passphrase"
+msgstr "Huidige wachtwoordzin"
+
+#: plugins/security-privacy/LockSecurity.qml:231
+msgid "Choose passcode"
+msgstr "Kies een toegangscode"
+
+#: plugins/security-privacy/LockSecurity.qml:233
+msgid "Choose passphrase"
+msgstr "Kies een wachtwoordzin"
+
+#: plugins/security-privacy/LockSecurity.qml:291
+msgid "Confirm passcode"
+msgstr "Toegangscode bevestigen"
+
+#: plugins/security-privacy/LockSecurity.qml:293
+msgid "Confirm passphrase"
+msgstr "Wachtwoordzin bevestigen"
+
+#: plugins/security-privacy/LockSecurity.qml:348
+msgid "Those passcodes don't match. Try again."
+msgstr "De toegangscodes komen niet overeen. Probeer het opnieuw."
+
+#: plugins/security-privacy/LockSecurity.qml:351
+msgid "Those passphrases don't match. Try again."
+msgstr "De wachtwoordzinnen komen niet overeen. Probeer het opnieuw."
+
+#: plugins/security-privacy/LockSecurity.qml:381
+msgid "Unset"
+msgstr "Niet ingesteld"
+
+#: plugins/security-privacy/LockSecurity.qml:480
+msgid "Unlock the device using:"
+msgstr "Apparaat ontgrendelen middels:"
+
+#: plugins/security-privacy/LockSecurity.qml:487
+msgid "Swipe (no security)"
+msgstr "Vegen (onbeveiligd)"
+
+#: plugins/security-privacy/PhoneLocking.qml:63
+msgid "Passphrase"
+msgstr "Wachtwoordzin"
+
+#: plugins/security-privacy/LockSecurity.qml:543
+#: plugins/security-privacy/PhoneLocking.qml:64
+msgid "Fingerprint"
+msgstr "Vingerafdruk"
+
+#: plugins/security-privacy/PageComponent.qml:39
+msgid "Security & Privacy"
+msgstr "Beveiliging en privacy"
+
+#: plugins/security-privacy/LockSecurity.qml:567
+#, fuzzy
+msgid "Fingerprint ID"
+msgstr ""
+"Vingerafdruk\n"
+
+#: plugins/security-privacy/PageComponent.qml:131
+#: plugins/security-privacy/PhoneLocking.qml:33
+msgid "Locking and unlocking"
+msgstr "Vergrendelen en ontgrendelen"
+
+#: plugins/security-privacy/PageComponent.qml:141
+#: plugins/security-privacy/SimPin.qml:37
+#: plugins/security-privacy/SimPin.qml:398
+msgid "SIM PIN"
+msgstr "Simkaartpincode"
+
+#: plugins/security-privacy/PageComponent.qml:144
+#: plugins/security-privacy/PageComponent.qml:216
+msgid "On"
+msgstr "Aan"
+
+#: plugins/security-privacy/PageComponent.qml:155
+msgid "Encryption"
+msgstr "Versleuteling"
+
+#: plugins/security-privacy/PageComponent.qml:165
+msgid ""
+"Encryption protects against access to phone data when the phone is connected "
+"to a PC or other device."
+msgstr ""
+"Versleuteling beschermt je telefoongegevens tegen ongewenste toegang als je "
+"telefoon verbonden is met een pc of ander apparaat."
+
+#: plugins/security-privacy/PageComponent.qml:170
+msgid "Privacy"
+msgstr "Privacy"
+
+#: plugins/security-privacy/PageComponent.qml:174
+msgid "Stats on welcome screen"
+msgstr "Statistieken op welkomstscherm"
+
+#: plugins/security-privacy/PageComponent.qml:184
+msgid "Messages on welcome screen"
+msgstr "Berichten op welkomstscherm"
+
+#: plugins/security-privacy/PhoneLocking.qml:61
+msgctxt "Unlock with swipe"
+msgid "None"
+msgstr "Geen"
+
+#: plugins/security-privacy/PhoneLocking.qml:62
+msgid "Passcode"
+msgstr "Toegangscode"
+
+#: plugins/security-privacy/PhoneLocking.qml:128
+msgid "Sleep locks immediately"
+msgstr "Slaapstand vergrendelt meteen"
+
+#: plugins/security-privacy/PhoneLocking.qml:183
+msgid "Turn on lock security to restrict access when the device is locked."
+msgstr ""
+"Schakel vergrendelbeveiliging in om toegang tot het apparaat te blokkeren "
+"als het vergrendeld is."
+
+#: plugins/security-privacy/PhoneLocking.qml:184
+msgid "Other apps and functions will prompt you to unlock."
+msgstr "Andere apps en functies zullen je vragen om ontgrendeling."
+
+#: plugins/security-privacy/SimPin.qml:48
+msgid "Change SIM PIN"
+msgstr "Simpincode wijzigen"
+
+#: plugins/security-privacy/SimPin.qml:53
+#: plugins/security-privacy/SimPin.qml:219
+#, qt-format
+msgid "Incorrect PIN. %1 attempt remaining."
+msgid_plural "Incorrect PIN. %1 attempts remaining."
+msgstr[0] "Onjuiste pincode - nog %1 poging."
+msgstr[1] "Onjuiste pincode - nog %1 pogingen."
+
+#: plugins/security-privacy/SimPin.qml:58
+#: plugins/security-privacy/SimPin.qml:120
+#: plugins/security-privacy/SimPin.qml:224
+#: plugins/security-privacy/SimPin.qml:297
+msgid "No more attempts allowed"
+msgstr "Geen pogingen meer toegestaan"
+
+#: plugins/security-privacy/SimPin.qml:93
+msgid "Current PIN:"
+msgstr "Huidige pincode:"
+
+#: plugins/security-privacy/SimPin.qml:115
+#: plugins/security-privacy/SimPin.qml:292
+#, qt-format
+msgid "%1 attempt allowed."
+msgid_plural "%1 attempts allowed."
+msgstr[0] "%1 poging toegestaan."
+msgstr[1] "%1 pogingen toegestaan."
+
+#: plugins/security-privacy/SimPin.qml:135
+msgid "Choose new PIN:"
+msgstr "Voer een nieuwe pincode in:"
+
+#: plugins/security-privacy/SimPin.qml:146
+msgid "Confirm new PIN:"
+msgstr "Bevestig de nieuwe pincode:"
+
+#: plugins/security-privacy/SimPin.qml:168
+msgid "PINs don't match. Try again."
+msgstr "De pincodes komen niet overeen. Probeer het opnieuw."
+
+#: plugins/security-privacy/SimPin.qml:213
+msgid "Enter SIM PIN"
+msgstr "Voer de simpincode in"
+
+#: plugins/security-privacy/SimPin.qml:214
+msgid "Enter Previous SIM PIN"
+msgstr "Voer de oude simpincode in"
+
+#: plugins/security-privacy/SimPin.qml:334
+msgid "Unlock"
+msgstr "Ontgrendelen"
+
+#: plugins/security-privacy/SimPin.qml:334
+msgid "Lock"
+msgstr "Vergrendelen"
+
+#: plugins/security-privacy/SimPin.qml:413
+msgid "Unlocked"
+msgstr "Deblokkeren"
+
+#: plugins/security-privacy/SimPin.qml:416
+msgid "Change PIN…"
+msgstr "Pincode wijzigen…"
+
+#: plugins/security-privacy/SimPin.qml:427
+msgid "Locked"
+msgstr "Geblokkeerd"
+
+#: plugins/security-privacy/SimPin.qml:431
+msgid "Unlock…"
+msgstr "Deblokkeren…"
+
+#: plugins/security-privacy/SimPin.qml:445
+msgid ""
+"When a SIM PIN is set, it must be entered to access cellular services after "
+"restarting the device or swapping the SIM."
+msgstr ""
+"Als er een simpincode is ingesteld, moet deze telkens worden ingevoerd na "
+"het herstarten of verwisselen van de simkaart, om gebruik te kunnen maken "
+"van mobiele diensten."
+
+#: plugins/security-privacy/SimPin.qml:449
+msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
+msgstr ""
+"Als u meermaals een onjuiste pincode invoert, kan de simkaart mogelijk "
+"definitief geblokkeerd worden."
+
+#: plugins/security-privacy/securityprivacy.cpp:404
+msgid "Incorrect passcode. Try again."
+msgstr "Onjuiste toegangscode. Probeer het opnieuw."
+
+#: plugins/security-privacy/securityprivacy.cpp:406
+msgid "Incorrect passphrase. Try again."
+msgstr "Onjuiste wachtwoordzin. Probeer het opnieuw."
+
+#: plugins/security-privacy/securityprivacy.cpp:409
+#, fuzzy
+msgid "Could not set security mode"
+msgstr ""
+"Kan beveiligingsmodus niet instellen\n"
+
+#: plugins/security-privacy/securityprivacy.cpp:432
+#, fuzzy
+msgid "Could not set security display hint"
+msgstr ""
+"Kan beveiligingshint op scherm niet instellen\n"
+
+#: plugins/security-privacy/securityprivacy.cpp:446
+msgid "Authentication token manipulation error"
+msgstr "Fout tijdens manipulatie van authenticatiemiddel"
+
+#: plugins/security-privacy/Location.qml:215
+msgid ""
+"Uses Wi-Fi and GPS to detect your rough location. Turning off location "
+"detection saves battery."
+msgstr ""
+"Gps en wifi worden gebruikt om je locatie bij benadering te bepalen. Schakel "
+"locatiebepaling uit om het accuverbruik te verminderen."
+
+#: plugins/security-privacy/Location.qml:217
+msgid ""
+"Uses Wi-Fi (currently off) and GPS to detect your rough location. Turning "
+"off location detection saves battery."
+msgstr ""
+"Gps en wifi (momenteel uit) worden gebruikt om je locatie bij benadering te "
+"bepalen. Schakel locatiebepaling uit om het accuverbruik te verminderen."
+
+#: plugins/security-privacy/Location.qml:219
+msgid ""
+"Uses Wi-Fi, cell tower locations, and GPS to detect your rough location. "
+"Turning off location detection saves battery."
+msgstr ""
+"Gps, wifi en mobiele zendmasten worden gebruikt om je locatie bij benadering "
+"te bepalen. Schakel locatiebepaling uit om het accuverbruik te verminderen."
+
+#: plugins/security-privacy/Location.qml:221
+msgid ""
+"Uses Wi-Fi, cell tower locations (no current cellular connection), and GPS "
+"to detect your rough location. Turning off location detection saves battery."
+msgstr ""
+"Wifi, mobiele zendmasten (momenteel geen mobiele verbinding) en gps worden "
+"gebruikt om je locatie bij benadering te bepalen. Schakel locatiebepaling "
+"uit om het accuverbruik te verminderen."
+
+#: plugins/security-privacy/Location.qml:223
+msgid ""
+"Uses Wi-Fi (currently off), cell tower locations, and GPS to detect your "
+"rough location. Turning off location detection saves battery."
+msgstr ""
+"Wifi (momenteel uit), mobiele zendmasten en gps worden gebruikt om je "
+"locatie bij benadering te bepalen. Schakel locatiebepaling uit om het "
+"accuverbruik te verminderen."
+
+#: plugins/security-privacy/Location.qml:225
+msgid ""
+"Uses Wi-Fi (currently off), cell tower locations (no current cellular "
+"connection), and GPS to detect your rough location. Turning off location "
+"detection saves battery."
+msgstr ""
+"Wifi (momenteel uit), mobiele zendmasten (momenteel geen mobiele verbinding) "
+"en gps worden gebruikt om je locatie bij benadering te bepalen. Schakel "
+"locatiebepaling uit om het accuverbruik te verminderen."
+
+#: plugins/security-privacy/LockSecurity.qml:488
+msgid "Passcode..."
+msgstr "Toegangscode…"
+
+#: plugins/security-privacy/LockSecurity.qml:489
+msgid "Passphrase..."
+msgstr "Wachtwoordzin…"
+
+#: plugins/security-privacy/LockSecurity.qml:538
+msgid "Biometrics:"
+msgstr "Biometrie:"
+
+#: plugins/security-privacy/LockSecurity.qml:546
+msgid "No fingerprints set"
+msgstr "Er is geen vingerafdruk ingesteld"
+
+#: plugins/security-privacy/LockSecurity.qml:563
+msgid "Fingerprint can only be used with passcode or password unlock method"
+msgstr ""
+"Vingerafdruk kan alleen worden gebruikt in combinatie met een wachtwoord of "
+"toegangscode"
+
+#: plugins/security-privacy/PhoneLocking.qml:134
+msgid "When locked:"
+msgstr "Op vergrendelscherm:"
+
+#: plugins/security-privacy/PhoneLocking.qml:140
+msgid "Allow Launcher"
+msgstr "Starter tonen"
+
+#: plugins/security-privacy/PhoneLocking.qml:154
+msgid "Allow quick settings"
+msgstr "Snelle instellingen tonen"
+
+#: plugins/security-privacy/PhoneLocking.qml:168
+msgid "Hide notifications content"
+msgstr "Meldingsinhoud verbergen"
+
+#: plugins/security-privacy/PincodePrompts.qml:12
+#: plugins/security-privacy/PincodePrompts.qml:17
+msgid "Digits passcode"
+msgstr "Cĳfercode"
+
+#: plugins/security-privacy/PincodePrompts.qml:29
+msgid "edit"
+msgstr "Bewerken"
+
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Default keyboard input"
+msgstr "Standaard toetsenbordinvoer"
+
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Keyboard prompt"
+msgstr "Toetsenbord"
+
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Circle pattern"
+msgstr "Cirkelpatroon"
+
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Click or swipe on digits to unlock"
+msgstr "Druk op of veeg over de cĳfers om te ontgrendelen"
+
+#: plugins/security-privacy/PincodePrompts.qml:78
+msgid "Select pin code prompt:"
+msgstr "Kies een pincodemethode:"
+
 #~ msgid "Message received"
 #~ msgstr "Bericht ontvangen"
 
@@ -3024,9 +3528,6 @@ msgstr "verborgen"
 #~ msgid "Some calls"
 #~ msgstr "Bepaalde oproepen"
 
-#~ msgid "Off"
-#~ msgstr "Uit"
-
 #~ msgid "Forward to"
 #~ msgstr "Doorschakelen naar"
 
@@ -3063,99 +3564,31 @@ msgstr "verborgen"
 #~ msgid "SIM"
 #~ msgstr "Simkaart"
 
-#~ msgid "App permissions"
-#~ msgstr "App-bevoegdheden"
-
-#~ msgid "Apps that you have granted access to:"
-#~ msgstr "Apps die toegang hebben gekregen tot:"
-
-#~ msgid "Apps that have requested access to your camera"
-#~ msgstr "Apps die toegang hebben gevraagd tot je camera"
-
-#~ msgid "Apps that have requested access to your location"
-#~ msgstr "Apps die toegang hebben gevraagd tot je locatie"
-
-#~ msgid "Microphone"
-#~ msgstr "Microfoon"
-
-#~ msgid "Apps that have requested access to your microphone"
-#~ msgstr "Apps die toegang hebben gevraagd tot je microfoon"
-
-#, qt-format
-#~ msgid "%1/%2"
-#~ msgstr "%1/%2"
-
-#~ msgid "0"
-#~ msgstr "0"
-
-#~ msgid "Apps may also request access to online accounts."
-#~ msgstr "Apps kunnen ook toegang vragen tot je online-account(s)."
-
-#~ msgid "Online Accounts…"
-#~ msgstr "Online-accounts…"
-
-#~ msgid "Nokia HERE"
-#~ msgstr "Nokia HERE"
-
-#~ msgid "Let the device detect your location:"
-#~ msgstr "Geef het apparaat toegang tot je locatie:"
-
-#~ msgid "Using GPS only (less accurate)"
-#~ msgstr "Via gps (minder nauwkeurig)"
-
-#~ msgid "Using GPS"
-#~ msgstr "Via gps"
-
-#, qt-format
-#~ msgid ""
-#~ "Using GPS, anonymized Wi-Fi and cellular network info.<br>By selecting "
-#~ "this option you accept the <a href='%1'>Nokia HERE terms and conditions</"
-#~ "a>."
-#~ msgstr ""
-#~ "Via gps, geanonimiseerde wifi- en mobiele netwerkinformatie.<br>Als je "
-#~ "deze optie kiest, ga je akkoord met de <a href='%1'>algemene voorwaarden "
-#~ "van Nokia HERE</a>."
-
-#, qt-format
-#~ msgid ""
-#~ "Using GPS and anonymized Wi-Fi info.<br>By selecting this option you "
-#~ "accept the <a href='%1'>Nokia HERE terms and conditions</a>."
-#~ msgstr ""
-#~ "Via gps en geanonimiseerde wifi-informatie.<br>Als je deze optie kiest, "
-#~ "ga je akkoord met de <a href='%1'>algemene voorwaarden van Nokia HERE</a>."
-
-#~ msgid "Not at all"
-#~ msgstr "Niet gebruiken"
-
-#~ msgid ""
-#~ "Uses GPS to detect your rough location. When off, GPS turns off to save "
-#~ "battery."
-#~ msgstr ""
-#~ "GPS wordt gebruikt om je locatie bij benadering te bepalen. Schakel gps "
-#~ "uit om het accuverbruik te verminderen."
-
+#, fuzzy
 #~ msgid ""
 #~ "Uses WiFi and GPS to detect your rough location. Turning off location "
 #~ "detection saves battery."
 #~ msgstr ""
 #~ "GPS en wifi worden gebruikt om je locatie bij benadering te bepalen. "
-#~ "Schakel locatiebepaling uit om het accuverbruik te verminderen."
+#~ "Schakel locatiebepaling uit om het accuverbruik te verminderen.\n"
 
+#, fuzzy
 #~ msgid ""
 #~ "Uses WiFi (currently off) and GPS to detect your rough location. Turning "
 #~ "off location detection saves battery."
 #~ msgstr ""
 #~ "GPS en wifi (momenteel uit) worden gebruikt om je locatie bij benadering "
 #~ "te bepalen. Schakel locatiebepaling uit om het accuverbruik te "
-#~ "verminderen."
+#~ "verminderen.\n"
 
+#, fuzzy
 #~ msgid ""
 #~ "Uses WiFi, cell tower locations, and GPS to detect your rough location. "
 #~ "Turning off location detection saves battery."
 #~ msgstr ""
 #~ "GPS, wifi en mobiele zendmasten worden gebruikt om je locatie bij "
 #~ "benadering te bepalen. Schakel locatiebepaling uit om het accuverbruik te "
-#~ "verminderen."
+#~ "verminderen.\n"
 
 #~ msgid ""
 #~ "Uses WiFi, cell tower locations (no current cellular connection), and GPS "
@@ -3183,68 +3616,8 @@ msgstr "verborgen"
 #~ "verbinding) en gps worden gebruikt om je locatie bij benadering te "
 #~ "bepalen. Schakel locatiebepaling uit om het accuverbruik te verminderen."
 
-#~ msgid "Let apps access this location:"
-#~ msgstr "Geef apps toegang tot deze locatie:"
-
-#~ msgid "None requested"
-#~ msgstr "Geen aanvragen"
-
-#~ msgid "Change passcode…"
-#~ msgstr "Toegangscode wijzigen…"
-
-#~ msgid "Change passphrase…"
-#~ msgstr "Wachtwoordzin wijzigen…"
-
-#~ msgid "Switch to swipe"
-#~ msgstr "Vegen om te ontgrendelen"
-
-#~ msgid "Switch to passcode"
-#~ msgstr "Toegangscode om te ontgrendelen"
-
-#~ msgid "Switch to passphrase"
-#~ msgstr "Wachtwoordzin om te ontgrendelen"
-
-#~ msgid "Existing passcode"
-#~ msgstr "Huidige toegangscode"
-
-#~ msgid "Existing passphrase"
-#~ msgstr "Huidige wachtwoordzin"
-
-#~ msgid "Choose passcode"
-#~ msgstr "Kies een toegangscode"
-
-#~ msgid "Choose passphrase"
-#~ msgstr "Kies een wachtwoordzin"
-
-#~ msgid "Confirm passcode"
-#~ msgstr "Toegangscode bevestigen"
-
-#~ msgid "Confirm passphrase"
-#~ msgstr "Wachtwoordzin bevestigen"
-
-#~ msgid "Those passcodes don't match. Try again."
-#~ msgstr "De toegangscodes komen niet overeen. Probeer het opnieuw."
-
-#~ msgid "Those passphrases don't match. Try again."
-#~ msgstr "De wachtwoordzinnen komen niet overeen. Probeer het opnieuw."
-
-#~ msgid "Unset"
-#~ msgstr "Niet ingesteld"
-
-#~ msgid "Unlock the device using:"
-#~ msgstr "Apparaat ontgrendelen middels:"
-
-#~ msgid "Swipe (no security)"
-#~ msgstr "Vegen (onbeveiligd)"
-
 #~ msgid "4-digit passcode"
 #~ msgstr "Viercijferige toegangscode"
-
-#~ msgid "Passphrase"
-#~ msgstr "Wachtwoordzin"
-
-#~ msgid "Fingerprint"
-#~ msgstr "Vingerafdruk"
 
 #~ msgid "Swipe (no security)… "
 #~ msgstr "Vegen (onbeveiligd)… "
@@ -3255,136 +3628,17 @@ msgstr "verborgen"
 #~ msgid "Passphrase…"
 #~ msgstr "Wachtwoordzin…"
 
-#~ msgid "Security & Privacy"
-#~ msgstr "Beveiliging en privacy"
-
 #~ msgid "Phone and Internet"
 #~ msgstr "Telefoon en internet"
 
 #~ msgid "Phone only"
 #~ msgstr "Alleen telefoon"
 
-#~ msgid "Fingerprint ID"
-#~ msgstr "Vingerafdruk"
-
-#~ msgid "Locking and unlocking"
-#~ msgstr "Vergrendelen en ontgrendelen"
-
-#~ msgid "SIM PIN"
-#~ msgstr "Simkaartpincode"
-
-#~ msgid "On"
-#~ msgstr "Aan"
-
-#~ msgid "Encryption"
-#~ msgstr "Versleuteling"
-
-#~ msgid ""
-#~ "Encryption protects against access to phone data when the phone is "
-#~ "connected to a PC or other device."
-#~ msgstr ""
-#~ "Versleuteling beschermt je telefoongegevens tegen ongewenste toegang als "
-#~ "je telefoon verbonden is met een pc of ander apparaat."
-
-#~ msgid "Privacy"
-#~ msgstr "Privacy"
-
-#~ msgid "Stats on welcome screen"
-#~ msgstr "Statistieken op welkomstscherm"
-
-#~ msgid "Messages on welcome screen"
-#~ msgstr "Berichten op welkomstscherm"
-
-#~ msgctxt "Unlock with swipe"
-#~ msgid "None"
-#~ msgstr "Geen"
-
-#~ msgid "Passcode"
-#~ msgstr "Toegangscode"
-
-#~ msgid "Sleep locks immediately"
-#~ msgstr "Slaapstand vergrendelt meteen"
-
 #~ msgid "When locked, allow:"
 #~ msgstr "Toestaan bij vergrendeling:"
 
 #~ msgid "Notifications and quick settings"
 #~ msgstr "Toegang tot meldingen en snelle instellingen"
-
-#~ msgid "Turn on lock security to restrict access when the device is locked."
-#~ msgstr ""
-#~ "Schakel vergrendelbeveiliging in om toegang tot het apparaat te blokkeren "
-#~ "als het vergrendeld is."
-
-#~ msgid "Other apps and functions will prompt you to unlock."
-#~ msgstr "Andere apps en functies zullen je vragen om ontgrendeling."
-
-#~ msgid "Change SIM PIN"
-#~ msgstr "Simpincode wijzigen"
-
-#, qt-format
-#~ msgid "Incorrect PIN. %1 attempt remaining."
-#~ msgid_plural "Incorrect PIN. %1 attempts remaining."
-#~ msgstr[0] "Onjuiste pincode - nog %1 poging."
-#~ msgstr[1] "Onjuiste pincode - nog %1 pogingen."
-
-#~ msgid "No more attempts allowed"
-#~ msgstr "Geen pogingen meer toegestaan"
-
-#~ msgid "Current PIN:"
-#~ msgstr "Huidige pincode:"
-
-#, qt-format
-#~ msgid "%1 attempt allowed."
-#~ msgid_plural "%1 attempts allowed."
-#~ msgstr[0] "%1 poging toegestaan."
-#~ msgstr[1] "%1 pogingen toegestaan."
-
-#~ msgid "Choose new PIN:"
-#~ msgstr "Voer een nieuwe pincode in:"
-
-#~ msgid "Confirm new PIN:"
-#~ msgstr "Bevestig de nieuwe pincode:"
-
-#~ msgid "PINs don't match. Try again."
-#~ msgstr "De pincodes komen niet overeen. Probeer het opnieuw."
-
-#~ msgid "Enter SIM PIN"
-#~ msgstr "Voer de simpincode in"
-
-#~ msgid "Enter Previous SIM PIN"
-#~ msgstr "Voer de oude simpincode in"
-
-#~ msgid "Unlock"
-#~ msgstr "Ontgrendelen"
-
-#~ msgid "Lock"
-#~ msgstr "Vergrendelen"
-
-#~ msgid "Unlocked"
-#~ msgstr "Deblokkeren"
-
-#~ msgid "Change PIN…"
-#~ msgstr "Pincode wijzigen…"
-
-#~ msgid "Locked"
-#~ msgstr "Geblokkeerd"
-
-#~ msgid "Unlock…"
-#~ msgstr "Deblokkeren…"
-
-#~ msgid ""
-#~ "When a SIM PIN is set, it must be entered to access cellular services "
-#~ "after restarting the device or swapping the SIM."
-#~ msgstr ""
-#~ "Als er een simpincode is ingesteld, moet deze telkens worden ingevoerd na "
-#~ "het herstarten of verwisselen van de simkaart, om gebruik te kunnen maken "
-#~ "van mobiele diensten."
-
-#~ msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
-#~ msgstr ""
-#~ "Als u meermaals een onjuiste pincode invoert, kan de simkaart mogelijk "
-#~ "definitief geblokkeerd worden."
 
 #~ msgid "Hour"
 #~ msgstr "Uur"
@@ -3551,21 +3805,6 @@ msgstr "verborgen"
 
 #~ msgid "Updates available"
 #~ msgstr "Updates beschikbaar"
-
-#~ msgid "Incorrect passcode. Try again."
-#~ msgstr "Onjuiste toegangscode. Probeer het opnieuw."
-
-#~ msgid "Incorrect passphrase. Try again."
-#~ msgstr "Onjuiste wachtwoordzin. Probeer het opnieuw."
-
-#~ msgid "Could not set security mode"
-#~ msgstr "Kan beveiligingsmodus niet instellen"
-
-#~ msgid "Could not set security display hint"
-#~ msgstr "Kan beveiligingshint op scherm niet instellen"
-
-#~ msgid "Authentication token manipulation error"
-#~ msgstr "Fout tijdens manipulatie van authenticatiemiddel"
 
 #~ msgid "There's an updated system image."
 #~ msgstr "Er is een systeemupdate beschikbaar."

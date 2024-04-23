@@ -52,7 +52,8 @@ msgstr ""
 msgid "You need a passcode or passphrase set to use Developer Mode."
 msgstr "您需要设置密码或者口令密语来开启开发模式。"
 
-#: plugins/about/DevMode.qml:115
+#: plugins/about/DevMode.qml:115 plugins/security-privacy/LockSecurity.qml:38
+#: plugins/security-privacy/PhoneLocking.qml:67
 msgid "Lock security"
 msgstr "锁屏安全设定"
 
@@ -114,6 +115,8 @@ msgstr "最后更新"
 #: plugins/about/PageComponent.qml:182 plugins/battery/PageComponent.qml:351
 #: plugins/battery/PageComponent.qml:369 plugins/battery/SleepValues.qml:116
 #: plugins/wifi/NetworkDetails.qml:67
+#: plugins/security-privacy/PhoneLocking.qml:97
+#: plugins/security-privacy/PhoneLocking.qml:115
 msgid "Never"
 msgstr "永不"
 
@@ -262,6 +265,9 @@ msgstr "未知标题"
 #: plugins/reset/EraseEverything.qml:55 plugins/reset/ResetAllSettings.qml:39
 #: plugins/reset/ResetLauncherHome.qml:56 plugins/time-date/TimePicker.qml:76
 #: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:887
+#: plugins/security-privacy/LockSecurity.qml:365
+#: plugins/security-privacy/SimPin.qml:179
+#: plugins/security-privacy/SimPin.qml:318
 msgid "Cancel"
 msgstr "取消"
 
@@ -331,6 +337,7 @@ msgid "Preview"
 msgstr "预览"
 
 #: plugins/background/Preview.qml:58 plugins/time-date/TimePicker.qml:85
+#: plugins/security-privacy/LockSecurity.qml:386
 msgid "Set"
 msgstr "设定"
 
@@ -421,15 +428,18 @@ msgid "Display brightness"
 msgstr "亮度"
 
 #: plugins/battery/PageComponent.qml:346
+#: plugins/security-privacy/PhoneLocking.qml:91
 msgid "Lock when idle"
 msgstr "闲置时锁屏"
 
 #: plugins/battery/PageComponent.qml:346
+#: plugins/security-privacy/PhoneLocking.qml:92
 msgid "Sleep when idle"
 msgstr "闲置时休眠"
 
 #. TRANSLATORS: %1 is the number of seconds
 #: plugins/battery/PageComponent.qml:354
+#: plugins/security-privacy/PhoneLocking.qml:100
 #, qt-format
 msgid "After %1 second"
 msgid_plural "After %1 seconds"
@@ -441,6 +451,8 @@ msgstr[0] "在 %1 秒后"
 #: plugins/battery/SleepValues.qml:93 plugins/battery/SleepValues.qml:97
 #: plugins/battery/SleepValues.qml:101 plugins/battery/SleepValues.qml:105
 #: plugins/battery/SleepValues.qml:109 plugins/battery/SleepValues.qml:113
+#: plugins/security-privacy/PhoneLocking.qml:104
+#: plugins/security-privacy/PhoneLocking.qml:112
 #, qt-format
 msgid "After %1 minute"
 msgid_plural "After %1 minutes"
@@ -602,6 +614,7 @@ msgid "Printer"
 msgstr "打印机"
 
 #: plugins/bluetooth/DevicePage.qml:61
+#: plugins/security-privacy/AppAccess.qml:76
 msgid "Camera"
 msgstr "相机"
 
@@ -845,6 +858,8 @@ msgid "Starting the hotspot will turn on Wi-Fi."
 msgstr "启动热点将打开 Wifi。"
 
 #: plugins/hotspot/HotspotSetup.qml:249
+#: plugins/security-privacy/LockSecurity.qml:384
+#: plugins/security-privacy/SimPin.qml:187
 msgid "Change"
 msgstr "关联"
 
@@ -900,6 +915,7 @@ msgstr "显示语言"
 
 #: plugins/language/DisplayLanguage.qml:55
 #: plugins/printing/AddPrinterDetails.qml:44
+#: plugins/security-privacy/PincodePrompts.qml:22
 msgid "Back"
 msgstr "返回"
 
@@ -1372,6 +1388,9 @@ msgstr "可选"
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
+#: plugins/security-privacy/AppAccess.qml:82
+#: plugins/security-privacy/Location.qml:35
+#: plugins/security-privacy/PageComponent.qml:208
 msgid "Location"
 msgstr "位置"
 
@@ -1904,6 +1923,7 @@ msgid "SSID"
 msgstr "SSID"
 
 #: plugins/wifi/OtherNetwork.qml:305
+#: plugins/security-privacy/PageComponent.qml:125
 msgid "Security"
 msgstr "安全"
 
@@ -2777,6 +2797,465 @@ msgstr "WiFi"
 msgid "hidden"
 msgstr "隐藏"
 
+#: plugins/security-privacy/PageComponent.qml:148
+#: plugins/security-privacy/PageComponent.qml:216
+msgid "Off"
+msgstr "关闭"
+
+#: plugins/security-privacy/AppAccess.qml:30
+#: plugins/security-privacy/PageComponent.qml:227
+msgid "App permissions"
+msgstr "应用权限"
+
+#: plugins/security-privacy/AppAccess.qml:70
+msgid "Apps that you have granted access to:"
+msgstr "已通过授权访问的应用程序："
+
+#: plugins/security-privacy/AppAccess.qml:77
+msgid "Apps that have requested access to your camera"
+msgstr "请求使用手机上相机的应用程序"
+
+#: plugins/security-privacy/AppAccess.qml:83
+msgid "Apps that have requested access to your location"
+msgstr "请求访问位置的应用程序"
+
+#: plugins/security-privacy/AppAccess.qml:88
+msgid "Microphone"
+msgstr "麦克风"
+
+#: plugins/security-privacy/AppAccess.qml:89
+msgid "Apps that have requested access to your microphone"
+msgstr "已请求使用手机上麦克风的应用程序"
+
+#: plugins/security-privacy/AppAccess.qml:103
+#, qt-format
+msgid "%1/%2"
+msgstr "%1/%2"
+
+#: plugins/security-privacy/AppAccess.qml:104
+msgid "0"
+msgstr "0"
+
+#: plugins/security-privacy/AppAccess.qml:119
+msgid "Apps may also request access to online accounts."
+msgstr "应用程序也可以请求访问在线账户。"
+
+#: plugins/security-privacy/AppAccess.qml:124
+msgid "Online Accounts…"
+msgstr "在线账户…"
+
+#: plugins/security-privacy/here-terms.qml:25
+msgid "Nokia HERE"
+msgstr "诺基亚 HERE"
+
+#: plugins/security-privacy/Location.qml:97
+msgid "Let the device detect your location:"
+msgstr "让设备检测您的位置："
+
+#: plugins/security-privacy/Location.qml:176
+msgid "Using GPS only (less accurate)"
+msgstr "只使用 GSP（不太准确）"
+
+#: plugins/security-privacy/Location.qml:177
+msgid "Using GPS"
+msgstr "使用 GPS"
+
+#: plugins/security-privacy/Location.qml:189
+#, qt-format
+msgid ""
+"Using GPS, anonymized Wi-Fi and cellular network info.<br>By selecting this "
+"option you accept the <a href='%1'>Nokia HERE terms and conditions</a>."
+msgstr ""
+"使用 GPS，匿名 Wi-Fi 和移动网络信息。<br>通过选择这个选项，您接受了<a "
+"href='%1'>诺基亚在这项的条款和条件</a>。"
+
+#: plugins/security-privacy/Location.qml:190
+#, qt-format
+msgid ""
+"Using GPS and anonymized Wi-Fi info.<br>By selecting this option you accept "
+"the <a href='%1'>Nokia HERE terms and conditions</a>."
+msgstr ""
+"使用 GPS，匿名 Wi-Fi 。<br>通过选择这个选项，您接受了<a href='%1'>诺基亚在这"
+"项的条款和条件</a>。"
+
+#: plugins/security-privacy/Location.qml:196
+msgid "Not at all"
+msgstr "根本没有"
+
+#: plugins/security-privacy/Location.qml:213
+msgid ""
+"Uses GPS to detect your rough location. When off, GPS turns off to save "
+"battery."
+msgstr "使用GPS来确定您的大概位置。关闭 GPS 可以节省电池电量。"
+
+#: plugins/security-privacy/Location.qml:232
+msgid "Let apps access this location:"
+msgstr "允许应用程序访问位置："
+
+#: plugins/security-privacy/Location.qml:255
+msgid "None requested"
+msgstr "无要求"
+
+#: plugins/security-privacy/LockSecurity.qml:137
+#: plugins/security-privacy/LockSecurity.qml:516
+msgid "Change passcode…"
+msgstr "修改密码…"
+
+#: plugins/security-privacy/LockSecurity.qml:139
+#: plugins/security-privacy/LockSecurity.qml:517
+msgid "Change passphrase…"
+msgstr "更改口令密语…"
+
+#: plugins/security-privacy/LockSecurity.qml:146
+msgid "Switch to swipe"
+msgstr "切换至滑动"
+
+#: plugins/security-privacy/LockSecurity.qml:148
+msgid "Switch to passcode"
+msgstr "切换到密码"
+
+#: plugins/security-privacy/LockSecurity.qml:150
+msgid "Switch to passphrase"
+msgstr "切换至口令密语"
+
+#: plugins/security-privacy/LockSecurity.qml:159
+msgid "Existing passcode"
+msgstr "已存在的密码"
+
+#: plugins/security-privacy/LockSecurity.qml:161
+msgid "Existing passphrase"
+msgstr "当前口令密语"
+
+#: plugins/security-privacy/LockSecurity.qml:231
+msgid "Choose passcode"
+msgstr "选择新密码"
+
+#: plugins/security-privacy/LockSecurity.qml:233
+msgid "Choose passphrase"
+msgstr "选择口令密语"
+
+#: plugins/security-privacy/LockSecurity.qml:291
+msgid "Confirm passcode"
+msgstr "确认新密码"
+
+#: plugins/security-privacy/LockSecurity.qml:293
+msgid "Confirm passphrase"
+msgstr "确认口令密语"
+
+#: plugins/security-privacy/LockSecurity.qml:348
+msgid "Those passcodes don't match. Try again."
+msgstr "密码不一致，请重试。"
+
+#: plugins/security-privacy/LockSecurity.qml:351
+msgid "Those passphrases don't match. Try again."
+msgstr "口令密语不一致，请重新输入。"
+
+#: plugins/security-privacy/LockSecurity.qml:381
+msgid "Unset"
+msgstr "清除设置"
+
+#: plugins/security-privacy/LockSecurity.qml:480
+msgid "Unlock the device using:"
+msgstr "解锁设备通过:"
+
+#: plugins/security-privacy/LockSecurity.qml:487
+msgid "Swipe (no security)"
+msgstr "滑动（无安全保护）"
+
+#: plugins/security-privacy/PhoneLocking.qml:63
+msgid "Passphrase"
+msgstr "口令"
+
+#: plugins/security-privacy/LockSecurity.qml:543
+#: plugins/security-privacy/PhoneLocking.qml:64
+msgid "Fingerprint"
+msgstr "指纹"
+
+#: plugins/security-privacy/PageComponent.qml:39
+msgid "Security & Privacy"
+msgstr "安全和隐私"
+
+#: plugins/security-privacy/LockSecurity.qml:567
+msgid "Fingerprint ID"
+msgstr "指纹 ID"
+
+#: plugins/security-privacy/PageComponent.qml:131
+#: plugins/security-privacy/PhoneLocking.qml:33
+msgid "Locking and unlocking"
+msgstr "锁定和解锁"
+
+#: plugins/security-privacy/PageComponent.qml:141
+#: plugins/security-privacy/SimPin.qml:37
+#: plugins/security-privacy/SimPin.qml:398
+msgid "SIM PIN"
+msgstr "SIM 卡 PIN 码"
+
+#: plugins/security-privacy/PageComponent.qml:144
+#: plugins/security-privacy/PageComponent.qml:216
+msgid "On"
+msgstr "开启"
+
+#: plugins/security-privacy/PageComponent.qml:155
+msgid "Encryption"
+msgstr "加密"
+
+#: plugins/security-privacy/PageComponent.qml:165
+msgid ""
+"Encryption protects against access to phone data when the phone is connected "
+"to a PC or other device."
+msgstr "加密措施可在手机连接到电脑或其他设备时，防止未经授权的数据访问。"
+
+#: plugins/security-privacy/PageComponent.qml:170
+msgid "Privacy"
+msgstr "隐私设置"
+
+#: plugins/security-privacy/PageComponent.qml:174
+msgid "Stats on welcome screen"
+msgstr "欢迎界面上显示统计数据"
+
+#: plugins/security-privacy/PageComponent.qml:184
+msgid "Messages on welcome screen"
+msgstr "欢迎界面上显示消息"
+
+#: plugins/security-privacy/PhoneLocking.qml:61
+msgctxt "Unlock with swipe"
+msgid "None"
+msgstr "无安全保护"
+
+#: plugins/security-privacy/PhoneLocking.qml:62
+msgid "Passcode"
+msgstr "密码"
+
+#: plugins/security-privacy/PhoneLocking.qml:128
+msgid "Sleep locks immediately"
+msgstr "休眠立即锁定"
+
+#: plugins/security-privacy/PhoneLocking.qml:183
+msgid "Turn on lock security to restrict access when the device is locked."
+msgstr "手机屏幕关闭时，开启锁屏限制。"
+
+#: plugins/security-privacy/PhoneLocking.qml:184
+msgid "Other apps and functions will prompt you to unlock."
+msgstr "其他应用程序和功能会提示你进行解锁。"
+
+#: plugins/security-privacy/SimPin.qml:48
+msgid "Change SIM PIN"
+msgstr "修改SIM卡PIN码"
+
+#: plugins/security-privacy/SimPin.qml:53
+#: plugins/security-privacy/SimPin.qml:219
+#, qt-format
+msgid "Incorrect PIN. %1 attempt remaining."
+msgid_plural "Incorrect PIN. %1 attempts remaining."
+msgstr[0] "不正确的PIN。尚有 %1 次尝试机会。"
+
+#: plugins/security-privacy/SimPin.qml:58
+#: plugins/security-privacy/SimPin.qml:120
+#: plugins/security-privacy/SimPin.qml:224
+#: plugins/security-privacy/SimPin.qml:297
+msgid "No more attempts allowed"
+msgstr "不允许更多的尝试"
+
+#: plugins/security-privacy/SimPin.qml:93
+msgid "Current PIN:"
+msgstr "当前PIN码："
+
+#: plugins/security-privacy/SimPin.qml:115
+#: plugins/security-privacy/SimPin.qml:292
+#, qt-format
+msgid "%1 attempt allowed."
+msgid_plural "%1 attempts allowed."
+msgstr[0] "尚可尝试 %1 次。"
+
+#: plugins/security-privacy/SimPin.qml:135
+msgid "Choose new PIN:"
+msgstr "选择新PIN码："
+
+#: plugins/security-privacy/SimPin.qml:146
+msgid "Confirm new PIN:"
+msgstr "确认新PIN码："
+
+#: plugins/security-privacy/SimPin.qml:168
+msgid "PINs don't match. Try again."
+msgstr "PIN码不一致。请重试。"
+
+#: plugins/security-privacy/SimPin.qml:213
+msgid "Enter SIM PIN"
+msgstr "输入SIM卡PIN码"
+
+#: plugins/security-privacy/SimPin.qml:214
+msgid "Enter Previous SIM PIN"
+msgstr "输入旧PIN码"
+
+#: plugins/security-privacy/SimPin.qml:334
+msgid "Unlock"
+msgstr "解锁"
+
+#: plugins/security-privacy/SimPin.qml:334
+msgid "Lock"
+msgstr "锁定"
+
+#: plugins/security-privacy/SimPin.qml:413
+msgid "Unlocked"
+msgstr "解锁"
+
+#: plugins/security-privacy/SimPin.qml:416
+msgid "Change PIN…"
+msgstr "更改PIN码…"
+
+#: plugins/security-privacy/SimPin.qml:427
+msgid "Locked"
+msgstr "锁定"
+
+#: plugins/security-privacy/SimPin.qml:431
+msgid "Unlock…"
+msgstr "解锁…"
+
+#: plugins/security-privacy/SimPin.qml:445
+msgid ""
+"When a SIM PIN is set, it must be entered to access cellular services after "
+"restarting the device or swapping the SIM."
+msgstr ""
+"当给一个 SIM 卡设置 PIN 码后，在重启设备或切换 SIM 卡后，需要输入 PIN码 以访"
+"问通信服务。"
+
+#: plugins/security-privacy/SimPin.qml:449
+msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
+msgstr "多次输入错误的PIN码可能使SIM卡永久锁定。"
+
+#: plugins/security-privacy/securityprivacy.cpp:404
+msgid "Incorrect passcode. Try again."
+msgstr "不正确的密码。再试一次。"
+
+#: plugins/security-privacy/securityprivacy.cpp:406
+msgid "Incorrect passphrase. Try again."
+msgstr "不正确的口令密语。再试一次。"
+
+#: plugins/security-privacy/securityprivacy.cpp:409
+msgid "Could not set security mode"
+msgstr "无法设置安全模式"
+
+#: plugins/security-privacy/securityprivacy.cpp:432
+msgid "Could not set security display hint"
+msgstr "无法设置安全提示"
+
+#: plugins/security-privacy/securityprivacy.cpp:446
+msgid "Authentication token manipulation error"
+msgstr "认证令牌操作错误"
+
+#: plugins/security-privacy/Location.qml:215
+msgid ""
+"Uses Wi-Fi and GPS to detect your rough location. Turning off location "
+"detection saves battery."
+msgstr ""
+"使用 Wi-Fi 无线基站或 GPS 来确定您的大概位置。关闭定位功能可以节省电池电量。"
+
+#: plugins/security-privacy/Location.qml:217
+msgid ""
+"Uses Wi-Fi (currently off) and GPS to detect your rough location. Turning "
+"off location detection saves battery."
+msgstr ""
+"使用 Wi-Fi 无线基站（已关闭）及 GPS 来确定您的大概位置。关闭定位功能可以节省"
+"电池电量。"
+
+#: plugins/security-privacy/Location.qml:219
+msgid ""
+"Uses Wi-Fi, cell tower locations, and GPS to detect your rough location. "
+"Turning off location detection saves battery."
+msgstr ""
+"使用 Wi-Fi 无线基站、运营商基站或 GPS 来确定您的大概位置。关闭定位功能可以节"
+"省电池电量。"
+
+#: plugins/security-privacy/Location.qml:221
+msgid ""
+"Uses Wi-Fi, cell tower locations (no current cellular connection), and GPS "
+"to detect your rough location. Turning off location detection saves battery."
+msgstr ""
+"使用 Wi-Fi 无线基站、运营商基站（当前未连接至蜂窝数据）、或 GPS 来确定您的大"
+"概位置。关闭定位功能可以节省电池电量。"
+
+#: plugins/security-privacy/Location.qml:223
+msgid ""
+"Uses Wi-Fi (currently off), cell tower locations, and GPS to detect your "
+"rough location. Turning off location detection saves battery."
+msgstr ""
+"使用 Wi-Fi 无线基站（已关闭）、运营商基站或 GPS 来确定您的位置。关闭定位功能"
+"可以节省电池电量。"
+
+#: plugins/security-privacy/Location.qml:225
+msgid ""
+"Uses Wi-Fi (currently off), cell tower locations (no current cellular "
+"connection), and GPS to detect your rough location. Turning off location "
+"detection saves battery."
+msgstr ""
+"使用 Wi-Fi 无线基站（已关闭）、运营商基站（当前未连接至蜂窝数据）或 GPS 来确"
+"定您的位置。关闭定位功能可以节省电池电量。"
+
+#: plugins/security-privacy/LockSecurity.qml:488
+msgid "Passcode..."
+msgstr "密码…"
+
+#: plugins/security-privacy/LockSecurity.qml:489
+msgid "Passphrase..."
+msgstr "口令…"
+
+#: plugins/security-privacy/LockSecurity.qml:538
+msgid "Biometrics:"
+msgstr "生物识别："
+
+#: plugins/security-privacy/LockSecurity.qml:546
+msgid "No fingerprints set"
+msgstr "未设置指纹"
+
+#: plugins/security-privacy/LockSecurity.qml:563
+msgid "Fingerprint can only be used with passcode or password unlock method"
+msgstr "只可在密码或口令密语解锁方法中使用指纹"
+
+#: plugins/security-privacy/PhoneLocking.qml:134
+msgid "When locked:"
+msgstr "当锁定时："
+
+#: plugins/security-privacy/PhoneLocking.qml:140
+msgid "Allow Launcher"
+msgstr "允许启动器"
+
+#: plugins/security-privacy/PhoneLocking.qml:154
+msgid "Allow quick settings"
+msgstr "允许快速设置"
+
+#: plugins/security-privacy/PhoneLocking.qml:168
+msgid "Hide notifications content"
+msgstr "隐藏通知内容"
+
+#: plugins/security-privacy/PincodePrompts.qml:12
+#: plugins/security-privacy/PincodePrompts.qml:17
+msgid "Digits passcode"
+msgstr "数字密码"
+
+#: plugins/security-privacy/PincodePrompts.qml:29
+msgid "edit"
+msgstr "编辑"
+
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Default keyboard input"
+msgstr "默认键盘输入"
+
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Keyboard prompt"
+msgstr "键盘提示"
+
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Circle pattern"
+msgstr "圆圈图案"
+
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Click or swipe on digits to unlock"
+msgstr "点击或滑动数字以解锁"
+
+#: plugins/security-privacy/PincodePrompts.qml:78
+msgid "Select pin code prompt:"
+msgstr "选择数字密码提示："
+
 #~ msgid "Message received"
 #~ msgstr "收到短信时"
 
@@ -2988,9 +3467,6 @@ msgstr "隐藏"
 #~ msgid "Some calls"
 #~ msgstr "通话记录"
 
-#~ msgid "Off"
-#~ msgstr "关闭"
-
 #~ msgid "Forward to"
 #~ msgstr "转发至"
 
@@ -3024,74 +3500,6 @@ msgstr "隐藏"
 
 #~ msgid "SIM"
 #~ msgstr "SIM卡"
-
-#~ msgid "App permissions"
-#~ msgstr "应用权限"
-
-#~ msgid "Apps that you have granted access to:"
-#~ msgstr "已通过授权访问的应用程序："
-
-#~ msgid "Apps that have requested access to your camera"
-#~ msgstr "请求使用手机上相机的应用程序"
-
-#~ msgid "Apps that have requested access to your location"
-#~ msgstr "请求访问位置的应用程序"
-
-#~ msgid "Microphone"
-#~ msgstr "麦克风"
-
-#~ msgid "Apps that have requested access to your microphone"
-#~ msgstr "已请求使用手机上麦克风的应用程序"
-
-#, qt-format
-#~ msgid "%1/%2"
-#~ msgstr "%1/%2"
-
-#~ msgid "0"
-#~ msgstr "0"
-
-#~ msgid "Apps may also request access to online accounts."
-#~ msgstr "应用程序也可以请求访问在线账户。"
-
-#~ msgid "Online Accounts…"
-#~ msgstr "在线账户…"
-
-#~ msgid "Nokia HERE"
-#~ msgstr "诺基亚 HERE"
-
-#~ msgid "Let the device detect your location:"
-#~ msgstr "让设备检测您的位置："
-
-#~ msgid "Using GPS only (less accurate)"
-#~ msgstr "只使用 GSP（不太准确）"
-
-#~ msgid "Using GPS"
-#~ msgstr "使用 GPS"
-
-#, qt-format
-#~ msgid ""
-#~ "Using GPS, anonymized Wi-Fi and cellular network info.<br>By selecting "
-#~ "this option you accept the <a href='%1'>Nokia HERE terms and conditions</"
-#~ "a>."
-#~ msgstr ""
-#~ "使用 GPS，匿名 Wi-Fi 和移动网络信息。<br>通过选择这个选项，您接受了<a "
-#~ "href='%1'>诺基亚在这项的条款和条件</a>。"
-
-#, qt-format
-#~ msgid ""
-#~ "Using GPS and anonymized Wi-Fi info.<br>By selecting this option you "
-#~ "accept the <a href='%1'>Nokia HERE terms and conditions</a>."
-#~ msgstr ""
-#~ "使用 GPS，匿名 Wi-Fi 。<br>通过选择这个选项，您接受了<a href='%1'>诺基亚在"
-#~ "这项的条款和条件</a>。"
-
-#~ msgid "Not at all"
-#~ msgstr "根本没有"
-
-#~ msgid ""
-#~ "Uses GPS to detect your rough location. When off, GPS turns off to save "
-#~ "battery."
-#~ msgstr "使用GPS来确定您的大概位置。关闭 GPS 可以节省电池电量。"
 
 #~ msgid ""
 #~ "Uses WiFi and GPS to detect your rough location. Turning off location "
@@ -3137,68 +3545,8 @@ msgstr "隐藏"
 #~ "使用 Wi-Fi 无线基站（已关闭）、运营商基站（当前未连接至蜂窝数据）或 GPS 来"
 #~ "确定您的位置。关闭定位功能可以节省电池电量。"
 
-#~ msgid "Let apps access this location:"
-#~ msgstr "允许应用程序访问位置："
-
-#~ msgid "None requested"
-#~ msgstr "无要求"
-
-#~ msgid "Change passcode…"
-#~ msgstr "修改密码…"
-
-#~ msgid "Change passphrase…"
-#~ msgstr "更改口令密语…"
-
-#~ msgid "Switch to swipe"
-#~ msgstr "切换至滑动"
-
-#~ msgid "Switch to passcode"
-#~ msgstr "切换到密码"
-
-#~ msgid "Switch to passphrase"
-#~ msgstr "切换至口令密语"
-
-#~ msgid "Existing passcode"
-#~ msgstr "已存在的密码"
-
-#~ msgid "Existing passphrase"
-#~ msgstr "当前口令密语"
-
-#~ msgid "Choose passcode"
-#~ msgstr "选择新密码"
-
-#~ msgid "Choose passphrase"
-#~ msgstr "选择口令密语"
-
-#~ msgid "Confirm passcode"
-#~ msgstr "确认新密码"
-
-#~ msgid "Confirm passphrase"
-#~ msgstr "确认口令密语"
-
-#~ msgid "Those passcodes don't match. Try again."
-#~ msgstr "密码不一致，请重试。"
-
-#~ msgid "Those passphrases don't match. Try again."
-#~ msgstr "口令密语不一致，请重新输入。"
-
-#~ msgid "Unset"
-#~ msgstr "清除设置"
-
-#~ msgid "Unlock the device using:"
-#~ msgstr "解锁设备通过:"
-
-#~ msgid "Swipe (no security)"
-#~ msgstr "滑动（无安全保护）"
-
 #~ msgid "4-digit passcode"
 #~ msgstr "四位数字的密码"
-
-#~ msgid "Passphrase"
-#~ msgstr "口令"
-
-#~ msgid "Fingerprint"
-#~ msgstr "指纹"
 
 #~ msgid "Swipe (no security)… "
 #~ msgstr "滑动（无安全保护）… "
@@ -3209,127 +3557,17 @@ msgstr "隐藏"
 #~ msgid "Passphrase…"
 #~ msgstr "口令密语…"
 
-#~ msgid "Security & Privacy"
-#~ msgstr "安全和隐私"
-
 #~ msgid "Phone and Internet"
 #~ msgstr "手机和互联网"
 
 #~ msgid "Phone only"
 #~ msgstr "仅手机"
 
-#~ msgid "Fingerprint ID"
-#~ msgstr "指纹 ID"
-
-#~ msgid "Locking and unlocking"
-#~ msgstr "锁定和解锁"
-
-#~ msgid "SIM PIN"
-#~ msgstr "SIM 卡 PIN 码"
-
-#~ msgid "On"
-#~ msgstr "开启"
-
-#~ msgid "Encryption"
-#~ msgstr "加密"
-
-#~ msgid ""
-#~ "Encryption protects against access to phone data when the phone is "
-#~ "connected to a PC or other device."
-#~ msgstr "加密措施可在手机连接到电脑或其他设备时，防止未经授权的数据访问。"
-
-#~ msgid "Privacy"
-#~ msgstr "隐私设置"
-
-#~ msgid "Stats on welcome screen"
-#~ msgstr "欢迎界面上显示统计数据"
-
-#~ msgid "Messages on welcome screen"
-#~ msgstr "欢迎界面上显示消息"
-
-#~ msgctxt "Unlock with swipe"
-#~ msgid "None"
-#~ msgstr "无安全保护"
-
-#~ msgid "Passcode"
-#~ msgstr "密码"
-
-#~ msgid "Sleep locks immediately"
-#~ msgstr "休眠立即锁定"
-
 #~ msgid "When locked, allow:"
 #~ msgstr "当锁定时，允许："
 
 #~ msgid "Notifications and quick settings"
 #~ msgstr "通知和快速设置"
-
-#~ msgid "Turn on lock security to restrict access when the device is locked."
-#~ msgstr "手机屏幕关闭时，开启锁屏限制。"
-
-#~ msgid "Other apps and functions will prompt you to unlock."
-#~ msgstr "其他应用程序和功能会提示你进行解锁。"
-
-#~ msgid "Change SIM PIN"
-#~ msgstr "修改SIM卡PIN码"
-
-#, qt-format
-#~ msgid "Incorrect PIN. %1 attempt remaining."
-#~ msgid_plural "Incorrect PIN. %1 attempts remaining."
-#~ msgstr[0] "不正确的PIN。尚有 %1 次尝试机会。"
-
-#~ msgid "No more attempts allowed"
-#~ msgstr "不允许更多的尝试"
-
-#~ msgid "Current PIN:"
-#~ msgstr "当前PIN码："
-
-#, qt-format
-#~ msgid "%1 attempt allowed."
-#~ msgid_plural "%1 attempts allowed."
-#~ msgstr[0] "尚可尝试 %1 次。"
-
-#~ msgid "Choose new PIN:"
-#~ msgstr "选择新PIN码："
-
-#~ msgid "Confirm new PIN:"
-#~ msgstr "确认新PIN码："
-
-#~ msgid "PINs don't match. Try again."
-#~ msgstr "PIN码不一致。请重试。"
-
-#~ msgid "Enter SIM PIN"
-#~ msgstr "输入SIM卡PIN码"
-
-#~ msgid "Enter Previous SIM PIN"
-#~ msgstr "输入旧PIN码"
-
-#~ msgid "Unlock"
-#~ msgstr "解锁"
-
-#~ msgid "Lock"
-#~ msgstr "锁定"
-
-#~ msgid "Unlocked"
-#~ msgstr "解锁"
-
-#~ msgid "Change PIN…"
-#~ msgstr "更改PIN码…"
-
-#~ msgid "Locked"
-#~ msgstr "锁定"
-
-#~ msgid "Unlock…"
-#~ msgstr "解锁…"
-
-#~ msgid ""
-#~ "When a SIM PIN is set, it must be entered to access cellular services "
-#~ "after restarting the device or swapping the SIM."
-#~ msgstr ""
-#~ "当给一个 SIM 卡设置 PIN 码后，在重启设备或切换 SIM 卡后，需要输入 PIN码 以"
-#~ "访问通信服务。"
-
-#~ msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
-#~ msgstr "多次输入错误的PIN码可能使SIM卡永久锁定。"
 
 #~ msgid "Hour"
 #~ msgstr "时"
@@ -3494,21 +3732,6 @@ msgstr "隐藏"
 
 #~ msgid "Updates available"
 #~ msgstr "有可用的更新"
-
-#~ msgid "Incorrect passcode. Try again."
-#~ msgstr "不正确的密码。再试一次。"
-
-#~ msgid "Incorrect passphrase. Try again."
-#~ msgstr "不正确的口令密语。再试一次。"
-
-#~ msgid "Could not set security mode"
-#~ msgstr "无法设置安全模式"
-
-#~ msgid "Could not set security display hint"
-#~ msgstr "无法设置安全提示"
-
-#~ msgid "Authentication token manipulation error"
-#~ msgstr "认证令牌操作错误"
 
 #~ msgid "There's an updated system image."
 #~ msgstr "有一个更新的系统映像。"

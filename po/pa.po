@@ -52,7 +52,8 @@ msgstr ""
 msgid "You need a passcode or passphrase set to use Developer Mode."
 msgstr "ਡਿਵੈਲਪਰ ਮੋਡ ਦੀ ਵਰਤੋਂ ਲਈ ਤੁਹਾਨੂੰ ਪਾਸਕੋਡ ਜਾਂ ਵਾਕ ਦੀ ਲੋੜ ਪਵੇਗੀ।"
 
-#: plugins/about/DevMode.qml:115
+#: plugins/about/DevMode.qml:115 plugins/security-privacy/LockSecurity.qml:38
+#: plugins/security-privacy/PhoneLocking.qml:67
 msgid "Lock security"
 msgstr "ਲਾਕ ਸੁਰੱਖਿਆ"
 
@@ -115,6 +116,8 @@ msgstr "ਆਖਰੀ ਅੱਪਡੇਟ ਹੋਇਆ"
 #: plugins/about/PageComponent.qml:182 plugins/battery/PageComponent.qml:351
 #: plugins/battery/PageComponent.qml:369 plugins/battery/SleepValues.qml:116
 #: plugins/wifi/NetworkDetails.qml:67
+#: plugins/security-privacy/PhoneLocking.qml:97
+#: plugins/security-privacy/PhoneLocking.qml:115
 msgid "Never"
 msgstr "ਕਦੇ ਨਹੀਂ"
 
@@ -268,6 +271,9 @@ msgstr "ਅਣਜਾਣ ਟਾਈਟਲ"
 #: plugins/reset/EraseEverything.qml:55 plugins/reset/ResetAllSettings.qml:39
 #: plugins/reset/ResetLauncherHome.qml:56 plugins/time-date/TimePicker.qml:76
 #: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:887
+#: plugins/security-privacy/LockSecurity.qml:365
+#: plugins/security-privacy/SimPin.qml:179
+#: plugins/security-privacy/SimPin.qml:318
 msgid "Cancel"
 msgstr "ਰੱਦ"
 
@@ -349,6 +355,7 @@ msgid "Preview"
 msgstr "ਝਲਕ"
 
 #: plugins/background/Preview.qml:58 plugins/time-date/TimePicker.qml:85
+#: plugins/security-privacy/LockSecurity.qml:386
 msgid "Set"
 msgstr "ਸੈੱਟ"
 
@@ -442,15 +449,18 @@ msgid "Display brightness"
 msgstr "ਡਿਸਪਲੇਅ ਚਮਕ"
 
 #: plugins/battery/PageComponent.qml:346
+#: plugins/security-privacy/PhoneLocking.qml:91
 msgid "Lock when idle"
 msgstr "ਵਿਹਲੇ ਹੋਣ ਤੇ ਲਾਕ"
 
 #: plugins/battery/PageComponent.qml:346
+#: plugins/security-privacy/PhoneLocking.qml:92
 msgid "Sleep when idle"
 msgstr "ਵਿਹਲੇ ਹੋਣ ਤੇ ਨੀਂਦ"
 
 #. TRANSLATORS: %1 is the number of seconds
 #: plugins/battery/PageComponent.qml:354
+#: plugins/security-privacy/PhoneLocking.qml:100
 #, fuzzy, qt-format
 msgid "After %1 second"
 msgid_plural "After %1 seconds"
@@ -463,6 +473,8 @@ msgstr[1] "%1 ਮਿੰਟਾਂ ਬਾਅਦ"
 #: plugins/battery/SleepValues.qml:93 plugins/battery/SleepValues.qml:97
 #: plugins/battery/SleepValues.qml:101 plugins/battery/SleepValues.qml:105
 #: plugins/battery/SleepValues.qml:109 plugins/battery/SleepValues.qml:113
+#: plugins/security-privacy/PhoneLocking.qml:104
+#: plugins/security-privacy/PhoneLocking.qml:112
 #, qt-format
 msgid "After %1 minute"
 msgid_plural "After %1 minutes"
@@ -633,6 +645,7 @@ msgid "Printer"
 msgstr "ਪ੍ਰਿੰਟਰ"
 
 #: plugins/bluetooth/DevicePage.qml:61
+#: plugins/security-privacy/AppAccess.qml:76
 msgid "Camera"
 msgstr "ਕੈਮਰਾ"
 
@@ -898,6 +911,8 @@ msgid "Starting the hotspot will turn on Wi-Fi."
 msgstr ""
 
 #: plugins/hotspot/HotspotSetup.qml:249
+#: plugins/security-privacy/LockSecurity.qml:384
+#: plugins/security-privacy/SimPin.qml:187
 msgid "Change"
 msgstr "ਬਦਲੋ"
 
@@ -1466,6 +1481,9 @@ msgstr ""
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
+#: plugins/security-privacy/AppAccess.qml:82
+#: plugins/security-privacy/Location.qml:35
+#: plugins/security-privacy/PageComponent.qml:208
 msgid "Location"
 msgstr "ਟਿਕਾਣਾ"
 
@@ -2032,6 +2050,7 @@ msgid "SSID"
 msgstr ""
 
 #: plugins/wifi/OtherNetwork.qml:305
+#: plugins/security-privacy/PageComponent.qml:125
 msgid "Security"
 msgstr "ਸੁਰੱਖਿਆ"
 
@@ -2924,6 +2943,521 @@ msgstr "ਵਾਈ-ਫ਼ਾਈ"
 msgid "hidden"
 msgstr "ਓਹਲੇ"
 
+#: plugins/security-privacy/PageComponent.qml:148
+#: plugins/security-privacy/PageComponent.qml:216
+msgid "Off"
+msgstr "ਬੰਦ"
+
+#: plugins/security-privacy/AppAccess.qml:30
+#: plugins/security-privacy/PageComponent.qml:227
+#, fuzzy
+msgid "App permissions"
+msgstr "ਅਧਿਕਾਰ"
+
+#: plugins/security-privacy/AppAccess.qml:70
+#, fuzzy
+msgid "Apps that you have granted access to:"
+msgstr "ਐਪ ਜਿਹਨਾਂ ਨੂੰ ਤੁਸੀਂ ਪ੍ਰਵਾਨਿਤ ਕੀਤਾ ਅਤੇ ਲਈ ਪਹੁੰਚ ਦੀ ਬੇਨਤੀ ਕੀਤੀ:"
+
+#: plugins/security-privacy/AppAccess.qml:77
+msgid "Apps that have requested access to your camera"
+msgstr "ਐਪ ਜਿਹਨਾਂ ਨੇ ਤੁਹਾਡੇ ਕੈਮਰੇ ਲਈ ਪਹੁੰਚ ਦੀ ਬੇਨਤੀ ਕੀਤੀ"
+
+#: plugins/security-privacy/AppAccess.qml:83
+#, fuzzy
+msgid "Apps that have requested access to your location"
+msgstr "ਐਪ ਜਿਹਨਾਂ ਨੇ ਤੁਹਾਡੇ ਮਾਈਕ ਲਈ ਪਹੁੰਚ ਦੀ ਬੇਨਤੀ ਕੀਤੀ"
+
+#: plugins/security-privacy/AppAccess.qml:88
+#, fuzzy
+msgid "Microphone"
+msgstr "ਫ਼ੋਨ"
+
+#: plugins/security-privacy/AppAccess.qml:89
+#, fuzzy
+msgid "Apps that have requested access to your microphone"
+msgstr "ਐਪ ਜਿਹਨਾਂ ਨੇ ਤੁਹਾਡੇ ਮਾਈਕ ਲਈ ਪਹੁੰਚ ਦੀ ਬੇਨਤੀ ਕੀਤੀ"
+
+#: plugins/security-privacy/AppAccess.qml:103
+#, qt-format
+msgid "%1/%2"
+msgstr "%1/%2"
+
+#: plugins/security-privacy/AppAccess.qml:104
+msgid "0"
+msgstr "0"
+
+#: plugins/security-privacy/AppAccess.qml:119
+#, fuzzy
+msgid "Apps may also request access to online accounts."
+msgstr "ਐਪ ਜਿਹਨਾਂ ਨੇ ਤੁਹਾਡੇ ਮਾਈਕ ਲਈ ਪਹੁੰਚ ਦੀ ਬੇਨਤੀ ਕੀਤੀ"
+
+#: plugins/security-privacy/Location.qml:97
+#, fuzzy
+msgid "Let the device detect your location:"
+msgstr "ਐਪ ਜਿਹਨਾਂ ਨੇ ਤੁਹਾਡੇ ਮਾਈਕ ਲਈ ਪਹੁੰਚ ਦੀ ਬੇਨਤੀ ਕੀਤੀ"
+
+#: plugins/security-privacy/Location.qml:213
+msgid ""
+"Uses GPS to detect your rough location. When off, GPS turns off to save "
+"battery."
+msgstr ""
+"ਤੁਹਾਡੀ ਸਥਿਤੀ ਜਾਨਣ ਲਈ ਜੀਪੀਐਸ ਦੀ ਵਰਤੋਂ ਕਰਦਾ। ਜਦੋਂ ਬੰਦ ਹੋਵੇ, ਬੈਟਰੀ ਬਚਾਉਣ ਲਈ GPS ਬੰਦ ਕਰੋ।"
+
+#: plugins/security-privacy/Location.qml:232
+#, fuzzy
+msgid "Let apps access this location:"
+msgstr "ਟਿਕਾਣੇ ਤੇ ਪਹੁੰਚ ਦੀ ਪ੍ਰਵਾਨਗੀ ਦਿਓ:"
+
+#: plugins/security-privacy/Location.qml:255
+#, fuzzy
+msgid "None requested"
+msgstr "ਕੋਈ ਨਹੀਂ ਮਿਲਿਆ"
+
+#: plugins/security-privacy/LockSecurity.qml:137
+#: plugins/security-privacy/LockSecurity.qml:516
+msgid "Change passcode…"
+msgstr "ਪਾਸਕੋਡ ਬਦਲੋ..."
+
+#: plugins/security-privacy/LockSecurity.qml:139
+#: plugins/security-privacy/LockSecurity.qml:517
+msgid "Change passphrase…"
+msgstr "ਪਾਸਫ਼ਰੇਜ਼ ਬਦਲੋ..."
+
+#: plugins/security-privacy/LockSecurity.qml:146
+msgid "Switch to swipe"
+msgstr "ਸਵਾਈਪ ਤੇ ਸਵਿੱਚ ਕਰੋ"
+
+#: plugins/security-privacy/LockSecurity.qml:148
+msgid "Switch to passcode"
+msgstr "ਪਾਸਕੋਡ ਤੇ ਸਵਿੱਚ ਕਰੋ"
+
+#: plugins/security-privacy/LockSecurity.qml:150
+msgid "Switch to passphrase"
+msgstr "ਪਾਸਫ਼ਰੇਜ਼ ਤੇ ਸਵਿੱਚ ਕਰੋ"
+
+#: plugins/security-privacy/LockSecurity.qml:159
+msgid "Existing passcode"
+msgstr "ਮੌਜੂਦਾ ਪਾਸਕੋਡ"
+
+#: plugins/security-privacy/LockSecurity.qml:161
+msgid "Existing passphrase"
+msgstr "ਮੌਜੂਦਾ ਪਾਸਪਰੇਜ"
+
+#: plugins/security-privacy/LockSecurity.qml:231
+msgid "Choose passcode"
+msgstr "ਪਾਸਕੋਡ ਚੁਣੋ"
+
+#: plugins/security-privacy/LockSecurity.qml:233
+msgid "Choose passphrase"
+msgstr "ਪਾਸਪਰੇਜ ਚੁਣੋ"
+
+#: plugins/security-privacy/LockSecurity.qml:291
+msgid "Confirm passcode"
+msgstr "ਪਾਸਕੋਡ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ"
+
+#: plugins/security-privacy/LockSecurity.qml:293
+msgid "Confirm passphrase"
+msgstr "ਪਾਸਪਰੇਜ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ"
+
+#: plugins/security-privacy/LockSecurity.qml:348
+msgid "Those passcodes don't match. Try again."
+msgstr "ਇਹਨਾਂ ਪਾਸਕੋਡਾਂ ਦਾ ਮੇਲ ਨਹੀਂ। ਮੁੜ-ਕੋਸ਼ਿਸ ਕਰੋ।"
+
+#: plugins/security-privacy/LockSecurity.qml:351
+msgid "Those passphrases don't match. Try again."
+msgstr "ਇਹਨਾਂ ਪਾਸਪਰੇਜਾਂ ਦਾ ਮੇਲ ਨਹੀਂ। ਮੁੜ-ਕੋਸ਼ਿਸ ਕਰੋ।"
+
+#: plugins/security-privacy/LockSecurity.qml:381
+msgid "Unset"
+msgstr "ਬਿਨਾਂ-ਸੈੱਟ"
+
+#: plugins/security-privacy/LockSecurity.qml:480
+#, fuzzy
+msgid "Unlock the device using:"
+msgstr "ਵਰਤੋਂ ਕਰਦੇ ਹੋਏ ਫ਼ੋਨ ਦਾ ਲਾਕ ਖੋਲ੍ਹੋ:"
+
+#: plugins/security-privacy/LockSecurity.qml:487
+msgid "Swipe (no security)"
+msgstr "ਸਵਾਈਪ (ਬਿਨਾਂ ਸੁਰੱਖਿਆ)"
+
+#: plugins/security-privacy/PhoneLocking.qml:63
+msgid "Passphrase"
+msgstr "ਪਾਸਪਰੇਜ"
+
+#: plugins/security-privacy/PageComponent.qml:39
+msgid "Security & Privacy"
+msgstr "ਸੁਰੱਖਿਆ ਅਤੇ ਪਰਦੇਦਾਰੀ"
+
+#: plugins/security-privacy/PageComponent.qml:141
+#: plugins/security-privacy/SimPin.qml:37
+#: plugins/security-privacy/SimPin.qml:398
+msgid "SIM PIN"
+msgstr "ਸਿਮ ਪਿਨ"
+
+#: plugins/security-privacy/PageComponent.qml:144
+#: plugins/security-privacy/PageComponent.qml:216
+msgid "On"
+msgstr "ਚਾਲੂ"
+
+#: plugins/security-privacy/PageComponent.qml:155
+msgid "Encryption"
+msgstr "ਇਨਕ੍ਰਿਪਸ਼ਨ"
+
+#: plugins/security-privacy/PageComponent.qml:165
+msgid ""
+"Encryption protects against access to phone data when the phone is connected "
+"to a PC or other device."
+msgstr ""
+"ਇਨਕ੍ਰਿਪਸ਼ਨ ਫ਼ੋਨ ਡਾਟੇ ਨੂੰ ਪਹੁੰਚ ਤੋਂ ਬਚਾਉਣ ਲਈ ਸੁਰੱਖਿਆ ਮਹੁੱਈਆ ਕਰਵਾਉਂਦੀ ਹੈ ਜਦੋਂ ਫ਼ੋਨ ਇੱਕ ਪੀਸੀ ਜਾਂ ਹੋਰ "
+"ਜੰਤਰ ਨਾਲ ਜੁੜਿਆ ਹੋਵੇ।"
+
+#: plugins/security-privacy/PageComponent.qml:170
+msgid "Privacy"
+msgstr "ਪਰਦੇਦਾਰੀ"
+
+#: plugins/security-privacy/PageComponent.qml:174
+msgid "Stats on welcome screen"
+msgstr "ਸਵਾਗਤ ਸਕਰੀਨ ਤੇ ਅੰਕੜੇ"
+
+#: plugins/security-privacy/PageComponent.qml:184
+msgid "Messages on welcome screen"
+msgstr "ਸਵਾਗਤ ਸਕਰੀਨ ਤੇ ਸੁਨੇਹੇ"
+
+#: plugins/security-privacy/PhoneLocking.qml:61
+msgctxt "Unlock with swipe"
+msgid "None"
+msgstr "ਕੋਈ ਨਹੀਂ"
+
+#: plugins/security-privacy/PhoneLocking.qml:62
+msgid "Passcode"
+msgstr "ਪਾਸਕੋਡ"
+
+#: plugins/security-privacy/PhoneLocking.qml:128
+msgid "Sleep locks immediately"
+msgstr "ਨੀਂਦ ਲਾਕ ਹੁਣੇ"
+
+#: plugins/security-privacy/PhoneLocking.qml:183
+#, fuzzy
+msgid "Turn on lock security to restrict access when the device is locked."
+msgstr "ਪਹੁੰਚ ਤੇ ਪਾਬੰਦੀ ਲਾਉਣ ਲਈ ਲਾਕ ਸੁਰੱਖਿਆ ਚਾਲੂ ਕਰੋ ਜਦੋਂ ਫ਼ੋਨ ਲਾਕ ਹੋਵੇ।"
+
+#: plugins/security-privacy/PhoneLocking.qml:184
+msgid "Other apps and functions will prompt you to unlock."
+msgstr "ਹੋਰ ਐਪ ਅਤੇ ਕਾਰਜ ਤੁਹਾਨੂੰ ਅਣਲਾਕ ਕਰਨ ਲਈ ਕਹਿਣਗੇ।"
+
+#: plugins/security-privacy/SimPin.qml:48
+msgid "Change SIM PIN"
+msgstr "ਸਿਮ ਪਿਨ ਬਦਲੋ"
+
+#: plugins/security-privacy/SimPin.qml:53
+#: plugins/security-privacy/SimPin.qml:219
+#, qt-format
+msgid "Incorrect PIN. %1 attempt remaining."
+msgid_plural "Incorrect PIN. %1 attempts remaining."
+msgstr[0] "ਗਲਤ ਪਿਨ। %1 ਕੋਸ਼ਿਸ ਬਾਕੀ।"
+msgstr[1] "ਗਲਤ ਪਿਨ। %1 ਕੋਸ਼ਿਸਾਂ ਬਾਕੀ।"
+
+#: plugins/security-privacy/SimPin.qml:58
+#: plugins/security-privacy/SimPin.qml:120
+#: plugins/security-privacy/SimPin.qml:224
+#: plugins/security-privacy/SimPin.qml:297
+#, fuzzy
+msgid "No more attempts allowed"
+msgstr "%1 ਕੋਸ਼ਿਸਾਂ ਦੀ ਇਜਾਜਤ"
+
+#: plugins/security-privacy/SimPin.qml:93
+msgid "Current PIN:"
+msgstr "ਮੌਜੂਦਾ ਪਿਨ:"
+
+#: plugins/security-privacy/SimPin.qml:115
+#: plugins/security-privacy/SimPin.qml:292
+#, qt-format
+msgid "%1 attempt allowed."
+msgid_plural "%1 attempts allowed."
+msgstr[0] "%1 ਕੋਸ਼ਿਸ ਦੀ ਇਜਾਜ਼ਤ।"
+msgstr[1] "%1 ਕੋਸ਼ਿਸਾਂ ਦੀ ਇਜਾਜ਼ਤ।"
+
+#: plugins/security-privacy/SimPin.qml:135
+msgid "Choose new PIN:"
+msgstr "ਨਵੀਂ ਪਿਨ ਚੁਣੋ:"
+
+#: plugins/security-privacy/SimPin.qml:146
+msgid "Confirm new PIN:"
+msgstr "ਨਵੇਂ ਪਿਨ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ:"
+
+#: plugins/security-privacy/SimPin.qml:168
+msgid "PINs don't match. Try again."
+msgstr "ਪਿਨਾਂ ਦਾ ਮੇਲ ਨਹੀਂ, ਮੁੜ-ਕੋਸ਼ਿਸ ਕਰੋ।"
+
+#: plugins/security-privacy/SimPin.qml:213
+msgid "Enter SIM PIN"
+msgstr "ਸਿਮ ਪਿਨ ਦਰਜ ਕਰੋ"
+
+#: plugins/security-privacy/SimPin.qml:214
+msgid "Enter Previous SIM PIN"
+msgstr "ਪਿਛਲਾ ਸਿਮ ਪਿਨ ਦਰਜ ਕਰੋ"
+
+#: plugins/security-privacy/SimPin.qml:334
+msgid "Unlock"
+msgstr "ਅਣ-ਲਾਕ"
+
+#: plugins/security-privacy/SimPin.qml:334
+msgid "Lock"
+msgstr "ਲਾਕ ਕਰੋ"
+
+#: plugins/security-privacy/SimPin.qml:413
+#, fuzzy
+msgid "Unlocked"
+msgstr "ਅਣ-ਲਾਕ"
+
+#: plugins/security-privacy/SimPin.qml:416
+msgid "Change PIN…"
+msgstr "ਪਿਨ ਬਦਲੋ..."
+
+#: plugins/security-privacy/SimPin.qml:427
+#, fuzzy
+msgid "Locked"
+msgstr "ਲਾਕ ਕਰੋ"
+
+#: plugins/security-privacy/SimPin.qml:431
+#, fuzzy
+msgid "Unlock…"
+msgstr "ਅਣ-ਲਾਕ"
+
+#: plugins/security-privacy/SimPin.qml:445
+#, fuzzy
+msgid ""
+"When a SIM PIN is set, it must be entered to access cellular services after "
+"restarting the device or swapping the SIM."
+msgstr ""
+"ਜਦੋਂ ਇੱਕ ਸਿਮ ਪਿਨ ਸੈੱਟ ਹੈ, ਤਾਂ ਇਸ ਨੂੰ ਫ਼ੋਨ ਮੁੜ-ਚਾਲੂ ਕਰਨ ਤੋਂ ਬਾਅਦ ਸੈਲੂਲਰ ਸੇਵਾਵਾਂ ਤੇ ਪਹੁੰਚ ਲਈ ਅਤੇ ਸਿਮ "
+"ਦੀ ਅਦਲਾ-ਬਦਲੀ ਸਮੇਂ ਦਾਖਲ ਕਰਨਾ ਚਾਹੀਦਾ।"
+
+#: plugins/security-privacy/SimPin.qml:449
+msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
+msgstr "ਇੱਕ ਗਲਤ ਪਿਨ ਵਾਰ-ਵਾਰ ਦਾਖਲ ਕਰਨਾ ਸਿਮ ਨੂੰ ਪੱਕੇ ਤੌਰ ਤੇ ਲਾਕ ਕਰ ਸਕਦਾ।"
+
+#: plugins/security-privacy/securityprivacy.cpp:404
+msgid "Incorrect passcode. Try again."
+msgstr "ਗਲਤ ਪਾਸਕੋਡ। ਮੁੜ ਕੋਸਿਸ ਕਰੋ।"
+
+#: plugins/security-privacy/securityprivacy.cpp:406
+msgid "Incorrect passphrase. Try again."
+msgstr "ਗਲਤ ਵਾਕ ਹੈ। ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
+
+#: plugins/security-privacy/securityprivacy.cpp:409
+msgid "Could not set security mode"
+msgstr "ਸੁਰੱਖਿਆ ਮੋਡ ਸੈੱਟ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ"
+
+#: plugins/security-privacy/securityprivacy.cpp:432
+msgid "Could not set security display hint"
+msgstr "ਸੁਰੱਖਿਆ ਡਿਸਪਲੇਅ ਇਸ਼ਾਰਾ ਸੈੱਟ ਨਹੀਂ ਕਰ ਸਕਿਆ"
+
+#: plugins/security-privacy/securityprivacy.cpp:446
+msgid "Authentication token manipulation error"
+msgstr "ਪ੍ਰਮਾਣਿਕਤਾ ਟੋਕਨ ਸੋਧ ਗਲਤੀ"
+
+#: plugins/security-privacy/AppAccess.qml:124
+msgid "Online Accounts…"
+msgstr ""
+
+#: plugins/security-privacy/Location.qml:176
+msgid "Using GPS only (less accurate)"
+msgstr ""
+
+#: plugins/security-privacy/Location.qml:177
+msgid "Using GPS"
+msgstr ""
+
+#: plugins/security-privacy/Location.qml:189
+#, qt-format
+msgid ""
+"Using GPS, anonymized Wi-Fi and cellular network info.<br>By selecting this "
+"option you accept the <a href='%1'>Nokia HERE terms and conditions</a>."
+msgstr ""
+
+#: plugins/security-privacy/Location.qml:190
+#, qt-format
+msgid ""
+"Using GPS and anonymized Wi-Fi info.<br>By selecting this option you accept "
+"the <a href='%1'>Nokia HERE terms and conditions</a>."
+msgstr ""
+
+#: plugins/security-privacy/Location.qml:196
+msgid "Not at all"
+msgstr ""
+
+#: plugins/security-privacy/Location.qml:215
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi and GPS to detect your rough location. Turning off location "
+#| "detection saves battery."
+msgid ""
+"Uses Wi-Fi and GPS to detect your rough location. Turning off location "
+"detection saves battery."
+msgstr ""
+"ਤੁਹਾਡੀ ਸਥਿਤੀ ਜਾਨਣ ਲਈ ਵਾਈ-ਫ਼ਾਈ ਅਤੇ ਜੀਪੀਐਸ ਦੀ ਵਰਤੋਂ ਕਰਦਾ। ਸਥਿਤੀ ਖੋਜ ਬੰਦ ਕਰਨਾ ਬੈਟਰੀ "
+"ਬਚਾਉਦਾ।"
+
+#: plugins/security-privacy/Location.qml:217
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi (currently off) and GPS to detect your rough location. Turning "
+#| "off location detection saves battery."
+msgid ""
+"Uses Wi-Fi (currently off) and GPS to detect your rough location. Turning "
+"off location detection saves battery."
+msgstr ""
+"ਤੁਹਾਡੀ ਸਥਿਤੀ ਜਾਨਣ ਲਈ ਵਾਈ-ਫ਼ਾਈ (ਇਸ ਵੇਲੇ ਬੰਦ) ਅਤੇ ਜੀਪੀਐਸ ਦੀ ਵਰਤੋਂ ਕਰਦਾ। ਸਥਿਤੀ ਖੋਜ ਬੰਦ "
+"ਕਰਨਾ ਬੈਟਰੀ ਦੀ ਬਚਾਉਦਾ।"
+
+#: plugins/security-privacy/Location.qml:219
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi, cell tower locations, and GPS to detect your rough location. "
+#| "Turning off location detection saves battery."
+msgid ""
+"Uses Wi-Fi, cell tower locations, and GPS to detect your rough location. "
+"Turning off location detection saves battery."
+msgstr ""
+"ਤੁਹਾਡੀ ਸਥਿਤੀ ਜਾਨਣ ਲਈ ਵਾਈ-ਫ਼ਾਈ, ਸੈੱਲ ਟਾਵਰ ਸਥਿਤੀਆਂ, ਅਤੇ ਜੀਪੀਐਸ ਦੀ ਵਰਤੋਂ ਕਰਦਾ। ਸਥਿਤੀ ਖੋਜ "
+"ਬੰਦ ਕਰਨਾ ਬੈਟਰੀ ਬਚਾਉਦਾ।"
+
+#: plugins/security-privacy/Location.qml:221
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi, cell tower locations (no current cellular connection), and GPS "
+#| "to detect your rough location. Turning off location detection saves "
+#| "battery."
+msgid ""
+"Uses Wi-Fi, cell tower locations (no current cellular connection), and GPS "
+"to detect your rough location. Turning off location detection saves battery."
+msgstr ""
+"ਤੁਹਾਡੀ ਸਥਿਤੀ ਜਾਨਣ ਲਈ ਵਾਈ-ਫ਼ਾਈ, ਸੈੱਲ ਟਾਵਰ ਸਥਿਤੀਆਂ (ਇਸ ਵੇਲੇ ਕੋਈ ਸੈਲੂਲਰ ਕੁਨੇਕਸ਼ਨ ਨਹੀਂ), ਅਤੇ "
+"ਜੀਪੀਐਸ ਦੀ ਵਰਤੋਂ ਕਰਦਾ। ਸਥਿਤੀ ਖੋਜ ਬੰਦ ਕਰਨਾ ਬੈਟਰੀ ਬਚਾਉਦਾ।"
+
+#: plugins/security-privacy/Location.qml:223
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi (currently off), cell tower locations, and GPS to detect your "
+#| "rough location. Turning off location detection saves battery."
+msgid ""
+"Uses Wi-Fi (currently off), cell tower locations, and GPS to detect your "
+"rough location. Turning off location detection saves battery."
+msgstr ""
+"ਤੁਹਾਡੀ ਸਥਿਤੀ ਜਾਨਣ ਲਈ ਵਾਈ-ਫ਼ਾਈ (ਇਸ ਵੇਲੇ ਬੰਦ), ਸੈਲ ਟਾਵਰ ਸਥਿਤੀਆਂ, ਅਤੇ ਜੀਪੀਐਸ ਦੀ ਵਰਤੋਂ "
+"ਕਰਦਾ। ਸਥਿਤੀ ਖੋਜ ਬੰਦ ਕਰਨਾ ਬੈਟਰੀ ਬਚਾਉਦਾ।"
+
+#: plugins/security-privacy/Location.qml:225
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi (currently off), cell tower locations (no current cellular "
+#| "connection), and GPS to detect your rough location. Turning off location "
+#| "detection saves battery."
+msgid ""
+"Uses Wi-Fi (currently off), cell tower locations (no current cellular "
+"connection), and GPS to detect your rough location. Turning off location "
+"detection saves battery."
+msgstr ""
+"ਤੁਹਾਡੀ ਸਥਿਤੀ ਜਾਨਣ ਲਈ ਵਾਈ-ਫ਼ਾਈ (ਇਸ ਵੇਲੇ ਬੰਦ), ਸੈਲ ਟਾਵਰ ਸਥਿਤੀਆਂ (ਕੋਈ ਮੌਜੂਦਾ ਸੈਲੂਲਰ ਕੁਨੇਕਸ਼ਨ "
+"ਨਹੀਂ), ਅਤੇ ਜੀਪੀਐਸ ਦੀ ਵਰਤੋਂ ਕਰਦਾ। ਸਥਿਤੀ ਖੋਜ ਬੰਦ ਕਰਨਾ ਬੈਟਰੀ ਬਚਾਉਦਾ।"
+
+#: plugins/security-privacy/LockSecurity.qml:488
+#, fuzzy
+#| msgid "Passcode"
+msgid "Passcode..."
+msgstr "ਪਾਸਕੋਡ"
+
+#: plugins/security-privacy/LockSecurity.qml:489
+#, fuzzy
+#| msgid "Passphrase"
+msgid "Passphrase..."
+msgstr "ਪਾਸਪਰੇਜ"
+
+#: plugins/security-privacy/LockSecurity.qml:538
+msgid "Biometrics:"
+msgstr ""
+
+#: plugins/security-privacy/LockSecurity.qml:543
+#: plugins/security-privacy/PhoneLocking.qml:64
+msgid "Fingerprint"
+msgstr ""
+
+#: plugins/security-privacy/LockSecurity.qml:546
+msgid "No fingerprints set"
+msgstr ""
+
+#: plugins/security-privacy/LockSecurity.qml:563
+msgid "Fingerprint can only be used with passcode or password unlock method"
+msgstr ""
+
+#: plugins/security-privacy/LockSecurity.qml:567
+msgid "Fingerprint ID"
+msgstr ""
+
+#: plugins/security-privacy/PageComponent.qml:131
+#: plugins/security-privacy/PhoneLocking.qml:33
+msgid "Locking and unlocking"
+msgstr ""
+
+#: plugins/security-privacy/PhoneLocking.qml:134
+#, fuzzy
+#| msgid "When locked, allow:"
+msgid "When locked:"
+msgstr "ਜਦੋਂ ਲਾਕ ਹੋਇਆ, ਪ੍ਰਵਾਨ:"
+
+#: plugins/security-privacy/PhoneLocking.qml:140
+#, fuzzy
+#| msgid "Launcher"
+msgid "Allow Launcher"
+msgstr "ਲਾਂਚਰ"
+
+#: plugins/security-privacy/PhoneLocking.qml:154
+#, fuzzy
+#| msgid "Notifications and quick settings"
+msgid "Allow quick settings"
+msgstr "ਸੂਚਨਾ ਅਤੇ ਜਲਦੀ ਸੈਟਿੰਗਾਂ"
+
+#: plugins/security-privacy/PhoneLocking.qml:168
+msgid "Hide notifications content"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:12
+#: plugins/security-privacy/PincodePrompts.qml:17
+#, fuzzy
+#| msgid "4-digit passcode"
+msgid "Digits passcode"
+msgstr "4-ਅੰਕ ਪਾਸਕੋਡ"
+
+#: plugins/security-privacy/PincodePrompts.qml:29
+msgid "edit"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Default keyboard input"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Keyboard prompt"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Circle pattern"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Click or swipe on digits to unlock"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:78
+msgid "Select pin code prompt:"
+msgstr ""
+
+#: plugins/security-privacy/here-terms.qml:25
+msgid "Nokia HERE"
+msgstr ""
+
 #~ msgid "Message received"
 #~ msgstr "ਸੁਨੇਹਾ ਮਿਲਿਆ"
 
@@ -3075,9 +3609,6 @@ msgstr "ਓਹਲੇ"
 #~ msgid "Some calls"
 #~ msgstr "ਫ਼ੋਨ ਕਾਲਾਂ:"
 
-#~ msgid "Off"
-#~ msgstr "ਬੰਦ"
-
 #~ msgid "Forward to"
 #~ msgstr "ਅੱਗੇ"
 
@@ -3111,50 +3642,6 @@ msgstr "ਓਹਲੇ"
 
 #~ msgid "SIM"
 #~ msgstr "ਸਿਮ"
-
-#, fuzzy
-#~ msgid "App permissions"
-#~ msgstr "ਅਧਿਕਾਰ"
-
-#, fuzzy
-#~ msgid "Apps that you have granted access to:"
-#~ msgstr "ਐਪ ਜਿਹਨਾਂ ਨੂੰ ਤੁਸੀਂ ਪ੍ਰਵਾਨਿਤ ਕੀਤਾ ਅਤੇ ਲਈ ਪਹੁੰਚ ਦੀ ਬੇਨਤੀ ਕੀਤੀ:"
-
-#~ msgid "Apps that have requested access to your camera"
-#~ msgstr "ਐਪ ਜਿਹਨਾਂ ਨੇ ਤੁਹਾਡੇ ਕੈਮਰੇ ਲਈ ਪਹੁੰਚ ਦੀ ਬੇਨਤੀ ਕੀਤੀ"
-
-#, fuzzy
-#~ msgid "Apps that have requested access to your location"
-#~ msgstr "ਐਪ ਜਿਹਨਾਂ ਨੇ ਤੁਹਾਡੇ ਮਾਈਕ ਲਈ ਪਹੁੰਚ ਦੀ ਬੇਨਤੀ ਕੀਤੀ"
-
-#, fuzzy
-#~ msgid "Microphone"
-#~ msgstr "ਫ਼ੋਨ"
-
-#, fuzzy
-#~ msgid "Apps that have requested access to your microphone"
-#~ msgstr "ਐਪ ਜਿਹਨਾਂ ਨੇ ਤੁਹਾਡੇ ਮਾਈਕ ਲਈ ਪਹੁੰਚ ਦੀ ਬੇਨਤੀ ਕੀਤੀ"
-
-#, qt-format
-#~ msgid "%1/%2"
-#~ msgstr "%1/%2"
-
-#~ msgid "0"
-#~ msgstr "0"
-
-#, fuzzy
-#~ msgid "Apps may also request access to online accounts."
-#~ msgstr "ਐਪ ਜਿਹਨਾਂ ਨੇ ਤੁਹਾਡੇ ਮਾਈਕ ਲਈ ਪਹੁੰਚ ਦੀ ਬੇਨਤੀ ਕੀਤੀ"
-
-#, fuzzy
-#~ msgid "Let the device detect your location:"
-#~ msgstr "ਐਪ ਜਿਹਨਾਂ ਨੇ ਤੁਹਾਡੇ ਮਾਈਕ ਲਈ ਪਹੁੰਚ ਦੀ ਬੇਨਤੀ ਕੀਤੀ"
-
-#~ msgid ""
-#~ "Uses GPS to detect your rough location. When off, GPS turns off to save "
-#~ "battery."
-#~ msgstr ""
-#~ "ਤੁਹਾਡੀ ਸਥਿਤੀ ਜਾਨਣ ਲਈ ਜੀਪੀਐਸ ਦੀ ਵਰਤੋਂ ਕਰਦਾ। ਜਦੋਂ ਬੰਦ ਹੋਵੇ, ਬੈਟਰੀ ਬਚਾਉਣ ਲਈ GPS ਬੰਦ ਕਰੋ।"
 
 #~ msgid ""
 #~ "Uses WiFi and GPS to detect your rough location. Turning off location "
@@ -3200,68 +3687,8 @@ msgstr "ਓਹਲੇ"
 #~ "ਤੁਹਾਡੀ ਸਥਿਤੀ ਜਾਨਣ ਲਈ ਵਾਈ-ਫ਼ਾਈ (ਇਸ ਵੇਲੇ ਬੰਦ), ਸੈਲ ਟਾਵਰ ਸਥਿਤੀਆਂ (ਕੋਈ ਮੌਜੂਦਾ ਸੈਲੂਲਰ "
 #~ "ਕੁਨੇਕਸ਼ਨ ਨਹੀਂ), ਅਤੇ ਜੀਪੀਐਸ ਦੀ ਵਰਤੋਂ ਕਰਦਾ। ਸਥਿਤੀ ਖੋਜ ਬੰਦ ਕਰਨਾ ਬੈਟਰੀ ਬਚਾਉਦਾ।"
 
-#, fuzzy
-#~ msgid "Let apps access this location:"
-#~ msgstr "ਟਿਕਾਣੇ ਤੇ ਪਹੁੰਚ ਦੀ ਪ੍ਰਵਾਨਗੀ ਦਿਓ:"
-
-#, fuzzy
-#~ msgid "None requested"
-#~ msgstr "ਕੋਈ ਨਹੀਂ ਮਿਲਿਆ"
-
-#~ msgid "Change passcode…"
-#~ msgstr "ਪਾਸਕੋਡ ਬਦਲੋ..."
-
-#~ msgid "Change passphrase…"
-#~ msgstr "ਪਾਸਫ਼ਰੇਜ਼ ਬਦਲੋ..."
-
-#~ msgid "Switch to swipe"
-#~ msgstr "ਸਵਾਈਪ ਤੇ ਸਵਿੱਚ ਕਰੋ"
-
-#~ msgid "Switch to passcode"
-#~ msgstr "ਪਾਸਕੋਡ ਤੇ ਸਵਿੱਚ ਕਰੋ"
-
-#~ msgid "Switch to passphrase"
-#~ msgstr "ਪਾਸਫ਼ਰੇਜ਼ ਤੇ ਸਵਿੱਚ ਕਰੋ"
-
-#~ msgid "Existing passcode"
-#~ msgstr "ਮੌਜੂਦਾ ਪਾਸਕੋਡ"
-
-#~ msgid "Existing passphrase"
-#~ msgstr "ਮੌਜੂਦਾ ਪਾਸਪਰੇਜ"
-
-#~ msgid "Choose passcode"
-#~ msgstr "ਪਾਸਕੋਡ ਚੁਣੋ"
-
-#~ msgid "Choose passphrase"
-#~ msgstr "ਪਾਸਪਰੇਜ ਚੁਣੋ"
-
-#~ msgid "Confirm passcode"
-#~ msgstr "ਪਾਸਕੋਡ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ"
-
-#~ msgid "Confirm passphrase"
-#~ msgstr "ਪਾਸਪਰੇਜ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ"
-
-#~ msgid "Those passcodes don't match. Try again."
-#~ msgstr "ਇਹਨਾਂ ਪਾਸਕੋਡਾਂ ਦਾ ਮੇਲ ਨਹੀਂ। ਮੁੜ-ਕੋਸ਼ਿਸ ਕਰੋ।"
-
-#~ msgid "Those passphrases don't match. Try again."
-#~ msgstr "ਇਹਨਾਂ ਪਾਸਪਰੇਜਾਂ ਦਾ ਮੇਲ ਨਹੀਂ। ਮੁੜ-ਕੋਸ਼ਿਸ ਕਰੋ।"
-
-#~ msgid "Unset"
-#~ msgstr "ਬਿਨਾਂ-ਸੈੱਟ"
-
-#, fuzzy
-#~ msgid "Unlock the device using:"
-#~ msgstr "ਵਰਤੋਂ ਕਰਦੇ ਹੋਏ ਫ਼ੋਨ ਦਾ ਲਾਕ ਖੋਲ੍ਹੋ:"
-
-#~ msgid "Swipe (no security)"
-#~ msgstr "ਸਵਾਈਪ (ਬਿਨਾਂ ਸੁਰੱਖਿਆ)"
-
 #~ msgid "4-digit passcode"
 #~ msgstr "4-ਅੰਕ ਪਾਸਕੋਡ"
-
-#~ msgid "Passphrase"
-#~ msgstr "ਪਾਸਪਰੇਜ"
 
 #~ msgid "Swipe (no security)… "
 #~ msgstr "ਸਵਾਈਪ (ਬਿਨਾਂ ਸੁਰੱਖਿਆ)... "
@@ -3272,131 +3699,17 @@ msgstr "ਓਹਲੇ"
 #~ msgid "Passphrase…"
 #~ msgstr "ਪਾਸਪਰੇਜ..."
 
-#~ msgid "Security & Privacy"
-#~ msgstr "ਸੁਰੱਖਿਆ ਅਤੇ ਪਰਦੇਦਾਰੀ"
-
 #~ msgid "Phone and Internet"
 #~ msgstr "ਫ਼ੋਨ ਅਤੇ ਇੰਟਰਨੈੱਟ"
 
 #~ msgid "Phone only"
 #~ msgstr "ਕੇਵਲ ਫ਼ੋਨ"
 
-#~ msgid "SIM PIN"
-#~ msgstr "ਸਿਮ ਪਿਨ"
-
-#~ msgid "On"
-#~ msgstr "ਚਾਲੂ"
-
-#~ msgid "Encryption"
-#~ msgstr "ਇਨਕ੍ਰਿਪਸ਼ਨ"
-
-#~ msgid ""
-#~ "Encryption protects against access to phone data when the phone is "
-#~ "connected to a PC or other device."
-#~ msgstr ""
-#~ "ਇਨਕ੍ਰਿਪਸ਼ਨ ਫ਼ੋਨ ਡਾਟੇ ਨੂੰ ਪਹੁੰਚ ਤੋਂ ਬਚਾਉਣ ਲਈ ਸੁਰੱਖਿਆ ਮਹੁੱਈਆ ਕਰਵਾਉਂਦੀ ਹੈ ਜਦੋਂ ਫ਼ੋਨ ਇੱਕ ਪੀਸੀ ਜਾਂ ਹੋਰ "
-#~ "ਜੰਤਰ ਨਾਲ ਜੁੜਿਆ ਹੋਵੇ।"
-
-#~ msgid "Privacy"
-#~ msgstr "ਪਰਦੇਦਾਰੀ"
-
-#~ msgid "Stats on welcome screen"
-#~ msgstr "ਸਵਾਗਤ ਸਕਰੀਨ ਤੇ ਅੰਕੜੇ"
-
-#~ msgid "Messages on welcome screen"
-#~ msgstr "ਸਵਾਗਤ ਸਕਰੀਨ ਤੇ ਸੁਨੇਹੇ"
-
-#~ msgctxt "Unlock with swipe"
-#~ msgid "None"
-#~ msgstr "ਕੋਈ ਨਹੀਂ"
-
-#~ msgid "Passcode"
-#~ msgstr "ਪਾਸਕੋਡ"
-
-#~ msgid "Sleep locks immediately"
-#~ msgstr "ਨੀਂਦ ਲਾਕ ਹੁਣੇ"
-
 #~ msgid "When locked, allow:"
 #~ msgstr "ਜਦੋਂ ਲਾਕ ਹੋਇਆ, ਪ੍ਰਵਾਨ:"
 
 #~ msgid "Notifications and quick settings"
 #~ msgstr "ਸੂਚਨਾ ਅਤੇ ਜਲਦੀ ਸੈਟਿੰਗਾਂ"
-
-#, fuzzy
-#~ msgid "Turn on lock security to restrict access when the device is locked."
-#~ msgstr "ਪਹੁੰਚ ਤੇ ਪਾਬੰਦੀ ਲਾਉਣ ਲਈ ਲਾਕ ਸੁਰੱਖਿਆ ਚਾਲੂ ਕਰੋ ਜਦੋਂ ਫ਼ੋਨ ਲਾਕ ਹੋਵੇ।"
-
-#~ msgid "Other apps and functions will prompt you to unlock."
-#~ msgstr "ਹੋਰ ਐਪ ਅਤੇ ਕਾਰਜ ਤੁਹਾਨੂੰ ਅਣਲਾਕ ਕਰਨ ਲਈ ਕਹਿਣਗੇ।"
-
-#~ msgid "Change SIM PIN"
-#~ msgstr "ਸਿਮ ਪਿਨ ਬਦਲੋ"
-
-#, qt-format
-#~ msgid "Incorrect PIN. %1 attempt remaining."
-#~ msgid_plural "Incorrect PIN. %1 attempts remaining."
-#~ msgstr[0] "ਗਲਤ ਪਿਨ। %1 ਕੋਸ਼ਿਸ ਬਾਕੀ।"
-#~ msgstr[1] "ਗਲਤ ਪਿਨ। %1 ਕੋਸ਼ਿਸਾਂ ਬਾਕੀ।"
-
-#, fuzzy
-#~ msgid "No more attempts allowed"
-#~ msgstr "%1 ਕੋਸ਼ਿਸਾਂ ਦੀ ਇਜਾਜਤ"
-
-#~ msgid "Current PIN:"
-#~ msgstr "ਮੌਜੂਦਾ ਪਿਨ:"
-
-#, qt-format
-#~ msgid "%1 attempt allowed."
-#~ msgid_plural "%1 attempts allowed."
-#~ msgstr[0] "%1 ਕੋਸ਼ਿਸ ਦੀ ਇਜਾਜ਼ਤ।"
-#~ msgstr[1] "%1 ਕੋਸ਼ਿਸਾਂ ਦੀ ਇਜਾਜ਼ਤ।"
-
-#~ msgid "Choose new PIN:"
-#~ msgstr "ਨਵੀਂ ਪਿਨ ਚੁਣੋ:"
-
-#~ msgid "Confirm new PIN:"
-#~ msgstr "ਨਵੇਂ ਪਿਨ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ:"
-
-#~ msgid "PINs don't match. Try again."
-#~ msgstr "ਪਿਨਾਂ ਦਾ ਮੇਲ ਨਹੀਂ, ਮੁੜ-ਕੋਸ਼ਿਸ ਕਰੋ।"
-
-#~ msgid "Enter SIM PIN"
-#~ msgstr "ਸਿਮ ਪਿਨ ਦਰਜ ਕਰੋ"
-
-#~ msgid "Enter Previous SIM PIN"
-#~ msgstr "ਪਿਛਲਾ ਸਿਮ ਪਿਨ ਦਰਜ ਕਰੋ"
-
-#~ msgid "Unlock"
-#~ msgstr "ਅਣ-ਲਾਕ"
-
-#~ msgid "Lock"
-#~ msgstr "ਲਾਕ ਕਰੋ"
-
-#, fuzzy
-#~ msgid "Unlocked"
-#~ msgstr "ਅਣ-ਲਾਕ"
-
-#~ msgid "Change PIN…"
-#~ msgstr "ਪਿਨ ਬਦਲੋ..."
-
-#, fuzzy
-#~ msgid "Locked"
-#~ msgstr "ਲਾਕ ਕਰੋ"
-
-#, fuzzy
-#~ msgid "Unlock…"
-#~ msgstr "ਅਣ-ਲਾਕ"
-
-#, fuzzy
-#~ msgid ""
-#~ "When a SIM PIN is set, it must be entered to access cellular services "
-#~ "after restarting the device or swapping the SIM."
-#~ msgstr ""
-#~ "ਜਦੋਂ ਇੱਕ ਸਿਮ ਪਿਨ ਸੈੱਟ ਹੈ, ਤਾਂ ਇਸ ਨੂੰ ਫ਼ੋਨ ਮੁੜ-ਚਾਲੂ ਕਰਨ ਤੋਂ ਬਾਅਦ ਸੈਲੂਲਰ ਸੇਵਾਵਾਂ ਤੇ ਪਹੁੰਚ ਲਈ ਅਤੇ "
-#~ "ਸਿਮ ਦੀ ਅਦਲਾ-ਬਦਲੀ ਸਮੇਂ ਦਾਖਲ ਕਰਨਾ ਚਾਹੀਦਾ।"
-
-#~ msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
-#~ msgstr "ਇੱਕ ਗਲਤ ਪਿਨ ਵਾਰ-ਵਾਰ ਦਾਖਲ ਕਰਨਾ ਸਿਮ ਨੂੰ ਪੱਕੇ ਤੌਰ ਤੇ ਲਾਕ ਕਰ ਸਕਦਾ।"
 
 #~ msgid "Hour"
 #~ msgstr "ਘੰਟਾ"
@@ -3562,21 +3875,6 @@ msgstr "ਓਹਲੇ"
 
 #~ msgid "Updates available"
 #~ msgstr "ਅੱਪਡੇਟ ਮੌਜੂਦ ਹੈ"
-
-#~ msgid "Incorrect passcode. Try again."
-#~ msgstr "ਗਲਤ ਪਾਸਕੋਡ। ਮੁੜ ਕੋਸਿਸ ਕਰੋ।"
-
-#~ msgid "Incorrect passphrase. Try again."
-#~ msgstr "ਗਲਤ ਵਾਕ ਹੈ। ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
-
-#~ msgid "Could not set security mode"
-#~ msgstr "ਸੁਰੱਖਿਆ ਮੋਡ ਸੈੱਟ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ"
-
-#~ msgid "Could not set security display hint"
-#~ msgstr "ਸੁਰੱਖਿਆ ਡਿਸਪਲੇਅ ਇਸ਼ਾਰਾ ਸੈੱਟ ਨਹੀਂ ਕਰ ਸਕਿਆ"
-
-#~ msgid "Authentication token manipulation error"
-#~ msgstr "ਪ੍ਰਮਾਣਿਕਤਾ ਟੋਕਨ ਸੋਧ ਗਲਤੀ"
 
 #~ msgid "There's an updated system image."
 #~ msgstr "ਇਹ ਇੱਕ ਅੱਪਡੇਟ ਕੀਤੀ ਸਿਸਟਮ ਈਮੇਜ ਹੈ।"

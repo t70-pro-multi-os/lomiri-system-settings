@@ -53,7 +53,8 @@ msgstr ""
 msgid "You need a passcode or passphrase set to use Developer Mode."
 msgstr "Mae angen cod cyfrinachol neu gyfrinair i ddefnyddio Modd Datblygwr."
 
-#: plugins/about/DevMode.qml:115
+#: plugins/about/DevMode.qml:115 plugins/security-privacy/LockSecurity.qml:38
+#: plugins/security-privacy/PhoneLocking.qml:67
 msgid "Lock security"
 msgstr "Diogelwch cloi"
 
@@ -116,6 +117,8 @@ msgstr "Diweddarwyd ddiwethaf"
 #: plugins/about/PageComponent.qml:182 plugins/battery/PageComponent.qml:351
 #: plugins/battery/PageComponent.qml:369 plugins/battery/SleepValues.qml:116
 #: plugins/wifi/NetworkDetails.qml:67
+#: plugins/security-privacy/PhoneLocking.qml:97
+#: plugins/security-privacy/PhoneLocking.qml:115
 msgid "Never"
 msgstr "Byth"
 
@@ -269,6 +272,9 @@ msgstr "Teitl anhysbys"
 #: plugins/reset/EraseEverything.qml:55 plugins/reset/ResetAllSettings.qml:39
 #: plugins/reset/ResetLauncherHome.qml:56 plugins/time-date/TimePicker.qml:76
 #: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:887
+#: plugins/security-privacy/LockSecurity.qml:365
+#: plugins/security-privacy/SimPin.qml:179
+#: plugins/security-privacy/SimPin.qml:318
 msgid "Cancel"
 msgstr "Diddymu"
 
@@ -352,6 +358,7 @@ msgid "Preview"
 msgstr "Rhagolwg"
 
 #: plugins/background/Preview.qml:58 plugins/time-date/TimePicker.qml:85
+#: plugins/security-privacy/LockSecurity.qml:386
 msgid "Set"
 msgstr "Gosod"
 
@@ -451,15 +458,18 @@ msgid "Display brightness"
 msgstr "Disgleirdeb dangosydd"
 
 #: plugins/battery/PageComponent.qml:346
+#: plugins/security-privacy/PhoneLocking.qml:91
 msgid "Lock when idle"
 msgstr "Cloi pan yn segur"
 
 #: plugins/battery/PageComponent.qml:346
+#: plugins/security-privacy/PhoneLocking.qml:92
 msgid "Sleep when idle"
 msgstr "Cysgu pan yn segur"
 
 #. TRANSLATORS: %1 is the number of seconds
 #: plugins/battery/PageComponent.qml:354
+#: plugins/security-privacy/PhoneLocking.qml:100
 #, fuzzy, qt-format
 msgid "After %1 second"
 msgid_plural "After %1 seconds"
@@ -474,6 +484,8 @@ msgstr[3] "Wedi %1 munud"
 #: plugins/battery/SleepValues.qml:93 plugins/battery/SleepValues.qml:97
 #: plugins/battery/SleepValues.qml:101 plugins/battery/SleepValues.qml:105
 #: plugins/battery/SleepValues.qml:109 plugins/battery/SleepValues.qml:113
+#: plugins/security-privacy/PhoneLocking.qml:104
+#: plugins/security-privacy/PhoneLocking.qml:112
 #, qt-format
 msgid "After %1 minute"
 msgid_plural "After %1 minutes"
@@ -650,6 +662,7 @@ msgid "Printer"
 msgstr "Argraffydd"
 
 #: plugins/bluetooth/DevicePage.qml:61
+#: plugins/security-privacy/AppAccess.qml:76
 msgid "Camera"
 msgstr "Camera"
 
@@ -915,6 +928,8 @@ msgid "Starting the hotspot will turn on Wi-Fi."
 msgstr ""
 
 #: plugins/hotspot/HotspotSetup.qml:249
+#: plugins/security-privacy/LockSecurity.qml:384
+#: plugins/security-privacy/SimPin.qml:187
 msgid "Change"
 msgstr "Newid"
 
@@ -1485,6 +1500,9 @@ msgstr ""
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
+#: plugins/security-privacy/AppAccess.qml:82
+#: plugins/security-privacy/Location.qml:35
+#: plugins/security-privacy/PageComponent.qml:208
 msgid "Location"
 msgstr "Lleoliad"
 
@@ -2052,6 +2070,7 @@ msgid "SSID"
 msgstr ""
 
 #: plugins/wifi/OtherNetwork.qml:305
+#: plugins/security-privacy/PageComponent.qml:125
 msgid "Security"
 msgstr "Diogelwch"
 
@@ -2944,6 +2963,528 @@ msgstr "diwifr"
 msgid "hidden"
 msgstr "cudd"
 
+#: plugins/security-privacy/PageComponent.qml:148
+#: plugins/security-privacy/PageComponent.qml:216
+msgid "Off"
+msgstr "I ffwrdd"
+
+#: plugins/security-privacy/AppAccess.qml:30
+#: plugins/security-privacy/PageComponent.qml:227
+#, fuzzy
+msgid "App permissions"
+msgstr "caniatâd"
+
+#: plugins/security-privacy/AppAccess.qml:70
+#, fuzzy
+msgid "Apps that you have granted access to:"
+msgstr "Aps sydd wedi eu caniatâu ac wedi ceisio mynediad at:"
+
+#: plugins/security-privacy/AppAccess.qml:77
+msgid "Apps that have requested access to your camera"
+msgstr "Aps sydd wedi ceisio mynediad i'ch camera"
+
+#: plugins/security-privacy/AppAccess.qml:83
+#, fuzzy
+msgid "Apps that have requested access to your location"
+msgstr "Aps sydd wedi ceisio mynediad i'ch meic"
+
+#: plugins/security-privacy/AppAccess.qml:88
+#, fuzzy
+msgid "Microphone"
+msgstr "ffôn"
+
+#: plugins/security-privacy/AppAccess.qml:89
+#, fuzzy
+msgid "Apps that have requested access to your microphone"
+msgstr "Aps sydd wedi ceisio mynediad i'ch meic"
+
+#: plugins/security-privacy/AppAccess.qml:103
+#, qt-format
+msgid "%1/%2"
+msgstr "%1/%2"
+
+#: plugins/security-privacy/AppAccess.qml:104
+msgid "0"
+msgstr "0"
+
+#: plugins/security-privacy/AppAccess.qml:119
+#, fuzzy
+msgid "Apps may also request access to online accounts."
+msgstr "Aps sydd wedi ceisio mynediad i'ch meic"
+
+#: plugins/security-privacy/Location.qml:97
+#, fuzzy
+msgid "Let the device detect your location:"
+msgstr "Aps sydd wedi ceisio mynediad i'ch meic"
+
+#: plugins/security-privacy/Location.qml:213
+msgid ""
+"Uses GPS to detect your rough location. When off, GPS turns off to save "
+"battery."
+msgstr ""
+"Defnyddio GPS i ganfod eich lleoliad yn fras. Pan fydd i ffwrdd bydd GPS yn "
+"diffodd i arbed batri."
+
+#: plugins/security-privacy/Location.qml:232
+#, fuzzy
+msgid "Let apps access this location:"
+msgstr "Caniatáu mynediad at leoliad:"
+
+#: plugins/security-privacy/Location.qml:255
+#, fuzzy
+msgid "None requested"
+msgstr "Heb ganfod dim"
+
+#: plugins/security-privacy/LockSecurity.qml:137
+#: plugins/security-privacy/LockSecurity.qml:516
+msgid "Change passcode…"
+msgstr "Newid cod cyfrinachol..."
+
+#: plugins/security-privacy/LockSecurity.qml:139
+#: plugins/security-privacy/LockSecurity.qml:517
+msgid "Change passphrase…"
+msgstr "Newid cyfrinair..."
+
+#: plugins/security-privacy/LockSecurity.qml:146
+msgid "Switch to swipe"
+msgstr "Newid i drawio"
+
+#: plugins/security-privacy/LockSecurity.qml:148
+msgid "Switch to passcode"
+msgstr "Newid i god cyfrinachol"
+
+#: plugins/security-privacy/LockSecurity.qml:150
+msgid "Switch to passphrase"
+msgstr "Newid i gyfrinair"
+
+#: plugins/security-privacy/LockSecurity.qml:159
+msgid "Existing passcode"
+msgstr "Cod cyfrinachol cyfredol"
+
+#: plugins/security-privacy/LockSecurity.qml:161
+msgid "Existing passphrase"
+msgstr "Cyfrinair cyfredol"
+
+#: plugins/security-privacy/LockSecurity.qml:231
+msgid "Choose passcode"
+msgstr "Dewis cod cyfrinachol"
+
+#: plugins/security-privacy/LockSecurity.qml:233
+msgid "Choose passphrase"
+msgstr "Dewis cyfrinair"
+
+#: plugins/security-privacy/LockSecurity.qml:291
+msgid "Confirm passcode"
+msgstr "Cadarnhau cod cyfrinachol"
+
+#: plugins/security-privacy/LockSecurity.qml:293
+msgid "Confirm passphrase"
+msgstr "Cadarnhau cyfrinair"
+
+#: plugins/security-privacy/LockSecurity.qml:348
+msgid "Those passcodes don't match. Try again."
+msgstr "Dyw'r codau cyfrinachol ddim yn cyfateb. Ceisiwch eto."
+
+#: plugins/security-privacy/LockSecurity.qml:351
+msgid "Those passphrases don't match. Try again."
+msgstr "Dyw'r cyfrineiriau ddim yn cyfateb. Ceisiwch eto"
+
+#: plugins/security-privacy/LockSecurity.qml:381
+msgid "Unset"
+msgstr "Dadosod"
+
+#: plugins/security-privacy/LockSecurity.qml:480
+#, fuzzy
+msgid "Unlock the device using:"
+msgstr "Datgloi'r ffôn gyda:"
+
+#: plugins/security-privacy/LockSecurity.qml:487
+msgid "Swipe (no security)"
+msgstr "Trawiad (dim diogelwch)"
+
+#: plugins/security-privacy/PhoneLocking.qml:63
+msgid "Passphrase"
+msgstr "Cyfrinair"
+
+#: plugins/security-privacy/PageComponent.qml:39
+msgid "Security & Privacy"
+msgstr "Diogelwch a Phreifatrwydd"
+
+#: plugins/security-privacy/PageComponent.qml:141
+#: plugins/security-privacy/SimPin.qml:37
+#: plugins/security-privacy/SimPin.qml:398
+msgid "SIM PIN"
+msgstr "PIN SIM"
+
+#: plugins/security-privacy/PageComponent.qml:144
+#: plugins/security-privacy/PageComponent.qml:216
+msgid "On"
+msgstr "Ymlaen"
+
+#: plugins/security-privacy/PageComponent.qml:155
+msgid "Encryption"
+msgstr "Amgryptio"
+
+#: plugins/security-privacy/PageComponent.qml:165
+msgid ""
+"Encryption protects against access to phone data when the phone is connected "
+"to a PC or other device."
+msgstr ""
+"Bydd amgryptio yn eich diogelu rhag caniatáu mynediad i eraill wrth "
+"gysylltu'r ffôn i gyfrifiadur neu ddyfais arall."
+
+#: plugins/security-privacy/PageComponent.qml:170
+msgid "Privacy"
+msgstr "Preifatwydd"
+
+#: plugins/security-privacy/PageComponent.qml:174
+msgid "Stats on welcome screen"
+msgstr "Ystadegau ar y sgrîn groeso"
+
+#: plugins/security-privacy/PageComponent.qml:184
+msgid "Messages on welcome screen"
+msgstr "Negeseuon ar y sgrîn groeso"
+
+#: plugins/security-privacy/PhoneLocking.qml:61
+msgctxt "Unlock with swipe"
+msgid "None"
+msgstr "Dim"
+
+#: plugins/security-privacy/PhoneLocking.qml:62
+msgid "Passcode"
+msgstr "Cod cyfrinachol"
+
+#: plugins/security-privacy/PhoneLocking.qml:128
+msgid "Sleep locks immediately"
+msgstr "Cysgu'n cloi'n syth"
+
+#: plugins/security-privacy/PhoneLocking.qml:183
+#, fuzzy
+msgid "Turn on lock security to restrict access when the device is locked."
+msgstr "Troi diogelwch cloi ymlaen i gyfyngu mynediad pan mae'r ffôn ar glo."
+
+#: plugins/security-privacy/PhoneLocking.qml:184
+msgid "Other apps and functions will prompt you to unlock."
+msgstr "Bydd aps a ffwythiannau eraill yn holi chi i ddatgloi."
+
+#: plugins/security-privacy/SimPin.qml:48
+msgid "Change SIM PIN"
+msgstr "Newid PIN SIM"
+
+#: plugins/security-privacy/SimPin.qml:53
+#: plugins/security-privacy/SimPin.qml:219
+#, qt-format
+msgid "Incorrect PIN. %1 attempt remaining."
+msgid_plural "Incorrect PIN. %1 attempts remaining."
+msgstr[0] "PIN anghywir. %1 cynnig yn weddill."
+msgstr[1] "PIN anghywir. %1 cynnig yn weddill."
+msgstr[2] "PIN anghywir. %1 cynnig yn weddill."
+msgstr[3] "PIN anghywir. %1 cynnig yn weddill."
+
+#: plugins/security-privacy/SimPin.qml:58
+#: plugins/security-privacy/SimPin.qml:120
+#: plugins/security-privacy/SimPin.qml:224
+#: plugins/security-privacy/SimPin.qml:297
+#, fuzzy
+msgid "No more attempts allowed"
+msgstr "Hawl i %1 ymgais."
+
+#: plugins/security-privacy/SimPin.qml:93
+msgid "Current PIN:"
+msgstr "PIN Cyfredol:"
+
+#: plugins/security-privacy/SimPin.qml:115
+#: plugins/security-privacy/SimPin.qml:292
+#, qt-format
+msgid "%1 attempt allowed."
+msgid_plural "%1 attempts allowed."
+msgstr[0] "Hawl i %1 ymgais."
+msgstr[1] "Hawl i %1 ymgais."
+msgstr[2] "Hawl i %1 ymgais."
+msgstr[3] "Hawl i %1 ymgais."
+
+#: plugins/security-privacy/SimPin.qml:135
+msgid "Choose new PIN:"
+msgstr "Dewis PIN newydd:"
+
+#: plugins/security-privacy/SimPin.qml:146
+msgid "Confirm new PIN:"
+msgstr "Cadarnhau PIN newydd:"
+
+#: plugins/security-privacy/SimPin.qml:168
+msgid "PINs don't match. Try again."
+msgstr "PIN ddim yn cyfateb. Ceisiwch eto."
+
+#: plugins/security-privacy/SimPin.qml:213
+msgid "Enter SIM PIN"
+msgstr "Cyflwynwch PIN SIM"
+
+#: plugins/security-privacy/SimPin.qml:214
+msgid "Enter Previous SIM PIN"
+msgstr "Cyflwynwch PIN SIM blaenorol"
+
+#: plugins/security-privacy/SimPin.qml:334
+msgid "Unlock"
+msgstr "Datgloi"
+
+#: plugins/security-privacy/SimPin.qml:334
+msgid "Lock"
+msgstr "Cloi"
+
+#: plugins/security-privacy/SimPin.qml:413
+#, fuzzy
+msgid "Unlocked"
+msgstr "Datgloi"
+
+#: plugins/security-privacy/SimPin.qml:416
+msgid "Change PIN…"
+msgstr "Newid PIN..."
+
+#: plugins/security-privacy/SimPin.qml:427
+#, fuzzy
+msgid "Locked"
+msgstr "Cloi"
+
+#: plugins/security-privacy/SimPin.qml:431
+#, fuzzy
+msgid "Unlock…"
+msgstr "Datgloi"
+
+#: plugins/security-privacy/SimPin.qml:445
+#, fuzzy
+msgid ""
+"When a SIM PIN is set, it must be entered to access cellular services after "
+"restarting the device or swapping the SIM."
+msgstr ""
+"Pan fydd PIN SIM wedi'i osod rhaid ei gyflwyno i ddefnyddio'r ffôn wedi iddo "
+"ailgychwyn neu ar ôl newid y cerdyn SIM."
+
+#: plugins/security-privacy/SimPin.qml:449
+msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
+msgstr "Gall cyflwyno PIN sy'n anghywir gloi'r SIM yn barhaol."
+
+#: plugins/security-privacy/securityprivacy.cpp:404
+msgid "Incorrect passcode. Try again."
+msgstr "Cod cyfrinachol anghywir. Rhowch gynnig arall arni."
+
+#: plugins/security-privacy/securityprivacy.cpp:406
+msgid "Incorrect passphrase. Try again."
+msgstr "Cyfrinair anghywir. Rhowch gynnig arall arni."
+
+#: plugins/security-privacy/securityprivacy.cpp:409
+msgid "Could not set security mode"
+msgstr "Methu gosod modd diogelwch"
+
+#: plugins/security-privacy/securityprivacy.cpp:432
+msgid "Could not set security display hint"
+msgstr "Methu gosod dangos awgrym diogelwch"
+
+#: plugins/security-privacy/securityprivacy.cpp:446
+msgid "Authentication token manipulation error"
+msgstr "Gwall wrth drin y tocyn dilysu"
+
+#: plugins/security-privacy/AppAccess.qml:124
+msgid "Online Accounts…"
+msgstr ""
+
+#: plugins/security-privacy/Location.qml:176
+msgid "Using GPS only (less accurate)"
+msgstr ""
+
+#: plugins/security-privacy/Location.qml:177
+msgid "Using GPS"
+msgstr ""
+
+#: plugins/security-privacy/Location.qml:189
+#, qt-format
+msgid ""
+"Using GPS, anonymized Wi-Fi and cellular network info.<br>By selecting this "
+"option you accept the <a href='%1'>Nokia HERE terms and conditions</a>."
+msgstr ""
+
+#: plugins/security-privacy/Location.qml:190
+#, qt-format
+msgid ""
+"Using GPS and anonymized Wi-Fi info.<br>By selecting this option you accept "
+"the <a href='%1'>Nokia HERE terms and conditions</a>."
+msgstr ""
+
+#: plugins/security-privacy/Location.qml:196
+msgid "Not at all"
+msgstr ""
+
+#: plugins/security-privacy/Location.qml:215
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi and GPS to detect your rough location. Turning off location "
+#| "detection saves battery."
+msgid ""
+"Uses Wi-Fi and GPS to detect your rough location. Turning off location "
+"detection saves battery."
+msgstr ""
+"Defnyddio diwifr a GPS i ganfod eich lleoliad yn fras. Mae diffodd canfod "
+"lleoliad yn arbed batri."
+
+#: plugins/security-privacy/Location.qml:217
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi (currently off) and GPS to detect your rough location. Turning "
+#| "off location detection saves battery."
+msgid ""
+"Uses Wi-Fi (currently off) and GPS to detect your rough location. Turning "
+"off location detection saves battery."
+msgstr ""
+"Defnyddio diwifr (i ffwrdd ar hyn o bryd) a GPS i ganfod eich lleoliad yn "
+"fras. Mae diffodd canfod lleoliad yn arbed batri."
+
+#: plugins/security-privacy/Location.qml:219
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi, cell tower locations, and GPS to detect your rough location. "
+#| "Turning off location detection saves battery."
+msgid ""
+"Uses Wi-Fi, cell tower locations, and GPS to detect your rough location. "
+"Turning off location detection saves battery."
+msgstr ""
+"Defnyddio diwifr, lleoliad tyrau cellog a GPS i ganfod eich lleoliad yn "
+"fras. Mae diffodd canfod lleoliad yn arbed batri."
+
+#: plugins/security-privacy/Location.qml:221
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi, cell tower locations (no current cellular connection), and GPS "
+#| "to detect your rough location. Turning off location detection saves "
+#| "battery."
+msgid ""
+"Uses Wi-Fi, cell tower locations (no current cellular connection), and GPS "
+"to detect your rough location. Turning off location detection saves battery."
+msgstr ""
+"Defnyddio diwifr, lleoliad tyrau cellog (dim cysylltiad cellog ar hyn o "
+"bryd) a GPS i ganfod eich lleoliad yn fras. Mae diffodd canfod lleoliad yn "
+"arbed batri."
+
+#: plugins/security-privacy/Location.qml:223
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi (currently off), cell tower locations, and GPS to detect your "
+#| "rough location. Turning off location detection saves battery."
+msgid ""
+"Uses Wi-Fi (currently off), cell tower locations, and GPS to detect your "
+"rough location. Turning off location detection saves battery."
+msgstr ""
+"Defnyddio diwifr (i ffwrdd ar hyn o bryd), lleoliad tyrau cellog a GPS i "
+"ganfod eich lleoliad yn fras. Mae diffodd canfod lleoliad yn arbed batri."
+
+#: plugins/security-privacy/Location.qml:225
+#, fuzzy
+#| msgid ""
+#| "Uses WiFi (currently off), cell tower locations (no current cellular "
+#| "connection), and GPS to detect your rough location. Turning off location "
+#| "detection saves battery."
+msgid ""
+"Uses Wi-Fi (currently off), cell tower locations (no current cellular "
+"connection), and GPS to detect your rough location. Turning off location "
+"detection saves battery."
+msgstr ""
+"Defnyddio diwifr (i ffwrdd ar hyn o bryd), lleoliad tyrau cellog (dim "
+"cysylltiad cellog ar hyn o bryd) a GPS i ganfod eich lleoliad yn fras. Mae "
+"diffodd canfod lleoliad yn arbed batri."
+
+#: plugins/security-privacy/LockSecurity.qml:488
+#, fuzzy
+#| msgid "Passcode"
+msgid "Passcode..."
+msgstr "Cod cyfrinachol"
+
+#: plugins/security-privacy/LockSecurity.qml:489
+#, fuzzy
+#| msgid "Passphrase"
+msgid "Passphrase..."
+msgstr "Cyfrinair"
+
+#: plugins/security-privacy/LockSecurity.qml:538
+msgid "Biometrics:"
+msgstr ""
+
+#: plugins/security-privacy/LockSecurity.qml:543
+#: plugins/security-privacy/PhoneLocking.qml:64
+msgid "Fingerprint"
+msgstr ""
+
+#: plugins/security-privacy/LockSecurity.qml:546
+msgid "No fingerprints set"
+msgstr ""
+
+#: plugins/security-privacy/LockSecurity.qml:563
+msgid "Fingerprint can only be used with passcode or password unlock method"
+msgstr ""
+
+#: plugins/security-privacy/LockSecurity.qml:567
+msgid "Fingerprint ID"
+msgstr ""
+
+#: plugins/security-privacy/PageComponent.qml:131
+#: plugins/security-privacy/PhoneLocking.qml:33
+msgid "Locking and unlocking"
+msgstr ""
+
+#: plugins/security-privacy/PhoneLocking.qml:134
+#, fuzzy
+#| msgid "When locked, allow:"
+msgid "When locked:"
+msgstr "Pan fydd ar glo, caniatáu"
+
+#: plugins/security-privacy/PhoneLocking.qml:140
+#, fuzzy
+#| msgid "Launcher"
+msgid "Allow Launcher"
+msgstr "Lansiwr"
+
+#: plugins/security-privacy/PhoneLocking.qml:154
+#, fuzzy
+#| msgid "Notifications and quick settings"
+msgid "Allow quick settings"
+msgstr "Hysbysiadau a gosodiadau cyflym"
+
+#: plugins/security-privacy/PhoneLocking.qml:168
+msgid "Hide notifications content"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:12
+#: plugins/security-privacy/PincodePrompts.qml:17
+#, fuzzy
+#| msgid "4-digit passcode"
+msgid "Digits passcode"
+msgstr "Cod 4 rhif"
+
+#: plugins/security-privacy/PincodePrompts.qml:29
+msgid "edit"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Default keyboard input"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Keyboard prompt"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Circle pattern"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Click or swipe on digits to unlock"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:78
+msgid "Select pin code prompt:"
+msgstr ""
+
+#: plugins/security-privacy/here-terms.qml:25
+msgid "Nokia HERE"
+msgstr ""
+
 #~ msgid "Message received"
 #~ msgstr "Derbyn neges"
 
@@ -3095,9 +3636,6 @@ msgstr "cudd"
 #~ msgid "Some calls"
 #~ msgstr "Galwadau ffôn:"
 
-#~ msgid "Off"
-#~ msgstr "I ffwrdd"
-
 #~ msgid "Forward to"
 #~ msgstr "Ymlaen at"
 
@@ -3131,51 +3669,6 @@ msgstr "cudd"
 
 #~ msgid "SIM"
 #~ msgstr "SIM"
-
-#, fuzzy
-#~ msgid "App permissions"
-#~ msgstr "caniatâd"
-
-#, fuzzy
-#~ msgid "Apps that you have granted access to:"
-#~ msgstr "Aps sydd wedi eu caniatâu ac wedi ceisio mynediad at:"
-
-#~ msgid "Apps that have requested access to your camera"
-#~ msgstr "Aps sydd wedi ceisio mynediad i'ch camera"
-
-#, fuzzy
-#~ msgid "Apps that have requested access to your location"
-#~ msgstr "Aps sydd wedi ceisio mynediad i'ch meic"
-
-#, fuzzy
-#~ msgid "Microphone"
-#~ msgstr "ffôn"
-
-#, fuzzy
-#~ msgid "Apps that have requested access to your microphone"
-#~ msgstr "Aps sydd wedi ceisio mynediad i'ch meic"
-
-#, qt-format
-#~ msgid "%1/%2"
-#~ msgstr "%1/%2"
-
-#~ msgid "0"
-#~ msgstr "0"
-
-#, fuzzy
-#~ msgid "Apps may also request access to online accounts."
-#~ msgstr "Aps sydd wedi ceisio mynediad i'ch meic"
-
-#, fuzzy
-#~ msgid "Let the device detect your location:"
-#~ msgstr "Aps sydd wedi ceisio mynediad i'ch meic"
-
-#~ msgid ""
-#~ "Uses GPS to detect your rough location. When off, GPS turns off to save "
-#~ "battery."
-#~ msgstr ""
-#~ "Defnyddio GPS i ganfod eich lleoliad yn fras. Pan fydd i ffwrdd bydd GPS "
-#~ "yn diffodd i arbed batri."
 
 #~ msgid ""
 #~ "Uses WiFi and GPS to detect your rough location. Turning off location "
@@ -3223,68 +3716,8 @@ msgstr "cudd"
 #~ "cysylltiad cellog ar hyn o bryd) a GPS i ganfod eich lleoliad yn fras. "
 #~ "Mae diffodd canfod lleoliad yn arbed batri."
 
-#, fuzzy
-#~ msgid "Let apps access this location:"
-#~ msgstr "Caniatáu mynediad at leoliad:"
-
-#, fuzzy
-#~ msgid "None requested"
-#~ msgstr "Heb ganfod dim"
-
-#~ msgid "Change passcode…"
-#~ msgstr "Newid cod cyfrinachol..."
-
-#~ msgid "Change passphrase…"
-#~ msgstr "Newid cyfrinair..."
-
-#~ msgid "Switch to swipe"
-#~ msgstr "Newid i drawio"
-
-#~ msgid "Switch to passcode"
-#~ msgstr "Newid i god cyfrinachol"
-
-#~ msgid "Switch to passphrase"
-#~ msgstr "Newid i gyfrinair"
-
-#~ msgid "Existing passcode"
-#~ msgstr "Cod cyfrinachol cyfredol"
-
-#~ msgid "Existing passphrase"
-#~ msgstr "Cyfrinair cyfredol"
-
-#~ msgid "Choose passcode"
-#~ msgstr "Dewis cod cyfrinachol"
-
-#~ msgid "Choose passphrase"
-#~ msgstr "Dewis cyfrinair"
-
-#~ msgid "Confirm passcode"
-#~ msgstr "Cadarnhau cod cyfrinachol"
-
-#~ msgid "Confirm passphrase"
-#~ msgstr "Cadarnhau cyfrinair"
-
-#~ msgid "Those passcodes don't match. Try again."
-#~ msgstr "Dyw'r codau cyfrinachol ddim yn cyfateb. Ceisiwch eto."
-
-#~ msgid "Those passphrases don't match. Try again."
-#~ msgstr "Dyw'r cyfrineiriau ddim yn cyfateb. Ceisiwch eto"
-
-#~ msgid "Unset"
-#~ msgstr "Dadosod"
-
-#, fuzzy
-#~ msgid "Unlock the device using:"
-#~ msgstr "Datgloi'r ffôn gyda:"
-
-#~ msgid "Swipe (no security)"
-#~ msgstr "Trawiad (dim diogelwch)"
-
 #~ msgid "4-digit passcode"
 #~ msgstr "Cod 4 rhif"
-
-#~ msgid "Passphrase"
-#~ msgstr "Cyfrinair"
 
 #~ msgid "Swipe (no security)… "
 #~ msgstr "Trawiad (dim diogelwch)… "
@@ -3295,136 +3728,17 @@ msgstr "cudd"
 #~ msgid "Passphrase…"
 #~ msgstr "Cyfrinair"
 
-#~ msgid "Security & Privacy"
-#~ msgstr "Diogelwch a Phreifatrwydd"
-
 #~ msgid "Phone and Internet"
 #~ msgstr "Ffôn a Rhyngrwyd"
 
 #~ msgid "Phone only"
 #~ msgstr "Ffôn yn unig"
 
-#~ msgid "SIM PIN"
-#~ msgstr "PIN SIM"
-
-#~ msgid "On"
-#~ msgstr "Ymlaen"
-
-#~ msgid "Encryption"
-#~ msgstr "Amgryptio"
-
-#~ msgid ""
-#~ "Encryption protects against access to phone data when the phone is "
-#~ "connected to a PC or other device."
-#~ msgstr ""
-#~ "Bydd amgryptio yn eich diogelu rhag caniatáu mynediad i eraill wrth "
-#~ "gysylltu'r ffôn i gyfrifiadur neu ddyfais arall."
-
-#~ msgid "Privacy"
-#~ msgstr "Preifatwydd"
-
-#~ msgid "Stats on welcome screen"
-#~ msgstr "Ystadegau ar y sgrîn groeso"
-
-#~ msgid "Messages on welcome screen"
-#~ msgstr "Negeseuon ar y sgrîn groeso"
-
-#~ msgctxt "Unlock with swipe"
-#~ msgid "None"
-#~ msgstr "Dim"
-
-#~ msgid "Passcode"
-#~ msgstr "Cod cyfrinachol"
-
-#~ msgid "Sleep locks immediately"
-#~ msgstr "Cysgu'n cloi'n syth"
-
 #~ msgid "When locked, allow:"
 #~ msgstr "Pan fydd ar glo, caniatáu"
 
 #~ msgid "Notifications and quick settings"
 #~ msgstr "Hysbysiadau a gosodiadau cyflym"
-
-#, fuzzy
-#~ msgid "Turn on lock security to restrict access when the device is locked."
-#~ msgstr ""
-#~ "Troi diogelwch cloi ymlaen i gyfyngu mynediad pan mae'r ffôn ar glo."
-
-#~ msgid "Other apps and functions will prompt you to unlock."
-#~ msgstr "Bydd aps a ffwythiannau eraill yn holi chi i ddatgloi."
-
-#~ msgid "Change SIM PIN"
-#~ msgstr "Newid PIN SIM"
-
-#, qt-format
-#~ msgid "Incorrect PIN. %1 attempt remaining."
-#~ msgid_plural "Incorrect PIN. %1 attempts remaining."
-#~ msgstr[0] "PIN anghywir. %1 cynnig yn weddill."
-#~ msgstr[1] "PIN anghywir. %1 cynnig yn weddill."
-#~ msgstr[2] "PIN anghywir. %1 cynnig yn weddill."
-#~ msgstr[3] "PIN anghywir. %1 cynnig yn weddill."
-
-#, fuzzy
-#~ msgid "No more attempts allowed"
-#~ msgstr "Hawl i %1 ymgais."
-
-#~ msgid "Current PIN:"
-#~ msgstr "PIN Cyfredol:"
-
-#, qt-format
-#~ msgid "%1 attempt allowed."
-#~ msgid_plural "%1 attempts allowed."
-#~ msgstr[0] "Hawl i %1 ymgais."
-#~ msgstr[1] "Hawl i %1 ymgais."
-#~ msgstr[2] "Hawl i %1 ymgais."
-#~ msgstr[3] "Hawl i %1 ymgais."
-
-#~ msgid "Choose new PIN:"
-#~ msgstr "Dewis PIN newydd:"
-
-#~ msgid "Confirm new PIN:"
-#~ msgstr "Cadarnhau PIN newydd:"
-
-#~ msgid "PINs don't match. Try again."
-#~ msgstr "PIN ddim yn cyfateb. Ceisiwch eto."
-
-#~ msgid "Enter SIM PIN"
-#~ msgstr "Cyflwynwch PIN SIM"
-
-#~ msgid "Enter Previous SIM PIN"
-#~ msgstr "Cyflwynwch PIN SIM blaenorol"
-
-#~ msgid "Unlock"
-#~ msgstr "Datgloi"
-
-#~ msgid "Lock"
-#~ msgstr "Cloi"
-
-#, fuzzy
-#~ msgid "Unlocked"
-#~ msgstr "Datgloi"
-
-#~ msgid "Change PIN…"
-#~ msgstr "Newid PIN..."
-
-#, fuzzy
-#~ msgid "Locked"
-#~ msgstr "Cloi"
-
-#, fuzzy
-#~ msgid "Unlock…"
-#~ msgstr "Datgloi"
-
-#, fuzzy
-#~ msgid ""
-#~ "When a SIM PIN is set, it must be entered to access cellular services "
-#~ "after restarting the device or swapping the SIM."
-#~ msgstr ""
-#~ "Pan fydd PIN SIM wedi'i osod rhaid ei gyflwyno i ddefnyddio'r ffôn wedi "
-#~ "iddo ailgychwyn neu ar ôl newid y cerdyn SIM."
-
-#~ msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
-#~ msgstr "Gall cyflwyno PIN sy'n anghywir gloi'r SIM yn barhaol."
 
 #~ msgid "Hour"
 #~ msgstr "Awr"
@@ -3592,21 +3906,6 @@ msgstr "cudd"
 
 #~ msgid "Updates available"
 #~ msgstr "Diweddariadau ar gael"
-
-#~ msgid "Incorrect passcode. Try again."
-#~ msgstr "Cod cyfrinachol anghywir. Rhowch gynnig arall arni."
-
-#~ msgid "Incorrect passphrase. Try again."
-#~ msgstr "Cyfrinair anghywir. Rhowch gynnig arall arni."
-
-#~ msgid "Could not set security mode"
-#~ msgstr "Methu gosod modd diogelwch"
-
-#~ msgid "Could not set security display hint"
-#~ msgstr "Methu gosod dangos awgrym diogelwch"
-
-#~ msgid "Authentication token manipulation error"
-#~ msgstr "Gwall wrth drin y tocyn dilysu"
 
 #~ msgid "There's an updated system image."
 #~ msgstr "Mae delwedd system mwy diweddar."

@@ -59,7 +59,8 @@ msgstr ""
 "Inserire un codice o una frase segreta per utilizzare la modalità "
 "sviluppatore."
 
-#: plugins/about/DevMode.qml:115
+#: plugins/about/DevMode.qml:115 plugins/security-privacy/LockSecurity.qml:38
+#: plugins/security-privacy/PhoneLocking.qml:67
 msgid "Lock security"
 msgstr "Sicurezza di blocco"
 
@@ -121,6 +122,8 @@ msgstr "Ultimo aggiornamento"
 #: plugins/about/PageComponent.qml:182 plugins/battery/PageComponent.qml:351
 #: plugins/battery/PageComponent.qml:369 plugins/battery/SleepValues.qml:116
 #: plugins/wifi/NetworkDetails.qml:67
+#: plugins/security-privacy/PhoneLocking.qml:97
+#: plugins/security-privacy/PhoneLocking.qml:115
 msgid "Never"
 msgstr "Mai"
 
@@ -269,6 +272,9 @@ msgstr "Titolo sconosciuto"
 #: plugins/reset/EraseEverything.qml:55 plugins/reset/ResetAllSettings.qml:39
 #: plugins/reset/ResetLauncherHome.qml:56 plugins/time-date/TimePicker.qml:76
 #: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:887
+#: plugins/security-privacy/LockSecurity.qml:365
+#: plugins/security-privacy/SimPin.qml:179
+#: plugins/security-privacy/SimPin.qml:318
 msgid "Cancel"
 msgstr "Annulla"
 
@@ -341,6 +347,7 @@ msgid "Preview"
 msgstr "Anteprima"
 
 #: plugins/background/Preview.qml:58 plugins/time-date/TimePicker.qml:85
+#: plugins/security-privacy/LockSecurity.qml:386
 msgid "Set"
 msgstr "Imposta"
 
@@ -434,15 +441,18 @@ msgid "Display brightness"
 msgstr "Luminosità display"
 
 #: plugins/battery/PageComponent.qml:346
+#: plugins/security-privacy/PhoneLocking.qml:91
 msgid "Lock when idle"
 msgstr "Blocca quando inattivo"
 
 #: plugins/battery/PageComponent.qml:346
+#: plugins/security-privacy/PhoneLocking.qml:92
 msgid "Sleep when idle"
 msgstr "Sospendi quando inattivo"
 
 #. TRANSLATORS: %1 is the number of seconds
 #: plugins/battery/PageComponent.qml:354
+#: plugins/security-privacy/PhoneLocking.qml:100
 #, qt-format
 msgid "After %1 second"
 msgid_plural "After %1 seconds"
@@ -455,6 +465,8 @@ msgstr[1] "Dopo %1 secondi"
 #: plugins/battery/SleepValues.qml:93 plugins/battery/SleepValues.qml:97
 #: plugins/battery/SleepValues.qml:101 plugins/battery/SleepValues.qml:105
 #: plugins/battery/SleepValues.qml:109 plugins/battery/SleepValues.qml:113
+#: plugins/security-privacy/PhoneLocking.qml:104
+#: plugins/security-privacy/PhoneLocking.qml:112
 #, qt-format
 msgid "After %1 minute"
 msgid_plural "After %1 minutes"
@@ -622,6 +634,7 @@ msgid "Printer"
 msgstr "Stampante"
 
 #: plugins/bluetooth/DevicePage.qml:61
+#: plugins/security-privacy/AppAccess.qml:76
 msgid "Camera"
 msgstr "Fotocamera"
 
@@ -869,6 +882,8 @@ msgid "Starting the hotspot will turn on Wi-Fi."
 msgstr "Attivando l'hotspot si accenderà il Wi-Fi."
 
 #: plugins/hotspot/HotspotSetup.qml:249
+#: plugins/security-privacy/LockSecurity.qml:384
+#: plugins/security-privacy/SimPin.qml:187
 msgid "Change"
 msgstr "Modifica"
 
@@ -925,6 +940,7 @@ msgstr "Lingua"
 
 #: plugins/language/DisplayLanguage.qml:55
 #: plugins/printing/AddPrinterDetails.qml:44
+#: plugins/security-privacy/PincodePrompts.qml:22
 msgid "Back"
 msgstr "Indietro"
 
@@ -1404,6 +1420,9 @@ msgstr "Opzionale"
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
+#: plugins/security-privacy/AppAccess.qml:82
+#: plugins/security-privacy/Location.qml:35
+#: plugins/security-privacy/PageComponent.qml:208
 msgid "Location"
 msgstr "Posizione"
 
@@ -1946,6 +1965,7 @@ msgid "SSID"
 msgstr "SSID"
 
 #: plugins/wifi/OtherNetwork.qml:305
+#: plugins/security-privacy/PageComponent.qml:125
 msgid "Security"
 msgstr "Sicurezza"
 
@@ -2819,6 +2839,487 @@ msgstr "WiFi"
 msgid "hidden"
 msgstr "nascosto"
 
+#: plugins/security-privacy/PageComponent.qml:148
+#: plugins/security-privacy/PageComponent.qml:216
+msgid "Off"
+msgstr "Disattivato"
+
+#: plugins/security-privacy/AppAccess.qml:30
+#: plugins/security-privacy/PageComponent.qml:227
+msgid "App permissions"
+msgstr "Permessi delle app"
+
+#: plugins/security-privacy/AppAccess.qml:70
+msgid "Apps that you have granted access to:"
+msgstr "App a cui si è consentito di accedere a:"
+
+#: plugins/security-privacy/AppAccess.qml:77
+msgid "Apps that have requested access to your camera"
+msgstr "App che hanno richiesto di accedere alla fotocamera"
+
+#: plugins/security-privacy/AppAccess.qml:83
+msgid "Apps that have requested access to your location"
+msgstr "App che hanno richiesto di accedere alla posizione"
+
+#: plugins/security-privacy/AppAccess.qml:88
+msgid "Microphone"
+msgstr "Microfono"
+
+#: plugins/security-privacy/AppAccess.qml:89
+msgid "Apps that have requested access to your microphone"
+msgstr "App che hanno richiesto di accedere al microfono"
+
+#: plugins/security-privacy/AppAccess.qml:103
+#, qt-format
+msgid "%1/%2"
+msgstr "%1/%2"
+
+#: plugins/security-privacy/AppAccess.qml:104
+msgid "0"
+msgstr "0"
+
+#: plugins/security-privacy/AppAccess.qml:119
+msgid "Apps may also request access to online accounts."
+msgstr "Le App potrebbero anche richiedere accesso agli account online."
+
+#: plugins/security-privacy/AppAccess.qml:124
+msgid "Online Accounts…"
+msgstr "Account online…"
+
+#: plugins/security-privacy/here-terms.qml:25
+msgid "Nokia HERE"
+msgstr "Nokia HERE"
+
+#: plugins/security-privacy/Location.qml:97
+msgid "Let the device detect your location:"
+msgstr "Permettere al dispositivo di identificare la tua ubicazione:"
+
+#: plugins/security-privacy/Location.qml:176
+msgid "Using GPS only (less accurate)"
+msgstr "Usa solo il GPS (meno preciso)"
+
+#: plugins/security-privacy/Location.qml:177
+msgid "Using GPS"
+msgstr "Usando il GPS"
+
+#: plugins/security-privacy/Location.qml:189
+#, fuzzy, qt-format
+msgid ""
+"Using GPS, anonymized Wi-Fi and cellular network info.<br>By selecting this "
+"option you accept the <a href='%1'>Nokia HERE terms and conditions</a>."
+msgstr ""
+"Usando il GPS e informazioni anonime dalle reti Wi-Fi e cellulare. <br>\n"
+"Selezionando questa opzione accetti <a href='%1'> termini e condizioni di "
+"Nokia HERE</a>.\n"
+
+#: plugins/security-privacy/Location.qml:190
+#, qt-format
+msgid ""
+"Using GPS and anonymized Wi-Fi info.<br>By selecting this option you accept "
+"the <a href='%1'>Nokia HERE terms and conditions</a>."
+msgstr ""
+"Usando il GPS e informazioni anonime dalle reti Wi-Fi. <br>Selezionando "
+"questa opzione accetti <a href='%1'> termini e condizioni di Nokia HERE</a>."
+
+#: plugins/security-privacy/Location.qml:196
+msgid "Not at all"
+msgstr "No a tutto"
+
+#: plugins/security-privacy/Location.qml:213
+msgid ""
+"Uses GPS to detect your rough location. When off, GPS turns off to save "
+"battery."
+msgstr ""
+"Usare il GPS per rilevare la posizione approssimata. Se disattivata, il GPS "
+"sarà spento per risparmiare batteria."
+
+#: plugins/security-privacy/Location.qml:232
+msgid "Let apps access this location:"
+msgstr "Consentire accesso delle app all'ubicazione:"
+
+#: plugins/security-privacy/Location.qml:255
+msgid "None requested"
+msgstr "Nessuno richiesto"
+
+#: plugins/security-privacy/LockSecurity.qml:137
+#: plugins/security-privacy/LockSecurity.qml:516
+msgid "Change passcode…"
+msgstr "Cambia codice…"
+
+#: plugins/security-privacy/LockSecurity.qml:139
+#: plugins/security-privacy/LockSecurity.qml:517
+msgid "Change passphrase…"
+msgstr "Cambia la frase segreta…"
+
+#: plugins/security-privacy/LockSecurity.qml:146
+msgid "Switch to swipe"
+msgstr "Usa scorrimento"
+
+#: plugins/security-privacy/LockSecurity.qml:148
+msgid "Switch to passcode"
+msgstr "Usa codice"
+
+#: plugins/security-privacy/LockSecurity.qml:150
+msgid "Switch to passphrase"
+msgstr "Usa la frase segreta"
+
+#: plugins/security-privacy/LockSecurity.qml:159
+msgid "Existing passcode"
+msgstr "Codice esistente"
+
+#: plugins/security-privacy/LockSecurity.qml:161
+msgid "Existing passphrase"
+msgstr "Frase segreta esistente"
+
+#: plugins/security-privacy/LockSecurity.qml:231
+msgid "Choose passcode"
+msgstr "Scegli codice"
+
+#: plugins/security-privacy/LockSecurity.qml:233
+msgid "Choose passphrase"
+msgstr "Scegli frase segreta"
+
+#: plugins/security-privacy/LockSecurity.qml:291
+msgid "Confirm passcode"
+msgstr "Conferma codice"
+
+#: plugins/security-privacy/LockSecurity.qml:293
+msgid "Confirm passphrase"
+msgstr "Conferma frase segreta"
+
+#: plugins/security-privacy/LockSecurity.qml:348
+msgid "Those passcodes don't match. Try again."
+msgstr "I codici inseriti non corrispondono. Provare di nuovo."
+
+#: plugins/security-privacy/LockSecurity.qml:351
+msgid "Those passphrases don't match. Try again."
+msgstr "Le frasi segrete non corrispondono. Provare di nuovo."
+
+#: plugins/security-privacy/LockSecurity.qml:381
+msgid "Unset"
+msgstr "Azzera"
+
+#: plugins/security-privacy/LockSecurity.qml:480
+msgid "Unlock the device using:"
+msgstr "Sblocca il dispositivo usando:"
+
+#: plugins/security-privacy/LockSecurity.qml:487
+msgid "Swipe (no security)"
+msgstr "Scorrimento (nessuna sicurezza)"
+
+#: plugins/security-privacy/PhoneLocking.qml:63
+msgid "Passphrase"
+msgstr "Frase segreta"
+
+#: plugins/security-privacy/LockSecurity.qml:543
+#: plugins/security-privacy/PhoneLocking.qml:64
+msgid "Fingerprint"
+msgstr "Impronta digitale"
+
+#: plugins/security-privacy/PageComponent.qml:39
+msgid "Security & Privacy"
+msgstr "Sicurezza e privacy"
+
+#: plugins/security-privacy/LockSecurity.qml:567
+msgid "Fingerprint ID"
+msgstr "ID impronta"
+
+#: plugins/security-privacy/PageComponent.qml:131
+#: plugins/security-privacy/PhoneLocking.qml:33
+msgid "Locking and unlocking"
+msgstr "Blocco e sblocco"
+
+#: plugins/security-privacy/PageComponent.qml:141
+#: plugins/security-privacy/SimPin.qml:37
+#: plugins/security-privacy/SimPin.qml:398
+msgid "SIM PIN"
+msgstr "PIN della SIM"
+
+#: plugins/security-privacy/PageComponent.qml:144
+#: plugins/security-privacy/PageComponent.qml:216
+msgid "On"
+msgstr "Attivato"
+
+#: plugins/security-privacy/PageComponent.qml:155
+msgid "Encryption"
+msgstr "Cifratura"
+
+#: plugins/security-privacy/PageComponent.qml:165
+msgid ""
+"Encryption protects against access to phone data when the phone is connected "
+"to a PC or other device."
+msgstr ""
+"La cifratura protegge l'accesso ai dati del telefono quando viene connesso a "
+"un PC o a un altro dispositivo."
+
+#: plugins/security-privacy/PageComponent.qml:170
+msgid "Privacy"
+msgstr "Privacy"
+
+#: plugins/security-privacy/PageComponent.qml:174
+msgid "Stats on welcome screen"
+msgstr "Statistiche sulla schermata di accesso"
+
+#: plugins/security-privacy/PageComponent.qml:184
+msgid "Messages on welcome screen"
+msgstr "Messaggi sulla schermata di accesso"
+
+#: plugins/security-privacy/PhoneLocking.qml:61
+msgctxt "Unlock with swipe"
+msgid "None"
+msgstr "Nessuno"
+
+#: plugins/security-privacy/PhoneLocking.qml:62
+#, fuzzy
+msgid "Passcode"
+msgstr ""
+"Codice\n"
+
+#: plugins/security-privacy/PhoneLocking.qml:128
+msgid "Sleep locks immediately"
+msgstr "Blocca immediatamente alla sospensione"
+
+#: plugins/security-privacy/PhoneLocking.qml:183
+msgid "Turn on lock security to restrict access when the device is locked."
+msgstr ""
+"Attivare il blocco di sicurezza per limitare l'accesso quando il dispositivo "
+"è bloccato."
+
+#: plugins/security-privacy/PhoneLocking.qml:184
+msgid "Other apps and functions will prompt you to unlock."
+msgstr "Altre applicazioni e funzioni richiederanno lo sblocco."
+
+#: plugins/security-privacy/SimPin.qml:48
+msgid "Change SIM PIN"
+msgstr "Cambia PIN SIM"
+
+#: plugins/security-privacy/SimPin.qml:53
+#: plugins/security-privacy/SimPin.qml:219
+#, qt-format
+msgid "Incorrect PIN. %1 attempt remaining."
+msgid_plural "Incorrect PIN. %1 attempts remaining."
+msgstr[0] "PIN errato. %1 tentativo rimasto."
+msgstr[1] "PIN errato. %1 tentativi rimasti."
+
+#: plugins/security-privacy/SimPin.qml:58
+#: plugins/security-privacy/SimPin.qml:120
+#: plugins/security-privacy/SimPin.qml:224
+#: plugins/security-privacy/SimPin.qml:297
+msgid "No more attempts allowed"
+msgstr "Nessun altro tentativo disponibile"
+
+#: plugins/security-privacy/SimPin.qml:93
+msgid "Current PIN:"
+msgstr "PIN attuale:"
+
+#: plugins/security-privacy/SimPin.qml:115
+#: plugins/security-privacy/SimPin.qml:292
+#, qt-format
+msgid "%1 attempt allowed."
+msgid_plural "%1 attempts allowed."
+msgstr[0] "%1 tentativo consentito."
+msgstr[1] "%1 tentativi consentiti."
+
+#: plugins/security-privacy/SimPin.qml:135
+msgid "Choose new PIN:"
+msgstr "Scegliere il nuovo PIN:"
+
+#: plugins/security-privacy/SimPin.qml:146
+msgid "Confirm new PIN:"
+msgstr "Confermare il nuovo PIN:"
+
+#: plugins/security-privacy/SimPin.qml:168
+msgid "PINs don't match. Try again."
+msgstr "I PIN non corrispondono. Riprovare."
+
+#: plugins/security-privacy/SimPin.qml:213
+msgid "Enter SIM PIN"
+msgstr "Inserire il PIN della SIM"
+
+#: plugins/security-privacy/SimPin.qml:214
+msgid "Enter Previous SIM PIN"
+msgstr "Inserire il precedente PIN della SIM"
+
+#: plugins/security-privacy/SimPin.qml:334
+msgid "Unlock"
+msgstr "Sblocca"
+
+#: plugins/security-privacy/SimPin.qml:334
+msgid "Lock"
+msgstr "Blocca"
+
+#: plugins/security-privacy/SimPin.qml:413
+msgid "Unlocked"
+msgstr "Sbloccato"
+
+#: plugins/security-privacy/SimPin.qml:416
+msgid "Change PIN…"
+msgstr "Modifica PIN…"
+
+#: plugins/security-privacy/SimPin.qml:427
+msgid "Locked"
+msgstr "Bloccato"
+
+#: plugins/security-privacy/SimPin.qml:431
+msgid "Unlock…"
+msgstr "Sblocca…"
+
+#: plugins/security-privacy/SimPin.qml:445
+msgid ""
+"When a SIM PIN is set, it must be entered to access cellular services after "
+"restarting the device or swapping the SIM."
+msgstr ""
+"Quando è impostato un PIN della SIM, è necessario inserirlo per accedere ai "
+"servizi del cellulare dopo il riavvio del dispositivo o il cambio della SIM."
+
+#: plugins/security-privacy/SimPin.qml:449
+msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
+msgstr ""
+"L'inserimento ripetuto di un PIN non corretto può bloccare in modo "
+"permanente la SIM."
+
+#: plugins/security-privacy/securityprivacy.cpp:404
+msgid "Incorrect passcode. Try again."
+msgstr "Codice errato. Riprovare."
+
+#: plugins/security-privacy/securityprivacy.cpp:406
+msgid "Incorrect passphrase. Try again."
+msgstr "Frase segreta non corretta. Riprovare."
+
+#: plugins/security-privacy/securityprivacy.cpp:409
+msgid "Could not set security mode"
+msgstr "Impossibile impostare la modalità di sicurezza"
+
+#: plugins/security-privacy/securityprivacy.cpp:432
+msgid "Could not set security display hint"
+msgstr "Impossibile impostare la visualizzazione del suggerimento di sicurezza"
+
+#: plugins/security-privacy/securityprivacy.cpp:446
+msgid "Authentication token manipulation error"
+msgstr "Errore di manipolazione del token di autenticazione"
+
+#: plugins/security-privacy/Location.qml:215
+msgid ""
+"Uses Wi-Fi and GPS to detect your rough location. Turning off location "
+"detection saves battery."
+msgstr ""
+"Utilizza Wi-Fi e GPS per rilevare la tua posizione approssimativa. Spegnere "
+"il rilevamento della posizione per risparmiare batteria."
+
+#: plugins/security-privacy/Location.qml:217
+msgid ""
+"Uses Wi-Fi (currently off) and GPS to detect your rough location. Turning "
+"off location detection saves battery."
+msgstr ""
+"Utilizza il Wi-Fi (attualmente disattivato) e il GPS per rilevare la tua "
+"posizione approssimativa. Spegnere il rilevamento della posizione per "
+"risparmiare batteria."
+
+#: plugins/security-privacy/Location.qml:219
+msgid ""
+"Uses Wi-Fi, cell tower locations, and GPS to detect your rough location. "
+"Turning off location detection saves battery."
+msgstr ""
+"Utilizza Wi-Fi, posizioni dei ripetitori cellulari e GPS per rilevare la tua "
+"posizione approssimativa. Spegnere il rilevamento della posizione per "
+"risparmiare batteria."
+
+#: plugins/security-privacy/Location.qml:221
+msgid ""
+"Uses Wi-Fi, cell tower locations (no current cellular connection), and GPS "
+"to detect your rough location. Turning off location detection saves battery."
+msgstr ""
+"Utilizza Wi-Fi, posizioni dei ripetitori cellulari (nessuna connessione "
+"cellulare attuale) e GPS per rilevare la tua posizione approssimativa. "
+"Spegnere il rilevamento della posizione per risparmiare batteria."
+
+#: plugins/security-privacy/Location.qml:223
+msgid ""
+"Uses Wi-Fi (currently off), cell tower locations, and GPS to detect your "
+"rough location. Turning off location detection saves battery."
+msgstr ""
+"Utilizza il Wi-Fi (attualmente disattivato), le posizioni dei ripetitori "
+"cellulari e il GPS per rilevare la tua posizione approssimativa. Spegnere il "
+"rilevamento della posizione per risparmiare batteria."
+
+#: plugins/security-privacy/Location.qml:225
+msgid ""
+"Uses Wi-Fi (currently off), cell tower locations (no current cellular "
+"connection), and GPS to detect your rough location. Turning off location "
+"detection saves battery."
+msgstr ""
+"Utilizza il Wi-Fi (attualmente disattivato), le posizioni dei ripetitori "
+"cellulari (nessuna connessione cellulare attuale) e il GPS per rilevare la "
+"tua posizione approssimativa. Spegnere il rilevamento della posizione per "
+"risparmiare batteria."
+
+#: plugins/security-privacy/LockSecurity.qml:488
+msgid "Passcode..."
+msgstr "Codice di accesso..."
+
+#: plugins/security-privacy/LockSecurity.qml:489
+msgid "Passphrase..."
+msgstr "Frase d'accesso..."
+
+#: plugins/security-privacy/LockSecurity.qml:538
+msgid "Biometrics:"
+msgstr "Biometrica:"
+
+#: plugins/security-privacy/LockSecurity.qml:546
+msgid "No fingerprints set"
+msgstr "Nessuna impronta digitale impostata"
+
+#: plugins/security-privacy/LockSecurity.qml:563
+msgid "Fingerprint can only be used with passcode or password unlock method"
+msgstr ""
+"L'impronta digitale può essere utilizzata solo con il metodo di sblocco con "
+"passcode o password"
+
+#: plugins/security-privacy/PhoneLocking.qml:134
+msgid "When locked:"
+msgstr "Quando bloccato:"
+
+#: plugins/security-privacy/PhoneLocking.qml:140
+msgid "Allow Launcher"
+msgstr "Consenti Lanciatore"
+
+#: plugins/security-privacy/PhoneLocking.qml:154
+msgid "Allow quick settings"
+msgstr "Consenti impostazioni rapide"
+
+#: plugins/security-privacy/PhoneLocking.qml:168
+msgid "Hide notifications content"
+msgstr "Nascondi il contenuto delle notifiche"
+
+#: plugins/security-privacy/PincodePrompts.qml:12
+#: plugins/security-privacy/PincodePrompts.qml:17
+msgid "Digits passcode"
+msgstr "Codice di accesso in cifre"
+
+#: plugins/security-privacy/PincodePrompts.qml:29
+msgid "edit"
+msgstr "modifica"
+
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Default keyboard input"
+msgstr "Input da tastiera predefinito"
+
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Keyboard prompt"
+msgstr "Richiesta da tastiera"
+
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Circle pattern"
+msgstr "Modello circolare"
+
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Click or swipe on digits to unlock"
+msgstr "Fare clic o scorrere sulle cifre per sbloccare"
+
+#: plugins/security-privacy/PincodePrompts.qml:78
+msgid "Select pin code prompt:"
+msgstr "Selezionare la richiesta del codice PIN:"
+
 #~ msgid "Message received"
 #~ msgstr "Messaggio ricevuto"
 
@@ -3030,9 +3531,6 @@ msgstr "nascosto"
 #~ msgid "Some calls"
 #~ msgstr "Alcune chiamate"
 
-#~ msgid "Off"
-#~ msgstr "Disattivato"
-
 #~ msgid "Forward to"
 #~ msgstr "Inoltra a"
 
@@ -3068,78 +3566,6 @@ msgstr "nascosto"
 
 #~ msgid "SIM"
 #~ msgstr "SIM"
-
-#~ msgid "App permissions"
-#~ msgstr "Permessi delle app"
-
-#~ msgid "Apps that you have granted access to:"
-#~ msgstr "App a cui si è consentito di accedere a:"
-
-#~ msgid "Apps that have requested access to your camera"
-#~ msgstr "App che hanno richiesto di accedere alla fotocamera"
-
-#~ msgid "Apps that have requested access to your location"
-#~ msgstr "App che hanno richiesto di accedere alla posizione"
-
-#~ msgid "Microphone"
-#~ msgstr "Microfono"
-
-#~ msgid "Apps that have requested access to your microphone"
-#~ msgstr "App che hanno richiesto di accedere al microfono"
-
-#, qt-format
-#~ msgid "%1/%2"
-#~ msgstr "%1/%2"
-
-#~ msgid "0"
-#~ msgstr "0"
-
-#~ msgid "Apps may also request access to online accounts."
-#~ msgstr "Le App potrebbero anche richiedere accesso agli account online."
-
-#~ msgid "Online Accounts…"
-#~ msgstr "Account online…"
-
-#~ msgid "Nokia HERE"
-#~ msgstr "Nokia HERE"
-
-#~ msgid "Let the device detect your location:"
-#~ msgstr "Permettere al dispositivo di identificare la tua ubicazione:"
-
-#~ msgid "Using GPS only (less accurate)"
-#~ msgstr "Usa solo il GPS (meno preciso)"
-
-#~ msgid "Using GPS"
-#~ msgstr "Usando il GPS"
-
-#, qt-format
-#~ msgid ""
-#~ "Using GPS, anonymized Wi-Fi and cellular network info.<br>By selecting "
-#~ "this option you accept the <a href='%1'>Nokia HERE terms and conditions</"
-#~ "a>."
-#~ msgstr ""
-#~ "Usando il GPS e informazioni anonime dalle reti Wi-Fi e cellulare. <br>\n"
-#~ "Selezionando questa opzione accetti <a href='%1'> termini e condizioni di "
-#~ "Nokia HERE</a>."
-
-#, qt-format
-#~ msgid ""
-#~ "Using GPS and anonymized Wi-Fi info.<br>By selecting this option you "
-#~ "accept the <a href='%1'>Nokia HERE terms and conditions</a>."
-#~ msgstr ""
-#~ "Usando il GPS e informazioni anonime dalle reti Wi-Fi. <br>Selezionando "
-#~ "questa opzione accetti <a href='%1'> termini e condizioni di Nokia HERE</"
-#~ "a>."
-
-#~ msgid "Not at all"
-#~ msgstr "No a tutto"
-
-#~ msgid ""
-#~ "Uses GPS to detect your rough location. When off, GPS turns off to save "
-#~ "battery."
-#~ msgstr ""
-#~ "Usare il GPS per rilevare la posizione approssimata. Se disattivata, il "
-#~ "GPS sarà spento per risparmiare batteria."
 
 #~ msgid ""
 #~ "Uses WiFi and GPS to detect your rough location. Turning off location "
@@ -3190,68 +3616,8 @@ msgstr "nascosto"
 #~ "nessuna connessione dati) e GPS per rilevare la posizione approssimativa. "
 #~ "Spegnere il rilevamento della posizione per risparmiare batteria."
 
-#~ msgid "Let apps access this location:"
-#~ msgstr "Consentire accesso delle app all'ubicazione:"
-
-#~ msgid "None requested"
-#~ msgstr "Nessuno richiesto"
-
-#~ msgid "Change passcode…"
-#~ msgstr "Cambia codice…"
-
-#~ msgid "Change passphrase…"
-#~ msgstr "Cambia la frase segreta…"
-
-#~ msgid "Switch to swipe"
-#~ msgstr "Usa scorrimento"
-
-#~ msgid "Switch to passcode"
-#~ msgstr "Usa codice"
-
-#~ msgid "Switch to passphrase"
-#~ msgstr "Usa la frase segreta"
-
-#~ msgid "Existing passcode"
-#~ msgstr "Codice esistente"
-
-#~ msgid "Existing passphrase"
-#~ msgstr "Frase segreta esistente"
-
-#~ msgid "Choose passcode"
-#~ msgstr "Scegli codice"
-
-#~ msgid "Choose passphrase"
-#~ msgstr "Scegli frase segreta"
-
-#~ msgid "Confirm passcode"
-#~ msgstr "Conferma codice"
-
-#~ msgid "Confirm passphrase"
-#~ msgstr "Conferma frase segreta"
-
-#~ msgid "Those passcodes don't match. Try again."
-#~ msgstr "I codici inseriti non corrispondono. Provare di nuovo."
-
-#~ msgid "Those passphrases don't match. Try again."
-#~ msgstr "Le frasi segrete non corrispondono. Provare di nuovo."
-
-#~ msgid "Unset"
-#~ msgstr "Azzera"
-
-#~ msgid "Unlock the device using:"
-#~ msgstr "Sblocca il dispositivo usando:"
-
-#~ msgid "Swipe (no security)"
-#~ msgstr "Scorrimento (nessuna sicurezza)"
-
 #~ msgid "4-digit passcode"
 #~ msgstr "Codice a 4 cifre"
-
-#~ msgid "Passphrase"
-#~ msgstr "Frase segreta"
-
-#~ msgid "Fingerprint"
-#~ msgstr "Impronta digitale"
 
 #~ msgid "Swipe (no security)… "
 #~ msgstr "Scorrimento (nessuna sicurezza)… "
@@ -3262,136 +3628,17 @@ msgstr "nascosto"
 #~ msgid "Passphrase…"
 #~ msgstr "Frase segreta…"
 
-#~ msgid "Security & Privacy"
-#~ msgstr "Sicurezza e privacy"
-
 #~ msgid "Phone and Internet"
 #~ msgstr "Dal telefono e da Internet"
 
 #~ msgid "Phone only"
 #~ msgstr "Solo dal telefono"
 
-#~ msgid "Fingerprint ID"
-#~ msgstr "ID impronta"
-
-#~ msgid "Locking and unlocking"
-#~ msgstr "Blocco e sblocco"
-
-#~ msgid "SIM PIN"
-#~ msgstr "PIN della SIM"
-
-#~ msgid "On"
-#~ msgstr "Attivato"
-
-#~ msgid "Encryption"
-#~ msgstr "Cifratura"
-
-#~ msgid ""
-#~ "Encryption protects against access to phone data when the phone is "
-#~ "connected to a PC or other device."
-#~ msgstr ""
-#~ "La cifratura protegge l'accesso ai dati del telefono quando viene "
-#~ "connesso a un PC o a un altro dispositivo."
-
-#~ msgid "Privacy"
-#~ msgstr "Privacy"
-
-#~ msgid "Stats on welcome screen"
-#~ msgstr "Statistiche sulla schermata di accesso"
-
-#~ msgid "Messages on welcome screen"
-#~ msgstr "Messaggi sulla schermata di accesso"
-
-#~ msgctxt "Unlock with swipe"
-#~ msgid "None"
-#~ msgstr "Nessuno"
-
-#~ msgid "Passcode"
-#~ msgstr "Codice"
-
-#~ msgid "Sleep locks immediately"
-#~ msgstr "Blocca immediatamente alla sospensione"
-
 #~ msgid "When locked, allow:"
 #~ msgstr "Quando bloccato, consentire:"
 
 #~ msgid "Notifications and quick settings"
 #~ msgstr "Notifiche e impostazioni veloci"
-
-#~ msgid "Turn on lock security to restrict access when the device is locked."
-#~ msgstr ""
-#~ "Attivare il blocco di sicurezza per limitare l'accesso quando il "
-#~ "dispositivo è bloccato."
-
-#~ msgid "Other apps and functions will prompt you to unlock."
-#~ msgstr "Altre applicazioni e funzioni richiederanno lo sblocco."
-
-#~ msgid "Change SIM PIN"
-#~ msgstr "Cambia PIN SIM"
-
-#, qt-format
-#~ msgid "Incorrect PIN. %1 attempt remaining."
-#~ msgid_plural "Incorrect PIN. %1 attempts remaining."
-#~ msgstr[0] "PIN errato. %1 tentativo rimasto."
-#~ msgstr[1] "PIN errato. %1 tentativi rimasti."
-
-#~ msgid "No more attempts allowed"
-#~ msgstr "Nessun altro tentativo disponibile"
-
-#~ msgid "Current PIN:"
-#~ msgstr "PIN attuale:"
-
-#, qt-format
-#~ msgid "%1 attempt allowed."
-#~ msgid_plural "%1 attempts allowed."
-#~ msgstr[0] "%1 tentativo consentito."
-#~ msgstr[1] "%1 tentativi consentiti."
-
-#~ msgid "Choose new PIN:"
-#~ msgstr "Scegliere il nuovo PIN:"
-
-#~ msgid "Confirm new PIN:"
-#~ msgstr "Confermare il nuovo PIN:"
-
-#~ msgid "PINs don't match. Try again."
-#~ msgstr "I PIN non corrispondono. Riprovare."
-
-#~ msgid "Enter SIM PIN"
-#~ msgstr "Inserire il PIN della SIM"
-
-#~ msgid "Enter Previous SIM PIN"
-#~ msgstr "Inserire il precedente PIN della SIM"
-
-#~ msgid "Unlock"
-#~ msgstr "Sblocca"
-
-#~ msgid "Lock"
-#~ msgstr "Blocca"
-
-#~ msgid "Unlocked"
-#~ msgstr "Sbloccato"
-
-#~ msgid "Change PIN…"
-#~ msgstr "Modifica PIN…"
-
-#~ msgid "Locked"
-#~ msgstr "Bloccato"
-
-#~ msgid "Unlock…"
-#~ msgstr "Sblocca…"
-
-#~ msgid ""
-#~ "When a SIM PIN is set, it must be entered to access cellular services "
-#~ "after restarting the device or swapping the SIM."
-#~ msgstr ""
-#~ "Quando è impostato un PIN della SIM, è necessario inserirlo per accedere "
-#~ "ai servizi del cellulare dopo il riavvio del dispositivo o il cambio "
-#~ "della SIM."
-
-#~ msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
-#~ msgstr ""
-#~ "L'inserimento ripetuto di un PIN non corretto può bloccare in modo "
-#~ "permanente la SIM."
 
 #~ msgid "Hour"
 #~ msgstr "Ore"
@@ -3558,22 +3805,6 @@ msgstr "nascosto"
 
 #~ msgid "Updates available"
 #~ msgstr "Aggiornamenti disponibili"
-
-#~ msgid "Incorrect passcode. Try again."
-#~ msgstr "Codice errato. Riprovare."
-
-#~ msgid "Incorrect passphrase. Try again."
-#~ msgstr "Frase segreta non corretta. Riprovare."
-
-#~ msgid "Could not set security mode"
-#~ msgstr "Impossibile impostare la modalità di sicurezza"
-
-#~ msgid "Could not set security display hint"
-#~ msgstr ""
-#~ "Impossibile impostare la visualizzazione del suggerimento di sicurezza"
-
-#~ msgid "Authentication token manipulation error"
-#~ msgstr "Errore di manipolazione del token di autenticazione"
 
 #~ msgid "There's an updated system image."
 #~ msgstr "È disponibile un aggiornamento di sistema."

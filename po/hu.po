@@ -56,7 +56,8 @@ msgstr ""
 msgid "You need a passcode or passphrase set to use Developer Mode."
 msgstr "A Fejlesztői mód használatához jelkód vagy jelmondat szükséges."
 
-#: plugins/about/DevMode.qml:115
+#: plugins/about/DevMode.qml:115 plugins/security-privacy/LockSecurity.qml:38
+#: plugins/security-privacy/PhoneLocking.qml:67
 msgid "Lock security"
 msgstr "Képernyőzárolás"
 
@@ -118,6 +119,8 @@ msgstr "Utolsó frissítés"
 #: plugins/about/PageComponent.qml:182 plugins/battery/PageComponent.qml:351
 #: plugins/battery/PageComponent.qml:369 plugins/battery/SleepValues.qml:116
 #: plugins/wifi/NetworkDetails.qml:67
+#: plugins/security-privacy/PhoneLocking.qml:97
+#: plugins/security-privacy/PhoneLocking.qml:115
 msgid "Never"
 msgstr "Soha"
 
@@ -267,6 +270,9 @@ msgstr "Ismeretlen cím"
 #: plugins/reset/EraseEverything.qml:55 plugins/reset/ResetAllSettings.qml:39
 #: plugins/reset/ResetLauncherHome.qml:56 plugins/time-date/TimePicker.qml:76
 #: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:887
+#: plugins/security-privacy/LockSecurity.qml:365
+#: plugins/security-privacy/SimPin.qml:179
+#: plugins/security-privacy/SimPin.qml:318
 msgid "Cancel"
 msgstr "Mégse"
 
@@ -341,6 +347,7 @@ msgid "Preview"
 msgstr "Előnézet"
 
 #: plugins/background/Preview.qml:58 plugins/time-date/TimePicker.qml:85
+#: plugins/security-privacy/LockSecurity.qml:386
 msgid "Set"
 msgstr "Beállít"
 
@@ -434,15 +441,18 @@ msgid "Display brightness"
 msgstr "Kijelző fényereje"
 
 #: plugins/battery/PageComponent.qml:346
+#: plugins/security-privacy/PhoneLocking.qml:91
 msgid "Lock when idle"
 msgstr "Zárolás, ha inaktív"
 
 #: plugins/battery/PageComponent.qml:346
+#: plugins/security-privacy/PhoneLocking.qml:92
 msgid "Sleep when idle"
 msgstr "Altatás, ha inaktív"
 
 #. TRANSLATORS: %1 is the number of seconds
 #: plugins/battery/PageComponent.qml:354
+#: plugins/security-privacy/PhoneLocking.qml:100
 #, qt-format
 msgid "After %1 second"
 msgid_plural "After %1 seconds"
@@ -455,6 +465,8 @@ msgstr[1] "%1 másodperc után"
 #: plugins/battery/SleepValues.qml:93 plugins/battery/SleepValues.qml:97
 #: plugins/battery/SleepValues.qml:101 plugins/battery/SleepValues.qml:105
 #: plugins/battery/SleepValues.qml:109 plugins/battery/SleepValues.qml:113
+#: plugins/security-privacy/PhoneLocking.qml:104
+#: plugins/security-privacy/PhoneLocking.qml:112
 #, qt-format
 msgid "After %1 minute"
 msgid_plural "After %1 minutes"
@@ -621,6 +633,7 @@ msgid "Printer"
 msgstr "Nyomtató"
 
 #: plugins/bluetooth/DevicePage.qml:61
+#: plugins/security-privacy/AppAccess.qml:76
 msgid "Camera"
 msgstr "Kamera"
 
@@ -888,6 +901,8 @@ msgid "Starting the hotspot will turn on Wi-Fi."
 msgstr ""
 
 #: plugins/hotspot/HotspotSetup.qml:249
+#: plugins/security-privacy/LockSecurity.qml:384
+#: plugins/security-privacy/SimPin.qml:187
 msgid "Change"
 msgstr "Módosítás"
 
@@ -948,6 +963,7 @@ msgstr "A megjelenítés nyelve"
 
 #: plugins/language/DisplayLanguage.qml:55
 #: plugins/printing/AddPrinterDetails.qml:44
+#: plugins/security-privacy/PincodePrompts.qml:22
 msgid "Back"
 msgstr "Vissza"
 
@@ -1459,6 +1475,9 @@ msgstr ""
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
+#: plugins/security-privacy/AppAccess.qml:82
+#: plugins/security-privacy/Location.qml:35
+#: plugins/security-privacy/PageComponent.qml:208
 msgid "Location"
 msgstr "Helyszín"
 
@@ -2027,6 +2046,7 @@ msgid "SSID"
 msgstr ""
 
 #: plugins/wifi/OtherNetwork.qml:305
+#: plugins/security-privacy/PageComponent.qml:125
 msgid "Security"
 msgstr "Biztonság"
 
@@ -2918,6 +2938,488 @@ msgstr "WiFi"
 msgid "hidden"
 msgstr "rejtett"
 
+#: plugins/security-privacy/PageComponent.qml:148
+#: plugins/security-privacy/PageComponent.qml:216
+msgid "Off"
+msgstr "Kikapcsolva"
+
+#: plugins/security-privacy/AppAccess.qml:30
+#: plugins/security-privacy/PageComponent.qml:227
+msgid "App permissions"
+msgstr "Alkalmazás engedélyek"
+
+#: plugins/security-privacy/AppAccess.qml:70
+msgid "Apps that you have granted access to:"
+msgstr "Alkalmazások amelyek hozzáférést kaptak a következőkhöz:"
+
+#: plugins/security-privacy/AppAccess.qml:77
+msgid "Apps that have requested access to your camera"
+msgstr "Alkalmazások amelyek hozzáférhetnek a kamerához"
+
+#: plugins/security-privacy/AppAccess.qml:83
+msgid "Apps that have requested access to your location"
+msgstr "Alkalmazások, melyek hozzáférést kértek a helyadatokhoz"
+
+#: plugins/security-privacy/AppAccess.qml:88
+msgid "Microphone"
+msgstr "Mikrofon"
+
+#: plugins/security-privacy/AppAccess.qml:89
+msgid "Apps that have requested access to your microphone"
+msgstr "Alkalmazások, melyek hozzáférést kértek a mikrofonhoz"
+
+#: plugins/security-privacy/AppAccess.qml:103
+#, qt-format
+msgid "%1/%2"
+msgstr "%1/%2"
+
+#: plugins/security-privacy/AppAccess.qml:104
+msgid "0"
+msgstr "0"
+
+#: plugins/security-privacy/AppAccess.qml:119
+msgid "Apps may also request access to online accounts."
+msgstr "Alkalmazások hozzáférést kérhetnek online fiókokhoz is."
+
+#: plugins/security-privacy/Location.qml:97
+msgid "Let the device detect your location:"
+msgstr "Készülék hozzáférhet a helyadatokhoz:"
+
+#: plugins/security-privacy/Location.qml:213
+msgid ""
+"Uses GPS to detect your rough location. When off, GPS turns off to save "
+"battery."
+msgstr ""
+"A GPS-t használja a helyzetének durva meghatározásához. Ha ki van kapcsolva, "
+"kikapcsolja a GPS-t az akkumulátor kímélése érdekében."
+
+#: plugins/security-privacy/Location.qml:232
+msgid "Let apps access this location:"
+msgstr "Alkalmazások hozzáférhessenek a helyadatokhoz:"
+
+#: plugins/security-privacy/Location.qml:255
+msgid "None requested"
+msgstr "Nem található"
+
+#: plugins/security-privacy/LockSecurity.qml:137
+#: plugins/security-privacy/LockSecurity.qml:516
+msgid "Change passcode…"
+msgstr "Jelkód megváltoztatása"
+
+#: plugins/security-privacy/LockSecurity.qml:139
+#: plugins/security-privacy/LockSecurity.qml:517
+msgid "Change passphrase…"
+msgstr "Jelmondat módosítása"
+
+#: plugins/security-privacy/LockSecurity.qml:146
+msgid "Switch to swipe"
+msgstr "Csúsztatásra váltás"
+
+#: plugins/security-privacy/LockSecurity.qml:148
+msgid "Switch to passcode"
+msgstr "Jelkódra váltás"
+
+#: plugins/security-privacy/LockSecurity.qml:150
+msgid "Switch to passphrase"
+msgstr "Jelmondatra váltás"
+
+#: plugins/security-privacy/LockSecurity.qml:159
+msgid "Existing passcode"
+msgstr "Jelenlegi jelkód"
+
+#: plugins/security-privacy/LockSecurity.qml:161
+msgid "Existing passphrase"
+msgstr "Korábbi jelmondat"
+
+#: plugins/security-privacy/LockSecurity.qml:231
+msgid "Choose passcode"
+msgstr "Válasszon jelkódot"
+
+#: plugins/security-privacy/LockSecurity.qml:233
+msgid "Choose passphrase"
+msgstr "Válasszon jelmondatot"
+
+#: plugins/security-privacy/LockSecurity.qml:291
+msgid "Confirm passcode"
+msgstr "Jelkód megerősítése"
+
+#: plugins/security-privacy/LockSecurity.qml:293
+msgid "Confirm passphrase"
+msgstr "Jelmondat megerősítése"
+
+#: plugins/security-privacy/LockSecurity.qml:348
+msgid "Those passcodes don't match. Try again."
+msgstr "A jelkódok nem egyeznek, próbálja újra."
+
+#: plugins/security-privacy/LockSecurity.qml:351
+msgid "Those passphrases don't match. Try again."
+msgstr "A jelmondatok nem egyeznek. Próbálja újra!"
+
+#: plugins/security-privacy/LockSecurity.qml:381
+msgid "Unset"
+msgstr "Elfelejt"
+
+#: plugins/security-privacy/LockSecurity.qml:480
+msgid "Unlock the device using:"
+msgstr "Telefon feloldása az alábbi módon:"
+
+#: plugins/security-privacy/LockSecurity.qml:487
+msgid "Swipe (no security)"
+msgstr "Csúsztatás (nincs zárolás)"
+
+#: plugins/security-privacy/PhoneLocking.qml:63
+msgid "Passphrase"
+msgstr "Jelmondat"
+
+#: plugins/security-privacy/PageComponent.qml:39
+msgid "Security & Privacy"
+msgstr "Biztonság és adatvédelem"
+
+#: plugins/security-privacy/PageComponent.qml:141
+#: plugins/security-privacy/SimPin.qml:37
+#: plugins/security-privacy/SimPin.qml:398
+msgid "SIM PIN"
+msgstr "SIM PIN kód"
+
+#: plugins/security-privacy/PageComponent.qml:144
+#: plugins/security-privacy/PageComponent.qml:216
+msgid "On"
+msgstr "Bekapcsolva"
+
+#: plugins/security-privacy/PageComponent.qml:155
+msgid "Encryption"
+msgstr "Titkosítás"
+
+#: plugins/security-privacy/PageComponent.qml:165
+msgid ""
+"Encryption protects against access to phone data when the phone is connected "
+"to a PC or other device."
+msgstr ""
+"A titkosítás védi a telefonja adatait, ha az egy másik telefonhoz, "
+"számítógéphez vagy egyéb eszközhöz van csatlakoztatva."
+
+#: plugins/security-privacy/PageComponent.qml:170
+msgid "Privacy"
+msgstr "Adatvédelem"
+
+#: plugins/security-privacy/PageComponent.qml:174
+msgid "Stats on welcome screen"
+msgstr "Üdvözlőképernyő statisztikák"
+
+#: plugins/security-privacy/PageComponent.qml:184
+msgid "Messages on welcome screen"
+msgstr "Üzenetek az üdvözlő képernyőn"
+
+#: plugins/security-privacy/PhoneLocking.qml:61
+msgctxt "Unlock with swipe"
+msgid "None"
+msgstr "Nincs"
+
+#: plugins/security-privacy/PhoneLocking.qml:62
+msgid "Passcode"
+msgstr "Jelkód"
+
+#: plugins/security-privacy/PhoneLocking.qml:128
+msgid "Sleep locks immediately"
+msgstr "Altatáskor azonnali zárolás"
+
+#: plugins/security-privacy/PhoneLocking.qml:183
+msgid "Turn on lock security to restrict access when the device is locked."
+msgstr ""
+"Kapcsolja be a képernyőzárolást, a lezárt telefonhoz való hozzáférés "
+"korlátozásához."
+
+#: plugins/security-privacy/PhoneLocking.qml:184
+msgid "Other apps and functions will prompt you to unlock."
+msgstr "Más alkalmazások és funkciók engedélyt fognak kérni a feloldáshoz."
+
+#: plugins/security-privacy/SimPin.qml:48
+msgid "Change SIM PIN"
+msgstr "SIM PIN kód megváltoztatása"
+
+#: plugins/security-privacy/SimPin.qml:53
+#: plugins/security-privacy/SimPin.qml:219
+#, qt-format
+msgid "Incorrect PIN. %1 attempt remaining."
+msgid_plural "Incorrect PIN. %1 attempts remaining."
+msgstr[0] "Helytelen PIN. %1 próbálkozás maradt."
+msgstr[1] "Helytelen PIN. %1 próbálkozás maradt."
+
+#: plugins/security-privacy/SimPin.qml:58
+#: plugins/security-privacy/SimPin.qml:120
+#: plugins/security-privacy/SimPin.qml:224
+#: plugins/security-privacy/SimPin.qml:297
+msgid "No more attempts allowed"
+msgstr "Nem engedélyezett több próbálkozás"
+
+#: plugins/security-privacy/SimPin.qml:93
+msgid "Current PIN:"
+msgstr "Jelenlegi PIN:"
+
+#: plugins/security-privacy/SimPin.qml:115
+#: plugins/security-privacy/SimPin.qml:292
+#, qt-format
+msgid "%1 attempt allowed."
+msgid_plural "%1 attempts allowed."
+msgstr[0] "%1 próbálkozás engedélyezett"
+msgstr[1] "%1 próbálkozás engedélyezett"
+
+#: plugins/security-privacy/SimPin.qml:135
+msgid "Choose new PIN:"
+msgstr "Új PIN megadása:"
+
+#: plugins/security-privacy/SimPin.qml:146
+msgid "Confirm new PIN:"
+msgstr "ÚJ PIN megerősítése:"
+
+#: plugins/security-privacy/SimPin.qml:168
+msgid "PINs don't match. Try again."
+msgstr "Nem egyeznek. Próbálja újra."
+
+#: plugins/security-privacy/SimPin.qml:213
+msgid "Enter SIM PIN"
+msgstr "Adja meg a SIM PIN kódját"
+
+#: plugins/security-privacy/SimPin.qml:214
+msgid "Enter Previous SIM PIN"
+msgstr "A korábbi SIM PIN kód:"
+
+#: plugins/security-privacy/SimPin.qml:334
+msgid "Unlock"
+msgstr "Feloldás"
+
+#: plugins/security-privacy/SimPin.qml:334
+msgid "Lock"
+msgstr "Lezárás"
+
+#: plugins/security-privacy/SimPin.qml:413
+msgid "Unlocked"
+msgstr "Feloldva"
+
+#: plugins/security-privacy/SimPin.qml:416
+msgid "Change PIN…"
+msgstr "PIN megváltoztatása"
+
+#: plugins/security-privacy/SimPin.qml:427
+msgid "Locked"
+msgstr "Lezárva"
+
+#: plugins/security-privacy/SimPin.qml:431
+msgid "Unlock…"
+msgstr "Feloldás…"
+
+#: plugins/security-privacy/SimPin.qml:445
+msgid ""
+"When a SIM PIN is set, it must be entered to access cellular services after "
+"restarting the device or swapping the SIM."
+msgstr ""
+"Mikor a SIM kártyán PIN kód van beállítva, azt be kell írni, hogy "
+"hozzáférhessen a mobil hálózatokhoz a készülék újraindítása vagy a SIM "
+"kártya cseréjét követően."
+
+#: plugins/security-privacy/SimPin.qml:449
+msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
+msgstr ""
+"A PIN kód többszöri helytelen megadása a SIM végleges zárolásához vezethet."
+
+#: plugins/security-privacy/securityprivacy.cpp:404
+msgid "Incorrect passcode. Try again."
+msgstr "Helytelen jelkód, próbálja újra."
+
+#: plugins/security-privacy/securityprivacy.cpp:406
+msgid "Incorrect passphrase. Try again."
+msgstr "Helytelen jelmondat. Próbálja újra."
+
+#: plugins/security-privacy/securityprivacy.cpp:409
+msgid "Could not set security mode"
+msgstr "Nem sikerült a biztonságos mód beállítása"
+
+#: plugins/security-privacy/securityprivacy.cpp:432
+msgid "Could not set security display hint"
+msgstr "Nem sikerült beállítani a megjelenítendő biztonsági emlékeztetőt"
+
+#: plugins/security-privacy/securityprivacy.cpp:446
+msgid "Authentication token manipulation error"
+msgstr "Hitelesítő tokenkezelés hiba"
+
+#: plugins/security-privacy/AppAccess.qml:124
+msgid "Online Accounts…"
+msgstr "Online fiókok…"
+
+#: plugins/security-privacy/Location.qml:176
+msgid "Using GPS only (less accurate)"
+msgstr "Csak GPS-t használva (kevésbé pontos)"
+
+#: plugins/security-privacy/Location.qml:177
+msgid "Using GPS"
+msgstr "GPS-t használva"
+
+#: plugins/security-privacy/Location.qml:189
+#, qt-format
+msgid ""
+"Using GPS, anonymized Wi-Fi and cellular network info.<br>By selecting this "
+"option you accept the <a href='%1'>Nokia HERE terms and conditions</a>."
+msgstr ""
+"GPS, anonim Wi-Fi és mobil hálózati információt használva. <br>Ezt az opciót "
+"kiválasztva elfogadja a <a href='%1'>Nokia HERE általános szerződési "
+"feltételeit</a>."
+
+#: plugins/security-privacy/Location.qml:190
+#, qt-format
+msgid ""
+"Using GPS and anonymized Wi-Fi info.<br>By selecting this option you accept "
+"the <a href='%1'>Nokia HERE terms and conditions</a>."
+msgstr ""
+"GPS és anonim Wi-Fi információt használva. <br>Ezt az opciót kiválasztva "
+"elfogadja a <a href='%1'>Nokia HERE általános szerződési feltételeit</a>."
+
+#: plugins/security-privacy/Location.qml:196
+msgid "Not at all"
+msgstr "Sehogy"
+
+#: plugins/security-privacy/Location.qml:215
+msgid ""
+"Uses Wi-Fi and GPS to detect your rough location. Turning off location "
+"detection saves battery."
+msgstr ""
+"Wi-Fi és GPS használata a hely durva meghatározásához. A hely meghatározás "
+"kikapcsolása kíméli az akkumulátort."
+
+#: plugins/security-privacy/Location.qml:217
+msgid ""
+"Uses Wi-Fi (currently off) and GPS to detect your rough location. Turning "
+"off location detection saves battery."
+msgstr ""
+"Wi-Fi (jelenleg ki van kapcsolva) és GPS használata a hely durva "
+"meghatározásához. A hely meghatározás kikapcsolása kíméli az akkumulátort."
+
+#: plugins/security-privacy/Location.qml:219
+msgid ""
+"Uses Wi-Fi, cell tower locations, and GPS to detect your rough location. "
+"Turning off location detection saves battery."
+msgstr ""
+"Wi-Fi, mobil tornyok helyzetének és GPS használata a hely durva "
+"meghatározásához. A hely meghatározás kikapcsolása kíméli az akkumulátort."
+
+#: plugins/security-privacy/Location.qml:221
+msgid ""
+"Uses Wi-Fi, cell tower locations (no current cellular connection), and GPS "
+"to detect your rough location. Turning off location detection saves battery."
+msgstr ""
+"Wi-Fi, mobil tornyok helyzetének (jelenleg nem elérhető a mobil hálózat) és "
+"GPS használata a hely durva meghatározásához. A hely meghatározás "
+"kikapcsolása kíméli az akkumulátort."
+
+#: plugins/security-privacy/Location.qml:223
+msgid ""
+"Uses Wi-Fi (currently off), cell tower locations, and GPS to detect your "
+"rough location. Turning off location detection saves battery."
+msgstr ""
+"Wi-Fi (jelenleg ki van kapcsolva), mobil tornyok helyzetének és GPS "
+"használata a hely durva meghatározásához. A hely meghatározás kikapcsolása "
+"kíméli az akkumulátort."
+
+#: plugins/security-privacy/Location.qml:225
+msgid ""
+"Uses Wi-Fi (currently off), cell tower locations (no current cellular "
+"connection), and GPS to detect your rough location. Turning off location "
+"detection saves battery."
+msgstr ""
+"Wi-Fi (jelenleg ki van kapcsolva), mobil tornyok helyzetének (jelenleg nem "
+"elérhető a mobil hálózat) és GPS használata a hely durva meghatározásához. A "
+"hely meghatározás kikapcsolása kíméli az akkumulátort."
+
+#: plugins/security-privacy/LockSecurity.qml:488
+msgid "Passcode..."
+msgstr "Jelkód..."
+
+#: plugins/security-privacy/LockSecurity.qml:489
+msgid "Passphrase..."
+msgstr "Jelmondat..."
+
+#: plugins/security-privacy/LockSecurity.qml:538
+msgid "Biometrics:"
+msgstr "Biometrikus:"
+
+#: plugins/security-privacy/LockSecurity.qml:543
+#: plugins/security-privacy/PhoneLocking.qml:64
+msgid "Fingerprint"
+msgstr "Ujjlenyomat"
+
+#: plugins/security-privacy/LockSecurity.qml:546
+msgid "No fingerprints set"
+msgstr "Nincs beállított ujjlenyomat"
+
+#: plugins/security-privacy/LockSecurity.qml:563
+msgid "Fingerprint can only be used with passcode or password unlock method"
+msgstr "Az ujjlenyomatot csak egy jelkóddal vagy jelmondattal lehet használni"
+
+#: plugins/security-privacy/LockSecurity.qml:567
+msgid "Fingerprint ID"
+msgstr "Ujjlenyomat azonosító"
+
+#: plugins/security-privacy/PageComponent.qml:131
+#: plugins/security-privacy/PhoneLocking.qml:33
+msgid "Locking and unlocking"
+msgstr "Zárolás és feloldás"
+
+#: plugins/security-privacy/PhoneLocking.qml:134
+#, fuzzy
+#| msgid "When locked, allow:"
+msgid "When locked:"
+msgstr "A telefont lezárva is legyenek engedélyezve:"
+
+#: plugins/security-privacy/PhoneLocking.qml:140
+#, fuzzy
+#| msgid "Launcher"
+msgid "Allow Launcher"
+msgstr "Indító"
+
+#: plugins/security-privacy/PhoneLocking.qml:154
+#, fuzzy
+#| msgid "Notifications and quick settings"
+msgid "Allow quick settings"
+msgstr "Értesítések és gyors beállítások"
+
+#: plugins/security-privacy/PhoneLocking.qml:168
+msgid "Hide notifications content"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:12
+#: plugins/security-privacy/PincodePrompts.qml:17
+msgid "Digits passcode"
+msgstr "Számjegyes jelkódhoz"
+
+#: plugins/security-privacy/PincodePrompts.qml:29
+msgid "edit"
+msgstr "szerkesztés"
+
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Default keyboard input"
+msgstr "Alapértelmezett billentyűzet bevitel"
+
+#: plugins/security-privacy/PincodePrompts.qml:55
+#, fuzzy
+msgid "Keyboard prompt"
+msgstr "Gyorsbillentyű"
+
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Circle pattern"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Click or swipe on digits to unlock"
+msgstr "Kattintson vagy csúsztasson a számjegyekre a feloldáshoz"
+
+#: plugins/security-privacy/PincodePrompts.qml:78
+#, fuzzy
+msgid "Select pin code prompt:"
+msgstr "Válasszon PIN kód gyorsbillentyűt"
+
+#: plugins/security-privacy/here-terms.qml:25
+msgid "Nokia HERE"
+msgstr "Nokia HERE"
+
 #~ msgid "Message received"
 #~ msgstr "Üzenet érkezett"
 
@@ -3070,9 +3572,6 @@ msgstr "rejtett"
 #~ msgid "Some calls"
 #~ msgstr "Hívások:"
 
-#~ msgid "Off"
-#~ msgstr "Kikapcsolva"
-
 #~ msgid "Forward to"
 #~ msgstr "Továbbítás"
 
@@ -3105,51 +3604,6 @@ msgstr "rejtett"
 
 #~ msgid "SIM"
 #~ msgstr "SIM"
-
-#, fuzzy
-#~ msgid "App permissions"
-#~ msgstr "engedélyek"
-
-#, fuzzy
-#~ msgid "Apps that you have granted access to:"
-#~ msgstr "Alkalmazások amelyek hozzáférhetnek a következőkhöz:"
-
-#~ msgid "Apps that have requested access to your camera"
-#~ msgstr "Alkalmazások amelyek hozzáférhetnek a kamerához"
-
-#, fuzzy
-#~ msgid "Apps that have requested access to your location"
-#~ msgstr "Alkalmazások, melyek hozzáférhetnek a mikrofonhoz"
-
-#, fuzzy
-#~ msgid "Microphone"
-#~ msgstr "telefon"
-
-#, fuzzy
-#~ msgid "Apps that have requested access to your microphone"
-#~ msgstr "Alkalmazások, melyek hozzáférhetnek a mikrofonhoz"
-
-#, qt-format
-#~ msgid "%1/%2"
-#~ msgstr "%1/%2"
-
-#~ msgid "0"
-#~ msgstr "0"
-
-#, fuzzy
-#~ msgid "Apps may also request access to online accounts."
-#~ msgstr "Alkalmazások, melyek hozzáférhetnek a mikrofonhoz"
-
-#, fuzzy
-#~ msgid "Let the device detect your location:"
-#~ msgstr "Alkalmazások, melyek hozzáférhetnek a mikrofonhoz"
-
-#~ msgid ""
-#~ "Uses GPS to detect your rough location. When off, GPS turns off to save "
-#~ "battery."
-#~ msgstr ""
-#~ "A GPS-t használja a helyzetének durva meghatározásához. Ha ki van "
-#~ "kapcsolva, kikapcsolja a GPS-t az akkumulátor kímélése érdekében."
 
 #~ msgid ""
 #~ "Uses WiFi and GPS to detect your rough location. Turning off location "
@@ -3198,68 +3652,8 @@ msgstr "rejtett"
 #~ "nem elérhető a mobil hálózat) és GPS használata a hely durva "
 #~ "meghatározásához. A hely meghatározás kikapcsolása kíméli az akkumulátort."
 
-#, fuzzy
-#~ msgid "Let apps access this location:"
-#~ msgstr "Hozzáférhetnek a helyzetéhez:"
-
-#, fuzzy
-#~ msgid "None requested"
-#~ msgstr "Nem található"
-
-#~ msgid "Change passcode…"
-#~ msgstr "Jelkód megváltoztatása"
-
-#~ msgid "Change passphrase…"
-#~ msgstr "Jelmondat módosítása"
-
-#~ msgid "Switch to swipe"
-#~ msgstr "Csúsztatásra váltás"
-
-#~ msgid "Switch to passcode"
-#~ msgstr "Jelkódra váltás"
-
-#~ msgid "Switch to passphrase"
-#~ msgstr "Jelmondatra váltás"
-
-#~ msgid "Existing passcode"
-#~ msgstr "Jelenlegi jelkód"
-
-#~ msgid "Existing passphrase"
-#~ msgstr "Korábbi jelmondat"
-
-#~ msgid "Choose passcode"
-#~ msgstr "Válasszon jelkódot"
-
-#~ msgid "Choose passphrase"
-#~ msgstr "Válasszon jelmondatot"
-
-#~ msgid "Confirm passcode"
-#~ msgstr "Jelkód megerősítése"
-
-#~ msgid "Confirm passphrase"
-#~ msgstr "Jelmondat megerősítése"
-
-#~ msgid "Those passcodes don't match. Try again."
-#~ msgstr "A jelkódok nem egyeznek, próbálja újra."
-
-#~ msgid "Those passphrases don't match. Try again."
-#~ msgstr "A jelmondatok nem egyeznek. Próbálja újra!"
-
-#~ msgid "Unset"
-#~ msgstr "Elfelejt"
-
-#, fuzzy
-#~ msgid "Unlock the device using:"
-#~ msgstr "Telefon feloldása az alábbi módon:"
-
-#~ msgid "Swipe (no security)"
-#~ msgstr "Csúsztatás (nincs zárolás)"
-
 #~ msgid "4-digit passcode"
 #~ msgstr "4 jegyű jelkód"
-
-#~ msgid "Passphrase"
-#~ msgstr "Jelmondat"
 
 #~ msgid "Swipe (no security)… "
 #~ msgstr "Csúsztatás (nincs zárolás) "
@@ -3270,135 +3664,17 @@ msgstr "rejtett"
 #~ msgid "Passphrase…"
 #~ msgstr "Jelmondat"
 
-#~ msgid "Security & Privacy"
-#~ msgstr "Biztonság és adatvédelem"
-
 #~ msgid "Phone and Internet"
 #~ msgstr "Telefon és internet"
 
 #~ msgid "Phone only"
 #~ msgstr "Csak telefon"
 
-#~ msgid "SIM PIN"
-#~ msgstr "SIM PIN kód"
-
-#~ msgid "On"
-#~ msgstr "Bekapcsolva"
-
-#~ msgid "Encryption"
-#~ msgstr "Titkosítás"
-
-#~ msgid ""
-#~ "Encryption protects against access to phone data when the phone is "
-#~ "connected to a PC or other device."
-#~ msgstr ""
-#~ "A titkosítás védi a telefonja adatait, ha az egy másik telefonhoz, "
-#~ "számítógéphez vagy egyéb eszközhöz van csatlakoztatva."
-
-#~ msgid "Privacy"
-#~ msgstr "Adatvédelem"
-
-#~ msgid "Stats on welcome screen"
-#~ msgstr "Üdvözlőképernyő statisztikák"
-
-#~ msgid "Messages on welcome screen"
-#~ msgstr "Üzenetek az üdvözlő képernyőn"
-
-#~ msgctxt "Unlock with swipe"
-#~ msgid "None"
-#~ msgstr "Nincs"
-
-#~ msgid "Passcode"
-#~ msgstr "Jelkód"
-
-#~ msgid "Sleep locks immediately"
-#~ msgstr "Altatáskor azonnali zárolás"
-
 #~ msgid "When locked, allow:"
 #~ msgstr "A telefont lezárva is legyenek engedélyezve:"
 
 #~ msgid "Notifications and quick settings"
 #~ msgstr "Értesítések és gyors beállítások"
-
-#, fuzzy
-#~ msgid "Turn on lock security to restrict access when the device is locked."
-#~ msgstr ""
-#~ "Kapcsolja be a képernyőzárolást, melynek segítségével korlátozhatja a "
-#~ "hozzáférést lezárt telefon esetén."
-
-#~ msgid "Other apps and functions will prompt you to unlock."
-#~ msgstr "Más alkalmazások és funkciók engedélyt fognak kérni a feloldáshoz."
-
-#~ msgid "Change SIM PIN"
-#~ msgstr "SIM PIN kód megváltoztatása"
-
-#, qt-format
-#~ msgid "Incorrect PIN. %1 attempt remaining."
-#~ msgid_plural "Incorrect PIN. %1 attempts remaining."
-#~ msgstr[0] "Helytelen PIN. %1 próbálkozás maradt."
-#~ msgstr[1] "Helytelen PIN. %1 próbálkozás maradt."
-
-#, fuzzy
-#~ msgid "No more attempts allowed"
-#~ msgstr "%1 próbálkozás engedélyezett."
-
-#~ msgid "Current PIN:"
-#~ msgstr "Jelenlegi PIN:"
-
-#, qt-format
-#~ msgid "%1 attempt allowed."
-#~ msgid_plural "%1 attempts allowed."
-#~ msgstr[0] "%1 próbálkozás engedélyezett"
-#~ msgstr[1] "%1 próbálkozás engedélyezett"
-
-#~ msgid "Choose new PIN:"
-#~ msgstr "Új PIN megadása:"
-
-#~ msgid "Confirm new PIN:"
-#~ msgstr "ÚJ PIN megerősítése:"
-
-#~ msgid "PINs don't match. Try again."
-#~ msgstr "Nem egyeznek. Próbálja újra."
-
-#~ msgid "Enter SIM PIN"
-#~ msgstr "Adja meg a SIM PIN kódját"
-
-#~ msgid "Enter Previous SIM PIN"
-#~ msgstr "A korábbi SIM PIN kód:"
-
-#~ msgid "Unlock"
-#~ msgstr "Feloldás"
-
-#~ msgid "Lock"
-#~ msgstr "Lezárás"
-
-#, fuzzy
-#~ msgid "Unlocked"
-#~ msgstr "Feloldás"
-
-#~ msgid "Change PIN…"
-#~ msgstr "PIN megváltoztatása"
-
-#, fuzzy
-#~ msgid "Locked"
-#~ msgstr "Lezárás"
-
-#, fuzzy
-#~ msgid "Unlock…"
-#~ msgstr "Feloldás"
-
-#, fuzzy
-#~ msgid ""
-#~ "When a SIM PIN is set, it must be entered to access cellular services "
-#~ "after restarting the device or swapping the SIM."
-#~ msgstr ""
-#~ "A SIM kártya PIN kódjának beállítása után minden SIM kártya csere vagy "
-#~ "újraindítás után meg kell adnia a kódot a mobilszolgáltatások eléréséhez."
-
-#~ msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
-#~ msgstr ""
-#~ "A PIN kód többszöri helytelen megadása a SIM végleges zárolásához "
-#~ "vezethet."
 
 #~ msgid "Hour"
 #~ msgstr "Óra"
@@ -3568,21 +3844,6 @@ msgstr "rejtett"
 
 #~ msgid "Updates available"
 #~ msgstr "Frissítések érhetők el"
-
-#~ msgid "Incorrect passcode. Try again."
-#~ msgstr "Helytelen jelkód, próbálja újra."
-
-#~ msgid "Incorrect passphrase. Try again."
-#~ msgstr "Helytelen jelmondat. Próbálja újra."
-
-#~ msgid "Could not set security mode"
-#~ msgstr "Nem sikerült a biztonságos mód beállítása"
-
-#~ msgid "Could not set security display hint"
-#~ msgstr "Nem sikerült beállítani a megjelenítendő biztonsági emlékeztetőt"
-
-#~ msgid "Authentication token manipulation error"
-#~ msgstr "Hitelesítő tokenkezelés hiba"
 
 #~ msgid "There's an updated system image."
 #~ msgstr "Elérhető új rendszerfrissítés."

@@ -57,7 +57,8 @@ msgstr ""
 "Щоб скористатися режимо розробника, вам слід встановити код-пароль або "
 "просто пароль."
 
-#: plugins/about/DevMode.qml:115
+#: plugins/about/DevMode.qml:115 plugins/security-privacy/LockSecurity.qml:38
+#: plugins/security-privacy/PhoneLocking.qml:67
 msgid "Lock security"
 msgstr "Захист блокування"
 
@@ -119,6 +120,8 @@ msgstr "Востаннє оновлено"
 #: plugins/about/PageComponent.qml:182 plugins/battery/PageComponent.qml:351
 #: plugins/battery/PageComponent.qml:369 plugins/battery/SleepValues.qml:116
 #: plugins/wifi/NetworkDetails.qml:67
+#: plugins/security-privacy/PhoneLocking.qml:97
+#: plugins/security-privacy/PhoneLocking.qml:115
 msgid "Never"
 msgstr "Ніколи"
 
@@ -267,6 +270,9 @@ msgstr "Невідомий заголовок"
 #: plugins/reset/EraseEverything.qml:55 plugins/reset/ResetAllSettings.qml:39
 #: plugins/reset/ResetLauncherHome.qml:56 plugins/time-date/TimePicker.qml:76
 #: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:887
+#: plugins/security-privacy/LockSecurity.qml:365
+#: plugins/security-privacy/SimPin.qml:179
+#: plugins/security-privacy/SimPin.qml:318
 msgid "Cancel"
 msgstr "Скасувати"
 
@@ -340,6 +346,7 @@ msgid "Preview"
 msgstr "Перегляд"
 
 #: plugins/background/Preview.qml:58 plugins/time-date/TimePicker.qml:85
+#: plugins/security-privacy/LockSecurity.qml:386
 msgid "Set"
 msgstr "Встановити"
 
@@ -436,15 +443,18 @@ msgid "Display brightness"
 msgstr "Яскравість дисплея"
 
 #: plugins/battery/PageComponent.qml:346
+#: plugins/security-privacy/PhoneLocking.qml:91
 msgid "Lock when idle"
 msgstr "Блокування системи у режимі бездіяльності"
 
 #: plugins/battery/PageComponent.qml:346
+#: plugins/security-privacy/PhoneLocking.qml:92
 msgid "Sleep when idle"
 msgstr "Присипляння у режимі бездіяльності"
 
 #. TRANSLATORS: %1 is the number of seconds
 #: plugins/battery/PageComponent.qml:354
+#: plugins/security-privacy/PhoneLocking.qml:100
 #, qt-format
 msgid "After %1 second"
 msgid_plural "After %1 seconds"
@@ -458,6 +468,8 @@ msgstr[2] "Через %1 секунд"
 #: plugins/battery/SleepValues.qml:93 plugins/battery/SleepValues.qml:97
 #: plugins/battery/SleepValues.qml:101 plugins/battery/SleepValues.qml:105
 #: plugins/battery/SleepValues.qml:109 plugins/battery/SleepValues.qml:113
+#: plugins/security-privacy/PhoneLocking.qml:104
+#: plugins/security-privacy/PhoneLocking.qml:112
 #, qt-format
 msgid "After %1 minute"
 msgid_plural "After %1 minutes"
@@ -625,6 +637,7 @@ msgid "Printer"
 msgstr "Принтер"
 
 #: plugins/bluetooth/DevicePage.qml:61
+#: plugins/security-privacy/AppAccess.qml:76
 msgid "Camera"
 msgstr "Відеокамера"
 
@@ -871,6 +884,8 @@ msgid "Starting the hotspot will turn on Wi-Fi."
 msgstr "Запуск точки доступу увімкне Wi-Fi."
 
 #: plugins/hotspot/HotspotSetup.qml:249
+#: plugins/security-privacy/LockSecurity.qml:384
+#: plugins/security-privacy/SimPin.qml:187
 msgid "Change"
 msgstr "Змінити"
 
@@ -928,6 +943,7 @@ msgstr "Мова перекладу"
 
 #: plugins/language/DisplayLanguage.qml:55
 #: plugins/printing/AddPrinterDetails.qml:44
+#: plugins/security-privacy/PincodePrompts.qml:22
 msgid "Back"
 msgstr "Назад"
 
@@ -1404,6 +1420,9 @@ msgstr "Додатково"
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
+#: plugins/security-privacy/AppAccess.qml:82
+#: plugins/security-privacy/Location.qml:35
+#: plugins/security-privacy/PageComponent.qml:208
 msgid "Location"
 msgstr "Місце перебування"
 
@@ -1948,6 +1967,7 @@ msgid "SSID"
 msgstr "SSID"
 
 #: plugins/wifi/OtherNetwork.qml:305
+#: plugins/security-privacy/PageComponent.qml:125
 msgid "Security"
 msgstr "Безпека"
 
@@ -2842,6 +2862,505 @@ msgstr "wifi"
 msgid "hidden"
 msgstr "приховане"
 
+#: plugins/security-privacy/PageComponent.qml:148
+#: plugins/security-privacy/PageComponent.qml:216
+msgid "Off"
+msgstr "Вимкн."
+
+#: plugins/security-privacy/AppAccess.qml:30
+#: plugins/security-privacy/PageComponent.qml:227
+msgid "App permissions"
+msgstr "Дозволи програм"
+
+#: plugins/security-privacy/AppAccess.qml:70
+#, fuzzy
+msgid "Apps that you have granted access to:"
+msgstr ""
+"Застосунки, яким ви на запит надали доступ до:\n"
+
+#: plugins/security-privacy/AppAccess.qml:77
+#, fuzzy
+msgid "Apps that have requested access to your camera"
+msgstr ""
+"Застосунки, які надіслали запит щодо користування камерою\n"
+
+#: plugins/security-privacy/AppAccess.qml:83
+#, fuzzy
+msgid "Apps that have requested access to your location"
+msgstr ""
+"Застосунки, які надіслали доступ щодо користування мікрофоном\n"
+
+#: plugins/security-privacy/AppAccess.qml:88
+msgid "Microphone"
+msgstr "Мікрофон"
+
+#: plugins/security-privacy/AppAccess.qml:89
+#, fuzzy
+msgid "Apps that have requested access to your microphone"
+msgstr ""
+"Застосунки, які надіслали доступ щодо користування мікрофоном\n"
+
+#: plugins/security-privacy/AppAccess.qml:103
+#, qt-format
+msgid "%1/%2"
+msgstr "%1/%2"
+
+#: plugins/security-privacy/AppAccess.qml:104
+msgid "0"
+msgstr "0"
+
+#: plugins/security-privacy/AppAccess.qml:119
+#, fuzzy
+msgid "Apps may also request access to online accounts."
+msgstr ""
+"Застосунки, які надіслали доступ щодо користування мікрофоном\n"
+
+#: plugins/security-privacy/Location.qml:97
+msgid "Let the device detect your location:"
+msgstr "Дозвольте пристрою визначити ваше місцезнаходження:"
+
+#: plugins/security-privacy/Location.qml:213
+#, fuzzy
+msgid ""
+"Uses GPS to detect your rough location. When off, GPS turns off to save "
+"battery."
+msgstr ""
+"Використовує дані GPS для приблизного визначення вашого місця перебування. "
+"Якщо вимкнено, GPS також буде вимкнено для економії заряду акумулятора.\n"
+
+#: plugins/security-privacy/Location.qml:232
+msgid "Let apps access this location:"
+msgstr "Надати програмам доступ до розташування:"
+
+#: plugins/security-privacy/Location.qml:255
+msgid "None requested"
+msgstr "Жодного запиту"
+
+#: plugins/security-privacy/LockSecurity.qml:137
+#: plugins/security-privacy/LockSecurity.qml:516
+msgid "Change passcode…"
+msgstr "Змінити код-пароль…"
+
+#: plugins/security-privacy/LockSecurity.qml:139
+#: plugins/security-privacy/LockSecurity.qml:517
+msgid "Change passphrase…"
+msgstr "Змінити пароль…"
+
+#: plugins/security-privacy/LockSecurity.qml:146
+msgid "Switch to swipe"
+msgstr "Перемкнутися на рух пальцем"
+
+#: plugins/security-privacy/LockSecurity.qml:148
+msgid "Switch to passcode"
+msgstr "Перемкнутися на код-пароль"
+
+#: plugins/security-privacy/LockSecurity.qml:150
+msgid "Switch to passphrase"
+msgstr "Перемкнутися на пароль"
+
+#: plugins/security-privacy/LockSecurity.qml:159
+msgid "Existing passcode"
+msgstr "Наявний код-пароль"
+
+#: plugins/security-privacy/LockSecurity.qml:161
+msgid "Existing passphrase"
+msgstr "Наявні паролі"
+
+#: plugins/security-privacy/LockSecurity.qml:231
+#, fuzzy
+msgid "Choose passcode"
+msgstr ""
+"Виберіть код-пароль\n"
+
+#: plugins/security-privacy/LockSecurity.qml:233
+msgid "Choose passphrase"
+msgstr "Виберіть пароль"
+
+#: plugins/security-privacy/LockSecurity.qml:291
+#, fuzzy
+msgid "Confirm passcode"
+msgstr ""
+"Підтвердіть код-пароль\n"
+
+#: plugins/security-privacy/LockSecurity.qml:293
+msgid "Confirm passphrase"
+msgstr "Підтвердіть пароль"
+
+#: plugins/security-privacy/LockSecurity.qml:348
+#, fuzzy
+msgid "Those passcodes don't match. Try again."
+msgstr ""
+"Введені коди-паролі не збігаються. Повторіть спробу\n"
+
+#: plugins/security-privacy/LockSecurity.qml:351
+msgid "Those passphrases don't match. Try again."
+msgstr "Ці паролі не збігаються один з одним. Повторіть спробу."
+
+#: plugins/security-privacy/LockSecurity.qml:381
+msgid "Unset"
+msgstr "Скасувати"
+
+#: plugins/security-privacy/LockSecurity.qml:480
+msgid "Unlock the device using:"
+msgstr "Розблокуйте пристрій за допомогою:"
+
+#: plugins/security-privacy/LockSecurity.qml:487
+#, fuzzy
+msgid "Swipe (no security)"
+msgstr ""
+"рухом пальцем (без захисту)\n"
+
+#: plugins/security-privacy/PhoneLocking.qml:63
+msgid "Passphrase"
+msgstr "Пароль"
+
+#: plugins/security-privacy/PageComponent.qml:39
+msgid "Security & Privacy"
+msgstr "Захист і конфіденційність"
+
+#: plugins/security-privacy/PageComponent.qml:141
+#: plugins/security-privacy/SimPin.qml:37
+#: plugins/security-privacy/SimPin.qml:398
+msgid "SIM PIN"
+msgstr "Пінкод SIM"
+
+#: plugins/security-privacy/PageComponent.qml:144
+#: plugins/security-privacy/PageComponent.qml:216
+msgid "On"
+msgstr "Увімкн."
+
+#: plugins/security-privacy/PageComponent.qml:155
+msgid "Encryption"
+msgstr "Шифрування"
+
+#: plugins/security-privacy/PageComponent.qml:165
+msgid ""
+"Encryption protects against access to phone data when the phone is connected "
+"to a PC or other device."
+msgstr ""
+"Шифрування захистить дані вашого телефону від небажаного доступу під час "
+"з’єднання з комп’ютером або іншим пристроєм."
+
+#: plugins/security-privacy/PageComponent.qml:170
+msgid "Privacy"
+msgstr "Конфіденційність"
+
+#: plugins/security-privacy/PageComponent.qml:174
+msgid "Stats on welcome screen"
+msgstr "Статистика на екрані вітання"
+
+#: plugins/security-privacy/PageComponent.qml:184
+msgid "Messages on welcome screen"
+msgstr "Повідомлення на екрані вітання"
+
+#: plugins/security-privacy/PhoneLocking.qml:61
+msgctxt "Unlock with swipe"
+msgid "None"
+msgstr "Нічого"
+
+#: plugins/security-privacy/PhoneLocking.qml:62
+msgid "Passcode"
+msgstr "Код-пароль"
+
+#: plugins/security-privacy/PhoneLocking.qml:128
+msgid "Sleep locks immediately"
+msgstr "Очікування негайно блокує"
+
+#: plugins/security-privacy/PhoneLocking.qml:183
+msgid "Turn on lock security to restrict access when the device is locked."
+msgstr ""
+"Увімкніть захист блокування, щоб обмежити доступ, коли пристрій заблоковано."
+
+#: plugins/security-privacy/PhoneLocking.qml:184
+#, fuzzy
+msgid "Other apps and functions will prompt you to unlock."
+msgstr ""
+"Інші застосунки та функції будуть запитувати вас про розблокування.\n"
+
+#: plugins/security-privacy/SimPin.qml:48
+msgid "Change SIM PIN"
+msgstr "Зміна PIN-коду SIM-картки"
+
+#: plugins/security-privacy/SimPin.qml:53
+#: plugins/security-privacy/SimPin.qml:219
+#, qt-format
+msgid "Incorrect PIN. %1 attempt remaining."
+msgid_plural "Incorrect PIN. %1 attempts remaining."
+msgstr[0] "Помилковий PIN-код. Лишилася %1 спроба."
+msgstr[1] "Помилковий PIN-код. Лишилося %1 спроби."
+msgstr[2] "Помилковий PIN-код. Лишилося %1 спроб."
+
+#: plugins/security-privacy/SimPin.qml:58
+#: plugins/security-privacy/SimPin.qml:120
+#: plugins/security-privacy/SimPin.qml:224
+#: plugins/security-privacy/SimPin.qml:297
+msgid "No more attempts allowed"
+msgstr "Спроб більше не буде"
+
+#: plugins/security-privacy/SimPin.qml:93
+msgid "Current PIN:"
+msgstr "Поточний PIN-код:"
+
+#: plugins/security-privacy/SimPin.qml:115
+#: plugins/security-privacy/SimPin.qml:292
+#, qt-format
+msgid "%1 attempt allowed."
+msgid_plural "%1 attempts allowed."
+msgstr[0] "Дозволено %1 спробу."
+msgstr[1] "Дозволено %1 спроби."
+msgstr[2] "Дозволено %1 спроб."
+
+#: plugins/security-privacy/SimPin.qml:135
+msgid "Choose new PIN:"
+msgstr "Виберіть новий PIN-код:"
+
+#: plugins/security-privacy/SimPin.qml:146
+msgid "Confirm new PIN:"
+msgstr "Підтвердіть новий PIN-код:"
+
+#: plugins/security-privacy/SimPin.qml:168
+msgid "PINs don't match. Try again."
+msgstr "Значення PIN-кодів не збігаються. Повторіть спробу."
+
+#: plugins/security-privacy/SimPin.qml:213
+msgid "Enter SIM PIN"
+msgstr "Введіть PIN-код SIM-картки"
+
+#: plugins/security-privacy/SimPin.qml:214
+msgid "Enter Previous SIM PIN"
+msgstr "Введіть попередній PIN-код SIM-картки"
+
+#: plugins/security-privacy/SimPin.qml:334
+msgid "Unlock"
+msgstr "Розблокувати"
+
+#: plugins/security-privacy/SimPin.qml:334
+msgid "Lock"
+msgstr "Заблокувати"
+
+#: plugins/security-privacy/SimPin.qml:413
+msgid "Unlocked"
+msgstr "Розблоковано"
+
+#: plugins/security-privacy/SimPin.qml:416
+msgid "Change PIN…"
+msgstr "Змінити PIN-код…"
+
+#: plugins/security-privacy/SimPin.qml:427
+msgid "Locked"
+msgstr "Заблоковано"
+
+#: plugins/security-privacy/SimPin.qml:431
+msgid "Unlock…"
+msgstr "Розблокувати…"
+
+#: plugins/security-privacy/SimPin.qml:445
+msgid ""
+"When a SIM PIN is set, it must be entered to access cellular services after "
+"restarting the device or swapping the SIM."
+msgstr ""
+"Якщо встановлено PIN-код SIM, його потрібно ввести для доступу до послуг "
+"мобільного зв’язку після перезавантаження пристрою або заміни SIM."
+
+#: plugins/security-privacy/SimPin.qml:449
+msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
+msgstr ""
+"Неможливість введення правильного PIN-коду протягом декількох спроб може "
+"призвести до остаточного блокування SIM-картки."
+
+#: plugins/security-privacy/securityprivacy.cpp:404
+msgid "Incorrect passcode. Try again."
+msgstr "Неправильний пароль. Спробуйте ще раз."
+
+#: plugins/security-privacy/securityprivacy.cpp:406
+msgid "Incorrect passphrase. Try again."
+msgstr "Помилковий пароль. Повторіть спробу."
+
+#: plugins/security-privacy/securityprivacy.cpp:409
+msgid "Could not set security mode"
+msgstr "Не вдалося встановити режим захисту"
+
+#: plugins/security-privacy/securityprivacy.cpp:432
+msgid "Could not set security display hint"
+msgstr "Не вдалося встановити підказку щодо захисту"
+
+#: plugins/security-privacy/securityprivacy.cpp:446
+msgid "Authentication token manipulation error"
+msgstr "Помилка маніпуляції лексемою розпізнавання"
+
+#: plugins/security-privacy/AppAccess.qml:124
+msgid "Online Accounts…"
+msgstr "Онлайн-акаунти…"
+
+#: plugins/security-privacy/Location.qml:176
+msgid "Using GPS only (less accurate)"
+msgstr "Використання тільки GPS (менш точний)"
+
+#: plugins/security-privacy/Location.qml:177
+msgid "Using GPS"
+msgstr "Використання GPS"
+
+#: plugins/security-privacy/Location.qml:189
+#, qt-format
+msgid ""
+"Using GPS, anonymized Wi-Fi and cellular network info.<br>By selecting this "
+"option you accept the <a href='%1'>Nokia HERE terms and conditions</a>."
+msgstr ""
+"Використовувати GPS, анонімної інформації Wi-Fi та мобільної мережі."
+"<br>Вибираючи цей параметр, ви приймаєте <a href='%1'>Умови використання "
+"Nokia HERE</a>."
+
+#: plugins/security-privacy/Location.qml:190
+#, qt-format
+msgid ""
+"Using GPS and anonymized Wi-Fi info.<br>By selecting this option you accept "
+"the <a href='%1'>Nokia HERE terms and conditions</a>."
+msgstr ""
+"Використовувати GPS і анонімної інформації Wi-Fi.<br>Вибираючи цей параметр, "
+"ви приймаєте <a href='%1'>Умови використання Nokia HERE</a>."
+
+#: plugins/security-privacy/Location.qml:196
+msgid "Not at all"
+msgstr "Зовсім ні"
+
+#: plugins/security-privacy/Location.qml:215
+msgid ""
+"Uses Wi-Fi and GPS to detect your rough location. Turning off location "
+"detection saves battery."
+msgstr ""
+"Використовує дані Wi-Fi та GPS для приблизного визначення Вашого місця "
+"перебування. Вимкнення визначення заощаджує акумулятор."
+
+#: plugins/security-privacy/Location.qml:217
+msgid ""
+"Uses Wi-Fi (currently off) and GPS to detect your rough location. Turning "
+"off location detection saves battery."
+msgstr ""
+"Використовує дані Wi-Fi (зараз вимкнено) та GPS для приблизного визначення "
+"Вашого місця перебування. Вимкнення визначення заощаджує акумулятор."
+
+#: plugins/security-privacy/Location.qml:219
+msgid ""
+"Uses Wi-Fi, cell tower locations, and GPS to detect your rough location. "
+"Turning off location detection saves battery."
+msgstr ""
+"Використовує дані Wi-Fi, мобільного зв’язку та GPS для приблизного "
+"визначення Вашого місця перебування. Вимкнення визначення заощаджує "
+"акумулятор."
+
+#: plugins/security-privacy/Location.qml:221
+msgid ""
+"Uses Wi-Fi, cell tower locations (no current cellular connection), and GPS "
+"to detect your rough location. Turning off location detection saves battery."
+msgstr ""
+"Використовує дані Wi-Fi, мобільного зв’язку (зараз недоступний) та GPS для "
+"приблизного визначення Вашого місця перебування. Вимкнення визначення "
+"заощаджує акумулятор."
+
+#: plugins/security-privacy/Location.qml:223
+msgid ""
+"Uses Wi-Fi (currently off), cell tower locations, and GPS to detect your "
+"rough location. Turning off location detection saves battery."
+msgstr ""
+"Використовує дані Wi-Fi (зараз вимкнено), мобільного зв’язку та GPS для "
+"приблизного визначення Вашого місця перебування. Вимкнення визначення "
+"заощаджує акумулятор."
+
+#: plugins/security-privacy/Location.qml:225
+msgid ""
+"Uses Wi-Fi (currently off), cell tower locations (no current cellular "
+"connection), and GPS to detect your rough location. Turning off location "
+"detection saves battery."
+msgstr ""
+"Використовує дані Wi-Fi (зараз вимкнено), мобільного зв’язку (зараз "
+"недоступний) та GPS для приблизного визначення Вашого місця перебування. "
+"Вимкнення визначення заощаджує акумулятор."
+
+#: plugins/security-privacy/LockSecurity.qml:488
+msgid "Passcode..."
+msgstr "PIN-код..."
+
+#: plugins/security-privacy/LockSecurity.qml:489
+msgid "Passphrase..."
+msgstr "Пароль..."
+
+#: plugins/security-privacy/LockSecurity.qml:538
+msgid "Biometrics:"
+msgstr "Біометрія:"
+
+#: plugins/security-privacy/LockSecurity.qml:543
+#: plugins/security-privacy/PhoneLocking.qml:64
+msgid "Fingerprint"
+msgstr "Відбиток пальця"
+
+#: plugins/security-privacy/LockSecurity.qml:546
+msgid "No fingerprints set"
+msgstr "Відбитки не встановлені"
+
+#: plugins/security-privacy/LockSecurity.qml:563
+msgid "Fingerprint can only be used with passcode or password unlock method"
+msgstr ""
+"Відбитки можуть бути використані для розблокування лише з PIN-кодом або "
+"паролем"
+
+#: plugins/security-privacy/LockSecurity.qml:567
+msgid "Fingerprint ID"
+msgstr "Ідентифікатор відбитка пальця"
+
+#: plugins/security-privacy/PageComponent.qml:131
+#: plugins/security-privacy/PhoneLocking.qml:33
+msgid "Locking and unlocking"
+msgstr "Блокування та розблокування"
+
+#: plugins/security-privacy/PhoneLocking.qml:134
+msgid "When locked:"
+msgstr "Після розблокування:"
+
+#: plugins/security-privacy/PhoneLocking.qml:140
+msgid "Allow Launcher"
+msgstr "Дозволити запускач"
+
+#: plugins/security-privacy/PhoneLocking.qml:154
+msgid "Allow quick settings"
+msgstr "Дозволити швидке налаштування"
+
+#: plugins/security-privacy/PhoneLocking.qml:168
+msgid "Hide notifications content"
+msgstr "Приховати зміст сповіщень"
+
+#: plugins/security-privacy/PincodePrompts.qml:12
+#: plugins/security-privacy/PincodePrompts.qml:17
+msgid "Digits passcode"
+msgstr "Цифровий код"
+
+#: plugins/security-privacy/PincodePrompts.qml:29
+msgid "edit"
+msgstr "редагувати"
+
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Default keyboard input"
+msgstr "Стандартне введення з клавіатури"
+
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Keyboard prompt"
+msgstr "Підказка клавіатури"
+
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Circle pattern"
+msgstr "Круглий візерунок"
+
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Click or swipe on digits to unlock"
+msgstr "Для розблокування наберіть цифри або проведіть по них"
+
+#: plugins/security-privacy/PincodePrompts.qml:78
+msgid "Select pin code prompt:"
+msgstr "Виберіть підказку для пін-коду:"
+
+#: plugins/security-privacy/here-terms.qml:25
+msgid "Nokia HERE"
+msgstr "Nokia HERE"
+
 #~ msgid "Message received"
 #~ msgstr "Повідомлення отримано"
 
@@ -2995,9 +3514,6 @@ msgstr "приховане"
 #~ msgid "Some calls"
 #~ msgstr "Дзвінки:"
 
-#~ msgid "Off"
-#~ msgstr "Вимкн."
-
 #~ msgid "Forward to"
 #~ msgstr "Переспрямувати"
 
@@ -3031,47 +3547,6 @@ msgstr "приховане"
 
 #~ msgid "SIM"
 #~ msgstr "SIM"
-
-#, fuzzy
-#~ msgid "App permissions"
-#~ msgstr "права доступу"
-
-#~ msgid "Apps that you have granted access to:"
-#~ msgstr "Застосунки, яким ви на запит надали доступ до:"
-
-#~ msgid "Apps that have requested access to your camera"
-#~ msgstr "Застосунки, які надіслали запит щодо користування камерою"
-
-#~ msgid "Apps that have requested access to your location"
-#~ msgstr "Застосунки, які надіслали доступ щодо користування мікрофоном"
-
-#, fuzzy
-#~ msgid "Microphone"
-#~ msgstr "телефон"
-
-#~ msgid "Apps that have requested access to your microphone"
-#~ msgstr "Застосунки, які надіслали доступ щодо користування мікрофоном"
-
-#, qt-format
-#~ msgid "%1/%2"
-#~ msgstr "%1/%2"
-
-#~ msgid "0"
-#~ msgstr "0"
-
-#~ msgid "Apps may also request access to online accounts."
-#~ msgstr "Застосунки, які надіслали доступ щодо користування мікрофоном"
-
-#~ msgid "Let the device detect your location:"
-#~ msgstr "Дозвольте пристрою визначити ваше місцезнаходження:"
-
-#~ msgid ""
-#~ "Uses GPS to detect your rough location. When off, GPS turns off to save "
-#~ "battery."
-#~ msgstr ""
-#~ "Використовує дані GPS для приблизного визначення вашого місця "
-#~ "перебування. Якщо вимкнено, GPS також буде вимкнено для економії заряду "
-#~ "акумулятора."
 
 #~ msgid ""
 #~ "Uses WiFi and GPS to detect your rough location. Turning off location "
@@ -3126,80 +3601,19 @@ msgstr "приховане"
 #~ "приблизного визначення вашого місця перебування. Вимикання визначення "
 #~ "місця перебування економить заряд акумулятора."
 
-#, fuzzy
-#~ msgid "Let apps access this location:"
-#~ msgstr "Дозволити доступ до даних щодо розташування:"
-
-#, fuzzy
-#~ msgid "None requested"
-#~ msgstr "Не виявлено жодної"
-
-#~ msgid "Change passcode…"
-#~ msgstr "Змінити код-пароль…"
-
-#~ msgid "Change passphrase…"
-#~ msgstr "Змінити пароль…"
-
-#~ msgid "Switch to swipe"
-#~ msgstr "Перемкнутися на рух пальцем"
-
-#~ msgid "Switch to passcode"
-#~ msgstr "Перемкнутися на код-пароль"
-
-#~ msgid "Switch to passphrase"
-#~ msgstr "Перемкнутися на пароль"
-
-#~ msgid "Existing passcode"
-#~ msgstr "Наявний код-пароль"
-
-#~ msgid "Existing passphrase"
-#~ msgstr "Наявні паролі"
-
-#~ msgid "Choose passcode"
-#~ msgstr "Виберіть код-пароль"
-
-#~ msgid "Choose passphrase"
-#~ msgstr "Виберіть пароль"
-
-#~ msgid "Confirm passcode"
-#~ msgstr "Підтвердіть код-пароль"
-
-#~ msgid "Confirm passphrase"
-#~ msgstr "Підтвердіть пароль"
-
-#~ msgid "Those passcodes don't match. Try again."
-#~ msgstr "Введені коди-паролі не збігаються. Повторіть спробу"
-
-#~ msgid "Those passphrases don't match. Try again."
-#~ msgstr "Ці паролі не збігаються один з одним. Повторіть спробу."
-
-#~ msgid "Unset"
-#~ msgstr "Скасувати"
-
-#, fuzzy
-#~ msgid "Unlock the device using:"
-#~ msgstr "Розблокування телефону за допомогою:"
-
-#~ msgid "Swipe (no security)"
-#~ msgstr "рухом пальцем (без захисту)"
-
 #~ msgid "4-digit passcode"
 #~ msgstr "4-цифровий код-пароль"
-
-#~ msgid "Passphrase"
-#~ msgstr "Пароль"
 
 #~ msgid "Swipe (no security)… "
 #~ msgstr "рухом пальцем (без захисту)… "
 
+#, fuzzy
 #~ msgid "4-digit passcode…"
-#~ msgstr "4-цифровий код-пароль"
+#~ msgstr ""
+#~ "4-цифровий код-пароль\n"
 
 #~ msgid "Passphrase…"
 #~ msgstr "Пароль…"
-
-#~ msgid "Security & Privacy"
-#~ msgstr "Захист і конфіденційність"
 
 #~ msgid "Phone and Internet"
 #~ msgstr "телефон та інтернет"
@@ -3207,129 +3621,11 @@ msgstr "приховане"
 #~ msgid "Phone only"
 #~ msgstr "лише телефон"
 
-#~ msgid "SIM PIN"
-#~ msgstr "Пінкод SIM"
-
-#~ msgid "On"
-#~ msgstr "Увімкн."
-
-#~ msgid "Encryption"
-#~ msgstr "Шифрування"
-
-#~ msgid ""
-#~ "Encryption protects against access to phone data when the phone is "
-#~ "connected to a PC or other device."
-#~ msgstr ""
-#~ "Шифрування захистить дані вашого телефону від небажаного доступу під час "
-#~ "з’єднання з комп’ютером або іншим пристроєм."
-
-#~ msgid "Privacy"
-#~ msgstr "Конфіденційність"
-
-#~ msgid "Stats on welcome screen"
-#~ msgstr "Статистика на екрані вітання"
-
-#~ msgid "Messages on welcome screen"
-#~ msgstr "Повідомлення на екрані вітання"
-
-#~ msgctxt "Unlock with swipe"
-#~ msgid "None"
-#~ msgstr "Нічого"
-
-#~ msgid "Passcode"
-#~ msgstr "Код-пароль"
-
-#~ msgid "Sleep locks immediately"
-#~ msgstr "Очікування негайно блокує"
-
 #~ msgid "When locked, allow:"
 #~ msgstr "Після розблокування дозволити:"
 
 #~ msgid "Notifications and quick settings"
 #~ msgstr "Сповіщення та швидке налаштування"
-
-#, fuzzy
-#~ msgid "Turn on lock security to restrict access when the device is locked."
-#~ msgstr ""
-#~ "Увімкніть захист блокуванням для обмеження доступу до телефону у режимі "
-#~ "блокування."
-
-#~ msgid "Other apps and functions will prompt you to unlock."
-#~ msgstr "Інші застосунки та функції будуть запитувати вас про розблокування."
-
-#~ msgid "Change SIM PIN"
-#~ msgstr "Зміна PIN-коду SIM-картки"
-
-#, qt-format
-#~ msgid "Incorrect PIN. %1 attempt remaining."
-#~ msgid_plural "Incorrect PIN. %1 attempts remaining."
-#~ msgstr[0] "Помилковий PIN-код. Лишилася %1 спроба."
-#~ msgstr[1] "Помилковий PIN-код. Лишилося %1 спроби."
-#~ msgstr[2] "Помилковий PIN-код. Лишилося %1 спроб."
-
-#, fuzzy
-#~ msgid "No more attempts allowed"
-#~ msgstr "Дозволено не більше %1 спроб."
-
-#~ msgid "Current PIN:"
-#~ msgstr "Поточний PIN-код:"
-
-#, qt-format
-#~ msgid "%1 attempt allowed."
-#~ msgid_plural "%1 attempts allowed."
-#~ msgstr[0] "Дозволено %1 спробу."
-#~ msgstr[1] "Дозволено %1 спроби."
-#~ msgstr[2] "Дозволено %1 спроб."
-
-#~ msgid "Choose new PIN:"
-#~ msgstr "Виберіть новий PIN-код:"
-
-#~ msgid "Confirm new PIN:"
-#~ msgstr "Підтвердіть новий PIN-код:"
-
-#~ msgid "PINs don't match. Try again."
-#~ msgstr "Значення PIN-кодів не збігаються. Повторіть спробу."
-
-#~ msgid "Enter SIM PIN"
-#~ msgstr "Введіть PIN-код SIM-картки"
-
-#~ msgid "Enter Previous SIM PIN"
-#~ msgstr "Введіть попередній PIN-код SIM-картки"
-
-#~ msgid "Unlock"
-#~ msgstr "Розблокувати"
-
-#~ msgid "Lock"
-#~ msgstr "Заблокувати"
-
-#, fuzzy
-#~ msgid "Unlocked"
-#~ msgstr "Розблокувати"
-
-#~ msgid "Change PIN…"
-#~ msgstr "Змінити PIN-код…"
-
-#, fuzzy
-#~ msgid "Locked"
-#~ msgstr "Заблокувати"
-
-#, fuzzy
-#~ msgid "Unlock…"
-#~ msgstr "Розблокувати"
-
-#, fuzzy
-#~ msgid ""
-#~ "When a SIM PIN is set, it must be entered to access cellular services "
-#~ "after restarting the device or swapping the SIM."
-#~ msgstr ""
-#~ "Якщо встановлено PIN-код SIM-картки, його слід вводити для отримання "
-#~ "доступ до послуг стільникової мережі після перезапуску системи телефону "
-#~ "або заміни SIM-картки."
-
-#~ msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
-#~ msgstr ""
-#~ "Неможливість введення правильного PIN-коду протягом декількох спроб може "
-#~ "призвести до остаточного блокування SIM-картки."
 
 #~ msgid "Hour"
 #~ msgstr "Година"
@@ -3497,21 +3793,6 @@ msgstr "приховане"
 
 #~ msgid "Updates available"
 #~ msgstr "Доступні оновлення"
-
-#~ msgid "Incorrect passcode. Try again."
-#~ msgstr "Неправильний пароль. Спробуйте ще раз."
-
-#~ msgid "Incorrect passphrase. Try again."
-#~ msgstr "Помилковий пароль. Повторіть спробу."
-
-#~ msgid "Could not set security mode"
-#~ msgstr "Не вдалося встановити режим захисту"
-
-#~ msgid "Could not set security display hint"
-#~ msgstr "Не вдалося встановити підказку щодо захисту"
-
-#~ msgid "Authentication token manipulation error"
-#~ msgstr "Помилка маніпуляції лексемою розпізнавання"
 
 #~ msgid "There's an updated system image."
 #~ msgstr "Випущено оновлений образ системи."
