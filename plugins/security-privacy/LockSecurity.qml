@@ -29,13 +29,12 @@ import Lomiri.Components.ListItems 1.3 as ListItems
 import Lomiri.Components.Popups 1.3
 import Lomiri.Settings.Fingerprint 0.1
 import Lomiri.SystemSettings.SecurityPrivacy 1.0
-import "i18nd.js" as I18nd
 
 ItemPage {
     id: page
     property LomiriSecurityPrivacyPanel securityPrivacy
     objectName: "lockSecurityPage"
-    title: I18nd.tr("Lock security")
+    title: i18n.tr("Lock security")
 
     // The user can still press the main "back" button or other buttons on the
     // page while the "change password" dialog is up.  This is because the
@@ -134,20 +133,20 @@ ItemPage {
                         changeSecurityDialog.oldMethod) { // Changing existing
                     switch (changeSecurityDialog.newMethod) {
                     case LomiriSecurityPrivacyPanel.Passcode:
-                        return I18nd.tr("Change passcode…")
+                        return i18n.tr("Change passcode…")
                     case LomiriSecurityPrivacyPanel.Passphrase:
-                        return I18nd.tr("Change passphrase…")
+                        return i18n.tr("Change passphrase…")
                     default: // To stop the runtime complaining
                         return ""
                     }
                 } else {
                     switch (changeSecurityDialog.newMethod) {
                     case LomiriSecurityPrivacyPanel.Swipe:
-                        return I18nd.tr("Switch to swipe")
+                        return i18n.tr("Switch to swipe")
                     case LomiriSecurityPrivacyPanel.Passcode:
-                        return I18nd.tr("Switch to passcode")
+                        return i18n.tr("Switch to passcode")
                     case LomiriSecurityPrivacyPanel.Passphrase:
-                        return I18nd.tr("Switch to passphrase")
+                        return i18n.tr("Switch to passphrase")
                     }
                 }
             }
@@ -156,9 +155,9 @@ ItemPage {
                 text: {
                     switch (changeSecurityDialog.oldMethod) {
                     case LomiriSecurityPrivacyPanel.Passcode:
-                        return I18nd.tr("Existing passcode")
+                        return i18n.tr("Existing passcode")
                     case LomiriSecurityPrivacyPanel.Passphrase:
-                        return I18nd.tr("Existing passphrase")
+                        return i18n.tr("Existing passphrase")
                         // Shouldn't be reached when visible but still evaluated
                     default:
                         return ""
@@ -228,9 +227,9 @@ ItemPage {
                 text: {
                     switch (changeSecurityDialog.newMethod) {
                     case LomiriSecurityPrivacyPanel.Passcode:
-                        return I18nd.tr("Choose passcode")
+                        return i18n.tr("Choose passcode")
                     case LomiriSecurityPrivacyPanel.Passphrase:
-                        return I18nd.tr("Choose passphrase")
+                        return i18n.tr("Choose passphrase")
                         // Shouldn't be reached when visible but still evaluated
                     default:
                         return ""
@@ -288,9 +287,9 @@ ItemPage {
                 text: {
                     switch (changeSecurityDialog.newMethod) {
                     case LomiriSecurityPrivacyPanel.Passcode:
-                        return I18nd.tr("Confirm passcode")
+                        return i18n.tr("Confirm passcode")
                     case LomiriSecurityPrivacyPanel.Passphrase:
-                        return I18nd.tr("Confirm passphrase")
+                        return i18n.tr("Confirm passphrase")
                         // Shouldn't be reached when visible but still evaluated
                     default:
                         return ""
@@ -345,10 +344,10 @@ ItemPage {
                 text: {
                     if (changeSecurityDialog.newMethod ===
                             LomiriSecurityPrivacyPanel.Passcode)
-                        return I18nd.tr("Those passcodes don't match. Try again.")
+                        return i18n.tr("Those passcodes don't match. Try again.")
                     if (changeSecurityDialog.newMethod ===
                             LomiriSecurityPrivacyPanel.Passphrase)
-                        return I18nd.tr("Those passphrases don't match. Try again.")
+                        return i18n.tr("Those passphrases don't match. Try again.")
 
                     //Fallback to prevent warnings. Not displayed.
                     return ""
@@ -362,7 +361,7 @@ ItemPage {
 
                 Button {
                     Layout.fillWidth: true
-                    text: I18nd.tr("Cancel")
+                    text: i18n.tr("Cancel")
                     onClicked: {
                         PopupUtils.close(changeSecurityDialog);
 
@@ -378,12 +377,12 @@ ItemPage {
                     text: {
                         if (changeSecurityDialog.newMethod ===
                                 LomiriSecurityPrivacyPanel.Swipe)
-                            return I18nd.tr("Unset")
+                            return i18n.tr("Unset")
                         else if (changeSecurityDialog.oldMethod ===
                                  changeSecurityDialog.newMethod)
-                            return I18nd.tr("Change")
+                            return i18n.tr("Change")
                         else
-                            return I18nd.tr("Set")
+                            return i18n.tr("Set")
                     }
                     /* see https://wiki.ubuntu.com/SecurityAndPrivacySettings#Phone for details */
                     enabled: /* Validate the old method, it's either swipe or a secret which needs
@@ -477,7 +476,7 @@ ItemPage {
             anchors.right: parent.right
 
             SettingsItemTitle {
-                text: I18nd.tr("Unlock the device using:")
+                text: i18n.tr("Unlock the device using:")
             }
 
             ListItems.ItemSelector {
@@ -513,8 +512,8 @@ ItemPage {
                 visible: securityPrivacy.securityType !== LomiriSecurityPrivacyPanel.Swipe
 
                 Button {
-                    property string changePasscode: I18nd.tr("Change passcode…")
-                    property string changePassphrase: I18nd.tr("Change passphrase…")
+                    property string changePasscode: i18n.tr("Change passcode…")
+                    property string changePassphrase: i18n.tr("Change passphrase…")
 
                     property bool passcode: securityPrivacy.securityType ===
                                             LomiriSecurityPrivacyPanel.Passcode
@@ -535,15 +534,15 @@ ItemPage {
                 width: parent.width
 
                 SettingsItemTitle {
-                    text: I18nd.tr("Biometrics:")
+                    text: i18n.tr("Biometrics:")
                 }
 
                 SettingsListItems.Standard {
                     id: fingerPrintToggle
-                    text: I18nd.tr("Fingerprint")
+                    text: i18n.tr("Fingerprint")
                     layout.subtitle.text: {
                         if (page.enrolledFingerprints === 0) {
-                            return I18nd.tr("No fingerprints set")
+                            return i18n.tr("No fingerprints set")
                         }
                         return ""
                     }
@@ -560,11 +559,11 @@ ItemPage {
                 SettingsListItems.SingleValue {
                     id: fingerPrintHint
                     visible: securityPrivacy.securityType === LomiriSecurityPrivacyPanel.Swipe
-                    layout.summary.text: I18nd.tr("Fingerprint can only be used with passcode or password unlock method")
+                    layout.summary.text: i18n.tr("Fingerprint can only be used with passcode or password unlock method")
                 }
 
                 SettingsListItems.SingleValueProgression {
-                    text: I18nd.tr("Fingerprint ID")
+                    text: i18n.tr("Fingerprint ID")
                     visible: securityPrivacy.securityType !== LomiriSecurityPrivacyPanel.Swipe
 
                     onClicked: {

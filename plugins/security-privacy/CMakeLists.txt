@@ -29,7 +29,6 @@ set(QML_SOURCES
     PincodePrompts.qml
     SimPin.qml
     sims.js
-    i18nd.js
 )
 set(PANEL_SOURCES
     connectivity.cpp

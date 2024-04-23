@@ -29,12 +29,11 @@ import Lomiri.Components.ListItems 1.3 as ListItems
 import Lomiri.Components.Popups 1.3
 import Lomiri.SystemSettings.SecurityPrivacy 1.0
 import "sims.js" as Sims
-import "i18nd.js" as I18nd
 
 ItemPage {
     id: root
     objectName: "simPinPage"
-    title: I18nd.tr("SIM PIN")
+    title: i18n.tr("SIM PIN")
     flickable: scrollWidget
 
     property var sims
@@ -45,17 +44,17 @@ ItemPage {
 
         Dialog {
             id: changePinDialog
-            title: I18nd.tr("Change SIM PIN")
+            title: i18n.tr("Change SIM PIN")
 
             property string errorText: {
                 if (curSim.pinRetries[OfonoSimManager.SimPin] > 0)
-                    return I18nd.tr(
+                    return i18n.tr(
                         "Incorrect PIN. %1 attempt remaining.",
                         "Incorrect PIN. %1 attempts remaining.",
                         curSim.pinRetries[OfonoSimManager.SimPin] === 1
                         ).arg(curSim.pinRetries[OfonoSimManager.SimPin])
                 else if (curSim.pinRetries[OfonoSimManager.SimPin] === 0)
-                    return I18nd.tr("No more attempts allowed")
+                    return i18n.tr("No more attempts allowed")
                 else
                     return ""
             }
@@ -90,7 +89,7 @@ ItemPage {
             }
 
             Label {
-                text: I18nd.tr("Current PIN:")
+                text: i18n.tr("Current PIN:")
             }
 
             TextField {
@@ -111,13 +110,13 @@ ItemPage {
                 id: retries
                 text: {
                     if (curSim.pinRetries[OfonoSimManager.SimPin] > 0)
-                        return I18nd.tr(
+                        return i18n.tr(
                             "%1 attempt allowed.",
                             "%1 attempts allowed.",
                             curSim.pinRetries[OfonoSimManager.SimPin] === 1
                             ).arg(curSim.pinRetries[OfonoSimManager.SimPin])
                     else if (curSim.pinRetries[OfonoSimManager.SimPin] === 0)
-                        return I18nd.tr("No more attempts allowed")
+                        return i18n.tr("No more attempts allowed")
                     else
                         return ""
                 }
@@ -132,7 +131,7 @@ ItemPage {
             }
 
             Label {
-                text: I18nd.tr("Choose new PIN:")
+                text: i18n.tr("Choose new PIN:")
             }
 
             TextField {
@@ -143,7 +142,7 @@ ItemPage {
             }
 
             Label {
-                text: I18nd.tr("Confirm new PIN:")
+                text: i18n.tr("Confirm new PIN:")
             }
 
             TextField {
@@ -165,7 +164,7 @@ ItemPage {
             Label {
                 id: notMatching
                 wrapMode: Text.Wrap
-                text: I18nd.tr("PINs don't match. Try again.")
+                text: i18n.tr("PINs don't match. Try again.")
                 visible: (newInput.length === confirmInput.length) &&
                          (newInput.text != confirmInput.text)
                 color: "darkred"
@@ -176,7 +175,7 @@ ItemPage {
 
                 Button {
                     Layout.fillWidth: true
-                    text: I18nd.tr("Cancel")
+                    text: i18n.tr("Cancel")
                     onClicked: PopupUtils.close(changePinDialog)
                 }
 
@@ -184,7 +183,7 @@ ItemPage {
                     id: confirmButton
                     Layout.fillWidth: true
                     color: theme.palette.normal.positive
-                    text: I18nd.tr("Change")
+                    text: i18n.tr("Change")
                     enabled: false
                     onClicked: {
                         changePinDialog.enabled = false
@@ -210,18 +209,18 @@ ItemPage {
             id: lockPinDialog
             objectName: "lockDialogComponent"
             title: curSim.lockedPins.length > 0 ?
-                       I18nd.tr("Enter SIM PIN") :
-                       I18nd.tr("Enter Previous SIM PIN")
+                       i18n.tr("Enter SIM PIN") :
+                       i18n.tr("Enter Previous SIM PIN")
 
             property string errorText: {
                 if (curSim.pinRetries[OfonoSimManager.SimPin] > 0)
-                    return I18nd.tr(
+                    return i18n.tr(
                         "Incorrect PIN. %1 attempt remaining.",
                         "Incorrect PIN. %1 attempts remaining.",
                         curSim.pinRetries[OfonoSimManager.SimPin] === 1
                         ).arg(curSim.pinRetries[OfonoSimManager.SimPin])
                 else if (curSim.pinRetries[OfonoSimManager.SimPin] === 0)
-                    return I18nd.tr("No more attempts allowed")
+                    return i18n.tr("No more attempts allowed")
                 else
                     return ""
             }
@@ -288,13 +287,13 @@ ItemPage {
                 horizontalAlignment: Text.AlignHCenter
                 text: {
                     if (curSim.pinRetries[OfonoSimManager.SimPin] > 0)
-                        return I18nd.tr(
+                        return i18n.tr(
                             "%1 attempt allowed.",
                             "%1 attempts allowed.",
                             curSim.pinRetries[OfonoSimManager.SimPin] === 1
                             ).arg(curSim.pinRetries[OfonoSimManager.SimPin])
                     else if (curSim.pinRetries[OfonoSimManager.SimPin] === 0)
-                        return I18nd.tr("No more attempts allowed")
+                        return i18n.tr("No more attempts allowed")
                     else
                         return ""
                 }
@@ -315,7 +314,7 @@ ItemPage {
                 Button {
                     objectName: "cancelButton"
                     Layout.fillWidth: true
-                    text: I18nd.tr("Cancel")
+                    text: i18n.tr("Cancel")
                     onClicked: {
                         if (curSim.lockedPins.length < 1)
                             caller.checked = false;
@@ -331,7 +330,7 @@ ItemPage {
                     Layout.fillWidth: true
                     color: theme.palette.normal.positive
 
-                    text: curSim.lockedPins.length > 0 ? I18nd.tr("Unlock") : I18nd.tr("Lock")
+                    text: curSim.lockedPins.length > 0 ? i18n.tr("Unlock") : i18n.tr("Lock")
                     enabled: false
                     onClicked: {
                         lockPinDialog.enabled = false;
@@ -395,7 +394,7 @@ ItemPage {
                     }
 
                     SettingsListItems.Standard {
-                        text: I18nd.tr("SIM PIN")
+                        text: i18n.tr("SIM PIN")
                         Switch {
                             id: simPinSwitch
                             objectName: "simPinSwitch"
@@ -410,10 +409,10 @@ ItemPage {
                     SettingsListItems.Standard {
                         id: changeControl
                         visible: sim.state === "unlocked"
-                        text: I18nd.tr("Unlocked")
+                        text: i18n.tr("Unlocked")
                          Button {
                             enabled: parent.visible
-                            text: I18nd.tr("Change PIN…")
+                            text: i18n.tr("Change PIN…")
                             onClicked: {
                                 curSim = sims[index].simMng;
                                 PopupUtils.open(dialogComponent);
@@ -424,11 +423,11 @@ ItemPage {
                     SettingsListItems.Standard {
                         id: lockControl
                         visible: sim.state === "locked"
-                        text: I18nd.tr("Locked")
+                        text: i18n.tr("Locked")
                         Button {
                             objectName: "unlock"
                             enabled: sims[index].simMng.pinRequired !== 'none'
-                            text: I18nd.tr("Unlock…")
+                            text: i18n.tr("Unlock…")
                             color: theme.palette.normal.positive
                             onClicked: Connectivity.unlockModem(sims[index].path)
                         }
@@ -442,11 +441,11 @@ ItemPage {
             }
 
             ListItems.Caption {
-                text: I18nd.tr("When a SIM PIN is set, it must be entered to access cellular services after restarting the device or swapping the SIM.")
+                text: i18n.tr("When a SIM PIN is set, it must be entered to access cellular services after restarting the device or swapping the SIM.")
             }
 
             ListItems.Caption {
-                text: I18nd.tr("Entering an incorrect PIN repeatedly may lock the SIM permanently.")
+                text: i18n.tr("Entering an incorrect PIN repeatedly may lock the SIM permanently.")
             }
         }
     }

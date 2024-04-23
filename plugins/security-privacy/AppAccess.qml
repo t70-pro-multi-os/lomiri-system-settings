@@ -23,11 +23,10 @@ import SystemSettings.ListItems 1.0 as SettingsListItems
 import Lomiri.Components 1.3
 import Lomiri.Components.ListItems 1.3 as ListItems
 import Lomiri.SystemSettings.SecurityPrivacy 1.0
-import "i18nd.js" as I18nd
 
 ItemPage {
     id: root
-    title: I18nd.tr("App permissions")
+    title: i18n.tr("App permissions")
     flickable: scrollWidget
 
     onPushedOntoStack: {
@@ -40,8 +39,8 @@ ItemPage {
                     var model = trustStoreModelComponent.createObject(null, { serviceName: item.trustStoreService })
                     pageStack.addPageToNextColumn(
                         root, Qt.resolvedUrl("AppAccessControl.qml"), {
-                        "title": I18nd.tr(item.name),
-                        "caption": I18nd.tr(item.caption),
+                        "title": i18n.tr(item.name),
+                        "caption": i18n.tr(item.caption),
                         "model": model,
                     });
                     return;
@@ -67,7 +66,7 @@ ItemPage {
             anchors.right: parent.right
 
             ListItems.Caption {
-                text: I18nd.tr("Apps that you have granted access to:")
+                text: i18n.tr("Apps that you have granted access to:")
             }
 
             ListModel {
@@ -96,15 +95,15 @@ ItemPage {
                 model: appsModel
 
                 SettingsListItems.SingleValueProgression {
-                    text: I18nd.tr(model.name)
+                    text: i18n.tr(model.name)
                     enabled: trustStoreModel.count > 0
                     progressionVisible: enabled ? true : false
                     value: trustStoreModel.count > 0 ?
-                        I18nd.tr("%1/%2").arg(trustStoreModel.grantedCount).arg(trustStoreModel.count) :
-                        I18nd.tr("0")
+                        i18n.tr("%1/%2").arg(trustStoreModel.grantedCount).arg(trustStoreModel.count) :
+                        i18n.tr("0")
                     onClicked: pageStack.addPageToNextColumn(root, Qt.resolvedUrl("AppAccessControl.qml"), {
-                        "title": I18nd.tr(model.name),
-                        "caption": I18nd.tr(model.caption),
+                        "title": i18n.tr(model.name),
+                        "caption": i18n.tr(model.caption),
                         "model": trustStoreModel,
                     })
 
@@ -116,12 +115,12 @@ ItemPage {
             }
 
             ListItems.Caption {
-                    text: I18nd.tr("Apps may also request access to online accounts.")
+                    text: i18n.tr("Apps may also request access to online accounts.")
             }
 
             SettingsListItems.SingleControl {
                 Button {
-                    text: I18nd.tr("Online Accounts…")
+                    text: i18n.tr("Online Accounts…")
                     width: parent.width - units.gu(4)
                     onClicked: {
                         var oaPlugin = pluginManager.getByName("online-accounts")

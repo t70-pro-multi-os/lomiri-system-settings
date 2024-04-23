@@ -28,11 +28,10 @@ import Lomiri.Components 1.3
 import Lomiri.Connectivity 1.0
 import Lomiri.Components.ListItems 1.3 as ListItems
 import Lomiri.SystemSettings.SecurityPrivacy 1.0
-import "i18nd.js" as I18nd
 
 ItemPage {
     id: locationPage
-    title: I18nd.tr("Location")
+    title: i18n.tr("Location")
     flickable: scrollWidget
 
     property bool useNone: !useLocation
@@ -94,7 +93,7 @@ ItemPage {
             anchors.right: parent.right
 
             SettingsItemTitle {
-                text: I18nd.tr("Let the device detect your location:")
+                text: i18n.tr("Let the device detect your location:")
             }
 
             ListItems.ItemSelector {
@@ -173,8 +172,8 @@ ItemPage {
                     if (canLocate) {
                         optionsModel.append({
                             name: hereInstalled ?
-                                I18nd.tr("Using GPS only (less accurate)") :
-                                I18nd.tr("Using GPS"),
+                                i18n.tr("Using GPS only (less accurate)") :
+                                i18n.tr("Using GPS"),
                             key: "gps"
                         });
                     }
@@ -186,14 +185,14 @@ ItemPage {
                             HERE is a Nokia trademark, so it should probably
                             not be translated. */
                             name: NetworkingStatus.modemAvailable ?
-                                I18nd.tr("Using GPS, anonymized Wi-Fi and cellular network info.<br>By selecting this option you accept the <a href='%1'>Nokia HERE terms and conditions</a>.").arg("here-terms.qml") :
-                                I18nd.tr("Using GPS and anonymized Wi-Fi info.<br>By selecting this option you accept the <a href='%1'>Nokia HERE terms and conditions</a>.").arg("here-terms.qml"),
+                                i18n.tr("Using GPS, anonymized Wi-Fi and cellular network info.<br>By selecting this option you accept the <a href='%1'>Nokia HERE terms and conditions</a>.").arg("here-terms.qml") :
+                                i18n.tr("Using GPS and anonymized Wi-Fi info.<br>By selecting this option you accept the <a href='%1'>Nokia HERE terms and conditions</a>.").arg("here-terms.qml"),
                             key: "here"
                         });
                     }
 
                     optionsModel.append({
-                        name: I18nd.tr("Not at all"),
+                        name: i18n.tr("Not at all"),
                         key: "none"
                     });
                 }
@@ -210,26 +209,26 @@ ItemPage {
 
                 text: {
                     if (locationInfo === 0) /* GPS only */
-                        return I18nd.tr("Uses GPS to detect your rough location. When off, GPS turns off to save battery.")
+                        return i18n.tr("Uses GPS to detect your rough location. When off, GPS turns off to save battery.")
                     else if (locationInfo === 1) /* GPS, Wi-Fi on */
-                        return I18nd.tr("Uses Wi-Fi and GPS to detect your rough location. Turning off location detection saves battery.")
+                        return i18n.tr("Uses Wi-Fi and GPS to detect your rough location. Turning off location detection saves battery.")
                     else if (locationInfo === 2) /* GPS, Wi-Fi off */
-                        return I18nd.tr("Uses Wi-Fi (currently off) and GPS to detect your rough location. Turning off location detection saves battery.")
+                        return i18n.tr("Uses Wi-Fi (currently off) and GPS to detect your rough location. Turning off location detection saves battery.")
                     else if (locationInfo === 3) /* GPS, Wi-Fi and cellular on */
-                        return I18nd.tr("Uses Wi-Fi, cell tower locations, and GPS to detect your rough location. Turning off location detection saves battery.")
+                        return i18n.tr("Uses Wi-Fi, cell tower locations, and GPS to detect your rough location. Turning off location detection saves battery.")
                     else if (locationInfo === 4) /* GPS, Wi-Fi on, cellular off */
-                        return I18nd.tr("Uses Wi-Fi, cell tower locations (no current cellular connection), and GPS to detect your rough location. Turning off location detection saves battery.")
+                        return i18n.tr("Uses Wi-Fi, cell tower locations (no current cellular connection), and GPS to detect your rough location. Turning off location detection saves battery.")
                     else if (locationInfo === 5) /* GPS, Wi-Fi off, cellular on */
-                        return I18nd.tr("Uses Wi-Fi (currently off), cell tower locations, and GPS to detect your rough location. Turning off location detection saves battery.")
+                        return i18n.tr("Uses Wi-Fi (currently off), cell tower locations, and GPS to detect your rough location. Turning off location detection saves battery.")
                     else if (locationInfo === 6) /* GPS, Wi-Fi and cellular off */
-                        return I18nd.tr("Uses Wi-Fi (currently off), cell tower locations (no current cellular connection), and GPS to detect your rough location. Turning off location detection saves battery.")
+                        return i18n.tr("Uses Wi-Fi (currently off), cell tower locations (no current cellular connection), and GPS to detect your rough location. Turning off location detection saves battery.")
                 }
 
                 visible: showAllUI /* hide until the information is real */
             }
 
             SettingsItemTitle {
-                text: I18nd.tr("Let apps access this location:")
+                text: i18n.tr("Let apps access this location:")
                 enabled: detection.allow
             }
 
@@ -252,7 +251,7 @@ ItemPage {
             }
 
             SettingsListItems.Standard {
-                text: I18nd.tr("None requested")
+                text: i18n.tr("None requested")
                 visible: trustStoreModel.count === 0
                 enabled: false
             }

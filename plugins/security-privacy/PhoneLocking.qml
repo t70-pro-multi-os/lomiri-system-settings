@@ -25,12 +25,11 @@ import SystemSettings.ListItems 1.0 as SettingsListItems
 import Lomiri.Components 1.3
 import Lomiri.Components.ListItems 1.3 as ListItems
 import Lomiri.SystemSettings.SecurityPrivacy 1.0
-import "i18nd.js" as I18nd
 
 ItemPage {
     id: root
     objectName: "phoneLockingPage"
-    title: I18nd.tr("Locking and unlocking")
+    title: i18n.tr("Locking and unlocking")
     flickable: scrollWidget
 
     property bool usePowerd
@@ -59,12 +58,12 @@ ItemPage {
             SettingsListItems.SingleValueProgression {
                 visible: !isSnap || showAllUI
                 property string swipe: i18n.ctr("Unlock with swipe", "None")
-                property string passcode: I18nd.tr("Passcode")
-                property string passphrase: I18nd.tr("Passphrase")
-                property string fingerprint: I18nd.tr("Fingerprint")
+                property string passcode: i18n.tr("Passcode")
+                property string passphrase: i18n.tr("Passphrase")
+                property string fingerprint: i18n.tr("Fingerprint")
 
                 objectName: "lockSecurity"
-                text: I18nd.tr("Lock security")
+                text: i18n.tr("Lock security")
                 value: {
                     if (securityPrivacy.enableFingerprintIdentification)
                         return fingerprint
@@ -88,20 +87,20 @@ ItemPage {
                 objectName: "lockTimeout"
                 property bool lockOnSuspend: securityPrivacy.securityType !==
                                                 LomiriSecurityPrivacyPanel.Swipe
-                text: lockOnSuspend ? I18nd.tr("Lock when idle")
-                                    : I18nd.tr("Sleep when idle")
+                text: lockOnSuspend ? i18n.tr("Lock when idle")
+                                    : i18n.tr("Sleep when idle")
                 value: {
                     if (usePowerd) {
                         var timeout = powerSettings.activityTimeout
                         return timeout == 0 ?
-                                    I18nd.tr("Never") :
+                                    i18n.tr("Never") :
 				    (timeout < 60) ?
 		                    // TRANSLATORS: %1 is the number of seconds
-                    	            I18nd.tr("After %1 second",
+                    	            i18n.tr("After %1 second",
                                	            "After %1 seconds",
                                              timeout).arg(timeout) :
                                     // TRANSLATORS: %1 is the number of minutes
-                                    I18nd.tr("After %1 minute",
+                                    i18n.tr("After %1 minute",
                                             "After %1 minutes",
                                             Math.round(timeout/60)).arg(Math.round(timeout/60))
                     }
@@ -109,10 +108,10 @@ ItemPage {
                         var timeout = Math.round(powerSettings.idleDelay/60)
                         return (powerSettings.idleDelay != 0) ?
                                     // TRANSLATORS: %1 is the number of minutes
-                                    I18nd.tr("After %1 minute",
+                                    i18n.tr("After %1 minute",
                                             "After %1 minutes",
                                             timeout).arg(timeout) :
-                                    I18nd.tr("Never")
+                                    i18n.tr("Never")
                     }
                 }
                 onClicked:
@@ -125,19 +124,19 @@ ItemPage {
                 CheckBox {
                     checked: true
                 }
-                text: I18nd.tr("Sleep locks immediately")
+                text: i18n.tr("Sleep locks immediately")
                 visible: showAllUI
             }
 
             SettingsItemTitle {
                 id: lockedPermissions
-                text: I18nd.tr("When locked:")
+                text: i18n.tr("When locked:")
                 visible: !isSnap || showAllUI
             }
 
             SettingsListItems.Standard {
                 visible: lockedPermissions.visible
-                text: I18nd.tr("Allow Launcher")
+                text: i18n.tr("Allow Launcher")
                 CheckBox {
                     id: launcherCheck
                     enabled: securityPrivacy.securityType !== LomiriSecurityPrivacyPanel.Swipe
@@ -151,7 +150,7 @@ ItemPage {
 
             SettingsListItems.Standard {
                 visible: lockedPermissions.visible
-                text: I18nd.tr("Allow quick settings")
+                text: i18n.tr("Allow quick settings")
                  CheckBox {
                     id: indicatorsCheck
                     enabled: securityPrivacy.securityType !== LomiriSecurityPrivacyPanel.Swipe
@@ -165,7 +164,7 @@ ItemPage {
 
             SettingsListItems.Standard {
                 visible: lockedPermissions.visible
-                text: I18nd.tr("Hide notifications content")
+                text: i18n.tr("Hide notifications content")
                  CheckBox {
                     id: notificationsCheck
                     enabled: securityPrivacy.securityType !== LomiriSecurityPrivacyPanel.Swipe
@@ -180,8 +179,8 @@ ItemPage {
             ListItems.Caption {
                 visible: lockedPermissions.visible
                 text: securityPrivacy.securityType === LomiriSecurityPrivacyPanel.Swipe ?
-                      I18nd.tr("Turn on lock security to restrict access when the device is locked.") :
-                      I18nd.tr("Other apps and functions will prompt you to unlock.")
+                      i18n.tr("Turn on lock security to restrict access when the device is locked.") :
+                      i18n.tr("Other apps and functions will prompt you to unlock.")
             }
         }
     }

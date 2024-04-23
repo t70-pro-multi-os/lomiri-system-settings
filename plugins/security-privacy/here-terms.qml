@@ -19,10 +19,9 @@ import Qt.labs.folderlistmodel 2.1
 import SystemSettings 1.0
 import Lomiri.Components 1.3
 import Lomiri.SystemSettings.SecurityPrivacy 1.0
-import "i18nd.js" as I18nd
 
 ItemPage {
-    title: I18nd.tr("Nokia HERE")
+    title: i18n.tr("Nokia HERE")
     flickable: scrollWidget
     id: termsPage
 

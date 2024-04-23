@@ -30,13 +30,12 @@ import Lomiri.SystemSettings.Battery 1.0
 import Lomiri.SystemSettings.SecurityPrivacy 1.0
 import MeeGo.QOfono 0.2
 import "sims.js" as Sims
-import "i18nd.js" as I18nd
 
 ItemPage {
     id: root
     objectName: "securityPrivacyPage"
 
-    title: I18nd.tr("Security & Privacy")
+    title: i18n.tr("Security & Privacy")
     flickable: scrollWidget
 
     property alias usePowerd: batteryBackend.powerdRunning
@@ -122,13 +121,13 @@ ItemPage {
 
             SettingsItemTitle {
                 id: securityTitle
-                text: I18nd.tr("Security")
+                text: i18n.tr("Security")
             }
 
             SettingsListItems.SingleValueProgression {
                 id: lockingControl
                 objectName: "lockingControl"
-                text: I18nd.tr("Locking and unlocking")
+                text: i18n.tr("Locking and unlocking")
                 onClicked: pageStack.addPageToNextColumn(root, Qt.resolvedUrl("PhoneLocking.qml"), {
                     usePowerd: usePowerd,
                     powerSettings: powerSettings
@@ -138,21 +137,21 @@ ItemPage {
             SettingsListItems.SingleValueProgression {
                 id: simControl
                 objectName: "simControl"
-                text: I18nd.tr("SIM PIN")
+                text: i18n.tr("SIM PIN")
                 value: {
                     if (simsLoaded === 1 && simsLocked > 0)
-                        return I18nd.tr("On");
+                        return i18n.tr("On");
                     else if (simsLoaded > 1 && simsLocked > 0)
                         return simsLocked + "/" + simsLoaded;
                     else
-                        return I18nd.tr("Off");
+                        return i18n.tr("Off");
                 }
                 visible: simsPresent > 0
                 onClicked: pageStack.addPageToNextColumn(root, Qt.resolvedUrl("SimPin.qml"), { sims: sims })
             }
 
             SettingsListItems.Standard {
-                text: I18nd.tr("Encryption")
+                text: i18n.tr("Encryption")
                 Switch {
                     id: encryptionSwitch
                     checked: false
@@ -161,17 +160,17 @@ ItemPage {
             }
 
             ListItems.Caption {
-                text: I18nd.tr(
+                text: i18n.tr(
                         "Encryption protects against access to phone data when the phone is connected to a PC or other device.")
                 visible: showAllUI
             }
 
             SettingsItemTitle {
-                text: I18nd.tr("Privacy")
+                text: i18n.tr("Privacy")
             }
 
             SettingsListItems.Standard {
-                text: I18nd.tr("Stats on welcome screen")
+                text: i18n.tr("Stats on welcome screen")
                 Switch {
                     property bool serverChecked: securityPrivacy.statsWelcomeScreen
                     onServerCheckedChanged: checked = serverChecked
@@ -181,7 +180,7 @@ ItemPage {
             }
 
             SettingsListItems.Standard {
-                text: I18nd.tr("Messages on welcome screen")
+                text: i18n.tr("Messages on welcome screen")
                 Switch {
                     property bool serverChecked: securityPrivacy.messagesWelcomeScreen
                     onServerCheckedChanged: checked = serverChecked
@@ -205,7 +204,7 @@ ItemPage {
             SettingsListItems.SingleValueProgression {
                 id: locationItem
                 objectName: "locationItem"
-                text: I18nd.tr("Location")
+                text: i18n.tr("Location")
                 value: ""
                 onClicked: pageStack.addPageToNextColumn(root, Qt.resolvedUrl("Location.qml"))
                 visible: true
@@ -213,7 +212,7 @@ ItemPage {
                 property variant locationEnabled
                 onLocationEnabledChanged: {
                     value = locationEnabled ?
-                       I18nd.tr("On") : I18nd.tr("Off")
+                       i18n.tr("On") : i18n.tr("Off")
                 }
             }
 
@@ -224,7 +223,7 @@ ItemPage {
             }
 
             SettingsListItems.SingleValueProgression {
-                text: I18nd.tr("App permissions")
+                text: i18n.tr("App permissions")
                 onClicked: pageStack.addPageToNextColumn(root, Qt.resolvedUrl("AppAccess.qml"), {pluginManager: pluginManager})
             }
         }
