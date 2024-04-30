@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-04-23 07:32+0000\n"
-"PO-Revision-Date: 2024-01-15 14:06+0000\n"
+"PO-Revision-Date: 2024-04-30 20:07+0000\n"
 "Last-Translator: Heimen Stoffels <vistausss@fastmail.com>\n"
-"Language-Team: Dutch <https://hosted.weblate.org/projects/lomiri/lomiri-"
-"system-settings/nl/>\n"
+"Language-Team: Dutch <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings/nl/>\n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4-dev\n"
+"X-Generator: Weblate 5.5.3-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -1708,14 +1708,12 @@ msgid "Incorrect passphrase. Try again."
 msgstr "Onjuiste wachtwoordzin. Probeer het opnieuw."
 
 #: plugins/security-privacy/securityprivacy.cpp:409
-#, fuzzy
 msgid "Could not set security mode"
-msgstr "Kan beveiligingsmodus niet instellen\n"
+msgstr "De beveiligingsmodus kan niet worden ingesteld"
 
 #: plugins/security-privacy/securityprivacy.cpp:432
-#, fuzzy
 msgid "Could not set security display hint"
-msgstr "Kan beveiligingshint op scherm niet instellen\n"
+msgstr "De beveiligingshint kan niet worden ingesteld"
 
 #: plugins/security-privacy/securityprivacy.cpp:446
 msgid "Authentication token manipulation error"
@@ -1757,13 +1755,12 @@ msgid "Not at all"
 msgstr "Niet gebruiken"
 
 #: plugins/security-privacy/Location.qml:213
-#, fuzzy
 msgid ""
 "Uses GPS to detect your rough location. When off, GPS turns off to save "
 "battery."
 msgstr ""
-"GPS wordt gebruikt om je locatie bij benadering te bepalen. Schakel gps uit "
-"om het accuverbruik te verminderen.\n"
+"Gps wordt gebruikt om je locatie bij benadering te bepalen. Schakel gps uit "
+"om het accuverbruik te verminderen."
 
 #: plugins/security-privacy/Location.qml:215
 msgid ""
@@ -2030,9 +2027,8 @@ msgstr ""
 "toegangscode"
 
 #: plugins/security-privacy/LockSecurity.qml:567
-#, fuzzy
 msgid "Fingerprint ID"
-msgstr "Vingerafdruk\n"
+msgstr "Vingerafdruk"
 
 #: plugins/security-privacy/here-terms.qml:25
 msgid "Nokia HERE"
@@ -2125,7 +2121,7 @@ msgstr ""
 #: plugins/security-privacy/SimPin.qml:449
 msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
 msgstr ""
-"Als u meermaals een onjuiste pincode invoert, kan de simkaart mogelijk "
+"Als je meermaals een onjuiste pincode invoert, kan de simkaart mogelijk "
 "definitief geblokkeerd worden."
 
 #: plugins/security-privacy/PhoneLocking.qml:62
@@ -2323,11 +2319,11 @@ msgstr "De dhcp-client kan niet worden gestart"
 
 #: plugins/wifi/Common.qml:62
 msgid "DHCP client error"
-msgstr "DHCP-clientfout"
+msgstr "Dhcp-clientfout"
 
 #: plugins/wifi/Common.qml:64
 msgid "DHCP client failed"
-msgstr "DHCP-client mislukt"
+msgstr "Dhcp-client mislukt"
 
 #: plugins/wifi/Common.qml:66
 msgid "Shared connection service failed to start"
@@ -2705,10 +2701,8 @@ msgstr "uiterlijk"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:42
-#, fuzzy
-#| msgid "Dash background"
 msgid "background"
-msgstr "Achtergrond van appoverzicht"
+msgstr "achtergrond"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:44
@@ -2738,12 +2732,12 @@ msgstr "afbeelding"
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:54
 msgid "theme"
-msgstr ""
+msgstr "thema"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:56
 msgid "dark"
-msgstr ""
+msgstr "donker"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
 #: plugin-strings.generated.js:60
@@ -2926,10 +2920,8 @@ msgstr "netwerk"
 
 #. TRANSLATORS: This is a keyword or name for the gestures plugin which is used while searching
 #: plugin-strings.generated.js:132
-#, fuzzy
-#| msgid "Pictures"
 msgid "gestures"
-msgstr "Afbeeldingen"
+msgstr "gebaren"
 
 #. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
 #: plugin-strings.generated.js:138
@@ -3030,24 +3022,22 @@ msgstr "invoer"
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugin-strings.generated.js:190
 msgid "nfc"
-msgstr ""
+msgstr "nfc"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugin-strings.generated.js:192
 msgid "near"
-msgstr ""
+msgstr "near"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugin-strings.generated.js:194
 msgid "field"
-msgstr ""
+msgstr "field"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugin-strings.generated.js:196
-#, fuzzy
-#| msgid "Authentication"
 msgid "communication"
-msgstr "Authenticatie"
+msgstr "communicatie"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:202
@@ -3067,10 +3057,8 @@ msgstr "autoriseren"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:208
-#, fuzzy
-#| msgid "Alerts:"
 msgid "alerts"
-msgstr "Meldingen:"
+msgstr "meldingen"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:210
