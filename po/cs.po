@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-04-23 07:32+0000\n"
-"PO-Revision-Date: 2024-01-15 14:06+0000\n"
+"PO-Revision-Date: 2024-04-30 20:07+0000\n"
 "Last-Translator: Jozef Mlich <jmlich83@gmail.com>\n"
-"Language-Team: Czech <https://hosted.weblate.org/projects/lomiri/lomiri-"
-"system-settings/cs/>\n"
+"Language-Team: Czech <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings/cs/>\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=((n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2);\n"
-"X-Generator: Weblate 5.4-dev\n"
+"X-Generator: Weblate 5.5.3-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -2697,10 +2697,8 @@ msgstr "vzhled"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:42
-#, fuzzy
-#| msgid "Dash background"
 msgid "background"
-msgstr "Pozadí"
+msgstr "pozadí"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:44
@@ -2730,12 +2728,12 @@ msgstr "obraz"
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:54
 msgid "theme"
-msgstr ""
+msgstr "téma"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:56
 msgid "dark"
-msgstr ""
+msgstr "tmavé"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
 #: plugin-strings.generated.js:60
@@ -2918,10 +2916,8 @@ msgstr "síť"
 
 #. TRANSLATORS: This is a keyword or name for the gestures plugin which is used while searching
 #: plugin-strings.generated.js:132
-#, fuzzy
-#| msgid "Pictures"
 msgid "gestures"
-msgstr "Obrázky"
+msgstr "gesta"
 
 #. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
 #: plugin-strings.generated.js:138
@@ -3022,24 +3018,22 @@ msgstr "vstup"
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugin-strings.generated.js:190
 msgid "nfc"
-msgstr ""
+msgstr "nfc"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugin-strings.generated.js:192
 msgid "near"
-msgstr ""
+msgstr "blízké"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugin-strings.generated.js:194
 msgid "field"
-msgstr ""
+msgstr "pole"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugin-strings.generated.js:196
-#, fuzzy
-#| msgid "Authentication"
 msgid "communication"
-msgstr "Ověření se"
+msgstr "komunikace"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:202
@@ -3059,10 +3053,8 @@ msgstr "pověřit"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:208
-#, fuzzy
-#| msgid "Alerts:"
 msgid "alerts"
-msgstr "Výstrahy:"
+msgstr "výstrahy:"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:210
