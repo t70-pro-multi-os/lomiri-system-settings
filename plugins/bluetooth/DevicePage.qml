@@ -125,6 +125,10 @@ Page {
                 value: getStatusString(backend.selectedDevice ? backend.selectedDevice.connection : Device.Disconnected)
             }
             SettingsListItems.SingleValue {
+                text: i18n.tr("Address")
+                value: backend.selectedDevice ? backend.selectedDevice.address : ""
+            }
+            SettingsListItems.SingleValue {
                 text: i18n.tr("Signal Strength")
                 value: getSignalString(backend.selectedDevice ? backend.selectedDevice.strength : Device.None)
             }
