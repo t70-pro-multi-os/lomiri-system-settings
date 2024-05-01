@@ -87,6 +87,7 @@ Depends:
  python3-gi,
  qmenumodel-qml,
  qml-module-gsettings1.0,
+ qml-module-ofono (>=0.117~),
  qml-module-lomiri-components,
  qml-module-lomiri-components-extras,
  qml-module-lomiri-connectivity (>= 0.7.1),

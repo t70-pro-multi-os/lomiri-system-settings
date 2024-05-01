@@ -1,0 +1,2 @@
+module QOfono
+plugin MockQOfono

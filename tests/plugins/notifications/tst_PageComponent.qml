@@ -18,7 +18,7 @@
 
 import QtQuick 2.12
 import QtTest 1.0
-import MeeGo.QOfono 0.2
+import QOfono 0.2
 import Lomiri.Components 1.3
 import Lomiri.SystemSettings.Notifications 1.0
 

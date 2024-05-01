@@ -20,7 +20,7 @@ import QtQuick 2.12
 import Lomiri.Components 1.3
 import Lomiri.Components.ListItems 1.3 as ListItems
 import Lomiri.SystemSettings.Notifications 1.0
-import MeeGo.QOfono 0.2
+import QOfono 0.2
 import SystemSettings 1.0
 
 ItemPage {
