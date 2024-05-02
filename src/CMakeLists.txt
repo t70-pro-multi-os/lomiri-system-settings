@@ -1,6 +1,6 @@
 include_directories(${GLIB_INCLUDE_DIRS})
 
-add_definitions(-DI18N_DIRECTORY="${CMAKE_INSTALL_PREFIX}/share/locale")
+add_definitions(-DI18N_DIRECTORY="${CMAKE_INSTALL_FULL_LOCALEDIR}")
 add_definitions(-DI18N_DOMAIN="lomiri-system-settings")
 add_definitions(-DPLUGIN_PRIVATE_MODULE_DIR="${PLUGIN_PRIVATE_MODULE_DIR}")
 add_definitions(-DMANIFEST_DIR="${MANIFEST_DIR}")
@@ -36,6 +36,6 @@ QT5_ADD_RESOURCES(system-settings-resources ui.qrc)
 
 add_executable(lomiri-system-settings ${USS_SOURCES} ${QML_SOURCES} ${system-settings-resources})
 target_link_libraries(lomiri-system-settings Qt5::Core Qt5::Gui Qt5::Quick Qt5::Qml Qt5::DBus Qt5::Widgets LomiriSystemSettings LomiriSystemSettingsPrivate ${GLIB_LDFLAGS})
-install(TARGETS lomiri-system-settings RUNTIME DESTINATION bin)
+install(TARGETS lomiri-system-settings RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})
 
 install(FILES ${CMAKE_CURRENT_SOURCE_DIR}/url-map.ini DESTINATION ${PLUGIN_MANIFEST_DIR})
