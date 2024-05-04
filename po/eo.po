@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-04-23 07:32+0000\n"
-"PO-Revision-Date: 2024-01-04 16:35+0000\n"
+"PO-Revision-Date: 2024-05-11 14:01+0000\n"
 "Last-Translator: phlostically <phlostically@mailinator.com>\n"
-"Language-Team: Esperanto <https://hosted.weblate.org/projects/lomiri/lomiri-"
-"system-settings/eo/>\n"
+"Language-Team: Esperanto <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings/eo/>\n"
 "Language: eo\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4-dev\n"
+"X-Generator: Weblate 5.5.4\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -574,7 +574,7 @@ msgstr "Konfirmi kodon"
 #: plugins/brightness/WifiDisplays.qml:184 plugins/wifi/AccessPoint.qml:51
 #: plugins/wifi/StandardMenuItem.qml:31
 msgid "Connected"
-msgstr "Konektita"
+msgstr "Konektite"
 
 #: plugins/bluetooth/DevicePage.qml:38 plugins/bluetooth/PageComponent.qml:290
 msgid "Connecting…"
@@ -908,7 +908,7 @@ msgstr "Ŝanĝi"
 
 #: plugins/hotspot/HotspotSetup.qml:250
 msgid "Start"
-msgstr "Startigi"
+msgstr "Komenci"
 
 #. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
 #: plugins/hotspot/PageComponent.qml:33 plugins/hotspot/PageComponent.qml:85
@@ -1893,7 +1893,7 @@ msgstr "Kvarcifera paskodo"
 
 #: plugins/security-privacy/PincodePrompts.qml:29
 msgid "edit"
-msgstr ""
+msgstr "redakti"
 
 #: plugins/security-privacy/PincodePrompts.qml:55
 msgid "Keyboard prompt"
@@ -2037,7 +2037,7 @@ msgstr "Elektu pasfrazon"
 
 #: plugins/security-privacy/LockSecurity.qml:291
 msgid "Confirm passcode"
-msgstr "Komfirmu paskodon"
+msgstr "Konfirmu paskodon"
 
 #: plugins/security-privacy/LockSecurity.qml:293
 msgid "Confirm passphrase"
@@ -2096,7 +2096,7 @@ msgstr ""
 
 #: plugins/security-privacy/LockSecurity.qml:567
 msgid "Fingerprint ID"
-msgstr "Fingrospura identigo"
+msgstr "Identigilo de fingrospuro"
 
 #: plugins/security-privacy/here-terms.qml:25
 msgid "Nokia HERE"
@@ -2286,7 +2286,7 @@ msgstr "Dato"
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugins/vpn/PageComponent.qml:31 plugin-strings.generated.js:324
 msgid "VPN"
-msgstr "VPR-servo"
+msgstr "Virtuala privata reto"
 
 #: plugins/vpn/PageComponent.qml:76
 msgid ""
