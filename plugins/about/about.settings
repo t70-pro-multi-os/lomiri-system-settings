@@ -1,11 +1,12 @@
 {
     "icon": "info",
-    "name": "About",
+    "name": "System information",
     "translations": "lomiri-system-settings",
     "category": "uncategorized-bottom",
     "priority": 0,
     "keywords": [
         "about",
+        "system",
         "device",
         "info",
         "phone",
