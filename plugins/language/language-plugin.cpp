@@ -25,9 +25,13 @@
 #include "keyboard-layout.h"
 
 #include <algorithm>
-#include <act/act.h>
 #include <unicode/locid.h>
 #include <unicode/unistr.h>
+
+extern "C"
+{
+    #include <act/act.h>
+}
 
 struct LanguageLocale
 {
@@ -340,14 +344,24 @@ LanguagePlugin::updateCurrentLanguage()
 
             QString formatsLocale(m_languageCodes[m_currentLanguage]);
             QString language(formatsLocale.left(formatsLocale.indexOf('.')));
-#ifdef ENABLE_UBUNTU_ACCOUNTSSERVICE
             act_user_set_language(m_user, qPrintable(language));
-            act_user_set_formats_locale(m_user, qPrintable(formatsLocale));
-#endif
+
+            #ifdef ENABLE_UBUNTU_ACCOUNTSSERVICE
+                act_user_set_formats_locale(m_user, qPrintable(formatsLocale));
+            #else
+                m_accountsService.setUserProperty ("com.lomiri.shell.AccountsService", "FormatsLocale", formatsLocale);
+            #endif
         }
-#ifdef ENABLE_UBUNTU_ACCOUNTSSERVICE
         else {
-            QString formatsLocale(act_user_get_formats_locale(m_user));
+            QString formatsLocale = "";
+
+            #ifdef ENABLE_UBUNTU_ACCOUNTSSERVICE
+                formatsLocale = act_user_get_formats_locale (m_user);
+            #else
+                QVariant answer = m_accountsService.getUserProperty ("com.lomiri.shell.AccountsService", "FormatsLocale");
+                formatsLocale = answer.toString ();
+            #endif
+
             m_currentLanguage = indexForLocale(formatsLocale);
 
             if (m_currentLanguage < 0) {
@@ -355,7 +369,6 @@ LanguagePlugin::updateCurrentLanguage()
                 m_currentLanguage = indexForLocale(language);
             }
         }
-#endif
     }
 
     if (m_currentLanguage < 0)
