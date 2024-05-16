@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-04-23 07:32+0000\n"
-"PO-Revision-Date: 2024-02-14 11:31+0000\n"
-"Last-Translator: ancalina <yuntk2008@gmail.com>\n"
-"Language-Team: Korean <https://hosted.weblate.org/projects/lomiri/lomiri-"
-"system-settings/ko/>\n"
+"PO-Revision-Date: 2024-05-16 17:56+0000\n"
+"Last-Translator: Daniel Soohan Park <soobak0313@outlook.com>\n"
+"Language-Team: Korean <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings/ko/>\n"
 "Language: ko\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.4-dev\n"
+"X-Generator: Weblate 5.6-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -535,7 +535,7 @@ msgstr "블루투스 페어링 요청"
 #: plugins/bluetooth/ConfirmPasskeyDialog.qml:37
 #, qt-format
 msgid "Please confirm that the PIN displayed on '%1' matches this one"
-msgstr "'%1'에 표시된 개인 식별 번호와 같은지 확인해 주십시오."
+msgstr "'%1'에 표시된 개인 식별 번호와 같은지 확인해 주세요."
 
 #: plugins/bluetooth/ConfirmPasskeyDialog.qml:57
 msgid "Confirm PIN"
@@ -1531,7 +1531,7 @@ msgstr "중단됨"
 
 #: plugins/printing/printer-sub-pages/Status.qml:34
 msgid "Active"
-msgstr "활성화"
+msgstr "활성"
 
 #: plugins/printing/printer-sub-pages/Status.qml:36
 msgid "Stopped"
@@ -1685,11 +1685,11 @@ msgstr "선택하기"
 
 #: plugins/security-privacy/securityprivacy.cpp:404
 msgid "Incorrect passcode. Try again."
-msgstr "패스코드가 올바르지 않습니다. 다시 시도해주십시오."
+msgstr "패스코드가 올바르지 않습니다. 다시 시도해 주세요."
 
 #: plugins/security-privacy/securityprivacy.cpp:406
 msgid "Incorrect passphrase. Try again."
-msgstr "암호문이 올바르지 않습니다. 다시 시도해주십시오."
+msgstr "암호문이 올바르지 않습니다. 다시 시도해 주세요."
 
 #: plugins/security-privacy/securityprivacy.cpp:409
 msgid "Could not set security mode"
@@ -1884,12 +1884,12 @@ msgstr "심카드 핀"
 #: plugins/security-privacy/PageComponent.qml:144
 #: plugins/security-privacy/PageComponent.qml:216
 msgid "On"
-msgstr "켬"
+msgstr "켜기"
 
 #: plugins/security-privacy/PageComponent.qml:148
 #: plugins/security-privacy/PageComponent.qml:216
 msgid "Off"
-msgstr "끔"
+msgstr "끄기"
 
 #: plugins/security-privacy/PageComponent.qml:155
 msgid "Encryption"
@@ -1992,11 +1992,11 @@ msgstr "암호문 확인"
 
 #: plugins/security-privacy/LockSecurity.qml:348
 msgid "Those passcodes don't match. Try again."
-msgstr "패스코드가 일치하지 않습니다. 다시 시도해주십시오."
+msgstr "패스코드가 일치하지 않습니다. 다시 시도해 주세요."
 
 #: plugins/security-privacy/LockSecurity.qml:351
 msgid "Those passphrases don't match. Try again."
-msgstr "입력한 암호문이 다릅니다. 다시 시도해 주십시오."
+msgstr "입력한 암호문이 다릅니다. 다시 시도해 주세요."
 
 #: plugins/security-privacy/LockSecurity.qml:381
 msgid "Unset"
@@ -2088,7 +2088,7 @@ msgstr "새 개인 식별 번호 확인:"
 
 #: plugins/security-privacy/SimPin.qml:168
 msgid "PINs don't match. Try again."
-msgstr "새 개인 식별 번호가 일치하지 않습니다. 다시 시도해주십시오."
+msgstr "개인 식별 번호가 일치하지 않습니다. 다시 시도해 주세요."
 
 #: plugins/security-privacy/SimPin.qml:213
 msgid "Enter SIM PIN"
@@ -2203,7 +2203,7 @@ msgstr "수동"
 
 #: plugins/time-date/ChooseTimeZone.qml:131
 msgid "Enter your current location."
-msgstr "현재 위치를 입력하십시오."
+msgstr "현재 위치를 입력하세요."
 
 #: plugins/time-date/ChooseTimeZone.qml:132
 msgid "No matching place"
