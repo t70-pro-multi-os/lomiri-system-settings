@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-04-23 07:32+0000\n"
-"PO-Revision-Date: 2019-11-03 20:36+0000\n"
-"Last-Translator: Ege Öz <ege.oz@tutanota.com>\n"
-"Language-Team: Turkish <https://translate.ubports.com/projects/ubports/"
-"system-settings/tr/>\n"
+"PO-Revision-Date: 2024-05-29 17:23+0000\n"
+"Last-Translator: Ali Beyaz <alipolatbeyaz@gmail.com>\n"
+"Language-Team: Turkish <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings/tr/>\n"
 "Language: tr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 3.8\n"
+"X-Generator: Weblate 5.6-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:42+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -1004,7 +1004,7 @@ msgstr "Harici klavye"
 
 #: plugins/language/PageComponent.qml:184
 msgid "Ambiance"
-msgstr ""
+msgstr "Ambiyans"
 
 #: plugins/language/PageComponent.qml:185
 msgid "Suru Dark"
@@ -1706,7 +1706,7 @@ msgstr "Telefon çağrıları:"
 
 #: plugins/sound/PageComponent.qml:154 plugins/sound/PageComponent.qml:160
 msgid "Ringtone"
-msgstr "Zil Sesi"
+msgstr "Zil sesi"
 
 #: plugins/sound/PageComponent.qml:178
 msgid "Vibrate on ring"
@@ -1718,7 +1718,7 @@ msgstr "Sessiz Kipte Titre"
 
 #: plugins/sound/PageComponent.qml:205
 msgid "Dialpad tones"
-msgstr "Tuş takımı sesleri"
+msgstr "Tuş takımı tonları"
 
 #: plugins/sound/PageComponent.qml:214
 msgid "Messages:"
@@ -2179,7 +2179,7 @@ msgstr "Önceki SIM PIN'ini Girin"
 
 #: plugins/security-privacy/SimPin.qml:334
 msgid "Unlock"
-msgstr "Kilidi Aç"
+msgstr "Kilidini aç"
 
 #: plugins/security-privacy/SimPin.qml:334
 msgid "Lock"
