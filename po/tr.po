@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-04-23 07:32+0000\n"
-"PO-Revision-Date: 2024-05-29 17:23+0000\n"
+"PO-Revision-Date: 2024-05-29 19:33+0000\n"
 "Last-Translator: Ali Beyaz <alipolatbeyaz@gmail.com>\n"
 "Language-Team: Turkish <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings/tr/>\n"
@@ -171,11 +171,11 @@ msgstr "Resimler"
 
 #: plugins/about/Storage.qml:128
 msgid "Documents"
-msgstr ""
+msgstr "Belgeler"
 
 #: plugins/about/Storage.qml:129
 msgid "Downloads"
-msgstr ""
+msgstr "İndirilenler"
 
 #: plugins/about/Storage.qml:130
 msgid "Anbox"
