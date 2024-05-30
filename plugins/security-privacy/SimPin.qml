@@ -19,7 +19,7 @@
  */
 
 import GSettings 1.0
-import MeeGo.QOfono 0.2
+import QOfono 0.2
 import QtQuick 2.4
 import QtQuick.Layouts 1.1
 import SystemSettings 1.0
