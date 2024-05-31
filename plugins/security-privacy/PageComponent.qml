@@ -28,7 +28,7 @@ import Lomiri.Components.ListItems 1.3 as ListItems
 import SystemSettings 1.0
 import Lomiri.SystemSettings.Battery 1.0
 import Lomiri.SystemSettings.SecurityPrivacy 1.0
-import MeeGo.QOfono 0.2
+import QOfono 0.2
 import "sims.js" as Sims
 
 ItemPage {
