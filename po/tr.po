@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-04-23 07:32+0000\n"
-"PO-Revision-Date: 2024-05-29 19:33+0000\n"
+"PO-Revision-Date: 2024-06-01 11:42+0000\n"
 "Last-Translator: Ali Beyaz <alipolatbeyaz@gmail.com>\n"
 "Language-Team: Turkish <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings/tr/>\n"
@@ -38,14 +38,14 @@ msgstr "Şu anki istek durdurulamıyor (hizmete bağlanılamıyor)"
 
 #: plugins/about/DevMode.qml:34 plugins/about/DevMode.qml:90
 msgid "Developer Mode"
-msgstr "Geliştirici Kipi"
+msgstr "Geliştirici Modu"
 
 #: plugins/about/DevMode.qml:83
 msgid ""
 "In Developer Mode, anyone can access, change or delete anything on this "
 "device by connecting it to another device."
 msgstr ""
-"Geliştirici modunda, herkes bu telefonu farklı bir aygıta bağlayarak "
+"Geliştirici modunda, herkes bu telefonu farklı bir cihaza bağlayarak "
 "üzerindeki her şeye erişebilir, her şeyde değişiklik yapabilir veya herşeyi "
 "silebilir."
 
@@ -56,7 +56,7 @@ msgstr "Geliştirici Kipini kullanabilmek için bir parola veya anahtar gerekli.
 #: plugins/about/DevMode.qml:115 plugins/security-privacy/LockSecurity.qml:38
 #: plugins/security-privacy/PhoneLocking.qml:67
 msgid "Lock security"
-msgstr "Kilitleme güvenliği"
+msgstr "Kilit güvenliği"
 
 #: plugins/about/License.qml:29
 msgid "Sorry, this license could not be displayed."
@@ -139,23 +139,19 @@ msgstr "Yasal bilgi"
 
 #: plugins/about/PageComponent.qml:240
 msgid "Developer mode"
-msgstr "Geliştirici kipi"
+msgstr "Geliştirici modu"
 
 #: plugins/about/Storage.qml:43
 msgid "Scanning"
 msgstr "Taranıyor"
 
 #: plugins/about/Storage.qml:123
-#, fuzzy
-#| msgid "System Settings"
 msgid "System Reserved"
-msgstr "Sistem Ayarları"
+msgstr "Sistem Ayrıldı"
 
 #: plugins/about/Storage.qml:124
-#, fuzzy
-#| msgid "Used by apps"
 msgid "Used by system"
-msgstr "Uygulamalar tarafından kullanılan"
+msgstr "Sistem tarafından kullanılıyor"
 
 #: plugins/about/Storage.qml:125
 msgid "Videos"
@@ -179,11 +175,11 @@ msgstr "İndirilenler"
 
 #: plugins/about/Storage.qml:130
 msgid "Anbox"
-msgstr ""
+msgstr "Anbox"
 
 #: plugins/about/Storage.qml:131
 msgid "Libertine"
-msgstr ""
+msgstr "Libertine"
 
 #: plugins/about/Storage.qml:132
 msgid "Other files"
@@ -220,7 +216,7 @@ msgstr "İS Derleme Ayrıntıları"
 
 #: plugins/about/Version.qml:60
 msgid "OS update channel"
-msgstr ""
+msgstr "OS güncelleme kanalı"
 
 #: plugins/about/Version.qml:67
 msgid "OS build number"
@@ -228,16 +224,15 @@ msgstr "İS inşa numarası"
 
 #: plugins/about/Version.qml:74
 msgid "Kernel"
-msgstr ""
+msgstr "Kernel"
 
 #: plugins/about/Version.qml:80
 msgid "Build ABI"
-msgstr ""
+msgstr "ABI inşa"
 
 #: plugins/about/Version.qml:86
-#, fuzzy
 msgid "UBports Image part"
-msgstr "Ubuntu Kalıp bölümü"
+msgstr "UBports Görüntü bölümü"
 
 #: plugins/about/Version.qml:94
 msgid "Ubuntu build description"
@@ -299,58 +294,47 @@ msgstr "Resimleri kaldır…"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugins/background/MainPage.qml:37 plugin-strings.generated.js:38
-#, fuzzy
-#| msgid "Background"
 msgid "Background & Appearance"
-msgstr "Arkaplan"
+msgstr "Arka Plan ve Görünüm"
 
 #: plugins/background/MainPage.qml:97
-#, fuzzy
-#| msgid "Reset all system settings"
 msgid "Global theme settings:"
-msgstr "Tüm sistem ayarların sıfırla"
+msgstr "Genel tema ayarları:"
 
 #: plugins/background/MainPage.qml:101
-#, fuzzy
 msgid "Enable dark mode"
-msgstr "etkin"
+msgstr "Karanlık modu etkinleştir"
 
 #: plugins/background/MainPage.qml:110
-#, fuzzy
-#| msgid "The device needs to restart for changes to take effect."
 msgid ""
 "Note: You may have to restart the applications for the change to take effect."
 msgstr ""
-"Değişikliklerin uygulanması için telefonun yeniden başlatılması gerekiyor."
+"Not: Değişikliğin etkili olması için uygulamaları yeniden başlatmanız "
+"gerekebilir."
 
 #: plugins/background/MainPage.qml:116
 msgid "Visual effects:"
-msgstr ""
+msgstr "Görsel efektler:"
 
 #: plugins/background/MainPage.qml:120
 msgid "Enable blur effects"
-msgstr ""
+msgstr "Bulanıklaştırma efektlerini etkinleştir"
 
 #: plugins/background/MainPage.qml:129
-#, fuzzy
-#| msgid "background"
 msgid "Background image:"
-msgstr "arkaplan"
+msgstr "Arka plan görüntüsü:"
 
 #: plugins/background/MainPage.qml:140
-#, fuzzy
-#| msgid "System"
 msgid "System art"
-msgstr "Sistem"
+msgstr "Sistem resmi"
 
 #: plugins/background/MainPage.qml:154
 msgid "Custom"
 msgstr "Özel"
 
 #: plugins/background/MainPage.qml:214
-#, fuzzy
 msgid "Choose application"
-msgstr "Bir isim seç"
+msgstr "Uygulama seç"
 
 #: plugins/background/Preview.qml:54
 msgid "Preview"
@@ -364,11 +348,11 @@ msgstr "Ayarla"
 
 #: plugins/background/WallpaperGrid.qml:265
 msgid "Not possible"
-msgstr ""
+msgstr "Mümkün değil"
 
 #: plugins/background/WallpaperGrid.qml:267
 msgid "The currently active background image cannot be deleted!"
-msgstr ""
+msgstr "Şu anda etkin olan arka plan resmi silinemez!"
 
 #: plugins/background/WallpaperGrid.qml:270
 #: plugins/brightness/WifiDisplaysAlert.qml:38
@@ -437,11 +421,11 @@ msgstr "Tam dolu"
 
 #: plugins/battery/PageComponent.qml:301
 msgid "Show battery percentage in indicator"
-msgstr ""
+msgstr "Göstergede pil yüzdesini göster"
 
 #: plugins/battery/PageComponent.qml:313
 msgid "Show charging information on lock screen"
-msgstr ""
+msgstr "Kilit ekranında şarj bilgilerini göster"
 
 #: plugins/battery/PageComponent.qml:317
 msgid "Ways to reduce battery use:"
@@ -728,10 +712,8 @@ msgid "Searching…"
 msgstr "Aranıyor…"
 
 #: plugins/bluetooth/PageComponent.qml:269
-#, fuzzy
-#| msgid "Connected devices:"
 msgid "Paired devices:"
-msgstr "Bağlı aygıtlar:"
+msgstr "Eşleştirilen cihazlar:"
 
 #: plugins/bluetooth/PageComponent.qml:308
 msgid "Connect another device:"
@@ -769,10 +751,8 @@ msgid "Brightness"
 msgstr "Parlaklık"
 
 #: plugins/brightness/PageComponent.qml:77
-#, fuzzy
-#| msgid "Display brightness"
 msgid "Display brightness:"
-msgstr "Ekran parlaklığı"
+msgstr "Ekran parlaklığı:"
 
 #: plugins/brightness/PageComponent.qml:115
 msgid "Adjust automatically"
@@ -783,10 +763,8 @@ msgid "Brightens and dims the display to suit the surroundings."
 msgstr "Çevreye göre ekran parlaklığını artırır ve azaltır."
 
 #: plugins/brightness/PageComponent.qml:137
-#, fuzzy
-#| msgid "display"
 msgid "Display:"
-msgstr "gösterim"
+msgstr "Ekran:"
 
 #: plugins/brightness/PageComponent.qml:143
 msgid "External display"
@@ -838,36 +816,33 @@ msgstr "%1 'e bağlanmada bilinmeyen bir hata oluştu."
 
 #. TRANSLATORS: This is a keyword or name for the gestures plugin which is used while searching
 #: plugins/gestures/PageComponent.qml:29 plugin-strings.generated.js:130
-#, fuzzy
-#| msgid "Pictures"
 msgid "Gestures"
-msgstr "Resimler"
+msgstr "Hareketler"
 
 #: plugins/gestures/PageComponent.qml:58
-#, fuzzy
-#| msgid "Tap to click"
 msgid "Tap to wake"
-msgstr "Tıklamak için dokunun"
+msgstr "Uyandırmak için dokunun"
 
 #: plugins/gestures/PageComponent.qml:78
 msgid "Double-tap anywhere on the screen to wake device."
-msgstr ""
+msgstr "Cihazı uyandırmak için ekranda herhangi bir yere iki kez dokunun."
 
 #: plugins/gestures/PageComponent.qml:92
 msgid "Edge drag areas width:"
-msgstr ""
+msgstr "Kenar sürükleme alanlarının genişliği:"
 
 #: plugins/gestures/PageComponent.qml:106
-#, fuzzy, qt-format
-#| msgid "Current layouts:"
+#, qt-format
 msgid "Current value: %1"
-msgstr "Şu anki düzenler:"
+msgstr "Şu anki değer: %1"
 
 #: plugins/gestures/PageComponent.qml:152
 msgid ""
 "With a higher value, the swipe area at the edges to trigger an action is "
 "wider. The default value is 2."
 msgstr ""
+"Daha yüksek bir değerle, bir eylemi tetiklemek için kenarlardaki kaydırma "
+"alanı daha geniş olur. Varsayılan değer 2'dir."
 
 #: plugins/hotspot/HotspotSetup.qml:61
 msgid "Change Hotspot Setup"
@@ -886,10 +861,8 @@ msgid "Choose a name"
 msgstr "Bir isim seç"
 
 #: plugins/hotspot/HotspotSetup.qml:166
-#, fuzzy
-#| msgid "Require a password (recommended):"
 msgid "Require a password (recommended)"
-msgstr "Parola iste (önerilir):"
+msgstr "Şifre iste (önerilir)"
 
 #: plugins/hotspot/HotspotSetup.qml:197 plugins/wifi/NetworkDetails.qml:87
 #: plugins/wifi/OtherNetwork.qml:819
@@ -990,9 +963,8 @@ msgid "Display language…"
 msgstr "Görüntüleme dilleri…"
 
 #: plugins/language/PageComponent.qml:150
-#, fuzzy
 msgid "Enable on-screen keyboard"
-msgstr "Ekran Klavyesi"
+msgstr "Ekran klavyesini etkinleştir"
 
 #: plugins/language/PageComponent.qml:162
 msgid "On-screen keyboard"
@@ -1008,45 +980,43 @@ msgstr "Ambiyans"
 
 #: plugins/language/PageComponent.qml:185
 msgid "Suru Dark"
-msgstr ""
+msgstr "Suru Dark"
 
 #: plugins/language/PageComponent.qml:186
 msgid "Suru Black"
-msgstr ""
+msgstr "Suru Black"
 
 #: plugins/language/PageComponent.qml:187
 msgid "Just White"
-msgstr ""
+msgstr "Sadece Beyaz"
 
 #: plugins/language/PageComponent.qml:188
 msgid "Just Black"
-msgstr ""
+msgstr "Sadece Siyah"
 
 #: plugins/language/PageComponent.qml:189
 msgid "Just Grey"
-msgstr ""
+msgstr "Sadece Gri"
 
 #: plugins/language/PageComponent.qml:190
 msgid "Bordered White"
-msgstr ""
+msgstr "Sınırlandırılmış Beyaz"
 
 #: plugins/language/PageComponent.qml:191
 msgid "Bordered Black"
-msgstr ""
+msgstr "Sınırlandırılmış Siyah"
 
 #: plugins/language/PageComponent.qml:192
 msgid "Bordered Grey"
-msgstr ""
+msgstr "Sınırlandırılmış Gri"
 
 #: plugins/language/PageComponent.qml:195
-#, fuzzy
 msgid "On-screen keyboard theme"
-msgstr "Ekran Klavyesi"
+msgstr "Ekran klavyesi teması"
 
 #: plugins/language/PageComponent.qml:196
-#, fuzzy
 msgid "Keyboard theme"
-msgstr "Klavye"
+msgstr "Klavye teması"
 
 #: plugins/language/PageComponent.qml:209
 #: plugins/language/PageComponent.qml:218 plugins/language/SpellChecking.qml:29
@@ -1080,7 +1050,7 @@ msgstr "Boşluk tuşuna iki kez hafifçe vurduğunuzda bir nokta ekler."
 
 #: plugins/language/PageComponent.qml:291
 msgid "Key magnifier"
-msgstr ""
+msgstr "Tuş büyüteci"
 
 #: plugins/language/PageComponent.qml:302 plugins/sound/PageComponent.qml:266
 msgid "Keyboard sound"
@@ -1091,9 +1061,8 @@ msgid "Keyboard vibration"
 msgstr "Klayve titreşimi"
 
 #: plugins/language/PageComponent.qml:324
-#, fuzzy
 msgid "Keyboard opacity"
-msgstr "Klavye düzenleri"
+msgstr "Klavye şeffalığı"
 
 #: plugins/language/PageHardwareKeyboard.qml:33
 msgid "Hardware keyboard"
@@ -1122,10 +1091,8 @@ msgstr "Tüm mevcut diller:"
 
 #. TRANSLATORS: This is a keyword or name for the launcher plugin which is used while searching
 #: plugins/launcher/PageComponent.qml:31 plugin-strings.generated.js:168
-#, fuzzy
-#| msgid "Reset Launcher"
 msgid "Desktop & Launcher"
-msgstr "Başlatıcıyı sıfırla"
+msgstr "Masaüstü ve Başlatıcı"
 
 #: plugins/launcher/PageComponent.qml:65
 msgid "On large screens:"
@@ -1133,11 +1100,11 @@ msgstr "Büyük ekranlar üzerinde:"
 
 #: plugins/launcher/PageComponent.qml:73
 msgid "Enable workspaces"
-msgstr ""
+msgstr "Çalışma alanlarını etkinleştir"
 
 #: plugins/launcher/PageComponent.qml:74
 msgid "Support for multiple virtual workspaces"
-msgstr ""
+msgstr "Çoklu sanal çalışma alanları desteği"
 
 #: plugins/launcher/PageComponent.qml:87
 msgid "Always show the launcher"
@@ -1242,79 +1209,73 @@ msgstr "Çift tıklanıldı"
 #: plugins/nfc/PageComponent.qml:29 plugins/nfc/PageComponent.qml:47
 #: plugin-strings.generated.js:188
 msgid "NFC"
-msgstr ""
+msgstr "NFC"
 
 #: plugins/notifications/CellBroadcast.qml:30
 #: plugins/notifications/CellBroadcast.qml:47
 #: plugins/notifications/PageComponent.qml:80
 msgid "Emergency Broadcast"
-msgstr ""
+msgstr "Acil Durum Yayını"
 
 #: plugins/notifications/CellBroadcast.qml:125
-#, fuzzy
-#| msgid "The supplicant is now available"
 msgid "Cell Broadcast is not available"
-msgstr "İletişim şimdi uygun"
+msgstr "Hücre Yayını kullanılamıyor"
 
 #: plugins/notifications/CellBroadcast.qml:157
 msgid "Cell Broadcast Enabled"
-msgstr ""
+msgstr "Hücre Yayını Etkinleştirildi"
 
 #: plugins/notifications/CellBroadcast.qml:157
 msgid "Cell Broadcast Disabled"
-msgstr ""
+msgstr "Hücre Yayını Devre Dışı Bırakıldı"
 
 #: plugins/notifications/CellBroadcast.qml:167
-#, fuzzy
-#| msgid "alerts"
 msgid "Alerts:"
-msgstr "uyarılar"
+msgstr "Uyarılar:"
 
 #: plugins/notifications/CellBroadcast.qml:173
 msgid "Receive emergency notifications"
-msgstr ""
+msgstr "Acil durum bildirimlerini alın"
 
 #: plugins/notifications/CellBroadcast.qml:186
 msgid "Extreme threats"
-msgstr ""
+msgstr "Aşırı tehditler"
 
 #: plugins/notifications/CellBroadcast.qml:187
 msgid "Extreme threats to life and property"
-msgstr ""
+msgstr "Can ve mala yönelik aşırı tehditler"
 
 #: plugins/notifications/CellBroadcast.qml:200
 msgid "Severe threats"
-msgstr ""
+msgstr "Ciddi tehditler"
 
 #: plugins/notifications/CellBroadcast.qml:201
 msgid "Severe threats to life and property"
-msgstr ""
+msgstr "Cana ve mala yönelik ciddi tehditler"
 
 #: plugins/notifications/CellBroadcast.qml:214
 msgid "AMBER Alerts"
-msgstr ""
+msgstr "AMBER Uyarıları"
 
 #: plugins/notifications/CellBroadcast.qml:215
 msgid "Child abduction emergency bulletins"
-msgstr ""
+msgstr "Çocuk kaçırma acil durum bültenleri"
 
 #: plugins/notifications/CellBroadcast.qml:228
 msgid "Public safety messages"
-msgstr ""
+msgstr "Kamu güvenliği mesajları"
 
 #: plugins/notifications/CellBroadcast.qml:229
 msgid "Recommended actions to save life and property"
-msgstr ""
+msgstr "Can ve mal kurtarmak için önerilen eylemler"
 
 #: plugins/notifications/CellBroadcast.qml:242
 msgid "Tests"
-msgstr ""
+msgstr "Testler"
 
 #: plugins/notifications/CellBroadcast.qml:243
-#, fuzzy
-#| msgid "alerts"
 msgid "Tests alerts"
-msgstr "uyarılar"
+msgstr "Test uyarıları"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugins/notifications/ClickAppNotifications.qml:62
@@ -1406,42 +1367,36 @@ msgstr "Baloncuklar"
 
 #: plugins/printing/AddPrinter.qml:34 plugins/printing/AddPrinterDetails.qml:54
 #: plugins/printing/PageComponent.qml:38
-#, fuzzy
 msgid "Add printer"
-msgstr "Yazıcı"
+msgstr "Yazıcı ekle"
 
 #: plugins/printing/AddPrinter.qml:65
-#, fuzzy
 msgid "Enter URI"
-msgstr "SIM PIN'ini girin"
+msgstr "URI girin"
 
 #: plugins/printing/AddPrinter.qml:78
-#, fuzzy
 msgid "Devices"
-msgstr "Hizmetler"
+msgstr "Cihazlar"
 
 #: plugins/printing/AddPrinter.qml:133
 msgid "No devices found."
-msgstr ""
+msgstr "Cihaz bulunamadı."
 
 #: plugins/printing/AddPrinterDetails.qml:37
 msgid "Describe printer"
-msgstr ""
+msgstr "Yazıcıyı tanımlayın"
 
 #: plugins/printing/AddPrinterDetails.qml:137
-#, fuzzy
 msgid "Connection"
-msgstr "Bağlanıyor"
+msgstr "Bağlantı"
 
 #: plugins/printing/AddPrinterDetails.qml:139
-#, fuzzy
 msgid "Choose a connection"
-msgstr "Bir isim seç"
+msgstr "Bir bağlantı seçin"
 
 #: plugins/printing/AddPrinterDetails.qml:165
-#, fuzzy
 msgid "Printer name"
-msgstr "Yazıcı"
+msgstr "Yazıcı adı"
 
 #: plugins/printing/AddPrinterDetails.qml:202
 #: plugins/printing/printer-sub-pages/GeneralSettings.qml:32
@@ -1452,7 +1407,7 @@ msgstr "Açıklama"
 #: plugins/printing/AddPrinterDetails.qml:204
 #: plugins/printing/AddPrinterDetails.qml:211
 msgid "Optional"
-msgstr ""
+msgstr "Opsiyonel"
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
@@ -1463,51 +1418,48 @@ msgstr "Konum"
 
 #: plugins/printing/AddPrinterDetails.qml:219
 msgid "Driver"
-msgstr ""
+msgstr "Sürücü"
 
 #: plugins/printing/AddPrinterDetails.qml:225
-#, fuzzy
 msgid "Choose driver"
-msgstr "Şundan seç"
+msgstr "Sürücü seçin"
 
 #: plugins/printing/AddPrinterDetails.qml:227
 msgid "Select printer from database"
-msgstr ""
+msgstr "Veritabanından yazıcı seçin"
 
 #: plugins/printing/AddPrinterDetails.qml:228
 msgid "Provide PPD file"
-msgstr ""
+msgstr "PPD dosyası sağlayın"
 
 #: plugins/printing/AddPrinterDetails.qml:235
 msgid "Filter drivers"
-msgstr ""
+msgstr "Sürücüleri filtrele"
 
 #: plugins/printing/AddPrinterDetails.qml:304
-#, fuzzy
 msgid "PPD file"
-msgstr "Pac dosyası"
+msgstr "PPD dosyası"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugins/printing/PageComponent.qml:32 plugin-strings.generated.js:234
-#, fuzzy
 msgid "Printing"
-msgstr "Yazıcı"
+msgstr "Yazdırma"
 
 #: plugins/printing/PageComponent.qml:45
 msgid "Manager Printer Jobs"
-msgstr ""
+msgstr "Yazıcı İşlemleri Yöneticisi"
 
 #: plugins/printing/PageComponent.qml:106
 msgid "Default printer"
-msgstr ""
+msgstr "Varsayılan yazıcı"
 
 #: plugins/printing/PageComponent.qml:107
 msgid "Configured printers"
-msgstr ""
+msgstr "Yapılandırılmış yazıcılar"
 
 #: plugins/printing/PageComponent.qml:115
 msgid "Discovered printers"
-msgstr ""
+msgstr "Bulunan yazıcılar"
 
 #: plugins/printing/PageComponent.qml:136
 msgid "Delete"
@@ -1516,60 +1468,55 @@ msgstr "Sil"
 #: plugins/printing/PageComponent.qml:149
 #: plugins/printing/printer-sub-pages/Policies.qml:50
 msgid "Set as Default"
-msgstr ""
+msgstr "Varsayılan olarak ayarla"
 
 #: plugins/printing/PageComponent.qml:190
 msgid "There are no printers configured yet."
-msgstr ""
+msgstr "Henüz yapılandırılmış yazıcı yok."
 
 #: plugins/printing/Printer.qml:42
-#, fuzzy
 msgid "Printer status"
-msgstr "Yazıcı"
+msgstr "Yazıcı durumu"
 
 #: plugins/printing/Printer.qml:43
-#, fuzzy
 msgid "General settings"
-msgstr "Kanal ayarları"
+msgstr "Genel ayarlar"
 
 #: plugins/printing/Printer.qml:44
 msgid "Policies"
-msgstr ""
+msgstr "Politikalar"
 
 #: plugins/printing/Printer.qml:47
-#, fuzzy
 msgid "Copies and pages"
-msgstr "Saat ve Tarih"
+msgstr "Kopya ve sayfalar"
 
 #: plugins/printing/PrinterConnection.qml:67
 msgid "Host"
-msgstr ""
+msgstr "Host"
 
 #: plugins/printing/printer-sub-pages/CopiesAndPages.qml:26
 msgid "Copies"
-msgstr ""
+msgstr "Kopyalar"
 
 #: plugins/printing/printer-sub-pages/CopiesAndPages.qml:46
 msgid "Paper size"
-msgstr ""
+msgstr "Kağıt boyutu"
 
 #: plugins/printing/printer-sub-pages/GeneralSettings.qml:43
 msgid "Duplex"
-msgstr ""
+msgstr "Çift taraflı"
 
 #: plugins/printing/printer-sub-pages/GeneralSettings.qml:59
-#, fuzzy
 msgid "Color model"
-msgstr "Geliştirici kipi"
+msgstr "Renk modeli"
 
 #: plugins/printing/printer-sub-pages/GeneralSettings.qml:75
 msgid "Quality"
-msgstr ""
+msgstr "Kalite"
 
 #: plugins/printing/printer-sub-pages/Policies.qml:27
-#, fuzzy
 msgid "Enabled"
-msgstr "etkin"
+msgstr "Etkin"
 
 #: plugins/printing/printer-sub-pages/Policies.qml:46
 msgid "Default"
@@ -1577,70 +1524,66 @@ msgstr "Varsayılan"
 
 #: plugins/printing/printer-sub-pages/Policies.qml:47
 msgid "This is the default printer."
-msgstr ""
+msgstr "Bu varsayılan yazıcıdır."
 
 #: plugins/printing/printer-sub-pages/Policies.qml:60
 msgid "Accepting jobs"
-msgstr ""
+msgstr "İşleri kabul etme"
 
 #: plugins/printing/printer-sub-pages/Policies.qml:69
 msgid "Shared"
-msgstr ""
+msgstr "Paylaşılan"
 
 #: plugins/printing/printer-sub-pages/Status.qml:30
 msgid "Idle"
-msgstr ""
+msgstr "Beklemede"
 
 #: plugins/printing/printer-sub-pages/Status.qml:32
 msgid "Aborted"
-msgstr ""
+msgstr "İptal edildi"
 
 #: plugins/printing/printer-sub-pages/Status.qml:34
 msgid "Active"
 msgstr "Aktif"
 
 #: plugins/printing/printer-sub-pages/Status.qml:36
-#, fuzzy
 msgid "Stopped"
-msgstr "Durdur"
+msgstr "Durduruldu"
 
 #. TRANSLATORS: %1 is the overall state of the printer, %2 is a more
 #. detailed message from the printer itself.
 #: plugins/printing/printer-sub-pages/Status.qml:40
 #, qt-format
 msgid "%1 — %2"
-msgstr ""
+msgstr "%1 — %2"
 
 #: plugins/printing/printer-sub-pages/Status.qml:43
-#, fuzzy
 msgid "No messages"
-msgstr "mesaj"
+msgstr "Mesaj yok"
 
 #: plugins/printing/printer-sub-pages/Status.qml:48
 msgid "Jobs"
-msgstr ""
+msgstr "İşler"
 
 #: plugins/printing/printer-sub-pages/Status.qml:53
 msgid "Manage Print Jobs"
-msgstr ""
+msgstr "Yazdırma İşlerini Yönet"
 
 #: plugins/printing/printer-sub-pages/Status.qml:78
-#, fuzzy
 msgid "Address"
-msgstr "adres"
+msgstr "Adres"
 
 #: plugins/printing/printer-sub-pages/Status.qml:84
-#, fuzzy
 msgid "Model"
-msgstr "Modem"
+msgstr "Model"
 
 #: plugins/printing/printer-sub-pages/Status.qml:85
 msgid "Local Raw Printer"
-msgstr ""
+msgstr "Yerel Raw Yazıcı"
 
 #: plugins/printing/printer-sub-pages/Status.qml:88
 msgid "Print test page"
-msgstr ""
+msgstr "Test sayfasını yazdır"
 
 #: plugins/reset/EraseEverything.qml:41 plugins/reset/PageComponent.qml:116
 msgid ""
@@ -1691,10 +1634,8 @@ msgid "Silent Mode"
 msgstr "Sessiz Mod"
 
 #: plugins/sound/PageComponent.qml:100
-#, fuzzy
-#| msgid "Ringer:"
 msgid "Ringer volume:"
-msgstr "Çaldırıcı:"
+msgstr "Zil sesi seviyesi:"
 
 #: plugins/sound/PageComponent.qml:142
 msgid "High volume can damage your hearing."
@@ -1725,10 +1666,8 @@ msgid "Messages:"
 msgstr "Mesajlar:"
 
 #: plugins/sound/PageComponent.qml:220 plugins/sound/PageComponent.qml:226
-#, fuzzy
-#| msgid "Vibrate with message sound"
 msgid "Message sound"
-msgstr "Mesaj sesi ile titre"
+msgstr "Mesaj sesi"
 
 #: plugins/sound/PageComponent.qml:243
 msgid "Vibrate with message sound"
@@ -1747,10 +1686,8 @@ msgid "Other vibrations"
 msgstr "Diğer titreşimler"
 
 #: plugins/sound/SoundsList.qml:132
-#, fuzzy
-#| msgid "Vibrate with message sound"
 msgid "Custom message sound"
-msgstr "Mesaj sesi ile titre"
+msgstr "Özelleştirilmiş mesaj sesi"
 
 #: plugins/sound/SoundsList.qml:132
 msgid "Custom Ringtone"
@@ -1824,81 +1761,56 @@ msgstr ""
 "için GPS'i de kapatır."
 
 #: plugins/security-privacy/Location.qml:215
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi and GPS to detect your rough location. Turning off location "
-#| "detection saves battery."
 msgid ""
 "Uses Wi-Fi and GPS to detect your rough location. Turning off location "
 "detection saves battery."
 msgstr ""
-"Tahmini konumunuzu algılamak için kablosuzu ağ ve GPS kullanır. Konum "
-"algılamayı kapatmak enerji tasarrufu sağlar."
+"Kaba konumunuzu tespit etmek için Wi-Fi ve GPS kullanır. Konum algılamayı "
+"kapatmak pil tasarrufu sağlar."
 
 #: plugins/security-privacy/Location.qml:217
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi (currently off) and GPS to detect your rough location. Turning "
-#| "off location detection saves battery."
 msgid ""
 "Uses Wi-Fi (currently off) and GPS to detect your rough location. Turning "
 "off location detection saves battery."
 msgstr ""
-"Tahmini konumunuzu algılamak için kablosuzu ağ (şu an kapalı) ve GPS "
-"kullanır. Konum algılamayı kapatmak enerji tasarrufu sağlar."
+"Kaba konumunuzu tespit etmek için Wi-Fi (şu anda kapalı) ve GPS kullanır. "
+"Konum algılamayı kapatmak pil tasarrufu sağlar."
 
 #: plugins/security-privacy/Location.qml:219
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi, cell tower locations, and GPS to detect your rough location. "
-#| "Turning off location detection saves battery."
 msgid ""
 "Uses Wi-Fi, cell tower locations, and GPS to detect your rough location. "
 "Turning off location detection saves battery."
 msgstr ""
-"Tahmini konumunuzu algılamak için kablosuz ağı, baz istasyonu konumunu ve "
-"GPS'i kullanır. Konum algılamayı kapatmak enerji tasarufu sağlar."
+"Kaba konumunuzu tespit etmek için Wi-Fi, baz istasyonu konumları ve GPS "
+"kullanır. Konum algılamayı kapatmak pil tasarrufu sağlar."
 
 #: plugins/security-privacy/Location.qml:221
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi, cell tower locations (no current cellular connection), and GPS "
-#| "to detect your rough location. Turning off location detection saves "
-#| "battery."
 msgid ""
 "Uses Wi-Fi, cell tower locations (no current cellular connection), and GPS "
 "to detect your rough location. Turning off location detection saves battery."
 msgstr ""
-"Tahmini konumunuzu algılamak için kablosuz ağı, baz istasyonu konumunu (şu "
-"an şebeke yok)  ve GPS'i kullanır. Konum algılamayı kapatmak enerji tasarufu "
-"sağlar."
+"Kaba konumunuzu tespit etmek için Wi-Fi, baz istasyonu konumları (mevcut "
+"hücresel bağlantı yok) ve GPS kullanır. Konum algılamayı kapatmak pil "
+"tasarrufu sağlar."
 
 #: plugins/security-privacy/Location.qml:223
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi (currently off), cell tower locations, and GPS to detect your "
-#| "rough location. Turning off location detection saves battery."
 msgid ""
 "Uses Wi-Fi (currently off), cell tower locations, and GPS to detect your "
 "rough location. Turning off location detection saves battery."
 msgstr ""
-"Tahmini konumunuzu algılamak için kablosuz ağı (şu an kapalı), baz istasyonu "
-"konumunu ve GPS'i kullanır. Konum algılamayı kapatmak enerji tasarufu sağlar."
+"Kaba konumunuzu tespit etmek için Wi-Fi (şu anda kapalı), baz istasyonu "
+"konumlarını ve GPS'i kullanır. Konum algılamayı kapatmak pil tasarrufu "
+"sağlar."
 
 #: plugins/security-privacy/Location.qml:225
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi (currently off), cell tower locations (no current cellular "
-#| "connection), and GPS to detect your rough location. Turning off location "
-#| "detection saves battery."
 msgid ""
 "Uses Wi-Fi (currently off), cell tower locations (no current cellular "
 "connection), and GPS to detect your rough location. Turning off location "
 "detection saves battery."
 msgstr ""
-"Tahmini konumunuzu algılamak için kablosuz ağı (şu an kapalı), baz istasyonu "
-"konumunu (şu an şebeke yok) ve GPS'i kullanır. Konum algılamayı kapatmak "
-"enerji tasarufu sağlar."
+"Kaba konumunuzu tespit etmek için Wi-Fi (şu anda kapalı), baz istasyonu "
+"konumlarını (mevcut hücresel bağlantı yok) ve GPS'i kullanır. Konum "
+"algılamayı kapatmak pil tasarrufu sağlar."
 
 #: plugins/security-privacy/Location.qml:232
 msgid "Let apps access this location:"
@@ -1910,34 +1822,32 @@ msgstr "Hiçbir şey talep edilmedi"
 
 #: plugins/security-privacy/PincodePrompts.qml:12
 #: plugins/security-privacy/PincodePrompts.qml:17
-#, fuzzy
-#| msgid "4-digit passcode"
 msgid "Digits passcode"
-msgstr "4 haneli parola"
+msgstr "Rakamlı parola"
 
 #: plugins/security-privacy/PincodePrompts.qml:29
 msgid "edit"
-msgstr ""
+msgstr "değiştir"
 
 #: plugins/security-privacy/PincodePrompts.qml:55
 msgid "Keyboard prompt"
-msgstr ""
+msgstr "Klavye istemi"
 
 #: plugins/security-privacy/PincodePrompts.qml:55
 msgid "Default keyboard input"
-msgstr ""
+msgstr "Varsayılan klavye girişi"
 
 #: plugins/security-privacy/PincodePrompts.qml:56
 msgid "Circle pattern"
-msgstr ""
+msgstr "Daire deseni"
 
 #: plugins/security-privacy/PincodePrompts.qml:56
 msgid "Click or swipe on digits to unlock"
-msgstr ""
+msgstr "Kilidi açmak için rakamlara tıklayın veya kaydırın"
 
 #: plugins/security-privacy/PincodePrompts.qml:78
 msgid "Select pin code prompt:"
-msgstr ""
+msgstr "Pin kodu istemini seçin:"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugins/security-privacy/PageComponent.qml:39
@@ -2088,20 +1998,16 @@ msgid "Swipe (no security)"
 msgstr "Kaydırma (güvenlik önlemi yok)"
 
 #: plugins/security-privacy/LockSecurity.qml:488
-#, fuzzy
-#| msgid "Passcode"
 msgid "Passcode..."
-msgstr "Parola"
+msgstr "Parola..."
 
 #: plugins/security-privacy/LockSecurity.qml:489
-#, fuzzy
-#| msgid "Passphrase"
 msgid "Passphrase..."
-msgstr "Parola"
+msgstr "Şifre cümlesi..."
 
 #: plugins/security-privacy/LockSecurity.qml:538
 msgid "Biometrics:"
-msgstr ""
+msgstr "Biyometrik:"
 
 #: plugins/security-privacy/LockSecurity.qml:543
 #: plugins/security-privacy/PhoneLocking.qml:64
@@ -2109,14 +2015,13 @@ msgid "Fingerprint"
 msgstr "Parmak izi"
 
 #: plugins/security-privacy/LockSecurity.qml:546
-#, fuzzy
-#| msgid "Fingerprint"
 msgid "No fingerprints set"
-msgstr "Parmak izi"
+msgstr "Ayarlanmış parmak izi yok"
 
 #: plugins/security-privacy/LockSecurity.qml:563
 msgid "Fingerprint can only be used with passcode or password unlock method"
 msgstr ""
+"Parmak izi yalnızca parola veya parola kilit açma yöntemiyle kullanılabilir"
 
 #: plugins/security-privacy/LockSecurity.qml:567
 msgid "Fingerprint ID"
