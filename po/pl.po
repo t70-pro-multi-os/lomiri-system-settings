@@ -8,17 +8,17 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-04-23 07:32+0000\n"
-"PO-Revision-Date: 2023-12-19 15:37+0000\n"
+"PO-Revision-Date: 2024-06-08 00:43+0000\n"
 "Last-Translator: Eryk Michalak <gnu.ewm@protonmail.com>\n"
-"Language-Team: Polish <https://hosted.weblate.org/projects/lomiri/lomiri-"
-"system-settings/pl/>\n"
+"Language-Team: Polish <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings/pl/>\n"
 "Language: pl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
-"|| n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 5.3\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
+"|| n%100>=20) ? 1 : 2);\n"
+"X-Generator: Weblate 5.6-dev\n"
 "X-Launchpad-Export-Date: 2015-07-21 05:34+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -301,28 +301,23 @@ msgid "Background & Appearance"
 msgstr "Tło i wygląd"
 
 #: plugins/background/MainPage.qml:97
-#, fuzzy
-#| msgid "Reset all system settings"
 msgid "Global theme settings:"
-msgstr "Resetuj wszystkie ustawienia systemu"
+msgstr "Globalne ustawienia motywu:"
 
 #: plugins/background/MainPage.qml:101
-#, fuzzy
-#| msgid "Enabled"
 msgid "Enable dark mode"
-msgstr "Włączone"
+msgstr "Włącz tryb ciemny"
 
 #: plugins/background/MainPage.qml:110
-#, fuzzy
-#| msgid "The device needs to restart for changes to take effect."
 msgid ""
 "Note: You may have to restart the applications for the change to take effect."
 msgstr ""
-"Urządzenie wymaga ponownego uruchomienia, aby zmiany zaczęły obowiązywać."
+"Uwaga: Konieczne może być ponowne uruchomienie aplikacji aby zastosować "
+"zmiany."
 
 #: plugins/background/MainPage.qml:116
 msgid "Visual effects:"
-msgstr ""
+msgstr "Efekty wizualne:"
 
 #: plugins/background/MainPage.qml:120
 msgid "Enable blur effects"
@@ -428,7 +423,7 @@ msgstr "Ostatnie pełne naładowanie"
 
 #: plugins/battery/PageComponent.qml:274
 msgid "Fully charged"
-msgstr "Naładowany"
+msgstr "W pełni naładowane"
 
 #: plugins/battery/PageComponent.qml:301
 msgid "Show battery percentage in indicator"
@@ -436,7 +431,7 @@ msgstr "Pokaż procent naładowania baterii we wskaźniku"
 
 #: plugins/battery/PageComponent.qml:313
 msgid "Show charging information on lock screen"
-msgstr ""
+msgstr "Pokaż informacje o ładowaniu na ekranie blokady"
 
 #: plugins/battery/PageComponent.qml:317
 msgid "Ways to reduce battery use:"
@@ -726,10 +721,8 @@ msgid "Searching…"
 msgstr "Szukanie…"
 
 #: plugins/bluetooth/PageComponent.qml:269
-#, fuzzy
-#| msgid "Connected devices:"
 msgid "Paired devices:"
-msgstr "Połączone urządzenia:"
+msgstr "Sparowane urządzenia:"
 
 #: plugins/bluetooth/PageComponent.qml:308
 msgid "Connect another device:"
@@ -2044,9 +2037,8 @@ msgstr ""
 "pomocą hasła"
 
 #: plugins/security-privacy/LockSecurity.qml:567
-#, fuzzy
 msgid "Fingerprint ID"
-msgstr "Identyfikator linii papilarnych\n"
+msgstr "Identyfikator linii papilarnych"
 
 #: plugins/security-privacy/here-terms.qml:25
 msgid "Nokia HERE"
@@ -2165,10 +2157,8 @@ msgid "Allow Launcher"
 msgstr "Panel uruchamiania"
 
 #: plugins/security-privacy/PhoneLocking.qml:154
-#, fuzzy
-#| msgid "Notifications and quick settings"
 msgid "Allow quick settings"
-msgstr "Powiadomienia i szybkie ustawienia"
+msgstr "Zezwól na szybkie ustawienia"
 
 #: plugins/security-privacy/PhoneLocking.qml:168
 msgid "Hide notifications content"
@@ -2721,8 +2711,6 @@ msgstr "wygląd"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:42
-#, fuzzy
-#| msgid "Dash background"
 msgid "background"
 msgstr "tło"
 
@@ -2754,12 +2742,12 @@ msgstr "obraz"
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:54
 msgid "theme"
-msgstr ""
+msgstr "motyw"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:56
 msgid "dark"
-msgstr ""
+msgstr "ciemny"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
 #: plugin-strings.generated.js:60
@@ -3079,10 +3067,8 @@ msgstr "autoryzacja"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:208
-#, fuzzy
-#| msgid "Alerts:"
 msgid "alerts"
-msgstr "Powiadomienia:"
+msgstr "alerty"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:210
