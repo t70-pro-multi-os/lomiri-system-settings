@@ -24,6 +24,7 @@
 #include <QtCore>
 #include "subset-model.h"
 #include "sessionservice.h"
+#include "accountsservice.h"
 
 extern "C"
 {
@@ -105,6 +106,10 @@ private:
     int m_nextCurrentLanguage;
     ActUserManager *m_manager;
     ActUser *m_user;
+
+    #ifndef ENABLE_UBUNTU_ACCOUNTSSERVICE
+        LomiriSystemSettings::AccountsService m_accountsService;
+    #endif
 
     SubsetModel m_spellCheckingModel;
     SessionService m_sessionService;
