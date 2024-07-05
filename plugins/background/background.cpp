@@ -18,8 +18,8 @@
  *
 */
 
+#include <gio/gio.h>
 #include "background.h"
-
 #include <QDir>
 #include <QStandardPaths>
 #include <QEvent>
@@ -42,9 +42,12 @@ Background::Background(QObject *parent) :
 
 QString Background::getBackgroundFile()
 {
-    QVariant answer = m_accountsService.getUserProperty(
-                "org.freedesktop.Accounts.User",
-                "BackgroundFile");
+    #ifdef ENABLE_UBUNTU_ACCOUNTSSERVICE
+        QVariant answer = m_accountsService.getUserProperty ("org.freedesktop.Accounts.User", "BackgroundFile");
+    #else
+        QVariant answer = m_accountsService.getUserProperty ("com.lomiri.shell.AccountsService", "BackgroundFile");
+    #endif
+
     QString filename = answer.toString();
 
     if (filename.isEmpty() || !QFile::exists(filename))
@@ -64,8 +67,13 @@ void Background::setBackgroundFile(const QUrl &backgroundFile)
     QString oldBackgroundFile = m_backgroundFile;
 
     m_backgroundFile = backgroundFile.url();
-    m_accountsService.customSetUserProperty("SetBackgroundFile",
-                                            backgroundFile.path());
+
+    #ifdef ENABLE_UBUNTU_ACCOUNTSSERVICE
+        m_accountsService.customSetUserProperty ("SetBackgroundFile", backgroundFile.path ());
+    #else
+        m_accountsService.setUserProperty ("com.lomiri.shell.AccountsService", "BackgroundFile", backgroundFile.path ());
+    #endif
+
     Q_EMIT backgroundFileChanged();
 
     // If old background was a system copy that we still have on the system,
@@ -270,8 +278,32 @@ void Background::rmFile(const QString &file)
 
 QString Background::defaultBackgroundFile() const
 {
-    /* TODO: For now hardcoded path, later we'll use GSettings */
-    return qgetenv("SNAP") + SYSTEM_BACKGROUND_DIR "/lomiri-default-background.jpg";
+    GSettings *settings = g_settings_new_with_path ("com.lomiri.Shell", "/com/lomiri/shell/");
+    GVariant *value = g_settings_get_default_value (settings, "background-picture-uri");
+    g_object_unref (settings);
+    QString file = qgetenv ("SNAP");
+
+    if (value)
+    {
+        QString path = g_variant_get_string (value, NULL);
+
+        if (path.isEmpty ())
+        {
+            file += SYSTEM_BACKGROUND_DIR "/lomiri-default-background.jpg";
+        }
+        else
+        {
+            file += path;
+        }
+
+        g_variant_unref (value);
+    }
+    else
+    {
+        file += SYSTEM_BACKGROUND_DIR "/lomiri-default-background.jpg";
+    }
+
+    return file;
 }
 
 Background::~Background() {
