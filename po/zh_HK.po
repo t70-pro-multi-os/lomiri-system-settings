@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-04-23 07:32+0000\n"
-"PO-Revision-Date: 2020-09-24 19:00+0000\n"
-"Last-Translator: P.-H. Lin <cypressyew@gmail.com>\n"
-"Language-Team: Chinese (Traditional, Hong Kong) <https://translate.ubports."
-"com/projects/ubports/system-settings/zh_Hant_HK/>\n"
+"PO-Revision-Date: 2024-07-15 08:09+0000\n"
+"Last-Translator: Ricky From Hong Kong <lamricky11@hotmail.com>\n"
+"Language-Team: Chinese (Traditional, Hong Kong) <https://hosted.weblate.org/"
+"projects/lomiri/lomiri-system-settings/zh_Hant_HK/>\n"
 "Language: zh_HK\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 3.11.3\n"
+"X-Generator: Weblate 5.7-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:42+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -712,9 +712,8 @@ msgstr ""
 
 #: plugins/bluetooth/PageComponent.qml:260
 #: plugins/bluetooth/PageComponent.qml:318
-#, fuzzy
 msgid "Searching…"
-msgstr "搜尋"
+msgstr "搜尋中…"
 
 #: plugins/bluetooth/PageComponent.qml:269
 msgid "Paired devices:"
@@ -821,7 +820,7 @@ msgstr "選擇密語"
 #: plugins/brightness/WifiDisplaysAlert.qml:32
 #, fuzzy, qt-format
 msgid "This device failed to connect to %1."
-msgstr "斷線"
+msgstr "此裝置無法連接到 %1。"
 
 #: plugins/brightness/WifiDisplaysAlert.qml:34
 #, qt-format
@@ -848,10 +847,9 @@ msgid "Edge drag areas width:"
 msgstr ""
 
 #: plugins/gestures/PageComponent.qml:106
-#, fuzzy, qt-format
-#| msgid "Current layouts:"
+#, qt-format
 msgid "Current value: %1"
-msgstr "目前配置："
+msgstr "目前數值：%1"
 
 #: plugins/gestures/PageComponent.qml:152
 msgid ""
