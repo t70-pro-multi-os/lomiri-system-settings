@@ -66,9 +66,12 @@ HardwareKeyboardPlugin::keyboardLayoutsModel()
 void
 HardwareKeyboardPlugin::keyboardLayoutsModelChanged()
 {
-    QVariant answer = m_accountsService.getUserProperty(
-                "org.freedesktop.Accounts.User",
-                "InputSources");
+    #ifdef ENABLE_UBUNTU_ACCOUNTSSERVICE
+        QVariant answer = m_accountsService.getUserProperty ("org.freedesktop.Accounts.User", "InputSources");
+    #else
+        QVariant answer = m_accountsService.getUserProperty ("com.lomiri.shell.AccountsService", "InputSources");
+    #endif
+
     StringMapList maps;
     if (answer.isValid()) {
         QDBusArgument arg = answer.value<QDBusArgument>();
@@ -101,8 +104,11 @@ HardwareKeyboardPlugin::keyboardLayoutsModelChanged()
         finalMaps.prepend(m);
     }
 
-    m_accountsService.customSetUserProperty(
-            "SetInputSources", QVariant::fromValue(finalMaps));
+    #ifdef ENABLE_UBUNTU_ACCOUNTSSERVICE
+        m_accountsService.customSetUserProperty ("SetInputSources", QVariant::fromValue (finalMaps));
+    #else
+        m_accountsService.setUserProperty ("com.lomiri.shell.AccountsService", "InputSources", QVariant::fromValue (finalMaps));
+    #endif
 
     // Save the config settings (for the keyboard indicator)
     GVariantBuilder builder;
@@ -211,9 +217,11 @@ HardwareKeyboardPlugin::enabledLayoutsChanged()
 {
     QList<int> subset;
 
-    QVariant answer = m_accountsService.getUserProperty(
-                "org.freedesktop.Accounts.User",
-                "InputSources");
+    #ifdef ENABLE_UBUNTU_ACCOUNTSSERVICE
+        QVariant answer = m_accountsService.getUserProperty ("org.freedesktop.Accounts.User", "InputSources");
+    #else
+        QVariant answer = m_accountsService.getUserProperty ("com.lomiri.shell.AccountsService", "InputSources");
+    #endif
 
     if (answer.isValid()) {
         QDBusArgument arg = answer.value<QDBusArgument>();
