@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-04-23 07:32+0000\n"
-"PO-Revision-Date: 2024-03-03 21:21+0000\n"
-"Last-Translator: Ermete D'Oro <liberta-combattente@paranoici.org>\n"
-"Language-Team: Italian <https://hosted.weblate.org/projects/lomiri/lomiri-"
-"system-settings/it/>\n"
+"PO-Revision-Date: 2024-07-24 04:09+0000\n"
+"Last-Translator: Capsia Tech <oyqddksr@emlhub.com>\n"
+"Language-Team: Italian <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings/it/>\n"
 "Language: it\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.5-dev\n"
+"X-Generator: Weblate 5.7-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -3208,7 +3208,7 @@ msgstr "fabbrica"
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
 #: plugin-strings.generated.js:268
 msgid "clear"
-msgstr "pulisci"
+msgstr "sereno"
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
 #: plugin-strings.generated.js:270
