@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-04-23 07:32+0000\n"
-"PO-Revision-Date: 2020-11-23 18:30+0000\n"
+"PO-Revision-Date: 2024-07-24 04:09+0000\n"
 "Last-Translator: Jiri Grönroos <jiri.gronroos@iki.fi>\n"
-"Language-Team: Finnish <https://translate.ubports.com/projects/ubports/"
-"system-settings/fi/>\n"
+"Language-Team: Finnish <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings/fi/>\n"
 "Language: fi\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 3.11.3\n"
+"X-Generator: Weblate 5.7-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -145,16 +145,12 @@ msgid "Scanning"
 msgstr "Etsitään"
 
 #: plugins/about/Storage.qml:123
-#, fuzzy
-#| msgid "System Settings"
 msgid "System Reserved"
-msgstr "Järjestelmän asetukset"
+msgstr "Järjestelmän varaama"
 
 #: plugins/about/Storage.qml:124
-#, fuzzy
-#| msgid "Used by apps"
 msgid "Used by system"
-msgstr "Sovellusten käytössä"
+msgstr "Järjestelmän käytössä"
 
 #: plugins/about/Storage.qml:125
 msgid "Videos"
@@ -170,19 +166,19 @@ msgstr "Kuvat"
 
 #: plugins/about/Storage.qml:128
 msgid "Documents"
-msgstr ""
+msgstr "Asiakirjat"
 
 #: plugins/about/Storage.qml:129
 msgid "Downloads"
-msgstr ""
+msgstr "Lataukset"
 
 #: plugins/about/Storage.qml:130
 msgid "Anbox"
-msgstr ""
+msgstr "Anbox"
 
 #: plugins/about/Storage.qml:131
 msgid "Libertine"
-msgstr ""
+msgstr "Libertine"
 
 #: plugins/about/Storage.qml:132
 msgid "Other files"
@@ -219,7 +215,7 @@ msgstr "Järjestelmän koostamisen tiedot"
 
 #: plugins/about/Version.qml:60
 msgid "OS update channel"
-msgstr ""
+msgstr "OS:n päivityskanava"
 
 #: plugins/about/Version.qml:67
 msgid "OS build number"
@@ -227,11 +223,11 @@ msgstr "Järjestelmän koostamisnumero"
 
 #: plugins/about/Version.qml:74
 msgid "Kernel"
-msgstr ""
+msgstr "Ydin"
 
 #: plugins/about/Version.qml:80
 msgid "Build ABI"
-msgstr ""
+msgstr "Koostamis-ABI"
 
 #: plugins/about/Version.qml:86
 msgid "UBports Image part"
@@ -297,59 +293,46 @@ msgstr "Poista kuvia…"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugins/background/MainPage.qml:37 plugin-strings.generated.js:38
-#, fuzzy
-#| msgid "Background"
 msgid "Background & Appearance"
-msgstr "Tausta"
+msgstr "Tausta ja ulkoasu"
 
 #: plugins/background/MainPage.qml:97
-#, fuzzy
-#| msgid "Reset all system settings"
 msgid "Global theme settings:"
-msgstr "Palauta järjestelmän alkuperäisasetukset"
+msgstr "Yleiset teema-asetukset:"
 
 #: plugins/background/MainPage.qml:101
-#, fuzzy
-#| msgid "Enabled"
 msgid "Enable dark mode"
-msgstr "Käytössä"
+msgstr "Käytä tummaa tilaa"
 
 #: plugins/background/MainPage.qml:110
-#, fuzzy
-#| msgid "The device needs to restart for changes to take effect."
 msgid ""
 "Note: You may have to restart the applications for the change to take effect."
-msgstr "Laite tulee käynnistää uudelleen, jotta muutokset tulevat voimaan."
+msgstr ""
+"Sovellukset tulee käynnistää uudelleen, jotta muutokset tulevat voimaan."
 
 #: plugins/background/MainPage.qml:116
 msgid "Visual effects:"
-msgstr ""
+msgstr "Visuaaliset tehosteet:"
 
 #: plugins/background/MainPage.qml:120
 msgid "Enable blur effects"
-msgstr ""
+msgstr "Käytä häivytystehosteita"
 
 #: plugins/background/MainPage.qml:129
-#, fuzzy
-#| msgid "background"
 msgid "Background image:"
-msgstr "taustakuva"
+msgstr "Taustakuva:"
 
 #: plugins/background/MainPage.qml:140
-#, fuzzy
-#| msgid "System"
 msgid "System art"
-msgstr "Järjestelmä"
+msgstr "Järjestelmän kuvitus"
 
 #: plugins/background/MainPage.qml:154
 msgid "Custom"
 msgstr "Omavalintainen"
 
 #: plugins/background/MainPage.qml:214
-#, fuzzy
-#| msgid "Choose a connection"
 msgid "Choose application"
-msgstr "Valitse yhteys"
+msgstr "Valitse sovellus"
 
 #: plugins/background/Preview.qml:54
 msgid "Preview"
@@ -363,17 +346,17 @@ msgstr "Aseta"
 
 #: plugins/background/WallpaperGrid.qml:265
 msgid "Not possible"
-msgstr ""
+msgstr "Ei mahdollinen"
 
 #: plugins/background/WallpaperGrid.qml:267
 msgid "The currently active background image cannot be deleted!"
-msgstr ""
+msgstr "Aktiivista taustakuvaa ei voi poistaa!"
 
 #: plugins/background/WallpaperGrid.qml:270
 #: plugins/brightness/WifiDisplaysAlert.qml:38
 #: plugins/vpn/PageComponent.qml:123
 msgid "OK"
-msgstr "Selvä"
+msgstr "OK"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
 #: plugins/battery/PageComponent.qml:35 plugin-strings.generated.js:58
@@ -432,15 +415,15 @@ msgstr "Viimeisin täysi lataus"
 
 #: plugins/battery/PageComponent.qml:274
 msgid "Fully charged"
-msgstr "Ladattu täyteen"
+msgstr "Ladattu kokonaan"
 
 #: plugins/battery/PageComponent.qml:301
 msgid "Show battery percentage in indicator"
-msgstr ""
+msgstr "Näytä akun prosentti ilmaisimessa"
 
 #: plugins/battery/PageComponent.qml:313
 msgid "Show charging information on lock screen"
-msgstr ""
+msgstr "Näytä lataustiedot lukitusnäytöllä"
 
 #: plugins/battery/PageComponent.qml:317
 msgid "Ways to reduce battery use:"
@@ -728,10 +711,8 @@ msgid "Searching…"
 msgstr "Etsitään…"
 
 #: plugins/bluetooth/PageComponent.qml:269
-#, fuzzy
-#| msgid "Connected devices:"
 msgid "Paired devices:"
-msgstr "Yhdistetyt laitteet:"
+msgstr "Paritetut laitteet:"
 
 #: plugins/bluetooth/PageComponent.qml:308
 msgid "Connect another device:"
@@ -769,10 +750,8 @@ msgid "Brightness"
 msgstr "Kirkkaus"
 
 #: plugins/brightness/PageComponent.qml:77
-#, fuzzy
-#| msgid "Display brightness"
 msgid "Display brightness:"
-msgstr "Näytön kirkkaus"
+msgstr "Näytön kirkkaus:"
 
 #: plugins/brightness/PageComponent.qml:115
 msgid "Adjust automatically"
@@ -783,10 +762,8 @@ msgid "Brightens and dims the display to suit the surroundings."
 msgstr "Näytön kirkkauden säätö ympäristöön sopivaksi."
 
 #: plugins/brightness/PageComponent.qml:137
-#, fuzzy
-#| msgid "display"
 msgid "Display:"
-msgstr "näyttö"
+msgstr "Näyttö:"
 
 #: plugins/brightness/PageComponent.qml:143
 msgid "External display"
@@ -838,16 +815,12 @@ msgstr "Tuntematon virhe yhdistettäessä %1."
 
 #. TRANSLATORS: This is a keyword or name for the gestures plugin which is used while searching
 #: plugins/gestures/PageComponent.qml:29 plugin-strings.generated.js:130
-#, fuzzy
-#| msgid "Pictures"
 msgid "Gestures"
-msgstr "Kuvat"
+msgstr "Eleet"
 
 #: plugins/gestures/PageComponent.qml:58
-#, fuzzy
-#| msgid "Tap to click"
 msgid "Tap to wake"
-msgstr "Napsauta napauttamalla"
+msgstr "Napauta herättääksesi"
 
 #: plugins/gestures/PageComponent.qml:78
 msgid "Double-tap anywhere on the screen to wake device."
@@ -858,10 +831,9 @@ msgid "Edge drag areas width:"
 msgstr ""
 
 #: plugins/gestures/PageComponent.qml:106
-#, fuzzy, qt-format
-#| msgid "Current layouts:"
+#, qt-format
 msgid "Current value: %1"
-msgstr "Nykyiset asettelut:"
+msgstr "Nykyinen arvo: %1"
 
 #: plugins/gestures/PageComponent.qml:152
 msgid ""
@@ -886,10 +858,8 @@ msgid "Choose a name"
 msgstr "Valitse nimi"
 
 #: plugins/hotspot/HotspotSetup.qml:166
-#, fuzzy
-#| msgid "Require a password (recommended):"
 msgid "Require a password (recommended)"
-msgstr "Vaadi salasana (suositeltu):"
+msgstr "Vaadi salasana (suositeltu)"
 
 #: plugins/hotspot/HotspotSetup.qml:197 plugins/wifi/NetworkDetails.qml:87
 #: plugins/wifi/OtherNetwork.qml:819
@@ -1116,10 +1086,8 @@ msgstr "Kaikki saatavilla olevat kielet:"
 
 #. TRANSLATORS: This is a keyword or name for the launcher plugin which is used while searching
 #: plugins/launcher/PageComponent.qml:31 plugin-strings.generated.js:168
-#, fuzzy
-#| msgid "Reset Launcher"
 msgid "Desktop & Launcher"
-msgstr "Palauta käynnistimen alkuperäisasetukset"
+msgstr "Työpöytä ja käynnistin"
 
 #: plugins/launcher/PageComponent.qml:65
 msgid "On large screens:"
@@ -1127,11 +1095,11 @@ msgstr "Suurilla näytöillä:"
 
 #: plugins/launcher/PageComponent.qml:73
 msgid "Enable workspaces"
-msgstr ""
+msgstr "Käytä työtiloja"
 
 #: plugins/launcher/PageComponent.qml:74
 msgid "Support for multiple virtual workspaces"
-msgstr ""
+msgstr "Tuki useille virtuaalisille työtiloille"
 
 #: plugins/launcher/PageComponent.qml:87
 msgid "Always show the launcher"
@@ -1236,7 +1204,7 @@ msgstr "Kaksoisnapsautettu"
 #: plugins/nfc/PageComponent.qml:29 plugins/nfc/PageComponent.qml:47
 #: plugin-strings.generated.js:188
 msgid "NFC"
-msgstr ""
+msgstr "NFC"
 
 #: plugins/notifications/CellBroadcast.qml:30
 #: plugins/notifications/CellBroadcast.qml:47
@@ -1259,22 +1227,20 @@ msgid "Cell Broadcast Disabled"
 msgstr ""
 
 #: plugins/notifications/CellBroadcast.qml:167
-#, fuzzy
-#| msgid "alerts"
 msgid "Alerts:"
-msgstr "hälytykset"
+msgstr "Hälytykset:"
 
 #: plugins/notifications/CellBroadcast.qml:173
 msgid "Receive emergency notifications"
-msgstr ""
+msgstr "Vastaanota hätätilanneilmoituksia"
 
 #: plugins/notifications/CellBroadcast.qml:186
 msgid "Extreme threats"
-msgstr ""
+msgstr "Äärimmäiset uhat"
 
 #: plugins/notifications/CellBroadcast.qml:187
 msgid "Extreme threats to life and property"
-msgstr ""
+msgstr "Äärimmäiset uhat terveydelle ja omaisuudelle"
 
 #: plugins/notifications/CellBroadcast.qml:200
 msgid "Severe threats"
@@ -1286,7 +1252,7 @@ msgstr ""
 
 #: plugins/notifications/CellBroadcast.qml:214
 msgid "AMBER Alerts"
-msgstr ""
+msgstr "AMBER-hälytykset"
 
 #: plugins/notifications/CellBroadcast.qml:215
 msgid "Child abduction emergency bulletins"
@@ -1694,17 +1660,15 @@ msgstr "Värinä äänettömässä tilassa"
 
 #: plugins/sound/PageComponent.qml:205
 msgid "Dialpad tones"
-msgstr "Valintanäppäinten äänet"
+msgstr "Näppäinäänet"
 
 #: plugins/sound/PageComponent.qml:214
 msgid "Messages:"
 msgstr "Viestit:"
 
 #: plugins/sound/PageComponent.qml:220 plugins/sound/PageComponent.qml:226
-#, fuzzy
-#| msgid "Vibrate with message sound"
 msgid "Message sound"
-msgstr "Värinä ja viestiääni"
+msgstr "Viestin ääni"
 
 #: plugins/sound/PageComponent.qml:243
 msgid "Vibrate with message sound"
@@ -1723,10 +1687,8 @@ msgid "Other vibrations"
 msgstr "Muut värinät"
 
 #: plugins/sound/SoundsList.qml:132
-#, fuzzy
-#| msgid "Vibrate with message sound"
 msgid "Custom message sound"
-msgstr "Värinä ja viestiääni"
+msgstr "Mukautettu viestin ääni"
 
 #: plugins/sound/SoundsList.qml:132
 msgid "Custom Ringtone"
@@ -1893,7 +1855,7 @@ msgstr "Nelinumeroinen suojakoodi"
 
 #: plugins/security-privacy/PincodePrompts.qml:29
 msgid "edit"
-msgstr ""
+msgstr "muokkaa"
 
 #: plugins/security-privacy/PincodePrompts.qml:55
 msgid "Keyboard prompt"
@@ -1924,7 +1886,7 @@ msgstr "Turvallisuus ja yksityisyys"
 #: plugins/security-privacy/PageComponent.qml:125
 #: plugins/wifi/OtherNetwork.qml:305
 msgid "Security"
-msgstr "Salaus"
+msgstr "Tietoturva"
 
 #: plugins/security-privacy/PageComponent.qml:131
 #: plugins/security-privacy/PhoneLocking.qml:33
@@ -2064,20 +2026,16 @@ msgid "Swipe (no security)"
 msgstr "Pyyhkäisy (ei turvallinen)"
 
 #: plugins/security-privacy/LockSecurity.qml:488
-#, fuzzy
-#| msgid "Passcode"
 msgid "Passcode..."
-msgstr "Suojakoodi"
+msgstr "Suojakoodi…"
 
 #: plugins/security-privacy/LockSecurity.qml:489
-#, fuzzy
-#| msgid "Passphrase"
 msgid "Passphrase..."
-msgstr "Salasana"
+msgstr "Tunnuslause…"
 
 #: plugins/security-privacy/LockSecurity.qml:538
 msgid "Biometrics:"
-msgstr ""
+msgstr "Biometriikka:"
 
 #: plugins/security-privacy/LockSecurity.qml:543
 #: plugins/security-privacy/PhoneLocking.qml:64
@@ -2085,10 +2043,8 @@ msgid "Fingerprint"
 msgstr "Sormenjälki"
 
 #: plugins/security-privacy/LockSecurity.qml:546
-#, fuzzy
-#| msgid "Fingerprint"
 msgid "No fingerprints set"
-msgstr "Sormenjälki"
+msgstr "Sormenjälkiä ei ole asetettu"
 
 #: plugins/security-privacy/LockSecurity.qml:563
 msgid "Fingerprint can only be used with passcode or password unlock method"
@@ -2205,26 +2161,20 @@ msgid "Sleep locks immediately"
 msgstr "Valmiustila lukitsee välittömästi"
 
 #: plugins/security-privacy/PhoneLocking.qml:134
-#, fuzzy
-#| msgid "When locked, allow:"
 msgid "When locked:"
-msgstr "Salli lukittuna ollessa:"
+msgstr "Kun lukittu:"
 
 #: plugins/security-privacy/PhoneLocking.qml:140
-#, fuzzy
-#| msgid "Launcher"
 msgid "Allow Launcher"
-msgstr "Käynnistin"
+msgstr "Salli käynnistin"
 
 #: plugins/security-privacy/PhoneLocking.qml:154
-#, fuzzy
-#| msgid "Notifications and quick settings"
 msgid "Allow quick settings"
-msgstr "Ilmoitukset ja pika-asetukset"
+msgstr "Salli pika-asetukset"
 
 #: plugins/security-privacy/PhoneLocking.qml:168
 msgid "Hide notifications content"
-msgstr ""
+msgstr "Piilota ilmoitusten sisältö"
 
 #: plugins/security-privacy/PhoneLocking.qml:183
 msgid "Turn on lock security to restrict access when the device is locked."
@@ -2510,14 +2460,12 @@ msgid "LEAP"
 msgstr "LEAP"
 
 #: plugins/wifi/OtherNetwork.qml:330
-#, fuzzy
-#| msgid "This network is insecure."
 msgid "This network is insecure!"
-msgstr "Tämä verkko ei ole turvallinen."
+msgstr "Tämä verkko ei ole turvallinen!"
 
 #: plugins/wifi/OtherNetwork.qml:336
 msgid "Authentication"
-msgstr "Tunnistautuminen"
+msgstr "Todennus"
 
 #: plugins/wifi/OtherNetwork.qml:361
 msgid "Inner authentication"
@@ -2775,10 +2723,8 @@ msgstr "ulkoasu"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:42
-#, fuzzy
-#| msgid "Dash background"
 msgid "background"
-msgstr "Dash-valikon tausta"
+msgstr "tausta"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:44
@@ -2808,12 +2754,12 @@ msgstr "kuva"
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:54
 msgid "theme"
-msgstr ""
+msgstr "teema"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:56
 msgid "dark"
-msgstr ""
+msgstr "tumma"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
 #: plugin-strings.generated.js:60
@@ -2996,10 +2942,8 @@ msgstr "verkko"
 
 #. TRANSLATORS: This is a keyword or name for the gestures plugin which is used while searching
 #: plugin-strings.generated.js:132
-#, fuzzy
-#| msgid "Pictures"
 msgid "gestures"
-msgstr "Kuvat"
+msgstr "eleet"
 
 #. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
 #: plugin-strings.generated.js:138
@@ -3100,7 +3044,7 @@ msgstr "syöte"
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugin-strings.generated.js:190
 msgid "nfc"
-msgstr ""
+msgstr "nfc"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugin-strings.generated.js:192
@@ -3137,8 +3081,6 @@ msgstr "valtuutus"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:208
-#, fuzzy
-#| msgid "alerts"
 msgid "alerts"
 msgstr "hälytykset"
 
@@ -3270,7 +3212,7 @@ msgstr "tehdas"
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
 #: plugin-strings.generated.js:268
 msgid "clear"
-msgstr "tyhjennä"
+msgstr "selkeää"
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
 #: plugin-strings.generated.js:270
