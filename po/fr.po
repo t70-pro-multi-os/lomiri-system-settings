@@ -3,22 +3,21 @@
 # This file is distributed under the same license as the PACKAGE package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-04-23 07:32+0000\n"
-"PO-Revision-Date: 2024-03-24 21:15+0000\n"
+"PO-Revision-Date: 2024-08-06 02:17+0000\n"
 "Last-Translator: Steve <steve.kueffer.ch@gmail.com>\n"
-"Language-Team: French <https://hosted.weblate.org/projects/lomiri/lomiri-"
-"system-settings/fr/>\n"
+"Language-Team: French <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings/fr/>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.5-dev\n"
+"X-Generator: Weblate 5.7-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -2044,14 +2043,12 @@ msgstr ""
 "déverrouillage par code d'accès ou par mot de passe"
 
 #: plugins/security-privacy/LockSecurity.qml:567
-#, fuzzy
 msgid "Fingerprint ID"
-msgstr "Identifiant de l'empreinte digitale\n"
+msgstr "Identifiant de l'empreinte digitale"
 
 #: plugins/security-privacy/here-terms.qml:25
-#, fuzzy
 msgid "Nokia HERE"
-msgstr "Nokia HERE\n"
+msgstr "Nokia ICI"
 
 #: plugins/security-privacy/SimPin.qml:48
 msgid "Change SIM PIN"
@@ -2148,9 +2145,8 @@ msgid "Passcode"
 msgstr "Code"
 
 #: plugins/security-privacy/PhoneLocking.qml:63
-#, fuzzy
 msgid "Passphrase"
-msgstr "Phrase secrète\n"
+msgstr "Phrase secrète"
 
 #: plugins/security-privacy/PhoneLocking.qml:128
 msgid "Sleep locks immediately"
@@ -2723,10 +2719,8 @@ msgstr "apparence"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:42
-#, fuzzy
-#| msgid "Dash background"
 msgid "background"
-msgstr "Arrière-plan du tableau de bord"
+msgstr "Arrière-plan"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:44
@@ -2756,12 +2750,12 @@ msgstr "image"
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:54
 msgid "theme"
-msgstr ""
+msgstr "thème"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:56
 msgid "dark"
-msgstr ""
+msgstr "foncé"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
 #: plugin-strings.generated.js:60
@@ -2944,10 +2938,8 @@ msgstr "réseau"
 
 #. TRANSLATORS: This is a keyword or name for the gestures plugin which is used while searching
 #: plugin-strings.generated.js:132
-#, fuzzy
-#| msgid "Pictures"
 msgid "gestures"
-msgstr "Photos"
+msgstr "gestes"
 
 #. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
 #: plugin-strings.generated.js:138
@@ -3083,10 +3075,8 @@ msgstr "autoriser"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:208
-#, fuzzy
-#| msgid "Alerts:"
 msgid "alerts"
-msgstr "Alertes :"
+msgstr "alertes"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:210
