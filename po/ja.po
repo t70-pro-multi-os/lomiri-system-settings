@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-04-23 07:32+0000\n"
-"PO-Revision-Date: 2024-08-06 02:17+0000\n"
+"PO-Revision-Date: 2024-08-06 14:39+0000\n"
 "Last-Translator: umesaburo sagawa <atowa-notonare-yamatonare427@pm.me>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings/ja/>\n"
@@ -352,7 +352,7 @@ msgstr "プレビュー"
 #: plugins/security-privacy/LockSecurity.qml:386
 #: plugins/time-date/TimePicker.qml:85
 msgid "Set"
-msgstr "設定"
+msgstr "セット"
 
 #: plugins/background/WallpaperGrid.qml:265
 msgid "Not possible"
@@ -2740,7 +2740,7 @@ msgstr "開始"
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:48
 msgid "photo"
-msgstr ""
+msgstr "写真"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:50
@@ -3259,10 +3259,8 @@ msgstr ""
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
 #: plugin-strings.generated.js:268
-#, fuzzy
-#| msgid "Clear"
 msgid "clear"
-msgstr "削除"
+msgstr "クリア"
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
 #: plugin-strings.generated.js:270
