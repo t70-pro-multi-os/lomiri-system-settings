@@ -32,6 +32,7 @@ ItemPage {
     title: i18n.tr("System information")
     flickable: scrollWidget
     property var modemsSorted: []
+    property var showImei: false
 
     LomiriStorageAboutPanel {
         id: backendInfos
@@ -100,12 +101,19 @@ ItemPage {
 
             SettingsListItems.SingleValue {
                 objectName: "imeiItem"
+                text: "IMEI"
+                value: i18n.tr("Press to show")
+                visible: !showImei
+                onClicked: showImei = true
+            }
+            SettingsListItems.SingleValue {
+                objectName: "imeiItem"
                 property string imeiNumber
                 imeiNumber: deviceInfos.imei(0)
                 text: "IMEI"
                 value: modemsSorted.length ? (imeiNumber || i18n.tr("None")) :
                     i18n.tr("None")
-                visible: modemsSorted.length == 1
+                visible: modemsSorted.length == 1 && showImei
             }
 
             SettingsListItems.Standard {
@@ -119,7 +127,7 @@ ItemPage {
                     });
                     return imeis.join(", ");
                 }
-                visible: modemsSorted.length > 1
+                visible: modemsSorted.length > 1 && showImei
             }
 
             SettingsListItems.SingleValue {
