@@ -111,12 +111,18 @@ QVariant AccountsService::getUserProperty(const QString &interface,
                 m_systemBusConnection,
                 this);
 
-    if (iface.isValid()) {
+    if (!iface.isValid()) {
+        QDBusError error = iface.lastError();
+        qWarning() << "Could not access" << m_objectPath << ":" << error.name() << ":" << error.message();
+    } else {
         QDBusReply<QDBusVariant> answer = iface.call(
                     "Get",
                     interface,
                     property);
-        if (answer.isValid()) {
+        if (!answer.isValid()) {
+            QDBusError error = iface.lastError();
+            qWarning() << "Could not get AccountsService property" << property << "on interface" << interface << "for object" << m_objectPath << ":" << error.name() << ":" << error.message();
+        } else {
             return answer.value().variant();
         }
     }
