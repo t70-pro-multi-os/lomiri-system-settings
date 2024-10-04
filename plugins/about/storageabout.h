@@ -115,13 +115,6 @@ class StorageAbout : public QObject
                 READ ubuntuBuildID
                 CONSTANT)
 
-    Q_PROPERTY(bool developerMode
-               READ getDeveloperMode
-               WRITE setDeveloperMode)
-    Q_PROPERTY(bool developerModeCapable
-               READ getDeveloperModeCapable
-                CONSTANT)
-
 public:
     explicit StorageAbout(QObject *parent = 0);
     ~StorageAbout();
@@ -151,9 +144,6 @@ public:
     Q_INVOKABLE qint64 getFreeSpace (const QString mount_point);
     Q_INVOKABLE qint64 getTotalSpace (const QString mount_point);
     Q_INVOKABLE bool isInternal(const QString &drive) const;
-    bool getDeveloperMode();
-    void setDeveloperMode(bool newMode);
-    bool getDeveloperModeCapable() const;
 
 Q_SIGNALS:
     void sortRoleChanged();

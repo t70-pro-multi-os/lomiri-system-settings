@@ -24,6 +24,7 @@ import SystemSettings.ListItems 1.0 as SettingsListItems
 import Lomiri.Components 1.3
 import Lomiri.SystemSettings.StorageAbout 1.0
 import Lomiri.SystemSettings.Bluetooth 1.0
+import Lomiri.SystemSettings.Usb 1.0
 import QOfono 0.2
 
 ItemPage {
@@ -245,7 +246,7 @@ ItemPage {
             SettingsListItems.SingleValueProgression {
                 objectName: "devmodeItem"
                 text: i18n.tr("Developer mode")
-                visible: !isSnap && backendInfos.developerModeCapable || showAllUI
+                visible: !isSnap && UsbConfig.developerModeCapable || showAllUI
                 onClicked: pageStack.addPageToNextColumn(root, Qt.resolvedUrl("DevMode.qml"))
             }
         }
