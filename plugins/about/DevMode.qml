@@ -26,7 +26,7 @@ import SystemSettings 1.0
 import SystemSettings.ListItems 1.0 as SettingsListItems
 import Lomiri.Components 1.3
 import Lomiri.SystemSettings.SecurityPrivacy 1.0
-import Lomiri.SystemSettings.StorageAbout 1.0
+import Lomiri.SystemSettings.Usb 1.0
 
 ItemPage {
     id: devModePage
@@ -34,15 +34,11 @@ ItemPage {
     title: i18n.tr("Developer Mode")
     flickable: scrollWidget
 
-    LomiriStorageAboutPanel {
-        id: storedInfo
-    }
-
     LomiriSecurityPrivacyPanel {
         id: securityPrivacy
     }
 
-    onActiveChanged: devModeSwitch.checked = storedInfo.developerMode
+    onActiveChanged: devModeSwitch.checked = UsbConfig.adbEnabled
 
     Flickable {
         id: scrollWidget
@@ -90,8 +86,8 @@ ItemPage {
                 text: i18n.tr("Developer Mode")
                 Switch {
                     id: devModeSwitch
-                    checked: storedInfo.developerMode
-                    onClicked: storedInfo.developerMode = checked
+                    checked: UsbConfig.adbEnabled
+                    onClicked: UsbConfig.adbEnabled = checked
                 }
             }
 
