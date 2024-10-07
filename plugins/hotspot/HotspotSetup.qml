@@ -378,7 +378,7 @@ Component {
         Connections {
             target: Connectivity
 
-            onReportError: {
+            function onReportError(reason) {
                 if (hotspotSetupDialog.state === "STARTING") {
                     hotspotSetupDialog.state = "FAILED";
                 }

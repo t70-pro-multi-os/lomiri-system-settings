@@ -38,7 +38,7 @@ ItemPage {
 
     Connections {
         target: timeDatePanel
-        onTimeZoneChanged: {
+        function onTimeZoneChanged() {
             // Protect against the tz being changed externally
             if (locationsListView.manuallySelected !== "")
                 goBackTimer.start()
@@ -76,7 +76,7 @@ ItemPage {
         inputMethodHints: Qt.ImhNoPredictiveText
         Connections {
             target: setTimeZoneSelector
-            onSelectedIndexChanged: {
+            function onSelectedIndexChanged() {
                 if (setTimeZoneSelector.selectedIndex == 1)
                     filterCities.forceActiveFocus()
             }

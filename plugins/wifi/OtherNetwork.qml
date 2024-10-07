@@ -967,7 +967,7 @@ Component {
 
         Connections {
             target: DbusHelper
-            onDeviceStateChanged: {
+            function onDeviceStateChanged(newState, reason) {
                 if (otherNetworkDialog.state === "FAILED") {
                     /* Disconnect the device if it tries to reconnect after a
                     connection failure */

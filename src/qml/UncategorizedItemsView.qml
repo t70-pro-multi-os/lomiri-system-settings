@@ -46,7 +46,7 @@ Column {
                 Connections {
                     ignoreUnknownSignals: true
                     target: loader.item
-                    onClicked: {
+                    function onClicked() {
                         var pageComponent = model.item.pageComponent
                         if (pageComponent) {
                             Haptics.play();

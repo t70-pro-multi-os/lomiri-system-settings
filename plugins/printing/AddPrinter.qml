@@ -139,6 +139,6 @@ ItemPage {
     Connections {
         id: detailsPageObserver
         ignoreUnknownSignals: true
-        onPrinterAdded: pageStack.removePages(addPrinterPage)
+        function onPrinterAdded() { pageStack.removePages(addPrinterPage)}
     }
 }

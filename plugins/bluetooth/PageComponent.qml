@@ -70,7 +70,7 @@ ItemPage {
     /* Disable BT visiblity/discovery when switching out */
     Connections {
         target: Qt.application
-        onStateChanged: {
+        function onStateChanged() {
             if (Qt.application.state !== Qt.ApplicationActive) {
                 backend.trySetDiscoverable(false)
 
@@ -123,25 +123,25 @@ ItemPage {
     Connections {
         target: backend.agent
         onCancelNeeded: finishDevicePairing()
-        onPasskeyConfirmationNeeded: {
+        function onPasskeyConfirmationNeeded(tag, device, passkey) {
             var request_tag = tag
             var popup = PopupUtils.open(confirmPasskeyDialog, root, {passkey: passkey, name: device.name})
             popup.canceled.connect(function() {target.confirmPasskey(request_tag, false)})
             popup.confirmed.connect(function() {target.confirmPasskey(request_tag, true)})
         }
-        onPasskeyNeeded: {
+        function onPasskeyNeeded(tag, device) {
             var request_tag = tag
             var popup = PopupUtils.open(providePasskeyDialog, root, {name: device.name})
             popup.canceled.connect(function() {target.providePasskey(request_tag, false, 0)})
             popup.provided.connect(function(passkey) {target.providePasskey(request_tag, true, passkey)})
         }
-        onPinCodeNeeded: {
+        function onPinCodeNeeded(tag, device) {
             var request_tag = tag
             var popup = PopupUtils.open(providePinCodeDialog, root, {name: device.name})
             popup.canceled.connect(function() {target.providePinCode(request_tag, false, "")})
             popup.provided.connect(function(pinCode) {target.providePinCode(request_tag, true, pinCode)})
         }
-        onDisplayPinCodeNeeded: {
+        function onDisplayPinCodeNeeded(device, pincode) {
             if (!root.dialogPopupId)
             {
                 root.currentDevice = device
@@ -159,7 +159,7 @@ ItemPage {
                 console.warn("Unhandled PIN code request for device " + device.name);
             }
         }
-        onDisplayPasskeyNeeded: {
+        function onDisplayPasskeyNeeded(device, passkey, entered) {
             if (!root.dialogPopupId)
             {
                 root.currentDevice = device
@@ -178,10 +178,10 @@ ItemPage {
                 root.dialogPopupId.entered = entered
             }
         }
-        onReleaseNeeded: {
+        function onReleaseNeeded() {
             finishDevicePairing()
         }
-        onAuthorizationRequested: {
+        function onAuthorizationRequested(tag, device) {
             if (!root.dialogPopupId)
             {
                 var request_tag = tag

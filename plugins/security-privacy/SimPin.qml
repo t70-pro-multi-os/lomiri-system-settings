@@ -72,7 +72,7 @@ ItemPage {
 
             Connections {
                 target: curSim
-                onChangePinComplete: {
+                function onChangePinComplete(error, errorString) {
                     if (error === OfonoSimManager.FailedError) {
                         console.warn("Change PIN failed with: " + error);
                         incorrect.visible = true;
@@ -239,7 +239,7 @@ ItemPage {
 
             Connections {
                 target: curSim
-                onLockPinComplete: {
+                function onLockPinComplete(error, errorString) {
                     if (error === OfonoSimManager.FailedError) {
                         console.warn("Lock PIN failed with: " + error);
                         incorrect.visible = true;
@@ -382,7 +382,7 @@ ItemPage {
 
                     Connections {
                         target: sims[index].simMng
-                        onLockedPinsChanged: {
+                        function onLockedPinsChanged(pins) {
                             simPinSwitch.checked =
                                     sims[index].simMng.lockedPins.length > 0;
                         }

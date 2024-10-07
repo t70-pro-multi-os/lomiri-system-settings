@@ -129,6 +129,6 @@ ItemPage {
 
     Connections {
         target: Connectivity.vpnConnections
-        onAddFinished: openConnection(connection, true)
+        function onAddFinished(connection) { openConnection(connection, true) }
     }
 }

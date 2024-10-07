@@ -171,6 +171,6 @@ ItemPage {
 
     Connections {
         target: Connectivity
-        onHotspotEnabledUpdated: hotspotSwitch.checked = target.hotspotEnabled
+        function onHotspotEnabledUpdated() { hotspotSwitch.checked = target.hotspotEnabled }
     }
 }

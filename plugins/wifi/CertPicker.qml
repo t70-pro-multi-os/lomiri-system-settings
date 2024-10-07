@@ -45,7 +45,7 @@ PopupBase  {
 
     Connections {
         target: picker.activeTransfer ? picker.activeTransfer : null
-        onStateChanged: {
+        function onStateChanged() {
             if (picker.activeTransfer.state === ContentTransfer.Charged) {
                 if (picker.activeTransfer.items.length > 0) {
                     var fileUrl = picker.activeTransfer.items[0].url;

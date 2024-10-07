@@ -176,7 +176,7 @@ ItemPage {
         id: contentHubConnection
         property var imageCallback
         target: activeTransfer ? activeTransfer : null
-        onStateChanged: {
+        function onStateChanged() {
             if (activeTransfer.state === ContentTransfer.Charged) {
                 if (activeTransfer.items.length > 0) {
                     var imageUrl = activeTransfer.items[0].url;
@@ -192,7 +192,7 @@ ItemPage {
         onSave: {
             Utilities.setBackground(target.uri)
         }
-        onStateChanged: {
+        function onStateChanged() {
             var trans = mainPage.activeTransfer;
             if (target.state === "saved") {
                 save(target.uri);
