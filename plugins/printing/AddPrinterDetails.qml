@@ -291,7 +291,7 @@ ItemPage {
 
                     Connections {
                         target: driversView
-                        onCountChanged: {
+                        function onCountChanged() {
                             target = null;
                             driversView.loading = false;
                         }

@@ -189,7 +189,7 @@ ItemPage {
         id: contentHubConnection
         property var ringtoneCallback
         target: activeTransfer ? activeTransfer : null
-        onStateChanged: {
+        function onStateChanged() {
             if (activeTransfer.state === ContentTransfer.Charged) {
                 if (activeTransfer.items.length > 0) {
                     var customSoundPath = (soundType === 0) ? backendInfo.customRingtonePath : backendInfo.customMessageSoundPath

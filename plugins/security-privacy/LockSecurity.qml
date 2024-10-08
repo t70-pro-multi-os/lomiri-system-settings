@@ -613,7 +613,7 @@ ItemPage {
 
     Connections {
         target: Biometryd
-        onAvailableChanged: {
+        function onAvailableChanged(available) {
             if (available)
                 sizeObserver.start();
         }

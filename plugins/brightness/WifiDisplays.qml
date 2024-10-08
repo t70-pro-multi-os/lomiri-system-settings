@@ -80,20 +80,20 @@ ItemPage {
         Connections {
             target: displays
 
-            onConnectError: {
+            function onConnectError(error) {
                 console.error("onConnectError: " + error);
                 showError(error);
             }
 
             // Log some info to help debug
-            onConnectedDevicesChanged: {
+            function onConnectedDevicesChanged() {
                 connectedRepeater.model = displays.connectedDevices
                 disconnectedRepeater.model = displays.disconnectedDevices
                 console.warn("ConnectedDevices: " + displays.connectedDevices.count);
             }
 
             // Log some info to help debug
-            onDisconnectedDevicesChanged: {
+            function onDisconnectedDevicesChanged() {
                 connectedRepeater.model = displays.connectedDevices
                 disconnectedRepeater.model = displays.disconnectedDevices
                 console.warn("DisconnectedDevices: " + displays.disconnectedDevices.count);

@@ -166,7 +166,7 @@ ItemPage {
             }
         }
 
-        onWifiEnabledChanged: invokeWiFiConfigurationDialog()
-        onPluginOptionsChanged: invokeWiFiConfigurationDialog()
+        function onWifiEnabledChanged() { invokeWiFiConfigurationDialog() }
+        function onPluginOptionsChanged() { invokeWiFiConfigurationDialog() }
     }
 }

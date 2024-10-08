@@ -40,7 +40,7 @@ Page {
 
     Connections {
         target: root
-        onVisibleChanged: {
+        function onVisibleChanged() {
             if (visible) {
                 pushedOntoStack();
                 target = null;
