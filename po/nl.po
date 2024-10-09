@@ -7,11 +7,11 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-04-23 07:32+0000\n"
+"POT-Creation-Date: 2024-10-08 19:50+0000\n"
 "PO-Revision-Date: 2024-07-24 04:09+0000\n"
 "Last-Translator: Heimen Stoffels <vistausss@fastmail.com>\n"
-"Language-Team: Dutch <https://hosted.weblate.org/projects/lomiri/"
-"lomiri-system-settings/nl/>\n"
+"Language-Team: Dutch <https://hosted.weblate.org/projects/lomiri/lomiri-"
+"system-settings/nl/>\n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -36,11 +36,11 @@ msgstr "Kan huidig verzoek niet afbreken (geen contact met dienst)"
 msgid "Can't pause current request (can't contact service)"
 msgstr "Kan huidig verzoek niet onderbreken (geen contact met dienst)"
 
-#: plugins/about/DevMode.qml:34 plugins/about/DevMode.qml:90
+#: plugins/about/DevMode.qml:34 plugins/about/DevMode.qml:86
 msgid "Developer Mode"
 msgstr "Ontwikkelaarsmodus"
 
-#: plugins/about/DevMode.qml:83
+#: plugins/about/DevMode.qml:79
 msgid ""
 "In Developer Mode, anyone can access, change or delete anything on this "
 "device by connecting it to another device."
@@ -49,14 +49,14 @@ msgstr ""
 "wijzigen of verwijderen op deze telefoon door deze te verbinden met een "
 "ander apparaat."
 
-#: plugins/about/DevMode.qml:108
+#: plugins/about/DevMode.qml:104
 msgid "You need a passcode or passphrase set to use Developer Mode."
 msgstr ""
 "Stel een toegangscode of wachtwoordzin in om de ontwikkelaarsmodus in te "
 "schakelen."
 
-#: plugins/about/DevMode.qml:115 plugins/security-privacy/LockSecurity.qml:38
-#: plugins/security-privacy/PhoneLocking.qml:67
+#: plugins/about/DevMode.qml:111 plugins/security-privacy/LockSecurity.qml:37
+#: plugins/security-privacy/PhoneLocking.qml:66
 msgid "Lock security"
 msgstr "Ontgrendelbeveiliging"
 
@@ -66,15 +66,21 @@ msgstr "Deze licentie kan niet worden getoond."
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugins/about/PageComponent.qml:33 plugin-strings.generated.js:2
-msgid "About"
-msgstr "Over"
+#, fuzzy
+#| msgid "System art"
+msgid "System information"
+msgstr "Systeemkunst"
 
-#: plugins/about/PageComponent.qml:97
+#: plugins/about/PageComponent.qml:98
 msgid "Serial"
 msgstr "Serienummer"
 
-#: plugins/about/PageComponent.qml:107 plugins/about/PageComponent.qml:108
-#: plugins/about/PageComponent.qml:119 plugins/bluetooth/DevicePage.qml:73
+#: plugins/about/PageComponent.qml:106
+msgid "Press to show"
+msgstr ""
+
+#: plugins/about/PageComponent.qml:115 plugins/about/PageComponent.qml:116
+#: plugins/about/PageComponent.qml:127 plugins/bluetooth/DevicePage.qml:73
 #: plugins/bluetooth/DevicePage.qml:82 plugins/bluetooth/DevicePage.qml:110
 #: plugins/printing/printer-sub-pages/Status.qml:50
 #: plugins/wifi/OtherNetwork.qml:316 plugins/wifi/OtherNetwork.qml:455
@@ -85,61 +91,61 @@ msgstr "Serienummer"
 msgid "None"
 msgstr "Geen"
 
-#: plugins/about/PageComponent.qml:128
+#: plugins/about/PageComponent.qml:136
 msgid "Wi-Fi address"
 msgstr "Wifi-adres"
 
-#: plugins/about/PageComponent.qml:136
+#: plugins/about/PageComponent.qml:144
 msgid "Bluetooth address"
 msgstr "Bluetoothadres"
 
-#: plugins/about/PageComponent.qml:147 plugins/about/Storage.qml:31
+#: plugins/about/PageComponent.qml:155 plugins/about/Storage.qml:31
 msgid "Storage"
 msgstr "Opslag"
 
 #. TRANSLATORS: that's the free disk space, indicated in the most appropriate storage unit
-#: plugins/about/PageComponent.qml:149
+#: plugins/about/PageComponent.qml:157
 #, qt-format
 msgid "%1 free"
 msgstr "%1 beschikbaar"
 
-#: plugins/about/PageComponent.qml:156
+#: plugins/about/PageComponent.qml:164
 msgid "Software:"
 msgstr "Software:"
 
-#: plugins/about/PageComponent.qml:168
+#: plugins/about/PageComponent.qml:176
 msgid "OS"
 msgstr "Besturingssysteem"
 
-#: plugins/about/PageComponent.qml:180
+#: plugins/about/PageComponent.qml:188
 msgid "Last updated"
 msgstr "Bijgewerkt op"
 
-#: plugins/about/PageComponent.qml:182 plugins/battery/PageComponent.qml:351
+#: plugins/about/PageComponent.qml:190 plugins/battery/PageComponent.qml:351
 #: plugins/battery/PageComponent.qml:369 plugins/battery/SleepValues.qml:116
-#: plugins/security-privacy/PhoneLocking.qml:97
-#: plugins/security-privacy/PhoneLocking.qml:115
+#: plugins/security-privacy/PhoneLocking.qml:96
+#: plugins/security-privacy/PhoneLocking.qml:114
 #: plugins/wifi/NetworkDetails.qml:67
 msgid "Never"
 msgstr "Nooit"
 
-#: plugins/about/PageComponent.qml:190
+#: plugins/about/PageComponent.qml:198
 msgid "Check for updates"
 msgstr "Controleren op updates"
 
-#: plugins/about/PageComponent.qml:221
+#: plugins/about/PageComponent.qml:229
 msgid "Legal:"
 msgstr "Wettelijk:"
 
-#: plugins/about/PageComponent.qml:226 plugins/about/Software.qml:11
+#: plugins/about/PageComponent.qml:234 plugins/about/Software.qml:11
 msgid "Software licenses"
 msgstr "Softwarelicenties"
 
-#: plugins/about/PageComponent.qml:233
+#: plugins/about/PageComponent.qml:241
 msgid "Regulatory info"
 msgstr "Bijkomende informatie"
 
-#: plugins/about/PageComponent.qml:240
+#: plugins/about/PageComponent.qml:248
 msgid "Developer mode"
 msgstr "Ontwikkelaarsmodus"
 
@@ -267,9 +273,9 @@ msgstr "Onbekende naam"
 #: plugins/language/RebootNecessary.qml:48 plugins/printing/AddPrinter.qml:41
 #: plugins/reset/EraseEverything.qml:55 plugins/reset/ResetAllSettings.qml:39
 #: plugins/reset/ResetLauncherHome.qml:56
-#: plugins/security-privacy/LockSecurity.qml:365
-#: plugins/security-privacy/SimPin.qml:179
-#: plugins/security-privacy/SimPin.qml:318 plugins/time-date/TimePicker.qml:76
+#: plugins/security-privacy/LockSecurity.qml:364
+#: plugins/security-privacy/SimPin.qml:178
+#: plugins/security-privacy/SimPin.qml:317 plugins/time-date/TimePicker.qml:76
 #: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:887
 msgid "Cancel"
 msgstr "Annuleren"
@@ -295,7 +301,7 @@ msgid "Remove images…"
 msgstr "Afbeeldingen verwijderen…"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
-#: plugins/background/MainPage.qml:37 plugin-strings.generated.js:38
+#: plugins/background/MainPage.qml:37 plugin-strings.generated.js:40
 msgid "Background & Appearance"
 msgstr "Achtergrond en vormgeving"
 
@@ -304,35 +310,43 @@ msgid "Global theme settings:"
 msgstr "Globale thema-instellingen:"
 
 #: plugins/background/MainPage.qml:101
-msgid "Enable dark mode"
+#, fuzzy
+#| msgid "Enable dark mode"
+msgid "Enable dark mode for the environment"
 msgstr "Donker thema gebruiken"
 
-#: plugins/background/MainPage.qml:110
+#: plugins/background/MainPage.qml:112
+#, fuzzy
+#| msgid "Enable dark mode"
+msgid "Enable dark mode for apps"
+msgstr "Donker thema gebruiken"
+
+#: plugins/background/MainPage.qml:121
 msgid ""
 "Note: You may have to restart the applications for the change to take effect."
 msgstr "Herstart je apparaat om de wijzigingen toe te passen."
 
-#: plugins/background/MainPage.qml:116
+#: plugins/background/MainPage.qml:127
 msgid "Visual effects:"
 msgstr "Visuele effecten:"
 
-#: plugins/background/MainPage.qml:120
+#: plugins/background/MainPage.qml:131
 msgid "Enable blur effects"
 msgstr "Vervagingseffecten gebruiken"
 
-#: plugins/background/MainPage.qml:129
+#: plugins/background/MainPage.qml:140
 msgid "Background image:"
 msgstr "Achtergrondafbeelding:"
 
-#: plugins/background/MainPage.qml:140
+#: plugins/background/MainPage.qml:151
 msgid "System art"
 msgstr "Systeemkunst"
 
-#: plugins/background/MainPage.qml:154
+#: plugins/background/MainPage.qml:165
 msgid "Custom"
 msgstr "Aangepast"
 
-#: plugins/background/MainPage.qml:214
+#: plugins/background/MainPage.qml:225
 msgid "Choose application"
 msgstr "Kies een app"
 
@@ -341,7 +355,7 @@ msgid "Preview"
 msgstr "Voorvertoning"
 
 #: plugins/background/Preview.qml:58
-#: plugins/security-privacy/LockSecurity.qml:386
+#: plugins/security-privacy/LockSecurity.qml:385
 #: plugins/time-date/TimePicker.qml:85
 msgid "Set"
 msgstr "Instellen"
@@ -361,7 +375,7 @@ msgid "OK"
 msgstr "Oké"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
-#: plugins/battery/PageComponent.qml:35 plugin-strings.generated.js:58
+#: plugins/battery/PageComponent.qml:35 plugin-strings.generated.js:60
 msgid "Battery"
 msgstr "Accu"
 
@@ -436,18 +450,18 @@ msgid "Display brightness"
 msgstr "Schermhelderheid"
 
 #: plugins/battery/PageComponent.qml:346
-#: plugins/security-privacy/PhoneLocking.qml:91
+#: plugins/security-privacy/PhoneLocking.qml:90
 msgid "Lock when idle"
 msgstr "Vergrendelen bij inactiviteit"
 
 #: plugins/battery/PageComponent.qml:346
-#: plugins/security-privacy/PhoneLocking.qml:92
+#: plugins/security-privacy/PhoneLocking.qml:91
 msgid "Sleep when idle"
 msgstr "Slaapstand bij inactiviteit"
 
 #. TRANSLATORS: %1 is the number of seconds
 #: plugins/battery/PageComponent.qml:354
-#: plugins/security-privacy/PhoneLocking.qml:100
+#: plugins/security-privacy/PhoneLocking.qml:99
 #, qt-format
 msgid "After %1 second"
 msgid_plural "After %1 seconds"
@@ -460,8 +474,8 @@ msgstr[1] "Na %1 seconden"
 #: plugins/battery/SleepValues.qml:93 plugins/battery/SleepValues.qml:97
 #: plugins/battery/SleepValues.qml:101 plugins/battery/SleepValues.qml:105
 #: plugins/battery/SleepValues.qml:109 plugins/battery/SleepValues.qml:113
-#: plugins/security-privacy/PhoneLocking.qml:104
-#: plugins/security-privacy/PhoneLocking.qml:112
+#: plugins/security-privacy/PhoneLocking.qml:103
+#: plugins/security-privacy/PhoneLocking.qml:111
 #, qt-format
 msgid "After %1 minute"
 msgid_plural "After %1 minutes"
@@ -475,13 +489,13 @@ msgstr "Wifi-hotspot"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
 #: plugins/battery/PageComponent.qml:397 plugins/wifi/PageComponent.qml:28
-#: plugin-strings.generated.js:342
+#: plugin-strings.generated.js:358
 msgid "Wi-Fi"
 msgstr "Wifi"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #: plugins/battery/PageComponent.qml:433 plugins/bluetooth/PageComponent.qml:33
-#: plugins/bluetooth/PageComponent.qml:235 plugin-strings.generated.js:74
+#: plugins/bluetooth/PageComponent.qml:235 plugin-strings.generated.js:76
 msgid "Bluetooth"
 msgstr "Bluetooth"
 
@@ -670,22 +684,27 @@ msgid "Status"
 msgstr "Status"
 
 #: plugins/bluetooth/DevicePage.qml:128
+#: plugins/printing/printer-sub-pages/Status.qml:78
+msgid "Address"
+msgstr "Adres"
+
+#: plugins/bluetooth/DevicePage.qml:132
 msgid "Signal Strength"
 msgstr "Signaalsterkte"
 
-#: plugins/bluetooth/DevicePage.qml:133
+#: plugins/bluetooth/DevicePage.qml:137
 msgid "Connect automatically when detected:"
 msgstr "Automatisch verbinden indien binnen bereik:"
 
-#: plugins/bluetooth/DevicePage.qml:150
+#: plugins/bluetooth/DevicePage.qml:154
 msgid "Disconnect"
 msgstr "Verbinding verbreken"
 
-#: plugins/bluetooth/DevicePage.qml:150 plugins/wifi/OtherNetwork.qml:903
+#: plugins/bluetooth/DevicePage.qml:154 plugins/wifi/OtherNetwork.qml:903
 msgid "Connect"
 msgstr "Verbinden"
 
-#: plugins/bluetooth/DevicePage.qml:172
+#: plugins/bluetooth/DevicePage.qml:176
 msgid "Forget this device"
 msgstr "Apparaat vergeten"
 
@@ -745,7 +764,7 @@ msgstr "Helderheid en scherm"
 #. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
 #: plugins/brightness/PageComponent.qml:35
 #: plugins/brightness/plugin/brightness-plugin.cpp:65
-#: plugin-strings.generated.js:98
+#: plugin-strings.generated.js:100
 msgid "Brightness"
 msgstr "Helderheid"
 
@@ -816,7 +835,7 @@ msgid "There was an unknown error connecting to %1."
 msgstr "Er is een onbekende fout opgetreden tijdens het verbinden met ‘%1’."
 
 #. TRANSLATORS: This is a keyword or name for the gestures plugin which is used while searching
-#: plugins/gestures/PageComponent.qml:29 plugin-strings.generated.js:130
+#: plugins/gestures/PageComponent.qml:29 plugin-strings.generated.js:132
 msgid "Gestures"
 msgstr "Gebaren"
 
@@ -874,8 +893,8 @@ msgid "Starting the hotspot will turn on Wi-Fi."
 msgstr "Wifi wordt ingeschakeld zodra je de hotspot aanzet."
 
 #: plugins/hotspot/HotspotSetup.qml:249
-#: plugins/security-privacy/LockSecurity.qml:384
-#: plugins/security-privacy/SimPin.qml:187
+#: plugins/security-privacy/LockSecurity.qml:383
+#: plugins/security-privacy/SimPin.qml:186
 msgid "Change"
 msgstr "Wijzigen"
 
@@ -885,7 +904,7 @@ msgstr "Aanzetten"
 
 #. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
 #: plugins/hotspot/PageComponent.qml:33 plugins/hotspot/PageComponent.qml:85
-#: plugin-strings.generated.js:134
+#: plugin-strings.generated.js:136
 msgid "Hotspot"
 msgstr "Hotspot"
 
@@ -954,7 +973,7 @@ msgid "All layouts available:"
 msgstr "Alle beschikbare indelingen:"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
-#: plugins/language/PageComponent.qml:37 plugin-strings.generated.js:142
+#: plugins/language/PageComponent.qml:37 plugin-strings.generated.js:144
 msgid "Language & Text"
 msgstr "Taal en tekst"
 
@@ -1091,7 +1110,7 @@ msgid "All languages available:"
 msgstr "Alle beschikbare talen:"
 
 #. TRANSLATORS: This is a keyword or name for the launcher plugin which is used while searching
-#: plugins/launcher/PageComponent.qml:31 plugin-strings.generated.js:168
+#: plugins/launcher/PageComponent.qml:31 plugin-strings.generated.js:170
 msgid "Desktop & Launcher"
 msgstr "Bureaublad en starter"
 
@@ -1183,7 +1202,7 @@ msgstr ""
 "apparaat binnen bereik is en de batterijen/accu zijn opgeladen."
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
-#: plugins/mouse/PageComponent.qml:29 plugin-strings.generated.js:174
+#: plugins/mouse/PageComponent.qml:29 plugin-strings.generated.js:176
 msgid "Mouse & Touchpad"
 msgstr "Muis en touchpad"
 
@@ -1209,7 +1228,7 @@ msgstr "Gedubbelklikt"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugins/nfc/PageComponent.qml:29 plugins/nfc/PageComponent.qml:47
-#: plugin-strings.generated.js:188
+#: plugin-strings.generated.js:190
 msgid "NFC"
 msgstr "Nfc"
 
@@ -1281,7 +1300,7 @@ msgstr "Testmeldingen"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugins/notifications/ClickAppNotifications.qml:62
-#: plugins/notifications/PageComponent.qml:30 plugin-strings.generated.js:198
+#: plugins/notifications/PageComponent.qml:30 plugin-strings.generated.js:200
 msgid "Notifications"
 msgstr "Meldingen"
 
@@ -1310,7 +1329,7 @@ msgstr "Meldingenlijst"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
 #: plugins/notifications/ClickAppsSoundsNotify.qml:30
-#: plugins/sound/PageComponent.qml:39 plugin-strings.generated.js:296
+#: plugins/sound/PageComponent.qml:39 plugin-strings.generated.js:298
 msgid "Sound"
 msgstr "Geluid"
 
@@ -1413,8 +1432,8 @@ msgstr "Optioneel"
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
-#: plugins/security-privacy/Location.qml:35
-#: plugins/security-privacy/PageComponent.qml:208
+#: plugins/security-privacy/Location.qml:34
+#: plugins/security-privacy/PageComponent.qml:207
 msgid "Location"
 msgstr "Locatie"
 
@@ -1443,7 +1462,7 @@ msgid "PPD file"
 msgstr "Ppd-bestand"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
-#: plugins/printing/PageComponent.qml:32 plugin-strings.generated.js:234
+#: plugins/printing/PageComponent.qml:32 plugin-strings.generated.js:236
 msgid "Printing"
 msgstr "Afdrukken"
 
@@ -1570,10 +1589,6 @@ msgstr "Opdrachten"
 #: plugins/printing/printer-sub-pages/Status.qml:53
 msgid "Manage Print Jobs"
 msgstr "Afdrukopdrachten beheren"
-
-#: plugins/printing/printer-sub-pages/Status.qml:78
-msgid "Address"
-msgstr "Adres"
 
 #: plugins/printing/printer-sub-pages/Status.qml:84
 msgid "Model"
@@ -1719,19 +1734,19 @@ msgstr "De beveiligingshint kan niet worden ingesteld"
 msgid "Authentication token manipulation error"
 msgstr "Fout tijdens manipulatie van authenticatiemiddel"
 
-#: plugins/security-privacy/Location.qml:97
+#: plugins/security-privacy/Location.qml:96
 msgid "Let the device detect your location:"
 msgstr "Geef het apparaat toegang tot je locatie:"
 
-#: plugins/security-privacy/Location.qml:176
+#: plugins/security-privacy/Location.qml:175
 msgid "Using GPS only (less accurate)"
 msgstr "Via gps (minder nauwkeurig)"
 
-#: plugins/security-privacy/Location.qml:177
+#: plugins/security-privacy/Location.qml:176
 msgid "Using GPS"
 msgstr "Via gps"
 
-#: plugins/security-privacy/Location.qml:189
+#: plugins/security-privacy/Location.qml:188
 #, qt-format
 msgid ""
 "Using GPS, anonymized Wi-Fi and cellular network info.<br>By selecting this "
@@ -1741,7 +1756,7 @@ msgstr ""
 "optie kiest, ga je akkoord met de <a href='%1'>algemene voorwaarden van "
 "Nokia HERE</a>."
 
-#: plugins/security-privacy/Location.qml:190
+#: plugins/security-privacy/Location.qml:189
 #, qt-format
 msgid ""
 "Using GPS and anonymized Wi-Fi info.<br>By selecting this option you accept "
@@ -1750,11 +1765,11 @@ msgstr ""
 "Via gps en geanonimiseerde wifi-informatie.<br>Als je deze optie kiest, ga "
 "je akkoord met de <a href='%1'>algemene voorwaarden van Nokia HERE</a>."
 
-#: plugins/security-privacy/Location.qml:196
+#: plugins/security-privacy/Location.qml:195
 msgid "Not at all"
 msgstr "Niet gebruiken"
 
-#: plugins/security-privacy/Location.qml:213
+#: plugins/security-privacy/Location.qml:212
 msgid ""
 "Uses GPS to detect your rough location. When off, GPS turns off to save "
 "battery."
@@ -1762,7 +1777,7 @@ msgstr ""
 "Gps wordt gebruikt om je locatie bij benadering te bepalen. Schakel gps uit "
 "om het accuverbruik te verminderen."
 
-#: plugins/security-privacy/Location.qml:215
+#: plugins/security-privacy/Location.qml:214
 msgid ""
 "Uses Wi-Fi and GPS to detect your rough location. Turning off location "
 "detection saves battery."
@@ -1770,7 +1785,7 @@ msgstr ""
 "Gps en wifi worden gebruikt om je locatie bij benadering te bepalen. Schakel "
 "locatiebepaling uit om het accuverbruik te verminderen."
 
-#: plugins/security-privacy/Location.qml:217
+#: plugins/security-privacy/Location.qml:216
 msgid ""
 "Uses Wi-Fi (currently off) and GPS to detect your rough location. Turning "
 "off location detection saves battery."
@@ -1778,7 +1793,7 @@ msgstr ""
 "Gps en wifi (momenteel uit) worden gebruikt om je locatie bij benadering te "
 "bepalen. Schakel locatiebepaling uit om het accuverbruik te verminderen."
 
-#: plugins/security-privacy/Location.qml:219
+#: plugins/security-privacy/Location.qml:218
 msgid ""
 "Uses Wi-Fi, cell tower locations, and GPS to detect your rough location. "
 "Turning off location detection saves battery."
@@ -1786,7 +1801,7 @@ msgstr ""
 "Gps, wifi en mobiele zendmasten worden gebruikt om je locatie bij benadering "
 "te bepalen. Schakel locatiebepaling uit om het accuverbruik te verminderen."
 
-#: plugins/security-privacy/Location.qml:221
+#: plugins/security-privacy/Location.qml:220
 msgid ""
 "Uses Wi-Fi, cell tower locations (no current cellular connection), and GPS "
 "to detect your rough location. Turning off location detection saves battery."
@@ -1795,7 +1810,7 @@ msgstr ""
 "gebruikt om je locatie bij benadering te bepalen. Schakel locatiebepaling "
 "uit om het accuverbruik te verminderen."
 
-#: plugins/security-privacy/Location.qml:223
+#: plugins/security-privacy/Location.qml:222
 msgid ""
 "Uses Wi-Fi (currently off), cell tower locations, and GPS to detect your "
 "rough location. Turning off location detection saves battery."
@@ -1804,7 +1819,7 @@ msgstr ""
 "locatie bij benadering te bepalen. Schakel locatiebepaling uit om het "
 "accuverbruik te verminderen."
 
-#: plugins/security-privacy/Location.qml:225
+#: plugins/security-privacy/Location.qml:224
 msgid ""
 "Uses Wi-Fi (currently off), cell tower locations (no current cellular "
 "connection), and GPS to detect your rough location. Turning off location "
@@ -1814,11 +1829,11 @@ msgstr ""
 "en gps worden gebruikt om je locatie bij benadering te bepalen. Schakel "
 "locatiebepaling uit om het accuverbruik te verminderen."
 
-#: plugins/security-privacy/Location.qml:232
+#: plugins/security-privacy/Location.qml:231
 msgid "Let apps access this location:"
 msgstr "Geef apps toegang tot deze locatie:"
 
-#: plugins/security-privacy/Location.qml:255
+#: plugins/security-privacy/Location.qml:254
 msgid "None requested"
 msgstr "Geen aanvragen"
 
@@ -1852,42 +1867,42 @@ msgid "Select pin code prompt:"
 msgstr "Kies een pincodemethode:"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
-#: plugins/security-privacy/PageComponent.qml:39
-#: plugin-strings.generated.js:272
+#: plugins/security-privacy/PageComponent.qml:38
+#: plugin-strings.generated.js:274
 msgid "Security & Privacy"
 msgstr "Beveiliging en privacy"
 
-#: plugins/security-privacy/PageComponent.qml:125
+#: plugins/security-privacy/PageComponent.qml:124
 #: plugins/wifi/OtherNetwork.qml:305
 msgid "Security"
 msgstr "Beveiliging"
 
-#: plugins/security-privacy/PageComponent.qml:131
-#: plugins/security-privacy/PhoneLocking.qml:33
+#: plugins/security-privacy/PageComponent.qml:130
+#: plugins/security-privacy/PhoneLocking.qml:32
 msgid "Locking and unlocking"
 msgstr "Vergrendelen en ontgrendelen"
 
-#: plugins/security-privacy/PageComponent.qml:141
-#: plugins/security-privacy/SimPin.qml:37
-#: plugins/security-privacy/SimPin.qml:398
+#: plugins/security-privacy/PageComponent.qml:140
+#: plugins/security-privacy/SimPin.qml:36
+#: plugins/security-privacy/SimPin.qml:397
 msgid "SIM PIN"
 msgstr "Simkaartpincode"
 
-#: plugins/security-privacy/PageComponent.qml:144
-#: plugins/security-privacy/PageComponent.qml:216
+#: plugins/security-privacy/PageComponent.qml:143
+#: plugins/security-privacy/PageComponent.qml:215
 msgid "On"
 msgstr "Aan"
 
-#: plugins/security-privacy/PageComponent.qml:148
-#: plugins/security-privacy/PageComponent.qml:216
+#: plugins/security-privacy/PageComponent.qml:147
+#: plugins/security-privacy/PageComponent.qml:215
 msgid "Off"
 msgstr "Uit"
 
-#: plugins/security-privacy/PageComponent.qml:155
+#: plugins/security-privacy/PageComponent.qml:154
 msgid "Encryption"
 msgstr "Versleuteling"
 
-#: plugins/security-privacy/PageComponent.qml:165
+#: plugins/security-privacy/PageComponent.qml:164
 msgid ""
 "Encryption protects against access to phone data when the phone is connected "
 "to a PC or other device."
@@ -1895,221 +1910,221 @@ msgstr ""
 "Versleuteling beschermt je telefoongegevens tegen ongewenste toegang als je "
 "telefoon verbonden is met een pc of ander apparaat."
 
-#: plugins/security-privacy/PageComponent.qml:170
+#: plugins/security-privacy/PageComponent.qml:169
 msgid "Privacy"
 msgstr "Privacy"
 
-#: plugins/security-privacy/PageComponent.qml:174
+#: plugins/security-privacy/PageComponent.qml:173
 msgid "Stats on welcome screen"
 msgstr "Statistieken op welkomstscherm"
 
-#: plugins/security-privacy/PageComponent.qml:184
+#: plugins/security-privacy/PageComponent.qml:183
 msgid "Messages on welcome screen"
 msgstr "Berichten op welkomstscherm"
 
-#: plugins/security-privacy/PageComponent.qml:227
-#: plugins/security-privacy/AppAccess.qml:30
+#: plugins/security-privacy/PageComponent.qml:226
+#: plugins/security-privacy/AppAccess.qml:29
 msgid "App permissions"
 msgstr "App-bevoegdheden"
 
-#: plugins/security-privacy/AppAccess.qml:70
+#: plugins/security-privacy/AppAccess.qml:69
 msgid "Apps that you have granted access to:"
 msgstr "Apps die toegang hebben gekregen tot:"
 
-#: plugins/security-privacy/AppAccess.qml:103
+#: plugins/security-privacy/AppAccess.qml:102
 #, qt-format
 msgid "%1/%2"
 msgstr "%1/%2"
 
-#: plugins/security-privacy/AppAccess.qml:104
+#: plugins/security-privacy/AppAccess.qml:103
 msgid "0"
 msgstr "0"
 
-#: plugins/security-privacy/AppAccess.qml:119
+#: plugins/security-privacy/AppAccess.qml:118
 msgid "Apps may also request access to online accounts."
 msgstr "Apps kunnen ook toegang vragen tot je online-account(s)."
 
-#: plugins/security-privacy/AppAccess.qml:124
+#: plugins/security-privacy/AppAccess.qml:123
 msgid "Online Accounts…"
 msgstr "Online-accounts…"
 
-#: plugins/security-privacy/LockSecurity.qml:137
-#: plugins/security-privacy/LockSecurity.qml:516
+#: plugins/security-privacy/LockSecurity.qml:136
+#: plugins/security-privacy/LockSecurity.qml:515
 msgid "Change passcode…"
 msgstr "Toegangscode wijzigen…"
 
-#: plugins/security-privacy/LockSecurity.qml:139
-#: plugins/security-privacy/LockSecurity.qml:517
+#: plugins/security-privacy/LockSecurity.qml:138
+#: plugins/security-privacy/LockSecurity.qml:516
 msgid "Change passphrase…"
 msgstr "Wachtwoordzin wijzigen…"
 
-#: plugins/security-privacy/LockSecurity.qml:146
+#: plugins/security-privacy/LockSecurity.qml:145
 msgid "Switch to swipe"
 msgstr "Vegen om te ontgrendelen"
 
-#: plugins/security-privacy/LockSecurity.qml:148
+#: plugins/security-privacy/LockSecurity.qml:147
 msgid "Switch to passcode"
 msgstr "Toegangscode om te ontgrendelen"
 
-#: plugins/security-privacy/LockSecurity.qml:150
+#: plugins/security-privacy/LockSecurity.qml:149
 msgid "Switch to passphrase"
 msgstr "Wachtwoordzin om te ontgrendelen"
 
-#: plugins/security-privacy/LockSecurity.qml:159
+#: plugins/security-privacy/LockSecurity.qml:158
 msgid "Existing passcode"
 msgstr "Huidige toegangscode"
 
-#: plugins/security-privacy/LockSecurity.qml:161
+#: plugins/security-privacy/LockSecurity.qml:160
 msgid "Existing passphrase"
 msgstr "Huidige wachtwoordzin"
 
-#: plugins/security-privacy/LockSecurity.qml:231
+#: plugins/security-privacy/LockSecurity.qml:230
 msgid "Choose passcode"
 msgstr "Kies een toegangscode"
 
-#: plugins/security-privacy/LockSecurity.qml:233
+#: plugins/security-privacy/LockSecurity.qml:232
 msgid "Choose passphrase"
 msgstr "Kies een wachtwoordzin"
 
-#: plugins/security-privacy/LockSecurity.qml:291
+#: plugins/security-privacy/LockSecurity.qml:290
 msgid "Confirm passcode"
 msgstr "Toegangscode bevestigen"
 
-#: plugins/security-privacy/LockSecurity.qml:293
+#: plugins/security-privacy/LockSecurity.qml:292
 msgid "Confirm passphrase"
 msgstr "Wachtwoordzin bevestigen"
 
-#: plugins/security-privacy/LockSecurity.qml:348
+#: plugins/security-privacy/LockSecurity.qml:347
 msgid "Those passcodes don't match. Try again."
 msgstr "De toegangscodes komen niet overeen. Probeer het opnieuw."
 
-#: plugins/security-privacy/LockSecurity.qml:351
+#: plugins/security-privacy/LockSecurity.qml:350
 msgid "Those passphrases don't match. Try again."
 msgstr "De wachtwoordzinnen komen niet overeen. Probeer het opnieuw."
 
-#: plugins/security-privacy/LockSecurity.qml:381
+#: plugins/security-privacy/LockSecurity.qml:380
 msgid "Unset"
 msgstr "Niet ingesteld"
 
-#: plugins/security-privacy/LockSecurity.qml:480
+#: plugins/security-privacy/LockSecurity.qml:479
 msgid "Unlock the device using:"
 msgstr "Apparaat ontgrendelen middels:"
 
-#: plugins/security-privacy/LockSecurity.qml:487
+#: plugins/security-privacy/LockSecurity.qml:486
 msgid "Swipe (no security)"
 msgstr "Vegen (onbeveiligd)"
 
-#: plugins/security-privacy/LockSecurity.qml:488
+#: plugins/security-privacy/LockSecurity.qml:487
 msgid "Passcode..."
 msgstr "Toegangscode…"
 
-#: plugins/security-privacy/LockSecurity.qml:489
+#: plugins/security-privacy/LockSecurity.qml:488
 msgid "Passphrase..."
 msgstr "Wachtwoordzin…"
 
-#: plugins/security-privacy/LockSecurity.qml:538
+#: plugins/security-privacy/LockSecurity.qml:537
 msgid "Biometrics:"
 msgstr "Biometrie:"
 
-#: plugins/security-privacy/LockSecurity.qml:543
-#: plugins/security-privacy/PhoneLocking.qml:64
+#: plugins/security-privacy/LockSecurity.qml:542
+#: plugins/security-privacy/PhoneLocking.qml:63
 msgid "Fingerprint"
 msgstr "Vingerafdruk"
 
-#: plugins/security-privacy/LockSecurity.qml:546
+#: plugins/security-privacy/LockSecurity.qml:545
 msgid "No fingerprints set"
 msgstr "Er is geen vingerafdruk ingesteld"
 
-#: plugins/security-privacy/LockSecurity.qml:563
+#: plugins/security-privacy/LockSecurity.qml:562
 msgid "Fingerprint can only be used with passcode or password unlock method"
 msgstr ""
 "Vingerafdruk kan alleen worden gebruikt in combinatie met een wachtwoord of "
 "toegangscode"
 
-#: plugins/security-privacy/LockSecurity.qml:567
+#: plugins/security-privacy/LockSecurity.qml:566
 msgid "Fingerprint ID"
 msgstr "Vingerafdruk"
 
-#: plugins/security-privacy/here-terms.qml:25
+#: plugins/security-privacy/here-terms.qml:24
 msgid "Nokia HERE"
 msgstr "Nokia HERE"
 
-#: plugins/security-privacy/SimPin.qml:48
+#: plugins/security-privacy/SimPin.qml:47
 msgid "Change SIM PIN"
 msgstr "Simpincode wijzigen"
 
-#: plugins/security-privacy/SimPin.qml:53
-#: plugins/security-privacy/SimPin.qml:219
+#: plugins/security-privacy/SimPin.qml:52
+#: plugins/security-privacy/SimPin.qml:218
 #, qt-format
 msgid "Incorrect PIN. %1 attempt remaining."
 msgid_plural "Incorrect PIN. %1 attempts remaining."
 msgstr[0] "Onjuiste pincode - nog %1 poging."
 msgstr[1] "Onjuiste pincode - nog %1 pogingen."
 
-#: plugins/security-privacy/SimPin.qml:58
-#: plugins/security-privacy/SimPin.qml:120
-#: plugins/security-privacy/SimPin.qml:224
-#: plugins/security-privacy/SimPin.qml:297
+#: plugins/security-privacy/SimPin.qml:57
+#: plugins/security-privacy/SimPin.qml:119
+#: plugins/security-privacy/SimPin.qml:223
+#: plugins/security-privacy/SimPin.qml:296
 msgid "No more attempts allowed"
 msgstr "Geen pogingen meer toegestaan"
 
-#: plugins/security-privacy/SimPin.qml:93
+#: plugins/security-privacy/SimPin.qml:92
 msgid "Current PIN:"
 msgstr "Huidige pincode:"
 
-#: plugins/security-privacy/SimPin.qml:115
-#: plugins/security-privacy/SimPin.qml:292
+#: plugins/security-privacy/SimPin.qml:114
+#: plugins/security-privacy/SimPin.qml:291
 #, qt-format
 msgid "%1 attempt allowed."
 msgid_plural "%1 attempts allowed."
 msgstr[0] "%1 poging toegestaan."
 msgstr[1] "%1 pogingen toegestaan."
 
-#: plugins/security-privacy/SimPin.qml:135
+#: plugins/security-privacy/SimPin.qml:134
 msgid "Choose new PIN:"
 msgstr "Voer een nieuwe pincode in:"
 
-#: plugins/security-privacy/SimPin.qml:146
+#: plugins/security-privacy/SimPin.qml:145
 msgid "Confirm new PIN:"
 msgstr "Bevestig de nieuwe pincode:"
 
-#: plugins/security-privacy/SimPin.qml:168
+#: plugins/security-privacy/SimPin.qml:167
 msgid "PINs don't match. Try again."
 msgstr "De pincodes komen niet overeen. Probeer het opnieuw."
 
-#: plugins/security-privacy/SimPin.qml:213
+#: plugins/security-privacy/SimPin.qml:212
 msgid "Enter SIM PIN"
 msgstr "Voer de simpincode in"
 
-#: plugins/security-privacy/SimPin.qml:214
+#: plugins/security-privacy/SimPin.qml:213
 msgid "Enter Previous SIM PIN"
 msgstr "Voer de oude simpincode in"
 
-#: plugins/security-privacy/SimPin.qml:334
+#: plugins/security-privacy/SimPin.qml:333
 msgid "Unlock"
 msgstr "Ontgrendelen"
 
-#: plugins/security-privacy/SimPin.qml:334
+#: plugins/security-privacy/SimPin.qml:333
 msgid "Lock"
 msgstr "Vergrendelen"
 
-#: plugins/security-privacy/SimPin.qml:413
+#: plugins/security-privacy/SimPin.qml:412
 msgid "Unlocked"
 msgstr "Deblokkeren"
 
-#: plugins/security-privacy/SimPin.qml:416
+#: plugins/security-privacy/SimPin.qml:415
 msgid "Change PIN…"
 msgstr "Pincode wijzigen…"
 
-#: plugins/security-privacy/SimPin.qml:427
+#: plugins/security-privacy/SimPin.qml:426
 msgid "Locked"
 msgstr "Geblokkeerd"
 
-#: plugins/security-privacy/SimPin.qml:431
+#: plugins/security-privacy/SimPin.qml:430
 msgid "Unlock…"
 msgstr "Deblokkeren…"
 
-#: plugins/security-privacy/SimPin.qml:445
+#: plugins/security-privacy/SimPin.qml:444
 msgid ""
 "When a SIM PIN is set, it must be entered to access cellular services after "
 "restarting the device or swapping the SIM."
@@ -2118,47 +2133,47 @@ msgstr ""
 "het herstarten of verwisselen van de simkaart, om gebruik te kunnen maken "
 "van mobiele diensten."
 
-#: plugins/security-privacy/SimPin.qml:449
+#: plugins/security-privacy/SimPin.qml:448
 msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
 msgstr ""
 "Als je meermaals een onjuiste pincode invoert, kan de simkaart mogelijk "
 "definitief geblokkeerd worden."
 
-#: plugins/security-privacy/PhoneLocking.qml:62
+#: plugins/security-privacy/PhoneLocking.qml:61
 msgid "Passcode"
 msgstr "Toegangscode"
 
-#: plugins/security-privacy/PhoneLocking.qml:63
+#: plugins/security-privacy/PhoneLocking.qml:62
 msgid "Passphrase"
 msgstr "Wachtwoordzin"
 
-#: plugins/security-privacy/PhoneLocking.qml:128
+#: plugins/security-privacy/PhoneLocking.qml:127
 msgid "Sleep locks immediately"
 msgstr "Slaapstand vergrendelt meteen"
 
-#: plugins/security-privacy/PhoneLocking.qml:134
+#: plugins/security-privacy/PhoneLocking.qml:133
 msgid "When locked:"
 msgstr "Op vergrendelscherm:"
 
-#: plugins/security-privacy/PhoneLocking.qml:140
+#: plugins/security-privacy/PhoneLocking.qml:139
 msgid "Allow Launcher"
 msgstr "Starter tonen"
 
-#: plugins/security-privacy/PhoneLocking.qml:154
+#: plugins/security-privacy/PhoneLocking.qml:153
 msgid "Allow quick settings"
 msgstr "Snelle instellingen tonen"
 
-#: plugins/security-privacy/PhoneLocking.qml:168
+#: plugins/security-privacy/PhoneLocking.qml:167
 msgid "Hide notifications content"
 msgstr "Meldingsinhoud verbergen"
 
-#: plugins/security-privacy/PhoneLocking.qml:183
+#: plugins/security-privacy/PhoneLocking.qml:182
 msgid "Turn on lock security to restrict access when the device is locked."
 msgstr ""
 "Schakel vergrendelbeveiliging in om toegang tot het apparaat te blokkeren "
 "als het vergrendeld is."
 
-#: plugins/security-privacy/PhoneLocking.qml:184
+#: plugins/security-privacy/PhoneLocking.qml:183
 msgid "Other apps and functions will prompt you to unlock."
 msgstr "Andere apps en functies zullen je vragen om ontgrendeling."
 
@@ -2171,12 +2186,12 @@ msgid "Set the time zone:"
 msgstr "Stel de tijdzone in:"
 
 #: plugins/time-date/ChooseTimeZone.qml:51
-#: plugins/time-date/PageComponent.qml:85
+#: plugins/time-date/PageComponent.qml:91
 msgid "Automatically"
 msgstr "Automatisch"
 
 #: plugins/time-date/ChooseTimeZone.qml:51
-#: plugins/time-date/PageComponent.qml:85
+#: plugins/time-date/PageComponent.qml:91
 msgid "Manually"
 msgstr "Handmatig"
 
@@ -2189,17 +2204,39 @@ msgid "No matching place"
 msgstr "Er is geen locatie gevonden"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
-#: plugins/time-date/PageComponent.qml:31 plugin-strings.generated.js:314
+#: plugins/time-date/PageComponent.qml:32 plugin-strings.generated.js:316
 msgid "Time and Date"
 msgstr "Datum en tijd"
 
-#: plugins/time-date/PageComponent.qml:64
+#: plugins/time-date/PageComponent.qml:70
 msgid "Time zone:"
 msgstr "Tijdzone:"
 
-#: plugins/time-date/PageComponent.qml:79
+#: plugins/time-date/PageComponent.qml:85
 msgid "Set the time and date:"
 msgstr "Stel de datum en tijd in:"
+
+#: plugins/time-date/PageComponent.qml:143
+#, fuzzy
+#| msgid "Show battery percentage in indicator"
+msgid "Show in indicator:"
+msgstr "Accupercentage op indicator tonen"
+
+#: plugins/time-date/PageComponent.qml:149
+msgid "Calendar"
+msgstr ""
+
+#: plugins/time-date/PageComponent.qml:164
+msgid "Show week numbers"
+msgstr ""
+
+#: plugins/time-date/PageComponent.qml:181
+msgid "Events"
+msgstr ""
+
+#: plugins/time-date/PageComponent.qml:196
+msgid "Include alarms"
+msgstr ""
 
 #: plugins/time-date/TimePicker.qml:26
 msgid "Set time & date"
@@ -2214,7 +2251,7 @@ msgid "Date"
 msgstr "Datum"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
-#: plugins/vpn/PageComponent.qml:31 plugin-strings.generated.js:324
+#: plugins/vpn/PageComponent.qml:31 plugin-strings.generated.js:340
 msgid "VPN"
 msgstr "Vpn"
 
@@ -2609,303 +2646,310 @@ msgid "about"
 msgstr "over"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#: plugin-strings.generated.js:6
+#, fuzzy
+#| msgid "System"
+msgid "system"
+msgstr "Systeemthema"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
-#: plugin-strings.generated.js:6 plugin-strings.generated.js:82
+#: plugin-strings.generated.js:8 plugin-strings.generated.js:84
 msgid "device"
 msgstr "apparaat"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
-#: plugin-strings.generated.js:8
+#: plugin-strings.generated.js:10
 msgid "info"
 msgstr "informatie"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
-#: plugin-strings.generated.js:10
+#: plugin-strings.generated.js:12
 msgid "phone"
 msgstr "telefoon"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
-#: plugin-strings.generated.js:12
+#: plugin-strings.generated.js:14
 msgid "number"
 msgstr "nummer"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
-#: plugin-strings.generated.js:14
+#: plugin-strings.generated.js:16
 msgid "imei"
 msgstr "imei"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
-#: plugin-strings.generated.js:16
+#: plugin-strings.generated.js:18
 msgid "serial"
 msgstr "serienummer"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:18 plugin-strings.generated.js:338
-#: plugin-strings.generated.js:360
+#: plugin-strings.generated.js:20 plugin-strings.generated.js:354
+#: plugin-strings.generated.js:376
 msgid "address"
 msgstr "adres"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
-#: plugin-strings.generated.js:20
+#: plugin-strings.generated.js:22
 msgid "mac"
 msgstr "mac-adres"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
-#: plugin-strings.generated.js:22
+#: plugin-strings.generated.js:24
 msgid "licenses"
 msgstr "licenties"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
-#: plugin-strings.generated.js:24
+#: plugin-strings.generated.js:26
 msgid "developer"
 msgstr "ontwikkelaar"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
-#: plugin-strings.generated.js:26 plugin-strings.generated.js:200
+#: plugin-strings.generated.js:28 plugin-strings.generated.js:202
 msgid "software"
 msgstr "software"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
-#: plugin-strings.generated.js:28
+#: plugin-strings.generated.js:30
 msgid "storage"
 msgstr "opslag"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
-#: plugin-strings.generated.js:30
+#: plugin-strings.generated.js:32
 msgid "disk"
 msgstr "schijf"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
-#: plugin-strings.generated.js:32
+#: plugin-strings.generated.js:34
 msgid "space"
 msgstr "ruimte"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
-#: plugin-strings.generated.js:34
+#: plugin-strings.generated.js:36
 msgid "version"
 msgstr "versie"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
-#: plugin-strings.generated.js:36
+#: plugin-strings.generated.js:38
 msgid "revision"
 msgstr "revisie"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the launcher plugin which is used while searching
-#: plugin-strings.generated.js:40 plugin-strings.generated.js:172
+#: plugin-strings.generated.js:42 plugin-strings.generated.js:174
 msgid "appearance"
 msgstr "uiterlijk"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
-#: plugin-strings.generated.js:42
+#: plugin-strings.generated.js:44
 msgid "background"
 msgstr "achtergrond"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
-#: plugin-strings.generated.js:44
+#: plugin-strings.generated.js:46
 msgid "wallpaper"
 msgstr "achtergrond"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
-#: plugin-strings.generated.js:46
+#: plugin-strings.generated.js:48
 msgid "art"
 msgstr "kunst"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
-#: plugin-strings.generated.js:48
+#: plugin-strings.generated.js:50
 msgid "photo"
 msgstr "foto"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
-#: plugin-strings.generated.js:50
+#: plugin-strings.generated.js:52
 msgid "picture"
 msgstr "foto"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
-#: plugin-strings.generated.js:52
+#: plugin-strings.generated.js:54
 msgid "image"
 msgstr "afbeelding"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
-#: plugin-strings.generated.js:54
+#: plugin-strings.generated.js:56
 msgid "theme"
 msgstr "thema"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
-#: plugin-strings.generated.js:56
+#: plugin-strings.generated.js:58
 msgid "dark"
 msgstr "donker"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
-#: plugin-strings.generated.js:60
+#: plugin-strings.generated.js:62
 msgid "battery"
 msgstr "accu"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
-#: plugin-strings.generated.js:62
+#: plugin-strings.generated.js:64
 msgid "power"
 msgstr "energie"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
-#: plugin-strings.generated.js:64
+#: plugin-strings.generated.js:66
 msgid "charge"
 msgstr "opladen"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
-#: plugin-strings.generated.js:66
+#: plugin-strings.generated.js:68
 msgid "idle"
 msgstr "inactief"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
-#: plugin-strings.generated.js:68 plugin-strings.generated.js:228
-#: plugin-strings.generated.js:278
+#: plugin-strings.generated.js:70 plugin-strings.generated.js:230
+#: plugin-strings.generated.js:280
 msgid "lock"
 msgstr "vergrendelen"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
-#: plugin-strings.generated.js:70
+#: plugin-strings.generated.js:72
 msgid "disable"
 msgstr "uitschakelen"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
-#: plugin-strings.generated.js:72
+#: plugin-strings.generated.js:74
 msgid "enable"
 msgstr "inschakelen"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
-#: plugin-strings.generated.js:76
+#: plugin-strings.generated.js:78
 msgid "bluetooth"
 msgstr "bluetooth"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
-#: plugin-strings.generated.js:78
+#: plugin-strings.generated.js:80
 msgid "headset"
 msgstr "headset"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
-#: plugin-strings.generated.js:80
+#: plugin-strings.generated.js:82
 msgid "pair"
 msgstr "koppelen"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
-#: plugin-strings.generated.js:84
+#: plugin-strings.generated.js:86
 msgid "discover"
 msgstr "ontdekken"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
-#: plugin-strings.generated.js:86
+#: plugin-strings.generated.js:88
 msgid "car"
 msgstr "auto"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
-#: plugin-strings.generated.js:88
+#: plugin-strings.generated.js:90
 msgid "handsfree"
 msgstr "handsfree"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:90 plugin-strings.generated.js:346
+#: plugin-strings.generated.js:92 plugin-strings.generated.js:362
 msgid "wireless"
 msgstr "draadloos"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:92 plugin-strings.generated.js:328
-#: plugin-strings.generated.js:352
+#: plugin-strings.generated.js:94 plugin-strings.generated.js:344
+#: plugin-strings.generated.js:368
 msgid "connect"
 msgstr "verbinden"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:94 plugin-strings.generated.js:330
-#: plugin-strings.generated.js:354
+#: plugin-strings.generated.js:96 plugin-strings.generated.js:346
+#: plugin-strings.generated.js:370
 msgid "disconnect"
 msgstr "verbinding verbreken"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
-#: plugin-strings.generated.js:96
+#: plugin-strings.generated.js:98
 msgid "stereo"
 msgstr "stereo"
 
 #. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
-#: plugin-strings.generated.js:100
+#: plugin-strings.generated.js:102
 msgid "brightness"
 msgstr "helderheid"
 
 #. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
-#: plugin-strings.generated.js:102 plugin-strings.generated.js:162
+#: plugin-strings.generated.js:104 plugin-strings.generated.js:164
 msgid "display"
 msgstr "scherm"
 
 #. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
-#: plugin-strings.generated.js:104 plugin-strings.generated.js:230
+#: plugin-strings.generated.js:106 plugin-strings.generated.js:232
 msgid "screen"
 msgstr "scherm"
 
 #. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
-#: plugin-strings.generated.js:106 plugin-strings.generated.js:150
-#: plugin-strings.generated.js:322
+#: plugin-strings.generated.js:108 plugin-strings.generated.js:152
+#: plugin-strings.generated.js:324
 msgid "automatic"
 msgstr "automatisch"
 
 #. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
-#: plugin-strings.generated.js:108
+#: plugin-strings.generated.js:110
 msgid "adjust"
 msgstr "bijstellen"
 
 #. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
-#: plugin-strings.generated.js:110
+#: plugin-strings.generated.js:112
 msgid "Example"
 msgstr "Voorbeeld"
 
 #. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
-#: plugin-strings.generated.js:112
+#: plugin-strings.generated.js:114
 msgid "example"
 msgstr "voorbeeld"
 
 #. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
-#: plugin-strings.generated.js:114
+#: plugin-strings.generated.js:116
 msgid "test"
 msgstr "test"
 
 #. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
-#: plugin-strings.generated.js:116
+#: plugin-strings.generated.js:118
 msgid "sample"
 msgstr "voorbeeld"
 
 #. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
-#: plugin-strings.generated.js:118
+#: plugin-strings.generated.js:120
 msgid "Flight Mode"
 msgstr "Vliegtuigstand"
 
 #. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
-#: plugin-strings.generated.js:120
+#: plugin-strings.generated.js:122
 msgid "flight"
 msgstr "vlucht"
 
 #. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
-#: plugin-strings.generated.js:122
+#: plugin-strings.generated.js:124
 msgid "plane"
 msgstr "vliegtuig"
 
 #. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
-#: plugin-strings.generated.js:124
+#: plugin-strings.generated.js:126
 msgid "offline"
 msgstr "offline"
 
 #. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
-#: plugin-strings.generated.js:126
+#: plugin-strings.generated.js:128
 msgid "airplane"
 msgstr "vliegtuig"
 
@@ -2913,423 +2957,461 @@ msgstr "vliegtuig"
 #. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:128 plugin-strings.generated.js:136
-#: plugin-strings.generated.js:326 plugin-strings.generated.js:344
+#: plugin-strings.generated.js:130 plugin-strings.generated.js:138
+#: plugin-strings.generated.js:342 plugin-strings.generated.js:360
 msgid "network"
 msgstr "netwerk"
 
 #. TRANSLATORS: This is a keyword or name for the gestures plugin which is used while searching
-#: plugin-strings.generated.js:132
+#: plugin-strings.generated.js:134
 msgid "gestures"
 msgstr "gebaren"
 
 #. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
-#: plugin-strings.generated.js:138
+#: plugin-strings.generated.js:140
 msgid "hotspot"
 msgstr "hotspot"
 
 #. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
-#: plugin-strings.generated.js:140
+#. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
+#: plugin-strings.generated.js:142 plugin-strings.generated.js:338
 msgid "tethering"
 msgstr "tethering"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
-#: plugin-strings.generated.js:144
+#: plugin-strings.generated.js:146
 msgid "language"
 msgstr "taal"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:146 plugin-strings.generated.js:310
+#: plugin-strings.generated.js:148 plugin-strings.generated.js:312
 msgid "keyboard"
 msgstr "toetsenbord"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
-#: plugin-strings.generated.js:148
+#: plugin-strings.generated.js:150
 msgid "spellcheck"
 msgstr "spellingcontrole"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
-#: plugin-strings.generated.js:152
+#: plugin-strings.generated.js:154
 msgid "correct"
 msgstr "juist"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
-#: plugin-strings.generated.js:154
+#: plugin-strings.generated.js:156
 msgid "suggestions"
 msgstr "suggesties"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
-#: plugin-strings.generated.js:156
+#: plugin-strings.generated.js:158
 msgid "capitalization"
 msgstr "hoofdletters"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
-#: plugin-strings.generated.js:158
+#: plugin-strings.generated.js:160
 msgid "punctuation"
 msgstr "interpunctie"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
-#: plugin-strings.generated.js:160
+#: plugin-strings.generated.js:162
 msgid "layout"
 msgstr "indeling"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
-#: plugin-strings.generated.js:164
+#: plugin-strings.generated.js:166
 msgid "words"
 msgstr "woorden"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
-#: plugin-strings.generated.js:166
+#: plugin-strings.generated.js:168
 msgid "vibration"
 msgstr "trillen"
 
 #. TRANSLATORS: This is a keyword or name for the launcher plugin which is used while searching
-#: plugin-strings.generated.js:170
+#: plugin-strings.generated.js:172
 msgid "launcher"
 msgstr "starter"
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
-#: plugin-strings.generated.js:176
+#: plugin-strings.generated.js:178
 msgid "mouse"
 msgstr "muis"
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
-#: plugin-strings.generated.js:178
+#: plugin-strings.generated.js:180
 msgid "touchpad"
 msgstr "touchpad"
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
-#: plugin-strings.generated.js:180
+#: plugin-strings.generated.js:182
 msgid "tap"
 msgstr "tik"
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
-#: plugin-strings.generated.js:182
+#: plugin-strings.generated.js:184
 msgid "touch"
 msgstr "touch"
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
-#: plugin-strings.generated.js:184
+#: plugin-strings.generated.js:186
 msgid "click"
 msgstr "klikken"
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
-#: plugin-strings.generated.js:186
+#: plugin-strings.generated.js:188
 msgid "input"
 msgstr "invoer"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
-#: plugin-strings.generated.js:190
+#: plugin-strings.generated.js:192
 msgid "nfc"
 msgstr "nfc"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
-#: plugin-strings.generated.js:192
+#: plugin-strings.generated.js:194
 msgid "near"
 msgstr "near"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
-#: plugin-strings.generated.js:194
+#: plugin-strings.generated.js:196
 msgid "field"
 msgstr "field"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
-#: plugin-strings.generated.js:196
+#: plugin-strings.generated.js:198
 msgid "communication"
 msgstr "communicatie"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
-#: plugin-strings.generated.js:202
+#: plugin-strings.generated.js:204
 msgid "notifications"
 msgstr "meldingen"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
-#: plugin-strings.generated.js:204 plugin-strings.generated.js:232
+#: plugin-strings.generated.js:206 plugin-strings.generated.js:234
 msgid "apps"
 msgstr "apps"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
-#: plugin-strings.generated.js:206
+#: plugin-strings.generated.js:208
 msgid "authorize"
 msgstr "autoriseren"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
-#: plugin-strings.generated.js:208
+#: plugin-strings.generated.js:210
 msgid "alerts"
 msgstr "meldingen"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
-#: plugin-strings.generated.js:210
+#: plugin-strings.generated.js:212
 msgid "permissions"
 msgstr "bevoegdheden"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
-#: plugin-strings.generated.js:212
+#: plugin-strings.generated.js:214
 msgid "badges"
 msgstr "emblemen"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
-#: plugin-strings.generated.js:214
+#: plugin-strings.generated.js:216
 msgid "facebook"
 msgstr "facebook"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
-#: plugin-strings.generated.js:216
+#: plugin-strings.generated.js:218
 msgid "twitter"
 msgstr "twitter"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
-#: plugin-strings.generated.js:218
+#: plugin-strings.generated.js:220
 msgid "flickr"
 msgstr "flickr"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
-#: plugin-strings.generated.js:220
+#: plugin-strings.generated.js:222
 msgid "gmail"
 msgstr "gmail"
 
 #. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
-#: plugin-strings.generated.js:222
+#: plugin-strings.generated.js:224
 msgid "Rotation Lock"
 msgstr "Draaivergrendeling"
 
 #. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
-#: plugin-strings.generated.js:224
+#: plugin-strings.generated.js:226
 msgid "rotation"
 msgstr "draaiing"
 
 #. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
-#: plugin-strings.generated.js:226
+#: plugin-strings.generated.js:228
 msgid "orientation"
 msgstr "oriëntatie"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
-#: plugin-strings.generated.js:236
+#: plugin-strings.generated.js:238
 msgid "printer"
 msgstr "printer"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
-#: plugin-strings.generated.js:238
+#: plugin-strings.generated.js:240
 msgid "printers"
 msgstr "printers"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
-#: plugin-strings.generated.js:240
+#: plugin-strings.generated.js:242
 msgid "printing"
 msgstr "afdrukken"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
-#: plugin-strings.generated.js:242
+#: plugin-strings.generated.js:244
 msgid "pdf"
 msgstr "pdf"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
-#: plugin-strings.generated.js:244
+#: plugin-strings.generated.js:246
 msgid "ppd"
 msgstr "ppd"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
-#: plugin-strings.generated.js:246
+#: plugin-strings.generated.js:248
 msgid "collate"
 msgstr "samenvoegen"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
-#: plugin-strings.generated.js:248
+#: plugin-strings.generated.js:250
 msgid "copies"
 msgstr "kopieën"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
-#: plugin-strings.generated.js:250
+#: plugin-strings.generated.js:252
 msgid "colormodel"
 msgstr "kleurruimte"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
-#: plugin-strings.generated.js:252
+#: plugin-strings.generated.js:254
 msgid "greyscale"
 msgstr "grijswaarden"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
-#: plugin-strings.generated.js:254
+#: plugin-strings.generated.js:256
 msgid "color"
 msgstr "kleur"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
-#: plugin-strings.generated.js:256
+#: plugin-strings.generated.js:258
 msgid "laser"
 msgstr "laser"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
-#: plugin-strings.generated.js:258
+#: plugin-strings.generated.js:260
 msgid "ink"
 msgstr "inkt"
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
-#: plugin-strings.generated.js:260
+#: plugin-strings.generated.js:262
 msgid "Reset"
 msgstr "Standaardwaarden"
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
-#: plugin-strings.generated.js:262
+#: plugin-strings.generated.js:264
 msgid "reset"
 msgstr "standaardwaarden"
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
-#: plugin-strings.generated.js:264
+#: plugin-strings.generated.js:266
 msgid "erase"
 msgstr "wissen"
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
-#: plugin-strings.generated.js:266
+#: plugin-strings.generated.js:268
 msgid "factory"
 msgstr "fabriek"
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
-#: plugin-strings.generated.js:268
+#: plugin-strings.generated.js:270
 msgid "clear"
 msgstr "onbewolkt"
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
-#: plugin-strings.generated.js:270
+#: plugin-strings.generated.js:272
 msgid "restore"
 msgstr "herstellen"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
-#: plugin-strings.generated.js:274
+#: plugin-strings.generated.js:276
 msgid "security"
 msgstr "beveiliging"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
-#: plugin-strings.generated.js:276
+#: plugin-strings.generated.js:278
 msgid "privacy"
 msgstr "privacy"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
-#: plugin-strings.generated.js:280
+#: plugin-strings.generated.js:282
 msgid "sim"
 msgstr "simkaart"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
-#: plugin-strings.generated.js:282
+#: plugin-strings.generated.js:284
 msgid "pin"
 msgstr "pin"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
-#: plugin-strings.generated.js:284
+#: plugin-strings.generated.js:286
 msgid "code"
 msgstr "code"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
-#: plugin-strings.generated.js:286
+#: plugin-strings.generated.js:288
 msgid "password"
 msgstr "wachtwoord"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
-#: plugin-strings.generated.js:288
+#: plugin-strings.generated.js:290
 msgid "passphrase"
 msgstr "wachtwoordzin"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
-#: plugin-strings.generated.js:290
+#: plugin-strings.generated.js:292
 msgid "swipe"
 msgstr "vegen"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
-#: plugin-strings.generated.js:292
+#: plugin-strings.generated.js:294
 msgid "allow"
 msgstr "toestaan"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
-#: plugin-strings.generated.js:294
+#: plugin-strings.generated.js:296
 msgid "access"
 msgstr "toegang"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:298
+#: plugin-strings.generated.js:300
 msgid "sound"
 msgstr "geluid"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:300
+#: plugin-strings.generated.js:302
 msgid "silent"
 msgstr "stil"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:302
+#: plugin-strings.generated.js:304
 msgid "ringtone"
 msgstr "beltoon"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:304
+#: plugin-strings.generated.js:306
 msgid "vibrate"
 msgstr "trillen"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:306
+#: plugin-strings.generated.js:308
 msgid "dialpad"
 msgstr "toetsenblok"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:308
+#: plugin-strings.generated.js:310
 msgid "message"
 msgstr "bericht"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:312
+#: plugin-strings.generated.js:314
 msgid "volume"
 msgstr "volume"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
-#: plugin-strings.generated.js:316
+#: plugin-strings.generated.js:318
 msgid "time"
 msgstr "tijd"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
-#: plugin-strings.generated.js:318
+#: plugin-strings.generated.js:320
 msgid "date"
 msgstr "datum"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
-#: plugin-strings.generated.js:320
+#: plugin-strings.generated.js:322
 msgid "timezone"
 msgstr "tijdzone"
 
-#. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
+#: plugin-strings.generated.js:326
+msgid "USB"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
+#: plugin-strings.generated.js:328
+msgid "usb"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
+#: plugin-strings.generated.js:330
+msgid "adb"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:332
+#, fuzzy
+#| msgid "tap"
+msgid "mtp"
+msgstr "tik"
+
+#. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
+#: plugin-strings.generated.js:334
+msgid "rndis"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
+#: plugin-strings.generated.js:336
+#, fuzzy
+#| msgid "charge"
+msgid "charging"
+msgstr "opladen"
+
+#. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
+#: plugin-strings.generated.js:348
 msgid "vpn"
 msgstr "vpn"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
-#: plugin-strings.generated.js:334
+#: plugin-strings.generated.js:350
 msgid "openvpn"
 msgstr "openvpn"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:336 plugin-strings.generated.js:358
+#: plugin-strings.generated.js:352 plugin-strings.generated.js:374
 msgid "ip"
 msgstr "ip"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
-#: plugin-strings.generated.js:340
+#: plugin-strings.generated.js:356
 msgid "routing"
 msgstr "routering"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:348
+#: plugin-strings.generated.js:364
 msgid "wifi"
 msgstr "wifi"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:350
+#: plugin-strings.generated.js:366
 msgid "WiFi"
 msgstr "Wifi"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:356
+#: plugin-strings.generated.js:372
 msgid "hidden"
 msgstr "verborgen"
+
+#~ msgid "About"
+#~ msgstr "Over"
 
 #~ msgid "Apps that have requested access to your camera"
 #~ msgstr "Apps die toegang hebben gevraagd tot je camera"

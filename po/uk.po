@@ -8,11 +8,11 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-04-23 07:32+0000\n"
+"POT-Creation-Date: 2024-10-08 19:50+0000\n"
 "PO-Revision-Date: 2024-04-30 20:07+0000\n"
 "Last-Translator: Serhii Horichenko <m@sgg.im>\n"
-"Language-Team: Ukrainian <https://hosted.weblate.org/projects/lomiri/"
-"lomiri-system-settings/uk/>\n"
+"Language-Team: Ukrainian <https://hosted.weblate.org/projects/lomiri/lomiri-"
+"system-settings/uk/>\n"
 "Language: uk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -39,11 +39,11 @@ msgstr ""
 msgid "Can't pause current request (can't contact service)"
 msgstr "Не вдалося призупити поточний запит (не вдалося з’єднатися зі службою)"
 
-#: plugins/about/DevMode.qml:34 plugins/about/DevMode.qml:90
+#: plugins/about/DevMode.qml:34 plugins/about/DevMode.qml:86
 msgid "Developer Mode"
 msgstr "Режим розробника"
 
-#: plugins/about/DevMode.qml:83
+#: plugins/about/DevMode.qml:79
 msgid ""
 "In Developer Mode, anyone can access, change or delete anything on this "
 "device by connecting it to another device."
@@ -51,14 +51,14 @@ msgstr ""
 "У режимі розробника будь-хто може отримати доступ, змінити або видалити будь-"
 "що на цьому пристрої, під'єднавши його до іншого пристрою."
 
-#: plugins/about/DevMode.qml:108
+#: plugins/about/DevMode.qml:104
 msgid "You need a passcode or passphrase set to use Developer Mode."
 msgstr ""
 "Щоб скористатися режимо розробника, вам слід встановити код-пароль або "
 "просто пароль."
 
-#: plugins/about/DevMode.qml:115 plugins/security-privacy/LockSecurity.qml:38
-#: plugins/security-privacy/PhoneLocking.qml:67
+#: plugins/about/DevMode.qml:111 plugins/security-privacy/LockSecurity.qml:37
+#: plugins/security-privacy/PhoneLocking.qml:66
 msgid "Lock security"
 msgstr "Захист блокування"
 
@@ -68,15 +68,21 @@ msgstr "Вибачте, ці умови ліцензування не може �
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugins/about/PageComponent.qml:33 plugin-strings.generated.js:2
-msgid "About"
-msgstr "Про програму"
+#, fuzzy
+#| msgid "System art"
+msgid "System information"
+msgstr "Системне оформлення"
 
-#: plugins/about/PageComponent.qml:97
+#: plugins/about/PageComponent.qml:98
 msgid "Serial"
 msgstr "Серійний номер"
 
-#: plugins/about/PageComponent.qml:107 plugins/about/PageComponent.qml:108
-#: plugins/about/PageComponent.qml:119 plugins/bluetooth/DevicePage.qml:73
+#: plugins/about/PageComponent.qml:106
+msgid "Press to show"
+msgstr ""
+
+#: plugins/about/PageComponent.qml:115 plugins/about/PageComponent.qml:116
+#: plugins/about/PageComponent.qml:127 plugins/bluetooth/DevicePage.qml:73
 #: plugins/bluetooth/DevicePage.qml:82 plugins/bluetooth/DevicePage.qml:110
 #: plugins/printing/printer-sub-pages/Status.qml:50
 #: plugins/wifi/OtherNetwork.qml:316 plugins/wifi/OtherNetwork.qml:455
@@ -87,61 +93,61 @@ msgstr "Серійний номер"
 msgid "None"
 msgstr "Нічого"
 
-#: plugins/about/PageComponent.qml:128
+#: plugins/about/PageComponent.qml:136
 msgid "Wi-Fi address"
 msgstr "Адреса Wi-Fi"
 
-#: plugins/about/PageComponent.qml:136
+#: plugins/about/PageComponent.qml:144
 msgid "Bluetooth address"
 msgstr "Адреса Bluetooth"
 
-#: plugins/about/PageComponent.qml:147 plugins/about/Storage.qml:31
+#: plugins/about/PageComponent.qml:155 plugins/about/Storage.qml:31
 msgid "Storage"
 msgstr "Сховище даних"
 
 #. TRANSLATORS: that's the free disk space, indicated in the most appropriate storage unit
-#: plugins/about/PageComponent.qml:149
+#: plugins/about/PageComponent.qml:157
 #, qt-format
 msgid "%1 free"
 msgstr "Вільно %1"
 
-#: plugins/about/PageComponent.qml:156
+#: plugins/about/PageComponent.qml:164
 msgid "Software:"
 msgstr "Програмне забезпечення:"
 
-#: plugins/about/PageComponent.qml:168
+#: plugins/about/PageComponent.qml:176
 msgid "OS"
 msgstr "ОС"
 
-#: plugins/about/PageComponent.qml:180
+#: plugins/about/PageComponent.qml:188
 msgid "Last updated"
 msgstr "Востаннє оновлено"
 
-#: plugins/about/PageComponent.qml:182 plugins/battery/PageComponent.qml:351
+#: plugins/about/PageComponent.qml:190 plugins/battery/PageComponent.qml:351
 #: plugins/battery/PageComponent.qml:369 plugins/battery/SleepValues.qml:116
-#: plugins/security-privacy/PhoneLocking.qml:97
-#: plugins/security-privacy/PhoneLocking.qml:115
+#: plugins/security-privacy/PhoneLocking.qml:96
+#: plugins/security-privacy/PhoneLocking.qml:114
 #: plugins/wifi/NetworkDetails.qml:67
 msgid "Never"
 msgstr "Ніколи"
 
-#: plugins/about/PageComponent.qml:190
+#: plugins/about/PageComponent.qml:198
 msgid "Check for updates"
 msgstr "Перевірити наявність оновлень"
 
-#: plugins/about/PageComponent.qml:221
+#: plugins/about/PageComponent.qml:229
 msgid "Legal:"
 msgstr "Правовий статус:"
 
-#: plugins/about/PageComponent.qml:226 plugins/about/Software.qml:11
+#: plugins/about/PageComponent.qml:234 plugins/about/Software.qml:11
 msgid "Software licenses"
 msgstr "Ліцензування програмного забезпечення"
 
-#: plugins/about/PageComponent.qml:233
+#: plugins/about/PageComponent.qml:241
 msgid "Regulatory info"
 msgstr "Дані щодо обмежень"
 
-#: plugins/about/PageComponent.qml:240
+#: plugins/about/PageComponent.qml:248
 msgid "Developer mode"
 msgstr "Режим розробника"
 
@@ -269,9 +275,9 @@ msgstr "Невідомий заголовок"
 #: plugins/language/RebootNecessary.qml:48 plugins/printing/AddPrinter.qml:41
 #: plugins/reset/EraseEverything.qml:55 plugins/reset/ResetAllSettings.qml:39
 #: plugins/reset/ResetLauncherHome.qml:56
-#: plugins/security-privacy/LockSecurity.qml:365
-#: plugins/security-privacy/SimPin.qml:179
-#: plugins/security-privacy/SimPin.qml:318 plugins/time-date/TimePicker.qml:76
+#: plugins/security-privacy/LockSecurity.qml:364
+#: plugins/security-privacy/SimPin.qml:178
+#: plugins/security-privacy/SimPin.qml:317 plugins/time-date/TimePicker.qml:76
 #: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:887
 msgid "Cancel"
 msgstr "Скасувати"
@@ -298,7 +304,7 @@ msgid "Remove images…"
 msgstr "Вилучити зображення…"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
-#: plugins/background/MainPage.qml:37 plugin-strings.generated.js:38
+#: plugins/background/MainPage.qml:37 plugin-strings.generated.js:40
 msgid "Background & Appearance"
 msgstr "Тло та зовнішній вигляд"
 
@@ -307,37 +313,45 @@ msgid "Global theme settings:"
 msgstr "Глобальні налаштування теми:"
 
 #: plugins/background/MainPage.qml:101
-msgid "Enable dark mode"
+#, fuzzy
+#| msgid "Enable dark mode"
+msgid "Enable dark mode for the environment"
 msgstr "Увімкнути темний режим"
 
-#: plugins/background/MainPage.qml:110
+#: plugins/background/MainPage.qml:112
+#, fuzzy
+#| msgid "Enable dark mode"
+msgid "Enable dark mode for apps"
+msgstr "Увімкнути темний режим"
+
+#: plugins/background/MainPage.qml:121
 msgid ""
 "Note: You may have to restart the applications for the change to take effect."
 msgstr ""
 "Примітка: Можливо, вам доведеться перезапустити застосунки, щоб зміни набули "
 "чинності."
 
-#: plugins/background/MainPage.qml:116
+#: plugins/background/MainPage.qml:127
 msgid "Visual effects:"
 msgstr "Візуальні ефекти:"
 
-#: plugins/background/MainPage.qml:120
+#: plugins/background/MainPage.qml:131
 msgid "Enable blur effects"
 msgstr "Увімкнути ефекти розмиття"
 
-#: plugins/background/MainPage.qml:129
+#: plugins/background/MainPage.qml:140
 msgid "Background image:"
 msgstr "Фонове зображення:"
 
-#: plugins/background/MainPage.qml:140
+#: plugins/background/MainPage.qml:151
 msgid "System art"
 msgstr "Системне оформлення"
 
-#: plugins/background/MainPage.qml:154
+#: plugins/background/MainPage.qml:165
 msgid "Custom"
 msgstr "Своє значення"
 
-#: plugins/background/MainPage.qml:214
+#: plugins/background/MainPage.qml:225
 msgid "Choose application"
 msgstr "Виберіть програму"
 
@@ -346,7 +360,7 @@ msgid "Preview"
 msgstr "Перегляд"
 
 #: plugins/background/Preview.qml:58
-#: plugins/security-privacy/LockSecurity.qml:386
+#: plugins/security-privacy/LockSecurity.qml:385
 #: plugins/time-date/TimePicker.qml:85
 msgid "Set"
 msgstr "Встановити"
@@ -366,7 +380,7 @@ msgid "OK"
 msgstr "ОК"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
-#: plugins/battery/PageComponent.qml:35 plugin-strings.generated.js:58
+#: plugins/battery/PageComponent.qml:35 plugin-strings.generated.js:60
 msgid "Battery"
 msgstr "Акумулятор"
 
@@ -444,18 +458,18 @@ msgid "Display brightness"
 msgstr "Яскравість дисплея"
 
 #: plugins/battery/PageComponent.qml:346
-#: plugins/security-privacy/PhoneLocking.qml:91
+#: plugins/security-privacy/PhoneLocking.qml:90
 msgid "Lock when idle"
 msgstr "Блокування системи у режимі бездіяльності"
 
 #: plugins/battery/PageComponent.qml:346
-#: plugins/security-privacy/PhoneLocking.qml:92
+#: plugins/security-privacy/PhoneLocking.qml:91
 msgid "Sleep when idle"
 msgstr "Присипляння у режимі бездіяльності"
 
 #. TRANSLATORS: %1 is the number of seconds
 #: plugins/battery/PageComponent.qml:354
-#: plugins/security-privacy/PhoneLocking.qml:100
+#: plugins/security-privacy/PhoneLocking.qml:99
 #, qt-format
 msgid "After %1 second"
 msgid_plural "After %1 seconds"
@@ -469,8 +483,8 @@ msgstr[2] "Через %1 секунд"
 #: plugins/battery/SleepValues.qml:93 plugins/battery/SleepValues.qml:97
 #: plugins/battery/SleepValues.qml:101 plugins/battery/SleepValues.qml:105
 #: plugins/battery/SleepValues.qml:109 plugins/battery/SleepValues.qml:113
-#: plugins/security-privacy/PhoneLocking.qml:104
-#: plugins/security-privacy/PhoneLocking.qml:112
+#: plugins/security-privacy/PhoneLocking.qml:103
+#: plugins/security-privacy/PhoneLocking.qml:111
 #, qt-format
 msgid "After %1 minute"
 msgid_plural "After %1 minutes"
@@ -485,13 +499,13 @@ msgstr "Точка доступу Wi-Fi"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
 #: plugins/battery/PageComponent.qml:397 plugins/wifi/PageComponent.qml:28
-#: plugin-strings.generated.js:342
+#: plugin-strings.generated.js:358
 msgid "Wi-Fi"
 msgstr "Wi-Fi"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #: plugins/battery/PageComponent.qml:433 plugins/bluetooth/PageComponent.qml:33
-#: plugins/bluetooth/PageComponent.qml:235 plugin-strings.generated.js:74
+#: plugins/bluetooth/PageComponent.qml:235 plugin-strings.generated.js:76
 msgid "Bluetooth"
 msgstr "Bluetooth"
 
@@ -681,22 +695,27 @@ msgid "Status"
 msgstr "Стан"
 
 #: plugins/bluetooth/DevicePage.qml:128
+#: plugins/printing/printer-sub-pages/Status.qml:78
+msgid "Address"
+msgstr "Адреса"
+
+#: plugins/bluetooth/DevicePage.qml:132
 msgid "Signal Strength"
 msgstr "Потужність сигналу"
 
-#: plugins/bluetooth/DevicePage.qml:133
+#: plugins/bluetooth/DevicePage.qml:137
 msgid "Connect automatically when detected:"
 msgstr "З’єднуватися автоматично, якщо виявлено:"
 
-#: plugins/bluetooth/DevicePage.qml:150
+#: plugins/bluetooth/DevicePage.qml:154
 msgid "Disconnect"
 msgstr "Від'єднатися"
 
-#: plugins/bluetooth/DevicePage.qml:150 plugins/wifi/OtherNetwork.qml:903
+#: plugins/bluetooth/DevicePage.qml:154 plugins/wifi/OtherNetwork.qml:903
 msgid "Connect"
 msgstr "З’єднатися"
 
-#: plugins/bluetooth/DevicePage.qml:172
+#: plugins/bluetooth/DevicePage.qml:176
 msgid "Forget this device"
 msgstr "Забути про цей пристрій"
 
@@ -756,7 +775,7 @@ msgstr "Яскравість та Екран"
 #. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
 #: plugins/brightness/PageComponent.qml:35
 #: plugins/brightness/plugin/brightness-plugin.cpp:65
-#: plugin-strings.generated.js:98
+#: plugin-strings.generated.js:100
 msgid "Brightness"
 msgstr "Яскравість"
 
@@ -825,7 +844,7 @@ msgid "There was an unknown error connecting to %1."
 msgstr "Виникла невідома помилка при підключенні до %1."
 
 #. TRANSLATORS: This is a keyword or name for the gestures plugin which is used while searching
-#: plugins/gestures/PageComponent.qml:29 plugin-strings.generated.js:130
+#: plugins/gestures/PageComponent.qml:29 plugin-strings.generated.js:132
 msgid "Gestures"
 msgstr "Жести"
 
@@ -884,8 +903,8 @@ msgid "Starting the hotspot will turn on Wi-Fi."
 msgstr "Запуск точки доступу увімкне Wi-Fi."
 
 #: plugins/hotspot/HotspotSetup.qml:249
-#: plugins/security-privacy/LockSecurity.qml:384
-#: plugins/security-privacy/SimPin.qml:187
+#: plugins/security-privacy/LockSecurity.qml:383
+#: plugins/security-privacy/SimPin.qml:186
 msgid "Change"
 msgstr "Змінити"
 
@@ -895,7 +914,7 @@ msgstr "Почати"
 
 #. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
 #: plugins/hotspot/PageComponent.qml:33 plugins/hotspot/PageComponent.qml:85
-#: plugin-strings.generated.js:134
+#: plugin-strings.generated.js:136
 msgid "Hotspot"
 msgstr "Точка"
 
@@ -965,7 +984,7 @@ msgid "All layouts available:"
 msgstr "Усі доступні розкладки:"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
-#: plugins/language/PageComponent.qml:37 plugin-strings.generated.js:142
+#: plugins/language/PageComponent.qml:37 plugin-strings.generated.js:144
 msgid "Language & Text"
 msgstr "Мова і текст"
 
@@ -1100,7 +1119,7 @@ msgid "All languages available:"
 msgstr "Усі доступні мови:"
 
 #. TRANSLATORS: This is a keyword or name for the launcher plugin which is used while searching
-#: plugins/launcher/PageComponent.qml:31 plugin-strings.generated.js:168
+#: plugins/launcher/PageComponent.qml:31 plugin-strings.generated.js:170
 msgid "Desktop & Launcher"
 msgstr "Робочий стіл та запускач програм"
 
@@ -1190,7 +1209,7 @@ msgstr ""
 "Переконайтеся, що він знаходиться поруч із пристроєм і батарея заряджена."
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
-#: plugins/mouse/PageComponent.qml:29 plugin-strings.generated.js:174
+#: plugins/mouse/PageComponent.qml:29 plugin-strings.generated.js:176
 msgid "Mouse & Touchpad"
 msgstr "Миша і тачпад"
 
@@ -1216,7 +1235,7 @@ msgstr "Подвійний клік"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugins/nfc/PageComponent.qml:29 plugins/nfc/PageComponent.qml:47
-#: plugin-strings.generated.js:188
+#: plugin-strings.generated.js:190
 msgid "NFC"
 msgstr "NFC"
 
@@ -1288,7 +1307,7 @@ msgstr "Тестові сповіщення"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugins/notifications/ClickAppNotifications.qml:62
-#: plugins/notifications/PageComponent.qml:30 plugin-strings.generated.js:198
+#: plugins/notifications/PageComponent.qml:30 plugin-strings.generated.js:200
 msgid "Notifications"
 msgstr "Сповіщення"
 
@@ -1317,7 +1336,7 @@ msgstr "Список сповіщень"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
 #: plugins/notifications/ClickAppsSoundsNotify.qml:30
-#: plugins/sound/PageComponent.qml:39 plugin-strings.generated.js:296
+#: plugins/sound/PageComponent.qml:39 plugin-strings.generated.js:298
 msgid "Sound"
 msgstr "Звук"
 
@@ -1420,8 +1439,8 @@ msgstr "Додатково"
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
-#: plugins/security-privacy/Location.qml:35
-#: plugins/security-privacy/PageComponent.qml:208
+#: plugins/security-privacy/Location.qml:34
+#: plugins/security-privacy/PageComponent.qml:207
 msgid "Location"
 msgstr "Місце перебування"
 
@@ -1450,7 +1469,7 @@ msgid "PPD file"
 msgstr "Файл PPD"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
-#: plugins/printing/PageComponent.qml:32 plugin-strings.generated.js:234
+#: plugins/printing/PageComponent.qml:32 plugin-strings.generated.js:236
 msgid "Printing"
 msgstr "Друк"
 
@@ -1577,10 +1596,6 @@ msgstr "Завдання"
 #: plugins/printing/printer-sub-pages/Status.qml:53
 msgid "Manage Print Jobs"
 msgstr "Керування завданнями друку"
-
-#: plugins/printing/printer-sub-pages/Status.qml:78
-msgid "Address"
-msgstr "Адреса"
 
 #: plugins/printing/printer-sub-pages/Status.qml:84
 msgid "Model"
@@ -1726,19 +1741,19 @@ msgstr "Не вдалося встановити підказку щодо за�
 msgid "Authentication token manipulation error"
 msgstr "Помилка маніпуляції лексемою розпізнавання"
 
-#: plugins/security-privacy/Location.qml:97
+#: plugins/security-privacy/Location.qml:96
 msgid "Let the device detect your location:"
 msgstr "Дозвольте пристрою визначити ваше місцезнаходження:"
 
-#: plugins/security-privacy/Location.qml:176
+#: plugins/security-privacy/Location.qml:175
 msgid "Using GPS only (less accurate)"
 msgstr "Використання тільки GPS (менш точний)"
 
-#: plugins/security-privacy/Location.qml:177
+#: plugins/security-privacy/Location.qml:176
 msgid "Using GPS"
 msgstr "Використання GPS"
 
-#: plugins/security-privacy/Location.qml:189
+#: plugins/security-privacy/Location.qml:188
 #, qt-format
 msgid ""
 "Using GPS, anonymized Wi-Fi and cellular network info.<br>By selecting this "
@@ -1748,7 +1763,7 @@ msgstr ""
 "<br>Вибираючи цей параметр, ви приймаєте <a href='%1'>Умови використання "
 "Nokia HERE</a>."
 
-#: plugins/security-privacy/Location.qml:190
+#: plugins/security-privacy/Location.qml:189
 #, qt-format
 msgid ""
 "Using GPS and anonymized Wi-Fi info.<br>By selecting this option you accept "
@@ -1757,11 +1772,11 @@ msgstr ""
 "Використовувати GPS і анонімної інформації Wi-Fi.<br>Вибираючи цей параметр, "
 "ви приймаєте <a href='%1'>Умови використання Nokia HERE</a>."
 
-#: plugins/security-privacy/Location.qml:196
+#: plugins/security-privacy/Location.qml:195
 msgid "Not at all"
 msgstr "Зовсім ні"
 
-#: plugins/security-privacy/Location.qml:213
+#: plugins/security-privacy/Location.qml:212
 msgid ""
 "Uses GPS to detect your rough location. When off, GPS turns off to save "
 "battery."
@@ -1769,7 +1784,7 @@ msgstr ""
 "Використовує GPS для приблизного визначення Вашого місця перебування. Якщо "
 "вимкнено, GPS буде вимикатися для економії заряду акумулятора."
 
-#: plugins/security-privacy/Location.qml:215
+#: plugins/security-privacy/Location.qml:214
 msgid ""
 "Uses Wi-Fi and GPS to detect your rough location. Turning off location "
 "detection saves battery."
@@ -1777,7 +1792,7 @@ msgstr ""
 "Використовує дані Wi-Fi та GPS для приблизного визначення Вашого місця "
 "перебування. Вимкнення визначення заощаджує акумулятор."
 
-#: plugins/security-privacy/Location.qml:217
+#: plugins/security-privacy/Location.qml:216
 msgid ""
 "Uses Wi-Fi (currently off) and GPS to detect your rough location. Turning "
 "off location detection saves battery."
@@ -1785,7 +1800,7 @@ msgstr ""
 "Використовує дані Wi-Fi (зараз вимкнено) та GPS для приблизного визначення "
 "Вашого місця перебування. Вимкнення визначення заощаджує акумулятор."
 
-#: plugins/security-privacy/Location.qml:219
+#: plugins/security-privacy/Location.qml:218
 msgid ""
 "Uses Wi-Fi, cell tower locations, and GPS to detect your rough location. "
 "Turning off location detection saves battery."
@@ -1794,7 +1809,7 @@ msgstr ""
 "визначення Вашого місця перебування. Вимкнення визначення заощаджує "
 "акумулятор."
 
-#: plugins/security-privacy/Location.qml:221
+#: plugins/security-privacy/Location.qml:220
 msgid ""
 "Uses Wi-Fi, cell tower locations (no current cellular connection), and GPS "
 "to detect your rough location. Turning off location detection saves battery."
@@ -1803,7 +1818,7 @@ msgstr ""
 "приблизного визначення Вашого місця перебування. Вимкнення визначення "
 "заощаджує акумулятор."
 
-#: plugins/security-privacy/Location.qml:223
+#: plugins/security-privacy/Location.qml:222
 msgid ""
 "Uses Wi-Fi (currently off), cell tower locations, and GPS to detect your "
 "rough location. Turning off location detection saves battery."
@@ -1812,7 +1827,7 @@ msgstr ""
 "приблизного визначення Вашого місця перебування. Вимкнення визначення "
 "заощаджує акумулятор."
 
-#: plugins/security-privacy/Location.qml:225
+#: plugins/security-privacy/Location.qml:224
 msgid ""
 "Uses Wi-Fi (currently off), cell tower locations (no current cellular "
 "connection), and GPS to detect your rough location. Turning off location "
@@ -1822,11 +1837,11 @@ msgstr ""
 "недоступний) та GPS для приблизного визначення Вашого місця перебування. "
 "Вимкнення визначення заощаджує акумулятор."
 
-#: plugins/security-privacy/Location.qml:232
+#: plugins/security-privacy/Location.qml:231
 msgid "Let apps access this location:"
 msgstr "Надати програмам доступ до розташування:"
 
-#: plugins/security-privacy/Location.qml:255
+#: plugins/security-privacy/Location.qml:254
 msgid "None requested"
 msgstr "Жодного запиту"
 
@@ -1860,42 +1875,42 @@ msgid "Select pin code prompt:"
 msgstr "Виберіть підказку для пін-коду:"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
-#: plugins/security-privacy/PageComponent.qml:39
-#: plugin-strings.generated.js:272
+#: plugins/security-privacy/PageComponent.qml:38
+#: plugin-strings.generated.js:274
 msgid "Security & Privacy"
 msgstr "Захист і конфіденційність"
 
-#: plugins/security-privacy/PageComponent.qml:125
+#: plugins/security-privacy/PageComponent.qml:124
 #: plugins/wifi/OtherNetwork.qml:305
 msgid "Security"
 msgstr "Безпека"
 
-#: plugins/security-privacy/PageComponent.qml:131
-#: plugins/security-privacy/PhoneLocking.qml:33
+#: plugins/security-privacy/PageComponent.qml:130
+#: plugins/security-privacy/PhoneLocking.qml:32
 msgid "Locking and unlocking"
 msgstr "Блокування та розблокування"
 
-#: plugins/security-privacy/PageComponent.qml:141
-#: plugins/security-privacy/SimPin.qml:37
-#: plugins/security-privacy/SimPin.qml:398
+#: plugins/security-privacy/PageComponent.qml:140
+#: plugins/security-privacy/SimPin.qml:36
+#: plugins/security-privacy/SimPin.qml:397
 msgid "SIM PIN"
 msgstr "Пінкод SIM"
 
-#: plugins/security-privacy/PageComponent.qml:144
-#: plugins/security-privacy/PageComponent.qml:216
+#: plugins/security-privacy/PageComponent.qml:143
+#: plugins/security-privacy/PageComponent.qml:215
 msgid "On"
 msgstr "Увімкн."
 
-#: plugins/security-privacy/PageComponent.qml:148
-#: plugins/security-privacy/PageComponent.qml:216
+#: plugins/security-privacy/PageComponent.qml:147
+#: plugins/security-privacy/PageComponent.qml:215
 msgid "Off"
 msgstr "Вимкн."
 
-#: plugins/security-privacy/PageComponent.qml:155
+#: plugins/security-privacy/PageComponent.qml:154
 msgid "Encryption"
 msgstr "Шифрування"
 
-#: plugins/security-privacy/PageComponent.qml:165
+#: plugins/security-privacy/PageComponent.qml:164
 msgid ""
 "Encryption protects against access to phone data when the phone is connected "
 "to a PC or other device."
@@ -1903,151 +1918,151 @@ msgstr ""
 "Шифрування захистить дані вашого телефону від небажаного доступу під час "
 "з’єднання з комп’ютером або іншим пристроєм."
 
-#: plugins/security-privacy/PageComponent.qml:170
+#: plugins/security-privacy/PageComponent.qml:169
 msgid "Privacy"
 msgstr "Конфіденційність"
 
-#: plugins/security-privacy/PageComponent.qml:174
+#: plugins/security-privacy/PageComponent.qml:173
 msgid "Stats on welcome screen"
 msgstr "Статистика на екрані вітання"
 
-#: plugins/security-privacy/PageComponent.qml:184
+#: plugins/security-privacy/PageComponent.qml:183
 msgid "Messages on welcome screen"
 msgstr "Повідомлення на екрані вітання"
 
-#: plugins/security-privacy/PageComponent.qml:227
-#: plugins/security-privacy/AppAccess.qml:30
+#: plugins/security-privacy/PageComponent.qml:226
+#: plugins/security-privacy/AppAccess.qml:29
 msgid "App permissions"
 msgstr "Дозволи програм"
 
-#: plugins/security-privacy/AppAccess.qml:70
+#: plugins/security-privacy/AppAccess.qml:69
 msgid "Apps that you have granted access to:"
 msgstr "Програми, яким Ви надали доступ до:"
 
-#: plugins/security-privacy/AppAccess.qml:103
+#: plugins/security-privacy/AppAccess.qml:102
 #, qt-format
 msgid "%1/%2"
 msgstr "%1/%2"
 
-#: plugins/security-privacy/AppAccess.qml:104
+#: plugins/security-privacy/AppAccess.qml:103
 msgid "0"
 msgstr "0"
 
-#: plugins/security-privacy/AppAccess.qml:119
+#: plugins/security-privacy/AppAccess.qml:118
 msgid "Apps may also request access to online accounts."
 msgstr "Програми, які можуть запитувати доступ до мережевих облікових записів."
 
-#: plugins/security-privacy/AppAccess.qml:124
+#: plugins/security-privacy/AppAccess.qml:123
 msgid "Online Accounts…"
 msgstr "Онлайн-акаунти…"
 
-#: plugins/security-privacy/LockSecurity.qml:137
-#: plugins/security-privacy/LockSecurity.qml:516
+#: plugins/security-privacy/LockSecurity.qml:136
+#: plugins/security-privacy/LockSecurity.qml:515
 msgid "Change passcode…"
 msgstr "Змінити код-пароль…"
 
-#: plugins/security-privacy/LockSecurity.qml:139
-#: plugins/security-privacy/LockSecurity.qml:517
+#: plugins/security-privacy/LockSecurity.qml:138
+#: plugins/security-privacy/LockSecurity.qml:516
 msgid "Change passphrase…"
 msgstr "Змінити пароль…"
 
-#: plugins/security-privacy/LockSecurity.qml:146
+#: plugins/security-privacy/LockSecurity.qml:145
 msgid "Switch to swipe"
 msgstr "Перемкнутися на рух пальцем"
 
-#: plugins/security-privacy/LockSecurity.qml:148
+#: plugins/security-privacy/LockSecurity.qml:147
 msgid "Switch to passcode"
 msgstr "Перемкнутися на код-пароль"
 
-#: plugins/security-privacy/LockSecurity.qml:150
+#: plugins/security-privacy/LockSecurity.qml:149
 msgid "Switch to passphrase"
 msgstr "Перемкнутися на пароль"
 
-#: plugins/security-privacy/LockSecurity.qml:159
+#: plugins/security-privacy/LockSecurity.qml:158
 msgid "Existing passcode"
 msgstr "Наявний код-пароль"
 
-#: plugins/security-privacy/LockSecurity.qml:161
+#: plugins/security-privacy/LockSecurity.qml:160
 msgid "Existing passphrase"
 msgstr "Наявні паролі"
 
-#: plugins/security-privacy/LockSecurity.qml:231
+#: plugins/security-privacy/LockSecurity.qml:230
 msgid "Choose passcode"
 msgstr "Виберіть код"
 
-#: plugins/security-privacy/LockSecurity.qml:233
+#: plugins/security-privacy/LockSecurity.qml:232
 msgid "Choose passphrase"
 msgstr "Виберіть пароль"
 
-#: plugins/security-privacy/LockSecurity.qml:291
+#: plugins/security-privacy/LockSecurity.qml:290
 msgid "Confirm passcode"
 msgstr "Підтвердіть код"
 
-#: plugins/security-privacy/LockSecurity.qml:293
+#: plugins/security-privacy/LockSecurity.qml:292
 msgid "Confirm passphrase"
 msgstr "Підтвердіть пароль"
 
-#: plugins/security-privacy/LockSecurity.qml:348
+#: plugins/security-privacy/LockSecurity.qml:347
 msgid "Those passcodes don't match. Try again."
 msgstr "Ці коди не збігаються. Повторіть спробу."
 
-#: plugins/security-privacy/LockSecurity.qml:351
+#: plugins/security-privacy/LockSecurity.qml:350
 msgid "Those passphrases don't match. Try again."
 msgstr "Ці паролі не збігаються один з одним. Повторіть спробу."
 
-#: plugins/security-privacy/LockSecurity.qml:381
+#: plugins/security-privacy/LockSecurity.qml:380
 msgid "Unset"
 msgstr "Скасувати"
 
-#: plugins/security-privacy/LockSecurity.qml:480
+#: plugins/security-privacy/LockSecurity.qml:479
 msgid "Unlock the device using:"
 msgstr "Розблокуйте пристрій за допомогою:"
 
-#: plugins/security-privacy/LockSecurity.qml:487
+#: plugins/security-privacy/LockSecurity.qml:486
 msgid "Swipe (no security)"
 msgstr "Зсув пальцем (без захисту)"
 
-#: plugins/security-privacy/LockSecurity.qml:488
+#: plugins/security-privacy/LockSecurity.qml:487
 msgid "Passcode..."
 msgstr "PIN-код..."
 
-#: plugins/security-privacy/LockSecurity.qml:489
+#: plugins/security-privacy/LockSecurity.qml:488
 msgid "Passphrase..."
 msgstr "Пароль..."
 
-#: plugins/security-privacy/LockSecurity.qml:538
+#: plugins/security-privacy/LockSecurity.qml:537
 msgid "Biometrics:"
 msgstr "Біометрія:"
 
-#: plugins/security-privacy/LockSecurity.qml:543
-#: plugins/security-privacy/PhoneLocking.qml:64
+#: plugins/security-privacy/LockSecurity.qml:542
+#: plugins/security-privacy/PhoneLocking.qml:63
 msgid "Fingerprint"
 msgstr "Відбиток пальця"
 
-#: plugins/security-privacy/LockSecurity.qml:546
+#: plugins/security-privacy/LockSecurity.qml:545
 msgid "No fingerprints set"
 msgstr "Відбитки не встановлені"
 
-#: plugins/security-privacy/LockSecurity.qml:563
+#: plugins/security-privacy/LockSecurity.qml:562
 msgid "Fingerprint can only be used with passcode or password unlock method"
 msgstr ""
 "Відбитки можуть бути використані для розблокування лише з PIN-кодом або "
 "паролем"
 
-#: plugins/security-privacy/LockSecurity.qml:567
+#: plugins/security-privacy/LockSecurity.qml:566
 msgid "Fingerprint ID"
 msgstr "Ідентифікатор відбитка пальця"
 
-#: plugins/security-privacy/here-terms.qml:25
+#: plugins/security-privacy/here-terms.qml:24
 msgid "Nokia HERE"
 msgstr "Nokia HERE"
 
-#: plugins/security-privacy/SimPin.qml:48
+#: plugins/security-privacy/SimPin.qml:47
 msgid "Change SIM PIN"
 msgstr "Зміна PIN-коду SIM-картки"
 
-#: plugins/security-privacy/SimPin.qml:53
-#: plugins/security-privacy/SimPin.qml:219
+#: plugins/security-privacy/SimPin.qml:52
+#: plugins/security-privacy/SimPin.qml:218
 #, qt-format
 msgid "Incorrect PIN. %1 attempt remaining."
 msgid_plural "Incorrect PIN. %1 attempts remaining."
@@ -2055,19 +2070,19 @@ msgstr[0] "Помилковий PIN-код. Лишилася %1 спроба."
 msgstr[1] "Помилковий PIN-код. Лишилося %1 спроби."
 msgstr[2] "Помилковий PIN-код. Лишилося %1 спроб."
 
-#: plugins/security-privacy/SimPin.qml:58
-#: plugins/security-privacy/SimPin.qml:120
-#: plugins/security-privacy/SimPin.qml:224
-#: plugins/security-privacy/SimPin.qml:297
+#: plugins/security-privacy/SimPin.qml:57
+#: plugins/security-privacy/SimPin.qml:119
+#: plugins/security-privacy/SimPin.qml:223
+#: plugins/security-privacy/SimPin.qml:296
 msgid "No more attempts allowed"
 msgstr "Спроб більше не буде"
 
-#: plugins/security-privacy/SimPin.qml:93
+#: plugins/security-privacy/SimPin.qml:92
 msgid "Current PIN:"
 msgstr "Поточний PIN-код:"
 
-#: plugins/security-privacy/SimPin.qml:115
-#: plugins/security-privacy/SimPin.qml:292
+#: plugins/security-privacy/SimPin.qml:114
+#: plugins/security-privacy/SimPin.qml:291
 #, qt-format
 msgid "%1 attempt allowed."
 msgid_plural "%1 attempts allowed."
@@ -2075,51 +2090,51 @@ msgstr[0] "Дозволено %1 спробу."
 msgstr[1] "Дозволено %1 спроби."
 msgstr[2] "Дозволено %1 спроб."
 
-#: plugins/security-privacy/SimPin.qml:135
+#: plugins/security-privacy/SimPin.qml:134
 msgid "Choose new PIN:"
 msgstr "Виберіть новий PIN-код:"
 
-#: plugins/security-privacy/SimPin.qml:146
+#: plugins/security-privacy/SimPin.qml:145
 msgid "Confirm new PIN:"
 msgstr "Підтвердіть новий PIN-код:"
 
-#: plugins/security-privacy/SimPin.qml:168
+#: plugins/security-privacy/SimPin.qml:167
 msgid "PINs don't match. Try again."
 msgstr "Значення PIN-кодів не збігаються. Повторіть спробу."
 
-#: plugins/security-privacy/SimPin.qml:213
+#: plugins/security-privacy/SimPin.qml:212
 msgid "Enter SIM PIN"
 msgstr "Введіть PIN-код SIM-картки"
 
-#: plugins/security-privacy/SimPin.qml:214
+#: plugins/security-privacy/SimPin.qml:213
 msgid "Enter Previous SIM PIN"
 msgstr "Введіть попередній PIN-код SIM-картки"
 
-#: plugins/security-privacy/SimPin.qml:334
+#: plugins/security-privacy/SimPin.qml:333
 msgid "Unlock"
 msgstr "Розблокувати"
 
-#: plugins/security-privacy/SimPin.qml:334
+#: plugins/security-privacy/SimPin.qml:333
 msgid "Lock"
 msgstr "Заблокувати"
 
-#: plugins/security-privacy/SimPin.qml:413
+#: plugins/security-privacy/SimPin.qml:412
 msgid "Unlocked"
 msgstr "Розблоковано"
 
-#: plugins/security-privacy/SimPin.qml:416
+#: plugins/security-privacy/SimPin.qml:415
 msgid "Change PIN…"
 msgstr "Змінити PIN-код…"
 
-#: plugins/security-privacy/SimPin.qml:427
+#: plugins/security-privacy/SimPin.qml:426
 msgid "Locked"
 msgstr "Заблоковано"
 
-#: plugins/security-privacy/SimPin.qml:431
+#: plugins/security-privacy/SimPin.qml:430
 msgid "Unlock…"
 msgstr "Розблокувати…"
 
-#: plugins/security-privacy/SimPin.qml:445
+#: plugins/security-privacy/SimPin.qml:444
 msgid ""
 "When a SIM PIN is set, it must be entered to access cellular services after "
 "restarting the device or swapping the SIM."
@@ -2127,46 +2142,46 @@ msgstr ""
 "Якщо встановлено PIN-код SIM, його потрібно ввести для доступу до послуг "
 "мобільного зв’язку після перезавантаження пристрою або заміни SIM."
 
-#: plugins/security-privacy/SimPin.qml:449
+#: plugins/security-privacy/SimPin.qml:448
 msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
 msgstr ""
 "Неможливість введення правильного PIN-коду протягом декількох спроб може "
 "призвести до остаточного блокування SIM-картки."
 
-#: plugins/security-privacy/PhoneLocking.qml:62
+#: plugins/security-privacy/PhoneLocking.qml:61
 msgid "Passcode"
 msgstr "Код-пароль"
 
-#: plugins/security-privacy/PhoneLocking.qml:63
+#: plugins/security-privacy/PhoneLocking.qml:62
 msgid "Passphrase"
 msgstr "Пароль"
 
-#: plugins/security-privacy/PhoneLocking.qml:128
+#: plugins/security-privacy/PhoneLocking.qml:127
 msgid "Sleep locks immediately"
 msgstr "Очікування негайно блокує"
 
-#: plugins/security-privacy/PhoneLocking.qml:134
+#: plugins/security-privacy/PhoneLocking.qml:133
 msgid "When locked:"
 msgstr "Після розблокування:"
 
-#: plugins/security-privacy/PhoneLocking.qml:140
+#: plugins/security-privacy/PhoneLocking.qml:139
 msgid "Allow Launcher"
 msgstr "Дозволити запускач"
 
-#: plugins/security-privacy/PhoneLocking.qml:154
+#: plugins/security-privacy/PhoneLocking.qml:153
 msgid "Allow quick settings"
 msgstr "Дозволити швидке налаштування"
 
-#: plugins/security-privacy/PhoneLocking.qml:168
+#: plugins/security-privacy/PhoneLocking.qml:167
 msgid "Hide notifications content"
 msgstr "Приховати зміст сповіщень"
 
-#: plugins/security-privacy/PhoneLocking.qml:183
+#: plugins/security-privacy/PhoneLocking.qml:182
 msgid "Turn on lock security to restrict access when the device is locked."
 msgstr ""
 "Увімкніть захист блокування, щоб обмежити доступ, коли пристрій заблоковано."
 
-#: plugins/security-privacy/PhoneLocking.qml:184
+#: plugins/security-privacy/PhoneLocking.qml:183
 msgid "Other apps and functions will prompt you to unlock."
 msgstr "Інші програми та функції будуть запитувати про розблокування."
 
@@ -2179,12 +2194,12 @@ msgid "Set the time zone:"
 msgstr "Встановити часовий пояс:"
 
 #: plugins/time-date/ChooseTimeZone.qml:51
-#: plugins/time-date/PageComponent.qml:85
+#: plugins/time-date/PageComponent.qml:91
 msgid "Automatically"
 msgstr "Автоматично"
 
 #: plugins/time-date/ChooseTimeZone.qml:51
-#: plugins/time-date/PageComponent.qml:85
+#: plugins/time-date/PageComponent.qml:91
 msgid "Manually"
 msgstr "Вручну"
 
@@ -2197,17 +2212,39 @@ msgid "No matching place"
 msgstr "Немає відповідного місця"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
-#: plugins/time-date/PageComponent.qml:31 plugin-strings.generated.js:314
+#: plugins/time-date/PageComponent.qml:32 plugin-strings.generated.js:316
 msgid "Time and Date"
 msgstr "Час і дата"
 
-#: plugins/time-date/PageComponent.qml:64
+#: plugins/time-date/PageComponent.qml:70
 msgid "Time zone:"
 msgstr "Часовий пояс:"
 
-#: plugins/time-date/PageComponent.qml:79
+#: plugins/time-date/PageComponent.qml:85
 msgid "Set the time and date:"
 msgstr "Встановити час і дату:"
+
+#: plugins/time-date/PageComponent.qml:143
+#, fuzzy
+#| msgid "Show battery percentage in indicator"
+msgid "Show in indicator:"
+msgstr "Показати відсоток заряду батареї в індикаторі"
+
+#: plugins/time-date/PageComponent.qml:149
+msgid "Calendar"
+msgstr ""
+
+#: plugins/time-date/PageComponent.qml:164
+msgid "Show week numbers"
+msgstr ""
+
+#: plugins/time-date/PageComponent.qml:181
+msgid "Events"
+msgstr ""
+
+#: plugins/time-date/PageComponent.qml:196
+msgid "Include alarms"
+msgstr ""
 
 #: plugins/time-date/TimePicker.qml:26
 msgid "Set time & date"
@@ -2222,7 +2259,7 @@ msgid "Date"
 msgstr "Дата"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
-#: plugins/vpn/PageComponent.qml:31 plugin-strings.generated.js:324
+#: plugins/vpn/PageComponent.qml:31 plugin-strings.generated.js:340
 msgid "VPN"
 msgstr "VPN"
 
@@ -2622,303 +2659,310 @@ msgid "about"
 msgstr "дані"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#: plugin-strings.generated.js:6
+#, fuzzy
+#| msgid "System"
+msgid "system"
+msgstr "Система"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
-#: plugin-strings.generated.js:6 plugin-strings.generated.js:82
+#: plugin-strings.generated.js:8 plugin-strings.generated.js:84
 msgid "device"
 msgstr "пристрій"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
-#: plugin-strings.generated.js:8
+#: plugin-strings.generated.js:10
 msgid "info"
 msgstr "інформація"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
-#: plugin-strings.generated.js:10
+#: plugin-strings.generated.js:12
 msgid "phone"
 msgstr "телефон"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
-#: plugin-strings.generated.js:12
+#: plugin-strings.generated.js:14
 msgid "number"
 msgstr "номер"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
-#: plugin-strings.generated.js:14
+#: plugin-strings.generated.js:16
 msgid "imei"
 msgstr "імей"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
-#: plugin-strings.generated.js:16
+#: plugin-strings.generated.js:18
 msgid "serial"
 msgstr "серійний"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:18 plugin-strings.generated.js:338
-#: plugin-strings.generated.js:360
+#: plugin-strings.generated.js:20 plugin-strings.generated.js:354
+#: plugin-strings.generated.js:376
 msgid "address"
 msgstr "адреса"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
-#: plugin-strings.generated.js:20
+#: plugin-strings.generated.js:22
 msgid "mac"
 msgstr "мак"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
-#: plugin-strings.generated.js:22
+#: plugin-strings.generated.js:24
 msgid "licenses"
 msgstr "ліцензії"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
-#: plugin-strings.generated.js:24
+#: plugin-strings.generated.js:26
 msgid "developer"
 msgstr "розробник"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
-#: plugin-strings.generated.js:26 plugin-strings.generated.js:200
+#: plugin-strings.generated.js:28 plugin-strings.generated.js:202
 msgid "software"
 msgstr "програми"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
-#: plugin-strings.generated.js:28
+#: plugin-strings.generated.js:30
 msgid "storage"
 msgstr "сховище"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
-#: plugin-strings.generated.js:30
+#: plugin-strings.generated.js:32
 msgid "disk"
 msgstr "диск"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
-#: plugin-strings.generated.js:32
+#: plugin-strings.generated.js:34
 msgid "space"
 msgstr "місце"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
-#: plugin-strings.generated.js:34
+#: plugin-strings.generated.js:36
 msgid "version"
 msgstr "версія"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
-#: plugin-strings.generated.js:36
+#: plugin-strings.generated.js:38
 msgid "revision"
 msgstr "модифікація"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the launcher plugin which is used while searching
-#: plugin-strings.generated.js:40 plugin-strings.generated.js:172
+#: plugin-strings.generated.js:42 plugin-strings.generated.js:174
 msgid "appearance"
 msgstr "вигляд"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
-#: plugin-strings.generated.js:42
+#: plugin-strings.generated.js:44
 msgid "background"
 msgstr "тло"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
-#: plugin-strings.generated.js:44
+#: plugin-strings.generated.js:46
 msgid "wallpaper"
 msgstr "шпалери"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
-#: plugin-strings.generated.js:46
+#: plugin-strings.generated.js:48
 msgid "art"
 msgstr "зображення"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
-#: plugin-strings.generated.js:48
+#: plugin-strings.generated.js:50
 msgid "photo"
 msgstr "фото"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
-#: plugin-strings.generated.js:50
+#: plugin-strings.generated.js:52
 msgid "picture"
 msgstr "картинка"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
-#: plugin-strings.generated.js:52
+#: plugin-strings.generated.js:54
 msgid "image"
 msgstr "знімок"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
-#: plugin-strings.generated.js:54
+#: plugin-strings.generated.js:56
 msgid "theme"
 msgstr "тема"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
-#: plugin-strings.generated.js:56
+#: plugin-strings.generated.js:58
 msgid "dark"
 msgstr "темна"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
-#: plugin-strings.generated.js:60
+#: plugin-strings.generated.js:62
 msgid "battery"
 msgstr "акумулятор"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
-#: plugin-strings.generated.js:62
+#: plugin-strings.generated.js:64
 msgid "power"
 msgstr "заряд"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
-#: plugin-strings.generated.js:64
+#: plugin-strings.generated.js:66
 msgid "charge"
 msgstr "заряд"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
-#: plugin-strings.generated.js:66
+#: plugin-strings.generated.js:68
 msgid "idle"
 msgstr "бездіяльність"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
-#: plugin-strings.generated.js:68 plugin-strings.generated.js:228
-#: plugin-strings.generated.js:278
+#: plugin-strings.generated.js:70 plugin-strings.generated.js:230
+#: plugin-strings.generated.js:280
 msgid "lock"
 msgstr "блокування"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
-#: plugin-strings.generated.js:70
+#: plugin-strings.generated.js:72
 msgid "disable"
 msgstr "вимкнути"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
-#: plugin-strings.generated.js:72
+#: plugin-strings.generated.js:74
 msgid "enable"
 msgstr "увімкнути"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
-#: plugin-strings.generated.js:76
+#: plugin-strings.generated.js:78
 msgid "bluetooth"
 msgstr "bluetooth"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
-#: plugin-strings.generated.js:78
+#: plugin-strings.generated.js:80
 msgid "headset"
 msgstr "гарнітура"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
-#: plugin-strings.generated.js:80
+#: plugin-strings.generated.js:82
 msgid "pair"
 msgstr "пара"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
-#: plugin-strings.generated.js:84
+#: plugin-strings.generated.js:86
 msgid "discover"
 msgstr "виявлення"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
-#: plugin-strings.generated.js:86
+#: plugin-strings.generated.js:88
 msgid "car"
 msgstr "машина"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
-#: plugin-strings.generated.js:88
+#: plugin-strings.generated.js:90
 msgid "handsfree"
 msgstr "навушник"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:90 plugin-strings.generated.js:346
+#: plugin-strings.generated.js:92 plugin-strings.generated.js:362
 msgid "wireless"
 msgstr "бездротова"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:92 plugin-strings.generated.js:328
-#: plugin-strings.generated.js:352
+#: plugin-strings.generated.js:94 plugin-strings.generated.js:344
+#: plugin-strings.generated.js:368
 msgid "connect"
 msgstr "з’єднати"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:94 plugin-strings.generated.js:330
-#: plugin-strings.generated.js:354
+#: plugin-strings.generated.js:96 plugin-strings.generated.js:346
+#: plugin-strings.generated.js:370
 msgid "disconnect"
 msgstr "від’єднати"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
-#: plugin-strings.generated.js:96
+#: plugin-strings.generated.js:98
 msgid "stereo"
 msgstr "стерео"
 
 #. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
-#: plugin-strings.generated.js:100
+#: plugin-strings.generated.js:102
 msgid "brightness"
 msgstr "яскравість"
 
 #. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
-#: plugin-strings.generated.js:102 plugin-strings.generated.js:162
+#: plugin-strings.generated.js:104 plugin-strings.generated.js:164
 msgid "display"
 msgstr "показ"
 
 #. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
-#: plugin-strings.generated.js:104 plugin-strings.generated.js:230
+#: plugin-strings.generated.js:106 plugin-strings.generated.js:232
 msgid "screen"
 msgstr "екран"
 
 #. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
-#: plugin-strings.generated.js:106 plugin-strings.generated.js:150
-#: plugin-strings.generated.js:322
+#: plugin-strings.generated.js:108 plugin-strings.generated.js:152
+#: plugin-strings.generated.js:324
 msgid "automatic"
 msgstr "автоматично"
 
 #. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
-#: plugin-strings.generated.js:108
+#: plugin-strings.generated.js:110
 msgid "adjust"
 msgstr "скоригувати"
 
 #. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
-#: plugin-strings.generated.js:110
+#: plugin-strings.generated.js:112
 msgid "Example"
 msgstr "Приклад"
 
 #. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
-#: plugin-strings.generated.js:112
+#: plugin-strings.generated.js:114
 msgid "example"
 msgstr "приклад"
 
 #. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
-#: plugin-strings.generated.js:114
+#: plugin-strings.generated.js:116
 msgid "test"
 msgstr "тест"
 
 #. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
-#: plugin-strings.generated.js:116
+#: plugin-strings.generated.js:118
 msgid "sample"
 msgstr "зразок"
 
 #. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
-#: plugin-strings.generated.js:118
+#: plugin-strings.generated.js:120
 msgid "Flight Mode"
 msgstr "Режим польоту"
 
 #. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
-#: plugin-strings.generated.js:120
+#: plugin-strings.generated.js:122
 msgid "flight"
 msgstr "політ"
 
 #. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
-#: plugin-strings.generated.js:122
+#: plugin-strings.generated.js:124
 msgid "plane"
 msgstr "літак"
 
 #. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
-#: plugin-strings.generated.js:124
+#: plugin-strings.generated.js:126
 msgid "offline"
 msgstr "автономний режим"
 
 #. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
-#: plugin-strings.generated.js:126
+#: plugin-strings.generated.js:128
 msgid "airplane"
 msgstr "політ"
 
@@ -2926,423 +2970,461 @@ msgstr "політ"
 #. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:128 plugin-strings.generated.js:136
-#: plugin-strings.generated.js:326 plugin-strings.generated.js:344
+#: plugin-strings.generated.js:130 plugin-strings.generated.js:138
+#: plugin-strings.generated.js:342 plugin-strings.generated.js:360
 msgid "network"
 msgstr "мережа"
 
 #. TRANSLATORS: This is a keyword or name for the gestures plugin which is used while searching
-#: plugin-strings.generated.js:132
+#: plugin-strings.generated.js:134
 msgid "gestures"
 msgstr "жести"
 
 #. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
-#: plugin-strings.generated.js:138
+#: plugin-strings.generated.js:140
 msgid "hotspot"
 msgstr "точка доступу"
 
 #. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
-#: plugin-strings.generated.js:140
+#. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
+#: plugin-strings.generated.js:142 plugin-strings.generated.js:338
 msgid "tethering"
 msgstr "модем"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
-#: plugin-strings.generated.js:144
+#: plugin-strings.generated.js:146
 msgid "language"
 msgstr "мова"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:146 plugin-strings.generated.js:310
+#: plugin-strings.generated.js:148 plugin-strings.generated.js:312
 msgid "keyboard"
 msgstr "клавіатура"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
-#: plugin-strings.generated.js:148
+#: plugin-strings.generated.js:150
 msgid "spellcheck"
 msgstr "перевірка"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
-#: plugin-strings.generated.js:152
+#: plugin-strings.generated.js:154
 msgid "correct"
 msgstr "правопис"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
-#: plugin-strings.generated.js:154
+#: plugin-strings.generated.js:156
 msgid "suggestions"
 msgstr "пропозиції"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
-#: plugin-strings.generated.js:156
+#: plugin-strings.generated.js:158
 msgid "capitalization"
 msgstr "прописні"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
-#: plugin-strings.generated.js:158
+#: plugin-strings.generated.js:160
 msgid "punctuation"
 msgstr "пунктуація"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
-#: plugin-strings.generated.js:160
+#: plugin-strings.generated.js:162
 msgid "layout"
 msgstr "розкладка"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
-#: plugin-strings.generated.js:164
+#: plugin-strings.generated.js:166
 msgid "words"
 msgstr "слова"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
-#: plugin-strings.generated.js:166
+#: plugin-strings.generated.js:168
 msgid "vibration"
 msgstr "вібрація"
 
 #. TRANSLATORS: This is a keyword or name for the launcher plugin which is used while searching
-#: plugin-strings.generated.js:170
+#: plugin-strings.generated.js:172
 msgid "launcher"
 msgstr "панель запуску"
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
-#: plugin-strings.generated.js:176
+#: plugin-strings.generated.js:178
 msgid "mouse"
 msgstr "миша"
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
-#: plugin-strings.generated.js:178
+#: plugin-strings.generated.js:180
 msgid "touchpad"
 msgstr "сенсорна панель"
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
-#: plugin-strings.generated.js:180
+#: plugin-strings.generated.js:182
 msgid "tap"
 msgstr "натисніть"
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
-#: plugin-strings.generated.js:182
+#: plugin-strings.generated.js:184
 msgid "touch"
 msgstr "торкніться"
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
-#: plugin-strings.generated.js:184
+#: plugin-strings.generated.js:186
 msgid "click"
 msgstr "клацання"
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
-#: plugin-strings.generated.js:186
+#: plugin-strings.generated.js:188
 msgid "input"
 msgstr "введення"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
-#: plugin-strings.generated.js:190
+#: plugin-strings.generated.js:192
 msgid "nfc"
 msgstr "nfc"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
-#: plugin-strings.generated.js:192
+#: plugin-strings.generated.js:194
 msgid "near"
 msgstr "поруч"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
-#: plugin-strings.generated.js:194
+#: plugin-strings.generated.js:196
 msgid "field"
 msgstr "поле"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
-#: plugin-strings.generated.js:196
+#: plugin-strings.generated.js:198
 msgid "communication"
 msgstr "зв'язок"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
-#: plugin-strings.generated.js:202
+#: plugin-strings.generated.js:204
 msgid "notifications"
 msgstr "сповіщення"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
-#: plugin-strings.generated.js:204 plugin-strings.generated.js:232
+#: plugin-strings.generated.js:206 plugin-strings.generated.js:234
 msgid "apps"
 msgstr "застосунки"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
-#: plugin-strings.generated.js:206
+#: plugin-strings.generated.js:208
 msgid "authorize"
 msgstr "уповновання"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
-#: plugin-strings.generated.js:208
+#: plugin-strings.generated.js:210
 msgid "alerts"
 msgstr "попередження"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
-#: plugin-strings.generated.js:210
+#: plugin-strings.generated.js:212
 msgid "permissions"
 msgstr "права доступу"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
-#: plugin-strings.generated.js:212
+#: plugin-strings.generated.js:214
 msgid "badges"
 msgstr "значки"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
-#: plugin-strings.generated.js:214
+#: plugin-strings.generated.js:216
 msgid "facebook"
 msgstr "фейсбук"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
-#: plugin-strings.generated.js:216
+#: plugin-strings.generated.js:218
 msgid "twitter"
 msgstr "твіттер"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
-#: plugin-strings.generated.js:218
+#: plugin-strings.generated.js:220
 msgid "flickr"
 msgstr "флікр"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
-#: plugin-strings.generated.js:220
+#: plugin-strings.generated.js:222
 msgid "gmail"
 msgstr "жмейл"
 
 #. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
-#: plugin-strings.generated.js:222
+#: plugin-strings.generated.js:224
 msgid "Rotation Lock"
 msgstr "Блокування орієнтації"
 
 #. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
-#: plugin-strings.generated.js:224
+#: plugin-strings.generated.js:226
 msgid "rotation"
 msgstr "обертання"
 
 #. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
-#: plugin-strings.generated.js:226
+#: plugin-strings.generated.js:228
 msgid "orientation"
 msgstr "орієнтація"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
-#: plugin-strings.generated.js:236
+#: plugin-strings.generated.js:238
 msgid "printer"
 msgstr "принтер"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
-#: plugin-strings.generated.js:238
+#: plugin-strings.generated.js:240
 msgid "printers"
 msgstr "принтери"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
-#: plugin-strings.generated.js:240
+#: plugin-strings.generated.js:242
 msgid "printing"
 msgstr "друк"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
-#: plugin-strings.generated.js:242
+#: plugin-strings.generated.js:244
 msgid "pdf"
 msgstr "pdf"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
-#: plugin-strings.generated.js:244
+#: plugin-strings.generated.js:246
 msgid "ppd"
 msgstr "ppd"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
-#: plugin-strings.generated.js:246
+#: plugin-strings.generated.js:248
 msgid "collate"
 msgstr "сортувати"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
-#: plugin-strings.generated.js:248
+#: plugin-strings.generated.js:250
 msgid "copies"
 msgstr "копії"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
-#: plugin-strings.generated.js:250
+#: plugin-strings.generated.js:252
 msgid "colormodel"
 msgstr "колірна модель"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
-#: plugin-strings.generated.js:252
+#: plugin-strings.generated.js:254
 msgid "greyscale"
 msgstr "відтінки сірого"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
-#: plugin-strings.generated.js:254
+#: plugin-strings.generated.js:256
 msgid "color"
 msgstr "колір"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
-#: plugin-strings.generated.js:256
+#: plugin-strings.generated.js:258
 msgid "laser"
 msgstr "лазер"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
-#: plugin-strings.generated.js:258
+#: plugin-strings.generated.js:260
 msgid "ink"
 msgstr "струменеві"
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
-#: plugin-strings.generated.js:260
+#: plugin-strings.generated.js:262
 msgid "Reset"
 msgstr "Скинути"
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
-#: plugin-strings.generated.js:262
+#: plugin-strings.generated.js:264
 msgid "reset"
 msgstr "скинути"
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
-#: plugin-strings.generated.js:264
+#: plugin-strings.generated.js:266
 msgid "erase"
 msgstr "витерти"
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
-#: plugin-strings.generated.js:266
+#: plugin-strings.generated.js:268
 msgid "factory"
 msgstr "початкові"
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
-#: plugin-strings.generated.js:268
+#: plugin-strings.generated.js:270
 msgid "clear"
 msgstr "спорожнити"
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
-#: plugin-strings.generated.js:270
+#: plugin-strings.generated.js:272
 msgid "restore"
 msgstr "відновити"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
-#: plugin-strings.generated.js:274
+#: plugin-strings.generated.js:276
 msgid "security"
 msgstr "безпека"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
-#: plugin-strings.generated.js:276
+#: plugin-strings.generated.js:278
 msgid "privacy"
 msgstr "конфідеційність"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
-#: plugin-strings.generated.js:280
+#: plugin-strings.generated.js:282
 msgid "sim"
 msgstr "сім"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
-#: plugin-strings.generated.js:282
+#: plugin-strings.generated.js:284
 msgid "pin"
 msgstr "пін"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
-#: plugin-strings.generated.js:284
+#: plugin-strings.generated.js:286
 msgid "code"
 msgstr "код"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
-#: plugin-strings.generated.js:286
+#: plugin-strings.generated.js:288
 msgid "password"
 msgstr "пароль"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
-#: plugin-strings.generated.js:288
+#: plugin-strings.generated.js:290
 msgid "passphrase"
 msgstr "код-пароль"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
-#: plugin-strings.generated.js:290
+#: plugin-strings.generated.js:292
 msgid "swipe"
 msgstr "рух"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
-#: plugin-strings.generated.js:292
+#: plugin-strings.generated.js:294
 msgid "allow"
 msgstr "дозволити"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
-#: plugin-strings.generated.js:294
+#: plugin-strings.generated.js:296
 msgid "access"
 msgstr "доступ"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:298
+#: plugin-strings.generated.js:300
 msgid "sound"
 msgstr "звук"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:300
+#: plugin-strings.generated.js:302
 msgid "silent"
 msgstr "заглушити"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:302
+#: plugin-strings.generated.js:304
 msgid "ringtone"
 msgstr "мелодія"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:304
+#: plugin-strings.generated.js:306
 msgid "vibrate"
 msgstr "вібрація"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:306
+#: plugin-strings.generated.js:308
 msgid "dialpad"
 msgstr "кнопки"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:308
+#: plugin-strings.generated.js:310
 msgid "message"
 msgstr "повідомлення"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:312
+#: plugin-strings.generated.js:314
 msgid "volume"
 msgstr "гучність"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
-#: plugin-strings.generated.js:316
+#: plugin-strings.generated.js:318
 msgid "time"
 msgstr "час"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
-#: plugin-strings.generated.js:318
+#: plugin-strings.generated.js:320
 msgid "date"
 msgstr "дата"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
-#: plugin-strings.generated.js:320
+#: plugin-strings.generated.js:322
 msgid "timezone"
 msgstr "часовий пояс"
 
-#. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
+#: plugin-strings.generated.js:326
+msgid "USB"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
+#: plugin-strings.generated.js:328
+msgid "usb"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
+#: plugin-strings.generated.js:330
+msgid "adb"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:332
+#, fuzzy
+#| msgid "tap"
+msgid "mtp"
+msgstr "натисніть"
+
+#. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
+#: plugin-strings.generated.js:334
+msgid "rndis"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
+#: plugin-strings.generated.js:336
+#, fuzzy
+#| msgid "charge"
+msgid "charging"
+msgstr "заряд"
+
+#. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
+#: plugin-strings.generated.js:348
 msgid "vpn"
 msgstr "vpn"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
-#: plugin-strings.generated.js:334
+#: plugin-strings.generated.js:350
 msgid "openvpn"
 msgstr "openvpn"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:336 plugin-strings.generated.js:358
+#: plugin-strings.generated.js:352 plugin-strings.generated.js:374
 msgid "ip"
 msgstr "ip"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
-#: plugin-strings.generated.js:340
+#: plugin-strings.generated.js:356
 msgid "routing"
 msgstr "маршрутизація"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:348
+#: plugin-strings.generated.js:364
 msgid "wifi"
 msgstr "вайфай"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:350
+#: plugin-strings.generated.js:366
 msgid "WiFi"
 msgstr "wifi"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:356
+#: plugin-strings.generated.js:372
 msgid "hidden"
 msgstr "приховане"
+
+#~ msgid "About"
+#~ msgstr "Про програму"
 
 #, fuzzy
 #~ msgid "Apps that have requested access to your camera"

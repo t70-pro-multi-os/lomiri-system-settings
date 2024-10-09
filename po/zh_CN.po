@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-04-23 07:32+0000\n"
+"POT-Creation-Date: 2024-10-08 19:50+0000\n"
 "PO-Revision-Date: 2024-04-19 06:03+0000\n"
 "Last-Translator: 复予 <clonewith@qq.com>\n"
 "Language-Team: Chinese (Simplified) <https://hosted.weblate.org/projects/"
@@ -36,11 +36,11 @@ msgstr "无法取消当前请求（无法连接服务）"
 msgid "Can't pause current request (can't contact service)"
 msgstr "无法暂停当前请求（无法连接服务）"
 
-#: plugins/about/DevMode.qml:34 plugins/about/DevMode.qml:90
+#: plugins/about/DevMode.qml:34 plugins/about/DevMode.qml:86
 msgid "Developer Mode"
 msgstr "开发者模式"
 
-#: plugins/about/DevMode.qml:83
+#: plugins/about/DevMode.qml:79
 msgid ""
 "In Developer Mode, anyone can access, change or delete anything on this "
 "device by connecting it to another device."
@@ -48,12 +48,12 @@ msgstr ""
 "在开发者模式下，任何人都可以通过将该设备与其他设备连接来访问、更改或删除该设"
 "备上的任何内容。"
 
-#: plugins/about/DevMode.qml:108
+#: plugins/about/DevMode.qml:104
 msgid "You need a passcode or passphrase set to use Developer Mode."
 msgstr "您需要设置密码或者口令密语来开启开发模式。"
 
-#: plugins/about/DevMode.qml:115 plugins/security-privacy/LockSecurity.qml:38
-#: plugins/security-privacy/PhoneLocking.qml:67
+#: plugins/about/DevMode.qml:111 plugins/security-privacy/LockSecurity.qml:37
+#: plugins/security-privacy/PhoneLocking.qml:66
 msgid "Lock security"
 msgstr "锁屏安全设定"
 
@@ -63,15 +63,21 @@ msgstr "很抱歉，无法显示该许可证。"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugins/about/PageComponent.qml:33 plugin-strings.generated.js:2
-msgid "About"
-msgstr "关于"
+#, fuzzy
+#| msgid "System art"
+msgid "System information"
+msgstr "系统美术"
 
-#: plugins/about/PageComponent.qml:97
+#: plugins/about/PageComponent.qml:98
 msgid "Serial"
 msgstr "序列号"
 
-#: plugins/about/PageComponent.qml:107 plugins/about/PageComponent.qml:108
-#: plugins/about/PageComponent.qml:119 plugins/bluetooth/DevicePage.qml:73
+#: plugins/about/PageComponent.qml:106
+msgid "Press to show"
+msgstr ""
+
+#: plugins/about/PageComponent.qml:115 plugins/about/PageComponent.qml:116
+#: plugins/about/PageComponent.qml:127 plugins/bluetooth/DevicePage.qml:73
 #: plugins/bluetooth/DevicePage.qml:82 plugins/bluetooth/DevicePage.qml:110
 #: plugins/printing/printer-sub-pages/Status.qml:50
 #: plugins/wifi/OtherNetwork.qml:316 plugins/wifi/OtherNetwork.qml:455
@@ -82,61 +88,61 @@ msgstr "序列号"
 msgid "None"
 msgstr "无"
 
-#: plugins/about/PageComponent.qml:128
+#: plugins/about/PageComponent.qml:136
 msgid "Wi-Fi address"
 msgstr "Wi-Fi地址"
 
-#: plugins/about/PageComponent.qml:136
+#: plugins/about/PageComponent.qml:144
 msgid "Bluetooth address"
 msgstr "蓝牙地址"
 
-#: plugins/about/PageComponent.qml:147 plugins/about/Storage.qml:31
+#: plugins/about/PageComponent.qml:155 plugins/about/Storage.qml:31
 msgid "Storage"
 msgstr "储存空间"
 
 #. TRANSLATORS: that's the free disk space, indicated in the most appropriate storage unit
-#: plugins/about/PageComponent.qml:149
+#: plugins/about/PageComponent.qml:157
 #, qt-format
 msgid "%1 free"
 msgstr "%1 空闲"
 
-#: plugins/about/PageComponent.qml:156
+#: plugins/about/PageComponent.qml:164
 msgid "Software:"
 msgstr "软件："
 
-#: plugins/about/PageComponent.qml:168
+#: plugins/about/PageComponent.qml:176
 msgid "OS"
 msgstr "操作系统"
 
-#: plugins/about/PageComponent.qml:180
+#: plugins/about/PageComponent.qml:188
 msgid "Last updated"
 msgstr "最后更新"
 
-#: plugins/about/PageComponent.qml:182 plugins/battery/PageComponent.qml:351
+#: plugins/about/PageComponent.qml:190 plugins/battery/PageComponent.qml:351
 #: plugins/battery/PageComponent.qml:369 plugins/battery/SleepValues.qml:116
-#: plugins/security-privacy/PhoneLocking.qml:97
-#: plugins/security-privacy/PhoneLocking.qml:115
+#: plugins/security-privacy/PhoneLocking.qml:96
+#: plugins/security-privacy/PhoneLocking.qml:114
 #: plugins/wifi/NetworkDetails.qml:67
 msgid "Never"
 msgstr "永不"
 
-#: plugins/about/PageComponent.qml:190
+#: plugins/about/PageComponent.qml:198
 msgid "Check for updates"
 msgstr "检查更新"
 
-#: plugins/about/PageComponent.qml:221
+#: plugins/about/PageComponent.qml:229
 msgid "Legal:"
 msgstr "法律信息："
 
-#: plugins/about/PageComponent.qml:226 plugins/about/Software.qml:11
+#: plugins/about/PageComponent.qml:234 plugins/about/Software.qml:11
 msgid "Software licenses"
 msgstr "软件许可"
 
-#: plugins/about/PageComponent.qml:233
+#: plugins/about/PageComponent.qml:241
 msgid "Regulatory info"
 msgstr "管制信息"
 
-#: plugins/about/PageComponent.qml:240
+#: plugins/about/PageComponent.qml:248
 msgid "Developer mode"
 msgstr "开发者模式"
 
@@ -264,9 +270,9 @@ msgstr "未知标题"
 #: plugins/language/RebootNecessary.qml:48 plugins/printing/AddPrinter.qml:41
 #: plugins/reset/EraseEverything.qml:55 plugins/reset/ResetAllSettings.qml:39
 #: plugins/reset/ResetLauncherHome.qml:56
-#: plugins/security-privacy/LockSecurity.qml:365
-#: plugins/security-privacy/SimPin.qml:179
-#: plugins/security-privacy/SimPin.qml:318 plugins/time-date/TimePicker.qml:76
+#: plugins/security-privacy/LockSecurity.qml:364
+#: plugins/security-privacy/SimPin.qml:178
+#: plugins/security-privacy/SimPin.qml:317 plugins/time-date/TimePicker.qml:76
 #: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:887
 msgid "Cancel"
 msgstr "取消"
@@ -291,7 +297,7 @@ msgid "Remove images…"
 msgstr "删除图片…"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
-#: plugins/background/MainPage.qml:37 plugin-strings.generated.js:38
+#: plugins/background/MainPage.qml:37 plugin-strings.generated.js:40
 msgid "Background & Appearance"
 msgstr "背景 & 外观"
 
@@ -300,35 +306,43 @@ msgid "Global theme settings:"
 msgstr "全局主题设置："
 
 #: plugins/background/MainPage.qml:101
-msgid "Enable dark mode"
+#, fuzzy
+#| msgid "Enable dark mode"
+msgid "Enable dark mode for the environment"
 msgstr "启用深色模式"
 
-#: plugins/background/MainPage.qml:110
+#: plugins/background/MainPage.qml:112
+#, fuzzy
+#| msgid "Enable dark mode"
+msgid "Enable dark mode for apps"
+msgstr "启用深色模式"
+
+#: plugins/background/MainPage.qml:121
 msgid ""
 "Note: You may have to restart the applications for the change to take effect."
 msgstr "注意：您可能需要重启设备以使改动生效。"
 
-#: plugins/background/MainPage.qml:116
+#: plugins/background/MainPage.qml:127
 msgid "Visual effects:"
 msgstr "视觉效果："
 
-#: plugins/background/MainPage.qml:120
+#: plugins/background/MainPage.qml:131
 msgid "Enable blur effects"
 msgstr "启用模糊效果"
 
-#: plugins/background/MainPage.qml:129
+#: plugins/background/MainPage.qml:140
 msgid "Background image:"
 msgstr "背景图像："
 
-#: plugins/background/MainPage.qml:140
+#: plugins/background/MainPage.qml:151
 msgid "System art"
 msgstr "系统美术"
 
-#: plugins/background/MainPage.qml:154
+#: plugins/background/MainPage.qml:165
 msgid "Custom"
 msgstr "自定义"
 
-#: plugins/background/MainPage.qml:214
+#: plugins/background/MainPage.qml:225
 msgid "Choose application"
 msgstr "选择应用"
 
@@ -337,7 +351,7 @@ msgid "Preview"
 msgstr "预览"
 
 #: plugins/background/Preview.qml:58
-#: plugins/security-privacy/LockSecurity.qml:386
+#: plugins/security-privacy/LockSecurity.qml:385
 #: plugins/time-date/TimePicker.qml:85
 msgid "Set"
 msgstr "设定"
@@ -357,7 +371,7 @@ msgid "OK"
 msgstr "好的"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
-#: plugins/battery/PageComponent.qml:35 plugin-strings.generated.js:58
+#: plugins/battery/PageComponent.qml:35 plugin-strings.generated.js:60
 msgid "Battery"
 msgstr "电池"
 
@@ -429,18 +443,18 @@ msgid "Display brightness"
 msgstr "亮度"
 
 #: plugins/battery/PageComponent.qml:346
-#: plugins/security-privacy/PhoneLocking.qml:91
+#: plugins/security-privacy/PhoneLocking.qml:90
 msgid "Lock when idle"
 msgstr "闲置时锁屏"
 
 #: plugins/battery/PageComponent.qml:346
-#: plugins/security-privacy/PhoneLocking.qml:92
+#: plugins/security-privacy/PhoneLocking.qml:91
 msgid "Sleep when idle"
 msgstr "闲置时休眠"
 
 #. TRANSLATORS: %1 is the number of seconds
 #: plugins/battery/PageComponent.qml:354
-#: plugins/security-privacy/PhoneLocking.qml:100
+#: plugins/security-privacy/PhoneLocking.qml:99
 #, qt-format
 msgid "After %1 second"
 msgid_plural "After %1 seconds"
@@ -452,8 +466,8 @@ msgstr[0] "在 %1 秒后"
 #: plugins/battery/SleepValues.qml:93 plugins/battery/SleepValues.qml:97
 #: plugins/battery/SleepValues.qml:101 plugins/battery/SleepValues.qml:105
 #: plugins/battery/SleepValues.qml:109 plugins/battery/SleepValues.qml:113
-#: plugins/security-privacy/PhoneLocking.qml:104
-#: plugins/security-privacy/PhoneLocking.qml:112
+#: plugins/security-privacy/PhoneLocking.qml:103
+#: plugins/security-privacy/PhoneLocking.qml:111
 #, qt-format
 msgid "After %1 minute"
 msgid_plural "After %1 minutes"
@@ -466,13 +480,13 @@ msgstr "用于 Wi-Fi 热点"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
 #: plugins/battery/PageComponent.qml:397 plugins/wifi/PageComponent.qml:28
-#: plugin-strings.generated.js:342
+#: plugin-strings.generated.js:358
 msgid "Wi-Fi"
 msgstr "Wi-Fi"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #: plugins/battery/PageComponent.qml:433 plugins/bluetooth/PageComponent.qml:33
-#: plugins/bluetooth/PageComponent.qml:235 plugin-strings.generated.js:74
+#: plugins/bluetooth/PageComponent.qml:235 plugin-strings.generated.js:76
 msgid "Bluetooth"
 msgstr "蓝牙"
 
@@ -658,22 +672,27 @@ msgid "Status"
 msgstr "状态"
 
 #: plugins/bluetooth/DevicePage.qml:128
+#: plugins/printing/printer-sub-pages/Status.qml:78
+msgid "Address"
+msgstr "地址"
+
+#: plugins/bluetooth/DevicePage.qml:132
 msgid "Signal Strength"
 msgstr "信号强度"
 
-#: plugins/bluetooth/DevicePage.qml:133
+#: plugins/bluetooth/DevicePage.qml:137
 msgid "Connect automatically when detected:"
 msgstr "当检测到时自动连接:"
 
-#: plugins/bluetooth/DevicePage.qml:150
+#: plugins/bluetooth/DevicePage.qml:154
 msgid "Disconnect"
 msgstr "断开"
 
-#: plugins/bluetooth/DevicePage.qml:150 plugins/wifi/OtherNetwork.qml:903
+#: plugins/bluetooth/DevicePage.qml:154 plugins/wifi/OtherNetwork.qml:903
 msgid "Connect"
 msgstr "连接"
 
-#: plugins/bluetooth/DevicePage.qml:172
+#: plugins/bluetooth/DevicePage.qml:176
 msgid "Forget this device"
 msgstr "忘记此设备"
 
@@ -732,7 +751,7 @@ msgstr "亮度和显示"
 #. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
 #: plugins/brightness/PageComponent.qml:35
 #: plugins/brightness/plugin/brightness-plugin.cpp:65
-#: plugin-strings.generated.js:98
+#: plugin-strings.generated.js:100
 msgid "Brightness"
 msgstr "亮度"
 
@@ -801,7 +820,7 @@ msgid "There was an unknown error connecting to %1."
 msgstr "连接到 %1 有一个未知的错误。"
 
 #. TRANSLATORS: This is a keyword or name for the gestures plugin which is used while searching
-#: plugins/gestures/PageComponent.qml:29 plugin-strings.generated.js:130
+#: plugins/gestures/PageComponent.qml:29 plugin-strings.generated.js:132
 msgid "Gestures"
 msgstr "手势"
 
@@ -858,8 +877,8 @@ msgid "Starting the hotspot will turn on Wi-Fi."
 msgstr "启动热点将打开 Wifi。"
 
 #: plugins/hotspot/HotspotSetup.qml:249
-#: plugins/security-privacy/LockSecurity.qml:384
-#: plugins/security-privacy/SimPin.qml:187
+#: plugins/security-privacy/LockSecurity.qml:383
+#: plugins/security-privacy/SimPin.qml:186
 msgid "Change"
 msgstr "关联"
 
@@ -869,7 +888,7 @@ msgstr "启动"
 
 #. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
 #: plugins/hotspot/PageComponent.qml:33 plugins/hotspot/PageComponent.qml:85
-#: plugin-strings.generated.js:134
+#: plugin-strings.generated.js:136
 msgid "Hotspot"
 msgstr "热点"
 
@@ -937,7 +956,7 @@ msgid "All layouts available:"
 msgstr "所有可用的布局："
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
-#: plugins/language/PageComponent.qml:37 plugin-strings.generated.js:142
+#: plugins/language/PageComponent.qml:37 plugin-strings.generated.js:144
 msgid "Language & Text"
 msgstr "语言和文字"
 
@@ -1072,7 +1091,7 @@ msgid "All languages available:"
 msgstr "所有可用的语言："
 
 #. TRANSLATORS: This is a keyword or name for the launcher plugin which is used while searching
-#: plugins/launcher/PageComponent.qml:31 plugin-strings.generated.js:168
+#: plugins/launcher/PageComponent.qml:31 plugin-strings.generated.js:170
 msgid "Desktop & Launcher"
 msgstr "桌面 & 启动器"
 
@@ -1160,7 +1179,7 @@ msgid ""
 msgstr "该显示器需要使用蓝牙鼠标或触摸板，并确保它靠近设备，电池已充电。"
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
-#: plugins/mouse/PageComponent.qml:29 plugin-strings.generated.js:174
+#: plugins/mouse/PageComponent.qml:29 plugin-strings.generated.js:176
 msgid "Mouse & Touchpad"
 msgstr "鼠标和触控板"
 
@@ -1186,7 +1205,7 @@ msgstr "双击"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugins/nfc/PageComponent.qml:29 plugins/nfc/PageComponent.qml:47
-#: plugin-strings.generated.js:188
+#: plugin-strings.generated.js:190
 msgid "NFC"
 msgstr "NFC"
 
@@ -1258,7 +1277,7 @@ msgstr "测试警报"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugins/notifications/ClickAppNotifications.qml:62
-#: plugins/notifications/PageComponent.qml:30 plugin-strings.generated.js:198
+#: plugins/notifications/PageComponent.qml:30 plugin-strings.generated.js:200
 msgid "Notifications"
 msgstr "通知"
 
@@ -1287,7 +1306,7 @@ msgstr "通知列表"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
 #: plugins/notifications/ClickAppsSoundsNotify.qml:30
-#: plugins/sound/PageComponent.qml:39 plugin-strings.generated.js:296
+#: plugins/sound/PageComponent.qml:39 plugin-strings.generated.js:298
 msgid "Sound"
 msgstr "声音"
 
@@ -1388,8 +1407,8 @@ msgstr "可选"
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
-#: plugins/security-privacy/Location.qml:35
-#: plugins/security-privacy/PageComponent.qml:208
+#: plugins/security-privacy/Location.qml:34
+#: plugins/security-privacy/PageComponent.qml:207
 msgid "Location"
 msgstr "位置"
 
@@ -1418,7 +1437,7 @@ msgid "PPD file"
 msgstr "PPD 文件"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
-#: plugins/printing/PageComponent.qml:32 plugin-strings.generated.js:234
+#: plugins/printing/PageComponent.qml:32 plugin-strings.generated.js:236
 msgid "Printing"
 msgstr "正在打印"
 
@@ -1545,10 +1564,6 @@ msgstr "作业"
 #: plugins/printing/printer-sub-pages/Status.qml:53
 msgid "Manage Print Jobs"
 msgstr "管理打印机作业"
-
-#: plugins/printing/printer-sub-pages/Status.qml:78
-msgid "Address"
-msgstr "地址"
 
 #: plugins/printing/printer-sub-pages/Status.qml:84
 msgid "Model"
@@ -1690,19 +1705,19 @@ msgstr "无法设置安全提示"
 msgid "Authentication token manipulation error"
 msgstr "认证令牌操作错误"
 
-#: plugins/security-privacy/Location.qml:97
+#: plugins/security-privacy/Location.qml:96
 msgid "Let the device detect your location:"
 msgstr "让设备检测您的位置："
 
-#: plugins/security-privacy/Location.qml:176
+#: plugins/security-privacy/Location.qml:175
 msgid "Using GPS only (less accurate)"
 msgstr "只使用 GSP（不太准确）"
 
-#: plugins/security-privacy/Location.qml:177
+#: plugins/security-privacy/Location.qml:176
 msgid "Using GPS"
 msgstr "使用 GPS"
 
-#: plugins/security-privacy/Location.qml:189
+#: plugins/security-privacy/Location.qml:188
 #, qt-format
 msgid ""
 "Using GPS, anonymized Wi-Fi and cellular network info.<br>By selecting this "
@@ -1711,7 +1726,7 @@ msgstr ""
 "使用 GPS，匿名 Wi-Fi 和移动网络信息。<br>通过选择这个选项，您接受了<a "
 "href='%1'>诺基亚在这项的条款和条件</a>。"
 
-#: plugins/security-privacy/Location.qml:190
+#: plugins/security-privacy/Location.qml:189
 #, qt-format
 msgid ""
 "Using GPS and anonymized Wi-Fi info.<br>By selecting this option you accept "
@@ -1720,24 +1735,24 @@ msgstr ""
 "使用 GPS，匿名 Wi-Fi 。<br>通过选择这个选项，您接受了<a href='%1'>诺基亚在这"
 "项的条款和条件</a>。"
 
-#: plugins/security-privacy/Location.qml:196
+#: plugins/security-privacy/Location.qml:195
 msgid "Not at all"
 msgstr "根本没有"
 
-#: plugins/security-privacy/Location.qml:213
+#: plugins/security-privacy/Location.qml:212
 msgid ""
 "Uses GPS to detect your rough location. When off, GPS turns off to save "
 "battery."
 msgstr "使用GPS来确定您的大概位置。关闭 GPS 可以节省电池电量。"
 
-#: plugins/security-privacy/Location.qml:215
+#: plugins/security-privacy/Location.qml:214
 msgid ""
 "Uses Wi-Fi and GPS to detect your rough location. Turning off location "
 "detection saves battery."
 msgstr ""
 "使用 Wi-Fi 无线基站或 GPS 来确定您的大概位置。关闭定位功能可以节省电池电量。"
 
-#: plugins/security-privacy/Location.qml:217
+#: plugins/security-privacy/Location.qml:216
 msgid ""
 "Uses Wi-Fi (currently off) and GPS to detect your rough location. Turning "
 "off location detection saves battery."
@@ -1745,7 +1760,7 @@ msgstr ""
 "使用 Wi-Fi 无线基站（已关闭）及 GPS 来确定您的大概位置。关闭定位功能可以节省"
 "电池电量。"
 
-#: plugins/security-privacy/Location.qml:219
+#: plugins/security-privacy/Location.qml:218
 msgid ""
 "Uses Wi-Fi, cell tower locations, and GPS to detect your rough location. "
 "Turning off location detection saves battery."
@@ -1753,7 +1768,7 @@ msgstr ""
 "使用 Wi-Fi 无线基站、运营商基站或 GPS 来确定您的大概位置。关闭定位功能可以节"
 "省电池电量。"
 
-#: plugins/security-privacy/Location.qml:221
+#: plugins/security-privacy/Location.qml:220
 msgid ""
 "Uses Wi-Fi, cell tower locations (no current cellular connection), and GPS "
 "to detect your rough location. Turning off location detection saves battery."
@@ -1761,7 +1776,7 @@ msgstr ""
 "使用 Wi-Fi 无线基站、运营商基站（当前未连接至蜂窝数据）、或 GPS 来确定您的大"
 "概位置。关闭定位功能可以节省电池电量。"
 
-#: plugins/security-privacy/Location.qml:223
+#: plugins/security-privacy/Location.qml:222
 msgid ""
 "Uses Wi-Fi (currently off), cell tower locations, and GPS to detect your "
 "rough location. Turning off location detection saves battery."
@@ -1769,7 +1784,7 @@ msgstr ""
 "使用 Wi-Fi 无线基站（已关闭）、运营商基站或 GPS 来确定您的位置。关闭定位功能"
 "可以节省电池电量。"
 
-#: plugins/security-privacy/Location.qml:225
+#: plugins/security-privacy/Location.qml:224
 msgid ""
 "Uses Wi-Fi (currently off), cell tower locations (no current cellular "
 "connection), and GPS to detect your rough location. Turning off location "
@@ -1778,11 +1793,11 @@ msgstr ""
 "使用 Wi-Fi 无线基站（已关闭）、运营商基站（当前未连接至蜂窝数据）或 GPS 来确"
 "定您的位置。关闭定位功能可以节省电池电量。"
 
-#: plugins/security-privacy/Location.qml:232
+#: plugins/security-privacy/Location.qml:231
 msgid "Let apps access this location:"
 msgstr "允许应用程序访问位置："
 
-#: plugins/security-privacy/Location.qml:255
+#: plugins/security-privacy/Location.qml:254
 msgid "None requested"
 msgstr "无要求"
 
@@ -1816,258 +1831,258 @@ msgid "Select pin code prompt:"
 msgstr "选择数字密码提示："
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
-#: plugins/security-privacy/PageComponent.qml:39
-#: plugin-strings.generated.js:272
+#: plugins/security-privacy/PageComponent.qml:38
+#: plugin-strings.generated.js:274
 msgid "Security & Privacy"
 msgstr "安全和隐私"
 
-#: plugins/security-privacy/PageComponent.qml:125
+#: plugins/security-privacy/PageComponent.qml:124
 #: plugins/wifi/OtherNetwork.qml:305
 msgid "Security"
 msgstr "安全"
 
-#: plugins/security-privacy/PageComponent.qml:131
-#: plugins/security-privacy/PhoneLocking.qml:33
+#: plugins/security-privacy/PageComponent.qml:130
+#: plugins/security-privacy/PhoneLocking.qml:32
 msgid "Locking and unlocking"
 msgstr "锁定和解锁"
 
-#: plugins/security-privacy/PageComponent.qml:141
-#: plugins/security-privacy/SimPin.qml:37
-#: plugins/security-privacy/SimPin.qml:398
+#: plugins/security-privacy/PageComponent.qml:140
+#: plugins/security-privacy/SimPin.qml:36
+#: plugins/security-privacy/SimPin.qml:397
 msgid "SIM PIN"
 msgstr "SIM 卡 PIN 码"
 
-#: plugins/security-privacy/PageComponent.qml:144
-#: plugins/security-privacy/PageComponent.qml:216
+#: plugins/security-privacy/PageComponent.qml:143
+#: plugins/security-privacy/PageComponent.qml:215
 msgid "On"
 msgstr "开启"
 
-#: plugins/security-privacy/PageComponent.qml:148
-#: plugins/security-privacy/PageComponent.qml:216
+#: plugins/security-privacy/PageComponent.qml:147
+#: plugins/security-privacy/PageComponent.qml:215
 msgid "Off"
 msgstr "关闭"
 
-#: plugins/security-privacy/PageComponent.qml:155
+#: plugins/security-privacy/PageComponent.qml:154
 msgid "Encryption"
 msgstr "加密"
 
-#: plugins/security-privacy/PageComponent.qml:165
+#: plugins/security-privacy/PageComponent.qml:164
 msgid ""
 "Encryption protects against access to phone data when the phone is connected "
 "to a PC or other device."
 msgstr "加密措施可在手机连接到电脑或其他设备时，防止未经授权的数据访问。"
 
-#: plugins/security-privacy/PageComponent.qml:170
+#: plugins/security-privacy/PageComponent.qml:169
 msgid "Privacy"
 msgstr "隐私设置"
 
-#: plugins/security-privacy/PageComponent.qml:174
+#: plugins/security-privacy/PageComponent.qml:173
 msgid "Stats on welcome screen"
 msgstr "欢迎界面上显示统计数据"
 
-#: plugins/security-privacy/PageComponent.qml:184
+#: plugins/security-privacy/PageComponent.qml:183
 msgid "Messages on welcome screen"
 msgstr "欢迎界面上显示消息"
 
-#: plugins/security-privacy/PageComponent.qml:227
-#: plugins/security-privacy/AppAccess.qml:30
+#: plugins/security-privacy/PageComponent.qml:226
+#: plugins/security-privacy/AppAccess.qml:29
 msgid "App permissions"
 msgstr "应用权限"
 
-#: plugins/security-privacy/AppAccess.qml:70
+#: plugins/security-privacy/AppAccess.qml:69
 msgid "Apps that you have granted access to:"
 msgstr "已通过授权访问的应用程序："
 
-#: plugins/security-privacy/AppAccess.qml:103
+#: plugins/security-privacy/AppAccess.qml:102
 #, qt-format
 msgid "%1/%2"
 msgstr "%1/%2"
 
-#: plugins/security-privacy/AppAccess.qml:104
+#: plugins/security-privacy/AppAccess.qml:103
 msgid "0"
 msgstr "0"
 
-#: plugins/security-privacy/AppAccess.qml:119
+#: plugins/security-privacy/AppAccess.qml:118
 msgid "Apps may also request access to online accounts."
 msgstr "应用程序也可以请求访问在线账户。"
 
-#: plugins/security-privacy/AppAccess.qml:124
+#: plugins/security-privacy/AppAccess.qml:123
 msgid "Online Accounts…"
 msgstr "在线账户…"
 
-#: plugins/security-privacy/LockSecurity.qml:137
-#: plugins/security-privacy/LockSecurity.qml:516
+#: plugins/security-privacy/LockSecurity.qml:136
+#: plugins/security-privacy/LockSecurity.qml:515
 msgid "Change passcode…"
 msgstr "修改密码…"
 
-#: plugins/security-privacy/LockSecurity.qml:139
-#: plugins/security-privacy/LockSecurity.qml:517
+#: plugins/security-privacy/LockSecurity.qml:138
+#: plugins/security-privacy/LockSecurity.qml:516
 msgid "Change passphrase…"
 msgstr "更改口令密语…"
 
-#: plugins/security-privacy/LockSecurity.qml:146
+#: plugins/security-privacy/LockSecurity.qml:145
 msgid "Switch to swipe"
 msgstr "切换至滑动"
 
-#: plugins/security-privacy/LockSecurity.qml:148
+#: plugins/security-privacy/LockSecurity.qml:147
 msgid "Switch to passcode"
 msgstr "切换到密码"
 
-#: plugins/security-privacy/LockSecurity.qml:150
+#: plugins/security-privacy/LockSecurity.qml:149
 msgid "Switch to passphrase"
 msgstr "切换至口令密语"
 
-#: plugins/security-privacy/LockSecurity.qml:159
+#: plugins/security-privacy/LockSecurity.qml:158
 msgid "Existing passcode"
 msgstr "已存在的密码"
 
-#: plugins/security-privacy/LockSecurity.qml:161
+#: plugins/security-privacy/LockSecurity.qml:160
 msgid "Existing passphrase"
 msgstr "当前口令密语"
 
-#: plugins/security-privacy/LockSecurity.qml:231
+#: plugins/security-privacy/LockSecurity.qml:230
 msgid "Choose passcode"
 msgstr "选择新密码"
 
-#: plugins/security-privacy/LockSecurity.qml:233
+#: plugins/security-privacy/LockSecurity.qml:232
 msgid "Choose passphrase"
 msgstr "选择口令密语"
 
-#: plugins/security-privacy/LockSecurity.qml:291
+#: plugins/security-privacy/LockSecurity.qml:290
 msgid "Confirm passcode"
 msgstr "确认新密码"
 
-#: plugins/security-privacy/LockSecurity.qml:293
+#: plugins/security-privacy/LockSecurity.qml:292
 msgid "Confirm passphrase"
 msgstr "确认口令密语"
 
-#: plugins/security-privacy/LockSecurity.qml:348
+#: plugins/security-privacy/LockSecurity.qml:347
 msgid "Those passcodes don't match. Try again."
 msgstr "密码不一致，请重试。"
 
-#: plugins/security-privacy/LockSecurity.qml:351
+#: plugins/security-privacy/LockSecurity.qml:350
 msgid "Those passphrases don't match. Try again."
 msgstr "口令密语不一致，请重新输入。"
 
-#: plugins/security-privacy/LockSecurity.qml:381
+#: plugins/security-privacy/LockSecurity.qml:380
 msgid "Unset"
 msgstr "清除设置"
 
-#: plugins/security-privacy/LockSecurity.qml:480
+#: plugins/security-privacy/LockSecurity.qml:479
 msgid "Unlock the device using:"
 msgstr "解锁设备通过:"
 
-#: plugins/security-privacy/LockSecurity.qml:487
+#: plugins/security-privacy/LockSecurity.qml:486
 msgid "Swipe (no security)"
 msgstr "滑动（无安全保护）"
 
-#: plugins/security-privacy/LockSecurity.qml:488
+#: plugins/security-privacy/LockSecurity.qml:487
 msgid "Passcode..."
 msgstr "密码…"
 
-#: plugins/security-privacy/LockSecurity.qml:489
+#: plugins/security-privacy/LockSecurity.qml:488
 msgid "Passphrase..."
 msgstr "口令…"
 
-#: plugins/security-privacy/LockSecurity.qml:538
+#: plugins/security-privacy/LockSecurity.qml:537
 msgid "Biometrics:"
 msgstr "生物识别："
 
-#: plugins/security-privacy/LockSecurity.qml:543
-#: plugins/security-privacy/PhoneLocking.qml:64
+#: plugins/security-privacy/LockSecurity.qml:542
+#: plugins/security-privacy/PhoneLocking.qml:63
 msgid "Fingerprint"
 msgstr "指纹"
 
-#: plugins/security-privacy/LockSecurity.qml:546
+#: plugins/security-privacy/LockSecurity.qml:545
 msgid "No fingerprints set"
 msgstr "未设置指纹"
 
-#: plugins/security-privacy/LockSecurity.qml:563
+#: plugins/security-privacy/LockSecurity.qml:562
 msgid "Fingerprint can only be used with passcode or password unlock method"
 msgstr "只可在密码或口令密语解锁方法中使用指纹"
 
-#: plugins/security-privacy/LockSecurity.qml:567
+#: plugins/security-privacy/LockSecurity.qml:566
 msgid "Fingerprint ID"
 msgstr "指纹 ID"
 
-#: plugins/security-privacy/here-terms.qml:25
+#: plugins/security-privacy/here-terms.qml:24
 msgid "Nokia HERE"
 msgstr "诺基亚 HERE"
 
-#: plugins/security-privacy/SimPin.qml:48
+#: plugins/security-privacy/SimPin.qml:47
 msgid "Change SIM PIN"
 msgstr "修改SIM卡PIN码"
 
-#: plugins/security-privacy/SimPin.qml:53
-#: plugins/security-privacy/SimPin.qml:219
+#: plugins/security-privacy/SimPin.qml:52
+#: plugins/security-privacy/SimPin.qml:218
 #, qt-format
 msgid "Incorrect PIN. %1 attempt remaining."
 msgid_plural "Incorrect PIN. %1 attempts remaining."
 msgstr[0] "不正确的PIN。尚有 %1 次尝试机会。"
 
-#: plugins/security-privacy/SimPin.qml:58
-#: plugins/security-privacy/SimPin.qml:120
-#: plugins/security-privacy/SimPin.qml:224
-#: plugins/security-privacy/SimPin.qml:297
+#: plugins/security-privacy/SimPin.qml:57
+#: plugins/security-privacy/SimPin.qml:119
+#: plugins/security-privacy/SimPin.qml:223
+#: plugins/security-privacy/SimPin.qml:296
 msgid "No more attempts allowed"
 msgstr "不允许更多的尝试"
 
-#: plugins/security-privacy/SimPin.qml:93
+#: plugins/security-privacy/SimPin.qml:92
 msgid "Current PIN:"
 msgstr "当前PIN码："
 
-#: plugins/security-privacy/SimPin.qml:115
-#: plugins/security-privacy/SimPin.qml:292
+#: plugins/security-privacy/SimPin.qml:114
+#: plugins/security-privacy/SimPin.qml:291
 #, qt-format
 msgid "%1 attempt allowed."
 msgid_plural "%1 attempts allowed."
 msgstr[0] "尚可尝试 %1 次。"
 
-#: plugins/security-privacy/SimPin.qml:135
+#: plugins/security-privacy/SimPin.qml:134
 msgid "Choose new PIN:"
 msgstr "选择新PIN码："
 
-#: plugins/security-privacy/SimPin.qml:146
+#: plugins/security-privacy/SimPin.qml:145
 msgid "Confirm new PIN:"
 msgstr "确认新PIN码："
 
-#: plugins/security-privacy/SimPin.qml:168
+#: plugins/security-privacy/SimPin.qml:167
 msgid "PINs don't match. Try again."
 msgstr "PIN码不一致。请重试。"
 
-#: plugins/security-privacy/SimPin.qml:213
+#: plugins/security-privacy/SimPin.qml:212
 msgid "Enter SIM PIN"
 msgstr "输入SIM卡PIN码"
 
-#: plugins/security-privacy/SimPin.qml:214
+#: plugins/security-privacy/SimPin.qml:213
 msgid "Enter Previous SIM PIN"
 msgstr "输入旧PIN码"
 
-#: plugins/security-privacy/SimPin.qml:334
+#: plugins/security-privacy/SimPin.qml:333
 msgid "Unlock"
 msgstr "解锁"
 
-#: plugins/security-privacy/SimPin.qml:334
+#: plugins/security-privacy/SimPin.qml:333
 msgid "Lock"
 msgstr "锁定"
 
-#: plugins/security-privacy/SimPin.qml:413
+#: plugins/security-privacy/SimPin.qml:412
 msgid "Unlocked"
 msgstr "解锁"
 
-#: plugins/security-privacy/SimPin.qml:416
+#: plugins/security-privacy/SimPin.qml:415
 msgid "Change PIN…"
 msgstr "更改PIN码…"
 
-#: plugins/security-privacy/SimPin.qml:427
+#: plugins/security-privacy/SimPin.qml:426
 msgid "Locked"
 msgstr "锁定"
 
-#: plugins/security-privacy/SimPin.qml:431
+#: plugins/security-privacy/SimPin.qml:430
 msgid "Unlock…"
 msgstr "解锁…"
 
-#: plugins/security-privacy/SimPin.qml:445
+#: plugins/security-privacy/SimPin.qml:444
 msgid ""
 "When a SIM PIN is set, it must be entered to access cellular services after "
 "restarting the device or swapping the SIM."
@@ -2075,43 +2090,43 @@ msgstr ""
 "当给一个 SIM 卡设置 PIN 码后，在重启设备或切换 SIM 卡后，需要输入 PIN码 以访"
 "问通信服务。"
 
-#: plugins/security-privacy/SimPin.qml:449
+#: plugins/security-privacy/SimPin.qml:448
 msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
 msgstr "多次输入错误的PIN码可能使SIM卡永久锁定。"
 
-#: plugins/security-privacy/PhoneLocking.qml:62
+#: plugins/security-privacy/PhoneLocking.qml:61
 msgid "Passcode"
 msgstr "密码"
 
-#: plugins/security-privacy/PhoneLocking.qml:63
+#: plugins/security-privacy/PhoneLocking.qml:62
 msgid "Passphrase"
 msgstr "口令"
 
-#: plugins/security-privacy/PhoneLocking.qml:128
+#: plugins/security-privacy/PhoneLocking.qml:127
 msgid "Sleep locks immediately"
 msgstr "休眠立即锁定"
 
-#: plugins/security-privacy/PhoneLocking.qml:134
+#: plugins/security-privacy/PhoneLocking.qml:133
 msgid "When locked:"
 msgstr "当锁定时："
 
-#: plugins/security-privacy/PhoneLocking.qml:140
+#: plugins/security-privacy/PhoneLocking.qml:139
 msgid "Allow Launcher"
 msgstr "允许启动器"
 
-#: plugins/security-privacy/PhoneLocking.qml:154
+#: plugins/security-privacy/PhoneLocking.qml:153
 msgid "Allow quick settings"
 msgstr "允许快速设置"
 
-#: plugins/security-privacy/PhoneLocking.qml:168
+#: plugins/security-privacy/PhoneLocking.qml:167
 msgid "Hide notifications content"
 msgstr "隐藏通知内容"
 
-#: plugins/security-privacy/PhoneLocking.qml:183
+#: plugins/security-privacy/PhoneLocking.qml:182
 msgid "Turn on lock security to restrict access when the device is locked."
 msgstr "手机屏幕关闭时，开启锁屏限制。"
 
-#: plugins/security-privacy/PhoneLocking.qml:184
+#: plugins/security-privacy/PhoneLocking.qml:183
 msgid "Other apps and functions will prompt you to unlock."
 msgstr "其他应用程序和功能会提示你进行解锁。"
 
@@ -2124,12 +2139,12 @@ msgid "Set the time zone:"
 msgstr "设置时区："
 
 #: plugins/time-date/ChooseTimeZone.qml:51
-#: plugins/time-date/PageComponent.qml:85
+#: plugins/time-date/PageComponent.qml:91
 msgid "Automatically"
 msgstr "自动"
 
 #: plugins/time-date/ChooseTimeZone.qml:51
-#: plugins/time-date/PageComponent.qml:85
+#: plugins/time-date/PageComponent.qml:91
 msgid "Manually"
 msgstr "手动"
 
@@ -2142,17 +2157,39 @@ msgid "No matching place"
 msgstr "没有符合的地点"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
-#: plugins/time-date/PageComponent.qml:31 plugin-strings.generated.js:314
+#: plugins/time-date/PageComponent.qml:32 plugin-strings.generated.js:316
 msgid "Time and Date"
 msgstr "时间和日期"
 
-#: plugins/time-date/PageComponent.qml:64
+#: plugins/time-date/PageComponent.qml:70
 msgid "Time zone:"
 msgstr "时区："
 
-#: plugins/time-date/PageComponent.qml:79
+#: plugins/time-date/PageComponent.qml:85
 msgid "Set the time and date:"
 msgstr "设置时间和日期："
+
+#: plugins/time-date/PageComponent.qml:143
+#, fuzzy
+#| msgid "Show battery percentage in indicator"
+msgid "Show in indicator:"
+msgstr "在指示器中显示电量百分比"
+
+#: plugins/time-date/PageComponent.qml:149
+msgid "Calendar"
+msgstr ""
+
+#: plugins/time-date/PageComponent.qml:164
+msgid "Show week numbers"
+msgstr ""
+
+#: plugins/time-date/PageComponent.qml:181
+msgid "Events"
+msgstr ""
+
+#: plugins/time-date/PageComponent.qml:196
+msgid "Include alarms"
+msgstr ""
 
 #: plugins/time-date/TimePicker.qml:26
 msgid "Set time & date"
@@ -2167,7 +2204,7 @@ msgid "Date"
 msgstr "日期"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
-#: plugins/vpn/PageComponent.qml:31 plugin-strings.generated.js:324
+#: plugins/vpn/PageComponent.qml:31 plugin-strings.generated.js:340
 msgid "VPN"
 msgstr "VPN"
 
@@ -2558,305 +2595,312 @@ msgid "about"
 msgstr "关于"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
+#: plugin-strings.generated.js:6
+#, fuzzy
+#| msgid "System"
+msgid "system"
+msgstr "系统"
+
+#. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
-#: plugin-strings.generated.js:6 plugin-strings.generated.js:82
+#: plugin-strings.generated.js:8 plugin-strings.generated.js:84
 msgid "device"
 msgstr "设备"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
-#: plugin-strings.generated.js:8
+#: plugin-strings.generated.js:10
 msgid "info"
 msgstr "详情"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
-#: plugin-strings.generated.js:10
+#: plugin-strings.generated.js:12
 msgid "phone"
 msgstr "电话"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
-#: plugin-strings.generated.js:12
+#: plugin-strings.generated.js:14
 msgid "number"
 msgstr "号码"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
-#: plugin-strings.generated.js:14
+#: plugin-strings.generated.js:16
 msgid "imei"
 msgstr "imei"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
-#: plugin-strings.generated.js:16
+#: plugin-strings.generated.js:18
 msgid "serial"
 msgstr "序列号"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:18 plugin-strings.generated.js:338
-#: plugin-strings.generated.js:360
+#: plugin-strings.generated.js:20 plugin-strings.generated.js:354
+#: plugin-strings.generated.js:376
 msgid "address"
 msgstr "地址"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
-#: plugin-strings.generated.js:20
+#: plugin-strings.generated.js:22
 msgid "mac"
 msgstr "mac"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
-#: plugin-strings.generated.js:22
+#: plugin-strings.generated.js:24
 msgid "licenses"
 msgstr "许可证"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
-#: plugin-strings.generated.js:24
+#: plugin-strings.generated.js:26
 msgid "developer"
 msgstr "开发者"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
-#: plugin-strings.generated.js:26 plugin-strings.generated.js:200
+#: plugin-strings.generated.js:28 plugin-strings.generated.js:202
 msgid "software"
 msgstr "软件"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
-#: plugin-strings.generated.js:28
+#: plugin-strings.generated.js:30
 msgid "storage"
 msgstr "存储"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
-#: plugin-strings.generated.js:30
+#: plugin-strings.generated.js:32
 msgid "disk"
 msgstr "磁盘"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
-#: plugin-strings.generated.js:32
+#: plugin-strings.generated.js:34
 msgid "space"
 msgstr "空间"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
-#: plugin-strings.generated.js:34
+#: plugin-strings.generated.js:36
 msgid "version"
 msgstr "版本"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
-#: plugin-strings.generated.js:36
+#: plugin-strings.generated.js:38
 msgid "revision"
 msgstr "修订"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the launcher plugin which is used while searching
-#: plugin-strings.generated.js:40 plugin-strings.generated.js:172
+#: plugin-strings.generated.js:42 plugin-strings.generated.js:174
 msgid "appearance"
 msgstr "外观"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
-#: plugin-strings.generated.js:42
+#: plugin-strings.generated.js:44
 #, fuzzy
 #| msgid "Dash background"
 msgid "background"
 msgstr "冲撞背景"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
-#: plugin-strings.generated.js:44
+#: plugin-strings.generated.js:46
 msgid "wallpaper"
 msgstr "壁纸"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
-#: plugin-strings.generated.js:46
+#: plugin-strings.generated.js:48
 msgid "art"
 msgstr "艺术"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
-#: plugin-strings.generated.js:48
+#: plugin-strings.generated.js:50
 msgid "photo"
 msgstr "照片"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
-#: plugin-strings.generated.js:50
+#: plugin-strings.generated.js:52
 msgid "picture"
 msgstr "图片"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
-#: plugin-strings.generated.js:52
+#: plugin-strings.generated.js:54
 msgid "image"
 msgstr "图像"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
-#: plugin-strings.generated.js:54
+#: plugin-strings.generated.js:56
 msgid "theme"
 msgstr ""
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
-#: plugin-strings.generated.js:56
+#: plugin-strings.generated.js:58
 msgid "dark"
 msgstr ""
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
-#: plugin-strings.generated.js:60
+#: plugin-strings.generated.js:62
 msgid "battery"
 msgstr "电池"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
-#: plugin-strings.generated.js:62
+#: plugin-strings.generated.js:64
 msgid "power"
 msgstr "电源"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
-#: plugin-strings.generated.js:64
+#: plugin-strings.generated.js:66
 msgid "charge"
 msgstr "电量"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
-#: plugin-strings.generated.js:66
+#: plugin-strings.generated.js:68
 msgid "idle"
 msgstr "空闲"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
-#: plugin-strings.generated.js:68 plugin-strings.generated.js:228
-#: plugin-strings.generated.js:278
+#: plugin-strings.generated.js:70 plugin-strings.generated.js:230
+#: plugin-strings.generated.js:280
 msgid "lock"
 msgstr "锁定"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
-#: plugin-strings.generated.js:70
+#: plugin-strings.generated.js:72
 msgid "disable"
 msgstr "禁用"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
-#: plugin-strings.generated.js:72
+#: plugin-strings.generated.js:74
 msgid "enable"
 msgstr "启用"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
-#: plugin-strings.generated.js:76
+#: plugin-strings.generated.js:78
 msgid "bluetooth"
 msgstr "蓝牙"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
-#: plugin-strings.generated.js:78
+#: plugin-strings.generated.js:80
 msgid "headset"
 msgstr "耳机"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
-#: plugin-strings.generated.js:80
+#: plugin-strings.generated.js:82
 msgid "pair"
 msgstr "配对"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
-#: plugin-strings.generated.js:84
+#: plugin-strings.generated.js:86
 msgid "discover"
 msgstr "发现"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
-#: plugin-strings.generated.js:86
+#: plugin-strings.generated.js:88
 msgid "car"
 msgstr "汽车"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
-#: plugin-strings.generated.js:88
+#: plugin-strings.generated.js:90
 msgid "handsfree"
 msgstr "免提"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:90 plugin-strings.generated.js:346
+#: plugin-strings.generated.js:92 plugin-strings.generated.js:362
 msgid "wireless"
 msgstr "无线网络"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:92 plugin-strings.generated.js:328
-#: plugin-strings.generated.js:352
+#: plugin-strings.generated.js:94 plugin-strings.generated.js:344
+#: plugin-strings.generated.js:368
 msgid "connect"
 msgstr "连接"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:94 plugin-strings.generated.js:330
-#: plugin-strings.generated.js:354
+#: plugin-strings.generated.js:96 plugin-strings.generated.js:346
+#: plugin-strings.generated.js:370
 msgid "disconnect"
 msgstr "断开连接"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
-#: plugin-strings.generated.js:96
+#: plugin-strings.generated.js:98
 msgid "stereo"
 msgstr "立体声"
 
 #. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
-#: plugin-strings.generated.js:100
+#: plugin-strings.generated.js:102
 msgid "brightness"
 msgstr "亮度"
 
 #. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
-#: plugin-strings.generated.js:102 plugin-strings.generated.js:162
+#: plugin-strings.generated.js:104 plugin-strings.generated.js:164
 msgid "display"
 msgstr "显示"
 
 #. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
-#: plugin-strings.generated.js:104 plugin-strings.generated.js:230
+#: plugin-strings.generated.js:106 plugin-strings.generated.js:232
 msgid "screen"
 msgstr "屏幕"
 
 #. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
-#: plugin-strings.generated.js:106 plugin-strings.generated.js:150
-#: plugin-strings.generated.js:322
+#: plugin-strings.generated.js:108 plugin-strings.generated.js:152
+#: plugin-strings.generated.js:324
 msgid "automatic"
 msgstr "自动"
 
 #. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
-#: plugin-strings.generated.js:108
+#: plugin-strings.generated.js:110
 msgid "adjust"
 msgstr "适应"
 
 #. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
-#: plugin-strings.generated.js:110
+#: plugin-strings.generated.js:112
 msgid "Example"
 msgstr "示例"
 
 #. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
-#: plugin-strings.generated.js:112
+#: plugin-strings.generated.js:114
 msgid "example"
 msgstr "样例"
 
 #. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
-#: plugin-strings.generated.js:114
+#: plugin-strings.generated.js:116
 msgid "test"
 msgstr "测试"
 
 #. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
-#: plugin-strings.generated.js:116
+#: plugin-strings.generated.js:118
 msgid "sample"
 msgstr "示例"
 
 #. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
-#: plugin-strings.generated.js:118
+#: plugin-strings.generated.js:120
 msgid "Flight Mode"
 msgstr "飞行模式"
 
 #. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
-#: plugin-strings.generated.js:120
+#: plugin-strings.generated.js:122
 msgid "flight"
 msgstr "飞行"
 
 #. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
-#: plugin-strings.generated.js:122
+#: plugin-strings.generated.js:124
 msgid "plane"
 msgstr "飞机"
 
 #. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
-#: plugin-strings.generated.js:124
+#: plugin-strings.generated.js:126
 msgid "offline"
 msgstr "离线"
 
 #. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
-#: plugin-strings.generated.js:126
+#: plugin-strings.generated.js:128
 msgid "airplane"
 msgstr "飞行模式"
 
@@ -2864,429 +2908,467 @@ msgstr "飞行模式"
 #. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:128 plugin-strings.generated.js:136
-#: plugin-strings.generated.js:326 plugin-strings.generated.js:344
+#: plugin-strings.generated.js:130 plugin-strings.generated.js:138
+#: plugin-strings.generated.js:342 plugin-strings.generated.js:360
 msgid "network"
 msgstr "网络"
 
 #. TRANSLATORS: This is a keyword or name for the gestures plugin which is used while searching
-#: plugin-strings.generated.js:132
+#: plugin-strings.generated.js:134
 #, fuzzy
 #| msgid "Pictures"
 msgid "gestures"
 msgstr "图片"
 
 #. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
-#: plugin-strings.generated.js:138
+#: plugin-strings.generated.js:140
 msgid "hotspot"
 msgstr "热点"
 
 #. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
-#: plugin-strings.generated.js:140
+#. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
+#: plugin-strings.generated.js:142 plugin-strings.generated.js:338
 msgid "tethering"
 msgstr "数据共享"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
-#: plugin-strings.generated.js:144
+#: plugin-strings.generated.js:146
 msgid "language"
 msgstr "语言"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:146 plugin-strings.generated.js:310
+#: plugin-strings.generated.js:148 plugin-strings.generated.js:312
 msgid "keyboard"
 msgstr "键盘"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
-#: plugin-strings.generated.js:148
+#: plugin-strings.generated.js:150
 msgid "spellcheck"
 msgstr "拼写检查"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
-#: plugin-strings.generated.js:152
+#: plugin-strings.generated.js:154
 msgid "correct"
 msgstr "修正"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
-#: plugin-strings.generated.js:154
+#: plugin-strings.generated.js:156
 msgid "suggestions"
 msgstr "建议"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
-#: plugin-strings.generated.js:156
+#: plugin-strings.generated.js:158
 msgid "capitalization"
 msgstr "大写"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
-#: plugin-strings.generated.js:158
+#: plugin-strings.generated.js:160
 msgid "punctuation"
 msgstr "标点符号"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
-#: plugin-strings.generated.js:160
+#: plugin-strings.generated.js:162
 msgid "layout"
 msgstr "布局"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
-#: plugin-strings.generated.js:164
+#: plugin-strings.generated.js:166
 msgid "words"
 msgstr "词汇"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
-#: plugin-strings.generated.js:166
+#: plugin-strings.generated.js:168
 msgid "vibration"
 msgstr "振动"
 
 #. TRANSLATORS: This is a keyword or name for the launcher plugin which is used while searching
-#: plugin-strings.generated.js:170
+#: plugin-strings.generated.js:172
 msgid "launcher"
 msgstr "启动器"
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
-#: plugin-strings.generated.js:176
+#: plugin-strings.generated.js:178
 msgid "mouse"
 msgstr "鼠标"
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
-#: plugin-strings.generated.js:178
+#: plugin-strings.generated.js:180
 msgid "touchpad"
 msgstr "触摸板"
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
-#: plugin-strings.generated.js:180
+#: plugin-strings.generated.js:182
 msgid "tap"
 msgstr "点击"
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
-#: plugin-strings.generated.js:182
+#: plugin-strings.generated.js:184
 msgid "touch"
 msgstr "触控"
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
-#: plugin-strings.generated.js:184
+#: plugin-strings.generated.js:186
 msgid "click"
 msgstr "click包"
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
-#: plugin-strings.generated.js:186
+#: plugin-strings.generated.js:188
 msgid "input"
 msgstr "输入"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
-#: plugin-strings.generated.js:190
+#: plugin-strings.generated.js:192
 msgid "nfc"
 msgstr ""
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
-#: plugin-strings.generated.js:192
+#: plugin-strings.generated.js:194
 msgid "near"
 msgstr ""
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
-#: plugin-strings.generated.js:194
+#: plugin-strings.generated.js:196
 msgid "field"
 msgstr ""
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
-#: plugin-strings.generated.js:196
+#: plugin-strings.generated.js:198
 #, fuzzy
 #| msgid "Authentication"
 msgid "communication"
 msgstr "验证"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
-#: plugin-strings.generated.js:202
+#: plugin-strings.generated.js:204
 msgid "notifications"
 msgstr "通知"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
-#: plugin-strings.generated.js:204 plugin-strings.generated.js:232
+#: plugin-strings.generated.js:206 plugin-strings.generated.js:234
 msgid "apps"
 msgstr "应用"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
-#: plugin-strings.generated.js:206
+#: plugin-strings.generated.js:208
 msgid "authorize"
 msgstr "授权"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
-#: plugin-strings.generated.js:208
+#: plugin-strings.generated.js:210
 #, fuzzy
 #| msgid "Alerts:"
 msgid "alerts"
 msgstr "警报："
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
-#: plugin-strings.generated.js:210
+#: plugin-strings.generated.js:212
 msgid "permissions"
 msgstr "权限"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
-#: plugin-strings.generated.js:212
+#: plugin-strings.generated.js:214
 msgid "badges"
 msgstr "徽章"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
-#: plugin-strings.generated.js:214
+#: plugin-strings.generated.js:216
 msgid "facebook"
 msgstr "facebook"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
-#: plugin-strings.generated.js:216
+#: plugin-strings.generated.js:218
 msgid "twitter"
 msgstr "twitter"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
-#: plugin-strings.generated.js:218
+#: plugin-strings.generated.js:220
 msgid "flickr"
 msgstr "flickr"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
-#: plugin-strings.generated.js:220
+#: plugin-strings.generated.js:222
 msgid "gmail"
 msgstr "gmail"
 
 #. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
-#: plugin-strings.generated.js:222
+#: plugin-strings.generated.js:224
 msgid "Rotation Lock"
 msgstr "屏幕方向锁定"
 
 #. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
-#: plugin-strings.generated.js:224
+#: plugin-strings.generated.js:226
 msgid "rotation"
 msgstr "旋转"
 
 #. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
-#: plugin-strings.generated.js:226
+#: plugin-strings.generated.js:228
 msgid "orientation"
 msgstr "屏幕方向"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
-#: plugin-strings.generated.js:236
+#: plugin-strings.generated.js:238
 msgid "printer"
 msgstr "打印机"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
-#: plugin-strings.generated.js:238
+#: plugin-strings.generated.js:240
 msgid "printers"
 msgstr "打印机"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
-#: plugin-strings.generated.js:240
+#: plugin-strings.generated.js:242
 msgid "printing"
 msgstr "打印中"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
-#: plugin-strings.generated.js:242
+#: plugin-strings.generated.js:244
 msgid "pdf"
 msgstr "pdf"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
-#: plugin-strings.generated.js:244
+#: plugin-strings.generated.js:246
 msgid "ppd"
 msgstr "ppd"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
-#: plugin-strings.generated.js:246
+#: plugin-strings.generated.js:248
 msgid "collate"
 msgstr "整理"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
-#: plugin-strings.generated.js:248
+#: plugin-strings.generated.js:250
 msgid "copies"
 msgstr "副本"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
-#: plugin-strings.generated.js:250
+#: plugin-strings.generated.js:252
 msgid "colormodel"
 msgstr "色彩模式"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
-#: plugin-strings.generated.js:252
+#: plugin-strings.generated.js:254
 msgid "greyscale"
 msgstr "灰阶"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
-#: plugin-strings.generated.js:254
+#: plugin-strings.generated.js:256
 msgid "color"
 msgstr "色彩"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
-#: plugin-strings.generated.js:256
+#: plugin-strings.generated.js:258
 msgid "laser"
 msgstr "镭射"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
-#: plugin-strings.generated.js:258
+#: plugin-strings.generated.js:260
 msgid "ink"
 msgstr "墨水"
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
-#: plugin-strings.generated.js:260
+#: plugin-strings.generated.js:262
 msgid "Reset"
 msgstr "重置"
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
-#: plugin-strings.generated.js:262
+#: plugin-strings.generated.js:264
 msgid "reset"
 msgstr "重置"
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
-#: plugin-strings.generated.js:264
+#: plugin-strings.generated.js:266
 msgid "erase"
 msgstr "擦除"
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
-#: plugin-strings.generated.js:266
+#: plugin-strings.generated.js:268
 msgid "factory"
 msgstr "工厂"
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
-#: plugin-strings.generated.js:268
+#: plugin-strings.generated.js:270
 msgid "clear"
 msgstr "清除"
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
-#: plugin-strings.generated.js:270
+#: plugin-strings.generated.js:272
 msgid "restore"
 msgstr "恢复"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
-#: plugin-strings.generated.js:274
+#: plugin-strings.generated.js:276
 msgid "security"
 msgstr "安全"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
-#: plugin-strings.generated.js:276
+#: plugin-strings.generated.js:278
 msgid "privacy"
 msgstr "隐私"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
-#: plugin-strings.generated.js:280
+#: plugin-strings.generated.js:282
 msgid "sim"
 msgstr "sim"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
-#: plugin-strings.generated.js:282
+#: plugin-strings.generated.js:284
 msgid "pin"
 msgstr "pin"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
-#: plugin-strings.generated.js:284
+#: plugin-strings.generated.js:286
 msgid "code"
 msgstr "代码"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
-#: plugin-strings.generated.js:286
+#: plugin-strings.generated.js:288
 msgid "password"
 msgstr "密码"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
-#: plugin-strings.generated.js:288
+#: plugin-strings.generated.js:290
 msgid "passphrase"
 msgstr "密语"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
-#: plugin-strings.generated.js:290
+#: plugin-strings.generated.js:292
 msgid "swipe"
 msgstr "滑动"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
-#: plugin-strings.generated.js:292
+#: plugin-strings.generated.js:294
 msgid "allow"
 msgstr "允许"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
-#: plugin-strings.generated.js:294
+#: plugin-strings.generated.js:296
 msgid "access"
 msgstr "访问"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:298
+#: plugin-strings.generated.js:300
 msgid "sound"
 msgstr "音效"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:300
+#: plugin-strings.generated.js:302
 msgid "silent"
 msgstr "静音"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:302
+#: plugin-strings.generated.js:304
 msgid "ringtone"
 msgstr "铃声"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:304
+#: plugin-strings.generated.js:306
 msgid "vibrate"
 msgstr "震动"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:306
+#: plugin-strings.generated.js:308
 msgid "dialpad"
 msgstr "拨号板"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:308
+#: plugin-strings.generated.js:310
 msgid "message"
 msgstr "信息"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
-#: plugin-strings.generated.js:312
+#: plugin-strings.generated.js:314
 msgid "volume"
 msgstr "音量"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
-#: plugin-strings.generated.js:316
+#: plugin-strings.generated.js:318
 msgid "time"
 msgstr "时间"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
-#: plugin-strings.generated.js:318
+#: plugin-strings.generated.js:320
 msgid "date"
 msgstr "日期"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
-#: plugin-strings.generated.js:320
+#: plugin-strings.generated.js:322
 msgid "timezone"
 msgstr "时区"
 
-#. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
+#. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
+#: plugin-strings.generated.js:326
+msgid "USB"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
+#: plugin-strings.generated.js:328
+msgid "usb"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
+#: plugin-strings.generated.js:330
+msgid "adb"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:332
+#, fuzzy
+#| msgid "tap"
+msgid "mtp"
+msgstr "点击"
+
+#. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
+#: plugin-strings.generated.js:334
+msgid "rndis"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
+#: plugin-strings.generated.js:336
+#, fuzzy
+#| msgid "charge"
+msgid "charging"
+msgstr "电量"
+
+#. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
+#: plugin-strings.generated.js:348
 msgid "vpn"
 msgstr "虚拟专用网络"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
-#: plugin-strings.generated.js:334
+#: plugin-strings.generated.js:350
 msgid "openvpn"
 msgstr "OpenVPN"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:336 plugin-strings.generated.js:358
+#: plugin-strings.generated.js:352 plugin-strings.generated.js:374
 msgid "ip"
 msgstr "ip"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
-#: plugin-strings.generated.js:340
+#: plugin-strings.generated.js:356
 msgid "routing"
 msgstr "路由"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:348
+#: plugin-strings.generated.js:364
 msgid "wifi"
 msgstr "wifi"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:350
+#: plugin-strings.generated.js:366
 msgid "WiFi"
 msgstr "WiFi"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
-#: plugin-strings.generated.js:356
+#: plugin-strings.generated.js:372
 msgid "hidden"
 msgstr "隐藏"
+
+#~ msgid "About"
+#~ msgstr "关于"
 
 #~ msgid "Apps that have requested access to your camera"
 #~ msgstr "请求使用手机上相机的应用程序"
