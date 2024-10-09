@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 19:50+0000\n"
-"PO-Revision-Date: 2024-04-30 20:07+0000\n"
+"PO-Revision-Date: 2024-10-09 10:28+0000\n"
 "Last-Translator: gallegonovato <fran-carro@hotmail.es>\n"
-"Language-Team: Spanish <https://hosted.weblate.org/projects/lomiri/lomiri-"
-"system-settings/es/>\n"
+"Language-Team: Spanish <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings/es/>\n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.5.3-dev\n"
+"X-Generator: Weblate 5.8-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -67,10 +67,8 @@ msgstr "No se puede mostrar esta licencia."
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugins/about/PageComponent.qml:33 plugin-strings.generated.js:2
-#, fuzzy
-#| msgid "System art"
 msgid "System information"
-msgstr "Diseño del sistema"
+msgstr "Información del sistema"
 
 #: plugins/about/PageComponent.qml:98
 msgid "Serial"
@@ -78,7 +76,7 @@ msgstr "N.º de serie"
 
 #: plugins/about/PageComponent.qml:106
 msgid "Press to show"
-msgstr ""
+msgstr "Pulse para mostrar"
 
 #: plugins/about/PageComponent.qml:115 plugins/about/PageComponent.qml:116
 #: plugins/about/PageComponent.qml:127 plugins/bluetooth/DevicePage.qml:73
@@ -311,16 +309,12 @@ msgid "Global theme settings:"
 msgstr "Configuración global del tema:"
 
 #: plugins/background/MainPage.qml:101
-#, fuzzy
-#| msgid "Enable dark mode"
 msgid "Enable dark mode for the environment"
-msgstr "Activar el modo oscuro"
+msgstr "Habilitar el modo oscuro para el entorno"
 
 #: plugins/background/MainPage.qml:112
-#, fuzzy
-#| msgid "Enable dark mode"
 msgid "Enable dark mode for apps"
-msgstr "Activar el modo oscuro"
+msgstr "Activar el modo oscuro en las aplicaciones"
 
 #: plugins/background/MainPage.qml:121
 msgid ""
@@ -2219,26 +2213,24 @@ msgid "Set the time and date:"
 msgstr "Establecer la fecha y la hora:"
 
 #: plugins/time-date/PageComponent.qml:143
-#, fuzzy
-#| msgid "Show battery percentage in indicator"
 msgid "Show in indicator:"
-msgstr "Mostrar porcentaje de batería en el indicador"
+msgstr "Mostrar en el indicador:"
 
 #: plugins/time-date/PageComponent.qml:149
 msgid "Calendar"
-msgstr ""
+msgstr "Calendario"
 
 #: plugins/time-date/PageComponent.qml:164
 msgid "Show week numbers"
-msgstr ""
+msgstr "Mostrar los números de la semana"
 
 #: plugins/time-date/PageComponent.qml:181
 msgid "Events"
-msgstr ""
+msgstr "Eventos"
 
 #: plugins/time-date/PageComponent.qml:196
 msgid "Include alarms"
-msgstr ""
+msgstr "Incluir alarmas"
 
 #: plugins/time-date/TimePicker.qml:26
 msgid "Set time & date"
@@ -2649,10 +2641,8 @@ msgstr "acerca de"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:6
-#, fuzzy
-#| msgid "System"
 msgid "system"
-msgstr "Sistema"
+msgstr "sistema"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
@@ -3345,36 +3335,32 @@ msgstr "zona horaria"
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:326
 msgid "USB"
-msgstr ""
+msgstr "USB"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:328
 msgid "usb"
-msgstr ""
+msgstr "usb"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:330
 msgid "adb"
-msgstr ""
+msgstr "adb"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:332
-#, fuzzy
-#| msgid "tap"
 msgid "mtp"
-msgstr "tocar"
+msgstr "mtp"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:334
 msgid "rndis"
-msgstr ""
+msgstr "rndis"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:336
-#, fuzzy
-#| msgid "charge"
 msgid "charging"
-msgstr "carga"
+msgstr "cargando"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugin-strings.generated.js:348
