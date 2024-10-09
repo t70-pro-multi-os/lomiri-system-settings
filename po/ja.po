@@ -8,10 +8,10 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 19:50+0000\n"
-"PO-Revision-Date: 2024-09-29 07:15+0000\n"
+"PO-Revision-Date: 2024-10-09 19:40+0000\n"
 "Last-Translator: umesaburo sagawa <atowa-notonare-yamatonare427@pm.me>\n"
-"Language-Team: Japanese <https://hosted.weblate.org/projects/lomiri/lomiri-"
-"system-settings/ja/>\n"
+"Language-Team: Japanese <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings/ja/>\n"
 "Language: ja\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -66,10 +66,8 @@ msgstr "このライセンスは表示できません。"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugins/about/PageComponent.qml:33 plugin-strings.generated.js:2
-#, fuzzy
-#| msgid "System art"
 msgid "System information"
-msgstr "システムアート"
+msgstr "システム情報"
 
 #: plugins/about/PageComponent.qml:98
 msgid "Serial"
@@ -77,7 +75,7 @@ msgstr "シリアル番号"
 
 #: plugins/about/PageComponent.qml:106
 msgid "Press to show"
-msgstr ""
+msgstr "押すと表示されます"
 
 #: plugins/about/PageComponent.qml:115 plugins/about/PageComponent.qml:116
 #: plugins/about/PageComponent.qml:127 plugins/bluetooth/DevicePage.qml:73
@@ -309,16 +307,12 @@ msgid "Global theme settings:"
 msgstr "グローバルなテーマ設定："
 
 #: plugins/background/MainPage.qml:101
-#, fuzzy
-#| msgid "Enable dark mode"
 msgid "Enable dark mode for the environment"
-msgstr "ダークモードを有効にする"
+msgstr "環境に合わせてダークモードを有効にする"
 
 #: plugins/background/MainPage.qml:112
-#, fuzzy
-#| msgid "Enable dark mode"
 msgid "Enable dark mode for apps"
-msgstr "ダークモードを有効にする"
+msgstr "アプリのダークモードを有効にする"
 
 #: plugins/background/MainPage.qml:121
 msgid ""
@@ -2197,26 +2191,24 @@ msgid "Set the time and date:"
 msgstr "日付と時間を設定:"
 
 #: plugins/time-date/PageComponent.qml:143
-#, fuzzy
-#| msgid "Show battery percentage in indicator"
 msgid "Show in indicator:"
-msgstr "インジケーターにバッテリーのパーセンテージを表示する"
+msgstr "インジケーターで表示:"
 
 #: plugins/time-date/PageComponent.qml:149
 msgid "Calendar"
-msgstr ""
+msgstr "カレンダー"
 
 #: plugins/time-date/PageComponent.qml:164
 msgid "Show week numbers"
-msgstr ""
+msgstr "週番号を表示する"
 
 #: plugins/time-date/PageComponent.qml:181
 msgid "Events"
-msgstr ""
+msgstr "イベント"
 
 #: plugins/time-date/PageComponent.qml:196
 msgid "Include alarms"
-msgstr ""
+msgstr "アラームを含める"
 
 #: plugins/time-date/TimePicker.qml:26
 msgid "Set time & date"
@@ -2625,8 +2617,6 @@ msgstr "概要"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:6
-#, fuzzy
-#| msgid "System"
 msgid "system"
 msgstr "システム"
 
@@ -3323,36 +3313,32 @@ msgstr "タイムゾーン"
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:326
 msgid "USB"
-msgstr ""
+msgstr "USB"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:328
 msgid "usb"
-msgstr ""
+msgstr "usb"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:330
 msgid "adb"
-msgstr ""
+msgstr "adb"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:332
-#, fuzzy
-#| msgid "tap"
 msgid "mtp"
-msgstr "タップ"
+msgstr "mtp"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:334
 msgid "rndis"
-msgstr ""
+msgstr "ランディス"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:336
-#, fuzzy
-#| msgid "charge"
 msgid "charging"
-msgstr "充電完了"
+msgstr "充電"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugin-strings.generated.js:348
