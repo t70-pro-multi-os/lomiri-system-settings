@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 19:50+0000\n"
-"PO-Revision-Date: 2024-03-11 08:26+0000\n"
-"Last-Translator: Giannis Vassilopoulos <jv23040320@gmail.com>\n"
-"Language-Team: Greek <https://hosted.weblate.org/projects/lomiri/lomiri-"
-"system-settings/el/>\n"
+"PO-Revision-Date: 2024-10-12 15:31+0000\n"
+"Last-Translator: ikozyris <ioannis.kozyris@outlook.com>\n"
+"Language-Team: Greek <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings/el/>\n"
 "Language: el\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.5-dev\n"
+"X-Generator: Weblate 5.8-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -286,7 +286,7 @@ msgstr "Άγνωστος τίτλος"
 #: plugins/security-privacy/SimPin.qml:317 plugins/time-date/TimePicker.qml:76
 #: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:887
 msgid "Cancel"
-msgstr "Ακύρωση"
+msgstr "Ακύρωση"
 
 #: plugins/background/Components/AddRemove.qml:54
 #: plugins/background/Components/AddRemove.qml:69
@@ -612,7 +612,7 @@ msgstr "Αποσυνδεδεμένο"
 
 #: plugins/bluetooth/DevicePage.qml:41 plugins/wifi/Common.qml:96
 msgid "Unknown"
-msgstr "Άγνωστο"
+msgstr "'Αγνωστο"
 
 #: plugins/bluetooth/DevicePage.qml:47
 msgid "Computer"
