@@ -7,8 +7,8 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 19:50+0000\n"
-"PO-Revision-Date: 2024-07-24 04:09+0000\n"
-"Last-Translator: Allan Nordhøy <epost@anotheragency.no>\n"
+"PO-Revision-Date: 2024-10-20 11:10+0000\n"
+"Last-Translator: Lars Bahner <lars.bahner@gmail.com>\n"
 "Language-Team: Norwegian Bokmål <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings/nb_NO/>\n"
 "Language: nb\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.7-dev\n"
+"X-Generator: Weblate 5.8-rc\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -64,10 +64,8 @@ msgstr "Klarte ikke å vise lisensen."
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugins/about/PageComponent.qml:33 plugin-strings.generated.js:2
-#, fuzzy
-#| msgid "System Art"
 msgid "System information"
-msgstr "Systemkunst"
+msgstr "Systeminformasjon"
 
 #: plugins/about/PageComponent.qml:98
 msgid "Serial"
@@ -75,7 +73,7 @@ msgstr "Serienummer"
 
 #: plugins/about/PageComponent.qml:106
 msgid "Press to show"
-msgstr ""
+msgstr "Klikk for å vise"
 
 #: plugins/about/PageComponent.qml:115 plugins/about/PageComponent.qml:116
 #: plugins/about/PageComponent.qml:127 plugins/bluetooth/DevicePage.qml:73
@@ -91,11 +89,11 @@ msgstr "Ingen"
 
 #: plugins/about/PageComponent.qml:136
 msgid "Wi-Fi address"
-msgstr "Trådløs nettverksadresse"
+msgstr "Trådløs adresse"
 
 #: plugins/about/PageComponent.qml:144
 msgid "Bluetooth address"
-msgstr "Blåtannsadresse"
+msgstr "Blåtannadresse"
 
 #: plugins/about/PageComponent.qml:155 plugins/about/Storage.qml:31
 msgid "Storage"
@@ -156,8 +154,6 @@ msgid "System Reserved"
 msgstr "Systemreservert"
 
 #: plugins/about/Storage.qml:124
-#, fuzzy
-#| msgid "Used by apps"
 msgid "Used by system"
 msgstr "Brukt av systemet"
 
@@ -183,7 +179,7 @@ msgstr "Nedlastinger"
 
 #: plugins/about/Storage.qml:130
 msgid "Anbox"
-msgstr "Anbox"
+msgstr "Anboks"
 
 #: plugins/about/Storage.qml:131
 msgid "Libertine"
@@ -223,9 +219,8 @@ msgid "OS Build Details"
 msgstr "OS-oppbygningsdetaljer"
 
 #: plugins/about/Version.qml:60
-#, fuzzy
 msgid "OS update channel"
-msgstr "OS-oppdateringskanal"
+msgstr "oppdateringskanal"
 
 #: plugins/about/Version.qml:67
 msgid "OS build number"
@@ -303,35 +298,25 @@ msgstr "Fjern bilder …"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugins/background/MainPage.qml:37 plugin-strings.generated.js:40
-#, fuzzy
-#| msgid "Background"
 msgid "Background & Appearance"
-msgstr "Bakgrunn"
+msgstr "Bakgrunn & Utseende"
 
 #: plugins/background/MainPage.qml:97
-#, fuzzy
-#| msgid "Reset all system settings"
 msgid "Global theme settings:"
-msgstr "Tilbakestill alle systeminnstillinger"
+msgstr "Globale draktinnstillinger:"
 
 #: plugins/background/MainPage.qml:101
-#, fuzzy
-#| msgid "Enable dark mode"
 msgid "Enable dark mode for the environment"
-msgstr "Mørk drakt"
+msgstr "Sett mørk drakt for miljøet"
 
 #: plugins/background/MainPage.qml:112
-#, fuzzy
-#| msgid "Enable dark mode"
 msgid "Enable dark mode for apps"
-msgstr "Mørk drakt"
+msgstr "Mørk drakt for apper"
 
 #: plugins/background/MainPage.qml:121
-#, fuzzy
-#| msgid "The device needs to restart for changes to take effect."
 msgid ""
 "Note: You may have to restart the applications for the change to take effect."
-msgstr "Enheten må startes på nytt for at endringene skal tre i kraft."
+msgstr "NB! Enheten må kanskje omstartes for at endringene skal tre i kraft."
 
 #: plugins/background/MainPage.qml:127
 msgid "Visual effects:"
@@ -342,14 +327,10 @@ msgid "Enable blur effects"
 msgstr "Skru på tilsløringseffekt"
 
 #: plugins/background/MainPage.qml:140
-#, fuzzy
-#| msgid "background"
 msgid "Background image:"
-msgstr "bakgrunn"
+msgstr "Bakgrunnsbilde:"
 
 #: plugins/background/MainPage.qml:151
-#, fuzzy
-#| msgid "System Art"
 msgid "System art"
 msgstr "Systemkunst"
 
@@ -372,14 +353,12 @@ msgid "Set"
 msgstr "Velg"
 
 #: plugins/background/WallpaperGrid.qml:265
-#, fuzzy
 msgid "Not possible"
 msgstr "Ikke mulig"
 
 #: plugins/background/WallpaperGrid.qml:267
-#, fuzzy
 msgid "The currently active background image cannot be deleted!"
-msgstr "Aktivt bakgrunnsbilde kan ikke slettes."
+msgstr "Kan ikke slette bakgrunnsbildet i bruk!"
 
 #: plugins/background/WallpaperGrid.qml:270
 #: plugins/brightness/WifiDisplaysAlert.qml:38
@@ -451,7 +430,6 @@ msgid "Show battery percentage in indicator"
 msgstr "Vis batteriprosent i indikator"
 
 #: plugins/battery/PageComponent.qml:313
-#, fuzzy
 msgid "Show charging information on lock screen"
 msgstr "Vis ladeinfo på låseskjermen"
 
@@ -577,7 +555,7 @@ msgstr "Bekreft at PIN-koden som vises på «%1» samsvarer med koden du ser her
 
 #: plugins/bluetooth/ConfirmPasskeyDialog.qml:57
 msgid "Confirm PIN"
-msgstr "Bekreft PIN-kode"
+msgstr "Bekreft PIN"
 
 #: plugins/bluetooth/DevicePage.qml:37 plugins/bluetooth/PageComponent.qml:290
 #: plugins/brightness/PageComponent.qml:161
@@ -744,10 +722,8 @@ msgid "Searching…"
 msgstr "Søker…"
 
 #: plugins/bluetooth/PageComponent.qml:269
-#, fuzzy
-#| msgid "Connected devices:"
 msgid "Paired devices:"
-msgstr "Tilkoblede enheter:"
+msgstr "Parede enheter:"
 
 #: plugins/bluetooth/PageComponent.qml:308
 msgid "Connect another device:"
@@ -785,10 +761,8 @@ msgid "Brightness"
 msgstr "Lysstyrke"
 
 #: plugins/brightness/PageComponent.qml:77
-#, fuzzy
-#| msgid "Display brightness"
 msgid "Display brightness:"
-msgstr "Vis lysstyrke"
+msgstr "Lysstyrke:"
 
 #: plugins/brightness/PageComponent.qml:115
 msgid "Adjust automatically"
@@ -799,10 +773,8 @@ msgid "Brightens and dims the display to suit the surroundings."
 msgstr "Tilpasser lysstyrke etter omgivelsene."
 
 #: plugins/brightness/PageComponent.qml:137
-#, fuzzy
-#| msgid "Display"
 msgid "Display:"
-msgstr "Skjerm"
+msgstr "Skjerm:"
 
 #: plugins/brightness/PageComponent.qml:143
 msgid "External display"
@@ -866,9 +838,8 @@ msgid "Double-tap anywhere on the screen to wake device."
 msgstr "Dobbelttrykk hvor som helst for å vekke enheten."
 
 #: plugins/gestures/PageComponent.qml:92
-#, fuzzy
 msgid "Edge drag areas width:"
-msgstr "Bredde for dragningskanter:"
+msgstr "Kanbredde:"
 
 #: plugins/gestures/PageComponent.qml:106
 #, qt-format
@@ -876,11 +847,12 @@ msgid "Current value: %1"
 msgstr "Nåværende verdi: %1"
 
 #: plugins/gestures/PageComponent.qml:152
-#, fuzzy
 msgid ""
 "With a higher value, the swipe area at the edges to trigger an action is "
 "wider. The default value is 2."
-msgstr "Høyere verdi gir kantene mer rom for sveip. Forvalgt verdi er «2»."
+msgstr ""
+"Høyere verdi gir kantene mer rom for å utløse en handling ved sveip. "
+"Forvalgt verdi er «2»."
 
 #: plugins/hotspot/HotspotSetup.qml:61
 msgid "Change Hotspot Setup"
@@ -899,10 +871,8 @@ msgid "Choose a name"
 msgstr "Angi navn for delt internettforbindelse"
 
 #: plugins/hotspot/HotspotSetup.qml:166
-#, fuzzy
-#| msgid "Require a password (recommended):"
 msgid "Require a password (recommended)"
-msgstr "Krev passord (anbefales):"
+msgstr "Krev passord (anbefales)"
 
 #: plugins/hotspot/HotspotSetup.qml:197 plugins/wifi/NetworkDetails.qml:87
 #: plugins/wifi/OtherNetwork.qml:819
@@ -911,7 +881,7 @@ msgstr "Vis passord"
 
 #: plugins/hotspot/HotspotSetup.qml:219
 msgid "Starting the hotspot will turn on Wi-Fi."
-msgstr "Aktivering av lokalt delt nettverk slår på trådløst nettverk."
+msgstr "Start av trådløs sone skrur på trådløst nettverk."
 
 #: plugins/hotspot/HotspotSetup.qml:249
 #: plugins/security-privacy/LockSecurity.qml:383
@@ -934,8 +904,9 @@ msgid ""
 "When hotspot is on, other devices can use your cellular data connection over "
 "Wi-Fi. Normal data charges apply."
 msgstr ""
-"Når deling er slått på, kan andre enheter bruke mobildata-tilkoblingen din "
-"over trådløst nettverk. Du belastes for databruk som normalt."
+"Når trådløs deling er slått på, kan andre enheter bruke mobildata-"
+"tilkoblingen din over trådløst nettverk. Du belastes for databruk som "
+"normalt."
 
 #: plugins/hotspot/PageComponent.qml:115
 msgid ""
@@ -955,12 +926,11 @@ msgstr "Sett opp deling av internettforbindelse…"
 
 #: plugins/hotspot/PageComponent.qml:155
 msgid "Wi-Fi is off"
-msgstr "Trådløst nettverk er deaktivert"
+msgstr "Trådløst nettverk er av"
 
 #: plugins/hotspot/PageComponent.qml:156
 msgid "In order to create a hotspot, you need to turn Wi-Fi on."
-msgstr ""
-"For å kunne opprette et lokalt delt nettverk, må du slå på trådløst nettverk."
+msgstr "For å kunne opprette en trådløs sone, må du slå på trådløst nettverk."
 
 #: plugins/hotspot/PageComponent.qml:160
 msgid "Turn on Wi-Fi"
@@ -1130,25 +1100,20 @@ msgstr "Alle tilgjengelige språk:"
 
 #. TRANSLATORS: This is a keyword or name for the launcher plugin which is used while searching
 #: plugins/launcher/PageComponent.qml:31 plugin-strings.generated.js:170
-#, fuzzy
-#| msgid "Reset Launcher"
 msgid "Desktop & Launcher"
-msgstr "Skrivebord og programoppstarter"
+msgstr "Skrivebord & Oppstarter"
 
 #: plugins/launcher/PageComponent.qml:65
 msgid "On large screens:"
 msgstr "På store skjermer:"
 
 #: plugins/launcher/PageComponent.qml:73
-#, fuzzy
 msgid "Enable workspaces"
-msgstr "Skru på arbeidsområder"
+msgstr "Aktivér arbeidsområder"
 
 #: plugins/launcher/PageComponent.qml:74
-#, fuzzy
-#| msgid "Supoprt for multiple virtual workspaces"
 msgid "Support for multiple virtual workspaces"
-msgstr "Støtte for mange virtuelle arbeidsområder"
+msgstr "Støtte for flere virtuelle arbeidsområder"
 
 #: plugins/launcher/PageComponent.qml:87
 msgid "Always show the launcher"
@@ -1266,14 +1231,12 @@ msgid "Cell Broadcast is not available"
 msgstr "Telefoni-kringkasting er ikke tilgjengelig"
 
 #: plugins/notifications/CellBroadcast.qml:157
-#, fuzzy
 msgid "Cell Broadcast Enabled"
-msgstr "Telefonikringkasting påskrudd"
+msgstr "Mobilkringkasting På"
 
 #: plugins/notifications/CellBroadcast.qml:157
-#, fuzzy
 msgid "Cell Broadcast Disabled"
-msgstr "Telefonikringkasting avpåskrudd"
+msgstr "Mobilkringkasting Av"
 
 #: plugins/notifications/CellBroadcast.qml:167
 msgid "Alerts:"
@@ -1308,25 +1271,20 @@ msgid "Child abduction emergency bulletins"
 msgstr "Bortføringsvarsels-oppdateringer"
 
 #: plugins/notifications/CellBroadcast.qml:228
-#, fuzzy
 msgid "Public safety messages"
-msgstr "Meldinger om samfunnstrygghet"
+msgstr "Meldinger om offentlig sikkerhet"
 
 #: plugins/notifications/CellBroadcast.qml:229
-#, fuzzy
-#| msgid "Severe threats to life and property"
 msgid "Recommended actions to save life and property"
-msgstr "Alvorlige farer for liv og eiendom"
+msgstr "Anbefalte handlinger for å sikre liv og eiendom"
 
 #: plugins/notifications/CellBroadcast.qml:242
 msgid "Tests"
 msgstr "Tester"
 
 #: plugins/notifications/CellBroadcast.qml:243
-#, fuzzy
-#| msgid "alerts"
 msgid "Tests alerts"
-msgstr "Tester varsler"
+msgstr "Tester varsling"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugins/notifications/ClickAppNotifications.qml:62
@@ -1566,7 +1524,6 @@ msgid "Quality"
 msgstr "Kvalitet"
 
 #: plugins/printing/printer-sub-pages/Policies.qml:27
-#, fuzzy
 msgid "Enabled"
 msgstr "Påskrudd"
 
@@ -1682,10 +1639,8 @@ msgid "Silent Mode"
 msgstr "Stillemodus"
 
 #: plugins/sound/PageComponent.qml:100
-#, fuzzy
-#| msgid "Ringer:"
 msgid "Ringer volume:"
-msgstr "Ringelyd:"
+msgstr "Ringevolum:"
 
 #: plugins/sound/PageComponent.qml:142
 msgid "High volume can damage your hearing."
@@ -1716,10 +1671,8 @@ msgid "Messages:"
 msgstr "Meldinger:"
 
 #: plugins/sound/PageComponent.qml:220 plugins/sound/PageComponent.qml:226
-#, fuzzy
-#| msgid "Custom message sound"
 msgid "Message sound"
-msgstr "Egendefinert meldingslyd"
+msgstr "Meldingslyd"
 
 #: plugins/sound/PageComponent.qml:243
 msgid "Vibrate with message sound"
@@ -1787,9 +1740,9 @@ msgid ""
 "Using GPS, anonymized Wi-Fi and cellular network info.<br>By selecting this "
 "option you accept the <a href='%1'>Nokia HERE terms and conditions</a>."
 msgstr ""
-"Bruker GPS, anonymisert Wi-Fi og telefoninettverksinfo.<br>Velg å velge "
-"dette alternativet, godtar du <a href='%1'>Nokia HERE-vilkår og betingelser</"
-"a>."
+"Bruker GPS, anonymisert trådløst nettverk og info fra mobilnettet.<br>Velg å "
+"velge dette alternativet, godtar du <a href='%1'>Nokia HERE-vilkår og "
+"betingelser</a>."
 
 #: plugins/security-privacy/Location.qml:189
 #, qt-format
@@ -1797,8 +1750,8 @@ msgid ""
 "Using GPS and anonymized Wi-Fi info.<br>By selecting this option you accept "
 "the <a href='%1'>Nokia HERE terms and conditions</a>."
 msgstr ""
-"Bruker GPS og anonymisert Wi-Fi info.<br>Velg å velge dette alternativet, "
-"godtar du <a href='%1'>Nokia HERE-vilkår og betingelser</a>."
+"Bruker GPS og anonymisert trådløst nettverk.<br>Velg å velge dette "
+"alternativet, godtar du <a href='%1'>Nokia HERE-vilkår og betingelser</a>."
 
 #: plugins/security-privacy/Location.qml:195
 msgid "Not at all"
@@ -1813,72 +1766,53 @@ msgstr ""
 "av GPS."
 
 #: plugins/security-privacy/Location.qml:214
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi and GPS to detect your rough location. Turning off location "
-#| "detection saves battery."
 msgid ""
 "Uses Wi-Fi and GPS to detect your rough location. Turning off location "
 "detection saves battery."
 msgstr ""
-"Bruker trådløst nettverk og GPS for å finne ut hvor du er. Du kan forlenge "
-"batteritiden ved å skru av denne funksjonen."
+"Bruker trådløst nettverk og GPS for å finne ut omtrent hvor du er. Skru av "
+"for å forlenge batteritiden."
 
 #: plugins/security-privacy/Location.qml:216
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi (currently off) and GPS to detect your rough location. Turning "
-#| "off location detection saves battery."
 msgid ""
 "Uses Wi-Fi (currently off) and GPS to detect your rough location. Turning "
 "off location detection saves battery."
 msgstr ""
-"Bruker trådløst nettverk (som for øyeblikket er slått av) og GPS for å finne "
-"ut hvor du er. Du kan forlenge batteritiden ved å skru av denne funksjonen."
+"Bruker trådløst nettverk ( avslått) og GPS for å finne ut hvor du er. Skru "
+"av for å forlenge batteritiden."
 
 #: plugins/security-privacy/Location.qml:218
-#, fuzzy
 msgid ""
 "Uses Wi-Fi, cell tower locations, and GPS to detect your rough location. "
 "Turning off location detection saves battery."
 msgstr ""
-"Bruker trådløst nettverk, telefonsignal og GPS for å finne ut hvor du er. Du "
-"kan forlenge batteritiden ved å skru av denne funksjonen."
+"Bruker trådløst nettverk, mobilnett og GPS for å finne ut omtrent hvor du "
+"er. Skru av for å forlenge batteritiden."
 
 #: plugins/security-privacy/Location.qml:220
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi, cell tower locations (no current cellular connection), and GPS "
-#| "to detect your rough location. Turning off location detection saves "
-#| "battery."
 msgid ""
 "Uses Wi-Fi, cell tower locations (no current cellular connection), and GPS "
 "to detect your rough location. Turning off location detection saves battery."
 msgstr ""
-"Bruker trådløst nettverk, telefonsignal (som for øyeblikket ikke har "
-"forbindelse) og GPS for å finne ut hvor du er. Du kan forlenge batteritiden "
-"ved å skru av denne funksjonen."
+"Bruker trådløst nettverk, mobilnett (frakoblet) og GPS for å finne ut "
+"omtrent hvor du er. Sru av for å forlenge batteritiden."
 
 #: plugins/security-privacy/Location.qml:222
-#, fuzzy
 msgid ""
 "Uses Wi-Fi (currently off), cell tower locations, and GPS to detect your "
 "rough location. Turning off location detection saves battery."
 msgstr ""
-"Bruker trådløst nettverk (som for øyeblikket er slått av), telefonsignal og "
-"GPS for å finne ut hvor du er. Du kan forlenge batteritiden ved å skru av "
-"denne funksjonen."
+"Bruker trådløst nettverk (avslått), mobilnett og GPS for å finne ut omtrent "
+"hvor du er. Skru av for å forlenge batteritiden."
 
 #: plugins/security-privacy/Location.qml:224
-#, fuzzy
 msgid ""
 "Uses Wi-Fi (currently off), cell tower locations (no current cellular "
 "connection), and GPS to detect your rough location. Turning off location "
 "detection saves battery."
 msgstr ""
-"Bruker trådløst nettverk (som for øyeblikket er slått av), telefonsignal "
-"(som for øyeblikket ikke har forbindelse) og GPS for å finne ut hvor du er. "
-"Du kan forlenge batteritiden ved å skru av denne funksjonen."
+"Bruker trådløst nettverk, mobilnett (mangler forbindelse) og GPS for å finne "
+"ut omtrent hvor du er. Skru av for å forlenge batteritiden."
 
 #: plugins/security-privacy/Location.qml:231
 msgid "Let apps access this location:"
@@ -1890,24 +1824,20 @@ msgstr "Ingen etterspurt"
 
 #: plugins/security-privacy/PincodePrompts.qml:12
 #: plugins/security-privacy/PincodePrompts.qml:17
-#, fuzzy
-#| msgid "4-digit passcode"
 msgid "Digits passcode"
-msgstr "4-sifret kode"
+msgstr "PIN"
 
 #: plugins/security-privacy/PincodePrompts.qml:29
 msgid "edit"
 msgstr "rediger"
 
 #: plugins/security-privacy/PincodePrompts.qml:55
-#, fuzzy
 msgid "Keyboard prompt"
-msgstr "Tastaturoppsprett"
+msgstr "Ledetekst"
 
 #: plugins/security-privacy/PincodePrompts.qml:55
-#, fuzzy
 msgid "Default keyboard input"
-msgstr "Forvalgt tastaturoppsett"
+msgstr "Forvalgt ledetekst"
 
 #: plugins/security-privacy/PincodePrompts.qml:56
 msgid "Circle pattern"
@@ -1918,9 +1848,8 @@ msgid "Click or swipe on digits to unlock"
 msgstr "Klikk eller dra tallene for å låse opp"
 
 #: plugins/security-privacy/PincodePrompts.qml:78
-#, fuzzy
 msgid "Select pin code prompt:"
-msgstr "Ved PIN-kodespørring:"
+msgstr "Velg PIN-ledetekst:"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugins/security-privacy/PageComponent.qml:38
@@ -2052,7 +1981,7 @@ msgstr "Bekreft passordfrase"
 
 #: plugins/security-privacy/LockSecurity.qml:347
 msgid "Those passcodes don't match. Try again."
-msgstr "Kodene du tastet er er ulike. Prøv igjen."
+msgstr "Kodene er ulike. Prøv igjen."
 
 #: plugins/security-privacy/LockSecurity.qml:350
 msgid "Those passphrases don't match. Try again."
@@ -2071,19 +2000,14 @@ msgid "Swipe (no security)"
 msgstr "Sveip (ingen sikkerhet)"
 
 #: plugins/security-privacy/LockSecurity.qml:487
-#, fuzzy
-#| msgid "Passcode"
 msgid "Passcode..."
-msgstr "Kode"
+msgstr "PIN..."
 
 #: plugins/security-privacy/LockSecurity.qml:488
-#, fuzzy
-#| msgid "Passphrase"
 msgid "Passphrase..."
-msgstr "Passordfrase"
+msgstr "Passordfrase..."
 
 #: plugins/security-privacy/LockSecurity.qml:537
-#, fuzzy
 msgid "Biometrics:"
 msgstr "Biometri:"
 
@@ -2093,15 +2017,12 @@ msgid "Fingerprint"
 msgstr "Fingeravtrykk"
 
 #: plugins/security-privacy/LockSecurity.qml:545
-#, fuzzy
-#| msgid "Fingerprint"
 msgid "No fingerprints set"
-msgstr "Fingeravtrykk"
+msgstr "Ingen fingeravtrykk satt"
 
 #: plugins/security-privacy/LockSecurity.qml:562
-#, fuzzy
 msgid "Fingerprint can only be used with passcode or password unlock method"
-msgstr "Fingeravtrykk kan kun brukes med kode, eller passordopplåsingsmetode"
+msgstr "Fingeravtrykk kan kun brukes når opplåsing med PIN eller passord er på"
 
 #: plugins/security-privacy/LockSecurity.qml:566
 msgid "Fingerprint ID"
@@ -2120,8 +2041,8 @@ msgstr "Endre SIM-kortets PIN-kode"
 #, qt-format
 msgid "Incorrect PIN. %1 attempt remaining."
 msgid_plural "Incorrect PIN. %1 attempts remaining."
-msgstr[0] "Feil PIN-kode. %1 forsøk gjenstår."
-msgstr[1] "Feil PIN-kode. %1 forsøk gjenstår."
+msgstr[0] "Feil PIN. %1 forsøk gjenstår."
+msgstr[1] "Feil PIN. %1 forsøk gjenstår."
 
 #: plugins/security-privacy/SimPin.qml:57
 #: plugins/security-privacy/SimPin.qml:119
@@ -2139,8 +2060,8 @@ msgstr "Gjeldende PIN-kode:"
 #, qt-format
 msgid "%1 attempt allowed."
 msgid_plural "%1 attempts allowed."
-msgstr[0] "%1 forsøk tillatt."
-msgstr[1] "%1 forsøk tillatt."
+msgstr[0] "%1 forsøk gjenstår."
+msgstr[1] "%1 forsøk gjenstår."
 
 #: plugins/security-privacy/SimPin.qml:134
 msgid "Choose new PIN:"
@@ -2212,27 +2133,20 @@ msgid "Sleep locks immediately"
 msgstr "Lås umiddelbart ved hvilemodus"
 
 #: plugins/security-privacy/PhoneLocking.qml:133
-#, fuzzy
-#| msgid "When locked, allow:"
 msgid "When locked:"
-msgstr "Tillat følgende i låst tilstand:"
+msgstr "Når låst:"
 
 #: plugins/security-privacy/PhoneLocking.qml:139
-#, fuzzy
-#| msgid "Launcher"
 msgid "Allow Launcher"
-msgstr "Oppstarter"
+msgstr "Tillat oppstarter"
 
 #: plugins/security-privacy/PhoneLocking.qml:153
-#, fuzzy
-#| msgid "Notifications and quick settings"
 msgid "Allow quick settings"
-msgstr "Varslinger og hurtiginnstillinger"
+msgstr "Tillat hurtiginnstillinger"
 
 #: plugins/security-privacy/PhoneLocking.qml:167
-#, fuzzy
 msgid "Hide notifications content"
-msgstr "Skjul merknadsinnhold"
+msgstr "Skjul varslingsinnhold"
 
 #: plugins/security-privacy/PhoneLocking.qml:182
 msgid "Turn on lock security to restrict access when the device is locked."
@@ -2282,26 +2196,24 @@ msgid "Set the time and date:"
 msgstr "Still inn dato og klokkeslett:"
 
 #: plugins/time-date/PageComponent.qml:143
-#, fuzzy
-#| msgid "Show battery percentage in indicator"
 msgid "Show in indicator:"
-msgstr "Vis batteriprosent i indikator"
+msgstr "Vis i indikator:"
 
 #: plugins/time-date/PageComponent.qml:149
 msgid "Calendar"
-msgstr ""
+msgstr "Kalender"
 
 #: plugins/time-date/PageComponent.qml:164
 msgid "Show week numbers"
-msgstr ""
+msgstr "Vis ukenumre"
 
 #: plugins/time-date/PageComponent.qml:181
 msgid "Events"
-msgstr ""
+msgstr "Hendelser"
 
 #: plugins/time-date/PageComponent.qml:196
 msgid "Include alarms"
-msgstr ""
+msgstr "Inkludér alarmer"
 
 #: plugins/time-date/TimePicker.qml:26
 msgid "Set time & date"
@@ -2540,10 +2452,8 @@ msgid "LEAP"
 msgstr "LEAP"
 
 #: plugins/wifi/OtherNetwork.qml:330
-#, fuzzy
-#| msgid "This network is insecure."
 msgid "This network is insecure!"
-msgstr "Dette nettverket er usikkert."
+msgstr "Dette nettverket er usikret!"
 
 #: plugins/wifi/OtherNetwork.qml:336
 msgid "Authentication"
@@ -2620,7 +2530,6 @@ msgid "Pac provisioning"
 msgstr "PAC-tilbudsanordning"
 
 #: plugins/wifi/OtherNetwork.qml:684
-#, fuzzy
 msgid "Disabled"
 msgstr "Avskrudd"
 
@@ -2715,10 +2624,8 @@ msgstr "om"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:6
-#, fuzzy
-#| msgid "System"
 msgid "system"
-msgstr "System"
+msgstr "system"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
@@ -2813,10 +2720,8 @@ msgstr "utseende"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:44
-#, fuzzy
-#| msgid "Dash background"
 msgid "background"
-msgstr "Bakgrunn i programoversikten"
+msgstr "bakgrunn"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:46
@@ -2846,12 +2751,12 @@ msgstr "bilde"
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:56
 msgid "theme"
-msgstr ""
+msgstr "drakt"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:58
 msgid "dark"
-msgstr ""
+msgstr "mørk"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
 #: plugin-strings.generated.js:62
@@ -2884,7 +2789,7 @@ msgstr "lås"
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
 #: plugin-strings.generated.js:72
 msgid "disable"
-msgstr "deaktiver"
+msgstr "skru av"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
 #: plugin-strings.generated.js:74
@@ -3136,21 +3041,18 @@ msgstr "inndata"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugin-strings.generated.js:192
-#, fuzzy
 msgid "nfc"
-msgstr "NFC"
+msgstr "nfc"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugin-strings.generated.js:194
-#, fuzzy
 msgid "near"
-msgstr "nærfelt"
+msgstr "nær"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugin-strings.generated.js:196
-#, fuzzy
 msgid "field"
-msgstr "nærfelt"
+msgstr "felt"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugin-strings.generated.js:198
@@ -3175,10 +3077,8 @@ msgstr "godkjenn"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:210
-#, fuzzy
-#| msgid "Alerts:"
 msgid "alerts"
-msgstr "Varsler:"
+msgstr "advarsler"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:212
@@ -3307,9 +3207,8 @@ msgstr "fabrikk"
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
 #: plugin-strings.generated.js:270
-#, fuzzy
 msgid "clear"
-msgstr "oppholdsvær"
+msgstr "rydd"
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
 #: plugin-strings.generated.js:272
@@ -3419,36 +3318,32 @@ msgstr "tidssone"
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:326
 msgid "USB"
-msgstr ""
+msgstr "USB"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:328
 msgid "usb"
-msgstr ""
+msgstr "usb"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:330
 msgid "adb"
-msgstr ""
+msgstr "adb"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:332
-#, fuzzy
-#| msgid "tap"
 msgid "mtp"
-msgstr "tasting"
+msgstr "MTP"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:334
 msgid "rndis"
-msgstr ""
+msgstr "rndis"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:336
-#, fuzzy
-#| msgid "charge"
 msgid "charging"
-msgstr "lade"
+msgstr "lading"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugin-strings.generated.js:348
