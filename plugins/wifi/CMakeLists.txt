@@ -26,6 +26,7 @@ add_library(LomiriWifiPanel MODULE
   previousnetworkmodel.cpp
   unitymenumodelstack.cpp
   wifidbushelper.cpp
+  networkproperties.cpp
   certhandler.h
   nm_manager_proxy.h
   nm_settings_proxy.h
@@ -34,6 +35,7 @@ add_library(LomiriWifiPanel MODULE
   previousnetworkmodel.h
   unitymenumodelstack.h
   wifidbushelper.h
+  networkproperties.h
   ${QML_SOURCES}
 )
 target_link_libraries(LomiriWifiPanel Qt5::Qml Qt5::Quick Qt5::DBus)

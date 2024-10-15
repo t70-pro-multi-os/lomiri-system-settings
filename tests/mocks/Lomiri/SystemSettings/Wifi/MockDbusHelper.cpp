@@ -18,6 +18,7 @@
 
 #include "MockDbusHelper.h"
 
+
 MockDbusHelper::MockDbusHelper(QObject *parent)
 {
     Q_UNUSED(parent);
@@ -54,9 +55,10 @@ void MockDbusHelper::nmDeviceStateChanged(uint, uint, uint)
 {
 }
 
-QString MockDbusHelper::getWifiIpAddress()
+MockNetworkPropertiesModel *
+MockDbusHelper::networkPropertiesModel()
 {
-    return QString();
+    return &m_networkPropertiesModel;
 }
 
 void MockDbusHelper::mockDeviceStateChanged(uint newState, uint reason)

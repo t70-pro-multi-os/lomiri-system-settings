@@ -19,6 +19,7 @@
 #include "plugin.h"
 #include "MockCertHandler.h"
 #include "MockDbusHelper.h"
+#include "MockNetworkPropertiesModel.h"
 
 #include <QtQml>
 
@@ -35,6 +36,7 @@ void BackendPlugin::registerTypes(const char *uri)
 {
     Q_ASSERT(uri == QLatin1String("Lomiri.SystemSettings.Wifi"));
     qmlRegisterSingletonType<MockDbusHelper>(uri, 1, 0, "DbusHelper", MockDbusHelper_singleton_factory);
+    qmlRegisterType<MockNetworkPropertiesModel>(uri, 1, 0, "NetworkPropertiesModel");
     qmlRegisterType<MockCertificateListModel>(uri, 1, 0, "CertificateListModel");
     qmlRegisterType<MockPrivatekeyListModel>(uri, 1, 0, "PrivatekeyListModel");
     qmlRegisterType<MockPacFileListModel>(uri, 1, 0, "PacFileListModel");

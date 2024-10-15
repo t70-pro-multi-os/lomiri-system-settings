@@ -23,11 +23,14 @@
 #include <QStringList>
 #include <QVariantMap>
 
+#include "MockNetworkPropertiesModel.h"
+
 class MockDbusHelper : public QObject
 {
     Q_OBJECT
-    Q_PROPERTY(QString wifiIp4Address READ getWifiIpAddress
-               NOTIFY wifiIp4AddressChanged)
+    Q_PROPERTY(MockNetworkPropertiesModel *networkPropertiesModel
+               READ networkPropertiesModel
+               NOTIFY networkPropertiesModelChanged)
 public:
     explicit MockDbusHelper(QObject *parent = nullptr);
     ~MockDbusHelper() {};
@@ -36,7 +39,7 @@ public:
     Q_INVOKABLE QList<QStringList> getPreviouslyConnectedWifiNetworks();
     Q_INVOKABLE void forgetConnection(const QString dbus_path);
     Q_INVOKABLE bool forgetActiveDevice();
-    QString getWifiIpAddress();
+    MockNetworkPropertiesModel *networkPropertiesModel();
 
     Q_INVOKABLE void mockDeviceStateChanged(uint newState, uint reason);
     Q_INVOKABLE QVariantMap getConnectArguments(); // mock only
@@ -48,10 +51,12 @@ public Q_SLOTS:
 Q_SIGNALS:
     void wifiIp4AddressChanged(QString wifiIp4Address);
     void deviceStateChanged(uint newState, uint reason);
+    void networkPropertiesModelChanged();
 private:
     // This stores params passed to connect().
     bool forgetActiveDeviceCalled = false;
     QVariantMap m_connect = QVariantMap();
+    MockNetworkPropertiesModel m_networkPropertiesModel;
 };
 
 #endif // MOCK_WIFI_DBUS_HELPER_H

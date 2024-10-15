@@ -11,6 +11,8 @@ set(MOCK_WIFI_SRCS
     MockCertHandler.cpp
     MockDbusHelper.h
     MockDbusHelper.cpp
+    MockNetworkPropertiesModel.h
+    MockNetworkPropertiesModel.cpp
     plugin.cpp
 )
 
