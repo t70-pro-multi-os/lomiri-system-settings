@@ -8,7 +8,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 19:50+0000\n"
 "PO-Revision-Date: 2024-10-20 11:10+0000\n"
-"Last-Translator: Lars Bahner <lars.bahner@gmail.com>\n"
+"Last-Translator: Allan Nordhøy <epost@anotheragency.no>\n"
 "Language-Team: Norwegian Bokmål <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings/nb_NO/>\n"
 "Language: nb\n"
@@ -521,7 +521,7 @@ msgstr "Enheten går ikke i hvilemodus under anrop eller videoavspilling."
 
 #: plugins/bluetooth/AuthorizationRequestDialog.qml:26
 msgid "Bluetooth Pairing Authorization Request"
-msgstr "Forespørsel om sammenkobling av blåtann-enhet"
+msgstr "Forespørsel om sammenkobling av Blåtannsenhet"
 
 #. TRANSLATORS: %1 is the name of the bluetooth device which requires authorization
 #: plugins/bluetooth/AuthorizationRequestDialog.qml:34
@@ -545,7 +545,7 @@ msgstr "Nekt"
 #: plugins/bluetooth/ProvidePasskeyDialog.qml:28
 #: plugins/bluetooth/ProvidePinCodeDialog.qml:28
 msgid "Bluetooth Pairing Request"
-msgstr "Sammenkobling av blåtann-enhet"
+msgstr "Sammenkobling av Blåtannsenhet"
 
 #. TRANSLATORS: %1 is the name of the bluetooth device being paired
 #: plugins/bluetooth/ConfirmPasskeyDialog.qml:37
@@ -1177,8 +1177,8 @@ msgid ""
 "Bluetooth device isn’t detected, make sure it is turned on and its batteries "
 "are charged."
 msgstr ""
-"Koble til en mus eller pekeflate via USB, eller bruk en Blåtann-enhet. Hvis "
-"en Blåtann-enhet ikke oppdages, forsikre deg om at den er påslått og at dens "
+"Koble til en mus eller pekeflate via USB, eller bruk en Blåtannsenhet. Hvis "
+"en Blåtannsenhet ikke oppdages, forsikre deg om at den er påslått og at dens "
 "batterier er oppladet."
 
 #: plugins/mouse/None.qml:36
@@ -1187,7 +1187,7 @@ msgid ""
 "it is close to the device and its batteries are charged."
 msgstr ""
 "Du må bruke en Blåtannsmus eller -pekeflate med denne skjermen. Forsikre deg "
-"om at den oppladet og nær enheten."
+"om at den er oppladet og nær enheten."
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
 #: plugins/mouse/PageComponent.qml:29 plugin-strings.generated.js:176
@@ -2381,7 +2381,7 @@ msgstr "Fant ikke modemet"
 
 #: plugins/wifi/Common.qml:86
 msgid "The Bluetooth connection failed or timed out"
-msgstr "Blåtann-tilkobling mislyktes eller gikk ut på tid"
+msgstr "Blåtannstilkobling mislyktes eller fikk tidsutløp"
 
 #: plugins/wifi/Common.qml:88
 msgid "A dependency of the connection failed"
@@ -2799,7 +2799,7 @@ msgstr "aktiver"
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #: plugin-strings.generated.js:78
 msgid "bluetooth"
-msgstr "blåtann"
+msgstr "Blåtann"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #: plugin-strings.generated.js:80
