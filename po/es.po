@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 19:50+0000\n"
-"PO-Revision-Date: 2024-10-09 10:28+0000\n"
+"PO-Revision-Date: 2024-11-09 13:00+0000\n"
 "Last-Translator: gallegonovato <fran-carro@hotmail.es>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings/es/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.8-dev\n"
+"X-Generator: Weblate 5.8.2\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -1708,7 +1708,7 @@ msgstr "Tono de llamada personalizado"
 
 #: plugins/sound/SoundsList.qml:213
 msgid "Choose from"
-msgstr "Elegir entre"
+msgstr "Elige desde"
 
 #: plugins/security-privacy/securityprivacy.cpp:404
 msgid "Incorrect passcode. Try again."
