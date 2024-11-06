@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 19:50+0000\n"
-"PO-Revision-Date: 2024-10-10 20:49+0000\n"
+"PO-Revision-Date: 2024-11-09 13:00+0000\n"
 "Last-Translator: Ettore Atalan <atalanttore@googlemail.com>\n"
 "Language-Team: German <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings/de/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.8-dev\n"
+"X-Generator: Weblate 5.8.2\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -1714,7 +1714,7 @@ msgstr "Eigener Klingelton"
 
 #: plugins/sound/SoundsList.qml:213
 msgid "Choose from"
-msgstr "Wählen Sie"
+msgstr "Auswählen aus"
 
 #: plugins/security-privacy/securityprivacy.cpp:404
 msgid "Incorrect passcode. Try again."
@@ -1989,7 +1989,7 @@ msgstr "Passphrase auswählen"
 
 #: plugins/security-privacy/LockSecurity.qml:290
 msgid "Confirm passcode"
-msgstr "PIN bestätigen"
+msgstr "Passcode bestätigen"
 
 #: plugins/security-privacy/LockSecurity.qml:292
 msgid "Confirm passphrase"
@@ -2216,8 +2216,6 @@ msgid "Set the time and date:"
 msgstr "Uhrzeit und Datum einstellen:"
 
 #: plugins/time-date/PageComponent.qml:143
-#, fuzzy
-#| msgid "Show battery percentage in indicator"
 msgid "Show in indicator:"
 msgstr "Im Indikator anzeigen:"
 
