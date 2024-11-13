@@ -307,6 +307,14 @@ void Device::setConnection(Connection connection)
     }
 }
 
+void Device::setValid(bool valid)
+{
+    if (m_valid != valid) {
+        m_valid = valid;
+        Q_EMIT(validChanged());
+    }
+}
+
 void Device::updateIcon()
 {
     /* bluez-provided icon is unreliable? In testing I'm getting
@@ -392,6 +400,11 @@ void Device::updateProperty(const QString &key, const QVariant &value)
     } else if (key == "RSSI") {
         m_strength = getStrengthFromRssi(value.toInt());
         Q_EMIT(strengthChanged());
+    } else if (key == "AddressType") {
+        if (value.toString() == "random") {
+            qInfo() << "Bluetooth device is AddressType, lets hide it name:" << getName();
+            setValid(false);
+        }
     }
 }
 
