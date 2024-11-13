@@ -125,7 +125,7 @@ public:
     Type m_type = Type::Other;
     bool m_paired = false;
     bool m_trusted = false;
-    bool m_valid = true;
+    bool m_valid = false;
     Connection m_connection = Connection::Disconnected;
     Strength m_strength = Strength::None;
     bool m_isConnected = false;

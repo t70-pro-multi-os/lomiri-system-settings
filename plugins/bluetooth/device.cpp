@@ -374,6 +374,11 @@ void Device::updateProperty(const QString &key, const QVariant &value)
 {
     if (key == "Name") {
         setName(value.toString());
+        if (value.toString().isEmpty()) {
+            qInfo() << "Bluetooth device is unknown";
+        } else {
+            setValid(true);
+        }
     } else if (key == "Address") {
         setAddress(value.toString());
     } else if (key == "Connected") {
@@ -400,11 +405,6 @@ void Device::updateProperty(const QString &key, const QVariant &value)
     } else if (key == "RSSI") {
         m_strength = getStrengthFromRssi(value.toInt());
         Q_EMIT(strengthChanged());
-    } else if (key == "AddressType") {
-        if (value.toString() == "random") {
-            qInfo() << "Bluetooth device is AddressType, lets hide it name:" << getName();
-            setValid(false);
-        }
     }
 }
 
