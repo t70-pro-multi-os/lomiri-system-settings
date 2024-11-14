@@ -20,6 +20,6 @@
     ],
     "has-dynamic-keywords": false,
     "has-dynamic-visibility": false,
-    "visible-if-file-exists": "/usr/lib/cups/backend-available/socket",
+    "visible-if-file-exists": "/run/cups/cups.sock",
     "page-component": "PageComponent.qml"
 }
