@@ -70,6 +70,11 @@ struct Device: QObject
                READ getStrength
                NOTIFY strengthChanged)
 
+    Q_PROPERTY(bool valid
+               READ isValid
+               WRITE setValid
+               NOTIFY validChanged)
+
 public:
 
     enum Type { Other, Computer, Cellular, Smartphone, Phone, Modem, Network,
@@ -93,6 +98,7 @@ Q_SIGNALS:
     void typeChanged();
     void pairedChanged();
     void trustedChanged();
+    void validChanged();
     void connectionChanged();
     void strengthChanged();
     void deviceChanged(); // catchall for any change
@@ -105,6 +111,7 @@ public:
     Type getType() const { return m_type; }
     bool isPaired() const { return m_paired; }
     bool isTrusted() const { return m_trusted; }
+    bool isValid() const { return m_valid; }
     Connection getConnection() const { return m_connection; }
     Strength getStrength() const { return m_strength; }
     QString getPath() const { return m_bluezDevice ? m_bluezDevice->path() : QString(); }
@@ -118,6 +125,7 @@ public:
     Type m_type = Type::Other;
     bool m_paired = false;
     bool m_trusted = false;
+    bool m_valid = false;
     Connection m_connection = Connection::Disconnected;
     Strength m_strength = Strength::None;
     bool m_isConnected = false;
@@ -133,6 +141,7 @@ public:
     void setType(Type type);
     void setPaired(bool paired);
     void setTrusted(bool trusted);
+    void setValid(bool valid);
     void setConnection(Connection connection);
     void setStrength(Strength strength);
     void updateIcon();
@@ -142,7 +151,6 @@ public:
     Device() {}
     Device(const QString &path, QDBusConnection &bus);
     ~Device() {}
-    bool isValid() const { return true; }
     void pair();
     Q_INVOKABLE void cancelPairing();
     void connect();
