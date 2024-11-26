@@ -103,7 +103,7 @@ MainView {
         function onOpened(uris) {
             var url = String(uris);
             url = Utilities.mapUrl(url);
-            var panelAndOptions = url.replace("settings:///system/", "")
+            var panelAndOptions = url.replace(/^settings:\/\/\/?system\//, "")
             var optionIndex = panelAndOptions.indexOf("?")
             var panel = optionIndex > -1 ?
                         panelAndOptions.substring(0, optionIndex) :
