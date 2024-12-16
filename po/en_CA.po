@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 19:50+0000\n"
-"PO-Revision-Date: 2023-07-20 12:03+0000\n"
-"Last-Translator: \"Rudra Harsh V.Singh\" <rudraHarsh45@proton.me>\n"
+"PO-Revision-Date: 2024-12-16 11:11+0000\n"
+"Last-Translator: Distant Prince <distantprinceca@gmail.com>\n"
 "Language-Team: English (Canada) <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings/en_CA/>\n"
 "Language: en_CA\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.0-dev\n"
+"X-Generator: Weblate 5.9-rc\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
 msgid "System Settings"
@@ -588,7 +588,7 @@ msgstr ""
 
 #: plugins/bluetooth/DevicePage.qml:51 src/qml/MainWindow.qml:236
 msgid "Network"
-msgstr ""
+msgstr "Network"
 
 #: plugins/bluetooth/DevicePage.qml:52
 msgid "Headset"
@@ -2677,10 +2677,8 @@ msgstr ""
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:48
-#, fuzzy
-#| msgid "Start"
 msgid "art"
-msgstr "Start"
+msgstr "art"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:50
@@ -3206,10 +3204,8 @@ msgstr ""
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:294
-#, fuzzy
-#| msgid "Allow"
 msgid "allow"
-msgstr "Allow"
+msgstr "allow"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:296
