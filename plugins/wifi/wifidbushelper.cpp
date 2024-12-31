@@ -54,7 +54,8 @@ WifiDbusHelper::WifiDbusHelper(const QDBusConnection &dbus, QObject *parent)
 
 void WifiDbusHelper::connect(QString ssid, int security, int auth, QStringList usernames, QStringList password, QStringList certs, int p2auth)
 {
-    if((security<0 || security>5) || (auth<0 || auth>4) || (p2auth<0 || p2auth>5)) {
+    qDebug() << "qWarning - security: " << security;
+    if((security<0 || security>6) || (auth<0 || auth>4) || (p2auth<0 || p2auth>5)) {
         qWarning() << "Qml and C++ have gotten out of sync. Can't connect.\n";
         return;
     }
@@ -79,6 +80,7 @@ void WifiDbusHelper::connect(QString ssid, int security, int auth, QStringList u
     // 3: WEP
     // 4: Dynamic WEP
     // 5: LEAP
+    // 6: WPA3 Personal only
     if (security != 0) { // WPA Enterprise or Dynamic WEP
         wireless["security"] = QStringLiteral("802-11-wireless-security");
 
@@ -107,7 +109,10 @@ void WifiDbusHelper::connect(QString ssid, int security, int auth, QStringList u
             wireless_security["auth-alg"] = QStringLiteral("leap");
             wireless_security["leap-username"] = usernames[0];
             wireless_security["leap-password"] = password[0];
-        }
+        } if (security == 6) {
+             wireless_security["key-mgmt"] = QStringLiteral("sae");
+             wireless_security["psk"] = password[0];
+         }
         configuration["802-11-wireless-security"] = wireless_security;
     }
 

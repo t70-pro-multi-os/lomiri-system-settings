@@ -39,6 +39,7 @@ Component {
             }
             switch (securityList.selectedIndex) {
                 case 1: // WPA
+                case 6: // WPA
                     return password.length >= 8 || password.length >= 64;
                 case 2: // WPA Enterprise
                 case 4: // Dynamic WEP
@@ -319,6 +320,7 @@ Component {
                 i18n.tr("WEP"),                  // index: 3
                 i18n.tr("Dynamic WEP (802.1x)"), // index: 4
                 i18n.tr("LEAP"),                 // index: 5
+                i18n.tr("WPA3 Personal"),        // index: 6
             ]
             selectedIndex: 1
         }
