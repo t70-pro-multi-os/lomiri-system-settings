@@ -1,6 +1,285 @@
+2025-01-07 Mike Gabriel
+
+        * Release 1.3.0 (HEAD -> main, tag: 1.3.0)
+
+2024-12-28 Jiri Grönroos
+
+        * Translated using Weblate (Finnish) (b76a1867)
+
+2025-01-01 Mike Gabriel
+
+        * Merge branch 'main_wpa3' into 'main' (18b736c8)
+
+2024-12-31 Adam Havelka
+
+        * connect to the WPA3 Personal hidden network (601723bc)
+
+2024-12-28 Hosted Weblate
+
+        * Update translation files (1d9859de)
+
+2024-12-27 Hosted Weblate
+
+        * Update translation files (bd275d5e)
+
+2024-12-16 Distant Prince
+
+        * Translated using Weblate (English (Canada)) (ea26b40a)
+
+2024-11-24 Steve
+
+        * Translated using Weblate (French) (8b2db996)
+
+2024-11-28 Mike Gabriel
+
+        * Merge branch 'personal/lduboeuf/url_dispatch_issue' into 'main'
+          (b6149542)
+
+2024-11-26 Lionel Duboeuf
+
+        * UriHandler: Be more flexible on the uri received fixes
+          https://gitlab.com/ubports/development/core/lomiri-system-settings/-/issues/284
+          (27128070)
+
+2024-11-22 Mike Gabriel
+
+        * Merge branch '367_unknown_bt_devices' into 'main' (a86f14ca)
+
+2024-11-14 Adam Havelka
+
+        * #367: maybe better solution (3a30f610)
+
+2024-11-13 Adam Havelka
+
+        * #367: hide unknown bluetooth devices (48ddcea6)
+
+2024-11-14 Mike Gabriel
+
+        * Merge branch 'personal/fredldotme/cups-socket' into 'main'
+          (5228da20)
+
+2024-11-14 Alfred Neumayer
+
+        * plugins/printing: Show panel if CUPS socket is found (5ce1ad7b)
+
+2024-11-06 Serhii Horichenko
+
+        * Translated using Weblate (Ukrainian) (da4f41a3)
+
+2024-11-02 Eryk Michalak
+
+        * Translated using Weblate (Polish) (55466bd2)
+
+2024-11-04 Heimen Stoffels
+
+        * Translated using Weblate (Dutch) (f2cbc8dc)
+
+2024-11-03 gallegonovato
+
+        * Translated using Weblate (Spanish) (27358b03)
+
+2024-11-06 Ettore Atalan
+
+        * Translated using Weblate (German) (853b6bf4)
+
+2024-10-30 Serhii Horichenko
+
+        * Translated using Weblate (Ukrainian) (705d125a)
+
+2024-10-29 Joan CiberSheep
+
+        * Translated using Weblate (Catalan) (e61ad9a4)
+
+2024-10-26 bittin1ddc447d824349b2
+
+        * Translated using Weblate (Swedish) (72aaaa7c)
+
+2024-10-22 Jozef Mlich
+
+        * Translated using Weblate (Czech) (b7daf736)
+
+2024-10-16 Eryk Michalak
+
+        * Translated using Weblate (Polish) (5f109350)
+
+2024-10-18 Allan Nordhøy
+
+        * Translated using Weblate (Norwegian Bokmål) (90872aad)
+
+2024-10-14 Lars Bahner
+
+        * Translated using Weblate (Norwegian Bokmål) (68e2ba5d)
+
+2024-10-20 Vlad Nirky
+
+        * Translated using Weblate (French) (a1c6676a)
+
+2024-10-12 ikozyris
+
+        * Translated using Weblate (Greek) (89569541)
+
+2024-10-10 Ettore Atalan
+
+        * Translated using Weblate (German) (da932837)
+
+2024-10-10 Heimen Stoffels
+
+        * Translated using Weblate (Dutch) (ef8c54cb)
+
+2024-10-09 umesaburo sagawa
+
+        * Translated using Weblate (Japanese) (875b5a0f)
+
+2024-10-09 gallegonovato
+
+        * Translated using Weblate (Spanish) (5728e011)
+
+2024-10-09 Hosted Weblate
+
+        * Update translation files (179f63e0)
+
+2024-10-09 Mike Gabriel
+
+        * Merge branch 'personal/peat-psuwit/update-pot-2024oct' into 'main'
+          (f19a8d03)
+
+2024-10-09 Ratchanan Srirattanamet
+
+        * po/: update .pot file (b69c035c)
+
+2024-10-08 Mike Gabriel
+
+        * Merge branch 'personal/lduboeuf/fix_deprecated_QML' into 'main'
+          (7ee3775f)
+
+2024-10-07 Lionel Duboeuf
+
+        * fix QML warnings with Connections signal handlers (d66d0351)
+
+2024-10-04 Ratchanan Srirattanamet
+
+        * Merge branch 'main' into 'main' (a46c39ab)
+
+2024-10-04 Muhammad
+
+        * plugins: Introduce new plugin for configuring USB (0883735b)
+
+2024-09-22 umesaburo sagawa
+
+        * Translated using Weblate (Japanese) (b50e4de1)
+
+2024-09-20 Mike Gabriel
+
+        * Merge branch 'time_date_indicator_toggles' into 'main' (5ac32acb)
+
+2021-03-20 kugiigi
+
+        * Add time & date indicator toggles (c35623b1)
+
+2024-09-14 Mike Gabriel
+
+        * Merge branch 'add/asGetLogging' into 'main' (63010d4e)
+
+2024-09-10 OPNA2608
+
+        * LomiriSystemSettingsPrivate/accountsservice: More logging when
+          getting property fails (cdadcf98)
+
+2024-09-10 Mike Gabriel
+
+        * Merge branch 'fix/security-privacy-i18n' into 'main' (70dbdd0a)
+
+2024-09-08 OPNA2608
+
+        * plugins/security-privacy: Fix translations (38994139)
+
+2024-09-01 Mike Gabriel
+
+        * Merge branch 'uxes-main-patch-32427' into 'main' (417d7928)
+
+2024-08-31 Adam Havelka
+
+        * do not append elipsis to bluetooth unknown devices (7b77c126)
+
+2024-09-01 Mike Gabriel
+
+        * Merge branch 'ubports/focal_370' into 'main' (0a15a6c1)
+
+2024-09-01 Adam Havelka
+
+        * #370: hide IMEI by default (0690cb1e)
+
+2024-08-16 Jack Torrent
+
+        * Translated using Weblate (Turkish) (849214f4)
+
+2024-08-17 Mike Gabriel
+
+        * Merge branch
+          'personal/peat-psuwit/build-against-noble-debian-installability'
+          into 'main' (4c819ca6)
+
+2024-08-16 Ratchanan Srirattanamet
+
+        * d/control, d/rules: depends on some packages when build on Ubuntu
+          only (3db9fa52)
+
+2024-08-11 umesaburo sagawa
+
+        * Translated using Weblate (Japanese) (8d7e90d1)
+
+2024-08-06 umesaburo sagawa
+
+        * Translated using Weblate (Japanese) (ffa83b8c)
+
+2024-08-05 umesaburo sagawa
+
+        * Translated using Weblate (Japanese) (9f17462b)
+
+2024-08-04 Steve
+
+        * Translated using Weblate (French) (bcc7616c)
+
+2024-07-20 Ivo Xavier
+
+        * Translated using Weblate (Portuguese) (0f9ce94e)
+
+2024-07-17 Heimen Stoffels
+
+        * Translated using Weblate (Dutch) (4be62848)
+
+2024-07-21 Allan Nordhøy
+
+        * Translated using Weblate (Norwegian Bokmål) (f3ac45dd)
+
+2024-07-17 Capsia Tech
+
+        * Translated using Weblate (Italian) (08fb9959)
+
+2024-07-22 Jiri Grönroos
+
+        * Translated using Weblate (Finnish) (515f1bd6)
+
+2024-07-17 Mike Gabriel
+
+        * Translated using Weblate (German) (64efa3d6)
+
+2024-07-17 Jozef Mlich
+
+        * Translated using Weblate (Czech) (3598c0e3)
+
+2024-07-08 Ricky From Hong Kong
+
+        * Translated using Weblate (Chinese (Traditional, Hong Kong))
+          (1530c1fc)
+
+2024-07-13 Joan CiberSheep
+
+        * Translated using Weblate (Catalan) (75a28ecb)
+
 2024-07-12 Mike Gabriel
 
-        * Release 1.2.0 (HEAD -> main, tag: 1.2.0)
+        * Release 1.2.0 (b24c149b) (tag: 1.2.0)
 
 2024-07-10 Ratchanan Srirattanamet
 
