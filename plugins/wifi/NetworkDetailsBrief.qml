@@ -57,11 +57,64 @@ ItemPage {
             }
 
             SettingsListItems.Standard {
-                text: i18n.tr("IP address")
-                id: ipAddressItem
+                id: passwordLabel
+                text: i18n.tr("Password")
+                visible: networkProperties.password.length !== 0
+
+                TextInput {
+                    id: passwordField
+                    color: theme.palette.normal.foregroundText
+                    readOnly: true
+                    text: networkProperties.password
+                    echoMode: passwordVisibleSwitch.checked ?
+                        TextInput.Normal : TextInput.Password
+                }
+            }
+
+            SettingsListItems.Standard {
+                id: passwordVisible
+                text: i18n.tr("Show password")
+                visible: networkProperties.password.length !== 0
+
+                Switch {
+                    id: passwordVisibleSwitch
+                }
+            }
+
+            Repeater {
+                id: ipAddressRepeater
+                model: networkProperties.ipAddress
+
+                delegate: SettingsListItems.Standard {
+                    text: i18n.tr("IP address")
+
+
+                    TextField {
+                        text: networkProperties.ipAddress[index]
+                        readOnly: true
+                        horizontalAlignment: TextInput.AlignRight
+                        width: parent.width/2
+                        persistentSelection: true
+                        font.pixelSize: units.dp(16)
+                        font.weight: Font.Light
+                        font.family: "Ubuntu"
+                        color: "#AAAAAA"
+                        maximumLength: 20
+                        focus: true
+                        clip: true
+                        opacity: 0.9
+                        cursorVisible: false
+                        hasClearButton: false
+                    }
+                }
+            }
+
+            SettingsListItems.Standard {
+                text: i18n.tr("Netmask")
+                id: netmaskItem
 
                 TextField {
-                    text: networkProperties.ipAddress
+                    text: networkProperties.netmask
                     readOnly: true
                     horizontalAlignment: TextInput.AlignRight
                     width: netmaskItem.width/2
@@ -76,16 +129,38 @@ ItemPage {
                     hasClearButton: false
                 }
             }
-
             SettingsListItems.Standard {
-                text: i18n.tr("Netmask")
-                id: netmaskItem
+                text: i18n.tr("Gateway")
+                id: gatewayItem
 
                 TextField {
-                    text: networkProperties.netmask
+                    text: networkProperties.gateway
                     readOnly: true
                     horizontalAlignment: TextInput.AlignRight
-                    width: netmaskItem.width/2
+                    width: gatewayItem.width/2
+                    persistentSelection: true
+                    font.pixelSize: units.dp(16)
+                    font.weight: Font.Light
+                    font.family: "Ubuntu"
+                    color: "#AAAAAA"
+                    maximumLength: 20
+                    focus: true
+                    clip: true
+                    opacity: 0.9
+                    cursorVisible: false
+                    hasClearButton: false
+                }
+            }
+
+            SettingsListItems.Standard {
+                text: i18n.tr("Wireless security")
+                id: security
+
+                TextField {
+                    text: networkProperties.security
+                    readOnly: true
+                    horizontalAlignment: TextInput.AlignRight
+                    width: gatewayItem.width/2
                     persistentSelection: true
                     font.pixelSize: units.dp(16)
                     color: "#AAAAAA"
