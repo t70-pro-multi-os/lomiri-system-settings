@@ -424,7 +424,7 @@ struct Network : public QObject
         if (timestamp != 0) {
 
             QString secretsType;
-            if (keymgmt == "wpa-psk" && authalg == "open") {
+            if ((keymgmt == "wpa-psk" && authalg == "open") || keymgmt == "sae") {
                 secretsType = "802-11-wireless-security";
             } else if (keymgmt == "wpa-eap" || keymgmt == "ieee8021x") {
                 secretsType = "802-1x";
@@ -443,7 +443,7 @@ struct Network : public QObject
 
                 if (keymgmt == "none") {
                     password = secrects_security["wep-key0"].toString();
-                } else if (keymgmt == "wpa-psk" && authalg == "open") {
+                } else if ((keymgmt == "wpa-psk" && authalg == "open") || keymgmt == "sae") {
                     password = secrects_security["psk"].toString();
                 } else if (keymgmt == "wpa-eap" || keymgmt == "ieee8021x") {
                     password = secrects_security["password"].toString();
