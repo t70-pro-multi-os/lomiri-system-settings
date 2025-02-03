@@ -91,7 +91,7 @@ Column {
             if (parent.holdsCurrent) {
                 return "bullet.png"
             }
-            return parent.state === "collapsed" ? "header_handlearrow.png" : "header_handlearrow2.png"
+            return parent.state === "collapsed" ? "chevron-down.png" : "chevron-up.png"
         }
         onClicked: {
             if (parent.state === "collapsed") {

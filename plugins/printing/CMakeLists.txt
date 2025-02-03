@@ -25,5 +25,4 @@ set(PLUG_DIR ${PLUGIN_PRIVATE_MODULE_DIR}/Lomiri/SystemSettings/Printing)
 
 install(FILES qmldir.in DESTINATION ${PLUG_DIR} RENAME qmldir)
 install(FILES printing.settings DESTINATION ${PLUGIN_MANIFEST_DIR})
-install(FILES printing.svg DESTINATION ${PLUGIN_MANIFEST_DIR}/icons)
 install(FILES ${QML_SOURCES} DESTINATION ${PLUGIN_QML_DIR}/printing)

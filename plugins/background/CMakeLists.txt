@@ -17,7 +17,6 @@ set(PLUG_DIR ${PLUGIN_PRIVATE_MODULE_DIR}/Lomiri/SystemSettings/Background)
 install(TARGETS LomiriBackgroundPanel DESTINATION ${PLUG_DIR})
 install(FILES qmldir DESTINATION ${PLUG_DIR})
 install(FILES ${QML_SOURCES} DESTINATION ${PLUGIN_QML_DIR}/background)
-install(FILES welcomeoverlay.svg import-image@18.png header_handlearrow.png header_handlearrow2.png bullet.png
+install(FILES chevron-down.png chevron-up.png bullet.png
         DESTINATION ${PLUGIN_QML_DIR}/background)
-install(FILES settings-background.svg DESTINATION ${PLUGIN_MANIFEST_DIR}/icons)
 install(FILES background.settings DESTINATION ${PLUGIN_MANIFEST_DIR})
