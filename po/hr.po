@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 19:50+0000\n"
-"PO-Revision-Date: 2025-02-06 10:52+0000\n"
+"PO-Revision-Date: 2025-02-07 15:53+0000\n"
 "Last-Translator: Milo Ivir <mail@milotype.de>\n"
 "Language-Team: Croatian <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings/hr/>\n"
@@ -306,11 +306,11 @@ msgstr "Globalne postavke teme:"
 
 #: plugins/background/MainPage.qml:101
 msgid "Enable dark mode for the environment"
-msgstr "Omogući tamni način za okruženje"
+msgstr "Aktiviraj tamni modus za okruženje"
 
 #: plugins/background/MainPage.qml:112
 msgid "Enable dark mode for apps"
-msgstr "Omogući tamni način za aplikacije"
+msgstr "Aktiviraj tamni modus za aplikacije"
 
 #: plugins/background/MainPage.qml:121
 msgid ""
@@ -323,7 +323,7 @@ msgstr "Vizualni efekti:"
 
 #: plugins/background/MainPage.qml:131
 msgid "Enable blur effects"
-msgstr "Omogući efekte zamućenja"
+msgstr "Aktiviraj efekte zamućenja"
 
 #: plugins/background/MainPage.qml:140
 msgid "Background image:"
@@ -984,7 +984,7 @@ msgstr ""
 
 #: plugins/language/PageComponent.qml:150
 msgid "Enable on-screen keyboard"
-msgstr ""
+msgstr "Aktiviraj tipkovnicu na ekranu"
 
 #: plugins/language/PageComponent.qml:162
 msgid "On-screen keyboard"
@@ -1122,7 +1122,7 @@ msgstr ""
 
 #: plugins/launcher/PageComponent.qml:73
 msgid "Enable workspaces"
-msgstr ""
+msgstr "Aktiviraj radne prostore"
 
 #: plugins/launcher/PageComponent.qml:74
 msgid "Support for multiple virtual workspaces"
@@ -1554,7 +1554,7 @@ msgstr ""
 
 #: plugins/printing/printer-sub-pages/Policies.qml:27
 msgid "Enabled"
-msgstr "Uključeno"
+msgstr "Aktivirano"
 
 #: plugins/printing/printer-sub-pages/Policies.qml:46
 msgid "Default"
@@ -1740,9 +1740,8 @@ msgid "Custom Ringtone"
 msgstr "Melodija"
 
 #: plugins/sound/SoundsList.qml:213
-#, fuzzy
 msgid "Choose from"
-msgstr "Odaberite operatera:"
+msgstr "Odaberi iz"
 
 #: plugins/security-privacy/securityprivacy.cpp:404
 msgid "Incorrect passcode. Try again."
@@ -1986,7 +1985,7 @@ msgstr ""
 
 #: plugins/security-privacy/LockSecurity.qml:230
 msgid "Choose passcode"
-msgstr ""
+msgstr "Odaberi sigurnosni kod"
 
 #: plugins/security-privacy/LockSecurity.qml:232
 msgid "Choose passphrase"
@@ -1994,7 +1993,7 @@ msgstr ""
 
 #: plugins/security-privacy/LockSecurity.qml:290
 msgid "Confirm passcode"
-msgstr ""
+msgstr "Potvrdi sigurnosni kod"
 
 #: plugins/security-privacy/LockSecurity.qml:292
 msgid "Confirm passphrase"
@@ -2144,7 +2143,7 @@ msgstr ""
 
 #: plugins/security-privacy/PhoneLocking.qml:61
 msgid "Passcode"
-msgstr ""
+msgstr "Pristupni kod"
 
 #: plugins/security-privacy/PhoneLocking.qml:62
 msgid "Passphrase"
@@ -2407,7 +2406,7 @@ msgstr "Bluetoot povezivanje nije uspjeo ili je isteklo vrijeme"
 
 #: plugins/wifi/Common.qml:88
 msgid "A dependency of the connection failed"
-msgstr "Ovisnost povezivanja nije uspjela"
+msgstr "Jedna ovisnost veze nije uspjela"
 
 #: plugins/wifi/Common.qml:90
 msgid "ModemManager is unavailable"
@@ -2555,7 +2554,7 @@ msgstr ""
 
 #: plugins/wifi/OtherNetwork.qml:684
 msgid "Disabled"
-msgstr "Isključeno"
+msgstr "Deaktivirano"
 
 #: plugins/wifi/OtherNetwork.qml:685
 msgid "Anonymous"
