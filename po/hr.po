@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 19:50+0000\n"
-"PO-Revision-Date: 2025-02-04 19:29+0000\n"
+"PO-Revision-Date: 2025-02-06 10:52+0000\n"
 "Last-Translator: Milo Ivir <mail@milotype.de>\n"
 "Language-Team: Croatian <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings/hr/>\n"
@@ -343,7 +343,7 @@ msgstr "Odaberi aplikaciju"
 
 #: plugins/background/Preview.qml:54
 msgid "Preview"
-msgstr "Pretpregled"
+msgstr "Pregled"
 
 #: plugins/background/Preview.qml:58
 #: plugins/security-privacy/LockSecurity.qml:385
@@ -1250,7 +1250,7 @@ msgstr ""
 
 #: plugins/notifications/CellBroadcast.qml:167
 msgid "Alerts:"
-msgstr ""
+msgstr "Uzbune:"
 
 #: plugins/notifications/CellBroadcast.qml:173
 msgid "Receive emergency notifications"
@@ -1553,9 +1553,8 @@ msgid "Quality"
 msgstr ""
 
 #: plugins/printing/printer-sub-pages/Policies.qml:27
-#, fuzzy
 msgid "Enabled"
-msgstr "Tablet"
+msgstr "Uključeno"
 
 #: plugins/printing/printer-sub-pages/Policies.qml:46
 msgid "Default"
@@ -2556,7 +2555,7 @@ msgstr ""
 
 #: plugins/wifi/OtherNetwork.qml:684
 msgid "Disabled"
-msgstr ""
+msgstr "Isključeno"
 
 #: plugins/wifi/OtherNetwork.qml:685
 msgid "Anonymous"
