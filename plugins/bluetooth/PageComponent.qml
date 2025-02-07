@@ -30,7 +30,25 @@ import Lomiri.Settings.Components 0.1 as LSC
 
 ItemPage {
     id: root
-    title: i18n.tr("Bluetooth")
+    header: PageHeader {
+        id: pageHeader
+        title: i18n.tr("Bluetooth")
+        trailingActionBar.actions: [
+            Action {
+                readonly property bool isSearching: backend.powered && backend.discovering
+
+                visible: backend.powered
+                iconName: isSearching ? "stop" : "view-refresh"
+                onTriggered: {
+                    if (isSearching) {
+                        backend.stopDiscovery()
+                    } else {
+                        backend.startDiscovery()
+                    }
+                }
+            }
+        ]
+    }
     flickable: scrollWidget
     objectName: "bluetoothPage"
 
@@ -207,7 +225,12 @@ ItemPage {
 
     Flickable {
         id: scrollWidget
-        anchors.fill: parent
+        anchors {
+            top: pageHeader.bottom
+            left: parent.left
+            right: parent.right
+            bottom: parent.bottom
+        }
         contentHeight: contentItem.childrenRect.height
         boundsBehavior: (contentHeight > root.height) ?
                             Flickable.DragAndOvershootBounds :
@@ -253,15 +276,6 @@ ItemPage {
                 value: backend.discoverable ? backend.adapterName : ""
                 enabled: bluetoothActionGroup.enabled
                 showDivider: false
-
-                Label {
-                    color: theme.palette.normal.backgroundSecondaryText
-                    visible: backend.powered && !backend.discoverable
-                    text: i18n.tr("Searching…")
-                    fontSize: "x-small"
-                    SlotsLayout.position: SlotsLayout.Trailing
-                    SlotsLayout.overrideVerticalPositioning: true
-                }
             }
 
             SettingsItemTitle {
