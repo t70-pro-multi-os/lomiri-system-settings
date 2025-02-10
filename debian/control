@@ -96,7 +96,7 @@ Depends:
  qml-module-lomiri-settings-menus,
  qml-module-lomiri-settings-vpn,
  qml-module-ofono (>=0.117~),
- qml-module-qmenumodel,
+ qml-module-qmenumodel1,
  qml-module-qt-labs-folderlistmodel,
  qml-module-qtmultimedia | qml-module-qtmultimedia-gles,
  qml-module-qtsysteminfo,
