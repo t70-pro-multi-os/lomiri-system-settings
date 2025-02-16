@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 19:50+0000\n"
-"PO-Revision-Date: 2024-12-01 21:00+0000\n"
+"PO-Revision-Date: 2025-02-16 15:18+0000\n"
 "Last-Translator: Steve <steve.kueffer.ch@gmail.com>\n"
-"Language-Team: French <https://hosted.weblate.org/projects/lomiri/lomiri-"
-"system-settings/fr/>\n"
+"Language-Team: French <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings/fr/>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.9-dev\n"
+"X-Generator: Weblate 5.10\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -26,17 +26,17 @@ msgstr "Paramètres du système"
 
 #: lomiri-system-settings.desktop.in:5
 msgid "Preferences;Settings;"
-msgstr "Préférences ;Réglages ;"
+msgstr "Préférences;Réglages;"
 
 #: lib/LomiriSystemSettingsPrivate/systemimage.cpp:231
 msgid "Can't cancel current request (can't contact service)"
 msgstr ""
-"Impossible d'annuler la demande actuelle (impossible de contacter le service)"
+"Impossible d'annuler la requête actuelle (impossible de contacter le service)"
 
 #: lib/LomiriSystemSettingsPrivate/systemimage.cpp:244
 msgid "Can't pause current request (can't contact service)"
 msgstr ""
-"Impossible de suspendre la demande actuelle (impossible de contacter le "
+"Impossible de suspendre la requête actuelle (impossible de contacter le "
 "service)"
 
 #: plugins/about/DevMode.qml:34 plugins/about/DevMode.qml:86
@@ -111,7 +111,7 @@ msgstr "%1 libre"
 
 #: plugins/about/PageComponent.qml:164
 msgid "Software:"
-msgstr "Logiciel :"
+msgstr "Logiciel:"
 
 #: plugins/about/PageComponent.qml:176
 msgid "OS"
@@ -135,7 +135,7 @@ msgstr "Vérifier l'existence de mises à jour"
 
 #: plugins/about/PageComponent.qml:229
 msgid "Legal:"
-msgstr "Licence :"
+msgstr "Licence:"
 
 #: plugins/about/PageComponent.qml:234 plugins/about/Software.qml:11
 msgid "Software licenses"
@@ -307,7 +307,7 @@ msgstr "Apparence & Arrière-plan"
 
 #: plugins/background/MainPage.qml:97
 msgid "Global theme settings:"
-msgstr "Réglages globaux du thème :"
+msgstr "Réglages globaux du thème:"
 
 #: plugins/background/MainPage.qml:101
 msgid "Enable dark mode for the environment"
@@ -321,12 +321,12 @@ msgstr "Activer le mode sombre pour les applications"
 msgid ""
 "Note: You may have to restart the applications for the change to take effect."
 msgstr ""
-"Remarque : il se peut que vous deviez redémarrer les applications pour que "
+"Remarque: il se peut que vous deviez redémarrer les applications pour que "
 "les modifications soient prises en compte."
 
 #: plugins/background/MainPage.qml:127
 msgid "Visual effects:"
-msgstr "Effets spéciaux :"
+msgstr "Effets spéciaux:"
 
 #: plugins/background/MainPage.qml:131
 msgid "Enable blur effects"
@@ -334,7 +334,7 @@ msgstr "Activer l'effet de flou"
 
 #: plugins/background/MainPage.qml:140
 msgid "Background image:"
-msgstr "Image d'arrière-plan :"
+msgstr "Image d'arrière-plan:"
 
 #: plugins/background/MainPage.qml:151
 msgid "System art"
@@ -365,7 +365,7 @@ msgstr "Impossible"
 #: plugins/background/WallpaperGrid.qml:267
 msgid "The currently active background image cannot be deleted!"
 msgstr ""
-"L'image d'arrière-plan actuellement utilisée ne peut pas être supprimée !"
+"L'image d'arrière-plan actuellement utilisée ne peut pas être supprimée!"
 
 #: plugins/background/WallpaperGrid.qml:270
 #: plugins/brightness/WifiDisplaysAlert.qml:38
@@ -2228,7 +2228,7 @@ msgstr "Définir la date et l'heure :"
 
 #: plugins/time-date/PageComponent.qml:143
 msgid "Show in indicator:"
-msgstr "Affichage dans l'indicateur"
+msgstr "Affichage dans l'indicateur:"
 
 #: plugins/time-date/PageComponent.qml:149
 msgid "Calendar"
