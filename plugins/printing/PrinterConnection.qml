@@ -42,7 +42,7 @@ Column {
         if (str == "usb") return PrinterEnum.USBType;
         if (str == "hpfax") return PrinterEnum.HPFaxType;
         if (str == "dnssd") return PrinterEnum.DNSSDType;
-        return PrinterEnum.UnknownType;
+        return PrinterEnum.UnknownDeviceType;
     }
 
     function typeToString(type) {
