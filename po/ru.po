@@ -8,17 +8,17 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 19:50+0000\n"
-"PO-Revision-Date: 2024-04-30 20:07+0000\n"
-"Last-Translator: Serhii Horichenko <m@sgg.im>\n"
-"Language-Team: Russian <https://hosted.weblate.org/projects/lomiri/lomiri-"
-"system-settings/ru/>\n"
+"PO-Revision-Date: 2025-03-04 21:04+0000\n"
+"Last-Translator: Viral <zahannsr@outlook.com>\n"
+"Language-Team: Russian <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings/ru/>\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 5.5.3-dev\n"
+"X-Generator: Weblate 5.10.3-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -66,18 +66,17 @@ msgstr "Извините, эта лицензия не может быть по�
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugins/about/PageComponent.qml:33 plugin-strings.generated.js:2
-#, fuzzy
-#| msgid "System art"
 msgid "System information"
-msgstr "Системное оформление"
+msgstr "О системе"
 
 #: plugins/about/PageComponent.qml:98
 msgid "Serial"
 msgstr "Серийный номер"
 
 #: plugins/about/PageComponent.qml:106
+#, fuzzy
 msgid "Press to show"
-msgstr ""
+msgstr "Нажмите, чтобы показать"
 
 #: plugins/about/PageComponent.qml:115 plugins/about/PageComponent.qml:116
 #: plugins/about/PageComponent.qml:127 plugins/bluetooth/DevicePage.qml:73
@@ -307,33 +306,27 @@ msgid "Background & Appearance"
 msgstr "Фон и внешний вид"
 
 #: plugins/background/MainPage.qml:97
-#, fuzzy
-#| msgid "Reset all system settings"
 msgid "Global theme settings:"
-msgstr "Сбросить все системные настройки"
+msgstr "Глобальные настройки темы:"
 
 #: plugins/background/MainPage.qml:101
-#, fuzzy
-#| msgid "Enabled"
 msgid "Enable dark mode for the environment"
-msgstr "Включено"
+msgstr "Включить темный режим для окружения"
 
 #: plugins/background/MainPage.qml:112
-#, fuzzy
-#| msgid "Enabled"
 msgid "Enable dark mode for apps"
-msgstr "Включено"
+msgstr "Включить темный режим для приложений"
 
 #: plugins/background/MainPage.qml:121
-#, fuzzy
-#| msgid "The device needs to restart for changes to take effect."
 msgid ""
 "Note: You may have to restart the applications for the change to take effect."
-msgstr "Чтобы изменения вступили в силу, необходимо перезагрузить устройство."
+msgstr ""
+"Примечание: Возможно, вам придется перезапустить приложения, чтобы изменения "
+"вступили в силу."
 
 #: plugins/background/MainPage.qml:127
 msgid "Visual effects:"
-msgstr ""
+msgstr "Визуальные эффекты:"
 
 #: plugins/background/MainPage.qml:131
 msgid "Enable blur effects"
@@ -447,7 +440,7 @@ msgstr "Показывать процент заряда в индикаторе
 
 #: plugins/battery/PageComponent.qml:313
 msgid "Show charging information on lock screen"
-msgstr ""
+msgstr "Показывать информацию о зарядке на экране блокировки"
 
 #: plugins/battery/PageComponent.qml:317
 msgid "Ways to reduce battery use:"
@@ -1864,11 +1857,11 @@ msgstr "редактировать"
 
 #: plugins/security-privacy/PincodePrompts.qml:55
 msgid "Keyboard prompt"
-msgstr ""
+msgstr "Ввод с клавиатуры"
 
 #: plugins/security-privacy/PincodePrompts.qml:55
 msgid "Default keyboard input"
-msgstr ""
+msgstr "Ввод с клавиатуры по умолчанию"
 
 #: plugins/security-privacy/PincodePrompts.qml:56
 msgid "Circle pattern"
@@ -1876,11 +1869,11 @@ msgstr ""
 
 #: plugins/security-privacy/PincodePrompts.qml:56
 msgid "Click or swipe on digits to unlock"
-msgstr ""
+msgstr "Нажмите или проведите пальцем по цифрам, чтобы разблокировать"
 
 #: plugins/security-privacy/PincodePrompts.qml:78
 msgid "Select pin code prompt:"
-msgstr ""
+msgstr "Выберите метод ввода пин-кода:"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugins/security-privacy/PageComponent.qml:38
@@ -2040,7 +2033,7 @@ msgstr "Пароль-фраза..."
 
 #: plugins/security-privacy/LockSecurity.qml:537
 msgid "Biometrics:"
-msgstr ""
+msgstr "Биометрия:"
 
 #: plugins/security-privacy/LockSecurity.qml:542
 #: plugins/security-privacy/PhoneLocking.qml:63
@@ -2169,26 +2162,21 @@ msgid "Sleep locks immediately"
 msgstr "Блокировка при выключении экрана"
 
 #: plugins/security-privacy/PhoneLocking.qml:133
-#, fuzzy
-#| msgid "When locked, allow:"
 msgid "When locked:"
-msgstr "Разрешить на заблокированном:"
+msgstr "Когда заблокировано:"
 
 #: plugins/security-privacy/PhoneLocking.qml:139
-#, fuzzy
-#| msgid "Launcher"
 msgid "Allow Launcher"
-msgstr "Панель запуска"
+msgstr "Разрешить открытие панели запуска"
 
 #: plugins/security-privacy/PhoneLocking.qml:153
-#, fuzzy
-#| msgid "Notifications and quick settings"
 msgid "Allow quick settings"
-msgstr "Уведомления и быстрые настройки"
+msgstr "Разрешить быстрые настройки"
 
 #: plugins/security-privacy/PhoneLocking.qml:167
+#, fuzzy
 msgid "Hide notifications content"
-msgstr ""
+msgstr "Скрыть содержимое уведомлений"
 
 #: plugins/security-privacy/PhoneLocking.qml:182
 msgid "Turn on lock security to restrict access when the device is locked."
@@ -2197,9 +2185,8 @@ msgstr ""
 "заблокировано."
 
 #: plugins/security-privacy/PhoneLocking.qml:183
-#, fuzzy
 msgid "Other apps and functions will prompt you to unlock."
-msgstr "Другие приложения и функции запросят у вас разблокировать.\n"
+msgstr "Другие приложения предложат вам разблокировать устройство."
 
 #: plugins/time-date/ChooseTimeZone.qml:30
 msgid "Time zone"
@@ -2247,16 +2234,19 @@ msgid "Show in indicator:"
 msgstr "Показывать процент заряда в индикаторе"
 
 #: plugins/time-date/PageComponent.qml:149
+#, fuzzy
 msgid "Calendar"
-msgstr ""
+msgstr "Календарь"
 
 #: plugins/time-date/PageComponent.qml:164
+#, fuzzy
 msgid "Show week numbers"
-msgstr ""
+msgstr "Показать номера недели"
 
 #: plugins/time-date/PageComponent.qml:181
+#, fuzzy
 msgid "Events"
-msgstr ""
+msgstr "События"
 
 #: plugins/time-date/PageComponent.qml:196
 msgid "Include alarms"
