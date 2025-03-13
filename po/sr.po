@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 19:50+0000\n"
-"PO-Revision-Date: 2025-03-12 01:50+0000\n"
+"PO-Revision-Date: 2025-03-13 01:02+0000\n"
 "Last-Translator: Niko <nikomoto1@gmail.com>\n"
 "Language-Team: Serbian <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings/sr/>\n"
@@ -435,7 +435,7 @@ msgstr "Јуче"
 
 #: plugins/battery/PageComponent.qml:195 plugins/battery/PageComponent.qml:197
 msgid "Today"
-msgstr "Данас"
+msgstr "Danas"
 
 #: plugins/battery/PageComponent.qml:270
 msgid "Charging now"
@@ -997,7 +997,7 @@ msgstr "Језик за приказ"
 #: plugins/printing/AddPrinterDetails.qml:44
 #: plugins/security-privacy/PincodePrompts.qml:22
 msgid "Back"
-msgstr "Назад"
+msgstr "Nazad"
 
 #: plugins/language/DisplayLanguage.qml:66
 msgid "Confirm"
@@ -1799,9 +1799,8 @@ msgid "Custom Ringtone"
 msgstr "Звук звона"
 
 #: plugins/sound/SoundsList.qml:213
-#, fuzzy
 msgid "Choose from"
-msgstr "Изаберите оператера:"
+msgstr "Izaberite iz"
 
 #: plugins/security-privacy/securityprivacy.cpp:404
 msgid "Incorrect passcode. Try again."
@@ -2348,7 +2347,7 @@ msgstr ""
 
 #: plugins/time-date/PageComponent.qml:149
 msgid "Calendar"
-msgstr ""
+msgstr "Kalendar"
 
 #: plugins/time-date/PageComponent.qml:164
 msgid "Show week numbers"
@@ -2766,7 +2765,7 @@ msgstr ""
 
 #: src/qml/MainWindow.qml:198
 msgid "Search"
-msgstr "Traži"
+msgstr "Preraži"
 
 #: src/qml/MainWindow.qml:241
 msgid "Personal"
