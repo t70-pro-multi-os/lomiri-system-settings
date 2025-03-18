@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 19:50+0000\n"
-"PO-Revision-Date: 2025-03-17 16:26+0000\n"
+"PO-Revision-Date: 2025-03-18 00:19+0000\n"
 "Last-Translator: Wachid Adi Nugroho <wachidadinugroho.maya@gmail.com>\n"
 "Language-Team: Indonesian <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings/id/>\n"
@@ -590,7 +590,7 @@ msgstr "Terputus"
 
 #: plugins/bluetooth/DevicePage.qml:41 plugins/wifi/Common.qml:96
 msgid "Unknown"
-msgstr "Tidak diketahui"
+msgstr "Tidak Diketahui"
 
 #: plugins/bluetooth/DevicePage.qml:47
 msgid "Computer"
@@ -2984,10 +2984,8 @@ msgstr "layar"
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
 #: plugin-strings.generated.js:108 plugin-strings.generated.js:152
 #: plugin-strings.generated.js:324
-#, fuzzy
-#| msgid "Automatic"
 msgid "automatic"
-msgstr "Otomatis"
+msgstr "otomatis"
 
 #. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
 #: plugin-strings.generated.js:110
@@ -3169,7 +3167,7 @@ msgstr "Touchpad"
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
 #: plugin-strings.generated.js:186
 msgid "click"
-msgstr ""
+msgstr "klik"
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
 #: plugin-strings.generated.js:188
@@ -3207,7 +3205,7 @@ msgstr "notifikasi"
 #. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
 #: plugin-strings.generated.js:206 plugin-strings.generated.js:234
 msgid "apps"
-msgstr ""
+msgstr "aplikasi"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:208
