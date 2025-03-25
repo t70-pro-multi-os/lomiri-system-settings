@@ -21,10 +21,10 @@ import QtQuick 2.12
 import SystemSettings 1.0
 import SystemSettings.ListItems 1.0 as SettingsListItems
 import Lomiri.Components 1.3
+import Lomiri.Components.Popups 1.3
 import Lomiri.Settings.Components 0.1 as LSC
 import Lomiri.Settings.Menus 0.1 as Menus
 import Lomiri.SystemSettings.Launcher 1.0
-import Ubuntu.Components.Popups 1.3
 
 ItemPage {
     id: root
