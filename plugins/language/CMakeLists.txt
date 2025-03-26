@@ -22,9 +22,11 @@ add_library(LomiriLanguagePlugin MODULE
 target_link_libraries(LomiriLanguagePlugin Qt5::Qml Qt5::Quick Qt5::DBus LomiriSystemSettingsPrivate ${GD3_LDFLAGS} ${GLIB_LDFLAGS} ${GIO_LDFLAGS} ${ACCOUNTSSERVICE_LDFLAGS} ${ICU_LDFLAGS})
 
 # Would love to get this from lomiri-keyboard directly, but that's QMake .pri,
-# so let's just hardcode here.
+# so let packaging specify the path.
+set(LOMIRI_KEYBOARD_PLUGIN_PATH ${CMAKE_INSTALL_FULL_LIBDIR}/lomiri-keyboard/plugins
+    CACHE PATH "Path to lomiri-keyboard plugins. Used to determine available keyboard layouts.")
 target_compile_definitions(LomiriLanguagePlugin PRIVATE
-    -DLOMIRI_KEYBOARD_PLUGIN_PATH=\"${CMAKE_INSTALL_FULL_LIBDIR}/lomiri-keyboard/plugins\"
+    -DLOMIRI_KEYBOARD_PLUGIN_PATH=\"${LOMIRI_KEYBOARD_PLUGIN_PATH}\"
     GETTEXT_PACKAGE="${GETTEXT_PACKAGE}")
 
 set(PLUG_DIR ${PLUGIN_PRIVATE_MODULE_DIR}/Lomiri/SystemSettings/LanguagePlugin)
