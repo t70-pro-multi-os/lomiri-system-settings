@@ -20,6 +20,8 @@
 #ifndef WIFI_DBUS_HELPER
 #define WIFI_DBUS_HELPER
 
+#include "networkproperties.h"
+
 #include <QObject>
 #include <QtDBus>
 
@@ -29,9 +31,9 @@
 
 class WifiDbusHelper final : public QObject {
     Q_OBJECT
-    Q_PROPERTY( QString wifiIp4Address
-                READ getWifiIpAddress
-                NOTIFY wifiIp4AddressChanged)
+    Q_PROPERTY(NetworkPropertiesModel *networkPropertiesModel
+                READ networkPropertiesModel
+                NOTIFY networkPropertiesModelChanged)
 
 public:
     explicit WifiDbusHelper(QObject *parent = nullptr);
@@ -43,16 +45,20 @@ public:
     Q_INVOKABLE void forgetConnection(const QString dbus_path);
     Q_INVOKABLE bool forgetActiveDevice();
 
+    NetworkPropertiesModel *networkPropertiesModel();
+
 public Q_SLOTS:
     void nmDeviceStateChanged(uint, uint, uint);
 
 Q_SIGNALS:
     void wifiIp4AddressChanged(QString wifiIp4Address);
     void deviceStateChanged(uint newState, uint reason);
+    void networkPropertiesModelChanged();
 
 private:
     QDBusConnection m_systemBusConnection;
-    QString getWifiIpAddress();
+    void updateNetworkPropertiesModel();
+    NetworkPropertiesModel m_networkPropertiesModel;
 };
 
 

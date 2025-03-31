@@ -29,6 +29,7 @@
 #include "nm_manager_proxy.h"
 #include "nm_settings_proxy.h"
 #include "nm_settings_connection_proxy.h"
+#include "networkproperties.h"
 
 #define NM_SERVICE "org.freedesktop.NetworkManager"
 #define NM_PATH "/org/freedesktop/NetworkManager"
@@ -48,6 +49,7 @@ WifiDbusHelper::WifiDbusHelper(QObject *parent)
 WifiDbusHelper::WifiDbusHelper(const QDBusConnection &dbus, QObject *parent)
     : QObject(parent)
     , m_systemBusConnection(dbus)
+    , m_networkPropertiesModel(this)
 {
     qDBusRegisterMetaType<ConfigurationData>();
 }
@@ -294,8 +296,8 @@ void WifiDbusHelper::nmDeviceStateChanged(uint newState,
     Q_UNUSED (oldState);
     Q_EMIT (deviceStateChanged(newState, reason));
 }
-
-QString WifiDbusHelper::getWifiIpAddress()
+NetworkPropertiesModel *
+WifiDbusHelper::networkPropertiesModel()
 {
     OrgFreedesktopNetworkManagerInterface mgr(NM_SERVICE,
                                               NM_PATH,
@@ -306,7 +308,7 @@ QString WifiDbusHelper::getWifiIpAddress()
     reply1.waitForFinished();
     if(!reply1.isValid()) {
         qWarning() << "Could not get network device: " << reply1.error().message() << "\n";
-        return QString();
+        return &m_networkPropertiesModel;
     }
     auto devices = reply1.value();
 
@@ -319,13 +321,13 @@ QString WifiDbusHelper::getWifiIpAddress()
             QList<QNetworkAddressEntry> entries =
                 QNetworkInterface::interfaceFromName(ip4name).addressEntries();
             if (entries.size() > 0) {
-                return entries[0].ip().toString();
+                m_networkPropertiesModel.setNetmask(entries[0].netmask().toString());
+                m_networkPropertiesModel.setIpAddress(entries[0].ip().toString());
             }
             break;
         }
     }
-
-    return QString();
+    return &m_networkPropertiesModel;
 }
 
 struct Network : public QObject

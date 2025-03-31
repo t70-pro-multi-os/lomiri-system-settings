@@ -18,6 +18,7 @@
 
 #include "wifidbushelper.h"
 #include "fakenetworkmanager.h"
+#include "networkproperties.h"
 
 #include <libqtdbusmock/MethodCall.h>
 

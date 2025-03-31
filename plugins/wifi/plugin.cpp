@@ -23,6 +23,7 @@
 #include "wifidbushelper.h"
 #include "previousnetworkmodel.h"
 #include "certhandler.h"
+#include "networkproperties.h"
 
 namespace {
 

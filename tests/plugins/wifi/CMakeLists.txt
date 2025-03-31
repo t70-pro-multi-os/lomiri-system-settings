@@ -16,6 +16,8 @@ add_executable(tst-wifidbushelper
     ${CMAKE_SOURCE_DIR}/plugins/wifi/nm_settings_connection_proxy.h
 
     ${CMAKE_SOURCE_DIR}/plugins/wifi/wifidbushelper.cpp
+    ${CMAKE_SOURCE_DIR}/plugins/wifi/networkproperties.h
+    ${CMAKE_SOURCE_DIR}/plugins/wifi/networkproperties.cpp
     ${CMAKE_SOURCE_DIR}/tests/mocks/plugins/wifi/fakenetworkmanager.cpp
 )
 target_link_libraries(tst-wifidbushelper Qt5::Core Qt5::DBus Qt5::Network Qt5::Test ${QTDBUSMOCK_LIBRARIES} ${QTDBUSTEST_LIBRARIES})

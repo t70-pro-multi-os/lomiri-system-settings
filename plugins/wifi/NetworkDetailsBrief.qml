@@ -30,8 +30,10 @@ ItemPage {
     property string networkName
     property var accessPoint
 
-    title: networkName
+    title: i18n.tr("Network details")
     flickable: networkDetailBriefFlickable
+
+    property var networkProperties: DbusHelper.networkPropertiesModel
 
     Flickable {
         id: networkDetailBriefFlickable
@@ -46,9 +48,55 @@ ItemPage {
         flickableDirection: Flickable.VerticalFlick
 
         Column {
-
             anchors.left: parent.left
             anchors.right: parent.right
+
+            SettingsListItems.SingleValue {
+                text: i18n.tr("Name")
+                value: networkName
+            }
+
+            SettingsListItems.Standard {
+                text: i18n.tr("IP address")
+                id: ipAddressItem
+
+                TextField {
+                    text: networkProperties.ipAddress
+                    readOnly: true
+                    horizontalAlignment: TextInput.AlignRight
+                    width: netmaskItem.width/2
+                    persistentSelection: true
+                    font.pixelSize: units.dp(16)
+                    color: "#AAAAAA"
+                    maximumLength: 20
+                    focus: true
+                    clip: true
+                    opacity: 0.9
+                    cursorVisible: false
+                    hasClearButton: false
+                }
+            }
+
+            SettingsListItems.Standard {
+                text: i18n.tr("Netmask")
+                id: netmaskItem
+
+                TextField {
+                    text: networkProperties.netmask
+                    readOnly: true
+                    horizontalAlignment: TextInput.AlignRight
+                    width: netmaskItem.width/2
+                    persistentSelection: true
+                    font.pixelSize: units.dp(16)
+                    color: "#AAAAAA"
+                    maximumLength: 20
+                    focus: true
+                    clip: true
+                    opacity: 0.9
+                    cursorVisible: false
+                    hasClearButton: false
+                }
+            }
 
             SettingsListItems.SingleControl {
                 Button {
@@ -66,29 +114,6 @@ ItemPage {
                             pageStack.removePages(root);
                         }
                     }
-                }
-            }
-
-            SettingsListItems.Standard {
-                text: i18n.tr("IP address")
-                id: addressItem
-
-                TextField {
-                    text: DbusHelper.wifiIp4Address
-                    readOnly: true
-                    horizontalAlignment: TextInput.AlignRight
-                    width: addressItem.width/2
-                    persistentSelection: true
-                    font.pixelSize: units.dp(16)
-                    font.weight: Font.Light
-                    font.family: "Ubuntu"
-                    color: "#AAAAAA"
-                    maximumLength: 20
-                    focus: true
-                    clip: true
-                    opacity: 0.9
-                    cursorVisible: false
-                    hasClearButton: false
                 }
             }
         }
