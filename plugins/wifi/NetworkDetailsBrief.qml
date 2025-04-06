@@ -85,92 +85,22 @@ ItemPage {
                 id: ipAddressRepeater
                 model: networkProperties.ipAddress
 
-                delegate: SettingsListItems.Standard {
+                delegate: SettingsListItems.SingleValue {
                     text: i18n.tr("IP address")
-
-
-                    TextField {
-                        text: networkProperties.ipAddress[index]
-                        readOnly: true
-                        horizontalAlignment: TextInput.AlignRight
-                        width: parent.width/2
-                        persistentSelection: true
-                        font.pixelSize: units.dp(16)
-                        font.weight: Font.Light
-                        font.family: "Ubuntu"
-                        color: "#AAAAAA"
-                        maximumLength: 20
-                        focus: true
-                        clip: true
-                        opacity: 0.9
-                        cursorVisible: false
-                        hasClearButton: false
-                    }
+                    value: networkProperties.ipAddress[index]
                 }
             }
 
-            SettingsListItems.Standard {
+            SettingsListItems.SingleValue {
                 text: i18n.tr("Netmask")
                 id: netmaskItem
-
-                TextField {
-                    text: networkProperties.netmask
-                    readOnly: true
-                    horizontalAlignment: TextInput.AlignRight
-                    width: netmaskItem.width/2
-                    persistentSelection: true
-                    font.pixelSize: units.dp(16)
-                    color: "#AAAAAA"
-                    maximumLength: 20
-                    focus: true
-                    clip: true
-                    opacity: 0.9
-                    cursorVisible: false
-                    hasClearButton: false
-                }
+                value: networkProperties.netmask
             }
-            SettingsListItems.Standard {
+
+            SettingsListItems.SingleValue {
                 text: i18n.tr("Gateway")
                 id: gatewayItem
-
-                TextField {
-                    text: networkProperties.gateway
-                    readOnly: true
-                    horizontalAlignment: TextInput.AlignRight
-                    width: gatewayItem.width/2
-                    persistentSelection: true
-                    font.pixelSize: units.dp(16)
-                    font.weight: Font.Light
-                    font.family: "Ubuntu"
-                    color: "#AAAAAA"
-                    maximumLength: 20
-                    focus: true
-                    clip: true
-                    opacity: 0.9
-                    cursorVisible: false
-                    hasClearButton: false
-                }
-            }
-
-            SettingsListItems.Standard {
-                text: i18n.tr("Wireless security")
-                id: security
-
-                TextField {
-                    text: networkProperties.security
-                    readOnly: true
-                    horizontalAlignment: TextInput.AlignRight
-                    width: gatewayItem.width/2
-                    persistentSelection: true
-                    font.pixelSize: units.dp(16)
-                    color: "#AAAAAA"
-                    maximumLength: 20
-                    focus: true
-                    clip: true
-                    opacity: 0.9
-                    cursorVisible: false
-                    hasClearButton: false
-                }
+                value: networkProperties.gateway
             }
 
             SettingsListItems.SingleControl {
