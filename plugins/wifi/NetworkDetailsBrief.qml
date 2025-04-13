@@ -57,45 +57,50 @@ ItemPage {
             }
 
             SettingsListItems.Standard {
-                text: i18n.tr("IP address")
-                id: ipAddressItem
+                id: passwordLabel
+                text: i18n.tr("Password")
+                visible: networkProperties.password.length !== 0
 
-                TextField {
-                    text: networkProperties.ipAddress
+                TextInput {
+                    id: passwordField
+                    color: theme.palette.normal.foregroundText
                     readOnly: true
-                    horizontalAlignment: TextInput.AlignRight
-                    width: netmaskItem.width/2
-                    persistentSelection: true
-                    font.pixelSize: units.dp(16)
-                    color: "#AAAAAA"
-                    maximumLength: 20
-                    focus: true
-                    clip: true
-                    opacity: 0.9
-                    cursorVisible: false
-                    hasClearButton: false
+                    text: networkProperties.password
+                    echoMode: passwordVisibleSwitch.checked ?
+                        TextInput.Normal : TextInput.Password
                 }
             }
 
             SettingsListItems.Standard {
+                id: passwordVisible
+                text: i18n.tr("Show password")
+                visible: networkProperties.password.length !== 0
+
+                Switch {
+                    id: passwordVisibleSwitch
+                }
+            }
+
+            Repeater {
+                id: ipAddressRepeater
+                model: networkProperties.ipAddress
+
+                delegate: SettingsListItems.SingleValue {
+                    text: i18n.tr("IP address")
+                    value: networkProperties.ipAddress[index]
+                }
+            }
+
+            SettingsListItems.SingleValue {
                 text: i18n.tr("Netmask")
                 id: netmaskItem
+                value: networkProperties.netmask
+            }
 
-                TextField {
-                    text: networkProperties.netmask
-                    readOnly: true
-                    horizontalAlignment: TextInput.AlignRight
-                    width: netmaskItem.width/2
-                    persistentSelection: true
-                    font.pixelSize: units.dp(16)
-                    color: "#AAAAAA"
-                    maximumLength: 20
-                    focus: true
-                    clip: true
-                    opacity: 0.9
-                    cursorVisible: false
-                    hasClearButton: false
-                }
+            SettingsListItems.SingleValue {
+                text: i18n.tr("Gateway")
+                id: gatewayItem
+                value: networkProperties.gateway
             }
 
             SettingsListItems.SingleControl {
