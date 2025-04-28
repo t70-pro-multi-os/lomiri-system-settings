@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 19:50+0000\n"
-"PO-Revision-Date: 2024-10-29 11:03+0000\n"
+"PO-Revision-Date: 2025-04-28 17:03+0000\n"
 "Last-Translator: bittin1ddc447d824349b2 <bittin@reimu.nl>\n"
-"Language-Team: Swedish <https://hosted.weblate.org/projects/lomiri/lomiri-"
-"system-settings/sv/>\n"
+"Language-Team: Swedish <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings/sv/>\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.8.2-dev\n"
+"X-Generator: Weblate 5.12-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -128,7 +128,7 @@ msgstr "Aldrig"
 
 #: plugins/about/PageComponent.qml:198
 msgid "Check for updates"
-msgstr "Sök efter uppdateringar"
+msgstr "Söker efter uppdateringar"
 
 #: plugins/about/PageComponent.qml:229
 msgid "Legal:"
