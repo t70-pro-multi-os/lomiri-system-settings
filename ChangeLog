@@ -1,6 +1,240 @@
+2025-05-02 Mike Gabriel
+
+        * Release 1.3.1 (HEAD -> main, tag: 1.3.1)
+
+2025-04-28 bittin1ddc447d824349b2
+
+        * Translated using Weblate (Swedish) (e583c542)
+
+2025-04-25 Heimen Stoffels
+
+        * Translated using Weblate (Dutch) (931e31af)
+
+2025-04-25 Ettore Atalan
+
+        * Translated using Weblate (German) (ca86c77c)
+
+2025-04-13 Mike Gabriel
+
+        * Merge branch 'main_wifi_info_additional_data' into 'main'
+          (7c873b18)
+
+2025-04-06 Adam Havelka
+
+        * make current connected wifi network design look like bluetooth
+          detail (89a24023)
+
+2025-01-15 Adam Havelka
+
+        * added additional data to detail of current wifi connection
+          (babebeed)
+
+2025-04-03 Valery Levanchuk
+
+        * Translated using Weblate (Belarusian) (4cc7ee02)
+
+2025-04-03 Ivo Xavier
+
+        * Translated using Weblate (Portuguese) (26be8137)
+
+2025-04-01 Mike Gabriel
+
+        * Merge branch 'dont_hardcode_paths' into 'main' (43297ddc)
+
+2025-03-31 Adam Havelka
+
+        * dont hardcode phablet home folder (ead218cb)
+
+2025-03-31 Mike Gabriel
+
+        * Merge branch 'main_wifi_info_base' into 'main' (a0b260b8)
+
+2024-10-15 Adam Havelka
+
+        * add NetworkProperties model class to hold current network
+          connection details (6137a38d)
+
+2025-03-28 Mike Gabriel
+
+        * Merge branch 'personal/peat-psuwit/cleanup-transitional-20250325'
+          into 'main' (f84b3ca1)
+
+2025-03-25 Ratchanan Srirattanamet
+
+        * d/control: follow package rename qml-module-gsettings{1.0 => }
+          (bb0a5708)
+
+2025-03-28 Mike Gabriel
+
+        * Merge branch 'personal/peat-psuwit/378-change-passcode-interactive'
+          into 'main' (155c3ea4)
+
+2025-03-26 Ratchanan Srirattanamet
+
+        * plugins/security-privacy: fix setting passcode with new
+          AccountsService (ff548932)
+          Fixes:
+          https://gitlab.com/ubports/development/core/lomiri-system-settings/-/issues/378
+
+2025-03-28 Mike Gabriel
+
+        * Merge branch 'personal/peat-psuwit/382-lomiri-keyboard-plugin-path'
+          into 'main' (9cac44dc)
+
+2025-03-26 Ratchanan Srirattanamet
+
+        * d/rules: remove obsolete workaround for CMAKE_INSTALL_LOCALSTATEDIR
+          (db895f21)
+        * d/rules: specify correct LOMIRI_KEYBOARD_PLUGIN_PATH for Ubuntu
+          Touch (aecdcbcc)
+          Fixes:
+          https://gitlab.com/ubports/development/core/lomiri-system-settings/-/issues/382
+
+        * plugins/language: let packaging specify lomiri-keyboard plugin path
+          (4ac5a1e6)
+
+2025-03-25 Freefall8405
+
+        * Translated using Weblate (Spanish) (580ec112)
+
+2025-03-25 Marius Gripsgard
+
+        * Merge branch 'personal/peat-psuwit/fix-build-failure-after-mr482'
+          into 'main' (27d158b7)
+
+2025-03-25 Ratchanan Srirattanamet
+
+        * d/control: remove python3-{pep8,flake8} from B-Ds (de3c5d8b)
+        * plugins/launcher: fix test failure due to usage of
+          Ubuntu.Components (c022dfb8)
+
+2025-03-25 Niko
+
+        * Translated using Weblate (Serbian) (37e8a602)
+
+2025-03-18 Wachid Adi Nugroho
+
+        * Translated using Weblate (Indonesian) (dfc840a2)
+
+2025-03-17 Wachid Adi Nugroho
+
+        * Translated using Weblate (Indonesian) (0edd8e1f)
+        * Translated using Weblate (Indonesian) (ebe859d9)
+
+2025-03-16 Adolfo Jayme Barrientos
+
+        * Translated using Weblate (Spanish) (f05f3a56)
+
+2025-03-16 Wannaphong Phatthiyaphaibun
+
+        * Translated using Weblate (Thai) (c15e9568)
+
+2025-03-13 Niko
+
+        * Translated using Weblate (Serbian) (bebc6209)
+        * Translated using Weblate (Serbian) (7ba48c8e)
+        * Translated using Weblate (Serbian) (fe1da127)
+
+2025-03-12 Mike Gabriel
+
+        * Merge branch 'main_-_launchervisibility' into 'main' (0a6b3857)
+
+2025-03-12 kugiigi
+
+        * Always show Launcher page (3f934351)
+
+2025-03-12 Niko
+
+        * Translated using Weblate (Serbian) (82921747)
+
+2025-03-04 Viral
+
+        * Translated using Weblate (Russian) (385ad7b7)
+
+2025-02-27 Mike Gabriel
+
+        * Merge branch 'enum_naming_conflict' into 'main' (1b3d0ee6)
+
+2025-02-21 Adam Havelka
+
+        * renames PrinterEnum.UnknownType (bc8917ae)
+
+2025-02-16 Steve
+
+        * Translated using Weblate (French) (41b59dcc)
+
+2025-02-10 Mike Gabriel
+
+        * Merge branch 'main_-_bluetoothrefresh' into 'main' (dc259151)
+
+2025-02-07 Kugi Eusebio
+
+        * Add refresh button in bluetooth page (9ee83882)
+
+2025-02-10 Mike Gabriel
+
+        * Merge branch 'personal/peat-psuwit/fixup-cleanup-transitional' into
+          'main' (b1bf8e49)
+
+2025-02-10 Ratchanan Srirattanamet
+
+        * d/control: fix typo qml-module-qmenumodel{ => 1} (f1567771)
+          Fixes:
+          00a53c3f82 ("d/control: follow rename qmenumodel-qml ->
+          qml-module-qmenumodel")
+
+2025-02-06 Milo Ivir
+
+        * Translated using Weblate (Croatian) (2f189201)
+
+2025-02-07 Mike Gabriel
+
+        * Merge branch 'personal/peat-psuwit/cleanup-transitional' into
+          'main' (7ceb250c)
+
+2025-02-07 Ratchanan Srirattanamet
+
+        * d/control: follow rename qmenumodel-qml -> qml-module-qmenumodel
+          (00a53c3f)
+
+2025-02-06 Milo Ivir
+
+        * Translated using Weblate (Croatian) (7bb07a72)
+
+2025-02-04 Milo Ivir
+
+        * Translated using Weblate (Croatian) (91260de0)
+        * Translated using Weblate (Croatian) (9ee6ef35)
+
+2025-02-01 Milo Ivir
+
+        * Translated using Weblate (Croatian) (8fafa271)
+
+2025-01-20 Mike Gabriel
+
+        * Merge branch 'main_wpa3' into 'main' (9f9a9237)
+
+2025-01-14 Adam Havelka
+
+        * show saved password also for WPA3 network (20f08b31)
+
+2025-01-12 தமிழ்நேரம்
+
+        * Translated using Weblate (Tamil) (c486a2da)
+
+2025-01-06 Adam Havelka
+
+        * Translated using Weblate (Czech) (cdcdbd39)
+
+2025-01-07 Ratchanan Srirattanamet
+
+        * Merge branch 'personal/sunweaver/dont-hardcode-cxx-standard' into
+          'main' (78154bfe)
+
 2025-01-07 Mike Gabriel
 
-        * Release 1.3.0 (HEAD -> main, tag: 1.3.0)
+        * CMakeLists.txt: Don't hard-code C++ standard. (c0b1c773)
+        * Release 1.3.0 (640de156) (tag: 1.3.0)
 
 2024-12-28 Jiri Grönroos
 
