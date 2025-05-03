@@ -37,7 +37,7 @@ private Q_SLOTS:
         parameters["build_number"] = 10;
         parameters["target_build_number"] = 42;
         parameters["version_detail"] =
-            "foo=bar,tag=OTA-100,ubports=101,device=102,custom=103";
+            "foo=bar,tag=OTA-100,rootfs=101,device=102,custom=103";
 
         m_siMock = new FakeSystemImageDbus(parameters);
         m_dbus = new QDBusConnection(m_siMock->dbus());
@@ -77,7 +77,7 @@ private Q_SLOTS:
         QVariantMap details;
         details["foo"] = "bar";
         details["tag"] = "OTA-100";
-        details["ubports"] = "101";
+        details["rootfs"] = "101";
         details["device"] = "102";
         details["custom"] = "103";
         QCOMPARE(m_systemImage->detailedVersionDetails(), details);
@@ -167,7 +167,7 @@ private Q_SLOTS:
     }
     void testBuildNumbers()
     {
-        QCOMPARE(m_systemImage->currentUbportsBuildNumber(), QString("101"));
+        QCOMPARE(m_systemImage->currentRootfsBuildNumber(), QString("101"));
         QCOMPARE(m_systemImage->currentDeviceBuildNumber(), QString("102"));
         QCOMPARE(m_systemImage->currentCustomBuildNumber(), QString("103"));
     }

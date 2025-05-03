@@ -82,10 +82,10 @@ ItemPage {
             }
 
             SingleValueStacked {
-                objectName: "ubportsVersionBuildNumberItem"
+                objectName: "rootfsVersionBuildNumberItem"
                 text: i18n.tr("UBports Image part")
-                value: SystemImage.currentUbportsBuildNumber
-                visible: SystemImage.currentUbportsBuildNumber
+                value: SystemImage.currentRootfsBuildNumber
+                visible: SystemImage.currentRootfsBuildNumber
             }
 
             SingleValueStacked {
