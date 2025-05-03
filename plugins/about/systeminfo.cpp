@@ -17,6 +17,7 @@
 
 #include <QSysInfo>
 #include <fstream>
+#include <memory>
 #include <sstream>
 #include <unistd.h>
 
@@ -74,7 +75,7 @@ static std::string devicetree_devicename()
 QString SystemInfo::prettyName()
 {
     QString str = "unknown";
-    auto storageAbout = new StorageAbout();
+    auto storageAbout = std::make_unique<StorageAbout>();
 #ifdef ENABLE_DEVICEINFO
     DeviceInfo info;
     str = QString::fromStdString(info.prettyName());
