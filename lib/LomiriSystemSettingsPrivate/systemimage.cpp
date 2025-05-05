@@ -367,9 +367,11 @@ int QSystemImage::currentBuildNumber() const
     return m_currentBuildNumber;
 }
 
-QString QSystemImage::currentUbportsBuildNumber() const
+QString QSystemImage::currentRootfsBuildNumber() const
 {
-    QString val = m_detailedVersion.value("ubports").toString();
+    QString val = m_detailedVersion.value("rootfs").toString();
+    if (val.isEmpty())
+        val = m_detailedVersion.value("ubports").toString();
     return val.isEmpty() ? "" : val;
 }
 
@@ -496,7 +498,7 @@ void QSystemImage::setDetailedVersionDetails(const QVariantMap &detailedVersionD
         Q_EMIT detailedVersionDetailsChanged();
 
         // These properties are read from m_detailedVersion, so notify.
-        Q_EMIT currentUbportsBuildNumberChanged();
+        Q_EMIT currentRootfsBuildNumberChanged();
         Q_EMIT currentDeviceBuildNumberChanged();
         Q_EMIT currentCustomBuildNumberChanged();
 

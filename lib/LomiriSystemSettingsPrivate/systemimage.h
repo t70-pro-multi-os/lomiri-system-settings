@@ -49,8 +49,8 @@ class QSystemImage : public QObject
                NOTIFY currentBuildNumberChanged)
     Q_PROPERTY(int targetBuildNumber READ targetBuildNumber
                NOTIFY targetBuildNumberChanged)
-    Q_PROPERTY(QString currentUbportsBuildNumber READ currentUbportsBuildNumber
-               NOTIFY currentUbportsBuildNumberChanged)
+    Q_PROPERTY(QString currentRootfsBuildNumber READ currentRootfsBuildNumber
+               NOTIFY currentRootfsBuildNumberChanged)
     Q_PROPERTY(QString currentDeviceBuildNumber READ currentDeviceBuildNumber
                NOTIFY currentDeviceBuildNumberChanged)
     Q_PROPERTY(QString currentCustomBuildNumber READ currentCustomBuildNumber
@@ -83,7 +83,7 @@ public:
 
     QString deviceName() const;
     QString channelName() const;
-    QString currentUbportsBuildNumber() const;
+    QString currentRootfsBuildNumber() const;
     QString currentDeviceBuildNumber() const;
     QString currentCustomBuildNumber() const;
     QVariantMap detailedVersionDetails() const;
@@ -124,7 +124,7 @@ Q_SIGNALS:
     void currentBuildNumberChanged();
     void deviceNameChanged();
     void channelNameChanged();
-    void currentUbportsBuildNumberChanged();
+    void currentRootfsBuildNumberChanged();
     void currentDeviceBuildNumberChanged();
     void currentCustomBuildNumberChanged();
     void targetBuildNumberChanged();
