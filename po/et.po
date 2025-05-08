@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 19:50+0000\n"
-"PO-Revision-Date: 2025-05-05 05:36+0000\n"
+"PO-Revision-Date: 2025-05-10 18:00+0000\n"
 "Last-Translator: Priit Jõerüüt <hwlate@joeruut.com>\n"
 "Language-Team: Estonian <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings/et/>\n"
@@ -21,11 +21,12 @@ msgstr ""
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
 msgid "System Settings"
-msgstr ""
+msgstr "Süsteemi seadistused"
 
 #: lomiri-system-settings.desktop.in:5
 msgid "Preferences;Settings;"
 msgstr ""
+"Preferences;Settings;süsteem;seadistused;seaded;sätted;eelistused;valikud;"
 
 #: lib/LomiriSystemSettingsPrivate/systemimage.cpp:231
 msgid "Can't cancel current request (can't contact service)"
@@ -119,7 +120,7 @@ msgstr ""
 #: plugins/security-privacy/PhoneLocking.qml:114
 #: plugins/wifi/NetworkDetails.qml:67
 msgid "Never"
-msgstr ""
+msgstr "Mitte kunagi"
 
 #: plugins/about/PageComponent.qml:198
 msgid "Check for updates"
@@ -155,7 +156,7 @@ msgstr ""
 
 #: plugins/about/Storage.qml:125
 msgid "Videos"
-msgstr ""
+msgstr "Videod"
 
 #: plugins/about/Storage.qml:126
 msgid "Audio"
@@ -163,15 +164,15 @@ msgstr ""
 
 #: plugins/about/Storage.qml:127
 msgid "Pictures"
-msgstr ""
+msgstr "Pildid"
 
 #: plugins/about/Storage.qml:128
 msgid "Documents"
-msgstr ""
+msgstr "Dokumendid"
 
 #: plugins/about/Storage.qml:129
 msgid "Downloads"
-msgstr ""
+msgstr "Allalaadimised"
 
 #: plugins/about/Storage.qml:130
 msgid "Anbox"
@@ -299,7 +300,7 @@ msgstr ""
 
 #: plugins/background/MainPage.qml:97
 msgid "Global theme settings:"
-msgstr ""
+msgstr "Kujunduse üldised seadistused:"
 
 #: plugins/background/MainPage.qml:101
 msgid "Enable dark mode for the environment"
@@ -340,13 +341,13 @@ msgstr ""
 
 #: plugins/background/Preview.qml:54
 msgid "Preview"
-msgstr ""
+msgstr "Eelvaade"
 
 #: plugins/background/Preview.qml:58
 #: plugins/security-privacy/LockSecurity.qml:385
 #: plugins/time-date/TimePicker.qml:85
 msgid "Set"
-msgstr ""
+msgstr "Määra"
 
 #: plugins/background/WallpaperGrid.qml:265
 msgid "Not possible"
@@ -360,7 +361,7 @@ msgstr ""
 #: plugins/brightness/WifiDisplaysAlert.qml:38
 #: plugins/vpn/PageComponent.qml:123
 msgid "OK"
-msgstr ""
+msgstr "Sobib"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
 #: plugins/battery/PageComponent.qml:35 plugin-strings.generated.js:60
@@ -403,11 +404,11 @@ msgstr ""
 
 #: plugins/battery/PageComponent.qml:187 plugins/battery/PageComponent.qml:189
 msgid "Yesterday"
-msgstr ""
+msgstr "Eile"
 
 #: plugins/battery/PageComponent.qml:195 plugins/battery/PageComponent.qml:197
 msgid "Today"
-msgstr ""
+msgstr "Täna"
 
 #: plugins/battery/PageComponent.qml:270
 msgid "Charging now"
@@ -526,7 +527,7 @@ msgstr ""
 
 #: plugins/bluetooth/AuthorizationRequestDialog.qml:39
 msgid "Allow"
-msgstr ""
+msgstr "Luba"
 
 #: plugins/bluetooth/AuthorizationRequestDialog.qml:46
 msgid "Refuse"
@@ -572,7 +573,7 @@ msgstr ""
 
 #: plugins/bluetooth/DevicePage.qml:41 plugins/wifi/Common.qml:96
 msgid "Unknown"
-msgstr "Pole teada"
+msgstr "Teadmata"
 
 #: plugins/bluetooth/DevicePage.qml:47
 msgid "Computer"
@@ -580,7 +581,7 @@ msgstr ""
 
 #: plugins/bluetooth/DevicePage.qml:48 plugins/bluetooth/DevicePage.qml:49
 msgid "Phone"
-msgstr ""
+msgstr "Telefon"
 
 #: plugins/bluetooth/DevicePage.qml:50
 msgid "Modem"
@@ -600,7 +601,7 @@ msgstr ""
 
 #: plugins/bluetooth/DevicePage.qml:54
 msgid "Video"
-msgstr ""
+msgstr "Video"
 
 #: plugins/bluetooth/DevicePage.qml:55
 msgid "Other Audio"
@@ -636,7 +637,7 @@ msgstr ""
 
 #: plugins/bluetooth/DevicePage.qml:63
 msgid "Other"
-msgstr ""
+msgstr "Muu"
 
 #: plugins/bluetooth/DevicePage.qml:69
 msgid "Excellent"
@@ -658,7 +659,7 @@ msgstr ""
 #: plugins/printing/printer-sub-pages/Status.qml:61
 #: plugins/wifi/NetworkDetails.qml:59
 msgid "Name"
-msgstr ""
+msgstr "Nimi"
 
 #: plugins/bluetooth/DevicePage.qml:113
 msgid "Type"
@@ -667,12 +668,12 @@ msgstr ""
 #: plugins/bluetooth/DevicePage.qml:124
 #: plugins/printing/printer-sub-pages/Status.qml:26
 msgid "Status"
-msgstr ""
+msgstr "Olek"
 
 #: plugins/bluetooth/DevicePage.qml:128
 #: plugins/printing/printer-sub-pages/Status.qml:78
 msgid "Address"
-msgstr ""
+msgstr "Aadress"
 
 #: plugins/bluetooth/DevicePage.qml:132
 msgid "Signal Strength"
@@ -751,7 +752,7 @@ msgstr ""
 #: plugins/brightness/plugin/brightness-plugin.cpp:65
 #: plugin-strings.generated.js:100
 msgid "Brightness"
-msgstr ""
+msgstr "Eredus"
 
 #: plugins/brightness/PageComponent.qml:77
 msgid "Display brightness:"
@@ -863,12 +864,12 @@ msgstr ""
 
 #: plugins/hotspot/HotspotSetup.qml:166
 msgid "Require a password (recommended)"
-msgstr ""
+msgstr "Nõua salasõna kasutamist (soovitatud)"
 
 #: plugins/hotspot/HotspotSetup.qml:197 plugins/wifi/NetworkDetails.qml:87
 #: plugins/wifi/OtherNetwork.qml:819
 msgid "Show password"
-msgstr ""
+msgstr "Näita salasõna"
 
 #: plugins/hotspot/HotspotSetup.qml:219
 msgid "Starting the hotspot will turn on Wi-Fi."
@@ -878,11 +879,11 @@ msgstr ""
 #: plugins/security-privacy/LockSecurity.qml:383
 #: plugins/security-privacy/SimPin.qml:186
 msgid "Change"
-msgstr ""
+msgstr "Muuda"
 
 #: plugins/hotspot/HotspotSetup.qml:250
 msgid "Start"
-msgstr ""
+msgstr "Käivita"
 
 #. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
 #: plugins/hotspot/PageComponent.qml:33 plugins/hotspot/PageComponent.qml:85
@@ -904,7 +905,7 @@ msgstr ""
 
 #: plugins/hotspot/PageComponent.qml:124
 msgid "Change Password/Setup…"
-msgstr ""
+msgstr "Muuda salasõna või seadistust…"
 
 #: plugins/hotspot/PageComponent.qml:124
 msgid "Set Up Hotspot…"
@@ -924,39 +925,39 @@ msgstr ""
 
 #: plugins/language/DisplayLanguage.qml:51
 msgid "Display language"
-msgstr ""
+msgstr "Keel"
 
 #: plugins/language/DisplayLanguage.qml:55
 #: plugins/printing/AddPrinterDetails.qml:44
 #: plugins/security-privacy/PincodePrompts.qml:22
 msgid "Back"
-msgstr ""
+msgstr "Tagasi"
 
 #: plugins/language/DisplayLanguage.qml:66
 msgid "Confirm"
-msgstr ""
+msgstr "Kinnita"
 
 #: plugins/language/KeyboardLayouts.qml:29
 #: plugins/language/PageComponent.qml:163
 msgid "Keyboard layouts"
-msgstr ""
+msgstr "Klahvistiku paigutused"
 
 #: plugins/language/KeyboardLayouts.qml:49
 msgid "Current layouts:"
-msgstr ""
+msgstr "Praegused paigutused:"
 
 #: plugins/language/KeyboardLayouts.qml:49
 msgid "All layouts available:"
-msgstr ""
+msgstr "Kõik saadavalolevad paigutused:"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #: plugins/language/PageComponent.qml:37 plugin-strings.generated.js:144
 msgid "Language & Text"
-msgstr ""
+msgstr "Keel ja tekst"
 
 #: plugins/language/PageComponent.qml:134
 msgid "Display language…"
-msgstr ""
+msgstr "Keel…"
 
 #: plugins/language/PageComponent.qml:150
 msgid "Enable on-screen keyboard"
@@ -1074,24 +1075,24 @@ msgstr ""
 
 #: plugins/language/RebootNecessary.qml:38
 msgid "Restart Now"
-msgstr ""
+msgstr "Taaskäivita kohe"
 
 #: plugins/language/SpellChecking.qml:64
 msgid "Current spelling languages:"
-msgstr ""
+msgstr "Praegused õigekirjakontrolli keeled:"
 
 #: plugins/language/SpellChecking.qml:65
 msgid "All languages available:"
-msgstr ""
+msgstr "Kõik saadavalolevad keeled:"
 
 #. TRANSLATORS: This is a keyword or name for the launcher plugin which is used while searching
 #: plugins/launcher/PageComponent.qml:31 plugin-strings.generated.js:170
 msgid "Desktop & Launcher"
-msgstr ""
+msgstr "Töölaud ja käivitaja"
 
 #: plugins/launcher/PageComponent.qml:65
 msgid "On large screens:"
-msgstr ""
+msgstr "Suurtel ekraanidel:"
 
 #: plugins/launcher/PageComponent.qml:73
 msgid "Enable workspaces"
@@ -1300,15 +1301,15 @@ msgstr ""
 #: plugins/notifications/ClickAppsSoundsNotify.qml:30
 #: plugins/sound/PageComponent.qml:39 plugin-strings.generated.js:298
 msgid "Sound"
-msgstr ""
+msgstr "Heli"
 
 #: plugins/notifications/ClickAppsSoundsNotify.qml:44
 msgid "Apps that notify with sound:"
-msgstr ""
+msgstr "Rakendused, mis võivad teavitamisel heliga märku anda:"
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:30
 msgid "Vibration"
-msgstr ""
+msgstr "Värinaalarm"
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:50
 msgid "When in Silent mode:"
@@ -1364,7 +1365,7 @@ msgstr ""
 
 #: plugins/printing/AddPrinter.qml:78
 msgid "Devices"
-msgstr ""
+msgstr "Seadmed"
 
 #: plugins/printing/AddPrinter.qml:133
 msgid "No devices found."
@@ -1402,7 +1403,7 @@ msgstr ""
 #: plugins/security-privacy/Location.qml:34
 #: plugins/security-privacy/PageComponent.qml:207
 msgid "Location"
-msgstr ""
+msgstr "Asukoht"
 
 #: plugins/printing/AddPrinterDetails.qml:219
 msgid "Driver"
@@ -1451,7 +1452,7 @@ msgstr ""
 
 #: plugins/printing/PageComponent.qml:136
 msgid "Delete"
-msgstr ""
+msgstr "Kustuta"
 
 #: plugins/printing/PageComponent.qml:149
 #: plugins/printing/printer-sub-pages/Policies.qml:50
@@ -1468,7 +1469,7 @@ msgstr ""
 
 #: plugins/printing/Printer.qml:43
 msgid "General settings"
-msgstr ""
+msgstr "Üldised seadistused"
 
 #: plugins/printing/Printer.qml:44
 msgid "Policies"
@@ -1508,7 +1509,7 @@ msgstr ""
 
 #: plugins/printing/printer-sub-pages/Policies.qml:46
 msgid "Default"
-msgstr ""
+msgstr "Vaikimisi"
 
 #: plugins/printing/printer-sub-pages/Policies.qml:47
 msgid "This is the default printer."
@@ -1524,19 +1525,19 @@ msgstr ""
 
 #: plugins/printing/printer-sub-pages/Status.qml:30
 msgid "Idle"
-msgstr ""
+msgstr "Jõude"
 
 #: plugins/printing/printer-sub-pages/Status.qml:32
 msgid "Aborted"
-msgstr ""
+msgstr "Katkestatud"
 
 #: plugins/printing/printer-sub-pages/Status.qml:34
 msgid "Active"
-msgstr ""
+msgstr "Aktiivne"
 
 #: plugins/printing/printer-sub-pages/Status.qml:36
 msgid "Stopped"
-msgstr ""
+msgstr "Lõpetatud"
 
 #. TRANSLATORS: %1 is the overall state of the printer, %2 is a more
 #. detailed message from the printer itself.
@@ -1547,7 +1548,7 @@ msgstr ""
 
 #: plugins/printing/printer-sub-pages/Status.qml:43
 msgid "No messages"
-msgstr ""
+msgstr "Sõnumeid pole"
 
 #: plugins/printing/printer-sub-pages/Status.qml:48
 msgid "Jobs"
@@ -1574,6 +1575,8 @@ msgid ""
 "All documents, saved games, settings, and other items will be permanently "
 "deleted from this device."
 msgstr ""
+"Kõik dokumendid, salvestatud mängud, seadistused ja kõik muud objektid "
+"saavad sellest seadmest jäädavalt kustutatud."
 
 #: plugins/reset/EraseEverything.qml:44
 msgid "Erase & Reset Everything"
@@ -1593,13 +1596,15 @@ msgstr ""
 
 #: plugins/reset/PageComponent.qml:92
 msgid "Reset all system settings…"
-msgstr ""
+msgstr "Lähtesta süsteemi kõik seadistused…"
 
 #: plugins/reset/PageComponent.qml:101 plugins/reset/ResetAllSettings.qml:29
 msgid ""
 "The contents and layout of the launcher, and the filters in the home screen "
 "will be returned to their original settings."
 msgstr ""
+"Käivitaja sisu ja paigutus ning avalehe filtrid saavad lähtestatud "
+"algväärtusteks."
 
 #: plugins/reset/PageComponent.qml:108
 msgid "Erase & Reset All"
@@ -1607,7 +1612,7 @@ msgstr ""
 
 #: plugins/reset/ResetAllSettings.qml:31
 msgid "Reset all system settings"
-msgstr ""
+msgstr "Lähtesta süsteemi kõik seadistused"
 
 #: plugins/sound/PageComponent.qml:76
 msgid "Silent Mode"
@@ -1627,7 +1632,7 @@ msgstr ""
 
 #: plugins/sound/PageComponent.qml:154 plugins/sound/PageComponent.qml:160
 msgid "Ringtone"
-msgstr ""
+msgstr "Helin"
 
 #: plugins/sound/PageComponent.qml:178
 msgid "Vibrate on ring"
@@ -1639,7 +1644,7 @@ msgstr ""
 
 #: plugins/sound/PageComponent.qml:205
 msgid "Dialpad tones"
-msgstr ""
+msgstr "Numbriklahvistiku toonid"
 
 #: plugins/sound/PageComponent.qml:214
 msgid "Messages:"
@@ -1675,7 +1680,7 @@ msgstr ""
 
 #: plugins/sound/SoundsList.qml:213
 msgid "Choose from"
-msgstr ""
+msgstr "Vali siit"
 
 #: plugins/security-privacy/securityprivacy.cpp:404
 msgid "Incorrect passcode. Try again."
@@ -1785,7 +1790,7 @@ msgstr ""
 
 #: plugins/security-privacy/PincodePrompts.qml:29
 msgid "edit"
-msgstr ""
+msgstr "muuda"
 
 #: plugins/security-privacy/PincodePrompts.qml:55
 msgid "Keyboard prompt"
@@ -1832,12 +1837,12 @@ msgstr ""
 #: plugins/security-privacy/PageComponent.qml:143
 #: plugins/security-privacy/PageComponent.qml:215
 msgid "On"
-msgstr ""
+msgstr "Sees"
 
 #: plugins/security-privacy/PageComponent.qml:147
 #: plugins/security-privacy/PageComponent.qml:215
 msgid "Off"
-msgstr ""
+msgstr "Väljas"
 
 #: plugins/security-privacy/PageComponent.qml:154
 msgid "Encryption"
@@ -1877,7 +1882,7 @@ msgstr ""
 
 #: plugins/security-privacy/AppAccess.qml:103
 msgid "0"
-msgstr ""
+msgstr "0"
 
 #: plugins/security-privacy/AppAccess.qml:118
 msgid "Apps may also request access to online accounts."
@@ -1977,6 +1982,8 @@ msgstr ""
 #: plugins/security-privacy/LockSecurity.qml:562
 msgid "Fingerprint can only be used with passcode or password unlock method"
 msgstr ""
+"Tuvastamist sõrmejäljega saad kasutada vaid siis, kui salasõnaga või "
+"salakoodiga lukustuse eemaldamine on juba kasutusel"
 
 #: plugins/security-privacy/LockSecurity.qml:566
 msgid "Fingerprint ID"
@@ -2039,7 +2046,7 @@ msgstr ""
 
 #: plugins/security-privacy/SimPin.qml:333
 msgid "Unlock"
-msgstr ""
+msgstr "Eemalda lukustus"
 
 #: plugins/security-privacy/SimPin.qml:333
 msgid "Lock"
@@ -2093,7 +2100,7 @@ msgstr ""
 
 #: plugins/security-privacy/PhoneLocking.qml:153
 msgid "Allow quick settings"
-msgstr ""
+msgstr "Luba kasutada kiirseadistusi"
 
 #: plugins/security-privacy/PhoneLocking.qml:167
 msgid "Hide notifications content"
@@ -2152,7 +2159,7 @@ msgstr ""
 
 #: plugins/time-date/PageComponent.qml:149
 msgid "Calendar"
-msgstr ""
+msgstr "Kalender"
 
 #: plugins/time-date/PageComponent.qml:164
 msgid "Show week numbers"
@@ -2160,7 +2167,7 @@ msgstr ""
 
 #: plugins/time-date/PageComponent.qml:181
 msgid "Events"
-msgstr ""
+msgstr "Sündmused"
 
 #: plugins/time-date/PageComponent.qml:196
 msgid "Include alarms"
@@ -2176,7 +2183,7 @@ msgstr ""
 
 #: plugins/time-date/TimePicker.qml:56
 msgid "Date"
-msgstr ""
+msgstr "Kuupäev"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugins/vpn/PageComponent.qml:31 plugin-strings.generated.js:340
@@ -2223,7 +2230,7 @@ msgstr ""
 
 #: plugins/wifi/CertDialog.qml:74
 msgid "Save"
-msgstr ""
+msgstr "Salvesta"
 
 #: plugins/wifi/Common.qml:36
 msgid "Unknown error"
@@ -2356,7 +2363,7 @@ msgstr ""
 
 #: plugins/wifi/NetworkDetails.qml:72 plugins/wifi/OtherNetwork.qml:784
 msgid "Password"
-msgstr ""
+msgstr "Salasõna"
 
 #: plugins/wifi/NetworkDetails.qml:99 plugins/wifi/NetworkDetailsBrief.qml:55
 msgid "Forget this network"
@@ -2478,7 +2485,7 @@ msgstr ""
 
 #: plugins/wifi/OtherNetwork.qml:684
 msgid "Disabled"
-msgstr ""
+msgstr "Pole kasutusel"
 
 #: plugins/wifi/OtherNetwork.qml:685
 msgid "Anonymous"
@@ -2522,11 +2529,11 @@ msgstr "Kasutajanimi"
 
 #: plugins/wifi/OtherNetwork.qml:782
 msgid "Private key password"
-msgstr ""
+msgstr "Privaatvõtme salasõna"
 
 #: plugins/wifi/OtherNetwork.qml:855
 msgid "Remember password"
-msgstr ""
+msgstr "Jäta salasõna meelde"
 
 #: plugins/wifi/PageComponent.qml:129
 msgid "Connect to hidden network…"
@@ -2538,7 +2545,7 @@ msgstr ""
 
 #: plugins/wifi/RemoveBackground.qml:28
 msgid "Clear"
-msgstr ""
+msgstr "Tühjenda"
 
 #: plugins/wifi/certhandler.cpp:258
 msgid "Private key"
@@ -2554,7 +2561,7 @@ msgstr ""
 
 #: src/qml/MainWindow.qml:198
 msgid "Search"
-msgstr ""
+msgstr "Otsi"
 
 #: src/qml/MainWindow.qml:241
 msgid "Personal"
@@ -2562,7 +2569,7 @@ msgstr ""
 
 #: src/qml/MainWindow.qml:246
 msgid "System"
-msgstr ""
+msgstr "Süsteemi kujundus"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:4
@@ -2583,7 +2590,7 @@ msgstr ""
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:10
 msgid "info"
-msgstr ""
+msgstr "teave"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:12
@@ -2683,7 +2690,7 @@ msgstr ""
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:50
 msgid "photo"
-msgstr ""
+msgstr "foto"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:52
@@ -2853,7 +2860,7 @@ msgstr ""
 #. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
 #: plugin-strings.generated.js:120
 msgid "Flight Mode"
-msgstr ""
+msgstr "Lennurežiim"
 
 #. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
 #: plugin-strings.generated.js:122
@@ -3155,7 +3162,7 @@ msgstr ""
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
 #: plugin-strings.generated.js:270
 msgid "clear"
-msgstr ""
+msgstr "pilvitu"
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
 #: plugin-strings.generated.js:272
@@ -3190,7 +3197,7 @@ msgstr ""
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:288
 msgid "password"
-msgstr ""
+msgstr "salasõna"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:290
