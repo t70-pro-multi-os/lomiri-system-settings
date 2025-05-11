@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 19:50+0000\n"
-"PO-Revision-Date: 2025-05-10 18:00+0000\n"
+"PO-Revision-Date: 2025-05-14 23:12+0000\n"
 "Last-Translator: Priit Jõerüüt <hwlate@joeruut.com>\n"
 "Language-Team: Estonian <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings/et/>\n"
@@ -557,7 +557,7 @@ msgstr ""
 #: plugins/brightness/WifiDisplays.qml:184 plugins/wifi/AccessPoint.qml:51
 #: plugins/wifi/StandardMenuItem.qml:31
 msgid "Connected"
-msgstr ""
+msgstr "Ühendatud"
 
 #: plugins/bluetooth/DevicePage.qml:38 plugins/bluetooth/PageComponent.qml:290
 msgid "Connecting…"
@@ -1391,7 +1391,7 @@ msgstr ""
 #: plugins/printing/printer-sub-pages/GeneralSettings.qml:32
 #: plugins/printing/printer-sub-pages/Status.qml:66
 msgid "Description"
-msgstr ""
+msgstr "Kirjeldus"
 
 #: plugins/printing/AddPrinterDetails.qml:204
 #: plugins/printing/AddPrinterDetails.qml:211
@@ -1924,7 +1924,7 @@ msgstr ""
 
 #: plugins/security-privacy/LockSecurity.qml:230
 msgid "Choose passcode"
-msgstr ""
+msgstr "Sisesta salakood"
 
 #: plugins/security-privacy/LockSecurity.qml:232
 msgid "Choose passphrase"
@@ -1932,7 +1932,7 @@ msgstr ""
 
 #: plugins/security-privacy/LockSecurity.qml:290
 msgid "Confirm passcode"
-msgstr ""
+msgstr "Korda salakoodi"
 
 #: plugins/security-privacy/LockSecurity.qml:292
 msgid "Confirm passphrase"
@@ -2080,11 +2080,11 @@ msgstr ""
 
 #: plugins/security-privacy/PhoneLocking.qml:61
 msgid "Passcode"
-msgstr ""
+msgstr "Salakood"
 
 #: plugins/security-privacy/PhoneLocking.qml:62
 msgid "Passphrase"
-msgstr ""
+msgstr "Salafraas"
 
 #: plugins/security-privacy/PhoneLocking.qml:127
 msgid "Sleep locks immediately"
@@ -2513,7 +2513,7 @@ msgstr ""
 
 #: plugins/wifi/OtherNetwork.qml:713
 msgid "Automatic"
-msgstr ""
+msgstr "Automaatne"
 
 #: plugins/wifi/OtherNetwork.qml:723
 msgid "Anonymous identity"
