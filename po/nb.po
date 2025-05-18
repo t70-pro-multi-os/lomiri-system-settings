@@ -7,8 +7,8 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 19:50+0000\n"
-"PO-Revision-Date: 2024-10-20 11:10+0000\n"
-"Last-Translator: Allan Nordhøy <epost@anotheragency.no>\n"
+"PO-Revision-Date: 2025-05-18 15:49+0000\n"
+"Last-Translator: Ida Brenna <ida@larald.no>\n"
 "Language-Team: Norwegian Bokmål <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings/nb_NO/>\n"
 "Language: nb\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.8-rc\n"
+"X-Generator: Weblate 5.12-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -1700,7 +1700,7 @@ msgstr "Selvvalgt ringetone"
 
 #: plugins/sound/SoundsList.qml:213
 msgid "Choose from"
-msgstr "Velg blant"
+msgstr "Velg fra"
 
 #: plugins/security-privacy/securityprivacy.cpp:404
 msgid "Incorrect passcode. Try again."
@@ -3208,7 +3208,7 @@ msgstr "fabrikk"
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
 #: plugin-strings.generated.js:270
 msgid "clear"
-msgstr "rydd"
+msgstr "oppholdsvær"
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
 #: plugin-strings.generated.js:272
