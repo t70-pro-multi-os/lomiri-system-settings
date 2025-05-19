@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 19:50+0000\n"
-"PO-Revision-Date: 2025-05-14 23:12+0000\n"
+"PO-Revision-Date: 2025-05-19 11:58+0000\n"
 "Last-Translator: Priit Jõerüüt <hwlate@joeruut.com>\n"
 "Language-Team: Estonian <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings/et/>\n"
@@ -333,7 +333,7 @@ msgstr ""
 
 #: plugins/background/MainPage.qml:165
 msgid "Custom"
-msgstr ""
+msgstr "Sinu valitud"
 
 #: plugins/background/MainPage.qml:225
 msgid "Choose application"
@@ -573,7 +573,7 @@ msgstr ""
 
 #: plugins/bluetooth/DevicePage.qml:41 plugins/wifi/Common.qml:96
 msgid "Unknown"
-msgstr "Teadmata"
+msgstr "Tundmatu"
 
 #: plugins/bluetooth/DevicePage.qml:47
 msgid "Computer"
@@ -663,7 +663,7 @@ msgstr "Nimi"
 
 #: plugins/bluetooth/DevicePage.qml:113
 msgid "Type"
-msgstr ""
+msgstr "Tüüp"
 
 #: plugins/bluetooth/DevicePage.qml:124
 #: plugins/printing/printer-sub-pages/Status.qml:26
@@ -2163,7 +2163,7 @@ msgstr "Kalender"
 
 #: plugins/time-date/PageComponent.qml:164
 msgid "Show week numbers"
-msgstr ""
+msgstr "Näita nädalate numbreid"
 
 #: plugins/time-date/PageComponent.qml:181
 msgid "Events"
