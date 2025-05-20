@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 19:50+0000\n"
-"PO-Revision-Date: 2025-05-19 11:58+0000\n"
+"PO-Revision-Date: 2025-05-20 20:13+0000\n"
 "Last-Translator: Priit Jõerüüt <hwlate@joeruut.com>\n"
 "Language-Team: Estonian <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings/et/>\n"
@@ -30,15 +30,15 @@ msgstr ""
 
 #: lib/LomiriSystemSettingsPrivate/systemimage.cpp:231
 msgid "Can't cancel current request (can't contact service)"
-msgstr ""
+msgstr "Seda päringut ei saa tühistada (teenus ei reageeri päringule)"
 
 #: lib/LomiriSystemSettingsPrivate/systemimage.cpp:244
 msgid "Can't pause current request (can't contact service)"
-msgstr ""
+msgstr "Seda päringut ei saa peatada (teenus ei reageeri päringule)"
 
 #: plugins/about/DevMode.qml:34 plugins/about/DevMode.qml:86
 msgid "Developer Mode"
-msgstr ""
+msgstr "Arendaja režiim"
 
 #: plugins/about/DevMode.qml:79
 msgid ""
@@ -104,15 +104,15 @@ msgstr ""
 
 #: plugins/about/PageComponent.qml:164
 msgid "Software:"
-msgstr ""
+msgstr "Tarkvara:"
 
 #: plugins/about/PageComponent.qml:176
 msgid "OS"
-msgstr ""
+msgstr "Operatsioonisüsteem"
 
 #: plugins/about/PageComponent.qml:188
 msgid "Last updated"
-msgstr ""
+msgstr "Viimati uuendatud"
 
 #: plugins/about/PageComponent.qml:190 plugins/battery/PageComponent.qml:351
 #: plugins/battery/PageComponent.qml:369 plugins/battery/SleepValues.qml:116
@@ -124,15 +124,15 @@ msgstr "Mitte kunagi"
 
 #: plugins/about/PageComponent.qml:198
 msgid "Check for updates"
-msgstr ""
+msgstr "Kontrolli uuendusi"
 
 #: plugins/about/PageComponent.qml:229
 msgid "Legal:"
-msgstr ""
+msgstr "Juriidiline teave:"
 
 #: plugins/about/PageComponent.qml:234 plugins/about/Software.qml:11
 msgid "Software licenses"
-msgstr ""
+msgstr "Tarkvara litsentsid"
 
 #: plugins/about/PageComponent.qml:241
 msgid "Regulatory info"
@@ -152,7 +152,7 @@ msgstr ""
 
 #: plugins/about/Storage.qml:124
 msgid "Used by system"
-msgstr ""
+msgstr "Süsteemi kasutuses"
 
 #: plugins/about/Storage.qml:125
 msgid "Videos"
@@ -160,7 +160,7 @@ msgstr "Videod"
 
 #: plugins/about/Storage.qml:126
 msgid "Audio"
-msgstr ""
+msgstr "Heli ja muusika"
 
 #: plugins/about/Storage.qml:127
 msgid "Pictures"
@@ -176,40 +176,40 @@ msgstr "Allalaadimised"
 
 #: plugins/about/Storage.qml:130
 msgid "Anbox"
-msgstr ""
+msgstr "Anbox"
 
 #: plugins/about/Storage.qml:131
 msgid "Libertine"
-msgstr ""
+msgstr "Libertine"
 
 #: plugins/about/Storage.qml:132
 msgid "Other files"
-msgstr ""
+msgstr "Muud failid"
 
 #: plugins/about/Storage.qml:133
 msgid "Used by apps"
-msgstr ""
+msgstr "Rakenduste kasutuses"
 
 #: plugins/about/Storage.qml:191
 msgid "Total storage"
-msgstr ""
+msgstr "Andmeruum kokku"
 
 #: plugins/about/Storage.qml:215
 msgid "Free space"
-msgstr ""
+msgstr "Vaba ruum"
 
 #: plugins/about/Storage.qml:229
 msgid "By name"
-msgstr ""
+msgstr "Nime alusel"
 
 #: plugins/about/Storage.qml:229
 msgid "By size"
-msgstr ""
+msgstr "Suuruse alusel"
 
 #: plugins/about/Storage.qml:274 plugins/battery/PageComponent.qml:103
 #: plugins/battery/PageComponent.qml:284
 msgid "N/A"
-msgstr ""
+msgstr "pole teada"
 
 #: plugins/about/Version.qml:33
 msgid "OS Build Details"
@@ -276,27 +276,27 @@ msgstr "Katkesta"
 #: plugins/background/Components/AddRemove.qml:54
 #: plugins/background/Components/AddRemove.qml:69
 msgid "No images selected"
-msgstr ""
+msgstr "Ühtegi pilti pole valitud"
 
 #: plugins/background/Components/AddRemove.qml:72
 #, qt-format
 msgid "Remove %1 image"
 msgid_plural "Remove %1 images"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Kustuta %1 pilt"
+msgstr[1] "Kustuta %1 pilti"
 
 #: plugins/background/Components/AddRemove.qml:87
 msgid "Add an image…"
-msgstr ""
+msgstr "Lisa pilt…"
 
 #: plugins/background/Components/AddRemove.qml:97
 msgid "Remove images…"
-msgstr ""
+msgstr "Kustuta pilte…"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugins/background/MainPage.qml:37 plugin-strings.generated.js:40
 msgid "Background & Appearance"
-msgstr ""
+msgstr "Taust ja välimus"
 
 #: plugins/background/MainPage.qml:97
 msgid "Global theme settings:"
@@ -412,15 +412,15 @@ msgstr "Täna"
 
 #: plugins/battery/PageComponent.qml:270
 msgid "Charging now"
-msgstr ""
+msgstr "Hetkel laadimisel"
 
 #: plugins/battery/PageComponent.qml:272
 msgid "Last full charge"
-msgstr ""
+msgstr "Viimati täislaetud"
 
 #: plugins/battery/PageComponent.qml:274
 msgid "Fully charged"
-msgstr ""
+msgstr "Täislaetud"
 
 #: plugins/battery/PageComponent.qml:301
 msgid "Show battery percentage in indicator"
@@ -531,7 +531,7 @@ msgstr "Luba"
 
 #: plugins/bluetooth/AuthorizationRequestDialog.qml:46
 msgid "Refuse"
-msgstr ""
+msgstr "Keeldu"
 
 #: plugins/bluetooth/ConfirmPasskeyDialog.qml:28
 #: plugins/bluetooth/DisplayPasskeyDialog.qml:26
@@ -539,17 +539,17 @@ msgstr ""
 #: plugins/bluetooth/ProvidePasskeyDialog.qml:28
 #: plugins/bluetooth/ProvidePinCodeDialog.qml:28
 msgid "Bluetooth Pairing Request"
-msgstr ""
+msgstr "Bluetoothi paardumispäring"
 
 #. TRANSLATORS: %1 is the name of the bluetooth device being paired
 #: plugins/bluetooth/ConfirmPasskeyDialog.qml:37
 #, qt-format
 msgid "Please confirm that the PIN displayed on '%1' matches this one"
-msgstr ""
+msgstr "Palun kinnita, et „%1“ seadmes näidatud PIN-kood vastab siinkuvatule"
 
 #: plugins/bluetooth/ConfirmPasskeyDialog.qml:57
 msgid "Confirm PIN"
-msgstr ""
+msgstr "Kinnita PIN-koodi vastavust"
 
 #: plugins/bluetooth/DevicePage.qml:37 plugins/bluetooth/PageComponent.qml:290
 #: plugins/brightness/PageComponent.qml:161
@@ -561,15 +561,15 @@ msgstr "Ühendatud"
 
 #: plugins/bluetooth/DevicePage.qml:38 plugins/bluetooth/PageComponent.qml:290
 msgid "Connecting…"
-msgstr ""
+msgstr "Ühendan…"
 
 #: plugins/bluetooth/DevicePage.qml:39
 msgid "Disconnecting…"
-msgstr ""
+msgstr "Katkestan ühendust…"
 
 #: plugins/bluetooth/DevicePage.qml:40 plugins/bluetooth/PageComponent.qml:290
 msgid "Disconnected"
-msgstr ""
+msgstr "Ühendus on katkestatud"
 
 #: plugins/bluetooth/DevicePage.qml:41 plugins/wifi/Common.qml:96
 msgid "Unknown"
@@ -577,7 +577,7 @@ msgstr "Tundmatu"
 
 #: plugins/bluetooth/DevicePage.qml:47
 msgid "Computer"
-msgstr ""
+msgstr "Arvuti"
 
 #: plugins/bluetooth/DevicePage.qml:48 plugins/bluetooth/DevicePage.qml:49
 msgid "Phone"
@@ -585,19 +585,19 @@ msgstr "Telefon"
 
 #: plugins/bluetooth/DevicePage.qml:50
 msgid "Modem"
-msgstr ""
+msgstr "Modem"
 
 #: plugins/bluetooth/DevicePage.qml:51 src/qml/MainWindow.qml:236
 msgid "Network"
-msgstr ""
+msgstr "Võrk"
 
 #: plugins/bluetooth/DevicePage.qml:52
 msgid "Headset"
-msgstr ""
+msgstr "Kuularid"
 
 #: plugins/bluetooth/DevicePage.qml:53
 msgid "Headphones"
-msgstr ""
+msgstr "Kõrvaklapid"
 
 #: plugins/bluetooth/DevicePage.qml:54
 msgid "Video"
@@ -605,27 +605,27 @@ msgstr "Video"
 
 #: plugins/bluetooth/DevicePage.qml:55
 msgid "Other Audio"
-msgstr ""
+msgstr "Muu heliseade"
 
 #: plugins/bluetooth/DevicePage.qml:56
 msgid "Joypad"
-msgstr ""
+msgstr "Mängukontroller"
 
 #: plugins/bluetooth/DevicePage.qml:57
 msgid "Keyboard"
-msgstr ""
+msgstr "Klaviatuur"
 
 #: plugins/bluetooth/DevicePage.qml:58
 msgid "Tablet"
-msgstr ""
+msgstr "Graafikalaud"
 
 #: plugins/bluetooth/DevicePage.qml:59 plugins/mouse/Connected.qml:48
 msgid "Mouse"
-msgstr ""
+msgstr "Hiir"
 
 #: plugins/bluetooth/DevicePage.qml:60
 msgid "Printer"
-msgstr ""
+msgstr "Printer"
 
 #: plugins/bluetooth/DevicePage.qml:61
 msgid "Camera"
@@ -633,7 +633,7 @@ msgstr ""
 
 #: plugins/bluetooth/DevicePage.qml:62
 msgid "Watch"
-msgstr ""
+msgstr "Käekell"
 
 #: plugins/bluetooth/DevicePage.qml:63
 msgid "Other"
@@ -641,19 +641,19 @@ msgstr "Muu"
 
 #: plugins/bluetooth/DevicePage.qml:69
 msgid "Excellent"
-msgstr ""
+msgstr "Suurepärane"
 
 #: plugins/bluetooth/DevicePage.qml:70
 msgid "Good"
-msgstr ""
+msgstr "Hea"
 
 #: plugins/bluetooth/DevicePage.qml:71
 msgid "Fair"
-msgstr ""
+msgstr "Keskmine"
 
 #: plugins/bluetooth/DevicePage.qml:72
 msgid "Poor"
-msgstr ""
+msgstr "Kehv"
 
 #: plugins/bluetooth/DevicePage.qml:106
 #: plugins/printing/printer-sub-pages/Status.qml:61
@@ -677,23 +677,23 @@ msgstr "Aadress"
 
 #: plugins/bluetooth/DevicePage.qml:132
 msgid "Signal Strength"
-msgstr ""
+msgstr "Signaali tugevus"
 
 #: plugins/bluetooth/DevicePage.qml:137
 msgid "Connect automatically when detected:"
-msgstr ""
+msgstr "Tuvastamisel ühenda automaatselt:"
 
 #: plugins/bluetooth/DevicePage.qml:154
 msgid "Disconnect"
-msgstr ""
+msgstr "Katkesta ühendus"
 
 #: plugins/bluetooth/DevicePage.qml:154 plugins/wifi/OtherNetwork.qml:903
 msgid "Connect"
-msgstr ""
+msgstr "Ühenda"
 
 #: plugins/bluetooth/DevicePage.qml:176
 msgid "Forget this device"
-msgstr ""
+msgstr "Unusta see seade"
 
 #. TRANSLATORS: %1 is the name of the bluetooth device being paired
 #: plugins/bluetooth/DisplayPasskeyDialog.qml:35
@@ -756,11 +756,11 @@ msgstr "Eredus"
 
 #: plugins/brightness/PageComponent.qml:77
 msgid "Display brightness:"
-msgstr ""
+msgstr "Ekraani eredus:"
 
 #: plugins/brightness/PageComponent.qml:115
 msgid "Adjust automatically"
-msgstr ""
+msgstr "Kohenda automaatselt"
 
 #: plugins/brightness/PageComponent.qml:130
 msgid "Brightens and dims the display to suit the surroundings."
