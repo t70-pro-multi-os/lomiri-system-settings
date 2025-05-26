@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 19:50+0000\n"
-"PO-Revision-Date: 2025-05-22 23:02+0000\n"
+"PO-Revision-Date: 2025-05-27 05:13+0000\n"
 "Last-Translator: Priit Jõerüüt <hwlate@joeruut.com>\n"
 "Language-Team: Estonian <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings/et/>\n"
@@ -82,7 +82,7 @@ msgstr ""
 #: plugins/wifi/certhandler.cpp:224 plugins/wifi/certhandler.cpp:289
 #: plugins/wifi/certhandler.cpp:318
 msgid "None"
-msgstr ""
+msgstr "Puudub"
 
 #: plugins/about/PageComponent.qml:136
 msgid "Wi-Fi address"
@@ -381,8 +381,8 @@ msgstr[1] ""
 #, qt-format
 msgid "%1 minute ago"
 msgid_plural "%1 minutes ago"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 minuti eest"
+msgstr[1] "%1 minuti eest"
 
 #. TRANSLATORS: %1 is the number of hours
 #: plugins/battery/PageComponent.qml:52
@@ -925,7 +925,7 @@ msgstr ""
 
 #: plugins/language/DisplayLanguage.qml:51
 msgid "Display language"
-msgstr "Keel"
+msgstr "Liidese keel"
 
 #: plugins/language/DisplayLanguage.qml:55
 #: plugins/printing/AddPrinterDetails.qml:44
@@ -1987,7 +1987,7 @@ msgstr ""
 
 #: plugins/security-privacy/LockSecurity.qml:566
 msgid "Fingerprint ID"
-msgstr ""
+msgstr "Sõrmejälje tunnus"
 
 #: plugins/security-privacy/here-terms.qml:24
 msgid "Nokia HERE"
@@ -2434,7 +2434,7 @@ msgstr ""
 #: plugins/wifi/certhandler.cpp:193 plugins/wifi/certhandler.cpp:225
 #: plugins/wifi/certhandler.cpp:290 plugins/wifi/certhandler.cpp:319
 msgid "Choose…"
-msgstr ""
+msgstr "Vali…"
 
 #. TRANSLATORS: The first position is the name of
 #. the organization that has issued the certificate.
