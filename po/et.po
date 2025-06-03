@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 19:50+0000\n"
-"PO-Revision-Date: 2025-05-27 05:13+0000\n"
+"PO-Revision-Date: 2025-06-04 19:41+0000\n"
 "Last-Translator: Priit Jõerüüt <hwlate@joeruut.com>\n"
 "Language-Team: Estonian <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings/et/>\n"
@@ -373,8 +373,8 @@ msgstr ""
 #, qt-format
 msgid "%1 second ago"
 msgid_plural "%1 seconds ago"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 sekund tagasi"
+msgstr[1] "%1 sekundit tagasi"
 
 #. TRANSLATORS: %1 is the number of minutes
 #: plugins/battery/PageComponent.qml:49
@@ -389,8 +389,8 @@ msgstr[1] "%1 minuti eest"
 #, qt-format
 msgid "%1 hour ago"
 msgid_plural "%1 hours ago"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 tund tagasi"
+msgstr[1] "%1 tundi tagasi"
 
 #: plugins/battery/PageComponent.qml:100
 msgid "Charge level"
@@ -454,8 +454,8 @@ msgstr ""
 #, qt-format
 msgid "After %1 second"
 msgid_plural "After %1 seconds"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 sekundi pärast"
+msgstr[1] "%1 sekundi pärast"
 
 #. TRANSLATORS: %1 is the number of minutes
 #: plugins/battery/PageComponent.qml:358 plugins/battery/PageComponent.qml:366
@@ -468,8 +468,8 @@ msgstr[1] ""
 #, qt-format
 msgid "After %1 minute"
 msgid_plural "After %1 minutes"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 minuti pärast"
+msgstr[1] "%1 minuti pärast"
 
 #. TRANSLATORS: “Wi-Fi used for hotspot” is hidden.
 #: plugins/battery/PageComponent.qml:397
@@ -501,8 +501,8 @@ msgstr ""
 #, qt-format
 msgid "After %1 seconds"
 msgid_plural "After %1 seconds"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 sekundi pärast"
+msgstr[1] "%1 sekundi pärast"
 
 #: plugins/battery/SleepValues.qml:133
 msgid ""
@@ -1821,7 +1821,7 @@ msgstr ""
 #: plugins/security-privacy/PageComponent.qml:124
 #: plugins/wifi/OtherNetwork.qml:305
 msgid "Security"
-msgstr ""
+msgstr "Turvalisus"
 
 #: plugins/security-privacy/PageComponent.qml:130
 #: plugins/security-privacy/PhoneLocking.qml:32
