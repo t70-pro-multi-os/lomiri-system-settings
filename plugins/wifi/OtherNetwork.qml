@@ -31,7 +31,23 @@ Component {
         anchorToKeyboard: true
 
         property string ssid
-        property string bssid
+        property string bssid //todo: is it used?
+        property string pass
+        property string networkType: ""
+
+        function securityIndexFromNetworkType(type /* String */) {
+            switch (type) {
+                case "nopass":
+                    return 0;
+                case "WPA":
+                    return 1;
+                case "WEP":
+                    return 3;
+                default:
+                    console.error("securityIndexFromType: Unknown security type '%1'.".arg(type));
+                    return 1;
+            }
+        }
 
         function settingsValid () {
             if (networkname.length === 0) {
@@ -323,6 +339,7 @@ Component {
                 i18n.tr("WPA3 Personal"),        // index: 6
             ]
             selectedIndex: 1
+            Component.onCompleted: selectedIndex = securityIndexFromNetworkType(otherNetworkDialog.networkType)
         }
 
         Label {
@@ -798,6 +815,7 @@ Component {
             id : password
             objectName: "password"
             width: parent.width
+            text: pass
             visible: securityList.selectedIndex !== 0
             echoMode: passwordVisibleSwitch.checked ?
                       TextInput.Normal : TextInput.Password
