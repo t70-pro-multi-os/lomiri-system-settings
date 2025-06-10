@@ -88,7 +88,7 @@ Component {
         }
 
         title: ssid ?
-               i18n.trc("%1 will be filled with the SSID of the wifi network","Connect to %1").arg(ssid) :
+               i18n.tr("%1 will be filled with the SSID of the wifi network","Connect to %1").arg(ssid) :
                i18n.tr("Connect to Hidden Network")
         text: feedback.enabled ? feedback.text : "";
 
