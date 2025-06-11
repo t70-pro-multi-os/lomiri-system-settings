@@ -31,10 +31,14 @@ set(QML_SOURCES
     sims.js
 )
 set(PANEL_SOURCES
+    commandrunner.cpp
+    commandrunner.h
     connectivity.cpp
     connectivity.h
     plugin.cpp
     plugin.h
+    questionaire.cpp
+    questionaire.h
     securityprivacy.cpp
     securityprivacy.h
     trust-store-model.cpp
