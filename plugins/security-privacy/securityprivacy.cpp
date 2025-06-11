@@ -21,7 +21,9 @@
 #include <QtCore/QCoreApplication>
 #include <QtCore/QDateTime>
 #include <QtCore/QDebug>
+#include <QtCore/QFile>
 #include <QtCore/QProcess>
+#include <QtCore/QThread>
 #include <QtGlobal>
 #include <QtDBus/QDBusConnection>
 #include <QtDBus/QDBusConnectionInterface>
@@ -34,6 +36,12 @@
 // FIXME: need to do this better including #include "../../src/i18n.h"
 // and linking to it
 #include <libintl.h>
+
+#include <glib.h>
+#include <fcntl.h>
+
+#include "commandrunner.h"
+#include "questionaire.h"
 
 typedef enum {
         ACT_USER_PASSWORD_MODE_REGULAR,
@@ -496,6 +504,162 @@ QString SecurityPrivacy::hereLicensePath()
 {
     return m_accountsService.getUserProperty(HERE_IFACE,
                                              PATH_PROP).toString();
+}
+
+void SecurityPrivacy::signalEncryptionErrorOccurred()
+{
+    Q_EMIT encryptionErrorOccurred();
+}
+
+bool SecurityPrivacy::supportsFileSystemEncryption()
+{
+    std::string id = std::string(g_get_os_info("ID"));
+    std::string variant_id = std::string(g_get_os_info("VARIANT_ID"));
+
+    if (!(id == "ubuntu" && variant_id == "touch"))
+        return false;
+
+    return true;
+}
+
+bool SecurityPrivacy::encryptionIsSetUp() {
+    auto homeEnv = getenv("HOME");
+    if (!homeEnv)
+        return false;
+
+    auto home = QString::fromUtf8(homeEnv);
+    QProcess fscrypt;
+    fscrypt.start("/usr/bin/fscrypt", QStringList() << "status" << home);
+    fscrypt.waitForFinished();
+
+    auto output = QString::fromUtf8(fscrypt.readAllStandardOutput());
+    return output.contains("is encrypted with fscrypt");
+}
+
+void SecurityPrivacy::startEncryption(const QString passwd) {
+    class EncryptionTask : public QThread
+    {
+    public:
+        EncryptionTask(QObject* parent, const QString passwd)
+          : QThread(parent),
+            securityPrivacy(static_cast<SecurityPrivacy*>(parent)),
+            runner(CommandRunner()),
+            questionaire(Questionaire()),
+            passwd(passwd)
+        {
+            QObject::connect(&runner, &CommandRunner::passwordRequested, [this](){
+                qDebug() << "Password requested (sudo)";
+                this->runner.writeInput(this->passwd);
+            });
+        }
+
+        void run() override
+        {
+            qDebug() << "Starting encryption from thread" << QThread::currentThread();
+
+            std::string protector;
+            Questionaire::Questions questions {
+                // Don't create custom protectors, use the login one
+                Questionaire::Question {"Should we create a new protector?", [](const std::string&){
+                    return std::string("n");
+                }},
+                // Select the login protector
+                Questionaire::Question {"login protector", [&](const std::string& question) {
+                    auto qQuestion = QString::fromStdString(question);
+                    auto split = qQuestion.split(" ", Qt::SkipEmptyParts);
+                    if (split.length() == 0)
+                        return std::string("");
+
+                    qDebug() << "Selected protector:" << qQuestion;
+                    protector = split[0].toStdString();
+                    return std::string("");
+                }},
+                // Enter protector
+                Questionaire::Question {"Enter the number of protector to use", [&protector](const std::string&) {
+                    return protector;
+                }},
+                // Enter password/PIN
+                Questionaire::Question {"Enter login passphrase for", [&](const std::string&) {
+                    return passwd.toStdString();
+                }}
+            };
+
+            // Set up encryption for the disk
+            if (runner.sudo(QStringList() << "tune2fs" << "-O" << "encrypt" << "/dev/disk/by-partlabel/userdata", true) != 0) {
+                securityPrivacy->signalEncryptionErrorOccurred();
+                return;
+            }
+
+            // Set up temporary directory
+            if (runner.sudo(QStringList() << "mkdir" << "/home/phablet-new", true) != 0) {
+                securityPrivacy->signalEncryptionErrorOccurred();
+                return;
+            }
+
+
+            if (runner.sudo(QStringList() << "chown" << "phablet:phablet" << "/home/phablet-new", true) != 0) {
+                securityPrivacy->signalEncryptionErrorOccurred();
+                return;
+            }
+
+            if (runner.sudo(QStringList() << "chmod" << "700" << "/home/phablet-new", true) != 0) {
+                securityPrivacy->signalEncryptionErrorOccurred();
+                return;
+            }
+
+            // Run the fscrypt questionaire
+            if (questionaire.run("/usr/bin/fscrypt encrypt /home/phablet-new --user=phablet", passwd.toStdString(), questions) != 0) {
+                securityPrivacy->signalEncryptionErrorOccurred();
+                return;
+            }
+
+            // Migrate home files
+            if (runner.sudo(QStringList() << "cp" << "-a" << "-T" << "/home/phablet" << "/home/phablet-new", true) != 0) {
+                securityPrivacy->signalEncryptionErrorOccurred();
+                return;
+            }
+
+            // Switch directories
+            if (runner.sudo(QStringList() << "mv" << "/home/phablet" << "/home/phablet.bak", true) != 0) {
+                securityPrivacy->signalEncryptionErrorOccurred();
+                return;
+            }
+
+            if (runner.sudo(QStringList() << "mv" << "/home/phablet-new" << "/home/phablet", true) != 0) {
+                securityPrivacy->signalEncryptionErrorOccurred();
+                return;
+            }
+
+            // Disable autologin
+            if (QFile("/etc/lightdm/lightdm.conf.d/90-phablet.conf").exists()) {
+                if (runner.sudo(QStringList() << "mv" << "/etc/lightdm/lightdm.conf.d/90-phablet.conf"
+                                              << "/etc/lightdm/lightdm.conf.d/90-phablet.conf.off", true) != 0) {
+                    securityPrivacy->signalEncryptionErrorOccurred();
+                    return;
+                }
+            }
+
+            // Done, reboot now.
+            if (runner.shell(QStringList() << "sync", true) != 0) {
+                securityPrivacy->signalEncryptionErrorOccurred();
+                return;
+            }
+
+            if (runner.sudo(QStringList() << "reboot" << "-f", true) != 0) {
+                securityPrivacy->signalEncryptionErrorOccurred();
+                return;
+            }
+        }
+
+    private:
+        SecurityPrivacy* securityPrivacy;
+        CommandRunner runner;
+        Questionaire questionaire;
+        QString passwd;
+    };
+
+    EncryptionTask *task = new EncryptionTask(this, passwd);
+    task->start();
 }
 
 #include "securityprivacy.moc"

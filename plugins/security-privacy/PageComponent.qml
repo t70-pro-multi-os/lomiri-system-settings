@@ -25,6 +25,7 @@ import QtQuick 2.4
 import SystemSettings.ListItems 1.0 as SettingsListItems
 import Lomiri.Components 1.3
 import Lomiri.Components.ListItems 1.3 as ListItems
+import Lomiri.Components.Popups 1.3
 import SystemSettings 1.0
 import Lomiri.SystemSettings.Battery 1.0
 import Lomiri.SystemSettings.SecurityPrivacy 1.0
@@ -106,6 +107,58 @@ ItemPage {
         schema.id: root.usePowerd ? "com.lomiri.touch.system" : "org.gnome.desktop.session"
     }
 
+    Component {
+         id: encryptionDialog
+         Dialog {
+             id: dialogue
+             title: i18n.tr("Encryption")
+             text: working ? i18n.tr("Encrypting device, please don't close this window.") :
+                             i18n.tr("Please enter your PIN or password to continue")
+
+             property bool working : false
+
+             Connections {
+                 target: securityPrivacy
+                 function onEncryptionErrorOccurred() {
+                     working = false;
+                     encryptionSwitch.checked = false
+                     PopupUtils.close(dialogue)
+                 }
+             }
+
+             TextField {
+                 id: password
+                 placeholderText: i18n.tr("Enter:")
+                 echoMode: TextInput.Password
+                 focus: true
+                 visible: !working
+             }
+             Button {
+                 text: "OK"
+                 visible: !working
+                 color: theme.palette.normal.positive
+                 onClicked: {
+                     working = true
+                     securityPrivacy.startEncryption(password.text);
+                 }
+             }
+             Button {
+                 text: "Cancel"
+                 visible: !working
+                 onClicked: {
+                     encryptionSwitch.checked = false
+                     PopupUtils.close(dialogue)
+                 }
+             }
+             ActivityIndicator {
+                 id: activity
+                 visible: working
+                 running: working
+                 anchor.centerIn: parent
+             }
+         }
+    }
+
     Flickable {
         id: scrollWidget
         anchors.fill: parent
@@ -154,15 +207,21 @@ ItemPage {
                 text: i18n.tr("Encryption")
                 Switch {
                     id: encryptionSwitch
-                    checked: false
+                    checked: securityPrivacy.encryptionIsSetUp()
+                    enabled: !securityPrivacy.encryptionIsSetUp()
+
+                    onTriggered: {
+                        if (checked)
+                            PopupUtils.open(encryptionDialog)
+                    }
                 }
-                visible: showAllUI
+                visible: showAllUI || securityPrivacy.supportsFileSystemEncryption()
             }
 
             ListItems.Caption {
                 text: i18n.tr(
                         "Encryption protects against access to phone data when the phone is connected to a PC or other device.")
-                visible: showAllUI
+                visible: showAllUI || securityPrivacy.supportsFileSystemEncryption()
             }
 
             SettingsItemTitle {

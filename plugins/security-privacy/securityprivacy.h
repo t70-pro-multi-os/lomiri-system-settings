@@ -109,9 +109,15 @@ public:
     // Returns error text, if an error occurred
     Q_INVOKABLE QString setSecurity(QString oldValue, QString value, SecurityType type);
 
+    // Encryption happens in a separate thread, which signals states
+    void signalEncryptionErrorOccurred();
+
 public Q_SLOTS:
     void slotChanged(QString, QString);
     void slotNameOwnerChanged();
+    bool supportsFileSystemEncryption();
+    bool encryptionIsSetUp();
+    void startEncryption(const QString passwd);
 
 Q_SIGNALS:
     void enableFingerprintIdentificationChanged();
@@ -124,6 +130,7 @@ Q_SIGNALS:
     void hereLicensePathChanged();
     void hideNotificationContentWhileLockedChanged();
     void pinCodePromptManagerChanged();
+    void encryptionErrorOccurred();
 
 private:
     void loadUser();
