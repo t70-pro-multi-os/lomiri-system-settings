@@ -117,6 +117,7 @@ public Q_SLOTS:
     void slotNameOwnerChanged();
     bool supportsFileSystemEncryption();
     bool encryptionIsSetUp();
+    bool verifyUserPassword(const QString passwd);
     void startEncryption(const QString passwd);
 
 Q_SIGNALS:

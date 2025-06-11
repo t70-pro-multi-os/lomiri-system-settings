@@ -536,6 +536,17 @@ bool SecurityPrivacy::encryptionIsSetUp() {
     return output.contains("is encrypted with fscrypt");
 }
 
+bool SecurityPrivacy::verifyUserPassword(const QString passwd)
+{
+    CommandRunner runner;
+    QObject::connect(&runner, &CommandRunner::passwordRequested, [&runner, passwd](){
+        qDebug() << "Password requested (sudo verification)";
+        runner.writeInput(passwd);
+    });
+
+    return runner.validatePassword();
+}
+
 void SecurityPrivacy::startEncryption(const QString passwd) {
     class EncryptionTask : public QThread
     {

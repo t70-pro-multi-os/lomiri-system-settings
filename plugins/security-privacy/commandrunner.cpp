@@ -102,13 +102,10 @@ void CommandRunner::writeInput(const QString input)
 
 bool CommandRunner::validatePassword()
 {
-    const QStringList idCommand {
-        QStringLiteral("id"), QStringLiteral("-u")
+    const QStringList trueCommand {
+        QStringLiteral("/usr/bin/true")
     };
-    sudo(idCommand);
-    this->m_process.waitForFinished();
-    const QByteArray output = this->m_process.readAllStandardOutput();
-    return (output.trimmed() == "0");
+    return (sudo(trueCommand, true) == 0);
 }
 
 void CommandRunner::cancel()

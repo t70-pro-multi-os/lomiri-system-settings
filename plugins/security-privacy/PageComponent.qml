@@ -120,7 +120,7 @@ ItemPage {
              Connections {
                  target: securityPrivacy
                  function onEncryptionErrorOccurred() {
-                     working = false;
+                     dialogue.working = false;
                      encryptionSwitch.checked = false
                      PopupUtils.close(dialogue)
                  }
@@ -138,7 +138,11 @@ ItemPage {
                  visible: !working
                  color: theme.palette.normal.positive
                  onClicked: {
-                     working = true
+                     if (!securityPrivacy.verifyUserPassword(password.text)) {
+                         return;
+                     }
+
+                     working = true;
                      securityPrivacy.startEncryption(password.text);
                  }
              }
@@ -150,11 +154,11 @@ ItemPage {
                      PopupUtils.close(dialogue)
                  }
              }
+
              ActivityIndicator {
                  id: activity
                  visible: working
                  running: working
-                 anchor.centerIn: parent
              }
          }
     }
