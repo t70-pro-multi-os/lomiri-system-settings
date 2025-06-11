@@ -21,6 +21,7 @@
 #include <QtCore/QCoreApplication>
 #include <QtCore/QDateTime>
 #include <QtCore/QDebug>
+#include <QtCore/QDir>
 #include <QtCore/QFile>
 #include <QtCore/QProcess>
 #include <QtCore/QThread>
@@ -602,7 +603,14 @@ void SecurityPrivacy::startEncryption(const QString passwd) {
             }
 
             // Set up temporary directory
-            if (runner.sudo(QStringList() << "mkdir" << "/home/phablet-new", true) != 0) {
+            if (QDir("/home/phablet-new").exists()) {
+                if (runner.sudo(QStringList() << "rm" << "-rf" << "/home/phablet-new", true) != 0) {
+                    securityPrivacy->signalEncryptionErrorOccurred();
+                    return;
+                }
+            }
+
+            if (runner.sudo(QStringList() << "mkdir" << "-p" << "/home/phablet-new", true) != 0) {
                 securityPrivacy->signalEncryptionErrorOccurred();
                 return;
             }
