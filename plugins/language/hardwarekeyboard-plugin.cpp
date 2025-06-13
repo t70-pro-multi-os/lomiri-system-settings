@@ -31,13 +31,16 @@
 #define SOURCES_CONFIG_SCHEMA_ID "org.gnome.desktop.input-sources"
 #define SOURCES_KEY "sources"
 
-typedef QList<QMap<QString, QString>> StringMapList;
+using StringMap = QMap<QString,QString>;
+using StringMapList = QList<StringMap>;
+Q_DECLARE_METATYPE(StringMap)
 Q_DECLARE_METATYPE(StringMapList)
 
 HardwareKeyboardPlugin::HardwareKeyboardPlugin(QObject *parent) :
     QObject(parent),
     m_sourcesSettings(g_settings_new(SOURCES_CONFIG_SCHEMA_ID))
 {
+    qDBusRegisterMetaType<StringMap>();
     qDBusRegisterMetaType<StringMapList>();
     m_xkbInfo = gnome_xkb_info_new();
 
