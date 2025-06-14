@@ -66,6 +66,4 @@ install(TARGETS LomiriSecurityPrivacyPanel LomiriSecurityPrivacyHelper
     DESTINATION ${PLUG_DIR})
 install(FILES qmldir DESTINATION ${PLUG_DIR})
 install(FILES ${QML_SOURCES} DESTINATION ${PLUGIN_QML_DIR}/security-privacy)
-install(FILES settings-security-privacy.svg
-    DESTINATION ${PLUGIN_MANIFEST_DIR}/icons)
 install(FILES security-privacy.settings DESTINATION ${PLUGIN_MANIFEST_DIR})

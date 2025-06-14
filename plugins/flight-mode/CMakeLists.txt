@@ -21,4 +21,3 @@ install(TARGETS FlightModeHelper DESTINATION ${PLUG_DIR})
 install(FILES qmldir DESTINATION ${PLUG_DIR})
 
 install(FILES flight-mode.settings DESTINATION ${PLUGIN_MANIFEST_DIR})
-install(FILES settings-flight-mode.svg DESTINATION ${PLUGIN_MANIFEST_DIR}/icons)
