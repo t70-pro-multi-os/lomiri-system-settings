@@ -54,6 +54,13 @@ ItemPage {
                     currentLayoutsDraggable: true
                 });
                 break;
+            case 'sw-keyboard-layouts':
+                pageStack.addPageToNextColumn(
+                    root, Qt.resolvedUrl('KeyboardLayouts.qml'), {
+                    plugin: oskPlugin,
+                    currentLayoutsDraggable: true
+                });
+                break;
             }
         }
     }
