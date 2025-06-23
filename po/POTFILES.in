@@ -210,7 +210,7 @@ plugins/reset/plugin.h
 plugins/reset/reset.cpp
 plugins/reset/reset.h
 plugins/sound/PageComponent.qml
-plugins/sound/SoundsList.qml
+plugins/sound/SoundSelector.qml
 plugins/sound/plugin.cpp
 plugins/sound/plugin.h
 plugins/sound/sound.cpp

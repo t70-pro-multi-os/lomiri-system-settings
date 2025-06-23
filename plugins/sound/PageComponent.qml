@@ -18,7 +18,7 @@
  * with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
 
-import GSettings 1.0
+import GSettings 1.1
 import QtQuick 2.12
 import Lomiri.Components 1.3
 import SystemSettings 1.0
@@ -55,6 +55,20 @@ ItemPage {
     Connections {
         id: networkingStatus
         target: NetworkingStatus
+    }
+
+    function openSoundSelector(properties, onSoundSelected) {
+        var incubator = pageStack.addPageToNextColumn(
+            root, Qt.resolvedUrl("SoundSelector.qml"), properties);
+        if (incubator.status === Component.Ready) {
+            incubator.object.soundSelected.connect(onSoundSelected);
+        } else {
+            incubator.onStatusChanged = function(status) {
+                if (status === Component.Ready) {
+                    incubator.object.soundSelected.connect(onSoundSelected)
+                }
+            }
+        }
     }
 
     Flickable {
@@ -151,18 +165,25 @@ ItemPage {
                 }
 
                 SettingsListItems.SingleValueProgression {
+                    id: ringtone
                     text: i18n.tr("Ringtone")
                     value: Utilities.buildDisplayName(backendInfo.incomingCallSound)
                     divider.visible: false
 
-                    onClicked: pageStack.addPageToNextColumn(root,
-                        Qt.resolvedUrl("SoundsList.qml"), {
+                    onClicked: {
+                        var properties = {
                             title: i18n.tr("Ringtone"),
-                            showStopButton: true,
-                            soundType: 0,
-                            soundsDir: "sounds/lomiri/ringtones/"
+                            currentSound: backendInfo.incomingCallSound,
+                            defaultSound: soundSettings.schema.defaultValue("incomingCallSound"),
+                            systemSoundPaths: backendInfo.systemRingtonePaths,
+                            customSoundPath: backendInfo.customRingtonePath
                         }
-                    )
+                        openSoundSelector(properties, function(soundFile) {
+                            console.log('set Ringtone sound to', soundFile)
+                            soundSettings.incomingCallSound = soundFile
+                            backendInfo.incomingCallSound = soundFile
+                        });
+                    }
                 }
                 SettingsListItems.ThinDivider {}
 
@@ -217,18 +238,28 @@ ItemPage {
                 visible: !isSnap || showAllUI
 
                 SettingsListItems.SingleValueProgression {
+                    id: messageSound
                     text: i18n.tr("Message sound")
                     value:Utilities.buildDisplayName(
                               backendInfo.incomingMessageSound)
                     divider.visible: false
-                    onClicked: pageStack.addPageToNextColumn(root,
-                        Qt.resolvedUrl("SoundsList.qml"), {
+
+                    onClicked: {
+                        var properties = {
                             title: i18n.tr("Message sound"),
-                            soundType: 1,
-                            soundsDir:  "sounds/lomiri/notifications/"
+                            currentSound: backendInfo.incomingMessageSound,
+                            defaultSound: soundSettings.schema.defaultValue("incomingMessageSound"),
+                            systemSoundPaths: backendInfo.systemNotificationPaths,
+                            customSoundPath: backendInfo.customMessageSoundPath
                         }
-                    )
+                        openSoundSelector(properties, function(soundFile) {
+                            console.log('set Message sound sound to', soundFile)
+                            soundSettings.incomingMessageSound = soundFile
+                            backendInfo.incomingMessageSound = soundFile
+                        });
+                    }
                 }
+
                 SettingsListItems.ThinDivider {}
 
                 SettingsListItems.Standard {

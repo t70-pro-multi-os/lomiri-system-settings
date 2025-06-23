@@ -29,9 +29,24 @@
 #include <unistd.h>
 
 #define AS_INTERFACE "com.lomiri.touch.AccountsService.Sound"
+#define RINGTONE_RELATIVE_PATH "sounds/lomiri/ringtones"
+#define NOTIFICATION_RELATIVE_PATH "sounds/lomiri/notifications"
 
 const auto HFD_ASSETTINGS_INTERFACE = QStringLiteral("com.lomiri.hfd.AccountsService.Settings");
 const auto HFD_ASSETTINGS_ALLOWGENERALVIBRATION = QStringLiteral("AllowGeneralVibration");
+
+QStringList getAbsolutePaths(const QString &dir) {
+    QDir soundsDir(dir);
+    if (soundsDir.isRelative()) {
+        QStringList paths = QStandardPaths::locateAll(
+            QStandardPaths::GenericDataLocation, dir,
+            QStandardPaths::LocateDirectory
+        );
+        return paths;
+    } else {
+        return { dir };
+    }
+}
 
 Sound::Sound(QObject *parent) :
     QObject(parent)
@@ -45,6 +60,23 @@ Sound::Sound(QObject *parent) :
              SIGNAL (nameOwnerChanged()),
              this,
              SLOT (slotNameOwnerChanged()));
+
+    mSystemRingtonePaths = getAbsolutePaths(QStringLiteral(RINGTONE_RELATIVE_PATH));
+    mSystemNotificationPaths = getAbsolutePaths(QStringLiteral(NOTIFICATION_RELATIVE_PATH));
+
+    // custom paths
+    mCustomRingtonePath = QString(QStandardPaths::writableLocation(QStandardPaths::DataLocation) + "/Music");
+    QDir d(mCustomRingtonePath);
+    if (not d.exists()) {
+        d.mkpath(d.absolutePath());
+    }
+
+    mCustomNotificationPath = mCustomRingtonePath + "/Message";
+    d = QDir(mCustomNotificationPath);
+    if (not d.exists()) {
+        d.mkpath(d.absolutePath());
+    }
+
 }
 
 void Sound::slotChanged(QString interface,
@@ -104,16 +136,6 @@ void Sound::setIncomingCallSound(QString sound)
                                       "IncomingCallSound",
                                       QVariant::fromValue(sound));
     Q_EMIT(incomingCallSoundChanged());
-
-    if (sound.startsWith(customRingtonePath())) {
-        QDir dir(customRingtonePath());
-        QFileInfoList files(dir.entryInfoList(QDir::Files));
-        Q_FOREACH(QFileInfo f, files) {
-            if (f.absoluteFilePath() != sound)
-                QFile(f.absoluteFilePath()).remove();
-        }
-    }
-
 }
 
 QString Sound::getIncomingMessageSound()
@@ -134,16 +156,6 @@ void Sound::setIncomingMessageSound(QString sound)
                                       QVariant::fromValue(sound));
 
     Q_EMIT(incomingMessageSoundChanged());
-
-    if (sound.startsWith(customMessageSoundPath())) {
-        QDir dir(customMessageSoundPath());
-        QFileInfoList files(dir.entryInfoList(QDir::Files));
-        Q_FOREACH(QFileInfo f, files) {
-            if (f.absoluteFilePath() != sound)
-                QFile(f.absoluteFilePath()).remove();
-        }
-    }
-
 }
 
 bool Sound::getIncomingCallVibrate()
@@ -247,29 +259,32 @@ void Sound::setDialpadSoundsEnabled(bool enabled)
     Q_EMIT(dialpadSoundsEnabledChanged());
 }
 
+QStringList Sound::systemRingtonePaths() {
+    return mSystemRingtonePaths;
+}
+
+QStringList Sound::systemNotificationPaths() {
+    return mSystemNotificationPaths;
+}
+
 QString Sound::customRingtonePath()
 {
-    return QString(QStandardPaths::writableLocation(QStandardPaths::DataLocation) + "/Music");
+    return mCustomRingtonePath;
 }
 
 QString Sound::customMessageSoundPath()
 {
-    return customRingtonePath() + "/Message";
+    return mCustomNotificationPath;
 }
 
-QStringList soundsListFromDir(const QString &dirString)
+QStringList soundsListFromDir(const QString &path)
 {
-    QDir soundsDir(dirString);
-    if (soundsDir.isRelative()) {
-        QString path = QStandardPaths::locate(
-            QStandardPaths::GenericDataLocation, dirString,
-            QStandardPaths::LocateDirectory
-        );
-        if (path.isEmpty()) {
-            return QStringList();
-        }
-        soundsDir = QDir(path);
+
+    if (path.isEmpty()) {
+        return QStringList();
     }
+
+    QDir soundsDir(path);
 
     if (soundsDir.exists())
     {
@@ -284,20 +299,26 @@ QStringList soundsListFromDir(const QString &dirString)
     return QStringList();
 }
 
+bool Sound::removeFile(const QString &file)
+{
+    if (!file.isEmpty() && QFile::exists(file)) {
+        return QFile::remove(file);
+    }
+    return false;
+}
+
 bool sortSoundsList(const QString &s1, const QString &s2)
  {
     return QFileInfo(s1).fileName() < QFileInfo(s2).fileName();
 }
 
-/* List soundfiles in a directory and the corresponding /custom one,
- * which is what is used for oem customization, return a list of
- * the fullpaths to those sounds, sorted by name */
-QStringList Sound::listSounds(const QStringList &dirs)
+/* List soundfiles in the provided absolute paths */
+QStringList Sound::listSounds(const QStringList &paths)
 {
     QStringList sounds;
 
-    for (int i = 0; i < dirs.size(); ++i)
-        sounds.append(soundsListFromDir(dirs[i]));
+    for (int i = 0; i < paths.size(); ++i)
+        sounds.append(soundsListFromDir(paths[i]));
 
 #if QT_VERSION < QT_VERSION_CHECK(5, 15, 0)
     qSort(sounds.begin(), sounds.end(), sortSoundsList);
