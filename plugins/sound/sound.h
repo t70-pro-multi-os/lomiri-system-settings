@@ -26,6 +26,7 @@
 #include <QObject>
 #include <QProcess>
 #include <QDBusInterface>
+#include <QUrl>
 
 class Sound : public QObject
 {
@@ -33,7 +34,7 @@ class Sound : public QObject
 
 public:
     explicit Sound(QObject *parent = 0);
-    Q_INVOKABLE QStringList listSounds(const QStringList &dirs);
+
     Q_PROPERTY (QString incomingCallSound
                 READ getIncomingCallSound
                 WRITE setIncomingCallSound
@@ -67,13 +68,20 @@ public:
                 READ getDialpadSoundsEnabled
                 WRITE setDialpadSoundsEnabled
                 NOTIFY dialpadSoundsEnabledChanged)
-
+    Q_PROPERTY (QStringList systemRingtonePaths
+                    READ systemRingtonePaths CONSTANT)
+    Q_PROPERTY (QStringList systemNotificationPaths
+                        READ systemNotificationPaths CONSTANT)
     Q_PROPERTY (QString customRingtonePath
                 READ customRingtonePath
                 NOTIFY customRingtonePathChanged)
     Q_PROPERTY (QString customMessageSoundPath
                 READ customMessageSoundPath
                 NOTIFY customMessageSoundPathChanged)
+
+    Q_INVOKABLE QStringList listSounds(const QStringList &paths);
+    Q_INVOKABLE bool removeFile(const QString &file);
+
 
 public Q_SLOTS:
     void slotChanged(QString, QString);
@@ -110,8 +118,15 @@ private:
     void setOtherVibrate(bool enabled);
     bool getDialpadSoundsEnabled();
     void setDialpadSoundsEnabled(bool enabled);
+    QStringList systemRingtonePaths();
+    QStringList systemNotificationPaths();
     QString customRingtonePath();
     QString customMessageSoundPath();
+
+    QString mCustomRingtonePath;
+    QString mCustomNotificationPath;
+    QStringList mSystemRingtonePaths;
+    QStringList mSystemNotificationPaths;
 
 };
 

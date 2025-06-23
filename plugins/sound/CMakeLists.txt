@@ -1,6 +1,6 @@
 set(QML_SOURCES
     PageComponent.qml
-    SoundsList.qml
+    SoundSelector.qml
 )
 
 add_library(LomiriSoundPanel MODULE plugin.h sound.h plugin.cpp sound.cpp
