@@ -660,6 +660,12 @@ void SecurityPrivacy::startEncryption(const QString passwd) {
                 }
             }
 
+            // Switch directories
+            if (runner.sudo(QStringList() << "rm" << "-rf" << "/home/phablet.bak", true) != 0) {
+                securityPrivacy->signalEncryptionErrorOccurred();
+                return;
+            }
+
             // Done, reboot now.
             if (runner.shell(QStringList() << "sync", true) != 0) {
                 securityPrivacy->signalEncryptionErrorOccurred();

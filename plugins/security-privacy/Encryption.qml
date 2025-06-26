@@ -65,7 +65,7 @@ ItemPage {
             }
             Button {
                 text: "OK"
-                visible: !working
+                enabled: !working
                 color: theme.palette.normal.positive
                 onClicked: {
                     if (!securityPrivacy.verifyUserPassword(password.text)) {
@@ -78,7 +78,7 @@ ItemPage {
             }
             Button {
                 text: "Cancel"
-                visible: !working
+                enabled: !working
                 onClicked: {
                     encryptionSwitch.checked = false
                     PopupUtils.close(dialogue)
