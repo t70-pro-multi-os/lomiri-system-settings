@@ -72,17 +72,37 @@ ItemPage {
             Column {
                 anchors.left: parent.left
                 anchors.right: parent.right
-                Label {
-                    id: ubuntuLabel
+
+                spacing: units.gu(2)
+                padding: units.gu(2)
+
+                Image {
+                    id: distroLogo
                     anchors {
                         left: parent.left
                         right: parent.right
                     }
-                    height: contentHeight + units.gu(2)
+                    height: units.gu(5)
+                    source: {
+                        let forDarkMode = ColorUtils.luminance(
+                                theme.palette.normal.background
+                            ) <= 0.85;
+                        return backendInfos.getDistroLogoUri(forDarkMode);
+                    }
+                    fillMode: Image.PreserveAspectFit
+                    visible: status === Image.Ready
+                }
+                Label {
+                    id: distroLogoFallbackText
+                    anchors {
+                        left: parent.left
+                        right: parent.right
+                    }
                     horizontalAlignment: Text.AlignHCenter
                     verticalAlignment: Text.AlignVCenter
-                    text: ""
+                    text: backendInfos.getDistroLogoFallbackText()
                     fontSize: "x-large"
+                    visible: !distroLogo.visible
                 }
                 Label {
                     id: deviceLabel
