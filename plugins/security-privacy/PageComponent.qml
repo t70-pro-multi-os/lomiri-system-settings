@@ -107,62 +107,6 @@ ItemPage {
         schema.id: root.usePowerd ? "com.lomiri.touch.system" : "org.gnome.desktop.session"
     }
 
-    Component {
-         id: encryptionDialog
-         Dialog {
-             id: dialogue
-             title: i18n.tr("Encryption")
-             text: working ? i18n.tr("Encrypting device, please don't close this window.") :
-                             i18n.tr("Please enter your PIN or password to continue")
-
-             property bool working : false
-
-             Connections {
-                 target: securityPrivacy
-                 function onEncryptionErrorOccurred() {
-                     dialogue.working = false;
-                     encryptionSwitch.checked = false
-                     PopupUtils.close(dialogue)
-                 }
-             }
-
-             TextField {
-                 id: password
-                 placeholderText: i18n.tr("Enter:")
-                 echoMode: TextInput.Password
-                 focus: true
-                 visible: !working
-             }
-             Button {
-                 text: "OK"
-                 visible: !working
-                 color: theme.palette.normal.positive
-                 onClicked: {
-                     if (!securityPrivacy.verifyUserPassword(password.text)) {
-                         return;
-                     }
-
-                     working = true;
-                     securityPrivacy.startEncryption(password.text);
-                 }
-             }
-             Button {
-                 text: "Cancel"
-                 visible: !working
-                 onClicked: {
-                     encryptionSwitch.checked = false
-                     PopupUtils.close(dialogue)
-                 }
-             }
-
-             ActivityIndicator {
-                 id: activity
-                 visible: working
-                 running: working
-             }
-         }
-    }
-
     Flickable {
         id: scrollWidget
         anchors.fill: parent
@@ -207,25 +151,14 @@ ItemPage {
                 onClicked: pageStack.addPageToNextColumn(root, Qt.resolvedUrl("SimPin.qml"), { sims: sims })
             }
 
-            SettingsListItems.Standard {
+            SettingsListItems.SingleValueProgression {
+                id: encryptionItem
+                objectName: "encryptionItem"
                 text: i18n.tr("Encryption")
-                Switch {
-                    id: encryptionSwitch
-                    checked: securityPrivacy.encryptionIsSetUp()
-                    enabled: !securityPrivacy.encryptionIsSetUp()
-
-                    onTriggered: {
-                        if (checked)
-                            PopupUtils.open(encryptionDialog)
-                    }
-                }
-                visible: showAllUI || securityPrivacy.supportsFileSystemEncryption()
-            }
-
-            ListItems.Caption {
-                text: i18n.tr(
-                        "Encryption protects against access to phone data when the phone is connected to a PC or other device.")
-                visible: showAllUI || securityPrivacy.supportsFileSystemEncryption()
+                value: securityPrivacy.encryptionIsSetUp() ? i18n.tr("On") : i18n.tr("Off")
+                onClicked: pageStack.addPageToNextColumn(root, Qt.resolvedUrl("Encryption.qml"))
+                visible: securityPrivacy.supportsFileSystemEncryption()
+                enabled: visible
             }
 
             SettingsItemTitle {

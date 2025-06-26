@@ -119,6 +119,7 @@ public Q_SLOTS:
     bool encryptionIsSetUp();
     bool verifyUserPassword(const QString passwd);
     void startEncryption(const QString passwd);
+    bool usesV1EncryptionPolicies();
 
 Q_SIGNALS:
     void enableFingerprintIdentificationChanged();

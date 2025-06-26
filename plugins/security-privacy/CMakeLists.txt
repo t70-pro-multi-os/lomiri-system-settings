@@ -20,6 +20,7 @@ target_link_libraries(LomiriSecurityPrivacyHelper
 set(QML_SOURCES
     AppAccess.qml
     AppAccessControl.qml
+    Encryption.qml
     here-terms.qml
     Location.qml
     LockSecurity.qml

@@ -23,6 +23,8 @@
 #include <QtCore/QDebug>
 #include <QtCore/QDir>
 #include <QtCore/QFile>
+#include <QtCore/QJsonDocument>
+#include <QtCore/QJsonObject>
 #include <QtCore/QProcess>
 #include <QtCore/QThread>
 #include <QtGlobal>
@@ -679,6 +681,19 @@ void SecurityPrivacy::startEncryption(const QString passwd) {
 
     EncryptionTask *task = new EncryptionTask(this, passwd);
     task->start();
+}
+
+bool SecurityPrivacy::usesV1EncryptionPolicies()
+{
+    QFile fscryptConfFile("/etc/fscrypt.conf");
+    if (!fscryptConfFile.open(QFile::ReadOnly)) {
+        return false;
+    }
+    const auto fscryptConfContent = fscryptConfFile.readAll();
+    QJsonParseError error;
+    const auto jsonDoc = QJsonDocument::fromJson(fscryptConfContent, &error);
+    const auto options = jsonDoc.object().value("options");
+    return options.toObject().value("policy_version").toString() == QStringLiteral("1");
 }
 
 #include "securityprivacy.moc"
