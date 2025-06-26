@@ -65,6 +65,7 @@ target_link_libraries (LomiriSecurityPrivacyPanel
     LomiriSystemSettingsPrivate
     ${TRUST_STORE_LDFLAGS}
     ${GLIB_LDFLAGS}
+    ${DEVICEINFO_LDFLAGS}
 )
 
 install(TARGETS LomiriSecurityPrivacyPanel LomiriSecurityPrivacyHelper

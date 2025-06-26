@@ -40,8 +40,9 @@
 // and linking to it
 #include <libintl.h>
 
-#include <glib.h>
 #include <fcntl.h>
+
+#include <deviceinfo/deviceinfo.h>
 
 #include "commandrunner.h"
 #include "questionaire.h"
@@ -516,10 +517,8 @@ void SecurityPrivacy::signalEncryptionErrorOccurred()
 
 bool SecurityPrivacy::supportsFileSystemEncryption()
 {
-    std::string id = std::string(g_get_os_info("ID"));
-    std::string variant_id = std::string(g_get_os_info("VARIANT_ID"));
-
-    if (!(id == "ubuntu" && variant_id == "touch"))
+    DeviceInfo deviceInfo;
+    if (deviceInfo.get("FilesystemEncryption", "false") != "true")
         return false;
 
     return true;

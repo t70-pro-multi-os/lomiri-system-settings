@@ -133,7 +133,7 @@ ItemPage {
             }
 
             SettingsItemTitle {
-                text: i18n.tr("Enable encryption")
+                text: i18n.tr("Enable encryption:")
             }
 
             Switch {
