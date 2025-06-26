@@ -32,6 +32,8 @@ export HOME=$(CURDIR)/debian/build
 override_dh_auto_configure:
 	dh_auto_configure -- \
 		-DLOMIRI_KEYBOARD_PLUGIN_PATH="/usr/lib/lomiri-keyboard/plugins" \
+		-DDISTRIBUTOR_LOGO="/usr/share/ubuntutouch-artwork/ubuntu_touch_logo_light.svg" \
+		-DDARK_MODE_DISTRIBUTOR_LOGO="/usr/share/ubuntutouch-artwork/ubuntu_touch_logo_dark.svg" \
 		$(CONFIGURE_FLAGS)
 
 override_dh_auto_clean:

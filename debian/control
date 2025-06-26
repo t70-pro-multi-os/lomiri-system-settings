@@ -100,6 +100,7 @@ Depends:
  qml-module-qtsysteminfo,
  suru-icon-theme (>= 14.04+15.04.20150813~),
  lomiri-wallpapers,
+ ubuntutouch-artwork,
  upower,
  ${misc:Depends},
  ${shlibs:Depends},
