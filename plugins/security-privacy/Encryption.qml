@@ -29,7 +29,7 @@ import Lomiri.Components.Popups 1.3
 import Lomiri.SystemSettings.SecurityPrivacy 1.0
 
 ItemPage {
-    id: locationPage
+    id: encryptionPage
     title: i18n.tr("Encryption")
     flickable: scrollWidget
 
@@ -37,10 +37,53 @@ ItemPage {
         id: securityPrivacy
     }
 
+    readonly property bool supported : securityPrivacy.supportsFileSystemEncryption()
+    readonly property bool isSetUp : securityPrivacy.encryptionIsSetUp()
+    readonly property bool usesV1Policies : securityPrivacy.usesV1EncryptionPolicies()
+
+    function reasonToErrorString(reason) {
+        switch (reason) {
+        case LomiriSecurityPrivacyPanel.SetupFailed:
+            return i18n.tr("Setup failed, please try again later.");
+        case LomiriSecurityPrivacyPanel.EncryptionFailed:
+            return i18n.tr("Encryption failed. Please try rebooting the device.");
+        case LomiriSecurityPrivacyPanel.MigrationFailed:
+            return i18n.tr("Migration failed. Please make available space by removing old files and try again.")
+        case LomiriSecurityPrivacyPanel.DisableAutologinFailed:
+            return i18n.tr("Disabling autologin failed. Please contact the developers about this incident.");
+        case LomiriSecurityPrivacyPanel.CleanupFailed:
+            return i18n.tr("Cleanup failed. This might indicate that migration has succeeded.")
+        case LomiriSecurityPrivacyPanel.EndingFailed:
+            return i18n.tr("Ending phase failed. Please reboot the device manually.")
+        case LomiriSecurityPrivacyPanel.UnknownReason:
+        default:
+            return i18n.tr("Unknown error");
+        }
+    }
+
+    Component {
+        id: errorDialog
+        Dialog {
+            id: errorDialogue
+            property string errorMessage : ""
+
+            title: i18n.tr("Error")
+            text: errorMessage
+
+            Button {
+                text: "Cancel"
+                visible: !working
+                onClicked: {
+                    PopupUtils.close(errorDialogue)
+                }
+            }
+        }
+    }
+
     Component {
         id: pinDialog
         Dialog {
-            id: dialogue
+            id: pinDialogue
             title: i18n.tr("Encryption")
             text: working ? i18n.tr("Encrypting device, please don't close this window.") :
                             i18n.tr("Please enter your PIN or password to continue")
@@ -49,10 +92,11 @@ ItemPage {
 
             Connections {
                 target: securityPrivacy
-                function onEncryptionErrorOccurred() {
-                    dialogue.working = false;
-                    encryptionSwitch.checked = false
-                    PopupUtils.close(dialogue)
+                function onEncryptionErrorOccurred(reason) {
+                    pinDialogue.working = false;
+                    PopupUtils.close(pinDialogue)
+                    let errorString = reasonToErrorString(reason)
+                    PopupUtils.open(errorDialog, encryptionPage, { 'errorMessage' : errorString})
                 }
             }
 
@@ -65,7 +109,7 @@ ItemPage {
             }
             Button {
                 text: "OK"
-                enabled: !working
+                visible: !working
                 color: theme.palette.normal.positive
                 onClicked: {
                     if (!securityPrivacy.verifyUserPassword(password.text)) {
@@ -78,10 +122,9 @@ ItemPage {
             }
             Button {
                 text: "Cancel"
-                enabled: !working
+                visible: !working
                 onClicked: {
-                    encryptionSwitch.checked = false
-                    PopupUtils.close(dialogue)
+                    PopupUtils.close(pinDialogue)
                 }
             }
 
@@ -89,6 +132,7 @@ ItemPage {
                 id: activity
                 visible: working
                 running: working
+                anchors.centerIn: parent
             }
         }
     }
@@ -119,33 +163,46 @@ ItemPage {
 
             ListItems.Caption {
                 text: i18n.tr(
-                        "Encryption protects against access to phone data when the phone is connected to a PC or other device.")
-                visible: securityPrivacy.supportsFileSystemEncryption()
+                          "• Encryption protects against access to phone data when the phone is connected to a PC or other device.")
+                visible: encryptionPage.supported
                 Layout.preferredWidth: parent.width
             }
 
             ListItems.Caption {
                 text: i18n.tr(
-                        "This device generation doesn't support encryption and container technologies with user data access at the same time. " +
-                        "Beware that this will break technologies like Waydroid and Docker in certain ways.")
-                visible: securityPrivacy.usesV1EncryptionPolicies()
+                          "• This device generation doesn't support encryption and container technologies with user data access at the same time. " +
+                          "Beware that this will break technologies like Waydroid and Docker in certain ways.")
+                visible: encryptionPage.usesV1Policies
+                Layout.preferredWidth: parent.width
+            }
+
+            ListItems.Caption {
+                text: i18n.tr(
+                          "• The device needs some free space for the migration. Please make room by deleting files and backing them up to another place.")
+                visible: !encryptionPage.isSetUp
                 Layout.preferredWidth: parent.width
             }
 
             SettingsItemTitle {
+                visible: !encryptionPage.isSetUp
                 text: i18n.tr("Enable encryption:")
             }
 
-            Switch {
-                id: encryptionSwitch
-                checked: securityPrivacy.encryptionIsSetUp()
-                enabled: !securityPrivacy.encryptionIsSetUp()
+            Button {
+                text: i18n.tr("Start")
+                color: LomiriColors.green
+                visible: !encryptionPage.isSetUp
                 Layout.alignment: Qt.AlignCenter
 
-                onTriggered: {
-                    if (checked)
-                        PopupUtils.open(pinDialog)
+                onClicked: {
+                    PopupUtils.open(pinDialog)
                 }
+            }
+
+            SettingsItemTitle {
+                visible: encryptionPage.isSetUp
+                text: i18n.tr("Encryption is enabled.")
+                Layout.alignment: Qt.AlignCenter
             }
         }
     }

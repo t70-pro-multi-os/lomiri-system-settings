@@ -26,6 +26,7 @@
 #include <QtCore/QJsonDocument>
 #include <QtCore/QJsonObject>
 #include <QtCore/QProcess>
+#include <QtCore/QStorageInfo>
 #include <QtCore/QThread>
 #include <QtGlobal>
 #include <QtDBus/QDBusConnection>
@@ -510,9 +511,9 @@ QString SecurityPrivacy::hereLicensePath()
                                              PATH_PROP).toString();
 }
 
-void SecurityPrivacy::signalEncryptionErrorOccurred()
+void SecurityPrivacy::signalEncryptionErrorOccurred(EncryptionErrorReason reason)
 {
-    Q_EMIT encryptionErrorOccurred();
+    Q_EMIT encryptionErrorOccurred(reason);
 }
 
 bool SecurityPrivacy::supportsFileSystemEncryption()
@@ -599,54 +600,54 @@ void SecurityPrivacy::startEncryption(const QString passwd) {
 
             // Set up encryption for the disk
             if (runner.sudo(QStringList() << "tune2fs" << "-O" << "encrypt" << "/dev/disk/by-partlabel/userdata", true) != 0) {
-                securityPrivacy->signalEncryptionErrorOccurred();
+                securityPrivacy->signalEncryptionErrorOccurred(EncryptionErrorReason::SetupFailed);
                 return;
             }
 
             // Set up temporary directory
             if (QDir("/home/phablet-new").exists()) {
                 if (runner.sudo(QStringList() << "rm" << "-rf" << "/home/phablet-new", true) != 0) {
-                    securityPrivacy->signalEncryptionErrorOccurred();
+                    securityPrivacy->signalEncryptionErrorOccurred(EncryptionErrorReason::SetupFailed);
                     return;
                 }
             }
 
             if (runner.sudo(QStringList() << "mkdir" << "-p" << "/home/phablet-new", true) != 0) {
-                securityPrivacy->signalEncryptionErrorOccurred();
+                securityPrivacy->signalEncryptionErrorOccurred(EncryptionErrorReason::SetupFailed);
                 return;
             }
 
 
             if (runner.sudo(QStringList() << "chown" << "phablet:phablet" << "/home/phablet-new", true) != 0) {
-                securityPrivacy->signalEncryptionErrorOccurred();
+                securityPrivacy->signalEncryptionErrorOccurred(EncryptionErrorReason::SetupFailed);
                 return;
             }
 
             if (runner.sudo(QStringList() << "chmod" << "700" << "/home/phablet-new", true) != 0) {
-                securityPrivacy->signalEncryptionErrorOccurred();
+                securityPrivacy->signalEncryptionErrorOccurred(EncryptionErrorReason::SetupFailed);
                 return;
             }
 
             // Run the fscrypt questionaire
             if (questionaire.run("/usr/bin/fscrypt encrypt /home/phablet-new --user=phablet", passwd.toStdString(), questions) != 0) {
-                securityPrivacy->signalEncryptionErrorOccurred();
+                securityPrivacy->signalEncryptionErrorOccurred(EncryptionErrorReason::EncryptionFailed);
                 return;
             }
 
             // Migrate home files
             if (runner.sudo(QStringList() << "cp" << "-a" << "-T" << "/home/phablet" << "/home/phablet-new", true) != 0) {
-                securityPrivacy->signalEncryptionErrorOccurred();
+                securityPrivacy->signalEncryptionErrorOccurred(EncryptionErrorReason::MigrationFailed);
                 return;
             }
 
             // Switch directories
             if (runner.sudo(QStringList() << "mv" << "/home/phablet" << "/home/phablet.bak", true) != 0) {
-                securityPrivacy->signalEncryptionErrorOccurred();
+                securityPrivacy->signalEncryptionErrorOccurred(EncryptionErrorReason::MigrationFailed);
                 return;
             }
 
             if (runner.sudo(QStringList() << "mv" << "/home/phablet-new" << "/home/phablet", true) != 0) {
-                securityPrivacy->signalEncryptionErrorOccurred();
+                securityPrivacy->signalEncryptionErrorOccurred(EncryptionErrorReason::MigrationFailed);
                 return;
             }
 
@@ -654,25 +655,25 @@ void SecurityPrivacy::startEncryption(const QString passwd) {
             if (QFile("/etc/lightdm/lightdm.conf.d/90-phablet.conf").exists()) {
                 if (runner.sudo(QStringList() << "mv" << "/etc/lightdm/lightdm.conf.d/90-phablet.conf"
                                               << "/etc/lightdm/lightdm.conf.d/90-phablet.conf.off", true) != 0) {
-                    securityPrivacy->signalEncryptionErrorOccurred();
+                    securityPrivacy->signalEncryptionErrorOccurred(EncryptionErrorReason::DisableAutologinFailed);
                     return;
                 }
             }
 
-            // Switch directories
+            // Cleanup old directory
             if (runner.sudo(QStringList() << "rm" << "-rf" << "/home/phablet.bak", true) != 0) {
-                securityPrivacy->signalEncryptionErrorOccurred();
+                securityPrivacy->signalEncryptionErrorOccurred(EncryptionErrorReason::CleanupFailed);
                 return;
             }
 
             // Done, reboot now.
             if (runner.shell(QStringList() << "sync", true) != 0) {
-                securityPrivacy->signalEncryptionErrorOccurred();
+                securityPrivacy->signalEncryptionErrorOccurred(EncryptionErrorReason::EndingFailed);
                 return;
             }
 
             if (runner.sudo(QStringList() << "reboot" << "-f", true) != 0) {
-                securityPrivacy->signalEncryptionErrorOccurred();
+                securityPrivacy->signalEncryptionErrorOccurred(EncryptionErrorReason::EndingFailed);
                 return;
             }
         }
@@ -683,6 +684,12 @@ void SecurityPrivacy::startEncryption(const QString passwd) {
         Questionaire questionaire;
         QString passwd;
     };
+
+    QDBusInterface iface("com.canonical.Unity.Screen",
+                         "/com/canonical/Unity/Screen",
+                         "com.canonical.Unity.Screen",
+                         QDBusConnection::systemBus());
+    iface.call("keepDisplayOn");
 
     EncryptionTask *task = new EncryptionTask(this, passwd);
     task->start();

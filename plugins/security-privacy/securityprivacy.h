@@ -34,6 +34,7 @@ class SecurityPrivacy: public QObject
 {
     Q_OBJECT
     Q_ENUMS(SecurityType)
+    Q_ENUMS(EncryptionErrorReason)
     Q_PROPERTY (bool enableFingerprintIdentification
                 READ getEnableFingerprintIdentification
                 WRITE setEnableFingerprintIdentification
@@ -81,6 +82,15 @@ public:
          Passphrase,
          Fingerprint
     };
+    enum EncryptionErrorReason {
+         UnknownReason,
+         SetupFailed,
+         EncryptionFailed,
+         MigrationFailed,
+         DisableAutologinFailed,
+         CleanupFailed,
+         EndingFailed
+    };
 
     explicit SecurityPrivacy(QObject *parent = 0);
     virtual ~SecurityPrivacy();
@@ -110,7 +120,7 @@ public:
     Q_INVOKABLE QString setSecurity(QString oldValue, QString value, SecurityType type);
 
     // Encryption happens in a separate thread, which signals states
-    void signalEncryptionErrorOccurred();
+    void signalEncryptionErrorOccurred(EncryptionErrorReason reason);
 
 public Q_SLOTS:
     void slotChanged(QString, QString);
@@ -132,11 +142,10 @@ Q_SIGNALS:
     void hereLicensePathChanged();
     void hideNotificationContentWhileLockedChanged();
     void pinCodePromptManagerChanged();
-    void encryptionErrorOccurred();
+    void encryptionErrorOccurred(EncryptionErrorReason reason);
 
 private:
     void loadUser();
-
 
     QString badPasswordMessage(SecurityType type);
     bool setDisplayHint(SecurityType type);
