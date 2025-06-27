@@ -8,17 +8,17 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 19:50+0000\n"
-"PO-Revision-Date: 2020-02-17 19:40+0000\n"
-"Last-Translator: Riccardo Riccio <rickyriccio@tiscali.it>\n"
-"Language-Team: Slovenian <https://translate.ubports.com/projects/ubports/"
-"system-settings/sl/>\n"
+"PO-Revision-Date: 2025-06-28 18:47+0000\n"
+"Last-Translator: Capsia Tech <oyqddksr@emlhub.com>\n"
+"Language-Team: Slovenian <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings/sl/>\n"
 "Language: sl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=n%100==1 ? 0 : n%100==2 ? 1 : n%100==3 || "
 "n%100==4 ? 2 : 3;\n"
-"X-Generator: Weblate 3.8\n"
+"X-Generator: Weblate 5.13-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -575,9 +575,8 @@ msgid ""
 msgstr ""
 
 #: plugins/bluetooth/AuthorizationRequestDialog.qml:39
-#, fuzzy
 msgid "Allow"
-msgstr "dovoli"
+msgstr "Dovoli"
 
 #: plugins/bluetooth/AuthorizationRequestDialog.qml:46
 msgid "Refuse"
@@ -1768,7 +1767,7 @@ msgstr "Telefonski klici:"
 
 #: plugins/sound/PageComponent.qml:154 plugins/sound/PageComponent.qml:160
 msgid "Ringtone"
-msgstr "Ton zvonjenja"
+msgstr "Melodija zvonjenja"
 
 #: plugins/sound/PageComponent.qml:178
 #, fuzzy
