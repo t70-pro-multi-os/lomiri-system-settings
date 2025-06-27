@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2013-2016 Canonical Ltd
+ * Copyright (C) 2025 UBports Foundation
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License version 3 as
@@ -14,7 +14,7 @@
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  *
  * Authors:
- * Sebastien Bacher <sebastien.bacher@canonical.com>
+ * Alfred Neumayer <alfred@ubports.com>
  *
  */
 
