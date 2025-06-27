@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 19:50+0000\n"
-"PO-Revision-Date: 2025-06-04 19:41+0000\n"
+"PO-Revision-Date: 2025-06-28 18:47+0000\n"
 "Last-Translator: Priit Jõerüüt <hwlate@joeruut.com>\n"
 "Language-Team: Estonian <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings/et/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.12-dev\n"
+"X-Generator: Weblate 5.13-dev\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
 msgid "System Settings"
@@ -593,7 +593,7 @@ msgstr "Võrk"
 
 #: plugins/bluetooth/DevicePage.qml:52
 msgid "Headset"
-msgstr "Kuularid"
+msgstr "Mikrofoniga kõrvaklapid"
 
 #: plugins/bluetooth/DevicePage.qml:53
 msgid "Headphones"
@@ -2758,7 +2758,7 @@ msgstr ""
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #: plugin-strings.generated.js:80
 msgid "headset"
-msgstr ""
+msgstr "mikrofoniga kõrvaklapid"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #: plugin-strings.generated.js:82
