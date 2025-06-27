@@ -175,7 +175,7 @@ ItemPage {
 
             ListItems.Caption {
                 text: i18n.tr(
-                          "• Encryption protects against access to phone data when the phone is connected to a PC or other device.") + "\n"
+                          "• Encryption protects against access to phone data when the phone is connected to a PC or other device.") + "\n\n"
                 visible: encryptionPage.supported
                 Layout.preferredWidth: parent.width
             }
@@ -183,7 +183,7 @@ ItemPage {
             ListItems.Caption {
                 text: i18n.tr(
                           "• This device generation doesn't support encryption and container technologies with user data access at the same time. " +
-                          "Beware that this will break technologies like Waydroid and Docker in certain ways.") + "\n"
+                          "Beware that this will break technologies like Waydroid and Docker in certain ways.") + "\n\n"
                 visible: encryptionPage.usesV1Policies
                 Layout.preferredWidth: parent.width
             }
@@ -192,7 +192,7 @@ ItemPage {
                 text: i18n.tr(
                           "• Data will be migrated to encrypted storage. The device needs some free space for this migration. " +
                           "Please make room by deleting files and backing them up to another place. " +
-                          "Ensure that you have enough free space available before proceeding with the encryption process.") + "\n"
+                          "Ensure that you have enough free space available before proceeding with the encryption process.") + "\n\n"
                 visible: !encryptionPage.isSetUp
                 Layout.preferredWidth: parent.width
             }
@@ -218,6 +218,7 @@ ItemPage {
                 visible: encryptionPage.isSetUp
                 text: i18n.tr("Encryption is enabled.")
                 Layout.alignment: Qt.AlignCenter
+                Layout.bottomMargin: units.gu(4)
             }
         }
     }
