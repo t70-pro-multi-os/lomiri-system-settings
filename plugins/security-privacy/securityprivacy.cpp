@@ -572,11 +572,26 @@ void SecurityPrivacy::startEncryption(const QString passwd) {
         {
             qDebug() << "Starting encryption from thread" << QThread::currentThread();
 
+            std::string pam_setup;
             std::string protector;
             Questionaire::Questions questions {
                 // Don't create custom protectors, use the login one
                 Questionaire::Question {"Should we create a new protector?", [](const std::string&){
                     return std::string("n");
+                }},
+                // Use login protector
+                Questionaire::Question {"Your login passphrase", [&](const std::string& question) {
+                    auto qQuestion = QString::fromStdString(question);
+                    auto split = qQuestion.split(" ", Qt::SkipEmptyParts);
+                    if (split.length() == 0)
+                        return std::string("");
+
+                    qDebug() << "Selected option:" << qQuestion;
+                    pam_setup = split[0].toStdString();
+                    return std::string("");
+                }},
+                Questionaire::Question {"Enter the source number for the new protector", [&pam_setup](const std::string&){
+                    return pam_setup;
                 }},
                 // Select the login protector
                 Questionaire::Question {"login protector", [&](const std::string& question) {
