@@ -52,6 +52,11 @@ ItemPage {
         schema.id: "com.lomiri.touch.sound"
     }
 
+    GSettings {
+        id: calendarSettings
+        schema.id: "org.ayatana.indicator.datetime"
+    }
+
     Connections {
         id: networkingStatus
         target: NetworkingStatus
@@ -286,6 +291,34 @@ ItemPage {
                         onTriggered: backendInfo.incomingMessageVibrateSilentMode = checked
                     }
                     text: i18n.tr("Vibrate in Silent Mode")
+                }
+            }
+
+            SettingsItemTitle {
+                text: i18n.tr("Calendar reminder sound:")
+            }
+
+            visible: !isSnap || showAllUI
+
+            SettingsListItems.SingleValueProgression {
+                id: calendarSound
+                text: i18n.tr("Calendar sound")
+                value:Utilities.buildDisplayName(
+                          calendarSettings.calendarDefaultSound)
+                divider.visible: false
+
+                onClicked: {
+                    var properties = {
+                        title: i18n.tr("Calendar sound"),
+                        currentSound: calendarSettings.calendarDefaultSound,
+                        defaultSound: calendarSettings.schema.defaultValue("calendarDefaultSound"),
+                        systemSoundPaths: backendInfo.systemRingtonePaths,
+                        customSoundPath: backendInfo.customCalendarSoundPath
+                    }
+                    openSoundSelector(properties, function(soundFile) {
+                        console.log('set Calendar sound sound to', soundFile)
+                        calendarSettings.calendarDefaultSound = soundFile
+                    });
                 }
             }
 

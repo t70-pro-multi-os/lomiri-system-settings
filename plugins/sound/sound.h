@@ -73,11 +73,11 @@ public:
     Q_PROPERTY (QStringList systemNotificationPaths
                         READ systemNotificationPaths CONSTANT)
     Q_PROPERTY (QString customRingtonePath
-                READ customRingtonePath
-                NOTIFY customRingtonePathChanged)
+                READ customRingtonePath CONSTANT)
     Q_PROPERTY (QString customMessageSoundPath
-                READ customMessageSoundPath
-                NOTIFY customMessageSoundPathChanged)
+                READ customMessageSoundPath CONSTANT)
+    Q_PROPERTY (QString customCalendarSoundPath
+                    READ customCalendarSoundPath CONSTANT)
 
     Q_INVOKABLE QStringList listSounds(const QStringList &paths);
     Q_INVOKABLE bool removeFile(const QString &file);
@@ -96,8 +96,6 @@ Q_SIGNALS:
     void incomingMessageVibrateSilentModeChanged();
     void otherVibrateChanged();
     void dialpadSoundsEnabledChanged();
-    void customRingtonePathChanged();
-    void customMessageSoundPathChanged();
 
 private:
     LomiriSystemSettings::AccountsService m_accountsService;
@@ -121,10 +119,12 @@ private:
     QStringList systemRingtonePaths();
     QStringList systemNotificationPaths();
     QString customRingtonePath();
+    QString customCalendarSoundPath();
     QString customMessageSoundPath();
 
     QString mCustomRingtonePath;
     QString mCustomNotificationPath;
+    QString mCustomCalendarPath;
     QStringList mSystemRingtonePaths;
     QStringList mSystemNotificationPaths;
 
