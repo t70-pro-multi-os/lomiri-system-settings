@@ -66,17 +66,17 @@ Sound::Sound(QObject *parent) :
 
     // custom paths
     mCustomRingtonePath = QString(QStandardPaths::writableLocation(QStandardPaths::DataLocation) + "/Music");
-    QDir d(mCustomRingtonePath);
-    if (not d.exists()) {
-        d.mkpath(d.absolutePath());
-    }
-
     mCustomNotificationPath = mCustomRingtonePath + "/Message";
-    d = QDir(mCustomNotificationPath);
-    if (not d.exists()) {
-        d.mkpath(d.absolutePath());
-    }
+    mCustomCalendarPath = mCustomRingtonePath + "/Calendar";
 
+    // create folders if not exist
+    QStringList paths = {mCustomRingtonePath, mCustomNotificationPath, mCustomCalendarPath};
+    for (const auto &path : paths) {
+        QDir d(path);
+        if (not d.exists()) {
+            d.mkpath(d.absolutePath());
+        }
+    }
 }
 
 void Sound::slotChanged(QString interface,
@@ -275,6 +275,11 @@ QString Sound::customRingtonePath()
 QString Sound::customMessageSoundPath()
 {
     return mCustomNotificationPath;
+}
+
+QString Sound::customCalendarSoundPath()
+{
+    return mCustomCalendarPath;
 }
 
 QStringList soundsListFromDir(const QString &path)
