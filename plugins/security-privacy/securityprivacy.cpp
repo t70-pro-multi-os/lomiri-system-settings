@@ -513,7 +513,8 @@ QString SecurityPrivacy::hereLicensePath()
 
 void SecurityPrivacy::signalEncryptionErrorOccurred(EncryptionErrorReason reason)
 {
-    Q_EMIT encryptionErrorOccurred(reason);
+    qWarning() << "Error occurred during encryption:" << reason;
+    Q_EMIT encryptionErrorOccurred(static_cast<int>(reason));
 }
 
 bool SecurityPrivacy::supportsFileSystemEncryption()

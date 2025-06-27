@@ -41,21 +41,31 @@ ItemPage {
     readonly property bool isSetUp : securityPrivacy.encryptionIsSetUp()
     readonly property bool usesV1Policies : securityPrivacy.usesV1EncryptionPolicies()
 
+    // Something disallows Q_ENUM + qRegisterMetaType to work, so maintain a mapping ourselves...
+    readonly property int reason_unknown : 0
+    readonly property int reason_setup_failed : 1
+    readonly property int reason_encryption_failed : 2
+    readonly property int reason_migration_failed : 3
+    readonly property int reason_disable_autologin_failed : 4
+    readonly property int reason_cleanup_failed : 5
+    readonly property int reason_ending_failed : 6
+
     function reasonToErrorString(reason) {
+        console.log("reason: " + reason)
         switch (reason) {
-        case LomiriSecurityPrivacyPanel.SetupFailed:
+        case reason_setup_failed:
             return i18n.tr("Setup failed, please try again later.");
-        case LomiriSecurityPrivacyPanel.EncryptionFailed:
+        case reason_encryption_failed:
             return i18n.tr("Encryption failed. Please try rebooting the device.");
-        case LomiriSecurityPrivacyPanel.MigrationFailed:
+        case reason_migration_failed:
             return i18n.tr("Migration failed. Please make available space by removing old files and try again.")
-        case LomiriSecurityPrivacyPanel.DisableAutologinFailed:
-            return i18n.tr("Disabling autologin failed. Please contact the developers about this incident.");
-        case LomiriSecurityPrivacyPanel.CleanupFailed:
-            return i18n.tr("Cleanup failed. This might indicate that migration has succeeded.")
-        case LomiriSecurityPrivacyPanel.EndingFailed:
+        case reason_disable_autologin_failed:
+            return i18n.tr("Disabling autologin failed. Please report this incident to the developers.");
+        case reason_cleanup_failed:
+            return i18n.tr("Cleanup failed. This might indicate that migration has succeeded. Please reboot the device.")
+        case reason_ending_failed:
             return i18n.tr("Ending phase failed. Please reboot the device manually.")
-        case LomiriSecurityPrivacyPanel.UnknownReason:
+        case reason_unknown:
         default:
             return i18n.tr("Unknown error");
         }
@@ -93,9 +103,10 @@ ItemPage {
             Connections {
                 target: securityPrivacy
                 function onEncryptionErrorOccurred(reason) {
+                    console.log("Error occurred: " + reason)
                     pinDialogue.working = false;
                     PopupUtils.close(pinDialogue)
-                    let errorString = reasonToErrorString(reason)
+                    const errorString = reasonToErrorString(reason)
                     PopupUtils.open(errorDialog, encryptionPage, { 'errorMessage' : errorString})
                 }
             }
@@ -141,7 +152,7 @@ ItemPage {
         id: scrollWidget
         anchors.fill: parent
         contentHeight: contentItem.childrenRect.height
-        boundsBehavior: (contentHeight > locationPage.height) ? Flickable.DragAndOvershootBounds : Flickable.StopAtBounds
+        boundsBehavior: (contentHeight > encryptionPage.height) ? Flickable.DragAndOvershootBounds : Flickable.StopAtBounds
         /* Set the direction to workaround https://bugreports.qt-project.org/browse/QTBUG-31905
            otherwise the UI might end up in a situation where scrolling doesn't work */
         flickableDirection: Flickable.VerticalFlick
@@ -154,6 +165,7 @@ ItemPage {
                 width: parent.width / 3
                 height: width
                 Layout.alignment: Qt.AlignCenter
+                Layout.topMargin: units.gu(4)
                 name: "preferences-system-privacy-symbolic"
             }
 
@@ -163,7 +175,7 @@ ItemPage {
 
             ListItems.Caption {
                 text: i18n.tr(
-                          "• Encryption protects against access to phone data when the phone is connected to a PC or other device.")
+                          "• Encryption protects against access to phone data when the phone is connected to a PC or other device.") + "\n"
                 visible: encryptionPage.supported
                 Layout.preferredWidth: parent.width
             }
@@ -171,14 +183,16 @@ ItemPage {
             ListItems.Caption {
                 text: i18n.tr(
                           "• This device generation doesn't support encryption and container technologies with user data access at the same time. " +
-                          "Beware that this will break technologies like Waydroid and Docker in certain ways.")
+                          "Beware that this will break technologies like Waydroid and Docker in certain ways.") + "\n"
                 visible: encryptionPage.usesV1Policies
                 Layout.preferredWidth: parent.width
             }
 
             ListItems.Caption {
                 text: i18n.tr(
-                          "• The device needs some free space for the migration. Please make room by deleting files and backing them up to another place.")
+                          "• Data will be migrated to encrypted storage. The device needs some free space for this migration. " +
+                          "Please make room by deleting files and backing them up to another place. " +
+                          "Ensure that you have enough free space available before proceeding with the encryption process.") + "\n"
                 visible: !encryptionPage.isSetUp
                 Layout.preferredWidth: parent.width
             }
@@ -199,7 +213,8 @@ ItemPage {
                 }
             }
 
-            SettingsItemTitle {
+            Label {
+                font.bold: true
                 visible: encryptionPage.isSetUp
                 text: i18n.tr("Encryption is enabled.")
                 Layout.alignment: Qt.AlignCenter

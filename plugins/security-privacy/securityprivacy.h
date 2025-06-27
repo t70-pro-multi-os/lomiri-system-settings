@@ -83,7 +83,7 @@ public:
          Fingerprint
     };
     enum EncryptionErrorReason {
-         UnknownReason,
+         UnknownReason = 0,
          SetupFailed,
          EncryptionFailed,
          MigrationFailed,
@@ -142,7 +142,7 @@ Q_SIGNALS:
     void hereLicensePathChanged();
     void hideNotificationContentWhileLockedChanged();
     void pinCodePromptManagerChanged();
-    void encryptionErrorOccurred(EncryptionErrorReason reason);
+    void encryptionErrorOccurred(int reason);
 
 private:
     void loadUser();
@@ -156,5 +156,7 @@ private:
     LomiriSystemSettings::AccountsService m_accountsService;
     QString m_username;
 };
+
+Q_DECLARE_METATYPE(SecurityPrivacy::EncryptionErrorReason)
 
 #endif //SECURITYPRIVACY_H
