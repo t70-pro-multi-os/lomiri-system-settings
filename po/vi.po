@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 19:50+0000\n"
-"PO-Revision-Date: 2020-06-16 19:14+0000\n"
-"Last-Translator: Phu1237 <phuvip867@gmail.com>\n"
-"Language-Team: Vietnamese <https://translate.ubports.com/projects/ubports/"
-"system-settings/vi/>\n"
+"PO-Revision-Date: 2025-06-28 18:47+0000\n"
+"Last-Translator: phmqXPD <phmq.xpd@gmail.com>\n"
+"Language-Team: Vietnamese <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings/vi/>\n"
 "Language: vi\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 3.11.3\n"
+"X-Generator: Weblate 5.13-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:42+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -25,17 +25,16 @@ msgid "System Settings"
 msgstr "Cài đặt hệ thống"
 
 #: lomiri-system-settings.desktop.in:5
-#, fuzzy
 msgid "Preferences;Settings;"
 msgstr "Cấu hình;Cài đặt;"
 
 #: lib/LomiriSystemSettingsPrivate/systemimage.cpp:231
 msgid "Can't cancel current request (can't contact service)"
-msgstr ""
+msgstr "Không thể hủy bỏ yêu cầu hiện tại (không thể liên hệ dịch vụ)"
 
 #: lib/LomiriSystemSettingsPrivate/systemimage.cpp:244
 msgid "Can't pause current request (can't contact service)"
-msgstr ""
+msgstr "Không thể dừng yêu cầu hiện tại (không thể liên hệ dịch vụ)"
 
 #: plugins/about/DevMode.qml:34 plugins/about/DevMode.qml:86
 msgid "Developer Mode"
@@ -64,10 +63,8 @@ msgstr "Xin lỗi, không thể hiển thị giấy phép này."
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugins/about/PageComponent.qml:33 plugin-strings.generated.js:2
-#, fuzzy
-#| msgid "System;"
 msgid "System information"
-msgstr "Hệ thống;"
+msgstr "Thông tin hệ thống"
 
 #: plugins/about/PageComponent.qml:98
 msgid "Serial"
@@ -75,7 +72,7 @@ msgstr "Serial"
 
 #: plugins/about/PageComponent.qml:106
 msgid "Press to show"
-msgstr ""
+msgstr "Nhấn để hiển thị"
 
 #: plugins/about/PageComponent.qml:115 plugins/about/PageComponent.qml:116
 #: plugins/about/PageComponent.qml:127 plugins/bluetooth/DevicePage.qml:73
@@ -152,16 +149,12 @@ msgid "Scanning"
 msgstr "Đang quét"
 
 #: plugins/about/Storage.qml:123
-#, fuzzy
-#| msgid "System Settings"
 msgid "System Reserved"
-msgstr "Cài đặt hệ thống"
+msgstr "Hệ thống riêng"
 
 #: plugins/about/Storage.qml:124
-#, fuzzy
-#| msgid "Used by apps"
 msgid "Used by system"
-msgstr "Được sử dụng bởi ứng dụng"
+msgstr "Được sử dụng bởi hệ thống"
 
 #: plugins/about/Storage.qml:125
 msgid "Videos"
@@ -177,19 +170,19 @@ msgstr "Ảnh"
 
 #: plugins/about/Storage.qml:128
 msgid "Documents"
-msgstr ""
+msgstr "Tài liệu"
 
 #: plugins/about/Storage.qml:129
 msgid "Downloads"
-msgstr ""
+msgstr "Tải về"
 
 #: plugins/about/Storage.qml:130
 msgid "Anbox"
-msgstr ""
+msgstr "Anbox"
 
 #: plugins/about/Storage.qml:131
 msgid "Libertine"
-msgstr ""
+msgstr "Libertine"
 
 #: plugins/about/Storage.qml:132
 msgid "Other files"
@@ -221,50 +214,48 @@ msgid "N/A"
 msgstr "Không tồn tại"
 
 #: plugins/about/Version.qml:33
-#, fuzzy
 msgid "OS Build Details"
-msgstr "Thông tin OS"
+msgstr "Thông tin bản dựng hệ điều hành"
 
 #: plugins/about/Version.qml:60
 msgid "OS update channel"
-msgstr ""
+msgstr "Kênh cập nhật hệ điều hành"
 
 #: plugins/about/Version.qml:67
 msgid "OS build number"
-msgstr ""
+msgstr "Số bản dựng hệ điều hành"
 
 #: plugins/about/Version.qml:74
 msgid "Kernel"
-msgstr ""
+msgstr "Hạt nhân"
 
 #: plugins/about/Version.qml:80
 msgid "Build ABI"
-msgstr ""
+msgstr "Bản dựng ABI"
 
 #: plugins/about/Version.qml:86
 msgid "UBports Image part"
-msgstr ""
+msgstr "Phần image UBports"
 
 #: plugins/about/Version.qml:94
-#, fuzzy
 msgid "Ubuntu build description"
-msgstr "Mô tả xây dựng Ubuntu"
+msgstr "Mô tả bản dựng Ubuntu"
 
 #: plugins/about/Version.qml:100
 msgid "Device Image part"
-msgstr ""
+msgstr "Phần image thiết bị"
 
 #: plugins/about/Version.qml:107
 msgid "Device build description"
-msgstr ""
+msgstr "Mô tả bản dựng thiết bị"
 
 #: plugins/about/Version.qml:114
 msgid "Customization Image part"
-msgstr ""
+msgstr "Phần image tùy chỉnh"
 
 #: plugins/about/click.cpp:134
 msgid "Unknown title"
-msgstr ""
+msgstr "Tiêu đề không xác định"
 
 #: plugins/background/Components/AddRemove.qml:43
 #: plugins/bluetooth/ConfirmPasskeyDialog.qml:49
@@ -282,19 +273,18 @@ msgstr ""
 #: plugins/security-privacy/SimPin.qml:317 plugins/time-date/TimePicker.qml:76
 #: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:887
 msgid "Cancel"
-msgstr "Huỷ bỏ"
+msgstr "Hủy bỏ"
 
 #: plugins/background/Components/AddRemove.qml:54
 #: plugins/background/Components/AddRemove.qml:69
 msgid "No images selected"
-msgstr ""
+msgstr "Không có ảnh được chọn"
 
 #: plugins/background/Components/AddRemove.qml:72
 #, qt-format
 msgid "Remove %1 image"
 msgid_plural "Remove %1 images"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Xoá %1 ảnh"
 
 #: plugins/background/Components/AddRemove.qml:87
 msgid "Add an image…"
@@ -379,7 +369,7 @@ msgstr ""
 #: plugins/brightness/WifiDisplaysAlert.qml:38
 #: plugins/vpn/PageComponent.qml:123
 msgid "OK"
-msgstr "Chấp nhận"
+msgstr "Ô kê"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
 #: plugins/battery/PageComponent.qml:35 plugin-strings.generated.js:60
@@ -587,7 +577,7 @@ msgstr "Đã ngắt kết nối"
 
 #: plugins/bluetooth/DevicePage.qml:41 plugins/wifi/Common.qml:96
 msgid "Unknown"
-msgstr "Không rõ"
+msgstr "Không xác định"
 
 #: plugins/bluetooth/DevicePage.qml:47
 msgid "Computer"
@@ -899,7 +889,7 @@ msgstr ""
 #: plugins/hotspot/HotspotSetup.qml:197 plugins/wifi/NetworkDetails.qml:87
 #: plugins/wifi/OtherNetwork.qml:819
 msgid "Show password"
-msgstr ""
+msgstr "Hiển thị mật khẩu"
 
 #: plugins/hotspot/HotspotSetup.qml:219
 msgid "Starting the hotspot will turn on Wi-Fi."
@@ -909,11 +899,11 @@ msgstr ""
 #: plugins/security-privacy/LockSecurity.qml:383
 #: plugins/security-privacy/SimPin.qml:186
 msgid "Change"
-msgstr ""
+msgstr "Thay đổi"
 
 #: plugins/hotspot/HotspotSetup.qml:250
 msgid "Start"
-msgstr ""
+msgstr "Bắt đầu"
 
 #. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
 #: plugins/hotspot/PageComponent.qml:33 plugins/hotspot/PageComponent.qml:85
@@ -1339,7 +1329,7 @@ msgstr ""
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:30
 msgid "Vibration"
-msgstr ""
+msgstr "Rung"
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:50
 msgid "When in Silent mode:"
@@ -1395,7 +1385,7 @@ msgstr ""
 
 #: plugins/printing/AddPrinter.qml:78
 msgid "Devices"
-msgstr ""
+msgstr "Các thiết bị"
 
 #: plugins/printing/AddPrinter.qml:133
 msgid "No devices found."
@@ -1433,7 +1423,7 @@ msgstr ""
 #: plugins/security-privacy/Location.qml:34
 #: plugins/security-privacy/PageComponent.qml:207
 msgid "Location"
-msgstr ""
+msgstr "Định vị"
 
 #: plugins/printing/AddPrinterDetails.qml:219
 msgid "Driver"
@@ -1539,7 +1529,7 @@ msgstr ""
 
 #: plugins/printing/printer-sub-pages/Policies.qml:46
 msgid "Default"
-msgstr ""
+msgstr "Mặc định"
 
 #: plugins/printing/printer-sub-pages/Policies.qml:47
 msgid "This is the default printer."
@@ -1555,7 +1545,7 @@ msgstr ""
 
 #: plugins/printing/printer-sub-pages/Status.qml:30
 msgid "Idle"
-msgstr ""
+msgstr "Nhàn rỗi"
 
 #: plugins/printing/printer-sub-pages/Status.qml:32
 msgid "Aborted"
@@ -1670,7 +1660,7 @@ msgstr ""
 
 #: plugins/sound/PageComponent.qml:205
 msgid "Dialpad tones"
-msgstr ""
+msgstr "Âm bàn phím quay số"
 
 #: plugins/sound/PageComponent.qml:214
 msgid "Messages:"
@@ -1710,7 +1700,7 @@ msgstr ""
 
 #: plugins/sound/SoundsList.qml:213
 msgid "Choose from"
-msgstr ""
+msgstr "Chọn từ"
 
 #: plugins/security-privacy/securityprivacy.cpp:404
 msgid "Incorrect passcode. Try again."
@@ -1867,12 +1857,12 @@ msgstr ""
 #: plugins/security-privacy/PageComponent.qml:143
 #: plugins/security-privacy/PageComponent.qml:215
 msgid "On"
-msgstr ""
+msgstr "Bật"
 
 #: plugins/security-privacy/PageComponent.qml:147
 #: plugins/security-privacy/PageComponent.qml:215
 msgid "Off"
-msgstr ""
+msgstr "Tắt"
 
 #: plugins/security-privacy/PageComponent.qml:154
 msgid "Encryption"
@@ -1954,7 +1944,7 @@ msgstr ""
 
 #: plugins/security-privacy/LockSecurity.qml:230
 msgid "Choose passcode"
-msgstr ""
+msgstr "Chọn mật mã"
 
 #: plugins/security-privacy/LockSecurity.qml:232
 msgid "Choose passphrase"
@@ -1962,7 +1952,7 @@ msgstr ""
 
 #: plugins/security-privacy/LockSecurity.qml:290
 msgid "Confirm passcode"
-msgstr ""
+msgstr "Xác nhận mật mã"
 
 #: plugins/security-privacy/LockSecurity.qml:292
 msgid "Confirm passphrase"
@@ -2015,7 +2005,7 @@ msgstr ""
 
 #: plugins/security-privacy/LockSecurity.qml:566
 msgid "Fingerprint ID"
-msgstr ""
+msgstr "ID Vân Tay"
 
 #: plugins/security-privacy/here-terms.qml:24
 msgid "Nokia HERE"
@@ -2074,7 +2064,7 @@ msgstr ""
 
 #: plugins/security-privacy/SimPin.qml:333
 msgid "Unlock"
-msgstr ""
+msgstr "Mở khóa"
 
 #: plugins/security-privacy/SimPin.qml:333
 msgid "Lock"
@@ -2108,11 +2098,11 @@ msgstr ""
 
 #: plugins/security-privacy/PhoneLocking.qml:61
 msgid "Passcode"
-msgstr ""
+msgstr "Mật mã"
 
 #: plugins/security-privacy/PhoneLocking.qml:62
 msgid "Passphrase"
-msgstr ""
+msgstr "Mật khẩu"
 
 #: plugins/security-privacy/PhoneLocking.qml:127
 msgid "Sleep locks immediately"
@@ -2216,7 +2206,7 @@ msgstr ""
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugins/vpn/PageComponent.qml:31 plugin-strings.generated.js:340
 msgid "VPN"
-msgstr ""
+msgstr "VPN"
 
 #: plugins/vpn/PageComponent.qml:76
 msgid ""
@@ -2462,7 +2452,7 @@ msgstr ""
 #: plugins/wifi/certhandler.cpp:193 plugins/wifi/certhandler.cpp:225
 #: plugins/wifi/certhandler.cpp:290 plugins/wifi/certhandler.cpp:319
 msgid "Choose…"
-msgstr ""
+msgstr "Chọn…"
 
 #. TRANSLATORS: The first position is the name of
 #. the organization that has issued the certificate.
@@ -2553,7 +2543,7 @@ msgstr ""
 
 #: plugins/wifi/OtherNetwork.qml:752
 msgid "Username"
-msgstr ""
+msgstr "Tên người dùng"
 
 #: plugins/wifi/OtherNetwork.qml:782
 msgid "Private key password"
@@ -2573,7 +2563,7 @@ msgstr ""
 
 #: plugins/wifi/RemoveBackground.qml:28
 msgid "Clear"
-msgstr ""
+msgstr "Xóa"
 
 #: plugins/wifi/certhandler.cpp:258
 msgid "Private key"
@@ -2608,10 +2598,8 @@ msgstr "Về"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:6
-#, fuzzy
-#| msgid "System;"
 msgid "system"
-msgstr "Hệ thống;"
+msgstr "hệ thống"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
@@ -2680,10 +2668,8 @@ msgstr "Chế độ nhà phát triển"
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:28 plugin-strings.generated.js:202
-#, fuzzy
-#| msgid "Software:"
 msgid "software"
-msgstr "Phần mềm:"
+msgstr "phần mềm"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:30
@@ -2905,10 +2891,8 @@ msgstr ""
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
 #: plugin-strings.generated.js:108 plugin-strings.generated.js:152
 #: plugin-strings.generated.js:324
-#, fuzzy
-#| msgid "Automatically"
 msgid "automatic"
-msgstr "Tự động"
+msgstr "tự động"
 
 #. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
 #: plugin-strings.generated.js:110
@@ -2968,10 +2952,8 @@ msgstr ""
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
 #: plugin-strings.generated.js:130 plugin-strings.generated.js:138
 #: plugin-strings.generated.js:342 plugin-strings.generated.js:360
-#, fuzzy
-#| msgid "Network"
 msgid "network"
-msgstr "Mạng"
+msgstr "mạng"
 
 #. TRANSLATORS: This is a keyword or name for the gestures plugin which is used while searching
 #: plugin-strings.generated.js:134
@@ -3078,7 +3060,7 @@ msgstr ""
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
 #: plugin-strings.generated.js:186
 msgid "click"
-msgstr ""
+msgstr "đúp chuột"
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
 #: plugin-strings.generated.js:188
@@ -3118,7 +3100,7 @@ msgstr "Xác thực"
 #. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
 #: plugin-strings.generated.js:206 plugin-strings.generated.js:234
 msgid "apps"
-msgstr ""
+msgstr "các ứng dụng"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:208
@@ -3268,7 +3250,7 @@ msgstr ""
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
 #: plugin-strings.generated.js:270
 msgid "clear"
-msgstr ""
+msgstr "xóa"
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
 #: plugin-strings.generated.js:272
@@ -3290,7 +3272,7 @@ msgstr ""
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:282
 msgid "sim"
-msgstr ""
+msgstr "sim"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:284
