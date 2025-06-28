@@ -235,7 +235,7 @@ msgstr "Bản dựng ABI"
 
 #: plugins/about/Version.qml:86
 msgid "UBports Image part"
-msgstr "Phần image UBports"
+msgstr "Phần ảnh UBports"
 
 #: plugins/about/Version.qml:94
 msgid "Ubuntu build description"
@@ -243,7 +243,7 @@ msgstr "Mô tả bản dựng Ubuntu"
 
 #: plugins/about/Version.qml:100
 msgid "Device Image part"
-msgstr "Phần image thiết bị"
+msgstr "Phần ảnh thiết bị"
 
 #: plugins/about/Version.qml:107
 msgid "Device build description"
@@ -251,7 +251,7 @@ msgstr "Mô tả bản dựng thiết bị"
 
 #: plugins/about/Version.qml:114
 msgid "Customization Image part"
-msgstr "Phần image tùy chỉnh"
+msgstr "Phần ảnh tùy chỉnh"
 
 #: plugins/about/click.cpp:134
 msgid "Unknown title"
@@ -288,64 +288,59 @@ msgstr[0] "Xoá %1 ảnh"
 
 #: plugins/background/Components/AddRemove.qml:87
 msgid "Add an image…"
-msgstr ""
+msgstr "Thêm ảnh…"
 
 #: plugins/background/Components/AddRemove.qml:97
 msgid "Remove images…"
-msgstr ""
+msgstr "Xoá ảnh…"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugins/background/MainPage.qml:37 plugin-strings.generated.js:40
-#, fuzzy
-#| msgid "Background"
 msgid "Background & Appearance"
-msgstr "Nền"
+msgstr "Nền màn và Vẻ bề ngoài"
 
 #: plugins/background/MainPage.qml:97
 msgid "Global theme settings:"
-msgstr ""
+msgstr "Cài đặt chủ đề chung:"
 
 #: plugins/background/MainPage.qml:101
 msgid "Enable dark mode for the environment"
-msgstr ""
+msgstr "Bật chế độ tối cho môi trường"
 
 #: plugins/background/MainPage.qml:112
 msgid "Enable dark mode for apps"
-msgstr ""
+msgstr "Bật chế độ tối cho các ứng dụng"
 
 #: plugins/background/MainPage.qml:121
 msgid ""
 "Note: You may have to restart the applications for the change to take effect."
 msgstr ""
+"Lưu ý: Bạn có thể phải khởi chạy lại ứng dụng cho các tùy chỉnh bạn đặt để "
+"nhận hiệu lực."
 
 #: plugins/background/MainPage.qml:127
 msgid "Visual effects:"
-msgstr ""
+msgstr "Hiệu ứng thị giác:"
 
 #: plugins/background/MainPage.qml:131
 msgid "Enable blur effects"
-msgstr ""
+msgstr "Bật hiệu ứng mờ"
 
 #: plugins/background/MainPage.qml:140
-#, fuzzy
-#| msgid "Background"
 msgid "Background image:"
-msgstr "Nền"
+msgstr "Nền hình ảnh:"
 
 #: plugins/background/MainPage.qml:151
-#, fuzzy
-#| msgid "System;"
 msgid "System art"
-msgstr "Hệ thống;"
+msgstr "Nghệ thuật hệ thống"
 
 #: plugins/background/MainPage.qml:165
 msgid "Custom"
 msgstr "Tuỳ chỉnh"
 
 #: plugins/background/MainPage.qml:225
-#, fuzzy
 msgid "Choose application"
-msgstr "Chọn màn hình:"
+msgstr "Chọn ứng dụng:"
 
 #: plugins/background/Preview.qml:54
 msgid "Preview"
@@ -355,15 +350,15 @@ msgstr "Xem trước"
 #: plugins/security-privacy/LockSecurity.qml:385
 #: plugins/time-date/TimePicker.qml:85
 msgid "Set"
-msgstr "Cài đặt"
+msgstr "Đặt"
 
 #: plugins/background/WallpaperGrid.qml:265
 msgid "Not possible"
-msgstr ""
+msgstr "Không khả thi"
 
 #: plugins/background/WallpaperGrid.qml:267
 msgid "The currently active background image cannot be deleted!"
-msgstr ""
+msgstr "Không thể xóa hình nền đang dùng!"
 
 #: plugins/background/WallpaperGrid.qml:270
 #: plugins/brightness/WifiDisplaysAlert.qml:38
@@ -399,7 +394,7 @@ msgstr[0] "%1 giờ trước"
 
 #: plugins/battery/PageComponent.qml:100
 msgid "Charge level"
-msgstr "Cấp độ sạc"
+msgstr "Mức độ sạc"
 
 #. TRANSLATORS: %1 refers to a percentage that indicates the charging level of the battery
 #: plugins/battery/PageComponent.qml:108
@@ -417,11 +412,11 @@ msgstr "Hôm nay"
 
 #: plugins/battery/PageComponent.qml:270
 msgid "Charging now"
-msgstr "Đang sạc"
+msgstr "Đang sạc bây giờ"
 
 #: plugins/battery/PageComponent.qml:272
 msgid "Last full charge"
-msgstr "Lần sạc đầy cuối"
+msgstr "Lần cuối sạc đầy"
 
 #: plugins/battery/PageComponent.qml:274
 msgid "Fully charged"
