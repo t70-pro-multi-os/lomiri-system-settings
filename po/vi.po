@@ -1113,15 +1113,15 @@ msgstr "Luôn hiển thị trình khởi chạy"
 
 #: plugins/launcher/PageComponent.qml:88
 msgid "Videos and full-screen games may hide it temporarily."
-msgstr "Video và trò chơi toàn màn hình có thể ẩn tạm thời."
+msgstr "Video và trò chơi toàn màn hình có thể bị ẩn tạm thời."
 
 #: plugins/launcher/PageComponent.qml:99
 msgid "Icon size:"
-msgstr ""
+msgstr "Kích cỡ biểu tượng:"
 
 #: plugins/mouse/Connected.qml:62 plugins/mouse/Connected.qml:228
 msgid "Cursor speed:"
-msgstr ""
+msgstr "Tốc độ con trỏ chuột"
 
 #: plugins/mouse/Connected.qml:98
 msgid "Wheel scrolling speed:"
