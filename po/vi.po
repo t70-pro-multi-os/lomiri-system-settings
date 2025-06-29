@@ -1133,35 +1133,35 @@ msgstr "Tốc độ nhấn đúp chuột:"
 
 #: plugins/mouse/Connected.qml:168 plugins/mouse/Connected.qml:335
 msgid "Test double-click:"
-msgstr "Kiểm tra nhấn đúp"
+msgstr "Kiểm tra nhấn đúp:"
 
 #: plugins/mouse/Connected.qml:214
 msgid "Touchpad"
-msgstr ""
+msgstr "Bàn di chuột"
 
 #: plugins/mouse/Connected.qml:264
 msgid "Finger scrolling speed:"
-msgstr ""
+msgstr "Tốc độ cuộn ngón tay:"
 
 #: plugins/mouse/Connected.qml:389
 msgid "Tap to click"
-msgstr ""
+msgstr "Chạm để nhấn"
 
 #: plugins/mouse/Connected.qml:403
 msgid "Scroll with two fingers"
-msgstr ""
+msgstr "Cuộn với hai ngón tay"
 
 #: plugins/mouse/Connected.qml:410
 msgid "Ignore touchpad when:"
-msgstr ""
+msgstr "Dừng bàn di chuột khi:"
 
 #: plugins/mouse/Connected.qml:432
 msgid "Typing"
-msgstr ""
+msgstr "Nhập liệu"
 
 #: plugins/mouse/Connected.qml:446
 msgid "A mouse is connected"
-msgstr ""
+msgstr "Có một con chuột đã được kết nối"
 
 #: plugins/mouse/None.qml:34
 msgid ""
