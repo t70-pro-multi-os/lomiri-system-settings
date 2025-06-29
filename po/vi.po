@@ -755,7 +755,7 @@ msgstr "Độ sáng"
 
 #: plugins/brightness/PageComponent.qml:77
 msgid "Display brightness:"
-msgstr "Độ sáng hiển thị:"
+msgstr "Độ sáng màn hình:"
 
 #: plugins/brightness/PageComponent.qml:115
 msgid "Adjust automatically"
@@ -763,23 +763,19 @@ msgstr "Tự động điều chỉnh"
 
 #: plugins/brightness/PageComponent.qml:130
 msgid "Brightens and dims the display to suit the surroundings."
-msgstr "Tự động điều chỉnh sáng và tối màn hình để phù hợp với môi trường."
+msgstr "Tự động điều chỉnh sáng và tối trên màn hình để phù hợp với môi trường."
 
 #: plugins/brightness/PageComponent.qml:137
-#, fuzzy
-#| msgid "Wireless Display"
 msgid "Display:"
-msgstr "Hiển thị không dây"
+msgstr "Hiển thị:"
 
 #: plugins/brightness/PageComponent.qml:143
-#, fuzzy
 msgid "External display"
-msgstr "Màn hình hiển thị bên ngoài"
+msgstr "Màn hình ngoài"
 
 #: plugins/brightness/PageComponent.qml:160
-#, fuzzy
 msgid "Wireless display"
-msgstr "Hiển thị không dây"
+msgstr "Màn hình không dây"
 
 #: plugins/brightness/PageComponent.qml:161
 #: plugins/brightness/WifiDisplays.qml:140
