@@ -874,7 +874,7 @@ msgstr "Hiển thị mật khẩu"
 
 #: plugins/hotspot/HotspotSetup.qml:219
 msgid "Starting the hotspot will turn on Wi-Fi."
-msgstr "Khi bắt đầu điểm truy cập cá nhân, Wi-Fi sẽ được bật"
+msgstr "Khi bắt đầu điểm truy cập cá nhân, Wi-Fi sẽ được bật."
 
 #: plugins/hotspot/HotspotSetup.qml:249
 #: plugins/security-privacy/LockSecurity.qml:383
@@ -890,19 +890,23 @@ msgstr "Bắt đầu"
 #: plugins/hotspot/PageComponent.qml:33 plugins/hotspot/PageComponent.qml:85
 #: plugin-strings.generated.js:136
 msgid "Hotspot"
-msgstr ""
+msgstr "Điểm truy cập cá nhân"
 
 #: plugins/hotspot/PageComponent.qml:114
 msgid ""
 "When hotspot is on, other devices can use your cellular data connection over "
 "Wi-Fi. Normal data charges apply."
 msgstr ""
+"Khi điểm truy cập cá nhân được bật, các thiết bị khác có thể dùng cước mạng "
+"di động của bạn thông qua Wi-Fi. Áp dụng phí dữ liệu thông thường."
 
 #: plugins/hotspot/PageComponent.qml:115
 msgid ""
 "Other devices can use your cellular data connection over the Wi-Fi network. "
 "Normal data charges apply."
 msgstr ""
+"Các thiết bị khác có thể dùng mạng di động kết nối của bạn thông qua mạng Wi-"
+"Fi. Áp dụng phí dữ liệu thông thường."
 
 #: plugins/hotspot/PageComponent.qml:124
 msgid "Change Password/Setup…"
