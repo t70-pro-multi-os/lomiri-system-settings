@@ -832,7 +832,7 @@ msgstr "Chạm hai lần bất kỳ trên màn hình để đánh thức."
 
 #: plugins/gestures/PageComponent.qml:92
 msgid "Edge drag areas width:"
-msgstr "Chiều rộng của vùng kéo phía cạnh:"
+msgstr "Chiều rộng của vùng vuốt phía các cạnh:"
 
 #: plugins/gestures/PageComponent.qml:106
 #, qt-format
@@ -849,23 +849,23 @@ msgstr ""
 
 #: plugins/hotspot/HotspotSetup.qml:61
 msgid "Change Hotspot Setup"
-msgstr ""
+msgstr "Thay đổi thiết lập điểm truy cập cá nhân"
 
 #: plugins/hotspot/HotspotSetup.qml:61
 msgid "Set Up Hotspot"
-msgstr ""
+msgstr "Thiết lập Điểm truy cập cá nhân"
 
 #: plugins/hotspot/HotspotSetup.qml:145
 msgid "Hotspot name"
-msgstr ""
+msgstr "Tên điểm truy cập nhá nhân"
 
 #: plugins/hotspot/HotspotSetup.qml:146
 msgid "Choose a name"
-msgstr ""
+msgstr "Chọn tên"
 
 #: plugins/hotspot/HotspotSetup.qml:166
 msgid "Require a password (recommended)"
-msgstr ""
+msgstr "Cần mật khẩu (khuyên dùng)"
 
 #: plugins/hotspot/HotspotSetup.qml:197 plugins/wifi/NetworkDetails.qml:87
 #: plugins/wifi/OtherNetwork.qml:819
@@ -874,7 +874,7 @@ msgstr "Hiển thị mật khẩu"
 
 #: plugins/hotspot/HotspotSetup.qml:219
 msgid "Starting the hotspot will turn on Wi-Fi."
-msgstr ""
+msgstr "Khi bắt đầu điểm truy cập cá nhân, Wi-Fi sẽ được bật"
 
 #: plugins/hotspot/HotspotSetup.qml:249
 #: plugins/security-privacy/LockSecurity.qml:383
