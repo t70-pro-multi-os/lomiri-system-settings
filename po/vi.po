@@ -767,7 +767,7 @@ msgstr "Tự động điều chỉnh sáng và tối trên màn hình để phù
 
 #: plugins/brightness/PageComponent.qml:137
 msgid "Display:"
-msgstr "Hiển thị:"
+msgstr "Màn hình:"
 
 #: plugins/brightness/PageComponent.qml:143
 msgid "External display"
@@ -785,15 +785,13 @@ msgstr "Chưa kết nối"
 
 #: plugins/brightness/WifiDisplays.qml:27
 msgid "Wireless Display"
-msgstr "Hiển thị không dây"
+msgstr "Màn hình không dây"
 
 #: plugins/brightness/WifiDisplays.qml:112
-#, fuzzy
 msgid "No displays detected"
 msgstr "Không phát hiện ra màn hình nào"
 
 #: plugins/brightness/WifiDisplays.qml:125
-#, fuzzy
 msgid "Connected display:"
 msgstr "Màn hình đã kết nối:"
 
@@ -802,12 +800,10 @@ msgid "Connecting"
 msgstr "Đang kết nối"
 
 #: plugins/brightness/WifiDisplays.qml:158
-#, fuzzy
 msgid "Use another display:"
 msgstr "Sử dụng màn hình khác:"
 
 #: plugins/brightness/WifiDisplays.qml:158
-#, fuzzy
 msgid "Choose a display:"
 msgstr "Chọn màn hình:"
 
@@ -823,18 +819,16 @@ msgstr "Có lỗi không xác định khi kết nối với %1."
 
 #. TRANSLATORS: This is a keyword or name for the gestures plugin which is used while searching
 #: plugins/gestures/PageComponent.qml:29 plugin-strings.generated.js:132
-#, fuzzy
-#| msgid "Pictures"
 msgid "Gestures"
-msgstr "Ảnh"
+msgstr "Cử chỉ"
 
 #: plugins/gestures/PageComponent.qml:58
 msgid "Tap to wake"
-msgstr ""
+msgstr "Nhấn để thức dậy"
 
 #: plugins/gestures/PageComponent.qml:78
 msgid "Double-tap anywhere on the screen to wake device."
-msgstr ""
+msgstr "Chạm hai lần bất kỳ trên màn hình để đánh thức"
 
 #: plugins/gestures/PageComponent.qml:92
 msgid "Edge drag areas width:"
