@@ -297,7 +297,7 @@ msgstr "Xoá ảnh…"
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugins/background/MainPage.qml:37 plugin-strings.generated.js:40
 msgid "Background & Appearance"
-msgstr "Nền màn & Vẻ bề ngoài"
+msgstr "Nền & Vẻ bề ngoài"
 
 #: plugins/background/MainPage.qml:97
 msgid "Global theme settings:"
@@ -754,8 +754,6 @@ msgid "Brightness"
 msgstr "Độ sáng"
 
 #: plugins/brightness/PageComponent.qml:77
-#, fuzzy
-#| msgid "Display brightness"
 msgid "Display brightness:"
 msgstr "Độ sáng hiển thị"
 
