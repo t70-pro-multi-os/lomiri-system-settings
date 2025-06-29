@@ -1121,19 +1121,19 @@ msgstr "Kích cỡ biểu tượng:"
 
 #: plugins/mouse/Connected.qml:62 plugins/mouse/Connected.qml:228
 msgid "Cursor speed:"
-msgstr "Tốc độ con trỏ chuột"
+msgstr "Tốc độ con trỏ chuột:"
 
 #: plugins/mouse/Connected.qml:98
 msgid "Wheel scrolling speed:"
-msgstr ""
+msgstr "Tốc độ con lăn chuột:"
 
 #: plugins/mouse/Connected.qml:134 plugins/mouse/Connected.qml:301
 msgid "Double-click speed:"
-msgstr ""
+msgstr "Tốc độ nhấn đúp chuột:"
 
 #: plugins/mouse/Connected.qml:168 plugins/mouse/Connected.qml:335
 msgid "Test double-click:"
-msgstr ""
+msgstr "Kiểm tra nhấn đúp"
 
 #: plugins/mouse/Connected.qml:214
 msgid "Touchpad"
