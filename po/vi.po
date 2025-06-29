@@ -828,22 +828,24 @@ msgstr "Nhấn để thức dậy"
 
 #: plugins/gestures/PageComponent.qml:78
 msgid "Double-tap anywhere on the screen to wake device."
-msgstr "Chạm hai lần bất kỳ trên màn hình để đánh thức"
+msgstr "Chạm hai lần bất kỳ trên màn hình để đánh thức."
 
 #: plugins/gestures/PageComponent.qml:92
 msgid "Edge drag areas width:"
-msgstr ""
+msgstr "Chiều rộng của vùng kéo phía cạnh:"
 
 #: plugins/gestures/PageComponent.qml:106
 #, qt-format
 msgid "Current value: %1"
-msgstr ""
+msgstr "Giá trị hiện tại: %1"
 
 #: plugins/gestures/PageComponent.qml:152
 msgid ""
 "With a higher value, the swipe area at the edges to trigger an action is "
 "wider. The default value is 2."
 msgstr ""
+"Với giá trị cao hơn, vùng vuốt ở các cạnh để kích hoạt hành động sẽ rộng "
+"hơn. Giá trị mặc định là 2."
 
 #: plugins/hotspot/HotspotSetup.qml:61
 msgid "Change Hotspot Setup"
