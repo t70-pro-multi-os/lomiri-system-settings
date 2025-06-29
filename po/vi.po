@@ -1028,7 +1028,7 @@ msgstr "Kiểm tra chính tả"
 
 #: plugins/language/PageComponent.qml:229
 msgid "Auto correction"
-msgstr "Tự động sửa"
+msgstr "Từ gợi ý"
 
 #: plugins/language/PageComponent.qml:240
 msgid "Word suggestions"
