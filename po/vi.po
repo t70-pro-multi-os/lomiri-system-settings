@@ -755,7 +755,7 @@ msgstr "Độ sáng"
 
 #: plugins/brightness/PageComponent.qml:77
 msgid "Display brightness:"
-msgstr "Độ sáng hiển thị"
+msgstr "Độ sáng hiển thị:"
 
 #: plugins/brightness/PageComponent.qml:115
 msgid "Adjust automatically"
