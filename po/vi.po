@@ -45,8 +45,8 @@ msgid ""
 "In Developer Mode, anyone can access, change or delete anything on this "
 "device by connecting it to another device."
 msgstr ""
-"Trong chế độ nhà phát triển, bất cứ ai cũng có thể truy cập, chỉnh sửa hoặc "
-"xoá bất cứ gì trên thiết thị này bằng cách kết nối nó với thiết bị khác."
+"Trong chế độ nhà phát triển, bất cứ ai có thể truy cập, chỉnh sửa hoặc xoá "
+"bất cứ gì trên thiết bị này bằng cách kết nối thiết bị này với thiết bị khác."
 
 #: plugins/about/DevMode.qml:104
 msgid "You need a passcode or passphrase set to use Developer Mode."
@@ -68,7 +68,7 @@ msgstr "Thông tin hệ thống"
 
 #: plugins/about/PageComponent.qml:98
 msgid "Serial"
-msgstr "Serial"
+msgstr "Sê-ri"
 
 #: plugins/about/PageComponent.qml:106
 msgid "Press to show"
@@ -84,7 +84,7 @@ msgstr "Nhấn để hiển thị"
 #: plugins/wifi/certhandler.cpp:224 plugins/wifi/certhandler.cpp:289
 #: plugins/wifi/certhandler.cpp:318
 msgid "None"
-msgstr "Không"
+msgstr "Không gì cả"
 
 #: plugins/about/PageComponent.qml:136
 msgid "Wi-Fi address"
@@ -110,7 +110,7 @@ msgstr "Phần mềm:"
 
 #: plugins/about/PageComponent.qml:176
 msgid "OS"
-msgstr "OS"
+msgstr "Hệ điều hành"
 
 #: plugins/about/PageComponent.qml:188
 msgid "Last updated"
@@ -166,7 +166,7 @@ msgstr "Âm thanh"
 
 #: plugins/about/Storage.qml:127
 msgid "Pictures"
-msgstr "Ảnh"
+msgstr "Bức ảnh"
 
 #: plugins/about/Storage.qml:128
 msgid "Documents"
@@ -186,7 +186,7 @@ msgstr "Libertine"
 
 #: plugins/about/Storage.qml:132
 msgid "Other files"
-msgstr "Khác"
+msgstr "Tệp khác"
 
 #: plugins/about/Storage.qml:133
 msgid "Used by apps"
@@ -297,7 +297,7 @@ msgstr "Xoá ảnh…"
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugins/background/MainPage.qml:37 plugin-strings.generated.js:40
 msgid "Background & Appearance"
-msgstr "Nền màn và Vẻ bề ngoài"
+msgstr "Nền màn & Vẻ bề ngoài"
 
 #: plugins/background/MainPage.qml:97
 msgid "Global theme settings:"
@@ -358,7 +358,7 @@ msgstr "Không khả thi"
 
 #: plugins/background/WallpaperGrid.qml:267
 msgid "The currently active background image cannot be deleted!"
-msgstr "Không thể xóa hình nền đang dùng!"
+msgstr "Không thể xóa nền hình ảnh đang dùng!"
 
 #: plugins/background/WallpaperGrid.qml:270
 #: plugins/brightness/WifiDisplaysAlert.qml:38
@@ -424,11 +424,11 @@ msgstr "Đã sạc đầy"
 
 #: plugins/battery/PageComponent.qml:301
 msgid "Show battery percentage in indicator"
-msgstr "Hiển thị phần trăm pin trong thanh trạng thái"
+msgstr "Hiển thị phần trăm pin trong biểu tượng"
 
 #: plugins/battery/PageComponent.qml:313
 msgid "Show charging information on lock screen"
-msgstr ""
+msgstr "Hiển thị thông tin đang sạc trong màn hình khoá"
 
 #: plugins/battery/PageComponent.qml:317
 msgid "Ways to reduce battery use:"
@@ -515,14 +515,14 @@ msgstr "Thiết bị sẽ không ngủ khi đang gọi hoặc xem video."
 
 #: plugins/bluetooth/AuthorizationRequestDialog.qml:26
 msgid "Bluetooth Pairing Authorization Request"
-msgstr "Yêu cầu uỷ quyền kết đôi Bluetooth"
+msgstr "Yêu cầu uỷ quyền ghép nối Bluetooth"
 
 #. TRANSLATORS: %1 is the name of the bluetooth device which requires authorization
 #: plugins/bluetooth/AuthorizationRequestDialog.qml:34
 #, qt-format
 msgid ""
 "The device %1 wants to pair with this device. Do you want to allow this?"
-msgstr "Thiết bị %1 muốn kết đôi với thiết bị này. Bạn có muốn cho phép?"
+msgstr "Thiết bị %1 muốn ghép nối với thiết bị này. Bạn có muốn cho phép không?"
 
 #: plugins/bluetooth/AuthorizationRequestDialog.qml:39
 msgid "Allow"
@@ -538,7 +538,7 @@ msgstr "Từ chối"
 #: plugins/bluetooth/ProvidePasskeyDialog.qml:28
 #: plugins/bluetooth/ProvidePinCodeDialog.qml:28
 msgid "Bluetooth Pairing Request"
-msgstr "Yêu cầu kết đôi Bluetooth"
+msgstr "Yêu cầu ghép nối Bluetooth"
 
 #. TRANSLATORS: %1 is the name of the bluetooth device being paired
 #: plugins/bluetooth/ConfirmPasskeyDialog.qml:37
@@ -583,9 +583,8 @@ msgid "Phone"
 msgstr "Điện thoại"
 
 #: plugins/bluetooth/DevicePage.qml:50
-#, fuzzy
 msgid "Modem"
-msgstr "Modem"
+msgstr "Mô-đem"
 
 #: plugins/bluetooth/DevicePage.qml:51 src/qml/MainWindow.qml:236
 msgid "Network"
@@ -673,10 +672,9 @@ msgstr "Trạng thái"
 #: plugins/bluetooth/DevicePage.qml:128
 #: plugins/printing/printer-sub-pages/Status.qml:78
 msgid "Address"
-msgstr ""
+msgstr "Địa chỉ"
 
 #: plugins/bluetooth/DevicePage.qml:132
-#, fuzzy
 msgid "Signal Strength"
 msgstr "Độ mạnh tín hiệu"
 
@@ -699,9 +697,9 @@ msgstr "Quên thiết bị này"
 #. TRANSLATORS: %1 is the name of the bluetooth device being paired
 #: plugins/bluetooth/DisplayPasskeyDialog.qml:35
 #: plugins/bluetooth/DisplayPinCodeDialog.qml:34
-#, fuzzy, qt-format
+#, qt-format
 msgid "Please enter the following PIN on %1 and press “Enter” on the keyboard:"
-msgstr "Vui lòng nhấn mã pin bên dưới trên %1 và nhấn \"Enter\" trên bàn phím:"
+msgstr "Vui lòng nhấn mã PIN bên dưới trên %1 và nhấn \"Enter\" trên bàn phím:"
 
 #: plugins/bluetooth/PageComponent.qml:252
 msgid "Discoverable"
@@ -717,8 +715,6 @@ msgid "Searching…"
 msgstr "Đang tìm kiếm…"
 
 #: plugins/bluetooth/PageComponent.qml:269
-#, fuzzy
-#| msgid "Connected devices:"
 msgid "Paired devices:"
 msgstr "Thiết bị đã kết nối:"
 
@@ -743,7 +739,7 @@ msgstr "Mã PIN cho '%1'"
 #: plugins/bluetooth/ProvidePasskeyDialog.qml:62
 #: plugins/bluetooth/ProvidePinCodeDialog.qml:63
 msgid "Pair"
-msgstr "Kết đôi"
+msgstr "Ghép nối"
 
 #: plugins/brightness/PageComponent.qml:35
 #: plugins/brightness/plugin/brightness-plugin.cpp:67
