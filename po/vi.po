@@ -1028,92 +1028,92 @@ msgstr "Kiểm tra chính tả"
 
 #: plugins/language/PageComponent.qml:229
 msgid "Auto correction"
-msgstr "Từ gợi ý"
+msgstr "Tự động sửa"
 
 #: plugins/language/PageComponent.qml:240
 msgid "Word suggestions"
-msgstr ""
+msgstr "Từ gợi ý"
 
 #: plugins/language/PageComponent.qml:254
 msgid "Auto capitalization"
-msgstr ""
+msgstr "Tự động viết hoa"
 
 #: plugins/language/PageComponent.qml:265
 msgid "Turns on Shift to capitalize the first letter of each sentence."
-msgstr ""
+msgstr "Bật Shift để viết hoa chữ cái đầu tiên của mỗi câu."
 
 #: plugins/language/PageComponent.qml:272
 msgid "Auto punctuation"
-msgstr ""
+msgstr "Tự động chấm câu"
 
 #: plugins/language/PageComponent.qml:284
 msgid "Inserts a period when you tap Space twice."
-msgstr ""
+msgstr "Chèn dấu chấm khi bạn nhấn phím Space hai lần."
 
 #: plugins/language/PageComponent.qml:291
 msgid "Key magnifier"
-msgstr ""
+msgstr "Phím kính lúp"
 
 #: plugins/language/PageComponent.qml:302 plugins/sound/PageComponent.qml:266
 msgid "Keyboard sound"
-msgstr ""
+msgstr "Tiếng bàn phím"
 
 #: plugins/language/PageComponent.qml:313
 msgid "Keyboard vibration"
-msgstr ""
+msgstr "Độ rung bàn phím"
 
 #: plugins/language/PageComponent.qml:324
 msgid "Keyboard opacity"
-msgstr ""
+msgstr "Độ trong suốt bàn phím"
 
 #: plugins/language/PageHardwareKeyboard.qml:33
 msgid "Hardware keyboard"
-msgstr ""
+msgstr "Phần cứng bàn phím"
 
 #: plugins/language/PageHardwareKeyboard.qml:63
 msgid "Layouts and other sources"
-msgstr ""
+msgstr "Bố cục và nguồn khác"
 
 #: plugins/language/RebootNecessary.qml:34
 msgid "The device needs to restart for changes to take effect."
-msgstr ""
+msgstr "Thiết bị cần khởi động lại để có hiệu lực."
 
 #: plugins/language/RebootNecessary.qml:38
 msgid "Restart Now"
-msgstr ""
+msgstr "Khởi động bây giờ"
 
 #: plugins/language/SpellChecking.qml:64
 msgid "Current spelling languages:"
-msgstr ""
+msgstr "Ngôn ngữ chính tả hiện tại:"
 
 #: plugins/language/SpellChecking.qml:65
 msgid "All languages available:"
-msgstr ""
+msgstr "Tất cả ngôn ngữ khả dụng:"
 
 #. TRANSLATORS: This is a keyword or name for the launcher plugin which is used while searching
 #: plugins/launcher/PageComponent.qml:31 plugin-strings.generated.js:170
 msgid "Desktop & Launcher"
-msgstr ""
+msgstr "Màn hình chính & Trình khởi chạy"
 
 #: plugins/launcher/PageComponent.qml:65
 msgid "On large screens:"
-msgstr ""
+msgstr "Trên màn hình lớn:"
 
 #: plugins/launcher/PageComponent.qml:73
 msgid "Enable workspaces"
-msgstr ""
+msgstr "Bật đa màn hình không gian"
 
 #: plugins/launcher/PageComponent.qml:74
 msgid "Support for multiple virtual workspaces"
-msgstr ""
+msgstr "Hỗ trợ đa màn hình không gian"
 
 #: plugins/launcher/PageComponent.qml:87
 msgid "Always show the launcher"
-msgstr ""
+msgstr "Luôn hiển thị trình khởi chạy"
 
 #: plugins/launcher/PageComponent.qml:88
 msgid "Videos and full-screen games may hide it temporarily."
-msgstr ""
+msgstr "Video và trò chơi toàn màn hình có thể ẩn tạm thời."
 
 #: plugins/launcher/PageComponent.qml:99
 msgid "Icon size:"
