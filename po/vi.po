@@ -898,7 +898,7 @@ msgid ""
 "Wi-Fi. Normal data charges apply."
 msgstr ""
 "Khi điểm truy cập cá nhân được bật, các thiết bị khác có thể dùng mạng di "
-"động kết nối của bạn thông qua Wi-Fi. Áp dụng phí dữ liệu thông thường."
+"động của bạn thông qua Wi-Fi. Áp dụng phí dữ liệu thông thường."
 
 #: plugins/hotspot/PageComponent.qml:115
 msgid ""
@@ -910,27 +910,27 @@ msgstr ""
 
 #: plugins/hotspot/PageComponent.qml:124
 msgid "Change Password/Setup…"
-msgstr ""
+msgstr "Thay đổi mật khẩu/Thiết lập…"
 
 #: plugins/hotspot/PageComponent.qml:124
 msgid "Set Up Hotspot…"
-msgstr ""
+msgstr "Thiết lập điểm truy cập cá nhân…"
 
 #: plugins/hotspot/PageComponent.qml:155
 msgid "Wi-Fi is off"
-msgstr ""
+msgstr "Wi-Fi đang tắt"
 
 #: plugins/hotspot/PageComponent.qml:156
 msgid "In order to create a hotspot, you need to turn Wi-Fi on."
-msgstr ""
+msgstr "Để tạo điểm truy cập cá nhân, bạn cần bật Wi-Fi trước."
 
 #: plugins/hotspot/PageComponent.qml:160
 msgid "Turn on Wi-Fi"
-msgstr ""
+msgstr "Bật Wi-Fi"
 
 #: plugins/language/DisplayLanguage.qml:51
 msgid "Display language"
-msgstr ""
+msgstr "Ngôn ngữ hiển thị"
 
 #: plugins/language/DisplayLanguage.qml:55
 #: plugins/printing/AddPrinterDetails.qml:44
@@ -940,95 +940,95 @@ msgstr "Quay lại"
 
 #: plugins/language/DisplayLanguage.qml:66
 msgid "Confirm"
-msgstr ""
+msgstr "Xác nhận"
 
 #: plugins/language/KeyboardLayouts.qml:29
 #: plugins/language/PageComponent.qml:163
 msgid "Keyboard layouts"
-msgstr ""
+msgstr "Bố cục bàn phím"
 
 #: plugins/language/KeyboardLayouts.qml:49
 msgid "Current layouts:"
-msgstr ""
+msgstr "Bố cục hiện tại:"
 
 #: plugins/language/KeyboardLayouts.qml:49
 msgid "All layouts available:"
-msgstr ""
+msgstr "Các bố cục khả dụng:"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #: plugins/language/PageComponent.qml:37 plugin-strings.generated.js:144
 msgid "Language & Text"
-msgstr ""
+msgstr "Ngôn ngữ & Văn bản"
 
 #: plugins/language/PageComponent.qml:134
 msgid "Display language…"
-msgstr ""
+msgstr "Ngôn ngữ hiển thị…"
 
 #: plugins/language/PageComponent.qml:150
 msgid "Enable on-screen keyboard"
-msgstr ""
+msgstr "Bật bàn phím ảo"
 
 #: plugins/language/PageComponent.qml:162
 msgid "On-screen keyboard"
-msgstr ""
+msgstr "Bàn phím ảo"
 
 #: plugins/language/PageComponent.qml:173
 msgid "External keyboard"
-msgstr ""
+msgstr "Bàn phím vật lý (ngoài)"
 
 #: plugins/language/PageComponent.qml:184
 msgid "Ambiance"
-msgstr ""
+msgstr "Ambiance"
 
 #: plugins/language/PageComponent.qml:185
 msgid "Suru Dark"
-msgstr ""
+msgstr "Suru Tối"
 
 #: plugins/language/PageComponent.qml:186
 msgid "Suru Black"
-msgstr ""
+msgstr "Suru Đen"
 
 #: plugins/language/PageComponent.qml:187
 msgid "Just White"
-msgstr ""
+msgstr "Chỉ màu trắng"
 
 #: plugins/language/PageComponent.qml:188
 msgid "Just Black"
-msgstr ""
+msgstr "Chỉ màu đen"
 
 #: plugins/language/PageComponent.qml:189
 msgid "Just Grey"
-msgstr ""
+msgstr "Chỉ màu nâu"
 
 #: plugins/language/PageComponent.qml:190
 msgid "Bordered White"
-msgstr ""
+msgstr "Viền trắng"
 
 #: plugins/language/PageComponent.qml:191
 msgid "Bordered Black"
-msgstr ""
+msgstr "Viền đen"
 
 #: plugins/language/PageComponent.qml:192
 msgid "Bordered Grey"
-msgstr ""
+msgstr "Viền nâu"
 
 #: plugins/language/PageComponent.qml:195
 msgid "On-screen keyboard theme"
-msgstr ""
+msgstr "Giao diện chủ đề bàn phím ảo"
 
 #: plugins/language/PageComponent.qml:196
 msgid "Keyboard theme"
-msgstr ""
+msgstr "Chủ đề bàn phím"
 
 #: plugins/language/PageComponent.qml:209
 #: plugins/language/PageComponent.qml:218 plugins/language/SpellChecking.qml:29
 #: plugins/language/SpellChecking.qml:45
 msgid "Spell checking"
-msgstr ""
+msgstr "Kiểm tra chính tả"
 
 #: plugins/language/PageComponent.qml:229
 msgid "Auto correction"
-msgstr ""
+msgstr "Tự động sửa"
 
 #: plugins/language/PageComponent.qml:240
 msgid "Word suggestions"
