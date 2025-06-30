@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 19:50+0000\n"
-"PO-Revision-Date: 2025-06-20 15:43+0000\n"
+"PO-Revision-Date: 2025-07-06 03:56+0000\n"
 "Last-Translator: Eryk Michalak <gnu.ewm@protonmail.com>\n"
 "Language-Team: Polish <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings/pl/>\n"
@@ -1852,7 +1852,7 @@ msgstr "edytuj"
 
 #: plugins/security-privacy/PincodePrompts.qml:55
 msgid "Keyboard prompt"
-msgstr ""
+msgstr "Podpowiedzi klawiatury"
 
 #: plugins/security-privacy/PincodePrompts.qml:55
 msgid "Default keyboard input"
@@ -1864,7 +1864,7 @@ msgstr "Wzór w kółka"
 
 #: plugins/security-privacy/PincodePrompts.qml:56
 msgid "Click or swipe on digits to unlock"
-msgstr ""
+msgstr "Kliknij lub przesuń palcem po cyfrach, aby odblokować."
 
 #: plugins/security-privacy/PincodePrompts.qml:78
 msgid "Select pin code prompt:"
