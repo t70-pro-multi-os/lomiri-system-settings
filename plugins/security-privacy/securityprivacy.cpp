@@ -647,7 +647,6 @@ void SecurityPrivacy::startEncryption(const QString passwd) {
             bool parseTest = false;
             qint64 usedSize = duSplit[0].toLongLong(&parseTest);
             if (!parseTest) {
-                qWarning() << "There" << duSplit[0];
                 securityPrivacy->signalEncryptionErrorOccurred(EncryptionErrorReason::SetupFailed);
                 return;
             }
