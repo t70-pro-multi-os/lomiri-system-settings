@@ -1864,7 +1864,7 @@ msgstr "Wzór w kółka"
 
 #: plugins/security-privacy/PincodePrompts.qml:56
 msgid "Click or swipe on digits to unlock"
-msgstr "Kliknij lub przesuń palcem po cyfrach, aby odblokować."
+msgstr "Kliknij lub przesuń palcem po cyfrach, aby odblokować"
 
 #: plugins/security-privacy/PincodePrompts.qml:78
 msgid "Select pin code prompt:"
