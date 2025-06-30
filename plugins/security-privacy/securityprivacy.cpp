@@ -628,11 +628,40 @@ void SecurityPrivacy::startEncryption(const QString passwd) {
                 }
             }
 
-            if (runner.sudo(QStringList() << "mkdir" << "-p" << "/home/phablet-new", true) != 0) {
+            // Check the size requirement using root privileges
+            // Waydroid in the home directory is not owned by phablet, meaning it would be lost
+            // during the size calculation out of permission errors.
+            // Hence check the storage requirement using sudo.
+            QByteArray duContents;
+            if (runner.sudo(QStringList() << "du" << "-d0" << "-b" << "/home/phablet", true, &duContents) != 0) {
                 securityPrivacy->signalEncryptionErrorOccurred(EncryptionErrorReason::SetupFailed);
                 return;
             }
 
+            const auto duSplit = duContents.split('\t');
+            if (duSplit.size() <= 0) {
+                securityPrivacy->signalEncryptionErrorOccurred(EncryptionErrorReason::SetupFailed);
+                return;
+            }
+
+            bool parseTest = false;
+            qint64 usedSize = duSplit[0].toLongLong(&parseTest);
+            if (!parseTest) {
+                qWarning() << "There" << duSplit[0];
+                securityPrivacy->signalEncryptionErrorOccurred(EncryptionErrorReason::SetupFailed);
+                return;
+            }
+
+            QStorageInfo homeStorage("/home");
+            if (homeStorage.bytesFree() <= usedSize) {
+                securityPrivacy->signalEncryptionErrorOccurred(EncryptionErrorReason::StorageLowFailed);
+                return;
+            }
+
+            if (runner.sudo(QStringList() << "mkdir" << "-p" << "/home/phablet-new", true) != 0) {
+                securityPrivacy->signalEncryptionErrorOccurred(EncryptionErrorReason::SetupFailed);
+                return;
+            }
 
             if (runner.sudo(QStringList() << "chown" << "phablet:phablet" << "/home/phablet-new", true) != 0) {
                 securityPrivacy->signalEncryptionErrorOccurred(EncryptionErrorReason::SetupFailed);

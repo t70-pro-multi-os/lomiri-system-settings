@@ -85,6 +85,7 @@ public:
     enum EncryptionErrorReason {
          UnknownReason = 0,
          SetupFailed,
+         StorageLowFailed,
          EncryptionFailed,
          MigrationFailed,
          DisableAutologinFailed,

@@ -24,35 +24,33 @@
 CommandRunner::CommandRunner(QObject *parent) :
     QObject(parent)
 {
-    connect(&m_process, &QProcess::stateChanged, this, [=](QProcess::ProcessState state) {
-        if (state == QProcess::NotRunning) {
-            qDebug() << "Command stopped";
-            //if (process != this->m_process)
-            //    process->deleteLater();
-        }
-    }, Qt::DirectConnection);
-    connect(&m_process, &QProcess::readyReadStandardOutput,
-            this, [=]() {
-        const QByteArray stdOutContent = m_process.readAllStandardOutput();
-        qDebug() << stdOutContent;
-        const auto split = QString::fromUtf8(stdOutContent).split("\n", Qt::SkipEmptyParts);
-        for (const auto& val : split) {
-            Q_EMIT outputReceived(val);
-        }
-    }, Qt::DirectConnection);
-    connect(&m_process, &QProcess::readyReadStandardError,
-            this, [=]() {
-        const QByteArray stdErrContent = m_process.readAllStandardError();
-        qDebug() << stdErrContent;
-        if (stdErrContent.contains("userpasswd")) {
-            Q_EMIT passwordRequested();
-        }
-    }, Qt::DirectConnection);
 }
 
 int CommandRunner::shell(const QStringList &command, const bool waitForCompletion, QByteArray* output)
 {
     QStringList cmd = QStringList{"-c", command.join(" ")};
+
+    QObject::disconnect(&m_process, &QProcess::readyReadStandardOutput, nullptr, nullptr);
+
+    if (!output) {
+        QObject::connect(&m_process, &QProcess::readyReadStandardOutput,
+                         this, [=]() {
+            const QByteArray stdOutContent = m_process.readAllStandardOutput();
+            qDebug() << stdOutContent;
+            const auto split = QString::fromUtf8(stdOutContent).split("\n", Qt::SkipEmptyParts);
+            for (const auto& val : split) {
+                Q_EMIT outputReceived(val);
+            }
+        }, Qt::DirectConnection);
+        QObject::connect(&m_process, &QProcess::readyReadStandardError,
+                         this, [=]() {
+            const QByteArray stdErrContent = m_process.readAllStandardError();
+            qDebug() << stdErrContent;
+            if (stdErrContent.contains("userpasswd")) {
+                Q_EMIT passwordRequested();
+            }
+        }, Qt::DirectConnection);
+    }
 
     this->m_process.start("bash", cmd, QProcess::ReadWrite);
     this->m_process.waitForStarted();
@@ -73,6 +71,28 @@ int CommandRunner::sudo(const QStringList &command, const bool waitForCompletion
 {
     QStringList cmd = QStringList{"-S", "-p", "userpasswd"} + command;
     qDebug() << "running" << cmd.join(" ");
+
+    QObject::disconnect(&m_process, &QProcess::readyReadStandardOutput, nullptr, nullptr);
+
+    if (!output) {
+        QObject::connect(&m_process, &QProcess::readyReadStandardOutput,
+                         this, [=]() {
+            const QByteArray stdOutContent = m_process.readAllStandardOutput();
+            qDebug() << stdOutContent;
+            const auto split = QString::fromUtf8(stdOutContent).split("\n", Qt::SkipEmptyParts);
+            for (const auto& val : split) {
+                Q_EMIT outputReceived(val);
+            }
+        }, Qt::DirectConnection);
+        QObject::connect(&m_process, &QProcess::readyReadStandardError,
+                         this, [=]() {
+            const QByteArray stdErrContent = m_process.readAllStandardError();
+            qDebug() << stdErrContent;
+            if (stdErrContent.contains("userpasswd")) {
+                Q_EMIT passwordRequested();
+            }
+        }, Qt::DirectConnection);
+    }
 
     m_process.start("sudo", cmd, QProcess::ReadWrite);
     m_process.waitForStarted();

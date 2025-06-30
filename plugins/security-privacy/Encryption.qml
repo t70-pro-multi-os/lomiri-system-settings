@@ -44,17 +44,20 @@ ItemPage {
     // Something disallows Q_ENUM + qRegisterMetaType to work, so maintain a mapping ourselves...
     readonly property int reason_unknown : 0
     readonly property int reason_setup_failed : 1
-    readonly property int reason_encryption_failed : 2
-    readonly property int reason_migration_failed : 3
-    readonly property int reason_disable_autologin_failed : 4
-    readonly property int reason_cleanup_failed : 5
-    readonly property int reason_ending_failed : 6
+    readonly property int reason_storage_low_failed: 2
+    readonly property int reason_encryption_failed : 3
+    readonly property int reason_migration_failed : 4
+    readonly property int reason_disable_autologin_failed : 5
+    readonly property int reason_cleanup_failed : 6
+    readonly property int reason_ending_failed : 7
 
     function reasonToErrorString(reason) {
         console.log("reason: " + reason)
         switch (reason) {
         case reason_setup_failed:
             return i18n.tr("Setup failed, please try again later.");
+        case reason_storage_low_failed:
+            return i18n.tr("Storage is low. Please make available space by removing unnecessary files and try again.")
         case reason_encryption_failed:
             return i18n.tr("Encryption failed. Please try rebooting the device.");
         case reason_migration_failed:
