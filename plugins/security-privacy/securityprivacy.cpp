@@ -763,6 +763,7 @@ void SecurityPrivacy::startEncryption(const QString passwd) {
     };
 
     EncryptionTask *task = new EncryptionTask(this, passwd);
+    QObject::connect(task, &QThread::finished, task, &QObject::deleteLater);
     task->start();
 }
 
