@@ -52,7 +52,6 @@ ItemPage {
     readonly property int reason_ending_failed : 7
 
     function reasonToErrorString(reason) {
-        console.log("reason: " + reason)
         switch (reason) {
         case reason_setup_failed:
             return i18n.tr("Setup failed, please try again later.");
