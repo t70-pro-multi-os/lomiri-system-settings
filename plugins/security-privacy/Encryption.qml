@@ -85,7 +85,6 @@ ItemPage {
 
             Button {
                 text: "Cancel"
-                visible: !working
                 onClicked: {
                     PopupUtils.close(errorDialogue)
                 }
