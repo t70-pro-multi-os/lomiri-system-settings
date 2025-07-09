@@ -552,6 +552,15 @@ bool SecurityPrivacy::verifyUserPassword(const QString passwd)
 }
 
 void SecurityPrivacy::startEncryption(const QString passwd) {
+    class RaiiExec
+    {
+    public:
+        RaiiExec(std::function<void()> func = [](){}) : m_func(func) {};
+        ~RaiiExec() { m_func(); };
+    private:
+        std::function<void()> m_func;
+    };
+
     class EncryptionTask : public QThread
     {
     public:
@@ -568,9 +577,33 @@ void SecurityPrivacy::startEncryption(const QString passwd) {
             });
         }
 
+        void removeKeepDisplayOnRequest(int id) {
+            if (id == -1)
+                return;
+
+            QDBusInterface iface("com.canonical.Unity.Screen",
+                                 "/com/canonical/Unity/Screen",
+                                 "com.canonical.Unity.Screen",
+                                 QDBusConnection::systemBus());
+            iface.call("removeDisplayOnRequest", id);
+        }
+
         void run() override
         {
             qDebug() << "Starting encryption from thread" << QThread::currentThread();
+
+            QDBusInterface iface("com.canonical.Unity.Screen",
+                                 "/com/canonical/Unity/Screen",
+                                 "com.canonical.Unity.Screen",
+                                 QDBusConnection::systemBus());
+            QDBusReply<int> reply = iface.call("keepDisplayOn");
+            int displayOnRequest = -1;
+            if (reply.isValid()) {
+                displayOnRequest = reply.value();
+            }
+            RaiiExec resolveDisplayOn([=]() {
+                removeKeepDisplayOnRequest(displayOnRequest);
+            });
 
             std::string pam_setup;
             std::string protector;
@@ -728,12 +761,6 @@ void SecurityPrivacy::startEncryption(const QString passwd) {
         Questionaire questionaire;
         QString passwd;
     };
-
-    QDBusInterface iface("com.canonical.Unity.Screen",
-                         "/com/canonical/Unity/Screen",
-                         "com.canonical.Unity.Screen",
-                         QDBusConnection::systemBus());
-    iface.call("keepDisplayOn");
 
     EncryptionTask *task = new EncryptionTask(this, passwd);
     task->start();
