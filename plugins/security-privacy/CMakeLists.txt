@@ -54,6 +54,7 @@ target_include_directories(LomiriSecurityPrivacyPanel PRIVATE
     ${Intl_INCLUDE_DIRS}
     ${TRUST_STORE_INCLUDE_DIRS}
     ${GLIB_INCLUDE_DIRS}
+    ${DEVICEINFO_INCLUDE_DIRS}
 )
 target_link_libraries (LomiriSecurityPrivacyPanel
     ${Intl_LIBRARIES}
