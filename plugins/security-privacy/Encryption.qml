@@ -116,7 +116,7 @@ ItemPage {
 
             TextField {
                 id: password
-                placeholderText: i18n.tr("Enter:")
+                placeholderText: i18n.tr("PIN or password")
                 echoMode: TextInput.Password
                 focus: true
                 visible: !working
