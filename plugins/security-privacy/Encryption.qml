@@ -198,13 +198,8 @@ ItemPage {
                 Layout.preferredWidth: parent.width
             }
 
-            SettingsItemTitle {
-                visible: !encryptionPage.isSetUp
-                text: i18n.tr("Enable encryption:")
-            }
-
             Button {
-                text: i18n.tr("Start")
+                text: i18n.tr("Encrypt device")
                 color: LomiriColors.green
                 visible: !encryptionPage.isSetUp
                 Layout.alignment: Qt.AlignCenter
