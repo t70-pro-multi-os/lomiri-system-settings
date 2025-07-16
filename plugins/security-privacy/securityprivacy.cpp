@@ -706,7 +706,8 @@ void SecurityPrivacy::startEncryption(const QString passwd) {
             }
 
             // Run the fscrypt questionaire
-            if (questionaire.run("/usr/bin/fscrypt encrypt /home/phablet-new --user=phablet", passwd.toStdString(), questions) != 0) {
+            if (questionaire.run("/usr/bin/env FSCRYPT_ROOT_MNT=/userdata /usr/bin/fscrypt encrypt /home/phablet-new --user=phablet",
+                  passwd.toStdString(), questions) != 0) {
                 securityPrivacy->signalEncryptionErrorOccurred(EncryptionErrorReason::EncryptionFailed);
                 return;
             }
