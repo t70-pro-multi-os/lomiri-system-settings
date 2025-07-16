@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 19:50+0000\n"
-"PO-Revision-Date: 2025-07-06 03:56+0000\n"
+"PO-Revision-Date: 2025-07-17 00:37+0000\n"
 "Last-Translator: phmqXPD <phmq.xpd@gmail.com>\n"
 "Language-Team: Vietnamese <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings/vi/>\n"
@@ -936,7 +936,7 @@ msgstr "Ngôn ngữ hiển thị"
 #: plugins/printing/AddPrinterDetails.qml:44
 #: plugins/security-privacy/PincodePrompts.qml:22
 msgid "Back"
-msgstr "Quay lại"
+msgstr "Trở lại"
 
 #: plugins/language/DisplayLanguage.qml:66
 msgid "Confirm"
@@ -1457,7 +1457,7 @@ msgstr ""
 
 #: plugins/printing/PageComponent.qml:136
 msgid "Delete"
-msgstr "Xóa bỏ"
+msgstr "Xóa"
 
 #: plugins/printing/PageComponent.qml:149
 #: plugins/printing/printer-sub-pages/Policies.qml:50
@@ -1826,7 +1826,7 @@ msgstr ""
 #: plugins/security-privacy/PageComponent.qml:124
 #: plugins/wifi/OtherNetwork.qml:305
 msgid "Security"
-msgstr ""
+msgstr "Bảo mật"
 
 #: plugins/security-privacy/PageComponent.qml:130
 #: plugins/security-privacy/PhoneLocking.qml:32
@@ -2162,7 +2162,7 @@ msgstr ""
 
 #: plugins/time-date/PageComponent.qml:149
 msgid "Calendar"
-msgstr ""
+msgstr "Lịch"
 
 #: plugins/time-date/PageComponent.qml:164
 msgid "Show week numbers"
@@ -2488,7 +2488,7 @@ msgstr ""
 
 #: plugins/wifi/OtherNetwork.qml:684
 msgid "Disabled"
-msgstr ""
+msgstr "Vô hiệu hóa"
 
 #: plugins/wifi/OtherNetwork.qml:685
 msgid "Anonymous"
