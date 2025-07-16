@@ -1457,7 +1457,7 @@ msgstr ""
 
 #: plugins/printing/PageComponent.qml:136
 msgid "Delete"
-msgstr "Xóa"
+msgstr "Xóa bỏ"
 
 #: plugins/printing/PageComponent.qml:149
 #: plugins/printing/printer-sub-pages/Policies.qml:50
@@ -1633,7 +1633,7 @@ msgstr ""
 
 #: plugins/sound/PageComponent.qml:154 plugins/sound/PageComponent.qml:160
 msgid "Ringtone"
-msgstr ""
+msgstr "Nhạc chuông"
 
 #: plugins/sound/PageComponent.qml:178
 msgid "Vibrate on ring"
@@ -2564,7 +2564,7 @@ msgstr ""
 
 #: src/qml/MainWindow.qml:198
 msgid "Search"
-msgstr ""
+msgstr "Tìm kiếm"
 
 #: src/qml/MainWindow.qml:241
 msgid "Personal"
