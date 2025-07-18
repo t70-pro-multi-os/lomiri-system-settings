@@ -33,18 +33,27 @@ Component {
         property string ssid
         property string bssid //todo: is it used?
         property string pass
-        property string networkType: ""
+        property string securityType: ""
 
-        function securityIndexFromNetworkType(type /* String */) {
+        function securityIndexFromSecurityType(type /* String */) {
             switch (type) {
+                case "":
                 case "nopass":
                     return 0;
                 case "WPA":
-                    return 1;
+                case "WPA2":
+                case "WPA-PSK":
+                case "WPA2-PSK":
+                case "WPA/WPA2-PSK":
+                    return 1; // WPA & WPA2 Personal
+                case "WPA-EAP":
+                    return 2; // WPA & WPA2 Enterprise
+                case "WPA3":
+                case "SAE":
+                    return 6; // WPA3 Personal
                 case "WEP":
                     return 3;
                 default:
-                    console.error("securityIndexFromType: Unknown security type '%1'.".arg(type));
                     return 1;
             }
         }
@@ -338,8 +347,7 @@ Component {
                 i18n.tr("LEAP"),                 // index: 5
                 i18n.tr("WPA3 Personal"),        // index: 6
             ]
-            selectedIndex: 1
-            Component.onCompleted: selectedIndex = securityIndexFromNetworkType(otherNetworkDialog.networkType)
+            Component.onCompleted: selectedIndex = securityIndexFromSecurityType(otherNetworkDialog.securityType)
         }
 
         Label {

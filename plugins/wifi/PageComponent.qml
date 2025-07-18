@@ -163,7 +163,7 @@ ItemPage {
                     'ssid': pluginOptions['ssid'],
                     'bssid': pluginOptions['bssid'],
                     'pass': pluginOptions['password'],
-                    'networkType': pluginOptions['networkType']
+                    'securityType': pluginOptions['securityType']
                 });
             }
         }
