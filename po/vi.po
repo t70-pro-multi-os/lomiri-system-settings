@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 19:50+0000\n"
-"PO-Revision-Date: 2025-07-18 06:47+0000\n"
+"PO-Revision-Date: 2025-07-25 16:04+0000\n"
 "Last-Translator: phmqXPD <phmq.xpd@gmail.com>\n"
 "Language-Team: Vietnamese <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings/vi/>\n"
@@ -1510,7 +1510,7 @@ msgstr ""
 
 #: plugins/printing/printer-sub-pages/Policies.qml:27
 msgid "Enabled"
-msgstr ""
+msgstr "Đã kích hoạt"
 
 #: plugins/printing/printer-sub-pages/Policies.qml:46
 msgid "Default"
