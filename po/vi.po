@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 19:50+0000\n"
-"PO-Revision-Date: 2025-07-17 00:37+0000\n"
+"PO-Revision-Date: 2025-07-18 06:47+0000\n"
 "Last-Translator: phmqXPD <phmq.xpd@gmail.com>\n"
 "Language-Team: Vietnamese <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings/vi/>\n"
@@ -1408,7 +1408,7 @@ msgstr ""
 #: plugins/security-privacy/Location.qml:34
 #: plugins/security-privacy/PageComponent.qml:207
 msgid "Location"
-msgstr "Định vị"
+msgstr "Vị trí"
 
 #: plugins/printing/AddPrinterDetails.qml:219
 msgid "Driver"
@@ -2170,7 +2170,7 @@ msgstr ""
 
 #: plugins/time-date/PageComponent.qml:181
 msgid "Events"
-msgstr ""
+msgstr "Các sự kiện"
 
 #: plugins/time-date/PageComponent.qml:196
 msgid "Include alarms"
@@ -2516,7 +2516,7 @@ msgstr ""
 
 #: plugins/wifi/OtherNetwork.qml:713
 msgid "Automatic"
-msgstr ""
+msgstr "Tự động"
 
 #: plugins/wifi/OtherNetwork.qml:723
 msgid "Anonymous identity"
@@ -2713,7 +2713,7 @@ msgstr ""
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:50
 msgid "photo"
-msgstr ""
+msgstr "ảnh"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:52
