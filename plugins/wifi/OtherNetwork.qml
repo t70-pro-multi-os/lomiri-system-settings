@@ -31,7 +31,32 @@ Component {
         anchorToKeyboard: true
 
         property string ssid
-        property string bssid
+        property string bssid //todo: is it used?
+        property string pass
+        property string securityType: ""
+
+        function securityIndexFromSecurityType(type /* String */) {
+            switch (type) {
+                case "":
+                case "nopass":
+                    return 0;
+                case "WPA":
+                case "WPA2":
+                case "WPA-PSK":
+                case "WPA2-PSK":
+                case "WPA/WPA2-PSK":
+                    return 1; // WPA & WPA2 Personal
+                case "WPA-EAP":
+                    return 2; // WPA & WPA2 Enterprise
+                case "WPA3":
+                case "SAE":
+                    return 6; // WPA3 Personal
+                case "WEP":
+                    return 3;
+                default:
+                    return 1;
+            }
+        }
 
         function settingsValid () {
             if (networkname.length === 0) {
@@ -322,7 +347,7 @@ Component {
                 i18n.tr("LEAP"),                 // index: 5
                 i18n.tr("WPA3 Personal"),        // index: 6
             ]
-            selectedIndex: 1
+            Component.onCompleted: selectedIndex = securityIndexFromSecurityType(otherNetworkDialog.securityType)
         }
 
         Label {
@@ -798,6 +823,7 @@ Component {
             id : password
             objectName: "password"
             width: parent.width
+            text: pass
             visible: securityList.selectedIndex !== 0
             echoMode: passwordVisibleSwitch.checked ?
                       TextInput.Normal : TextInput.Password

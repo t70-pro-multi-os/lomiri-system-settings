@@ -161,7 +161,9 @@ ItemPage {
                 otherNetworLoader.source = "OtherNetwork.qml";
                 PopupUtils.open(otherNetworLoader.item, wifibase, {
                     'ssid': pluginOptions['ssid'],
-                    'bssid': pluginOptions['bssid']
+                    'bssid': pluginOptions['bssid'],
+                    'pass': pluginOptions['password'],
+                    'securityType': pluginOptions['securityType']
                 });
             }
         }
