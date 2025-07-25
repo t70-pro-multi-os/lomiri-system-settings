@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 19:50+0000\n"
-"PO-Revision-Date: 2024-01-28 12:24+0000\n"
+"PO-Revision-Date: 2025-07-31 12:30+0000\n"
 "Last-Translator: ButterflyOfFire <boffire@users.noreply.hosted.weblate.org>\n"
-"Language-Team: Kabyle <https://hosted.weblate.org/projects/lomiri/lomiri-"
-"system-settings/kab/>\n"
+"Language-Team: Kabyle <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings/kab/>\n"
 "Language: kab\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.4-dev\n"
+"X-Generator: Weblate 5.13-dev\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
 msgid "System Settings"
@@ -60,10 +60,8 @@ msgstr ""
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugins/about/PageComponent.qml:33 plugin-strings.generated.js:2
-#, fuzzy
-#| msgid "System Settings"
 msgid "System information"
-msgstr "Iɣewwaṛen n unagraw"
+msgstr "Taɣut ɣef unagraw"
 
 #: plugins/about/PageComponent.qml:98
 msgid "Serial"
@@ -83,7 +81,7 @@ msgstr ""
 #: plugins/wifi/certhandler.cpp:224 plugins/wifi/certhandler.cpp:289
 #: plugins/wifi/certhandler.cpp:318
 msgid "None"
-msgstr ""
+msgstr "Ula yiwen"
 
 #: plugins/about/PageComponent.qml:136
 msgid "Wi-Fi address"
@@ -271,9 +269,8 @@ msgstr ""
 #: plugins/security-privacy/SimPin.qml:178
 #: plugins/security-privacy/SimPin.qml:317 plugins/time-date/TimePicker.qml:76
 #: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:887
-#, fuzzy
 msgid "Cancel"
-msgstr "Cancel"
+msgstr "Semmet"
 
 #: plugins/background/Components/AddRemove.qml:54
 #: plugins/background/Components/AddRemove.qml:69
@@ -363,7 +360,7 @@ msgstr ""
 #: plugins/brightness/WifiDisplaysAlert.qml:38
 #: plugins/vpn/PageComponent.qml:123
 msgid "OK"
-msgstr ""
+msgstr "Ih"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
 #: plugins/battery/PageComponent.qml:35 plugin-strings.generated.js:60
@@ -406,11 +403,11 @@ msgstr ""
 
 #: plugins/battery/PageComponent.qml:187 plugins/battery/PageComponent.qml:189
 msgid "Yesterday"
-msgstr ""
+msgstr "Iḍelli"
 
 #: plugins/battery/PageComponent.qml:195 plugins/battery/PageComponent.qml:197
 msgid "Today"
-msgstr ""
+msgstr "Ass-a"
 
 #: plugins/battery/PageComponent.qml:270
 msgid "Charging now"
@@ -575,7 +572,7 @@ msgstr ""
 
 #: plugins/bluetooth/DevicePage.qml:41 plugins/wifi/Common.qml:96
 msgid "Unknown"
-msgstr ""
+msgstr "Arussin"
 
 #: plugins/bluetooth/DevicePage.qml:47
 msgid "Computer"
@@ -583,7 +580,7 @@ msgstr ""
 
 #: plugins/bluetooth/DevicePage.qml:48 plugins/bluetooth/DevicePage.qml:49
 msgid "Phone"
-msgstr ""
+msgstr "Tiliɣri"
 
 #: plugins/bluetooth/DevicePage.qml:50
 msgid "Modem"
@@ -661,7 +658,7 @@ msgstr ""
 #: plugins/printing/printer-sub-pages/Status.qml:61
 #: plugins/wifi/NetworkDetails.qml:59
 msgid "Name"
-msgstr ""
+msgstr "Isem"
 
 #: plugins/bluetooth/DevicePage.qml:113
 msgid "Type"
@@ -1453,9 +1450,8 @@ msgid "Discovered printers"
 msgstr ""
 
 #: plugins/printing/PageComponent.qml:136
-#, fuzzy
 msgid "Delete"
-msgstr "Delete"
+msgstr "Kkes"
 
 #: plugins/printing/PageComponent.qml:149
 #: plugins/printing/printer-sub-pages/Policies.qml:50
@@ -1789,7 +1785,7 @@ msgstr ""
 
 #: plugins/security-privacy/PincodePrompts.qml:29
 msgid "edit"
-msgstr ""
+msgstr "ẓreg"
 
 #: plugins/security-privacy/PincodePrompts.qml:55
 msgid "Keyboard prompt"
@@ -2180,7 +2176,7 @@ msgstr ""
 
 #: plugins/time-date/TimePicker.qml:56
 msgid "Date"
-msgstr ""
+msgstr "Azemz"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugins/vpn/PageComponent.qml:31 plugin-strings.generated.js:340
@@ -2227,7 +2223,7 @@ msgstr ""
 
 #: plugins/wifi/CertDialog.qml:74
 msgid "Save"
-msgstr ""
+msgstr "Sekles"
 
 #: plugins/wifi/Common.qml:36
 msgid "Unknown error"
@@ -2360,7 +2356,7 @@ msgstr ""
 
 #: plugins/wifi/NetworkDetails.qml:72 plugins/wifi/OtherNetwork.qml:784
 msgid "Password"
-msgstr ""
+msgstr "Awal n uɛeddi"
 
 #: plugins/wifi/NetworkDetails.qml:99 plugins/wifi/NetworkDetailsBrief.qml:55
 msgid "Forget this network"
@@ -2558,7 +2554,7 @@ msgstr ""
 
 #: src/qml/MainWindow.qml:198
 msgid "Search"
-msgstr ""
+msgstr "Nadi"
 
 #: src/qml/MainWindow.qml:241
 msgid "Personal"
@@ -2566,7 +2562,7 @@ msgstr ""
 
 #: src/qml/MainWindow.qml:246
 msgid "System"
-msgstr ""
+msgstr "Anagraw"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:4
@@ -2907,7 +2903,7 @@ msgstr ""
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #: plugin-strings.generated.js:146
 msgid "language"
-msgstr ""
+msgstr "tutlayt"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
@@ -3194,7 +3190,7 @@ msgstr ""
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:288
 msgid "password"
-msgstr ""
+msgstr "awal n uɛeddi"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:290
