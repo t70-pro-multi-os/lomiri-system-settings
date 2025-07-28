@@ -727,6 +727,15 @@ void SecurityPrivacy::startEncryption(const QString passwd) {
                 return;
             }
 
+            // Disable autologin
+            if (QFile("/etc/lightdm/lightdm.conf.d/90-phablet.conf").exists()) {
+                if (runner.sudo(QStringList() << "mv" << "/etc/lightdm/lightdm.conf.d/90-phablet.conf"
+                                              << "/etc/lightdm/lightdm.conf.d/90-phablet.conf.off", true) != 0) {
+                    securityPrivacy->signalEncryptionErrorOccurred(EncryptionErrorReason::DisableAutologinFailed);
+                    return;
+                }
+            }
+
             // Migrate home files
             if (runner.sudo(QStringList() << "cp" << "-a" << "-T" << "/home/phablet" << "/home/phablet-new", true) != 0) {
                 securityPrivacy->signalEncryptionErrorOccurred(EncryptionErrorReason::MigrationFailed);
@@ -742,15 +751,6 @@ void SecurityPrivacy::startEncryption(const QString passwd) {
             if (runner.sudo(QStringList() << "mv" << "/home/phablet-new" << "/home/phablet", true) != 0) {
                 securityPrivacy->signalEncryptionErrorOccurred(EncryptionErrorReason::MigrationFailed);
                 return;
-            }
-
-            // Disable autologin
-            if (QFile("/etc/lightdm/lightdm.conf.d/90-phablet.conf").exists()) {
-                if (runner.sudo(QStringList() << "mv" << "/etc/lightdm/lightdm.conf.d/90-phablet.conf"
-                                              << "/etc/lightdm/lightdm.conf.d/90-phablet.conf.off", true) != 0) {
-                    securityPrivacy->signalEncryptionErrorOccurred(EncryptionErrorReason::DisableAutologinFailed);
-                    return;
-                }
             }
 
             // Cleanup old directory
