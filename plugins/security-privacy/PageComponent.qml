@@ -154,7 +154,7 @@ ItemPage {
             SettingsListItems.SingleValueProgression {
                 id: encryptionItem
                 objectName: "encryptionItem"
-                text: i18n.tr("Encryption")
+                text: i18n.tr("Encryption (Experimental)")
                 value: securityPrivacy.encryptionIsSetUp() ? i18n.tr("On") : i18n.tr("Off")
                 onClicked: pageStack.addPageToNextColumn(root, Qt.resolvedUrl("Encryption.qml"))
                 visible: securityPrivacy.supportsFileSystemEncryption()
