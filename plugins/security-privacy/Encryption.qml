@@ -112,6 +112,13 @@ ItemPage {
                 }
             }
 
+            SequentialAnimation {
+                id: passwordWrongAnimation
+                NumberAnimation { target: password; property: "x"; to: -units.gu(2); duration: 100 }
+                NumberAnimation { target: password; property: "x"; to: units.gu(2); duration: 100 }
+                NumberAnimation { target: password; property: "x"; to: 0; duration: 100 }
+            }
+
             TextField {
                 id: password
                 placeholderText: i18n.tr("PIN or password")
@@ -125,6 +132,7 @@ ItemPage {
                 color: theme.palette.normal.positive
                 onClicked: {
                     if (!securityPrivacy.verifyUserPassword(password.text)) {
+                        passwordWrongAnimation.restart()
                         return;
                     }
 
