@@ -58,7 +58,7 @@ ItemPage {
         case reason_storage_low_failed:
             return i18n.tr("Storage is low. Please make available space by removing unnecessary files and try again.")
         case reason_encryption_failed:
-            return i18n.tr("Encryption failed. Please try rebooting the device.");
+            return i18n.tr("Encryption failed. Please try again later.");
         case reason_migration_failed:
             return i18n.tr("Migration failed. Please make available space by removing old files and try again.")
         case reason_disable_autologin_failed:
