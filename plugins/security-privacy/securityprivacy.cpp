@@ -647,8 +647,23 @@ void SecurityPrivacy::startEncryption(const QString passwd) {
                 }}
             };
 
+            // Find the actually mounted partition for enabling encryption
+            // on a file system level.
+            QByteArray findmntContents;
+            if (runner.shell(QStringList() << "findmnt" << "--mtab" << "--noheadings" << "--output" << "source" << "/userdata",
+                  true, &findmntContents) != 0) {
+                securityPrivacy->signalEncryptionErrorOccurred(EncryptionErrorReason::SetupFailed);
+                return;
+            }
+
+            const QString userdataPartition = QString::fromUtf8(findmntContents).trimmed();
+            if (userdataPartition.isEmpty()) {
+                securityPrivacy->signalEncryptionErrorOccurred(EncryptionErrorReason::SetupFailed);
+                return;
+            }
+
             // Set up encryption for the disk
-            if (runner.sudo(QStringList() << "tune2fs" << "-O" << "encrypt" << "/dev/disk/by-partlabel/userdata", true) != 0) {
+            if (runner.sudo(QStringList() << "tune2fs" << "-O" << "encrypt" << userdataPartition, true) != 0) {
                 securityPrivacy->signalEncryptionErrorOccurred(EncryptionErrorReason::SetupFailed);
                 return;
             }
