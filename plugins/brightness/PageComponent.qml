@@ -57,6 +57,17 @@ ItemPage {
         Component.onCompleted: start()
     }
 
+    QDBusActionGroup {
+        id: indicatorNetwork
+        busType: 1
+        busName: "com.lomiri.indicator.network"
+        objectPath: "/com/lomiri/indicator/network"
+        property variant actionObject: action("wifi.enable")
+        Component.onCompleted: {
+            start()
+        }
+    }
+
     Flickable {
         id: scrollWidget
         anchors.fill: parent
@@ -156,9 +167,13 @@ ItemPage {
             ListItem.SingleValue {
                 objectName: "displayCasting"
                 visible: brightnessPanel.widiSupported
-                enabled: externalDisplayItem.control.checked
+                enabled: externalDisplayItem.control.checked && indicatorNetwork.actionObject.state
                 text: i18n.tr("Wireless display")
-                value: aethercastDisplays.state === "connected" ? i18n.tr("Connected") : i18n.tr("Not connected")
+                value: {
+                    if (!indicatorNetwork.actionObject.state)
+                        return i18n.tr("Wi-Fi is off")
+                    return (aethercastDisplays.state === "connected" ? i18n.tr("Connected") : i18n.tr("Not connected"))
+                }
                 progression: true
                 onClicked: pageStack.addPageToNextColumn(
                     root, Qt.resolvedUrl("WifiDisplays.qml"), {displays: aethercastDisplays})
