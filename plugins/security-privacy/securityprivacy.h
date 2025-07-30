@@ -34,6 +34,7 @@ class SecurityPrivacy: public QObject
 {
     Q_OBJECT
     Q_ENUMS(SecurityType)
+    Q_ENUMS(EncryptionErrorReason)
     Q_PROPERTY (bool enableFingerprintIdentification
                 READ getEnableFingerprintIdentification
                 WRITE setEnableFingerprintIdentification
@@ -81,6 +82,16 @@ public:
          Passphrase,
          Fingerprint
     };
+    enum EncryptionErrorReason {
+         UnknownReason = 0,
+         SetupFailed,
+         StorageLowFailed,
+         EncryptionFailed,
+         MigrationFailed,
+         DisableAutologinFailed,
+         CleanupFailed,
+         EndingFailed
+    };
 
     explicit SecurityPrivacy(QObject *parent = 0);
     virtual ~SecurityPrivacy();
@@ -109,9 +120,17 @@ public:
     // Returns error text, if an error occurred
     Q_INVOKABLE QString setSecurity(QString oldValue, QString value, SecurityType type);
 
+    // Encryption happens in a separate thread, which signals states
+    void signalEncryptionErrorOccurred(EncryptionErrorReason reason);
+
 public Q_SLOTS:
     void slotChanged(QString, QString);
     void slotNameOwnerChanged();
+    bool supportsFileSystemEncryption();
+    bool encryptionIsSetUp();
+    bool verifyUserPassword(const QString passwd);
+    void startEncryption(const QString passwd);
+    bool usesV1EncryptionPolicies();
 
 Q_SIGNALS:
     void enableFingerprintIdentificationChanged();
@@ -124,10 +143,10 @@ Q_SIGNALS:
     void hereLicensePathChanged();
     void hideNotificationContentWhileLockedChanged();
     void pinCodePromptManagerChanged();
+    void encryptionErrorOccurred(int reason);
 
 private:
     void loadUser();
-
 
     QString badPasswordMessage(SecurityType type);
     bool setDisplayHint(SecurityType type);
@@ -138,5 +157,7 @@ private:
     LomiriSystemSettings::AccountsService m_accountsService;
     QString m_username;
 };
+
+Q_DECLARE_METATYPE(SecurityPrivacy::EncryptionErrorReason)
 
 #endif //SECURITYPRIVACY_H

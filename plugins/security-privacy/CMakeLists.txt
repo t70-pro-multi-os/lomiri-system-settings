@@ -20,6 +20,7 @@ target_link_libraries(LomiriSecurityPrivacyHelper
 set(QML_SOURCES
     AppAccess.qml
     AppAccessControl.qml
+    Encryption.qml
     here-terms.qml
     Location.qml
     LockSecurity.qml
@@ -31,10 +32,14 @@ set(QML_SOURCES
     sims.js
 )
 set(PANEL_SOURCES
+    commandrunner.cpp
+    commandrunner.h
     connectivity.cpp
     connectivity.h
     plugin.cpp
     plugin.h
+    questionaire.cpp
+    questionaire.h
     securityprivacy.cpp
     securityprivacy.h
     trust-store-model.cpp
@@ -49,6 +54,7 @@ target_include_directories(LomiriSecurityPrivacyPanel PRIVATE
     ${Intl_INCLUDE_DIRS}
     ${TRUST_STORE_INCLUDE_DIRS}
     ${GLIB_INCLUDE_DIRS}
+    ${DEVICEINFO_INCLUDE_DIRS}
 )
 target_link_libraries (LomiriSecurityPrivacyPanel
     ${Intl_LIBRARIES}
@@ -60,6 +66,7 @@ target_link_libraries (LomiriSecurityPrivacyPanel
     LomiriSystemSettingsPrivate
     ${TRUST_STORE_LDFLAGS}
     ${GLIB_LDFLAGS}
+    ${DEVICEINFO_LDFLAGS}
 )
 
 install(TARGETS LomiriSecurityPrivacyPanel LomiriSecurityPrivacyHelper

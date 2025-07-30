@@ -25,6 +25,7 @@ import QtQuick 2.4
 import SystemSettings.ListItems 1.0 as SettingsListItems
 import Lomiri.Components 1.3
 import Lomiri.Components.ListItems 1.3 as ListItems
+import Lomiri.Components.Popups 1.3
 import SystemSettings 1.0
 import Lomiri.SystemSettings.Battery 1.0
 import Lomiri.SystemSettings.SecurityPrivacy 1.0
@@ -150,19 +151,14 @@ ItemPage {
                 onClicked: pageStack.addPageToNextColumn(root, Qt.resolvedUrl("SimPin.qml"), { sims: sims })
             }
 
-            SettingsListItems.Standard {
-                text: i18n.tr("Encryption")
-                Switch {
-                    id: encryptionSwitch
-                    checked: false
-                }
-                visible: showAllUI
-            }
-
-            ListItems.Caption {
-                text: i18n.tr(
-                        "Encryption protects against access to phone data when the phone is connected to a PC or other device.")
-                visible: showAllUI
+            SettingsListItems.SingleValueProgression {
+                id: encryptionItem
+                objectName: "encryptionItem"
+                text: i18n.tr("Encryption (Experimental)")
+                value: securityPrivacy.encryptionIsSetUp() ? i18n.tr("On") : i18n.tr("Off")
+                onClicked: pageStack.addPageToNextColumn(root, Qt.resolvedUrl("Encryption.qml"))
+                visible: securityPrivacy.supportsFileSystemEncryption()
+                enabled: visible
             }
 
             SettingsItemTitle {
