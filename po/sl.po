@@ -7,11 +7,11 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-10-08 19:50+0000\n"
+"POT-Creation-Date: 2025-07-30 16:50+0000\n"
 "PO-Revision-Date: 2025-06-28 18:47+0000\n"
 "Last-Translator: Capsia Tech <oyqddksr@emlhub.com>\n"
-"Language-Team: Slovenian <https://hosted.weblate.org/projects/lomiri/"
-"lomiri-system-settings/sl/>\n"
+"Language-Team: Slovenian <https://hosted.weblate.org/projects/lomiri/lomiri-"
+"system-settings/sl/>\n"
 "Language: sl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -85,8 +85,8 @@ msgstr ""
 #: plugins/about/PageComponent.qml:127 plugins/bluetooth/DevicePage.qml:73
 #: plugins/bluetooth/DevicePage.qml:82 plugins/bluetooth/DevicePage.qml:110
 #: plugins/printing/printer-sub-pages/Status.qml:50
-#: plugins/wifi/OtherNetwork.qml:316 plugins/wifi/OtherNetwork.qml:455
-#: plugins/wifi/OtherNetwork.qml:572 plugins/wifi/certhandler.cpp:105
+#: plugins/wifi/OtherNetwork.qml:342 plugins/wifi/OtherNetwork.qml:482
+#: plugins/wifi/OtherNetwork.qml:599 plugins/wifi/certhandler.cpp:105
 #: plugins/wifi/certhandler.cpp:140 plugins/wifi/certhandler.cpp:192
 #: plugins/wifi/certhandler.cpp:224 plugins/wifi/certhandler.cpp:289
 #: plugins/wifi/certhandler.cpp:318
@@ -283,7 +283,7 @@ msgstr "Neznan naslov"
 #: plugins/security-privacy/LockSecurity.qml:364
 #: plugins/security-privacy/SimPin.qml:178
 #: plugins/security-privacy/SimPin.qml:317 plugins/time-date/TimePicker.qml:76
-#: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:887
+#: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:915
 msgid "Cancel"
 msgstr "Prekliči"
 
@@ -522,8 +522,8 @@ msgid "Wi-Fi"
 msgstr "Wi-Fi"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
-#: plugins/battery/PageComponent.qml:433 plugins/bluetooth/PageComponent.qml:33
-#: plugins/bluetooth/PageComponent.qml:235 plugin-strings.generated.js:76
+#: plugins/battery/PageComponent.qml:433 plugins/bluetooth/PageComponent.qml:35
+#: plugins/bluetooth/PageComponent.qml:258 plugin-strings.generated.js:76
 msgid "Bluetooth"
 msgstr "Bluetooth"
 
@@ -600,15 +600,15 @@ msgstr "Potrdite, da se PIN, prikazan na '%1', ujema s tem"
 msgid "Confirm PIN"
 msgstr "Potrdi PIN"
 
-#: plugins/bluetooth/DevicePage.qml:37 plugins/bluetooth/PageComponent.qml:290
-#: plugins/brightness/PageComponent.qml:161
+#: plugins/bluetooth/DevicePage.qml:37 plugins/bluetooth/PageComponent.qml:304
+#: plugins/brightness/PageComponent.qml:175
 #: plugins/brightness/WifiDisplays.qml:140
 #: plugins/brightness/WifiDisplays.qml:184 plugins/wifi/AccessPoint.qml:51
 #: plugins/wifi/StandardMenuItem.qml:31
 msgid "Connected"
 msgstr "Povezano"
 
-#: plugins/bluetooth/DevicePage.qml:38 plugins/bluetooth/PageComponent.qml:290
+#: plugins/bluetooth/DevicePage.qml:38 plugins/bluetooth/PageComponent.qml:304
 msgid "Connecting…"
 msgstr "Povezovanje ..."
 
@@ -616,7 +616,7 @@ msgstr "Povezovanje ..."
 msgid "Disconnecting…"
 msgstr "Prekinjanje povezave ..."
 
-#: plugins/bluetooth/DevicePage.qml:40 plugins/bluetooth/PageComponent.qml:290
+#: plugins/bluetooth/DevicePage.qml:40 plugins/bluetooth/PageComponent.qml:304
 msgid "Disconnected"
 msgstr "Prekinjena povezava"
 
@@ -706,7 +706,7 @@ msgstr "Slabo"
 
 #: plugins/bluetooth/DevicePage.qml:106
 #: plugins/printing/printer-sub-pages/Status.qml:61
-#: plugins/wifi/NetworkDetails.qml:59
+#: plugins/wifi/NetworkDetails.qml:59 plugins/wifi/NetworkDetailsBrief.qml:55
 msgid "Name"
 msgstr "Ime"
 
@@ -737,7 +737,7 @@ msgstr "Poveži samodejno, ko je zaznano:"
 msgid "Disconnect"
 msgstr "Prekini povezavo"
 
-#: plugins/bluetooth/DevicePage.qml:154 plugins/wifi/OtherNetwork.qml:903
+#: plugins/bluetooth/DevicePage.qml:154 plugins/wifi/OtherNetwork.qml:931
 msgid "Connect"
 msgstr "Poveži"
 
@@ -752,35 +752,34 @@ msgstr "Pozabi to napravo"
 msgid "Please enter the following PIN on %1 and press “Enter” on the keyboard:"
 msgstr ""
 
-#: plugins/bluetooth/PageComponent.qml:252
+#: plugins/bluetooth/PageComponent.qml:275
 msgid "Discoverable"
 msgstr "Viden"
 
-#: plugins/bluetooth/PageComponent.qml:252
+#: plugins/bluetooth/PageComponent.qml:275
 msgid "Not discoverable"
 msgstr "Neviden"
 
-#: plugins/bluetooth/PageComponent.qml:260
-#: plugins/bluetooth/PageComponent.qml:318
-#, fuzzy
-msgid "Searching…"
-msgstr "Ponovni zagon ..."
-
-#: plugins/bluetooth/PageComponent.qml:269
+#: plugins/bluetooth/PageComponent.qml:283
 #, fuzzy
 #| msgid "Connected devices:"
 msgid "Paired devices:"
 msgstr "Povezane naprave:"
 
-#: plugins/bluetooth/PageComponent.qml:308
+#: plugins/bluetooth/PageComponent.qml:322
 msgid "Connect another device:"
 msgstr "Poveži drugo napravo:"
 
-#: plugins/bluetooth/PageComponent.qml:308
+#: plugins/bluetooth/PageComponent.qml:322
 msgid "Connect a device:"
 msgstr "Poveži napravo:"
 
-#: plugins/bluetooth/PageComponent.qml:351
+#: plugins/bluetooth/PageComponent.qml:332
+#, fuzzy
+msgid "Searching…"
+msgstr "Ponovni zagon ..."
+
+#: plugins/bluetooth/PageComponent.qml:365
 msgid "None detected"
 msgstr "Ni zaznanih"
 
@@ -808,37 +807,43 @@ msgstr "Svetlost"
 msgid "Brightness"
 msgstr "Svetlost"
 
-#: plugins/brightness/PageComponent.qml:77
+#: plugins/brightness/PageComponent.qml:88
 #, fuzzy
 #| msgid "Display brightness"
 msgid "Display brightness:"
 msgstr "Svetlost zaslona"
 
-#: plugins/brightness/PageComponent.qml:115
+#: plugins/brightness/PageComponent.qml:126
 msgid "Adjust automatically"
 msgstr "Prilagodi samodejno"
 
-#: plugins/brightness/PageComponent.qml:130
+#: plugins/brightness/PageComponent.qml:141
 msgid "Brightens and dims the display to suit the surroundings."
 msgstr "Osvetli in zatemni zaslon glede na okolje."
 
-#: plugins/brightness/PageComponent.qml:137
+#: plugins/brightness/PageComponent.qml:148
 #, fuzzy
 #| msgid "display"
 msgid "Display:"
 msgstr "prikaz"
 
-#: plugins/brightness/PageComponent.qml:143
+#: plugins/brightness/PageComponent.qml:154
 #, fuzzy
 msgid "External display"
 msgstr "prikaz"
 
-#: plugins/brightness/PageComponent.qml:160
+#: plugins/brightness/PageComponent.qml:171
 #, fuzzy
 msgid "Wireless display"
 msgstr "prikaz"
 
-#: plugins/brightness/PageComponent.qml:161
+#: plugins/brightness/PageComponent.qml:174
+#: plugins/hotspot/PageComponent.qml:155
+#, fuzzy
+msgid "Wi-Fi is off"
+msgstr "Vroča vstopna točka Wi-Fi"
+
+#: plugins/brightness/PageComponent.qml:175
 #: plugins/brightness/WifiDisplays.qml:140
 #: plugins/brightness/WifiDisplays.qml:184
 #, fuzzy
@@ -939,7 +944,7 @@ msgid "Require a password (recommended)"
 msgstr ""
 
 #: plugins/hotspot/HotspotSetup.qml:197 plugins/wifi/NetworkDetails.qml:87
-#: plugins/wifi/OtherNetwork.qml:819
+#: plugins/wifi/NetworkDetailsBrief.qml:76 plugins/wifi/OtherNetwork.qml:847
 msgid "Show password"
 msgstr "Pokaži geslo"
 
@@ -990,11 +995,6 @@ msgstr "Spremeni geslo ..."
 msgid "Set Up Hotspot…"
 msgstr "Nastavi vročo vstopno točko"
 
-#: plugins/hotspot/PageComponent.qml:155
-#, fuzzy
-msgid "Wi-Fi is off"
-msgstr "Vroča vstopna točka Wi-Fi"
-
 #: plugins/hotspot/PageComponent.qml:156
 msgid "In order to create a hotspot, you need to turn Wi-Fi on."
 msgstr ""
@@ -1019,7 +1019,7 @@ msgid "Confirm"
 msgstr "Potrdi"
 
 #: plugins/language/KeyboardLayouts.qml:29
-#: plugins/language/PageComponent.qml:163
+#: plugins/language/PageComponent.qml:170
 msgid "Keyboard layouts"
 msgstr "Razporeditve tipk"
 
@@ -1036,117 +1036,117 @@ msgstr "Vse razpoložljive razporeditve:"
 msgid "Language & Text"
 msgstr "Jezik in besedilo"
 
-#: plugins/language/PageComponent.qml:134
+#: plugins/language/PageComponent.qml:141
 msgid "Display language…"
 msgstr "Prikazni jezik ..."
 
-#: plugins/language/PageComponent.qml:150
+#: plugins/language/PageComponent.qml:157
 #, fuzzy
 msgid "Enable on-screen keyboard"
 msgstr "tipkovnica"
 
-#: plugins/language/PageComponent.qml:162
+#: plugins/language/PageComponent.qml:169
 #, fuzzy
 msgid "On-screen keyboard"
 msgstr "tipkovnica"
 
-#: plugins/language/PageComponent.qml:173
+#: plugins/language/PageComponent.qml:180
 #, fuzzy
 msgid "External keyboard"
 msgstr "tipkovnica"
 
-#: plugins/language/PageComponent.qml:184
+#: plugins/language/PageComponent.qml:191
 msgid "Ambiance"
 msgstr ""
 
-#: plugins/language/PageComponent.qml:185
+#: plugins/language/PageComponent.qml:192
 msgid "Suru Dark"
 msgstr ""
 
-#: plugins/language/PageComponent.qml:186
+#: plugins/language/PageComponent.qml:193
 msgid "Suru Black"
 msgstr ""
 
-#: plugins/language/PageComponent.qml:187
+#: plugins/language/PageComponent.qml:194
 msgid "Just White"
 msgstr ""
 
-#: plugins/language/PageComponent.qml:188
+#: plugins/language/PageComponent.qml:195
 msgid "Just Black"
 msgstr ""
 
-#: plugins/language/PageComponent.qml:189
+#: plugins/language/PageComponent.qml:196
 msgid "Just Grey"
 msgstr ""
 
-#: plugins/language/PageComponent.qml:190
+#: plugins/language/PageComponent.qml:197
 msgid "Bordered White"
 msgstr ""
 
-#: plugins/language/PageComponent.qml:191
+#: plugins/language/PageComponent.qml:198
 msgid "Bordered Black"
 msgstr ""
 
-#: plugins/language/PageComponent.qml:192
+#: plugins/language/PageComponent.qml:199
 msgid "Bordered Grey"
 msgstr ""
 
-#: plugins/language/PageComponent.qml:195
+#: plugins/language/PageComponent.qml:202
 #, fuzzy
 msgid "On-screen keyboard theme"
 msgstr "tipkovnica"
 
-#: plugins/language/PageComponent.qml:196
+#: plugins/language/PageComponent.qml:203
 #, fuzzy
 msgid "Keyboard theme"
 msgstr "Tipkovnica"
 
-#: plugins/language/PageComponent.qml:209
-#: plugins/language/PageComponent.qml:218 plugins/language/SpellChecking.qml:29
+#: plugins/language/PageComponent.qml:216
+#: plugins/language/PageComponent.qml:225 plugins/language/SpellChecking.qml:29
 #: plugins/language/SpellChecking.qml:45
 msgid "Spell checking"
 msgstr "Preverjanje črkovanja"
 
-#: plugins/language/PageComponent.qml:229
+#: plugins/language/PageComponent.qml:236
 msgid "Auto correction"
 msgstr "Samodejno popravljanje"
 
-#: plugins/language/PageComponent.qml:240
+#: plugins/language/PageComponent.qml:247
 msgid "Word suggestions"
 msgstr "Besedni predlogi"
 
-#: plugins/language/PageComponent.qml:254
+#: plugins/language/PageComponent.qml:261
 msgid "Auto capitalization"
 msgstr "Samodejno spreminjanje velikih začetnic"
 
-#: plugins/language/PageComponent.qml:265
+#: plugins/language/PageComponent.qml:272
 msgid "Turns on Shift to capitalize the first letter of each sentence."
 msgstr "Vklopi tipko Shift za spreminjanje velikih začetnic v vsaki povedi."
 
-#: plugins/language/PageComponent.qml:272
+#: plugins/language/PageComponent.qml:279
 msgid "Auto punctuation"
 msgstr "Samodejno postavljanje ločil"
 
-#: plugins/language/PageComponent.qml:284
+#: plugins/language/PageComponent.qml:291
 #, fuzzy
 msgid "Inserts a period when you tap Space twice."
 msgstr ""
 "Doda piko in manjkajoče narekovaje ali oklepaje, ko tapnete dvakrat na "
 "Presledek."
 
-#: plugins/language/PageComponent.qml:291
+#: plugins/language/PageComponent.qml:298
 msgid "Key magnifier"
 msgstr ""
 
-#: plugins/language/PageComponent.qml:302 plugins/sound/PageComponent.qml:266
+#: plugins/language/PageComponent.qml:309 plugins/sound/PageComponent.qml:330
 msgid "Keyboard sound"
 msgstr "Zvok tipkovnice"
 
-#: plugins/language/PageComponent.qml:313
+#: plugins/language/PageComponent.qml:320
 msgid "Keyboard vibration"
 msgstr "Vibriranje tipkovnice"
 
-#: plugins/language/PageComponent.qml:324
+#: plugins/language/PageComponent.qml:331
 #, fuzzy
 msgid "Keyboard opacity"
 msgstr "Razporeditve tipk"
@@ -1178,35 +1178,40 @@ msgid "All languages available:"
 msgstr "Vsi razpoložljivi jeziki:"
 
 #. TRANSLATORS: This is a keyword or name for the launcher plugin which is used while searching
-#: plugins/launcher/PageComponent.qml:31 plugin-strings.generated.js:170
+#: plugins/launcher/PageComponent.qml:32 plugin-strings.generated.js:170
 #, fuzzy
 #| msgid "Reset Launcher"
 msgid "Desktop & Launcher"
 msgstr "Ponastavi zaganjalnik"
 
-#: plugins/launcher/PageComponent.qml:65
-msgid "On large screens:"
+#: plugins/launcher/PageComponent.qml:67
+msgid "On desktop mode:"
 msgstr ""
 
-#: plugins/launcher/PageComponent.qml:73
+#: plugins/launcher/PageComponent.qml:75
 msgid "Enable workspaces"
 msgstr ""
 
-#: plugins/launcher/PageComponent.qml:74
+#: plugins/launcher/PageComponent.qml:76
 msgid "Support for multiple virtual workspaces"
 msgstr ""
 
-#: plugins/launcher/PageComponent.qml:87
+#: plugins/launcher/PageComponent.qml:90
 msgid "Always show the launcher"
 msgstr ""
 
-#: plugins/launcher/PageComponent.qml:88
+#: plugins/launcher/PageComponent.qml:91
 msgid "Videos and full-screen games may hide it temporarily."
 msgstr ""
 
-#: plugins/launcher/PageComponent.qml:99
+#: plugins/launcher/PageComponent.qml:108
 msgid "Icon size:"
 msgstr ""
+
+#: plugins/launcher/PageComponent.qml:163 plugins/reset/PageComponent.qml:76
+#: plugins/reset/ResetLauncherHome.qml:44
+msgid "Reset Launcher"
+msgstr "Ponastavi zaganjalnik"
 
 #: plugins/mouse/Connected.qml:62 plugins/mouse/Connected.qml:228
 msgid "Cursor speed:"
@@ -1523,7 +1528,7 @@ msgstr ""
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
 #: plugins/security-privacy/Location.qml:34
-#: plugins/security-privacy/PageComponent.qml:207
+#: plugins/security-privacy/PageComponent.qml:203
 msgid "Location"
 msgstr "Položaj"
 
@@ -1718,10 +1723,6 @@ msgstr "Izbriši in ponastavi vse"
 msgid "Reset device"
 msgstr "naprava"
 
-#: plugins/reset/PageComponent.qml:76 plugins/reset/ResetLauncherHome.qml:44
-msgid "Reset Launcher"
-msgstr "Ponastavi zaganjalnik"
-
 #: plugins/reset/PageComponent.qml:84 plugins/reset/ResetLauncherHome.qml:40
 msgid "The Launcher will be returned to its original contents."
 msgstr "Zaganjalnik se bo vrnil na izvirno vsebino."
@@ -1747,104 +1748,140 @@ msgstr "Izbriši in ponastavi vse"
 msgid "Reset all system settings"
 msgstr "Ponastavi vse sistemske nastavitve"
 
-#: plugins/sound/PageComponent.qml:76
-msgid "Silent Mode"
-msgstr "Tihi način"
-
-#: plugins/sound/PageComponent.qml:100
+#: plugins/security-privacy/AppAccess.qml:29
+#: plugins/security-privacy/PageComponent.qml:222
 #, fuzzy
-#| msgid "Ringer:"
-msgid "Ringer volume:"
-msgstr "Zvok:"
+msgid "App permissions"
+msgstr "dovoljenja"
 
-#: plugins/sound/PageComponent.qml:142
-msgid "High volume can damage your hearing."
+#: plugins/security-privacy/AppAccess.qml:69
+#, fuzzy
+msgid "Apps that you have granted access to:"
+msgstr "Programi, kateri imajo vaše dovoljenje ter so zahtevali dostop do:"
+
+#: plugins/security-privacy/AppAccess.qml:102
+#, qt-format
+msgid "%1/%2"
+msgstr "%1/%2"
+
+#: plugins/security-privacy/AppAccess.qml:103
+msgid "0"
+msgstr "0"
+
+#: plugins/security-privacy/AppAccess.qml:118
+#, fuzzy
+msgid "Apps may also request access to online accounts."
+msgstr "Programi, kateri so zahtevali dostop do vašega mikrofona"
+
+#: plugins/security-privacy/AppAccess.qml:123
+msgid "Online Accounts…"
 msgstr ""
 
-#: plugins/sound/PageComponent.qml:150
-msgid "Phone calls:"
-msgstr "Telefonski klici:"
+#: plugins/security-privacy/Encryption.qml:33
+#: plugins/security-privacy/PageComponent.qml:157
+msgid "Encryption (Experimental)"
+msgstr ""
 
-#: plugins/sound/PageComponent.qml:154 plugins/sound/PageComponent.qml:160
-msgid "Ringtone"
-msgstr "Melodija zvonjenja"
+#: plugins/security-privacy/Encryption.qml:57
+msgid "Setup failed, please try again later."
+msgstr ""
 
-#: plugins/sound/PageComponent.qml:178
+#: plugins/security-privacy/Encryption.qml:59
+msgid ""
+"Storage is low. Please make available space by removing unnecessary files "
+"and try again."
+msgstr ""
+
+#: plugins/security-privacy/Encryption.qml:61
+msgid "Encryption failed. Please try again later."
+msgstr ""
+
+#: plugins/security-privacy/Encryption.qml:63
+msgid ""
+"Migration failed. Please make available space by removing old files and try "
+"again."
+msgstr ""
+
+#: plugins/security-privacy/Encryption.qml:65
+msgid ""
+"Disabling autologin failed. Please report this incident to the developers."
+msgstr ""
+
+#: plugins/security-privacy/Encryption.qml:67
+msgid ""
+"Cleanup failed. This might indicate that migration has succeeded. Please "
+"reboot the device."
+msgstr ""
+
+#: plugins/security-privacy/Encryption.qml:69
+msgid "Ending phase failed. Please reboot the device manually."
+msgstr ""
+
+#: plugins/security-privacy/Encryption.qml:72 plugins/wifi/Common.qml:36
+msgid "Unknown error"
+msgstr "Neznana napaka"
+
+#: plugins/security-privacy/Encryption.qml:82
+msgid "Error"
+msgstr ""
+
+#: plugins/security-privacy/Encryption.qml:98
+msgid "Encryption"
+msgstr "Šifriranje"
+
+#: plugins/security-privacy/Encryption.qml:99
+msgid "Encrypting device, please don't close this window."
+msgstr ""
+
+#: plugins/security-privacy/Encryption.qml:100
+msgid "Please enter your PIN or password to continue"
+msgstr ""
+
+#: plugins/security-privacy/Encryption.qml:124
 #, fuzzy
-msgid "Vibrate on ring"
-msgstr "Vibriraj med zvonenjem"
+#| msgid "Show password"
+msgid "PIN or password"
+msgstr "Pokaži geslo"
 
-#: plugins/sound/PageComponent.qml:192 plugins/sound/PageComponent.qml:257
-msgid "Vibrate in Silent Mode"
-msgstr "Vibriraj v Tihem načinu"
+#: plugins/security-privacy/Encryption.qml:182
+msgid "About encryption on your device:"
+msgstr ""
 
-#: plugins/sound/PageComponent.qml:205
+#: plugins/security-privacy/Encryption.qml:187
 #, fuzzy
-msgid "Dialpad tones"
-msgstr "Zvoki številčnice"
+#| msgid ""
+#| "Encryption protects against access to phone data when the phone is "
+#| "connected to a PC or other device."
+msgid ""
+"• Encryption protects against access to phone data when the phone is "
+"connected to a PC or other device."
+msgstr ""
+"Šifriranje ščiti pred dostopom podatkov na telefonu, ko je telefon povezan z "
+"računalnikom ali drugo napravo."
 
-#: plugins/sound/PageComponent.qml:214
-msgid "Messages:"
-msgstr "Sporočila:"
+#: plugins/security-privacy/Encryption.qml:194
+msgid ""
+"• This device generation doesn't support encryption and container "
+"technologies with user data access at the same time. "
+msgstr ""
 
-#: plugins/sound/PageComponent.qml:220 plugins/sound/PageComponent.qml:226
+#: plugins/security-privacy/Encryption.qml:202
+msgid ""
+"• Data will be migrated to encrypted storage. The device needs some free "
+"space for this migration. "
+msgstr ""
+
+#: plugins/security-privacy/Encryption.qml:210
 #, fuzzy
-#| msgid "Vibrate with message sound"
-msgid "Message sound"
-msgstr "Vibriraj z zvokom sporočila"
+#| msgid "Encryption"
+msgid "Encrypt device"
+msgstr "Šifriranje"
 
-#: plugins/sound/PageComponent.qml:243
-msgid "Vibrate with message sound"
-msgstr "Vibriraj z zvokom sporočila"
-
-#: plugins/sound/PageComponent.qml:262
-msgid "Other sounds:"
-msgstr "Drugi zvoki:"
-
-#: plugins/sound/PageComponent.qml:285
-msgid "Lock sound"
-msgstr "Zvok zaklepa"
-
-#: plugins/sound/PageComponent.qml:299
+#: plugins/security-privacy/Encryption.qml:223
 #, fuzzy
-msgid "Other vibrations"
-msgstr "vibriranje"
-
-#: plugins/sound/SoundsList.qml:132
-#, fuzzy
-#| msgid "Vibrate with message sound"
-msgid "Custom message sound"
-msgstr "Vibriraj z zvokom sporočila"
-
-#: plugins/sound/SoundsList.qml:132
-#, fuzzy
-msgid "Custom Ringtone"
-msgstr "Ton zvonjenja"
-
-#: plugins/sound/SoundsList.qml:213
-#, fuzzy
-msgid "Choose from"
-msgstr "Izberite operaterja:"
-
-#: plugins/security-privacy/securityprivacy.cpp:404
-msgid "Incorrect passcode. Try again."
-msgstr "Nepravilno geslo. Poskusite znova."
-
-#: plugins/security-privacy/securityprivacy.cpp:406
-msgid "Incorrect passphrase. Try again."
-msgstr "Napačna šifrirna fraza. Poskusite znova."
-
-#: plugins/security-privacy/securityprivacy.cpp:409
-msgid "Could not set security mode"
-msgstr "Ni mogoče nastavitvi načina varnosti"
-
-#: plugins/security-privacy/securityprivacy.cpp:432
-msgid "Could not set security display hint"
-msgstr "Ni mogoče nastaviti varnostnega prikaza namiga"
-
-#: plugins/security-privacy/securityprivacy.cpp:446
-msgid "Authentication token manipulation error"
-msgstr "Napaka ravnanja z overitvenim žetonom"
+#| msgid "Encryption"
+msgid "Encryption is enabled."
+msgstr "Šifriranje"
 
 #: plugins/security-privacy/Location.qml:96
 #, fuzzy
@@ -1973,122 +2010,6 @@ msgstr "Dovoli dostop do mesta:"
 msgid "None requested"
 msgstr "Ni zaznanih"
 
-#: plugins/security-privacy/PincodePrompts.qml:12
-#: plugins/security-privacy/PincodePrompts.qml:17
-#, fuzzy
-#| msgid "4-digit passcode"
-msgid "Digits passcode"
-msgstr "4-številčno geslo"
-
-#: plugins/security-privacy/PincodePrompts.qml:29
-msgid "edit"
-msgstr ""
-
-#: plugins/security-privacy/PincodePrompts.qml:55
-msgid "Keyboard prompt"
-msgstr ""
-
-#: plugins/security-privacy/PincodePrompts.qml:55
-msgid "Default keyboard input"
-msgstr ""
-
-#: plugins/security-privacy/PincodePrompts.qml:56
-msgid "Circle pattern"
-msgstr ""
-
-#: plugins/security-privacy/PincodePrompts.qml:56
-msgid "Click or swipe on digits to unlock"
-msgstr ""
-
-#: plugins/security-privacy/PincodePrompts.qml:78
-msgid "Select pin code prompt:"
-msgstr ""
-
-#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
-#: plugins/security-privacy/PageComponent.qml:38
-#: plugin-strings.generated.js:274
-msgid "Security & Privacy"
-msgstr "Varnost in zasebnost"
-
-#: plugins/security-privacy/PageComponent.qml:124
-#: plugins/wifi/OtherNetwork.qml:305
-msgid "Security"
-msgstr "Varnost"
-
-#: plugins/security-privacy/PageComponent.qml:130
-#: plugins/security-privacy/PhoneLocking.qml:32
-msgid "Locking and unlocking"
-msgstr ""
-
-#: plugins/security-privacy/PageComponent.qml:140
-#: plugins/security-privacy/SimPin.qml:36
-#: plugins/security-privacy/SimPin.qml:397
-msgid "SIM PIN"
-msgstr "Geslo PIN kartice SIM"
-
-#: plugins/security-privacy/PageComponent.qml:143
-#: plugins/security-privacy/PageComponent.qml:215
-msgid "On"
-msgstr "Omogočeno"
-
-#: plugins/security-privacy/PageComponent.qml:147
-#: plugins/security-privacy/PageComponent.qml:215
-msgid "Off"
-msgstr "Onemogočeno"
-
-#: plugins/security-privacy/PageComponent.qml:154
-msgid "Encryption"
-msgstr "Šifriranje"
-
-#: plugins/security-privacy/PageComponent.qml:164
-msgid ""
-"Encryption protects against access to phone data when the phone is connected "
-"to a PC or other device."
-msgstr ""
-"Šifriranje ščiti pred dostopom podatkov na telefonu, ko je telefon povezan z "
-"računalnikom ali drugo napravo."
-
-#: plugins/security-privacy/PageComponent.qml:169
-msgid "Privacy"
-msgstr "Zasebnost"
-
-#: plugins/security-privacy/PageComponent.qml:173
-msgid "Stats on welcome screen"
-msgstr "Statistika na pozdravnem zaslonu"
-
-#: plugins/security-privacy/PageComponent.qml:183
-msgid "Messages on welcome screen"
-msgstr "Sporočila na pozdravnem zaslonu"
-
-#: plugins/security-privacy/PageComponent.qml:226
-#: plugins/security-privacy/AppAccess.qml:29
-#, fuzzy
-msgid "App permissions"
-msgstr "dovoljenja"
-
-#: plugins/security-privacy/AppAccess.qml:69
-#, fuzzy
-msgid "Apps that you have granted access to:"
-msgstr "Programi, kateri imajo vaše dovoljenje ter so zahtevali dostop do:"
-
-#: plugins/security-privacy/AppAccess.qml:102
-#, qt-format
-msgid "%1/%2"
-msgstr "%1/%2"
-
-#: plugins/security-privacy/AppAccess.qml:103
-msgid "0"
-msgstr "0"
-
-#: plugins/security-privacy/AppAccess.qml:118
-#, fuzzy
-msgid "Apps may also request access to online accounts."
-msgstr "Programi, kateri so zahtevali dostop do vašega mikrofona"
-
-#: plugins/security-privacy/AppAccess.qml:123
-msgid "Online Accounts…"
-msgstr ""
-
 #: plugins/security-privacy/LockSecurity.qml:136
 #: plugins/security-privacy/LockSecurity.qml:515
 msgid "Change passcode…"
@@ -2189,8 +2110,124 @@ msgstr ""
 msgid "Fingerprint ID"
 msgstr ""
 
-#: plugins/security-privacy/here-terms.qml:24
-msgid "Nokia HERE"
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugins/security-privacy/PageComponent.qml:39
+#: plugin-strings.generated.js:274
+msgid "Security & Privacy"
+msgstr "Varnost in zasebnost"
+
+#: plugins/security-privacy/PageComponent.qml:125
+#: plugins/wifi/OtherNetwork.qml:331
+msgid "Security"
+msgstr "Varnost"
+
+#: plugins/security-privacy/PageComponent.qml:131
+#: plugins/security-privacy/PhoneLocking.qml:32
+msgid "Locking and unlocking"
+msgstr ""
+
+#: plugins/security-privacy/PageComponent.qml:141
+#: plugins/security-privacy/SimPin.qml:36
+#: plugins/security-privacy/SimPin.qml:397
+msgid "SIM PIN"
+msgstr "Geslo PIN kartice SIM"
+
+#: plugins/security-privacy/PageComponent.qml:144
+#: plugins/security-privacy/PageComponent.qml:158
+#: plugins/security-privacy/PageComponent.qml:211
+msgid "On"
+msgstr "Omogočeno"
+
+#: plugins/security-privacy/PageComponent.qml:148
+#: plugins/security-privacy/PageComponent.qml:158
+#: plugins/security-privacy/PageComponent.qml:211
+msgid "Off"
+msgstr "Onemogočeno"
+
+#: plugins/security-privacy/PageComponent.qml:165
+msgid "Privacy"
+msgstr "Zasebnost"
+
+#: plugins/security-privacy/PageComponent.qml:169
+msgid "Stats on welcome screen"
+msgstr "Statistika na pozdravnem zaslonu"
+
+#: plugins/security-privacy/PageComponent.qml:179
+msgid "Messages on welcome screen"
+msgstr "Sporočila na pozdravnem zaslonu"
+
+#: plugins/security-privacy/PhoneLocking.qml:61
+msgid "Passcode"
+msgstr "Geslo"
+
+#: plugins/security-privacy/PhoneLocking.qml:62
+msgid "Passphrase"
+msgstr "šifrirnim reklom"
+
+#: plugins/security-privacy/PhoneLocking.qml:127
+msgid "Sleep locks immediately"
+msgstr "Način pripravljenosti zaklene takoj"
+
+#: plugins/security-privacy/PhoneLocking.qml:133
+#, fuzzy
+#| msgid "When locked, allow:"
+msgid "When locked:"
+msgstr "Ko je zaklenjen, dovoli:"
+
+#: plugins/security-privacy/PhoneLocking.qml:139
+#, fuzzy
+#| msgid "Launcher"
+msgid "Allow Launcher"
+msgstr "Zaganjalnik"
+
+#: plugins/security-privacy/PhoneLocking.qml:153
+#, fuzzy
+#| msgid "Notifications and quick settings"
+msgid "Allow quick settings"
+msgstr "Obvestila in hitre nastavitve"
+
+#: plugins/security-privacy/PhoneLocking.qml:167
+msgid "Hide notifications content"
+msgstr ""
+
+#: plugins/security-privacy/PhoneLocking.qml:182
+#, fuzzy
+msgid "Turn on lock security to restrict access when the device is locked."
+msgstr "Vključi varnostni zaklep za omejitev dostopa, ko je telefon zaklenjen."
+
+#: plugins/security-privacy/PhoneLocking.qml:183
+msgid "Other apps and functions will prompt you to unlock."
+msgstr "Drugi programi in funkcije vas bodo pozvale k odklepu."
+
+#: plugins/security-privacy/PincodePrompts.qml:12
+#: plugins/security-privacy/PincodePrompts.qml:17
+#, fuzzy
+#| msgid "4-digit passcode"
+msgid "Digits passcode"
+msgstr "4-številčno geslo"
+
+#: plugins/security-privacy/PincodePrompts.qml:29
+msgid "edit"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Keyboard prompt"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Default keyboard input"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Circle pattern"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Click or swipe on digits to unlock"
+msgstr ""
+
+#: plugins/security-privacy/PincodePrompts.qml:78
+msgid "Select pin code prompt:"
 msgstr ""
 
 #: plugins/security-privacy/SimPin.qml:47
@@ -2289,48 +2326,123 @@ msgstr ""
 msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
 msgstr "Vnos večkrat nepravilnega PIN-a lahko trajno zaklene SIM."
 
-#: plugins/security-privacy/PhoneLocking.qml:61
-msgid "Passcode"
-msgstr "Geslo"
-
-#: plugins/security-privacy/PhoneLocking.qml:62
-msgid "Passphrase"
-msgstr "šifrirnim reklom"
-
-#: plugins/security-privacy/PhoneLocking.qml:127
-msgid "Sleep locks immediately"
-msgstr "Način pripravljenosti zaklene takoj"
-
-#: plugins/security-privacy/PhoneLocking.qml:133
-#, fuzzy
-#| msgid "When locked, allow:"
-msgid "When locked:"
-msgstr "Ko je zaklenjen, dovoli:"
-
-#: plugins/security-privacy/PhoneLocking.qml:139
-#, fuzzy
-#| msgid "Launcher"
-msgid "Allow Launcher"
-msgstr "Zaganjalnik"
-
-#: plugins/security-privacy/PhoneLocking.qml:153
-#, fuzzy
-#| msgid "Notifications and quick settings"
-msgid "Allow quick settings"
-msgstr "Obvestila in hitre nastavitve"
-
-#: plugins/security-privacy/PhoneLocking.qml:167
-msgid "Hide notifications content"
+#: plugins/security-privacy/here-terms.qml:24
+msgid "Nokia HERE"
 msgstr ""
 
-#: plugins/security-privacy/PhoneLocking.qml:182
-#, fuzzy
-msgid "Turn on lock security to restrict access when the device is locked."
-msgstr "Vključi varnostni zaklep za omejitev dostopa, ko je telefon zaklenjen."
+#: plugins/security-privacy/securityprivacy.cpp:419
+msgid "Incorrect passcode. Try again."
+msgstr "Nepravilno geslo. Poskusite znova."
 
-#: plugins/security-privacy/PhoneLocking.qml:183
-msgid "Other apps and functions will prompt you to unlock."
-msgstr "Drugi programi in funkcije vas bodo pozvale k odklepu."
+#: plugins/security-privacy/securityprivacy.cpp:421
+msgid "Incorrect passphrase. Try again."
+msgstr "Napačna šifrirna fraza. Poskusite znova."
+
+#: plugins/security-privacy/securityprivacy.cpp:424
+msgid "Could not set security mode"
+msgstr "Ni mogoče nastavitvi načina varnosti"
+
+#: plugins/security-privacy/securityprivacy.cpp:447
+msgid "Could not set security display hint"
+msgstr "Ni mogoče nastaviti varnostnega prikaza namiga"
+
+#: plugins/security-privacy/securityprivacy.cpp:461
+msgid "Authentication token manipulation error"
+msgstr "Napaka ravnanja z overitvenim žetonom"
+
+#: plugins/sound/PageComponent.qml:95
+msgid "Silent Mode"
+msgstr "Tihi način"
+
+#: plugins/sound/PageComponent.qml:119
+#, fuzzy
+#| msgid "Ringer:"
+msgid "Ringer volume:"
+msgstr "Zvok:"
+
+#: plugins/sound/PageComponent.qml:161
+msgid "High volume can damage your hearing."
+msgstr ""
+
+#: plugins/sound/PageComponent.qml:169
+msgid "Phone calls:"
+msgstr "Telefonski klici:"
+
+#: plugins/sound/PageComponent.qml:174 plugins/sound/PageComponent.qml:180
+msgid "Ringtone"
+msgstr "Melodija zvonjenja"
+
+#: plugins/sound/PageComponent.qml:204
+#, fuzzy
+msgid "Vibrate on ring"
+msgstr "Vibriraj med zvonenjem"
+
+#: plugins/sound/PageComponent.qml:218 plugins/sound/PageComponent.qml:293
+msgid "Vibrate in Silent Mode"
+msgstr "Vibriraj v Tihem načinu"
+
+#: plugins/sound/PageComponent.qml:231
+#, fuzzy
+msgid "Dialpad tones"
+msgstr "Zvoki številčnice"
+
+#: plugins/sound/PageComponent.qml:240
+msgid "Messages:"
+msgstr "Sporočila:"
+
+#: plugins/sound/PageComponent.qml:247 plugins/sound/PageComponent.qml:254
+#, fuzzy
+#| msgid "Vibrate with message sound"
+msgid "Message sound"
+msgstr "Vibriraj z zvokom sporočila"
+
+#: plugins/sound/PageComponent.qml:279
+msgid "Vibrate with message sound"
+msgstr "Vibriraj z zvokom sporočila"
+
+#: plugins/sound/PageComponent.qml:298
+msgid "Calendar reminder sound:"
+msgstr ""
+
+#: plugins/sound/PageComponent.qml:305 plugins/sound/PageComponent.qml:312
+#, fuzzy
+#| msgid "Keyboard sound"
+msgid "Calendar sound"
+msgstr "Zvok tipkovnice"
+
+#: plugins/sound/PageComponent.qml:326
+msgid "Other sounds:"
+msgstr "Drugi zvoki:"
+
+#: plugins/sound/PageComponent.qml:349
+msgid "Lock sound"
+msgstr "Zvok zaklepa"
+
+#: plugins/sound/PageComponent.qml:363
+#, fuzzy
+msgid "Other vibrations"
+msgstr "vibriranje"
+
+#: plugins/sound/SoundSelector.qml:105
+#, fuzzy
+#| msgid "Other sounds:"
+msgid "System sounds"
+msgstr "Drugi zvoki:"
+
+#: plugins/sound/SoundSelector.qml:105
+#, fuzzy
+#| msgid "Vibrate with message sound"
+msgid "Custom sounds"
+msgstr "Vibriraj z zvokom sporočila"
+
+#: plugins/sound/SoundSelector.qml:189
+msgid "Use the \"+\" button to import new sound"
+msgstr ""
+
+#: plugins/sound/SoundSelector.qml:289
+#, fuzzy
+msgid "Choose from"
+msgstr "Izberite operaterja:"
 
 #: plugins/time-date/ChooseTimeZone.qml:30
 msgid "Time zone"
@@ -2403,6 +2515,29 @@ msgstr "Čas"
 msgid "Date"
 msgstr "Datum"
 
+#. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
+#: plugins/usb/PageComponent.qml:10 plugin-strings.generated.js:326
+msgid "USB"
+msgstr ""
+
+#: plugins/usb/PageComponent.qml:30
+msgid "Use USB for:"
+msgstr ""
+
+#: plugins/usb/PageComponent.qml:34
+#, fuzzy
+#| msgid "Charging now"
+msgid "Charging only"
+msgstr "Polnjenje"
+
+#: plugins/usb/PageComponent.qml:35
+msgid "File transfer"
+msgstr ""
+
+#: plugins/usb/PageComponent.qml:36
+msgid "USB tethering"
+msgstr ""
+
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugins/vpn/PageComponent.qml:31 plugin-strings.generated.js:340
 #, fuzzy
@@ -2454,10 +2589,6 @@ msgstr "Na voljo so posodobitve"
 #: plugins/wifi/CertDialog.qml:74
 msgid "Save"
 msgstr "Shrani"
-
-#: plugins/wifi/Common.qml:36
-msgid "Unknown error"
-msgstr "Neznana napaka"
 
 #: plugins/wifi/Common.qml:38
 msgid "No reason given"
@@ -2578,7 +2709,7 @@ msgstr "Omrežja Wi-Fi ni mogoče najti"
 msgid "A secondary connection of the base connection failed"
 msgstr "Drugo povezovanje z osnovno povezavo je spodletelo"
 
-#: plugins/wifi/NetworkDetails.qml:38
+#: plugins/wifi/NetworkDetails.qml:38 plugins/wifi/NetworkDetailsBrief.qml:33
 msgid "Network details"
 msgstr "Podrobnosti omrežja"
 
@@ -2586,78 +2717,102 @@ msgstr "Podrobnosti omrežja"
 msgid "Last connected"
 msgstr "Nazadnje povezano"
 
-#: plugins/wifi/NetworkDetails.qml:72 plugins/wifi/OtherNetwork.qml:784
+#: plugins/wifi/NetworkDetails.qml:72 plugins/wifi/NetworkDetailsBrief.qml:61
+#: plugins/wifi/OtherNetwork.qml:811
 msgid "Password"
 msgstr "Geslo"
 
-#: plugins/wifi/NetworkDetails.qml:99 plugins/wifi/NetworkDetailsBrief.qml:55
+#: plugins/wifi/NetworkDetails.qml:99 plugins/wifi/NetworkDetailsBrief.qml:108
 #, fuzzy
 msgid "Forget this network"
 msgstr "Pozabi omrežje"
 
-#: plugins/wifi/NetworkDetailsBrief.qml:73
+#: plugins/wifi/NetworkDetailsBrief.qml:89
 msgid "IP address"
 msgstr "Naslov IP"
 
-#: plugins/wifi/OtherNetwork.qml:91
+#: plugins/wifi/NetworkDetailsBrief.qml:95
+msgid "Netmask"
+msgstr ""
+
+#: plugins/wifi/NetworkDetailsBrief.qml:101
+msgid "Gateway"
+msgstr ""
+
+#: plugins/wifi/OtherNetwork.qml:116
+#, qt-format
+msgid "%1 will be filled with the SSID of the wifi network"
+msgid_plural "Connect to %1"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+
+#: plugins/wifi/OtherNetwork.qml:117
 msgid "Connect to Hidden Network"
 msgstr "Poveži se s skritim omrežjem"
 
-#: plugins/wifi/OtherNetwork.qml:283
+#: plugins/wifi/OtherNetwork.qml:309
 msgid "Network name"
 msgstr "Ime omrežja"
 
-#: plugins/wifi/OtherNetwork.qml:296
+#: plugins/wifi/OtherNetwork.qml:322
 msgid "SSID"
 msgstr ""
 
-#: plugins/wifi/OtherNetwork.qml:317
+#: plugins/wifi/OtherNetwork.qml:343
 msgid "WPA & WPA2 Personal"
 msgstr "Osebni WPA in WPA2"
 
-#: plugins/wifi/OtherNetwork.qml:318
+#: plugins/wifi/OtherNetwork.qml:344
 #, fuzzy
 msgid "WPA & WPA2 Enterprise"
 msgstr "Osebni WPA in WPA2"
 
-#: plugins/wifi/OtherNetwork.qml:319
+#: plugins/wifi/OtherNetwork.qml:345
 msgid "WEP"
 msgstr "WEP"
 
-#: plugins/wifi/OtherNetwork.qml:320
+#: plugins/wifi/OtherNetwork.qml:346
 msgid "Dynamic WEP (802.1x)"
 msgstr ""
 
-#: plugins/wifi/OtherNetwork.qml:321
+#: plugins/wifi/OtherNetwork.qml:347
 msgid "LEAP"
 msgstr ""
 
-#: plugins/wifi/OtherNetwork.qml:330
+#: plugins/wifi/OtherNetwork.qml:348
+#, fuzzy
+#| msgid "Personal"
+msgid "WPA3 Personal"
+msgstr "Osebno"
+
+#: plugins/wifi/OtherNetwork.qml:357
 msgid "This network is insecure!"
 msgstr ""
 
-#: plugins/wifi/OtherNetwork.qml:336
+#: plugins/wifi/OtherNetwork.qml:363
 #, fuzzy
 msgid "Authentication"
 msgstr "obvestila"
 
-#: plugins/wifi/OtherNetwork.qml:361
+#: plugins/wifi/OtherNetwork.qml:388
 msgid "Inner authentication"
 msgstr ""
 
-#: plugins/wifi/OtherNetwork.qml:394
+#: plugins/wifi/OtherNetwork.qml:421
 msgid "CA certificate"
 msgstr ""
 
 #. TRANSLATORS: %1 is the name of a certificate file.
 #. The ellipsis indicates that the file name has been
 #. truncated to 30 characters.
-#: plugins/wifi/OtherNetwork.qml:448
+#: plugins/wifi/OtherNetwork.qml:475
 #, qt-format
 msgid "%1…"
 msgstr ""
 
-#: plugins/wifi/OtherNetwork.qml:456 plugins/wifi/OtherNetwork.qml:573
+#: plugins/wifi/OtherNetwork.qml:483 plugins/wifi/OtherNetwork.qml:600
 #: plugins/wifi/certhandler.cpp:106 plugins/wifi/certhandler.cpp:141
 #: plugins/wifi/certhandler.cpp:193 plugins/wifi/certhandler.cpp:225
 #: plugins/wifi/certhandler.cpp:290 plugins/wifi/certhandler.cpp:319
@@ -2669,7 +2824,7 @@ msgstr ""
 #. The organization name has been truncated, as
 #. indicated by the ellipsis. The latter position is
 #. the expiry date of the certificate.
-#: plugins/wifi/OtherNetwork.qml:463
+#: plugins/wifi/OtherNetwork.qml:490
 #, qt-format
 msgid "%1…, Exp.: %2"
 msgstr ""
@@ -2678,93 +2833,93 @@ msgstr ""
 #. the organization that has issued the certificate.
 #. The latter position is the expiry date of the
 #. certificate.
-#: plugins/wifi/OtherNetwork.qml:471
+#: plugins/wifi/OtherNetwork.qml:498
 #, qt-format
 msgid "%1, Exp.: %2"
 msgstr ""
 
-#: plugins/wifi/OtherNetwork.qml:492
+#: plugins/wifi/OtherNetwork.qml:519
 msgid "Using certificates is recommended as it increases security."
 msgstr ""
 
-#: plugins/wifi/OtherNetwork.qml:510
+#: plugins/wifi/OtherNetwork.qml:537
 msgid "Client certificate"
 msgstr ""
 
-#: plugins/wifi/OtherNetwork.qml:552
+#: plugins/wifi/OtherNetwork.qml:579
 msgid "User private key"
 msgstr ""
 
 #. TRANSLATORS: The first position is the type of
 #. private key, second the key algorithm, and third the
 #. length of the key in bits.
-#: plugins/wifi/OtherNetwork.qml:577
+#: plugins/wifi/OtherNetwork.qml:604
 #, qt-format
 msgid "%1, %2, %3 bit"
 msgstr ""
 
-#: plugins/wifi/OtherNetwork.qml:620
+#: plugins/wifi/OtherNetwork.qml:647
 msgid "Pac file"
 msgstr ""
 
-#: plugins/wifi/OtherNetwork.qml:670
+#: plugins/wifi/OtherNetwork.qml:697
 msgid "Pac provisioning"
 msgstr ""
 
-#: plugins/wifi/OtherNetwork.qml:684
+#: plugins/wifi/OtherNetwork.qml:711
 #, fuzzy
 msgid "Disabled"
 msgstr "onemogoči"
 
-#: plugins/wifi/OtherNetwork.qml:685
+#: plugins/wifi/OtherNetwork.qml:712
 msgid "Anonymous"
 msgstr ""
 
-#: plugins/wifi/OtherNetwork.qml:686
+#: plugins/wifi/OtherNetwork.qml:713
 msgid "Authenticated"
 msgstr ""
 
-#: plugins/wifi/OtherNetwork.qml:687
+#: plugins/wifi/OtherNetwork.qml:714
 msgid "Both"
 msgstr ""
 
-#: plugins/wifi/OtherNetwork.qml:697
+#: plugins/wifi/OtherNetwork.qml:724
 #, fuzzy
 msgid "PEAP version"
 msgstr "različica"
 
-#: plugins/wifi/OtherNetwork.qml:711
+#: plugins/wifi/OtherNetwork.qml:738
 #, fuzzy
 msgid "Version 0"
 msgstr "Različica: "
 
-#: plugins/wifi/OtherNetwork.qml:712
+#: plugins/wifi/OtherNetwork.qml:739
 #, fuzzy
 msgid "Version 1"
 msgstr "Različica: "
 
-#: plugins/wifi/OtherNetwork.qml:713
+#: plugins/wifi/OtherNetwork.qml:740
 #, fuzzy
 msgid "Automatic"
 msgstr "samodejno"
 
-#: plugins/wifi/OtherNetwork.qml:723
+#: plugins/wifi/OtherNetwork.qml:750
 msgid "Anonymous identity"
 msgstr ""
 
-#: plugins/wifi/OtherNetwork.qml:750
+#: plugins/wifi/OtherNetwork.qml:777
 msgid "Identity"
 msgstr ""
 
-#: plugins/wifi/OtherNetwork.qml:752
+#: plugins/wifi/OtherNetwork.qml:779
 msgid "Username"
 msgstr "Uporabniško ime"
 
-#: plugins/wifi/OtherNetwork.qml:782
+#: plugins/wifi/OtherNetwork.qml:809
 msgid "Private key password"
 msgstr ""
 
-#: plugins/wifi/OtherNetwork.qml:855
+#: plugins/wifi/OtherNetwork.qml:883
 #, fuzzy
 msgid "Remember password"
 msgstr "geslo"
@@ -3525,11 +3680,6 @@ msgid "timezone"
 msgstr "časovni pas"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
-#: plugin-strings.generated.js:326
-msgid "USB"
-msgstr ""
-
-#. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:328
 msgid "usb"
 msgstr ""
@@ -3595,6 +3745,10 @@ msgstr "WiFi"
 #: plugin-strings.generated.js:372
 msgid "hidden"
 msgstr "skrito"
+
+#, fuzzy
+#~ msgid "Custom Ringtone"
+#~ msgstr "Ton zvonjenja"
 
 #~ msgid "About"
 #~ msgstr "O programu"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-10-08 19:50+0000\n"
+"POT-Creation-Date: 2025-07-30 16:50+0000\n"
 "PO-Revision-Date: 2025-05-19 10:38+0000\n"
 "Last-Translator: Ida Brenna <ida@larald.no>\n"
 "Language-Team: Norwegian Bokmål <https://hosted.weblate.org/projects/lomiri/"
@@ -79,8 +79,8 @@ msgstr "Klikk for å vise"
 #: plugins/about/PageComponent.qml:127 plugins/bluetooth/DevicePage.qml:73
 #: plugins/bluetooth/DevicePage.qml:82 plugins/bluetooth/DevicePage.qml:110
 #: plugins/printing/printer-sub-pages/Status.qml:50
-#: plugins/wifi/OtherNetwork.qml:316 plugins/wifi/OtherNetwork.qml:455
-#: plugins/wifi/OtherNetwork.qml:572 plugins/wifi/certhandler.cpp:105
+#: plugins/wifi/OtherNetwork.qml:342 plugins/wifi/OtherNetwork.qml:482
+#: plugins/wifi/OtherNetwork.qml:599 plugins/wifi/certhandler.cpp:105
 #: plugins/wifi/certhandler.cpp:140 plugins/wifi/certhandler.cpp:192
 #: plugins/wifi/certhandler.cpp:224 plugins/wifi/certhandler.cpp:289
 #: plugins/wifi/certhandler.cpp:318
@@ -272,7 +272,7 @@ msgstr "Ukjent tittel"
 #: plugins/security-privacy/LockSecurity.qml:364
 #: plugins/security-privacy/SimPin.qml:178
 #: plugins/security-privacy/SimPin.qml:317 plugins/time-date/TimePicker.qml:76
-#: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:887
+#: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:915
 msgid "Cancel"
 msgstr "Avbryt"
 
@@ -486,8 +486,8 @@ msgid "Wi-Fi"
 msgstr "Trådløst nettverk"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
-#: plugins/battery/PageComponent.qml:433 plugins/bluetooth/PageComponent.qml:33
-#: plugins/bluetooth/PageComponent.qml:235 plugin-strings.generated.js:76
+#: plugins/battery/PageComponent.qml:433 plugins/bluetooth/PageComponent.qml:35
+#: plugins/bluetooth/PageComponent.qml:258 plugin-strings.generated.js:76
 msgid "Bluetooth"
 msgstr "Blåtann"
 
@@ -557,15 +557,15 @@ msgstr "Bekreft at PIN-koden som vises på «%1» samsvarer med koden du ser her
 msgid "Confirm PIN"
 msgstr "Bekreft PIN"
 
-#: plugins/bluetooth/DevicePage.qml:37 plugins/bluetooth/PageComponent.qml:290
-#: plugins/brightness/PageComponent.qml:161
+#: plugins/bluetooth/DevicePage.qml:37 plugins/bluetooth/PageComponent.qml:304
+#: plugins/brightness/PageComponent.qml:175
 #: plugins/brightness/WifiDisplays.qml:140
 #: plugins/brightness/WifiDisplays.qml:184 plugins/wifi/AccessPoint.qml:51
 #: plugins/wifi/StandardMenuItem.qml:31
 msgid "Connected"
 msgstr "Tilkoblet"
 
-#: plugins/bluetooth/DevicePage.qml:38 plugins/bluetooth/PageComponent.qml:290
+#: plugins/bluetooth/DevicePage.qml:38 plugins/bluetooth/PageComponent.qml:304
 msgid "Connecting…"
 msgstr "Kobler til …"
 
@@ -573,7 +573,7 @@ msgstr "Kobler til …"
 msgid "Disconnecting…"
 msgstr "Kobler fra …"
 
-#: plugins/bluetooth/DevicePage.qml:40 plugins/bluetooth/PageComponent.qml:290
+#: plugins/bluetooth/DevicePage.qml:40 plugins/bluetooth/PageComponent.qml:304
 msgid "Disconnected"
 msgstr "Frakoblet"
 
@@ -663,7 +663,7 @@ msgstr "Svak"
 
 #: plugins/bluetooth/DevicePage.qml:106
 #: plugins/printing/printer-sub-pages/Status.qml:61
-#: plugins/wifi/NetworkDetails.qml:59
+#: plugins/wifi/NetworkDetails.qml:59 plugins/wifi/NetworkDetailsBrief.qml:55
 msgid "Name"
 msgstr "Navn"
 
@@ -693,7 +693,7 @@ msgstr "Koble til automatisk ved oppdagelse:"
 msgid "Disconnect"
 msgstr "Koble fra"
 
-#: plugins/bluetooth/DevicePage.qml:154 plugins/wifi/OtherNetwork.qml:903
+#: plugins/bluetooth/DevicePage.qml:154 plugins/wifi/OtherNetwork.qml:931
 msgid "Connect"
 msgstr "Koble til"
 
@@ -708,32 +708,31 @@ msgstr "Glem denne enheten"
 msgid "Please enter the following PIN on %1 and press “Enter” on the keyboard:"
 msgstr "Skriv inn følgende PIN-kode på %1 og trykk \"Enter\" på tastaturet:"
 
-#: plugins/bluetooth/PageComponent.qml:252
+#: plugins/bluetooth/PageComponent.qml:275
 msgid "Discoverable"
 msgstr "Kan oppdages"
 
-#: plugins/bluetooth/PageComponent.qml:252
+#: plugins/bluetooth/PageComponent.qml:275
 msgid "Not discoverable"
 msgstr "Kan ikke oppdages"
 
-#: plugins/bluetooth/PageComponent.qml:260
-#: plugins/bluetooth/PageComponent.qml:318
-msgid "Searching…"
-msgstr "Søker…"
-
-#: plugins/bluetooth/PageComponent.qml:269
+#: plugins/bluetooth/PageComponent.qml:283
 msgid "Paired devices:"
 msgstr "Parede enheter:"
 
-#: plugins/bluetooth/PageComponent.qml:308
+#: plugins/bluetooth/PageComponent.qml:322
 msgid "Connect another device:"
 msgstr "Koble til en annen enhet:"
 
-#: plugins/bluetooth/PageComponent.qml:308
+#: plugins/bluetooth/PageComponent.qml:322
 msgid "Connect a device:"
 msgstr "Koble til en enhet:"
 
-#: plugins/bluetooth/PageComponent.qml:351
+#: plugins/bluetooth/PageComponent.qml:332
+msgid "Searching…"
+msgstr "Søker…"
+
+#: plugins/bluetooth/PageComponent.qml:365
 msgid "None detected"
 msgstr "Fant ingen"
 
@@ -760,31 +759,36 @@ msgstr "Skjerm og lysstyrke"
 msgid "Brightness"
 msgstr "Lysstyrke"
 
-#: plugins/brightness/PageComponent.qml:77
+#: plugins/brightness/PageComponent.qml:88
 msgid "Display brightness:"
 msgstr "Lysstyrke:"
 
-#: plugins/brightness/PageComponent.qml:115
+#: plugins/brightness/PageComponent.qml:126
 msgid "Adjust automatically"
 msgstr "Juster automatisk"
 
-#: plugins/brightness/PageComponent.qml:130
+#: plugins/brightness/PageComponent.qml:141
 msgid "Brightens and dims the display to suit the surroundings."
 msgstr "Tilpasser lysstyrke etter omgivelsene."
 
-#: plugins/brightness/PageComponent.qml:137
+#: plugins/brightness/PageComponent.qml:148
 msgid "Display:"
 msgstr "Skjerm:"
 
-#: plugins/brightness/PageComponent.qml:143
+#: plugins/brightness/PageComponent.qml:154
 msgid "External display"
 msgstr "Ekstern skjermenhet"
 
-#: plugins/brightness/PageComponent.qml:160
+#: plugins/brightness/PageComponent.qml:171
 msgid "Wireless display"
 msgstr "Trådløs skjermenhet"
 
-#: plugins/brightness/PageComponent.qml:161
+#: plugins/brightness/PageComponent.qml:174
+#: plugins/hotspot/PageComponent.qml:155
+msgid "Wi-Fi is off"
+msgstr "Trådløst nettverk er av"
+
+#: plugins/brightness/PageComponent.qml:175
 #: plugins/brightness/WifiDisplays.qml:140
 #: plugins/brightness/WifiDisplays.qml:184
 msgid "Not connected"
@@ -875,7 +879,7 @@ msgid "Require a password (recommended)"
 msgstr "Krev passord (anbefales)"
 
 #: plugins/hotspot/HotspotSetup.qml:197 plugins/wifi/NetworkDetails.qml:87
-#: plugins/wifi/OtherNetwork.qml:819
+#: plugins/wifi/NetworkDetailsBrief.qml:76 plugins/wifi/OtherNetwork.qml:847
 msgid "Show password"
 msgstr "Vis passord"
 
@@ -924,10 +928,6 @@ msgstr "Endre passord/oppsett…"
 msgid "Set Up Hotspot…"
 msgstr "Sett opp deling av internettforbindelse…"
 
-#: plugins/hotspot/PageComponent.qml:155
-msgid "Wi-Fi is off"
-msgstr "Trådløst nettverk er av"
-
 #: plugins/hotspot/PageComponent.qml:156
 msgid "In order to create a hotspot, you need to turn Wi-Fi on."
 msgstr "For å kunne opprette en trådløs sone, må du slå på trådløst nettverk."
@@ -951,7 +951,7 @@ msgid "Confirm"
 msgstr "Bekreft"
 
 #: plugins/language/KeyboardLayouts.qml:29
-#: plugins/language/PageComponent.qml:163
+#: plugins/language/PageComponent.qml:170
 msgid "Keyboard layouts"
 msgstr "Tastaturutforminger"
 
@@ -968,109 +968,109 @@ msgstr "Alle tilgjengelige utforminger:"
 msgid "Language & Text"
 msgstr "Språk og tekst"
 
-#: plugins/language/PageComponent.qml:134
+#: plugins/language/PageComponent.qml:141
 msgid "Display language…"
 msgstr "Visningsspråk…"
 
-#: plugins/language/PageComponent.qml:150
+#: plugins/language/PageComponent.qml:157
 msgid "Enable on-screen keyboard"
 msgstr "Aktivér skjermtastatur"
 
-#: plugins/language/PageComponent.qml:162
+#: plugins/language/PageComponent.qml:169
 msgid "On-screen keyboard"
 msgstr "Skjermtastatur"
 
-#: plugins/language/PageComponent.qml:173
+#: plugins/language/PageComponent.qml:180
 msgid "External keyboard"
 msgstr "Eksternt tastatur"
 
-#: plugins/language/PageComponent.qml:184
+#: plugins/language/PageComponent.qml:191
 msgid "Ambiance"
 msgstr "Atmosfære"
 
-#: plugins/language/PageComponent.qml:185
+#: plugins/language/PageComponent.qml:192
 msgid "Suru Dark"
 msgstr "Suru-mørk"
 
-#: plugins/language/PageComponent.qml:186
+#: plugins/language/PageComponent.qml:193
 msgid "Suru Black"
 msgstr "Suru-svart"
 
-#: plugins/language/PageComponent.qml:187
+#: plugins/language/PageComponent.qml:194
 msgid "Just White"
 msgstr "Kun hvitt"
 
-#: plugins/language/PageComponent.qml:188
+#: plugins/language/PageComponent.qml:195
 msgid "Just Black"
 msgstr "Kun svart"
 
-#: plugins/language/PageComponent.qml:189
+#: plugins/language/PageComponent.qml:196
 msgid "Just Grey"
 msgstr "Kun grå"
 
-#: plugins/language/PageComponent.qml:190
+#: plugins/language/PageComponent.qml:197
 msgid "Bordered White"
 msgstr "Kantomrisset hvit"
 
-#: plugins/language/PageComponent.qml:191
+#: plugins/language/PageComponent.qml:198
 msgid "Bordered Black"
 msgstr "Kantomrisset svart"
 
-#: plugins/language/PageComponent.qml:192
+#: plugins/language/PageComponent.qml:199
 msgid "Bordered Grey"
 msgstr "Kantomrisset grå"
 
-#: plugins/language/PageComponent.qml:195
+#: plugins/language/PageComponent.qml:202
 msgid "On-screen keyboard theme"
 msgstr "Grafisk utforming av skjermtastatur"
 
-#: plugins/language/PageComponent.qml:196
+#: plugins/language/PageComponent.qml:203
 msgid "Keyboard theme"
 msgstr "Grafisk utforming av tastatur"
 
-#: plugins/language/PageComponent.qml:209
-#: plugins/language/PageComponent.qml:218 plugins/language/SpellChecking.qml:29
+#: plugins/language/PageComponent.qml:216
+#: plugins/language/PageComponent.qml:225 plugins/language/SpellChecking.qml:29
 #: plugins/language/SpellChecking.qml:45
 msgid "Spell checking"
 msgstr "Stavekontroll"
 
-#: plugins/language/PageComponent.qml:229
+#: plugins/language/PageComponent.qml:236
 msgid "Auto correction"
 msgstr "Autokorrigering"
 
-#: plugins/language/PageComponent.qml:240
+#: plugins/language/PageComponent.qml:247
 msgid "Word suggestions"
 msgstr "Ordforslag"
 
-#: plugins/language/PageComponent.qml:254
+#: plugins/language/PageComponent.qml:261
 msgid "Auto capitalization"
 msgstr "Auto-majuskel"
 
-#: plugins/language/PageComponent.qml:265
+#: plugins/language/PageComponent.qml:272
 msgid "Turns on Shift to capitalize the first letter of each sentence."
 msgstr "Stor forbokstav i hver setning automatisk."
 
-#: plugins/language/PageComponent.qml:272
+#: plugins/language/PageComponent.qml:279
 msgid "Auto punctuation"
 msgstr "Auto-punktmerking"
 
-#: plugins/language/PageComponent.qml:284
+#: plugins/language/PageComponent.qml:291
 msgid "Inserts a period when you tap Space twice."
 msgstr "Erstatter dobbelt mellomrom med punktum."
 
-#: plugins/language/PageComponent.qml:291
+#: plugins/language/PageComponent.qml:298
 msgid "Key magnifier"
 msgstr "Tasteforstørring"
 
-#: plugins/language/PageComponent.qml:302 plugins/sound/PageComponent.qml:266
+#: plugins/language/PageComponent.qml:309 plugins/sound/PageComponent.qml:330
 msgid "Keyboard sound"
 msgstr "Tastaturlyd"
 
-#: plugins/language/PageComponent.qml:313
+#: plugins/language/PageComponent.qml:320
 msgid "Keyboard vibration"
 msgstr "Tastaturvibrering"
 
-#: plugins/language/PageComponent.qml:324
+#: plugins/language/PageComponent.qml:331
 msgid "Keyboard opacity"
 msgstr "Tastaturdekkevne"
 
@@ -1099,33 +1099,38 @@ msgid "All languages available:"
 msgstr "Alle tilgjengelige språk:"
 
 #. TRANSLATORS: This is a keyword or name for the launcher plugin which is used while searching
-#: plugins/launcher/PageComponent.qml:31 plugin-strings.generated.js:170
+#: plugins/launcher/PageComponent.qml:32 plugin-strings.generated.js:170
 msgid "Desktop & Launcher"
 msgstr "Skrivebord & Oppstarter"
 
-#: plugins/launcher/PageComponent.qml:65
-msgid "On large screens:"
-msgstr "På store skjermer:"
+#: plugins/launcher/PageComponent.qml:67
+msgid "On desktop mode:"
+msgstr ""
 
-#: plugins/launcher/PageComponent.qml:73
+#: plugins/launcher/PageComponent.qml:75
 msgid "Enable workspaces"
 msgstr "Aktivér arbeidsområder"
 
-#: plugins/launcher/PageComponent.qml:74
+#: plugins/launcher/PageComponent.qml:76
 msgid "Support for multiple virtual workspaces"
 msgstr "Støtte for flere virtuelle arbeidsområder"
 
-#: plugins/launcher/PageComponent.qml:87
+#: plugins/launcher/PageComponent.qml:90
 msgid "Always show the launcher"
 msgstr "Alltid vis oppstarteren"
 
-#: plugins/launcher/PageComponent.qml:88
+#: plugins/launcher/PageComponent.qml:91
 msgid "Videos and full-screen games may hide it temporarily."
 msgstr "Videoer og fullskjermspill kan skjule den midlertidig."
 
-#: plugins/launcher/PageComponent.qml:99
+#: plugins/launcher/PageComponent.qml:108
 msgid "Icon size:"
 msgstr "Ikonstørrelse:"
+
+#: plugins/launcher/PageComponent.qml:163 plugins/reset/PageComponent.qml:76
+#: plugins/reset/ResetLauncherHome.qml:44
+msgid "Reset Launcher"
+msgstr "Tilbakestill programoppstarter"
 
 #: plugins/mouse/Connected.qml:62 plugins/mouse/Connected.qml:228
 msgid "Cursor speed:"
@@ -1421,7 +1426,7 @@ msgstr "Valgfritt"
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
 #: plugins/security-privacy/Location.qml:34
-#: plugins/security-privacy/PageComponent.qml:207
+#: plugins/security-privacy/PageComponent.qml:203
 msgid "Location"
 msgstr "Posisjon"
 
@@ -1606,10 +1611,6 @@ msgstr "Slett og tilbakestill alt"
 msgid "Reset device"
 msgstr "Tilbakestill enhet"
 
-#: plugins/reset/PageComponent.qml:76 plugins/reset/ResetLauncherHome.qml:44
-msgid "Reset Launcher"
-msgstr "Tilbakestill programoppstarter"
-
 #: plugins/reset/PageComponent.qml:84 plugins/reset/ResetLauncherHome.qml:40
 msgid "The Launcher will be returned to its original contents."
 msgstr "Oppstarteren blir tilbakestilt til opprinnelig innhold."
@@ -1634,93 +1635,137 @@ msgstr "Slett og tilbakestill alt"
 msgid "Reset all system settings"
 msgstr "Tilbakestill alle systeminnstillinger"
 
-#: plugins/sound/PageComponent.qml:76
-msgid "Silent Mode"
-msgstr "Stillemodus"
+#: plugins/security-privacy/AppAccess.qml:29
+#: plugins/security-privacy/PageComponent.qml:222
+msgid "App permissions"
+msgstr "Programtillatelser"
 
-#: plugins/sound/PageComponent.qml:100
-msgid "Ringer volume:"
-msgstr "Ringevolum:"
+#: plugins/security-privacy/AppAccess.qml:69
+msgid "Apps that you have granted access to:"
+msgstr "Programmer som har etterspurt og fått tilgang:"
 
-#: plugins/sound/PageComponent.qml:142
-msgid "High volume can damage your hearing."
-msgstr "Høy lydstyrke kan skade hørselen din."
+#: plugins/security-privacy/AppAccess.qml:102
+#, qt-format
+msgid "%1/%2"
+msgstr "%1/%2"
 
-#: plugins/sound/PageComponent.qml:150
-msgid "Phone calls:"
-msgstr "Telefonsamtaler:"
+#: plugins/security-privacy/AppAccess.qml:103
+msgid "0"
+msgstr "0"
 
-#: plugins/sound/PageComponent.qml:154 plugins/sound/PageComponent.qml:160
-msgid "Ringtone"
-msgstr "Ringetone"
+#: plugins/security-privacy/AppAccess.qml:118
+msgid "Apps may also request access to online accounts."
+msgstr "Programmer kan også be om tilgang til nettbaserte kontoer."
 
-#: plugins/sound/PageComponent.qml:178
-msgid "Vibrate on ring"
-msgstr "Vibrere ved ringing"
+#: plugins/security-privacy/AppAccess.qml:123
+msgid "Online Accounts…"
+msgstr "Online kontoer…"
 
-#: plugins/sound/PageComponent.qml:192 plugins/sound/PageComponent.qml:257
-msgid "Vibrate in Silent Mode"
-msgstr "Vibrer i stillemodus"
+#: plugins/security-privacy/Encryption.qml:33
+#: plugins/security-privacy/PageComponent.qml:157
+msgid "Encryption (Experimental)"
+msgstr ""
 
-#: plugins/sound/PageComponent.qml:205
-msgid "Dialpad tones"
-msgstr "Toneknappvalg"
+#: plugins/security-privacy/Encryption.qml:57
+msgid "Setup failed, please try again later."
+msgstr ""
 
-#: plugins/sound/PageComponent.qml:214
-msgid "Messages:"
-msgstr "Meldinger:"
+#: plugins/security-privacy/Encryption.qml:59
+msgid ""
+"Storage is low. Please make available space by removing unnecessary files "
+"and try again."
+msgstr ""
 
-#: plugins/sound/PageComponent.qml:220 plugins/sound/PageComponent.qml:226
-msgid "Message sound"
-msgstr "Meldingslyd"
+#: plugins/security-privacy/Encryption.qml:61
+msgid "Encryption failed. Please try again later."
+msgstr ""
 
-#: plugins/sound/PageComponent.qml:243
-msgid "Vibrate with message sound"
-msgstr "Vibrer ved meldingslyd"
+#: plugins/security-privacy/Encryption.qml:63
+msgid ""
+"Migration failed. Please make available space by removing old files and try "
+"again."
+msgstr ""
 
-#: plugins/sound/PageComponent.qml:262
-msgid "Other sounds:"
-msgstr "Andre lyder:"
+#: plugins/security-privacy/Encryption.qml:65
+msgid ""
+"Disabling autologin failed. Please report this incident to the developers."
+msgstr ""
 
-#: plugins/sound/PageComponent.qml:285
-msgid "Lock sound"
-msgstr "Låselyd"
+#: plugins/security-privacy/Encryption.qml:67
+msgid ""
+"Cleanup failed. This might indicate that migration has succeeded. Please "
+"reboot the device."
+msgstr ""
 
-#: plugins/sound/PageComponent.qml:299
-msgid "Other vibrations"
-msgstr "Annen vibrering"
+#: plugins/security-privacy/Encryption.qml:69
+msgid "Ending phase failed. Please reboot the device manually."
+msgstr ""
 
-#: plugins/sound/SoundsList.qml:132
-msgid "Custom message sound"
-msgstr "Egendefinert meldingslyd"
+#: plugins/security-privacy/Encryption.qml:72 plugins/wifi/Common.qml:36
+msgid "Unknown error"
+msgstr "Ukjent feil"
 
-#: plugins/sound/SoundsList.qml:132
-msgid "Custom Ringtone"
-msgstr "Selvvalgt ringetone"
+#: plugins/security-privacy/Encryption.qml:82
+msgid "Error"
+msgstr ""
 
-#: plugins/sound/SoundsList.qml:213
-msgid "Choose from"
-msgstr "Velg fra"
+#: plugins/security-privacy/Encryption.qml:98
+msgid "Encryption"
+msgstr "Kryptering"
 
-#: plugins/security-privacy/securityprivacy.cpp:404
-msgid "Incorrect passcode. Try again."
-msgstr "Feil kode. Prøv igjen."
+#: plugins/security-privacy/Encryption.qml:99
+msgid "Encrypting device, please don't close this window."
+msgstr ""
 
-#: plugins/security-privacy/securityprivacy.cpp:406
-msgid "Incorrect passphrase. Try again."
-msgstr "Feil passordfrase. Prøv igjen."
+#: plugins/security-privacy/Encryption.qml:100
+msgid "Please enter your PIN or password to continue"
+msgstr ""
 
-#: plugins/security-privacy/securityprivacy.cpp:409
-msgid "Could not set security mode"
-msgstr "Klarte ikke å velge sikkerhetsmodus"
+#: plugins/security-privacy/Encryption.qml:124
+#, fuzzy
+#| msgid "Show password"
+msgid "PIN or password"
+msgstr "Vis passord"
 
-#: plugins/security-privacy/securityprivacy.cpp:432
-msgid "Could not set security display hint"
-msgstr "Kunne ikke angi hint for sikkerhetsvisning"
+#: plugins/security-privacy/Encryption.qml:182
+msgid "About encryption on your device:"
+msgstr ""
 
-#: plugins/security-privacy/securityprivacy.cpp:446
-msgid "Authentication token manipulation error"
-msgstr "Manipulasjonsfeil for autentiseringskode"
+#: plugins/security-privacy/Encryption.qml:187
+#, fuzzy
+#| msgid ""
+#| "Encryption protects against access to phone data when the phone is "
+#| "connected to a PC or other device."
+msgid ""
+"• Encryption protects against access to phone data when the phone is "
+"connected to a PC or other device."
+msgstr ""
+"Kryptering beskytter mot lesing av telefondata når enheten er koblet til en "
+"PC eller annen enhet."
+
+#: plugins/security-privacy/Encryption.qml:194
+msgid ""
+"• This device generation doesn't support encryption and container "
+"technologies with user data access at the same time. "
+msgstr ""
+
+#: plugins/security-privacy/Encryption.qml:202
+msgid ""
+"• Data will be migrated to encrypted storage. The device needs some free "
+"space for this migration. "
+msgstr ""
+
+#: plugins/security-privacy/Encryption.qml:210
+#, fuzzy
+#| msgid "Encryption"
+msgid "Encrypt device"
+msgstr "Kryptering"
+
+#: plugins/security-privacy/Encryption.qml:223
+#, fuzzy
+#| msgid "Encryption"
+msgid "Encryption is enabled."
+msgstr "Kryptering"
 
 #: plugins/security-privacy/Location.qml:96
 msgid "Let the device detect your location:"
@@ -1822,117 +1867,6 @@ msgstr "Gi programmer tilgang til din posisjon:"
 msgid "None requested"
 msgstr "Ingen etterspurt"
 
-#: plugins/security-privacy/PincodePrompts.qml:12
-#: plugins/security-privacy/PincodePrompts.qml:17
-msgid "Digits passcode"
-msgstr "PIN"
-
-#: plugins/security-privacy/PincodePrompts.qml:29
-msgid "edit"
-msgstr "rediger"
-
-#: plugins/security-privacy/PincodePrompts.qml:55
-msgid "Keyboard prompt"
-msgstr "Ledetekst"
-
-#: plugins/security-privacy/PincodePrompts.qml:55
-msgid "Default keyboard input"
-msgstr "Forvalgt ledetekst"
-
-#: plugins/security-privacy/PincodePrompts.qml:56
-msgid "Circle pattern"
-msgstr "Sirkelmønster"
-
-#: plugins/security-privacy/PincodePrompts.qml:56
-msgid "Click or swipe on digits to unlock"
-msgstr "Klikk eller dra tallene for å låse opp"
-
-#: plugins/security-privacy/PincodePrompts.qml:78
-msgid "Select pin code prompt:"
-msgstr "Velg PIN-ledetekst:"
-
-#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
-#: plugins/security-privacy/PageComponent.qml:38
-#: plugin-strings.generated.js:274
-msgid "Security & Privacy"
-msgstr "Personvern og sikkerhet"
-
-#: plugins/security-privacy/PageComponent.qml:124
-#: plugins/wifi/OtherNetwork.qml:305
-msgid "Security"
-msgstr "Sikkerhet"
-
-#: plugins/security-privacy/PageComponent.qml:130
-#: plugins/security-privacy/PhoneLocking.qml:32
-msgid "Locking and unlocking"
-msgstr "Låsing og opplåsing"
-
-#: plugins/security-privacy/PageComponent.qml:140
-#: plugins/security-privacy/SimPin.qml:36
-#: plugins/security-privacy/SimPin.qml:397
-msgid "SIM PIN"
-msgstr "SIM-kortets PIN-kode"
-
-#: plugins/security-privacy/PageComponent.qml:143
-#: plugins/security-privacy/PageComponent.qml:215
-msgid "On"
-msgstr "Påslått"
-
-#: plugins/security-privacy/PageComponent.qml:147
-#: plugins/security-privacy/PageComponent.qml:215
-msgid "Off"
-msgstr "Avslått"
-
-#: plugins/security-privacy/PageComponent.qml:154
-msgid "Encryption"
-msgstr "Kryptering"
-
-#: plugins/security-privacy/PageComponent.qml:164
-msgid ""
-"Encryption protects against access to phone data when the phone is connected "
-"to a PC or other device."
-msgstr ""
-"Kryptering beskytter mot lesing av telefondata når enheten er koblet til en "
-"PC eller annen enhet."
-
-#: plugins/security-privacy/PageComponent.qml:169
-msgid "Privacy"
-msgstr "Personvern"
-
-#: plugins/security-privacy/PageComponent.qml:173
-msgid "Stats on welcome screen"
-msgstr "Statistikk på velkomstskjermen"
-
-#: plugins/security-privacy/PageComponent.qml:183
-msgid "Messages on welcome screen"
-msgstr "Meldinger på velkomstskjermen"
-
-#: plugins/security-privacy/PageComponent.qml:226
-#: plugins/security-privacy/AppAccess.qml:29
-msgid "App permissions"
-msgstr "Programtillatelser"
-
-#: plugins/security-privacy/AppAccess.qml:69
-msgid "Apps that you have granted access to:"
-msgstr "Programmer som har etterspurt og fått tilgang:"
-
-#: plugins/security-privacy/AppAccess.qml:102
-#, qt-format
-msgid "%1/%2"
-msgstr "%1/%2"
-
-#: plugins/security-privacy/AppAccess.qml:103
-msgid "0"
-msgstr "0"
-
-#: plugins/security-privacy/AppAccess.qml:118
-msgid "Apps may also request access to online accounts."
-msgstr "Programmer kan også be om tilgang til nettbaserte kontoer."
-
-#: plugins/security-privacy/AppAccess.qml:123
-msgid "Online Accounts…"
-msgstr "Online kontoer…"
-
 #: plugins/security-privacy/LockSecurity.qml:136
 #: plugins/security-privacy/LockSecurity.qml:515
 msgid "Change passcode…"
@@ -2028,9 +1962,116 @@ msgstr "Fingeravtrykk kan kun brukes når opplåsing med PIN eller passord er p�
 msgid "Fingerprint ID"
 msgstr "Fingeravtrykks-ID"
 
-#: plugins/security-privacy/here-terms.qml:24
-msgid "Nokia HERE"
-msgstr "Nokia HERE"
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugins/security-privacy/PageComponent.qml:39
+#: plugin-strings.generated.js:274
+msgid "Security & Privacy"
+msgstr "Personvern og sikkerhet"
+
+#: plugins/security-privacy/PageComponent.qml:125
+#: plugins/wifi/OtherNetwork.qml:331
+msgid "Security"
+msgstr "Sikkerhet"
+
+#: plugins/security-privacy/PageComponent.qml:131
+#: plugins/security-privacy/PhoneLocking.qml:32
+msgid "Locking and unlocking"
+msgstr "Låsing og opplåsing"
+
+#: plugins/security-privacy/PageComponent.qml:141
+#: plugins/security-privacy/SimPin.qml:36
+#: plugins/security-privacy/SimPin.qml:397
+msgid "SIM PIN"
+msgstr "SIM-kortets PIN-kode"
+
+#: plugins/security-privacy/PageComponent.qml:144
+#: plugins/security-privacy/PageComponent.qml:158
+#: plugins/security-privacy/PageComponent.qml:211
+msgid "On"
+msgstr "Påslått"
+
+#: plugins/security-privacy/PageComponent.qml:148
+#: plugins/security-privacy/PageComponent.qml:158
+#: plugins/security-privacy/PageComponent.qml:211
+msgid "Off"
+msgstr "Avslått"
+
+#: plugins/security-privacy/PageComponent.qml:165
+msgid "Privacy"
+msgstr "Personvern"
+
+#: plugins/security-privacy/PageComponent.qml:169
+msgid "Stats on welcome screen"
+msgstr "Statistikk på velkomstskjermen"
+
+#: plugins/security-privacy/PageComponent.qml:179
+msgid "Messages on welcome screen"
+msgstr "Meldinger på velkomstskjermen"
+
+#: plugins/security-privacy/PhoneLocking.qml:61
+msgid "Passcode"
+msgstr "Kode"
+
+#: plugins/security-privacy/PhoneLocking.qml:62
+msgid "Passphrase"
+msgstr "Passordfrase"
+
+#: plugins/security-privacy/PhoneLocking.qml:127
+msgid "Sleep locks immediately"
+msgstr "Lås umiddelbart ved hvilemodus"
+
+#: plugins/security-privacy/PhoneLocking.qml:133
+msgid "When locked:"
+msgstr "Når låst:"
+
+#: plugins/security-privacy/PhoneLocking.qml:139
+msgid "Allow Launcher"
+msgstr "Tillat oppstarter"
+
+#: plugins/security-privacy/PhoneLocking.qml:153
+msgid "Allow quick settings"
+msgstr "Tillat hurtiginnstillinger"
+
+#: plugins/security-privacy/PhoneLocking.qml:167
+msgid "Hide notifications content"
+msgstr "Skjul varslingsinnhold"
+
+#: plugins/security-privacy/PhoneLocking.qml:182
+msgid "Turn on lock security to restrict access when the device is locked."
+msgstr "Skru på låsesikkerhet for å begrense tilgang når enheten er låst."
+
+#: plugins/security-privacy/PhoneLocking.qml:183
+msgid "Other apps and functions will prompt you to unlock."
+msgstr "Andre programmer og funksjoner ber deg om å låse opp."
+
+#: plugins/security-privacy/PincodePrompts.qml:12
+#: plugins/security-privacy/PincodePrompts.qml:17
+msgid "Digits passcode"
+msgstr "PIN"
+
+#: plugins/security-privacy/PincodePrompts.qml:29
+msgid "edit"
+msgstr "rediger"
+
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Keyboard prompt"
+msgstr "Ledetekst"
+
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Default keyboard input"
+msgstr "Forvalgt ledetekst"
+
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Circle pattern"
+msgstr "Sirkelmønster"
+
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Click or swipe on digits to unlock"
+msgstr "Klikk eller dra tallene for å låse opp"
+
+#: plugins/security-privacy/PincodePrompts.qml:78
+msgid "Select pin code prompt:"
+msgstr "Velg PIN-ledetekst:"
 
 #: plugins/security-privacy/SimPin.qml:47
 msgid "Change SIM PIN"
@@ -2120,41 +2161,115 @@ msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
 msgstr ""
 "SIM-kortet kan bli låst permanent hvis du taster feil PIN-kode flere ganger."
 
-#: plugins/security-privacy/PhoneLocking.qml:61
-msgid "Passcode"
-msgstr "Kode"
+#: plugins/security-privacy/here-terms.qml:24
+msgid "Nokia HERE"
+msgstr "Nokia HERE"
 
-#: plugins/security-privacy/PhoneLocking.qml:62
-msgid "Passphrase"
-msgstr "Passordfrase"
+#: plugins/security-privacy/securityprivacy.cpp:419
+msgid "Incorrect passcode. Try again."
+msgstr "Feil kode. Prøv igjen."
 
-#: plugins/security-privacy/PhoneLocking.qml:127
-msgid "Sleep locks immediately"
-msgstr "Lås umiddelbart ved hvilemodus"
+#: plugins/security-privacy/securityprivacy.cpp:421
+msgid "Incorrect passphrase. Try again."
+msgstr "Feil passordfrase. Prøv igjen."
 
-#: plugins/security-privacy/PhoneLocking.qml:133
-msgid "When locked:"
-msgstr "Når låst:"
+#: plugins/security-privacy/securityprivacy.cpp:424
+msgid "Could not set security mode"
+msgstr "Klarte ikke å velge sikkerhetsmodus"
 
-#: plugins/security-privacy/PhoneLocking.qml:139
-msgid "Allow Launcher"
-msgstr "Tillat oppstarter"
+#: plugins/security-privacy/securityprivacy.cpp:447
+msgid "Could not set security display hint"
+msgstr "Kunne ikke angi hint for sikkerhetsvisning"
 
-#: plugins/security-privacy/PhoneLocking.qml:153
-msgid "Allow quick settings"
-msgstr "Tillat hurtiginnstillinger"
+#: plugins/security-privacy/securityprivacy.cpp:461
+msgid "Authentication token manipulation error"
+msgstr "Manipulasjonsfeil for autentiseringskode"
 
-#: plugins/security-privacy/PhoneLocking.qml:167
-msgid "Hide notifications content"
-msgstr "Skjul varslingsinnhold"
+#: plugins/sound/PageComponent.qml:95
+msgid "Silent Mode"
+msgstr "Stillemodus"
 
-#: plugins/security-privacy/PhoneLocking.qml:182
-msgid "Turn on lock security to restrict access when the device is locked."
-msgstr "Skru på låsesikkerhet for å begrense tilgang når enheten er låst."
+#: plugins/sound/PageComponent.qml:119
+msgid "Ringer volume:"
+msgstr "Ringevolum:"
 
-#: plugins/security-privacy/PhoneLocking.qml:183
-msgid "Other apps and functions will prompt you to unlock."
-msgstr "Andre programmer og funksjoner ber deg om å låse opp."
+#: plugins/sound/PageComponent.qml:161
+msgid "High volume can damage your hearing."
+msgstr "Høy lydstyrke kan skade hørselen din."
+
+#: plugins/sound/PageComponent.qml:169
+msgid "Phone calls:"
+msgstr "Telefonsamtaler:"
+
+#: plugins/sound/PageComponent.qml:174 plugins/sound/PageComponent.qml:180
+msgid "Ringtone"
+msgstr "Ringetone"
+
+#: plugins/sound/PageComponent.qml:204
+msgid "Vibrate on ring"
+msgstr "Vibrere ved ringing"
+
+#: plugins/sound/PageComponent.qml:218 plugins/sound/PageComponent.qml:293
+msgid "Vibrate in Silent Mode"
+msgstr "Vibrer i stillemodus"
+
+#: plugins/sound/PageComponent.qml:231
+msgid "Dialpad tones"
+msgstr "Toneknappvalg"
+
+#: plugins/sound/PageComponent.qml:240
+msgid "Messages:"
+msgstr "Meldinger:"
+
+#: plugins/sound/PageComponent.qml:247 plugins/sound/PageComponent.qml:254
+msgid "Message sound"
+msgstr "Meldingslyd"
+
+#: plugins/sound/PageComponent.qml:279
+msgid "Vibrate with message sound"
+msgstr "Vibrer ved meldingslyd"
+
+#: plugins/sound/PageComponent.qml:298
+msgid "Calendar reminder sound:"
+msgstr ""
+
+#: plugins/sound/PageComponent.qml:305 plugins/sound/PageComponent.qml:312
+#, fuzzy
+#| msgid "Calendar"
+msgid "Calendar sound"
+msgstr "Kalender"
+
+#: plugins/sound/PageComponent.qml:326
+msgid "Other sounds:"
+msgstr "Andre lyder:"
+
+#: plugins/sound/PageComponent.qml:349
+msgid "Lock sound"
+msgstr "Låselyd"
+
+#: plugins/sound/PageComponent.qml:363
+msgid "Other vibrations"
+msgstr "Annen vibrering"
+
+#: plugins/sound/SoundSelector.qml:105
+#, fuzzy
+#| msgid "Other sounds:"
+msgid "System sounds"
+msgstr "Andre lyder:"
+
+#: plugins/sound/SoundSelector.qml:105
+#, fuzzy
+#| msgid "Custom message sound"
+msgid "Custom sounds"
+msgstr "Egendefinert meldingslyd"
+
+#: plugins/sound/SoundSelector.qml:189
+msgid "Use the \"+\" button to import new sound"
+msgstr ""
+
+#: plugins/sound/SoundSelector.qml:289
+msgid "Choose from"
+msgstr "Velg fra"
 
 #: plugins/time-date/ChooseTimeZone.qml:30
 msgid "Time zone"
@@ -2227,6 +2342,33 @@ msgstr "Klokkeslett"
 msgid "Date"
 msgstr "Dato"
 
+#. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
+#: plugins/usb/PageComponent.qml:10 plugin-strings.generated.js:326
+msgid "USB"
+msgstr "USB"
+
+#: plugins/usb/PageComponent.qml:30
+#, fuzzy
+#| msgid "Used for:"
+msgid "Use USB for:"
+msgstr "Brukt til:"
+
+#: plugins/usb/PageComponent.qml:34
+#, fuzzy
+#| msgid "Charging now"
+msgid "Charging only"
+msgstr "Lader nå"
+
+#: plugins/usb/PageComponent.qml:35
+msgid "File transfer"
+msgstr ""
+
+#: plugins/usb/PageComponent.qml:36
+#, fuzzy
+#| msgid "tethering"
+msgid "USB tethering"
+msgstr "tjudring"
+
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugins/vpn/PageComponent.qml:31 plugin-strings.generated.js:340
 msgid "VPN"
@@ -2275,10 +2417,6 @@ msgstr "Ingen tilgjengelige data."
 #: plugins/wifi/CertDialog.qml:74
 msgid "Save"
 msgstr "Lagre"
-
-#: plugins/wifi/Common.qml:36
-msgid "Unknown error"
-msgstr "Ukjent feil"
 
 #: plugins/wifi/Common.qml:38
 msgid "No reason given"
@@ -2399,7 +2537,7 @@ msgstr "Fant ikke det trådløse nettverket"
 msgid "A secondary connection of the base connection failed"
 msgstr "Tilkoblingens sekundærtilkobling mislyktes"
 
-#: plugins/wifi/NetworkDetails.qml:38
+#: plugins/wifi/NetworkDetails.qml:38 plugins/wifi/NetworkDetailsBrief.qml:33
 msgid "Network details"
 msgstr "Nettverksdetaljer"
 
@@ -2407,75 +2545,97 @@ msgstr "Nettverksdetaljer"
 msgid "Last connected"
 msgstr "Sist tilkoblet"
 
-#: plugins/wifi/NetworkDetails.qml:72 plugins/wifi/OtherNetwork.qml:784
+#: plugins/wifi/NetworkDetails.qml:72 plugins/wifi/NetworkDetailsBrief.qml:61
+#: plugins/wifi/OtherNetwork.qml:811
 msgid "Password"
 msgstr "Passord"
 
-#: plugins/wifi/NetworkDetails.qml:99 plugins/wifi/NetworkDetailsBrief.qml:55
+#: plugins/wifi/NetworkDetails.qml:99 plugins/wifi/NetworkDetailsBrief.qml:108
 msgid "Forget this network"
 msgstr "Glem dette nettverket"
 
-#: plugins/wifi/NetworkDetailsBrief.qml:73
+#: plugins/wifi/NetworkDetailsBrief.qml:89
 msgid "IP address"
 msgstr "IP-adresse"
 
-#: plugins/wifi/OtherNetwork.qml:91
+#: plugins/wifi/NetworkDetailsBrief.qml:95
+msgid "Netmask"
+msgstr ""
+
+#: plugins/wifi/NetworkDetailsBrief.qml:101
+msgid "Gateway"
+msgstr ""
+
+#: plugins/wifi/OtherNetwork.qml:116
+#, qt-format
+msgid "%1 will be filled with the SSID of the wifi network"
+msgid_plural "Connect to %1"
+msgstr[0] ""
+msgstr[1] ""
+
+#: plugins/wifi/OtherNetwork.qml:117
 msgid "Connect to Hidden Network"
 msgstr "Koble til skjult nettverk"
 
-#: plugins/wifi/OtherNetwork.qml:283
+#: plugins/wifi/OtherNetwork.qml:309
 msgid "Network name"
 msgstr "Nettverksnavn"
 
-#: plugins/wifi/OtherNetwork.qml:296
+#: plugins/wifi/OtherNetwork.qml:322
 msgid "SSID"
 msgstr "SSID"
 
-#: plugins/wifi/OtherNetwork.qml:317
+#: plugins/wifi/OtherNetwork.qml:343
 msgid "WPA & WPA2 Personal"
 msgstr "WPA & WPA2 personlig"
 
-#: plugins/wifi/OtherNetwork.qml:318
+#: plugins/wifi/OtherNetwork.qml:344
 msgid "WPA & WPA2 Enterprise"
 msgstr "WPA & WPA2 Bedrift"
 
-#: plugins/wifi/OtherNetwork.qml:319
+#: plugins/wifi/OtherNetwork.qml:345
 msgid "WEP"
 msgstr "WEP"
 
-#: plugins/wifi/OtherNetwork.qml:320
+#: plugins/wifi/OtherNetwork.qml:346
 msgid "Dynamic WEP (802.1x)"
 msgstr "Dynamisk WEP (801.1x)"
 
-#: plugins/wifi/OtherNetwork.qml:321
+#: plugins/wifi/OtherNetwork.qml:347
 msgid "LEAP"
 msgstr "LEAP"
 
-#: plugins/wifi/OtherNetwork.qml:330
+#: plugins/wifi/OtherNetwork.qml:348
+#, fuzzy
+#| msgid "Personal"
+msgid "WPA3 Personal"
+msgstr "Personlig"
+
+#: plugins/wifi/OtherNetwork.qml:357
 msgid "This network is insecure!"
 msgstr "Dette nettverket er usikret!"
 
-#: plugins/wifi/OtherNetwork.qml:336
+#: plugins/wifi/OtherNetwork.qml:363
 msgid "Authentication"
 msgstr "Identitetsbekreftelse"
 
-#: plugins/wifi/OtherNetwork.qml:361
+#: plugins/wifi/OtherNetwork.qml:388
 msgid "Inner authentication"
 msgstr "Intern autentisering"
 
-#: plugins/wifi/OtherNetwork.qml:394
+#: plugins/wifi/OtherNetwork.qml:421
 msgid "CA certificate"
 msgstr "CA-sertifikat"
 
 #. TRANSLATORS: %1 is the name of a certificate file.
 #. The ellipsis indicates that the file name has been
 #. truncated to 30 characters.
-#: plugins/wifi/OtherNetwork.qml:448
+#: plugins/wifi/OtherNetwork.qml:475
 #, qt-format
 msgid "%1…"
 msgstr "%1…"
 
-#: plugins/wifi/OtherNetwork.qml:456 plugins/wifi/OtherNetwork.qml:573
+#: plugins/wifi/OtherNetwork.qml:483 plugins/wifi/OtherNetwork.qml:600
 #: plugins/wifi/certhandler.cpp:106 plugins/wifi/certhandler.cpp:141
 #: plugins/wifi/certhandler.cpp:193 plugins/wifi/certhandler.cpp:225
 #: plugins/wifi/certhandler.cpp:290 plugins/wifi/certhandler.cpp:319
@@ -2487,7 +2647,7 @@ msgstr "Velg…"
 #. The organization name has been truncated, as
 #. indicated by the ellipsis. The latter position is
 #. the expiry date of the certificate.
-#: plugins/wifi/OtherNetwork.qml:463
+#: plugins/wifi/OtherNetwork.qml:490
 #, qt-format
 msgid "%1…, Exp.: %2"
 msgstr "%1…, Utløp: %2"
@@ -2496,88 +2656,88 @@ msgstr "%1…, Utløp: %2"
 #. the organization that has issued the certificate.
 #. The latter position is the expiry date of the
 #. certificate.
-#: plugins/wifi/OtherNetwork.qml:471
+#: plugins/wifi/OtherNetwork.qml:498
 #, qt-format
 msgid "%1, Exp.: %2"
 msgstr "%1, Utløp: %2"
 
-#: plugins/wifi/OtherNetwork.qml:492
+#: plugins/wifi/OtherNetwork.qml:519
 msgid "Using certificates is recommended as it increases security."
 msgstr "Bruk av sertifikater anbefales siden det øker sikkerhetsgraden."
 
-#: plugins/wifi/OtherNetwork.qml:510
+#: plugins/wifi/OtherNetwork.qml:537
 msgid "Client certificate"
 msgstr "Klientsertifikat"
 
-#: plugins/wifi/OtherNetwork.qml:552
+#: plugins/wifi/OtherNetwork.qml:579
 msgid "User private key"
 msgstr "Brukerens private nøkkel"
 
 #. TRANSLATORS: The first position is the type of
 #. private key, second the key algorithm, and third the
 #. length of the key in bits.
-#: plugins/wifi/OtherNetwork.qml:577
+#: plugins/wifi/OtherNetwork.qml:604
 #, qt-format
 msgid "%1, %2, %3 bit"
 msgstr "%1, %2, %3 bit"
 
-#: plugins/wifi/OtherNetwork.qml:620
+#: plugins/wifi/OtherNetwork.qml:647
 msgid "Pac file"
 msgstr "PAC-fil"
 
-#: plugins/wifi/OtherNetwork.qml:670
+#: plugins/wifi/OtherNetwork.qml:697
 msgid "Pac provisioning"
 msgstr "PAC-tilbudsanordning"
 
-#: plugins/wifi/OtherNetwork.qml:684
+#: plugins/wifi/OtherNetwork.qml:711
 msgid "Disabled"
 msgstr "Avskrudd"
 
-#: plugins/wifi/OtherNetwork.qml:685
+#: plugins/wifi/OtherNetwork.qml:712
 msgid "Anonymous"
 msgstr "Anonym"
 
-#: plugins/wifi/OtherNetwork.qml:686
+#: plugins/wifi/OtherNetwork.qml:713
 msgid "Authenticated"
 msgstr "Autentisert"
 
-#: plugins/wifi/OtherNetwork.qml:687
+#: plugins/wifi/OtherNetwork.qml:714
 msgid "Both"
 msgstr "Begge"
 
-#: plugins/wifi/OtherNetwork.qml:697
+#: plugins/wifi/OtherNetwork.qml:724
 msgid "PEAP version"
 msgstr "PEAP-versjon"
 
-#: plugins/wifi/OtherNetwork.qml:711
+#: plugins/wifi/OtherNetwork.qml:738
 msgid "Version 0"
 msgstr "Versjon 0"
 
-#: plugins/wifi/OtherNetwork.qml:712
+#: plugins/wifi/OtherNetwork.qml:739
 msgid "Version 1"
 msgstr "Versjon 1"
 
-#: plugins/wifi/OtherNetwork.qml:713
+#: plugins/wifi/OtherNetwork.qml:740
 msgid "Automatic"
 msgstr "Automatisk"
 
-#: plugins/wifi/OtherNetwork.qml:723
+#: plugins/wifi/OtherNetwork.qml:750
 msgid "Anonymous identity"
 msgstr "Anonym identitet"
 
-#: plugins/wifi/OtherNetwork.qml:750
+#: plugins/wifi/OtherNetwork.qml:777
 msgid "Identity"
 msgstr "Identitet"
 
-#: plugins/wifi/OtherNetwork.qml:752
+#: plugins/wifi/OtherNetwork.qml:779
 msgid "Username"
 msgstr "Brukernavn"
 
-#: plugins/wifi/OtherNetwork.qml:782
+#: plugins/wifi/OtherNetwork.qml:809
 msgid "Private key password"
 msgstr "Privat nøkkelpassord"
 
-#: plugins/wifi/OtherNetwork.qml:855
+#: plugins/wifi/OtherNetwork.qml:883
 msgid "Remember password"
 msgstr "Husk passord"
 
@@ -3316,11 +3476,6 @@ msgid "timezone"
 msgstr "tidssone"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
-#: plugin-strings.generated.js:326
-msgid "USB"
-msgstr "USB"
-
-#. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:328
 msgid "usb"
 msgstr "usb"
@@ -3381,6 +3536,12 @@ msgstr "WiFi"
 msgid "hidden"
 msgstr "skjult"
 
+#~ msgid "On large screens:"
+#~ msgstr "På store skjermer:"
+
+#~ msgid "Custom Ringtone"
+#~ msgstr "Selvvalgt ringetone"
+
 #~ msgid "About"
 #~ msgstr "Om"
 
@@ -3432,9 +3593,6 @@ msgstr "skjult"
 
 #~ msgid "New APN"
 #~ msgstr "Nytt internett-tilknytningspunkt"
-
-#~ msgid "Used for:"
-#~ msgstr "Brukt til:"
 
 #~ msgid "Internet and MMS"
 #~ msgstr "Internett og MMS"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-10-08 19:50+0000\n"
+"POT-Creation-Date: 2025-07-30 16:50+0000\n"
 "PO-Revision-Date: 2025-07-17 00:37+0000\n"
 "Last-Translator: \"Alioc.\" <hit.177411245@gmail.com>\n"
 "Language-Team: Chinese (Simplified Han script) <https://hosted.weblate.org/"
@@ -80,8 +80,8 @@ msgstr ""
 #: plugins/about/PageComponent.qml:127 plugins/bluetooth/DevicePage.qml:73
 #: plugins/bluetooth/DevicePage.qml:82 plugins/bluetooth/DevicePage.qml:110
 #: plugins/printing/printer-sub-pages/Status.qml:50
-#: plugins/wifi/OtherNetwork.qml:316 plugins/wifi/OtherNetwork.qml:455
-#: plugins/wifi/OtherNetwork.qml:572 plugins/wifi/certhandler.cpp:105
+#: plugins/wifi/OtherNetwork.qml:342 plugins/wifi/OtherNetwork.qml:482
+#: plugins/wifi/OtherNetwork.qml:599 plugins/wifi/certhandler.cpp:105
 #: plugins/wifi/certhandler.cpp:140 plugins/wifi/certhandler.cpp:192
 #: plugins/wifi/certhandler.cpp:224 plugins/wifi/certhandler.cpp:289
 #: plugins/wifi/certhandler.cpp:318
@@ -273,7 +273,7 @@ msgstr "未知标题"
 #: plugins/security-privacy/LockSecurity.qml:364
 #: plugins/security-privacy/SimPin.qml:178
 #: plugins/security-privacy/SimPin.qml:317 plugins/time-date/TimePicker.qml:76
-#: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:887
+#: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:915
 msgid "Cancel"
 msgstr "取消"
 
@@ -485,8 +485,8 @@ msgid "Wi-Fi"
 msgstr "Wi-Fi"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
-#: plugins/battery/PageComponent.qml:433 plugins/bluetooth/PageComponent.qml:33
-#: plugins/bluetooth/PageComponent.qml:235 plugin-strings.generated.js:76
+#: plugins/battery/PageComponent.qml:433 plugins/bluetooth/PageComponent.qml:35
+#: plugins/bluetooth/PageComponent.qml:258 plugin-strings.generated.js:76
 msgid "Bluetooth"
 msgstr "蓝牙"
 
@@ -552,15 +552,15 @@ msgstr "请确认'%1'显示的 PIN 码与这个一样"
 msgid "Confirm PIN"
 msgstr "确认 PIN 码"
 
-#: plugins/bluetooth/DevicePage.qml:37 plugins/bluetooth/PageComponent.qml:290
-#: plugins/brightness/PageComponent.qml:161
+#: plugins/bluetooth/DevicePage.qml:37 plugins/bluetooth/PageComponent.qml:304
+#: plugins/brightness/PageComponent.qml:175
 #: plugins/brightness/WifiDisplays.qml:140
 #: plugins/brightness/WifiDisplays.qml:184 plugins/wifi/AccessPoint.qml:51
 #: plugins/wifi/StandardMenuItem.qml:31
 msgid "Connected"
 msgstr "已连接"
 
-#: plugins/bluetooth/DevicePage.qml:38 plugins/bluetooth/PageComponent.qml:290
+#: plugins/bluetooth/DevicePage.qml:38 plugins/bluetooth/PageComponent.qml:304
 msgid "Connecting…"
 msgstr "正在连接…"
 
@@ -568,7 +568,7 @@ msgstr "正在连接…"
 msgid "Disconnecting…"
 msgstr "断开连接…"
 
-#: plugins/bluetooth/DevicePage.qml:40 plugins/bluetooth/PageComponent.qml:290
+#: plugins/bluetooth/DevicePage.qml:40 plugins/bluetooth/PageComponent.qml:304
 msgid "Disconnected"
 msgstr "已断开"
 
@@ -658,7 +658,7 @@ msgstr "差"
 
 #: plugins/bluetooth/DevicePage.qml:106
 #: plugins/printing/printer-sub-pages/Status.qml:61
-#: plugins/wifi/NetworkDetails.qml:59
+#: plugins/wifi/NetworkDetails.qml:59 plugins/wifi/NetworkDetailsBrief.qml:55
 msgid "Name"
 msgstr "名称"
 
@@ -688,7 +688,7 @@ msgstr "当检测到时自动连接:"
 msgid "Disconnect"
 msgstr "断开"
 
-#: plugins/bluetooth/DevicePage.qml:154 plugins/wifi/OtherNetwork.qml:903
+#: plugins/bluetooth/DevicePage.qml:154 plugins/wifi/OtherNetwork.qml:931
 msgid "Connect"
 msgstr "连接"
 
@@ -703,32 +703,31 @@ msgstr "忘记此设备"
 msgid "Please enter the following PIN on %1 and press “Enter” on the keyboard:"
 msgstr "请输入以下 %1 中的 PIN 码并按下键盘上的“Enter”键："
 
-#: plugins/bluetooth/PageComponent.qml:252
+#: plugins/bluetooth/PageComponent.qml:275
 msgid "Discoverable"
 msgstr "可发现的"
 
-#: plugins/bluetooth/PageComponent.qml:252
+#: plugins/bluetooth/PageComponent.qml:275
 msgid "Not discoverable"
 msgstr "不可被发现"
 
-#: plugins/bluetooth/PageComponent.qml:260
-#: plugins/bluetooth/PageComponent.qml:318
-msgid "Searching…"
-msgstr "搜索中…"
-
-#: plugins/bluetooth/PageComponent.qml:269
+#: plugins/bluetooth/PageComponent.qml:283
 msgid "Paired devices:"
 msgstr "已配对设备："
 
-#: plugins/bluetooth/PageComponent.qml:308
+#: plugins/bluetooth/PageComponent.qml:322
 msgid "Connect another device:"
 msgstr "连接另一个设备："
 
-#: plugins/bluetooth/PageComponent.qml:308
+#: plugins/bluetooth/PageComponent.qml:322
 msgid "Connect a device:"
 msgstr "连接一个设备:"
 
-#: plugins/bluetooth/PageComponent.qml:351
+#: plugins/bluetooth/PageComponent.qml:332
+msgid "Searching…"
+msgstr "搜索中…"
+
+#: plugins/bluetooth/PageComponent.qml:365
 msgid "None detected"
 msgstr "侦测不到任何设备"
 
@@ -755,31 +754,36 @@ msgstr "亮度和显示"
 msgid "Brightness"
 msgstr "亮度"
 
-#: plugins/brightness/PageComponent.qml:77
+#: plugins/brightness/PageComponent.qml:88
 msgid "Display brightness:"
 msgstr "亮度："
 
-#: plugins/brightness/PageComponent.qml:115
+#: plugins/brightness/PageComponent.qml:126
 msgid "Adjust automatically"
 msgstr "自动调节"
 
-#: plugins/brightness/PageComponent.qml:130
+#: plugins/brightness/PageComponent.qml:141
 msgid "Brightens and dims the display to suit the surroundings."
 msgstr "显示适合周围环境的亮度和暗度。"
 
-#: plugins/brightness/PageComponent.qml:137
+#: plugins/brightness/PageComponent.qml:148
 msgid "Display:"
 msgstr "显示："
 
-#: plugins/brightness/PageComponent.qml:143
+#: plugins/brightness/PageComponent.qml:154
 msgid "External display"
 msgstr "外部显示"
 
-#: plugins/brightness/PageComponent.qml:160
+#: plugins/brightness/PageComponent.qml:171
 msgid "Wireless display"
 msgstr "无线显示"
 
-#: plugins/brightness/PageComponent.qml:161
+#: plugins/brightness/PageComponent.qml:174
+#: plugins/hotspot/PageComponent.qml:155
+msgid "Wi-Fi is off"
+msgstr "Wi-Fi 热点已关闭"
+
+#: plugins/brightness/PageComponent.qml:175
 #: plugins/brightness/WifiDisplays.qml:140
 #: plugins/brightness/WifiDisplays.qml:184
 msgid "Not connected"
@@ -868,7 +872,7 @@ msgid "Require a password (recommended)"
 msgstr "需要密码（推荐）"
 
 #: plugins/hotspot/HotspotSetup.qml:197 plugins/wifi/NetworkDetails.qml:87
-#: plugins/wifi/OtherNetwork.qml:819
+#: plugins/wifi/NetworkDetailsBrief.qml:76 plugins/wifi/OtherNetwork.qml:847
 msgid "Show password"
 msgstr "显示密码"
 
@@ -916,10 +920,6 @@ msgstr "修改密码设置…"
 msgid "Set Up Hotspot…"
 msgstr "设置热点…"
 
-#: plugins/hotspot/PageComponent.qml:155
-msgid "Wi-Fi is off"
-msgstr "Wi-Fi 热点已关闭"
-
 #: plugins/hotspot/PageComponent.qml:156
 msgid "In order to create a hotspot, you need to turn Wi-Fi on."
 msgstr "为了创建一个热点，您需要打开 Wifi。"
@@ -943,7 +943,7 @@ msgid "Confirm"
 msgstr "确认"
 
 #: plugins/language/KeyboardLayouts.qml:29
-#: plugins/language/PageComponent.qml:163
+#: plugins/language/PageComponent.qml:170
 msgid "Keyboard layouts"
 msgstr "键盘布局"
 
@@ -960,109 +960,109 @@ msgstr "所有可用的布局："
 msgid "Language & Text"
 msgstr "语言和文字"
 
-#: plugins/language/PageComponent.qml:134
+#: plugins/language/PageComponent.qml:141
 msgid "Display language…"
 msgstr "显示语言…"
 
-#: plugins/language/PageComponent.qml:150
+#: plugins/language/PageComponent.qml:157
 msgid "Enable on-screen keyboard"
 msgstr "开启屏幕键盘"
 
-#: plugins/language/PageComponent.qml:162
+#: plugins/language/PageComponent.qml:169
 msgid "On-screen keyboard"
 msgstr "屏幕键盘"
 
-#: plugins/language/PageComponent.qml:173
+#: plugins/language/PageComponent.qml:180
 msgid "External keyboard"
 msgstr "外部键盘"
 
-#: plugins/language/PageComponent.qml:184
+#: plugins/language/PageComponent.qml:191
 msgid "Ambiance"
 msgstr "氛围"
 
-#: plugins/language/PageComponent.qml:185
+#: plugins/language/PageComponent.qml:192
 msgid "Suru Dark"
 msgstr "暗色"
 
-#: plugins/language/PageComponent.qml:186
+#: plugins/language/PageComponent.qml:193
 msgid "Suru Black"
 msgstr "黑色"
 
-#: plugins/language/PageComponent.qml:187
+#: plugins/language/PageComponent.qml:194
 msgid "Just White"
 msgstr "全白色"
 
-#: plugins/language/PageComponent.qml:188
+#: plugins/language/PageComponent.qml:195
 msgid "Just Black"
 msgstr "全黑色"
 
-#: plugins/language/PageComponent.qml:189
+#: plugins/language/PageComponent.qml:196
 msgid "Just Grey"
 msgstr "全灰色"
 
-#: plugins/language/PageComponent.qml:190
+#: plugins/language/PageComponent.qml:197
 msgid "Bordered White"
 msgstr "带边框白色"
 
-#: plugins/language/PageComponent.qml:191
+#: plugins/language/PageComponent.qml:198
 msgid "Bordered Black"
 msgstr "带边框黑色"
 
-#: plugins/language/PageComponent.qml:192
+#: plugins/language/PageComponent.qml:199
 msgid "Bordered Grey"
 msgstr "带边框灰色"
 
-#: plugins/language/PageComponent.qml:195
+#: plugins/language/PageComponent.qml:202
 msgid "On-screen keyboard theme"
 msgstr "屏幕键盘主题"
 
-#: plugins/language/PageComponent.qml:196
+#: plugins/language/PageComponent.qml:203
 msgid "Keyboard theme"
 msgstr "键盘主题"
 
-#: plugins/language/PageComponent.qml:209
-#: plugins/language/PageComponent.qml:218 plugins/language/SpellChecking.qml:29
+#: plugins/language/PageComponent.qml:216
+#: plugins/language/PageComponent.qml:225 plugins/language/SpellChecking.qml:29
 #: plugins/language/SpellChecking.qml:45
 msgid "Spell checking"
 msgstr "拼写检查"
 
-#: plugins/language/PageComponent.qml:229
+#: plugins/language/PageComponent.qml:236
 msgid "Auto correction"
 msgstr "自动纠错"
 
-#: plugins/language/PageComponent.qml:240
+#: plugins/language/PageComponent.qml:247
 msgid "Word suggestions"
 msgstr "词语建议"
 
-#: plugins/language/PageComponent.qml:254
+#: plugins/language/PageComponent.qml:261
 msgid "Auto capitalization"
 msgstr "自动大写"
 
-#: plugins/language/PageComponent.qml:265
+#: plugins/language/PageComponent.qml:272
 msgid "Turns on Shift to capitalize the first letter of each sentence."
 msgstr "打开按Shift键将每个句子的首字母转换成大写的功能。"
 
-#: plugins/language/PageComponent.qml:272
+#: plugins/language/PageComponent.qml:279
 msgid "Auto punctuation"
 msgstr "自动标点"
 
-#: plugins/language/PageComponent.qml:284
+#: plugins/language/PageComponent.qml:291
 msgid "Inserts a period when you tap Space twice."
 msgstr "双击空格键自动输入逗号。"
 
-#: plugins/language/PageComponent.qml:291
+#: plugins/language/PageComponent.qml:298
 msgid "Key magnifier"
 msgstr "按键放大器"
 
-#: plugins/language/PageComponent.qml:302 plugins/sound/PageComponent.qml:266
+#: plugins/language/PageComponent.qml:309 plugins/sound/PageComponent.qml:330
 msgid "Keyboard sound"
 msgstr "按键音"
 
-#: plugins/language/PageComponent.qml:313
+#: plugins/language/PageComponent.qml:320
 msgid "Keyboard vibration"
 msgstr "按键振动"
 
-#: plugins/language/PageComponent.qml:324
+#: plugins/language/PageComponent.qml:331
 msgid "Keyboard opacity"
 msgstr "键盘透明度"
 
@@ -1091,33 +1091,38 @@ msgid "All languages available:"
 msgstr "所有可用的语言："
 
 #. TRANSLATORS: This is a keyword or name for the launcher plugin which is used while searching
-#: plugins/launcher/PageComponent.qml:31 plugin-strings.generated.js:170
+#: plugins/launcher/PageComponent.qml:32 plugin-strings.generated.js:170
 msgid "Desktop & Launcher"
 msgstr "桌面 & 启动器"
 
-#: plugins/launcher/PageComponent.qml:65
-msgid "On large screens:"
-msgstr "大屏幕："
+#: plugins/launcher/PageComponent.qml:67
+msgid "On desktop mode:"
+msgstr ""
 
-#: plugins/launcher/PageComponent.qml:73
+#: plugins/launcher/PageComponent.qml:75
 msgid "Enable workspaces"
 msgstr "启用工作区"
 
-#: plugins/launcher/PageComponent.qml:74
+#: plugins/launcher/PageComponent.qml:76
 msgid "Support for multiple virtual workspaces"
 msgstr "支持多个虚拟工作区"
 
-#: plugins/launcher/PageComponent.qml:87
+#: plugins/launcher/PageComponent.qml:90
 msgid "Always show the launcher"
 msgstr "总是显示启动器"
 
-#: plugins/launcher/PageComponent.qml:88
+#: plugins/launcher/PageComponent.qml:91
 msgid "Videos and full-screen games may hide it temporarily."
 msgstr "视频和全屏游戏可能会暂时隐藏它。"
 
-#: plugins/launcher/PageComponent.qml:99
+#: plugins/launcher/PageComponent.qml:108
 msgid "Icon size:"
 msgstr "图标大小:"
+
+#: plugins/launcher/PageComponent.qml:163 plugins/reset/PageComponent.qml:76
+#: plugins/reset/ResetLauncherHome.qml:44
+msgid "Reset Launcher"
+msgstr "重置启动器"
 
 #: plugins/mouse/Connected.qml:62 plugins/mouse/Connected.qml:228
 msgid "Cursor speed:"
@@ -1408,7 +1413,7 @@ msgstr "可选"
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
 #: plugins/security-privacy/Location.qml:34
-#: plugins/security-privacy/PageComponent.qml:207
+#: plugins/security-privacy/PageComponent.qml:203
 msgid "Location"
 msgstr "位置"
 
@@ -1591,10 +1596,6 @@ msgstr "删除并重置所有信息"
 msgid "Reset device"
 msgstr "重置设备"
 
-#: plugins/reset/PageComponent.qml:76 plugins/reset/ResetLauncherHome.qml:44
-msgid "Reset Launcher"
-msgstr "重置启动器"
-
 #: plugins/reset/PageComponent.qml:84 plugins/reset/ResetLauncherHome.qml:40
 msgid "The Launcher will be returned to its original contents."
 msgstr "启动器会恢复到它的初始内容。"
@@ -1617,93 +1618,135 @@ msgstr "删除并重置全部"
 msgid "Reset all system settings"
 msgstr "重置全部系统设置"
 
-#: plugins/sound/PageComponent.qml:76
-msgid "Silent Mode"
-msgstr "静音模式"
+#: plugins/security-privacy/AppAccess.qml:29
+#: plugins/security-privacy/PageComponent.qml:222
+msgid "App permissions"
+msgstr "应用权限"
 
-#: plugins/sound/PageComponent.qml:100
-msgid "Ringer volume:"
-msgstr "铃声音量："
+#: plugins/security-privacy/AppAccess.qml:69
+msgid "Apps that you have granted access to:"
+msgstr "已通过授权访问的应用程序："
 
-#: plugins/sound/PageComponent.qml:142
-msgid "High volume can damage your hearing."
-msgstr "音量大会损伤您的听力。"
+#: plugins/security-privacy/AppAccess.qml:102
+#, qt-format
+msgid "%1/%2"
+msgstr "%1/%2"
 
-#: plugins/sound/PageComponent.qml:150
-msgid "Phone calls:"
-msgstr "通话记录："
+#: plugins/security-privacy/AppAccess.qml:103
+msgid "0"
+msgstr "0"
 
-#: plugins/sound/PageComponent.qml:154 plugins/sound/PageComponent.qml:160
-msgid "Ringtone"
-msgstr "铃声"
+#: plugins/security-privacy/AppAccess.qml:118
+msgid "Apps may also request access to online accounts."
+msgstr "应用程序也可以请求访问在线账户。"
 
-#: plugins/sound/PageComponent.qml:178
-msgid "Vibrate on ring"
-msgstr "响铃时震动"
+#: plugins/security-privacy/AppAccess.qml:123
+msgid "Online Accounts…"
+msgstr "在线账户…"
 
-#: plugins/sound/PageComponent.qml:192 plugins/sound/PageComponent.qml:257
-msgid "Vibrate in Silent Mode"
-msgstr "静音模式开启振动"
+#: plugins/security-privacy/Encryption.qml:33
+#: plugins/security-privacy/PageComponent.qml:157
+msgid "Encryption (Experimental)"
+msgstr ""
 
-#: plugins/sound/PageComponent.qml:205
-msgid "Dialpad tones"
-msgstr "拨号音"
+#: plugins/security-privacy/Encryption.qml:57
+msgid "Setup failed, please try again later."
+msgstr ""
 
-#: plugins/sound/PageComponent.qml:214
-msgid "Messages:"
-msgstr "信息："
+#: plugins/security-privacy/Encryption.qml:59
+msgid ""
+"Storage is low. Please make available space by removing unnecessary files "
+"and try again."
+msgstr ""
 
-#: plugins/sound/PageComponent.qml:220 plugins/sound/PageComponent.qml:226
-msgid "Message sound"
-msgstr "短信提示音"
+#: plugins/security-privacy/Encryption.qml:61
+msgid "Encryption failed. Please try again later."
+msgstr ""
 
-#: plugins/sound/PageComponent.qml:243
-msgid "Vibrate with message sound"
-msgstr "短信提示音并震动"
+#: plugins/security-privacy/Encryption.qml:63
+msgid ""
+"Migration failed. Please make available space by removing old files and try "
+"again."
+msgstr ""
 
-#: plugins/sound/PageComponent.qml:262
-msgid "Other sounds:"
-msgstr "其他提示音："
+#: plugins/security-privacy/Encryption.qml:65
+msgid ""
+"Disabling autologin failed. Please report this incident to the developers."
+msgstr ""
 
-#: plugins/sound/PageComponent.qml:285
-msgid "Lock sound"
-msgstr "锁屏提示音"
+#: plugins/security-privacy/Encryption.qml:67
+msgid ""
+"Cleanup failed. This might indicate that migration has succeeded. Please "
+"reboot the device."
+msgstr ""
 
-#: plugins/sound/PageComponent.qml:299
-msgid "Other vibrations"
-msgstr "其它振动"
+#: plugins/security-privacy/Encryption.qml:69
+msgid "Ending phase failed. Please reboot the device manually."
+msgstr ""
 
-#: plugins/sound/SoundsList.qml:132
-msgid "Custom message sound"
-msgstr "自定义短信提示音"
+#: plugins/security-privacy/Encryption.qml:72 plugins/wifi/Common.qml:36
+msgid "Unknown error"
+msgstr "未知错误"
 
-#: plugins/sound/SoundsList.qml:132
-msgid "Custom Ringtone"
-msgstr "自定义铃声"
+#: plugins/security-privacy/Encryption.qml:82
+msgid "Error"
+msgstr ""
 
-#: plugins/sound/SoundsList.qml:213
-msgid "Choose from"
-msgstr "选择"
+#: plugins/security-privacy/Encryption.qml:98
+msgid "Encryption"
+msgstr "加密"
 
-#: plugins/security-privacy/securityprivacy.cpp:404
-msgid "Incorrect passcode. Try again."
-msgstr "不正确的密码。再试一次。"
+#: plugins/security-privacy/Encryption.qml:99
+msgid "Encrypting device, please don't close this window."
+msgstr ""
 
-#: plugins/security-privacy/securityprivacy.cpp:406
-msgid "Incorrect passphrase. Try again."
-msgstr "不正确的口令密语。再试一次。"
+#: plugins/security-privacy/Encryption.qml:100
+msgid "Please enter your PIN or password to continue"
+msgstr ""
 
-#: plugins/security-privacy/securityprivacy.cpp:409
-msgid "Could not set security mode"
-msgstr "无法设置安全模式"
+#: plugins/security-privacy/Encryption.qml:124
+#, fuzzy
+#| msgid "Show password"
+msgid "PIN or password"
+msgstr "显示密码"
 
-#: plugins/security-privacy/securityprivacy.cpp:432
-msgid "Could not set security display hint"
-msgstr "无法设置安全提示"
+#: plugins/security-privacy/Encryption.qml:182
+msgid "About encryption on your device:"
+msgstr ""
 
-#: plugins/security-privacy/securityprivacy.cpp:446
-msgid "Authentication token manipulation error"
-msgstr "认证令牌操作错误"
+#: plugins/security-privacy/Encryption.qml:187
+#, fuzzy
+#| msgid ""
+#| "Encryption protects against access to phone data when the phone is "
+#| "connected to a PC or other device."
+msgid ""
+"• Encryption protects against access to phone data when the phone is "
+"connected to a PC or other device."
+msgstr "加密措施可在手机连接到电脑或其他设备时，防止未经授权的数据访问。"
+
+#: plugins/security-privacy/Encryption.qml:194
+msgid ""
+"• This device generation doesn't support encryption and container "
+"technologies with user data access at the same time. "
+msgstr ""
+
+#: plugins/security-privacy/Encryption.qml:202
+msgid ""
+"• Data will be migrated to encrypted storage. The device needs some free "
+"space for this migration. "
+msgstr ""
+
+#: plugins/security-privacy/Encryption.qml:210
+#, fuzzy
+#| msgid "Encryption"
+msgid "Encrypt device"
+msgstr "加密"
+
+#: plugins/security-privacy/Encryption.qml:223
+#, fuzzy
+#| msgid "Encryption"
+msgid "Encryption is enabled."
+msgstr "加密"
 
 #: plugins/security-privacy/Location.qml:96
 msgid "Let the device detect your location:"
@@ -1801,115 +1844,6 @@ msgstr "允许应用程序访问位置："
 msgid "None requested"
 msgstr "无要求"
 
-#: plugins/security-privacy/PincodePrompts.qml:12
-#: plugins/security-privacy/PincodePrompts.qml:17
-msgid "Digits passcode"
-msgstr "数字密码"
-
-#: plugins/security-privacy/PincodePrompts.qml:29
-msgid "edit"
-msgstr "编辑"
-
-#: plugins/security-privacy/PincodePrompts.qml:55
-msgid "Keyboard prompt"
-msgstr "键盘提示"
-
-#: plugins/security-privacy/PincodePrompts.qml:55
-msgid "Default keyboard input"
-msgstr "默认键盘输入"
-
-#: plugins/security-privacy/PincodePrompts.qml:56
-msgid "Circle pattern"
-msgstr "圆圈图案"
-
-#: plugins/security-privacy/PincodePrompts.qml:56
-msgid "Click or swipe on digits to unlock"
-msgstr "点击或滑动数字以解锁"
-
-#: plugins/security-privacy/PincodePrompts.qml:78
-msgid "Select pin code prompt:"
-msgstr "选择数字密码提示："
-
-#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
-#: plugins/security-privacy/PageComponent.qml:38
-#: plugin-strings.generated.js:274
-msgid "Security & Privacy"
-msgstr "安全和隐私"
-
-#: plugins/security-privacy/PageComponent.qml:124
-#: plugins/wifi/OtherNetwork.qml:305
-msgid "Security"
-msgstr "安全"
-
-#: plugins/security-privacy/PageComponent.qml:130
-#: plugins/security-privacy/PhoneLocking.qml:32
-msgid "Locking and unlocking"
-msgstr "锁定和解锁"
-
-#: plugins/security-privacy/PageComponent.qml:140
-#: plugins/security-privacy/SimPin.qml:36
-#: plugins/security-privacy/SimPin.qml:397
-msgid "SIM PIN"
-msgstr "SIM 卡 PIN 码"
-
-#: plugins/security-privacy/PageComponent.qml:143
-#: plugins/security-privacy/PageComponent.qml:215
-msgid "On"
-msgstr "开启"
-
-#: plugins/security-privacy/PageComponent.qml:147
-#: plugins/security-privacy/PageComponent.qml:215
-msgid "Off"
-msgstr "关闭"
-
-#: plugins/security-privacy/PageComponent.qml:154
-msgid "Encryption"
-msgstr "加密"
-
-#: plugins/security-privacy/PageComponent.qml:164
-msgid ""
-"Encryption protects against access to phone data when the phone is connected "
-"to a PC or other device."
-msgstr "加密措施可在手机连接到电脑或其他设备时，防止未经授权的数据访问。"
-
-#: plugins/security-privacy/PageComponent.qml:169
-msgid "Privacy"
-msgstr "隐私设置"
-
-#: plugins/security-privacy/PageComponent.qml:173
-msgid "Stats on welcome screen"
-msgstr "欢迎界面上显示统计数据"
-
-#: plugins/security-privacy/PageComponent.qml:183
-msgid "Messages on welcome screen"
-msgstr "欢迎界面上显示消息"
-
-#: plugins/security-privacy/PageComponent.qml:226
-#: plugins/security-privacy/AppAccess.qml:29
-msgid "App permissions"
-msgstr "应用权限"
-
-#: plugins/security-privacy/AppAccess.qml:69
-msgid "Apps that you have granted access to:"
-msgstr "已通过授权访问的应用程序："
-
-#: plugins/security-privacy/AppAccess.qml:102
-#, qt-format
-msgid "%1/%2"
-msgstr "%1/%2"
-
-#: plugins/security-privacy/AppAccess.qml:103
-msgid "0"
-msgstr "0"
-
-#: plugins/security-privacy/AppAccess.qml:118
-msgid "Apps may also request access to online accounts."
-msgstr "应用程序也可以请求访问在线账户。"
-
-#: plugins/security-privacy/AppAccess.qml:123
-msgid "Online Accounts…"
-msgstr "在线账户…"
-
 #: plugins/security-privacy/LockSecurity.qml:136
 #: plugins/security-privacy/LockSecurity.qml:515
 msgid "Change passcode…"
@@ -2005,9 +1939,116 @@ msgstr "只可在密码或口令密语解锁方法中使用指纹"
 msgid "Fingerprint ID"
 msgstr "指纹 ID"
 
-#: plugins/security-privacy/here-terms.qml:24
-msgid "Nokia HERE"
-msgstr "诺基亚 HERE"
+#. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
+#: plugins/security-privacy/PageComponent.qml:39
+#: plugin-strings.generated.js:274
+msgid "Security & Privacy"
+msgstr "安全和隐私"
+
+#: plugins/security-privacy/PageComponent.qml:125
+#: plugins/wifi/OtherNetwork.qml:331
+msgid "Security"
+msgstr "安全"
+
+#: plugins/security-privacy/PageComponent.qml:131
+#: plugins/security-privacy/PhoneLocking.qml:32
+msgid "Locking and unlocking"
+msgstr "锁定和解锁"
+
+#: plugins/security-privacy/PageComponent.qml:141
+#: plugins/security-privacy/SimPin.qml:36
+#: plugins/security-privacy/SimPin.qml:397
+msgid "SIM PIN"
+msgstr "SIM 卡 PIN 码"
+
+#: plugins/security-privacy/PageComponent.qml:144
+#: plugins/security-privacy/PageComponent.qml:158
+#: plugins/security-privacy/PageComponent.qml:211
+msgid "On"
+msgstr "开启"
+
+#: plugins/security-privacy/PageComponent.qml:148
+#: plugins/security-privacy/PageComponent.qml:158
+#: plugins/security-privacy/PageComponent.qml:211
+msgid "Off"
+msgstr "关闭"
+
+#: plugins/security-privacy/PageComponent.qml:165
+msgid "Privacy"
+msgstr "隐私设置"
+
+#: plugins/security-privacy/PageComponent.qml:169
+msgid "Stats on welcome screen"
+msgstr "欢迎界面上显示统计数据"
+
+#: plugins/security-privacy/PageComponent.qml:179
+msgid "Messages on welcome screen"
+msgstr "欢迎界面上显示消息"
+
+#: plugins/security-privacy/PhoneLocking.qml:61
+msgid "Passcode"
+msgstr "密码"
+
+#: plugins/security-privacy/PhoneLocking.qml:62
+msgid "Passphrase"
+msgstr "口令"
+
+#: plugins/security-privacy/PhoneLocking.qml:127
+msgid "Sleep locks immediately"
+msgstr "休眠立即锁定"
+
+#: plugins/security-privacy/PhoneLocking.qml:133
+msgid "When locked:"
+msgstr "当锁定时："
+
+#: plugins/security-privacy/PhoneLocking.qml:139
+msgid "Allow Launcher"
+msgstr "允许启动器"
+
+#: plugins/security-privacy/PhoneLocking.qml:153
+msgid "Allow quick settings"
+msgstr "允许快速设置"
+
+#: plugins/security-privacy/PhoneLocking.qml:167
+msgid "Hide notifications content"
+msgstr "隐藏通知内容"
+
+#: plugins/security-privacy/PhoneLocking.qml:182
+msgid "Turn on lock security to restrict access when the device is locked."
+msgstr "手机屏幕关闭时，开启锁屏限制。"
+
+#: plugins/security-privacy/PhoneLocking.qml:183
+msgid "Other apps and functions will prompt you to unlock."
+msgstr "其他应用程序和功能会提示你进行解锁。"
+
+#: plugins/security-privacy/PincodePrompts.qml:12
+#: plugins/security-privacy/PincodePrompts.qml:17
+msgid "Digits passcode"
+msgstr "数字密码"
+
+#: plugins/security-privacy/PincodePrompts.qml:29
+msgid "edit"
+msgstr "编辑"
+
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Keyboard prompt"
+msgstr "键盘提示"
+
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Default keyboard input"
+msgstr "默认键盘输入"
+
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Circle pattern"
+msgstr "圆圈图案"
+
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Click or swipe on digits to unlock"
+msgstr "点击或滑动数字以解锁"
+
+#: plugins/security-privacy/PincodePrompts.qml:78
+msgid "Select pin code prompt:"
+msgstr "选择数字密码提示："
 
 #: plugins/security-privacy/SimPin.qml:47
 msgid "Change SIM PIN"
@@ -2094,41 +2135,115 @@ msgstr ""
 msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
 msgstr "多次输入错误的PIN码可能使SIM卡永久锁定。"
 
-#: plugins/security-privacy/PhoneLocking.qml:61
-msgid "Passcode"
-msgstr "密码"
+#: plugins/security-privacy/here-terms.qml:24
+msgid "Nokia HERE"
+msgstr "诺基亚 HERE"
 
-#: plugins/security-privacy/PhoneLocking.qml:62
-msgid "Passphrase"
-msgstr "口令"
+#: plugins/security-privacy/securityprivacy.cpp:419
+msgid "Incorrect passcode. Try again."
+msgstr "不正确的密码。再试一次。"
 
-#: plugins/security-privacy/PhoneLocking.qml:127
-msgid "Sleep locks immediately"
-msgstr "休眠立即锁定"
+#: plugins/security-privacy/securityprivacy.cpp:421
+msgid "Incorrect passphrase. Try again."
+msgstr "不正确的口令密语。再试一次。"
 
-#: plugins/security-privacy/PhoneLocking.qml:133
-msgid "When locked:"
-msgstr "当锁定时："
+#: plugins/security-privacy/securityprivacy.cpp:424
+msgid "Could not set security mode"
+msgstr "无法设置安全模式"
 
-#: plugins/security-privacy/PhoneLocking.qml:139
-msgid "Allow Launcher"
-msgstr "允许启动器"
+#: plugins/security-privacy/securityprivacy.cpp:447
+msgid "Could not set security display hint"
+msgstr "无法设置安全提示"
 
-#: plugins/security-privacy/PhoneLocking.qml:153
-msgid "Allow quick settings"
-msgstr "允许快速设置"
+#: plugins/security-privacy/securityprivacy.cpp:461
+msgid "Authentication token manipulation error"
+msgstr "认证令牌操作错误"
 
-#: plugins/security-privacy/PhoneLocking.qml:167
-msgid "Hide notifications content"
-msgstr "隐藏通知内容"
+#: plugins/sound/PageComponent.qml:95
+msgid "Silent Mode"
+msgstr "静音模式"
 
-#: plugins/security-privacy/PhoneLocking.qml:182
-msgid "Turn on lock security to restrict access when the device is locked."
-msgstr "手机屏幕关闭时，开启锁屏限制。"
+#: plugins/sound/PageComponent.qml:119
+msgid "Ringer volume:"
+msgstr "铃声音量："
 
-#: plugins/security-privacy/PhoneLocking.qml:183
-msgid "Other apps and functions will prompt you to unlock."
-msgstr "其他应用程序和功能会提示你进行解锁。"
+#: plugins/sound/PageComponent.qml:161
+msgid "High volume can damage your hearing."
+msgstr "音量大会损伤您的听力。"
+
+#: plugins/sound/PageComponent.qml:169
+msgid "Phone calls:"
+msgstr "通话记录："
+
+#: plugins/sound/PageComponent.qml:174 plugins/sound/PageComponent.qml:180
+msgid "Ringtone"
+msgstr "铃声"
+
+#: plugins/sound/PageComponent.qml:204
+msgid "Vibrate on ring"
+msgstr "响铃时震动"
+
+#: plugins/sound/PageComponent.qml:218 plugins/sound/PageComponent.qml:293
+msgid "Vibrate in Silent Mode"
+msgstr "静音模式开启振动"
+
+#: plugins/sound/PageComponent.qml:231
+msgid "Dialpad tones"
+msgstr "拨号音"
+
+#: plugins/sound/PageComponent.qml:240
+msgid "Messages:"
+msgstr "信息："
+
+#: plugins/sound/PageComponent.qml:247 plugins/sound/PageComponent.qml:254
+msgid "Message sound"
+msgstr "短信提示音"
+
+#: plugins/sound/PageComponent.qml:279
+msgid "Vibrate with message sound"
+msgstr "短信提示音并震动"
+
+#: plugins/sound/PageComponent.qml:298
+msgid "Calendar reminder sound:"
+msgstr ""
+
+#: plugins/sound/PageComponent.qml:305 plugins/sound/PageComponent.qml:312
+#, fuzzy
+#| msgid "Keyboard sound"
+msgid "Calendar sound"
+msgstr "按键音"
+
+#: plugins/sound/PageComponent.qml:326
+msgid "Other sounds:"
+msgstr "其他提示音："
+
+#: plugins/sound/PageComponent.qml:349
+msgid "Lock sound"
+msgstr "锁屏提示音"
+
+#: plugins/sound/PageComponent.qml:363
+msgid "Other vibrations"
+msgstr "其它振动"
+
+#: plugins/sound/SoundSelector.qml:105
+#, fuzzy
+#| msgid "Other sounds:"
+msgid "System sounds"
+msgstr "其他提示音："
+
+#: plugins/sound/SoundSelector.qml:105
+#, fuzzy
+#| msgid "Custom message sound"
+msgid "Custom sounds"
+msgstr "自定义短信提示音"
+
+#: plugins/sound/SoundSelector.qml:189
+msgid "Use the \"+\" button to import new sound"
+msgstr ""
+
+#: plugins/sound/SoundSelector.qml:289
+msgid "Choose from"
+msgstr "选择"
 
 #: plugins/time-date/ChooseTimeZone.qml:30
 msgid "Time zone"
@@ -2203,6 +2318,33 @@ msgstr "时间"
 msgid "Date"
 msgstr "日期"
 
+#. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
+#: plugins/usb/PageComponent.qml:10 plugin-strings.generated.js:326
+msgid "USB"
+msgstr ""
+
+#: plugins/usb/PageComponent.qml:30
+#, fuzzy
+#| msgid "Used for:"
+msgid "Use USB for:"
+msgstr "用于："
+
+#: plugins/usb/PageComponent.qml:34
+#, fuzzy
+#| msgid "Charging now"
+msgid "Charging only"
+msgstr "正在充电"
+
+#: plugins/usb/PageComponent.qml:35
+msgid "File transfer"
+msgstr ""
+
+#: plugins/usb/PageComponent.qml:36
+#, fuzzy
+#| msgid "tethering"
+msgid "USB tethering"
+msgstr "数据共享"
+
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugins/vpn/PageComponent.qml:31 plugin-strings.generated.js:340
 msgid "VPN"
@@ -2249,10 +2391,6 @@ msgstr "无数据可用。"
 #: plugins/wifi/CertDialog.qml:74
 msgid "Save"
 msgstr "保存"
-
-#: plugins/wifi/Common.qml:36
-msgid "Unknown error"
-msgstr "未知错误"
 
 #: plugins/wifi/Common.qml:38
 msgid "No reason given"
@@ -2371,7 +2509,7 @@ msgstr "无法找到 Wi-Fi 网络"
 msgid "A secondary connection of the base connection failed"
 msgstr "基本连接的辅助连接失败"
 
-#: plugins/wifi/NetworkDetails.qml:38
+#: plugins/wifi/NetworkDetails.qml:38 plugins/wifi/NetworkDetailsBrief.qml:33
 msgid "Network details"
 msgstr "网络详情"
 
@@ -2379,75 +2517,96 @@ msgstr "网络详情"
 msgid "Last connected"
 msgstr "最后连接"
 
-#: plugins/wifi/NetworkDetails.qml:72 plugins/wifi/OtherNetwork.qml:784
+#: plugins/wifi/NetworkDetails.qml:72 plugins/wifi/NetworkDetailsBrief.qml:61
+#: plugins/wifi/OtherNetwork.qml:811
 msgid "Password"
 msgstr "密码"
 
-#: plugins/wifi/NetworkDetails.qml:99 plugins/wifi/NetworkDetailsBrief.qml:55
+#: plugins/wifi/NetworkDetails.qml:99 plugins/wifi/NetworkDetailsBrief.qml:108
 msgid "Forget this network"
 msgstr "忘记网络"
 
-#: plugins/wifi/NetworkDetailsBrief.qml:73
+#: plugins/wifi/NetworkDetailsBrief.qml:89
 msgid "IP address"
 msgstr "IP 地址"
 
-#: plugins/wifi/OtherNetwork.qml:91
+#: plugins/wifi/NetworkDetailsBrief.qml:95
+msgid "Netmask"
+msgstr ""
+
+#: plugins/wifi/NetworkDetailsBrief.qml:101
+msgid "Gateway"
+msgstr ""
+
+#: plugins/wifi/OtherNetwork.qml:116
+#, qt-format
+msgid "%1 will be filled with the SSID of the wifi network"
+msgid_plural "Connect to %1"
+msgstr[0] ""
+
+#: plugins/wifi/OtherNetwork.qml:117
 msgid "Connect to Hidden Network"
 msgstr "连接到隐藏网络"
 
-#: plugins/wifi/OtherNetwork.qml:283
+#: plugins/wifi/OtherNetwork.qml:309
 msgid "Network name"
 msgstr "网络名称"
 
-#: plugins/wifi/OtherNetwork.qml:296
+#: plugins/wifi/OtherNetwork.qml:322
 msgid "SSID"
 msgstr "SSID"
 
-#: plugins/wifi/OtherNetwork.qml:317
+#: plugins/wifi/OtherNetwork.qml:343
 msgid "WPA & WPA2 Personal"
 msgstr "WPA 及 WPA2 个人"
 
-#: plugins/wifi/OtherNetwork.qml:318
+#: plugins/wifi/OtherNetwork.qml:344
 msgid "WPA & WPA2 Enterprise"
 msgstr "WPA 及 WPA2 企业"
 
-#: plugins/wifi/OtherNetwork.qml:319
+#: plugins/wifi/OtherNetwork.qml:345
 msgid "WEP"
 msgstr "WEP"
 
-#: plugins/wifi/OtherNetwork.qml:320
+#: plugins/wifi/OtherNetwork.qml:346
 msgid "Dynamic WEP (802.1x)"
 msgstr "动态 WEP（802.1x）"
 
-#: plugins/wifi/OtherNetwork.qml:321
+#: plugins/wifi/OtherNetwork.qml:347
 msgid "LEAP"
 msgstr "LEAP"
 
-#: plugins/wifi/OtherNetwork.qml:330
+#: plugins/wifi/OtherNetwork.qml:348
+#, fuzzy
+#| msgid "Personal"
+msgid "WPA3 Personal"
+msgstr "个人"
+
+#: plugins/wifi/OtherNetwork.qml:357
 msgid "This network is insecure!"
 msgstr "此网络不安全！"
 
-#: plugins/wifi/OtherNetwork.qml:336
+#: plugins/wifi/OtherNetwork.qml:363
 msgid "Authentication"
 msgstr "认证"
 
-#: plugins/wifi/OtherNetwork.qml:361
+#: plugins/wifi/OtherNetwork.qml:388
 msgid "Inner authentication"
 msgstr "内部验证"
 
-#: plugins/wifi/OtherNetwork.qml:394
+#: plugins/wifi/OtherNetwork.qml:421
 msgid "CA certificate"
 msgstr "CA 证书"
 
 #. TRANSLATORS: %1 is the name of a certificate file.
 #. The ellipsis indicates that the file name has been
 #. truncated to 30 characters.
-#: plugins/wifi/OtherNetwork.qml:448
+#: plugins/wifi/OtherNetwork.qml:475
 #, qt-format
 msgid "%1…"
 msgstr "%1…"
 
-#: plugins/wifi/OtherNetwork.qml:456 plugins/wifi/OtherNetwork.qml:573
+#: plugins/wifi/OtherNetwork.qml:483 plugins/wifi/OtherNetwork.qml:600
 #: plugins/wifi/certhandler.cpp:106 plugins/wifi/certhandler.cpp:141
 #: plugins/wifi/certhandler.cpp:193 plugins/wifi/certhandler.cpp:225
 #: plugins/wifi/certhandler.cpp:290 plugins/wifi/certhandler.cpp:319
@@ -2459,7 +2618,7 @@ msgstr "选择…"
 #. The organization name has been truncated, as
 #. indicated by the ellipsis. The latter position is
 #. the expiry date of the certificate.
-#: plugins/wifi/OtherNetwork.qml:463
+#: plugins/wifi/OtherNetwork.qml:490
 #, qt-format
 msgid "%1…, Exp.: %2"
 msgstr "%1…, 过期时间: %2"
@@ -2468,88 +2627,88 @@ msgstr "%1…, 过期时间: %2"
 #. the organization that has issued the certificate.
 #. The latter position is the expiry date of the
 #. certificate.
-#: plugins/wifi/OtherNetwork.qml:471
+#: plugins/wifi/OtherNetwork.qml:498
 #, qt-format
 msgid "%1, Exp.: %2"
 msgstr "%1, 过期时间: %2"
 
-#: plugins/wifi/OtherNetwork.qml:492
+#: plugins/wifi/OtherNetwork.qml:519
 msgid "Using certificates is recommended as it increases security."
 msgstr "使用证书可以提高安全性。"
 
-#: plugins/wifi/OtherNetwork.qml:510
+#: plugins/wifi/OtherNetwork.qml:537
 msgid "Client certificate"
 msgstr "客户端证书"
 
-#: plugins/wifi/OtherNetwork.qml:552
+#: plugins/wifi/OtherNetwork.qml:579
 msgid "User private key"
 msgstr "用户私钥"
 
 #. TRANSLATORS: The first position is the type of
 #. private key, second the key algorithm, and third the
 #. length of the key in bits.
-#: plugins/wifi/OtherNetwork.qml:577
+#: plugins/wifi/OtherNetwork.qml:604
 #, qt-format
 msgid "%1, %2, %3 bit"
 msgstr "%1, %2, %3 比特"
 
-#: plugins/wifi/OtherNetwork.qml:620
+#: plugins/wifi/OtherNetwork.qml:647
 msgid "Pac file"
 msgstr "Pac 文件"
 
-#: plugins/wifi/OtherNetwork.qml:670
+#: plugins/wifi/OtherNetwork.qml:697
 msgid "Pac provisioning"
 msgstr "Pac 提供"
 
-#: plugins/wifi/OtherNetwork.qml:684
+#: plugins/wifi/OtherNetwork.qml:711
 msgid "Disabled"
 msgstr "禁用"
 
-#: plugins/wifi/OtherNetwork.qml:685
+#: plugins/wifi/OtherNetwork.qml:712
 msgid "Anonymous"
 msgstr "匿名"
 
-#: plugins/wifi/OtherNetwork.qml:686
+#: plugins/wifi/OtherNetwork.qml:713
 msgid "Authenticated"
 msgstr "通过身份认证"
 
-#: plugins/wifi/OtherNetwork.qml:687
+#: plugins/wifi/OtherNetwork.qml:714
 msgid "Both"
 msgstr "两者都是"
 
-#: plugins/wifi/OtherNetwork.qml:697
+#: plugins/wifi/OtherNetwork.qml:724
 msgid "PEAP version"
 msgstr "PEAP版本"
 
-#: plugins/wifi/OtherNetwork.qml:711
+#: plugins/wifi/OtherNetwork.qml:738
 msgid "Version 0"
 msgstr "版本0"
 
-#: plugins/wifi/OtherNetwork.qml:712
+#: plugins/wifi/OtherNetwork.qml:739
 msgid "Version 1"
 msgstr "版本1"
 
-#: plugins/wifi/OtherNetwork.qml:713
+#: plugins/wifi/OtherNetwork.qml:740
 msgid "Automatic"
 msgstr "自动的"
 
-#: plugins/wifi/OtherNetwork.qml:723
+#: plugins/wifi/OtherNetwork.qml:750
 msgid "Anonymous identity"
 msgstr "匿名的身份"
 
-#: plugins/wifi/OtherNetwork.qml:750
+#: plugins/wifi/OtherNetwork.qml:777
 msgid "Identity"
 msgstr "身份"
 
-#: plugins/wifi/OtherNetwork.qml:752
+#: plugins/wifi/OtherNetwork.qml:779
 msgid "Username"
 msgstr "用户名"
 
-#: plugins/wifi/OtherNetwork.qml:782
+#: plugins/wifi/OtherNetwork.qml:809
 msgid "Private key password"
 msgstr "私钥密码"
 
-#: plugins/wifi/OtherNetwork.qml:855
+#: plugins/wifi/OtherNetwork.qml:883
 msgid "Remember password"
 msgstr "记住密码"
 
@@ -3298,11 +3457,6 @@ msgid "timezone"
 msgstr "时区"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
-#: plugin-strings.generated.js:326
-msgid "USB"
-msgstr ""
-
-#. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:328
 msgid "usb"
 msgstr ""
@@ -3367,6 +3521,12 @@ msgstr "WiFi"
 msgid "hidden"
 msgstr "隐藏"
 
+#~ msgid "On large screens:"
+#~ msgstr "大屏幕："
+
+#~ msgid "Custom Ringtone"
+#~ msgstr "自定义铃声"
+
 #~ msgid "About"
 #~ msgstr "关于"
 
@@ -3418,9 +3578,6 @@ msgstr "隐藏"
 
 #~ msgid "New APN"
 #~ msgstr "新建接入"
-
-#~ msgid "Used for:"
-#~ msgstr "用于："
 
 #~ msgid "Internet and MMS"
 #~ msgstr "互联网和彩信"
