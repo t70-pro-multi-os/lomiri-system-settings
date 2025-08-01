@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-30 16:50+0000\n"
-"PO-Revision-Date: 2025-05-05 05:36+0000\n"
+"PO-Revision-Date: 2025-08-08 18:02+0000\n"
 "Last-Translator: Heimen Stoffels <vistausss@fastmail.com>\n"
-"Language-Team: Dutch <https://hosted.weblate.org/projects/lomiri/lomiri-"
-"system-settings/nl/>\n"
+"Language-Team: Dutch <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings/nl/>\n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.12-dev\n"
+"X-Generator: Weblate 5.13-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -1110,7 +1110,7 @@ msgstr "Bureaublad en starter"
 
 #: plugins/launcher/PageComponent.qml:67
 msgid "On desktop mode:"
-msgstr ""
+msgstr "In computermodus:"
 
 #: plugins/launcher/PageComponent.qml:75
 msgid "Enable workspaces"
@@ -1670,42 +1670,50 @@ msgstr "Online-accounts…"
 #: plugins/security-privacy/Encryption.qml:33
 #: plugins/security-privacy/PageComponent.qml:157
 msgid "Encryption (Experimental)"
-msgstr ""
+msgstr "Versleuteling (experimenteel)"
 
 #: plugins/security-privacy/Encryption.qml:57
 msgid "Setup failed, please try again later."
-msgstr ""
+msgstr "Het instellen is mislukt - probeer het later opnieuw."
 
 #: plugins/security-privacy/Encryption.qml:59
 msgid ""
 "Storage is low. Please make available space by removing unnecessary files "
 "and try again."
 msgstr ""
+"Er is onvoldoende opslagruimte. Verwijder overbodige bestanden en probeer "
+"het opnieuw."
 
 #: plugins/security-privacy/Encryption.qml:61
 msgid "Encryption failed. Please try again later."
-msgstr ""
+msgstr "Het versleutelen is mislukt - probeer het later opnieuw."
 
 #: plugins/security-privacy/Encryption.qml:63
 msgid ""
 "Migration failed. Please make available space by removing old files and try "
 "again."
 msgstr ""
+"Het overzetten is mislukt. Verwijder overbodige bestanden en probeer het "
+"opnieuw."
 
 #: plugins/security-privacy/Encryption.qml:65
 msgid ""
 "Disabling autologin failed. Please report this incident to the developers."
 msgstr ""
+"Het uitschakelen van automatisch aanmelden is mislukt. Meld dit voorval aan "
+"de ontwikkelaars."
 
 #: plugins/security-privacy/Encryption.qml:67
 msgid ""
 "Cleanup failed. This might indicate that migration has succeeded. Please "
 "reboot the device."
 msgstr ""
+"Het opruimen is mislukt; dit kan betekenen dat het overzetten gelukt is. "
+"Herstart het apparaat."
 
 #: plugins/security-privacy/Encryption.qml:69
 msgid "Ending phase failed. Please reboot the device manually."
-msgstr ""
+msgstr "De laatste fase is mislukt - herstart het apparaat."
 
 #: plugins/security-privacy/Encryption.qml:72 plugins/wifi/Common.qml:36
 msgid "Unknown error"
@@ -1713,7 +1721,7 @@ msgstr "Onbekende foutmelding"
 
 #: plugins/security-privacy/Encryption.qml:82
 msgid "Error"
-msgstr ""
+msgstr "Foutmelding"
 
 #: plugins/security-privacy/Encryption.qml:98
 msgid "Encryption"
@@ -1721,57 +1729,51 @@ msgstr "Versleuteling"
 
 #: plugins/security-privacy/Encryption.qml:99
 msgid "Encrypting device, please don't close this window."
-msgstr ""
+msgstr "Bezig met versleutelen - sluit dit venster niet."
 
 #: plugins/security-privacy/Encryption.qml:100
 msgid "Please enter your PIN or password to continue"
-msgstr ""
+msgstr "Voer je pincode of wachtwoord in om door te gaan"
 
 #: plugins/security-privacy/Encryption.qml:124
-#, fuzzy
-#| msgid "Show password"
 msgid "PIN or password"
-msgstr "Wachtwoord tonen"
+msgstr "Pincode of wachtwoord"
 
 #: plugins/security-privacy/Encryption.qml:182
 msgid "About encryption on your device:"
-msgstr ""
+msgstr "Over versleuteling op dit apparaat:"
 
 #: plugins/security-privacy/Encryption.qml:187
-#, fuzzy
-#| msgid ""
-#| "Encryption protects against access to phone data when the phone is "
-#| "connected to a PC or other device."
 msgid ""
 "• Encryption protects against access to phone data when the phone is "
 "connected to a PC or other device."
 msgstr ""
-"Versleuteling beschermt je telefoongegevens tegen ongewenste toegang als je "
-"telefoon verbonden is met een pc of ander apparaat."
+"• Versleuteling beschermt je telefoongegevens tegen ongewenste toegang als "
+"je telefoon verbonden is met een pc of ander apparaat."
 
 #: plugins/security-privacy/Encryption.qml:194
 msgid ""
 "• This device generation doesn't support encryption and container "
 "technologies with user data access at the same time. "
 msgstr ""
+"• Dit apparaat biedt geen gelijktijdige ondersteuning voor versleuteling en "
+"containertechnologieën met gegevenstoegang. "
 
 #: plugins/security-privacy/Encryption.qml:202
 msgid ""
 "• Data will be migrated to encrypted storage. The device needs some free "
 "space for this migration. "
 msgstr ""
+"• Je gegevens worden overgezet naar een beveiligde opslag - hiervoor is vrij "
+"ruimte benodigd. "
 
 #: plugins/security-privacy/Encryption.qml:210
-#, fuzzy
-#| msgid "Encryption"
 msgid "Encrypt device"
-msgstr "Versleuteling"
+msgstr "Apparaat versleutelen"
 
 #: plugins/security-privacy/Encryption.qml:223
-#, fuzzy
-#| msgid "Encryption"
 msgid "Encryption is enabled."
-msgstr "Versleuteling"
+msgstr "Versleuteling is ingeschakeld."
 
 #: plugins/security-privacy/Location.qml:96
 msgid "Let the device detect your location:"
@@ -2246,13 +2248,11 @@ msgstr "Trillen en geluid afspelen"
 
 #: plugins/sound/PageComponent.qml:298
 msgid "Calendar reminder sound:"
-msgstr ""
+msgstr "Agendaherinneringsgeluid:"
 
 #: plugins/sound/PageComponent.qml:305 plugins/sound/PageComponent.qml:312
-#, fuzzy
-#| msgid "Calendar"
 msgid "Calendar sound"
-msgstr "Kalender"
+msgstr "Agendageluid"
 
 #: plugins/sound/PageComponent.qml:326
 msgid "Other sounds:"
@@ -2267,20 +2267,16 @@ msgid "Other vibrations"
 msgstr "Andere trillingen"
 
 #: plugins/sound/SoundSelector.qml:105
-#, fuzzy
-#| msgid "Other sounds:"
 msgid "System sounds"
-msgstr "Andere geluiden:"
+msgstr "Systeemgeluiden"
 
 #: plugins/sound/SoundSelector.qml:105
-#, fuzzy
-#| msgid "Custom message sound"
 msgid "Custom sounds"
-msgstr "Eigen berichtgeluid kiezen"
+msgstr "Eigen geluiden"
 
 #: plugins/sound/SoundSelector.qml:189
 msgid "Use the \"+\" button to import new sound"
-msgstr ""
+msgstr "Druk op de ‘+’-knop om een geluid toe te voegen"
 
 #: plugins/sound/SoundSelector.qml:289
 msgid "Choose from"
@@ -2363,26 +2359,20 @@ msgid "USB"
 msgstr "Usb"
 
 #: plugins/usb/PageComponent.qml:30
-#, fuzzy
-#| msgid "Used for:"
 msgid "Use USB for:"
-msgstr "Gebruiken voor:"
+msgstr "Usb-verbinding gebruiken voor:"
 
 #: plugins/usb/PageComponent.qml:34
-#, fuzzy
-#| msgid "Charging now"
 msgid "Charging only"
-msgstr "Aan het opladen"
+msgstr "Opladen"
 
 #: plugins/usb/PageComponent.qml:35
 msgid "File transfer"
-msgstr ""
+msgstr "Opladen en bestandsoverdracht"
 
 #: plugins/usb/PageComponent.qml:36
-#, fuzzy
-#| msgid "tethering"
 msgid "USB tethering"
-msgstr "tethering"
+msgstr "Usb-tethering"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugins/vpn/PageComponent.qml:31 plugin-strings.generated.js:340
@@ -2575,18 +2565,18 @@ msgstr "Ip-adres"
 
 #: plugins/wifi/NetworkDetailsBrief.qml:95
 msgid "Netmask"
-msgstr ""
+msgstr "Netmasker"
 
 #: plugins/wifi/NetworkDetailsBrief.qml:101
 msgid "Gateway"
-msgstr ""
+msgstr "Gateway"
 
 #: plugins/wifi/OtherNetwork.qml:116
 #, qt-format
 msgid "%1 will be filled with the SSID of the wifi network"
 msgid_plural "Connect to %1"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Verbinden met %1"
+msgstr[1] "Verbinden met %1"
 
 #: plugins/wifi/OtherNetwork.qml:117
 msgid "Connect to Hidden Network"
@@ -2621,10 +2611,8 @@ msgid "LEAP"
 msgstr "LEAP"
 
 #: plugins/wifi/OtherNetwork.qml:348
-#, fuzzy
-#| msgid "Personal"
 msgid "WPA3 Personal"
-msgstr "Persoonlijk"
+msgstr "WPA3 Persoonlijk"
 
 #: plugins/wifi/OtherNetwork.qml:357
 msgid "This network is insecure!"
