@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-30 16:50+0000\n"
-"PO-Revision-Date: 2025-05-19 10:38+0000\n"
+"PO-Revision-Date: 2025-08-08 18:02+0000\n"
 "Last-Translator: Ida Brenna <ida@larald.no>\n"
 "Language-Team: Norwegian Bokmål <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings/nb_NO/>\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.12-dev\n"
+"X-Generator: Weblate 5.13-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -1105,7 +1105,7 @@ msgstr "Skrivebord & Oppstarter"
 
 #: plugins/launcher/PageComponent.qml:67
 msgid "On desktop mode:"
-msgstr ""
+msgstr "I desktopmodus:"
 
 #: plugins/launcher/PageComponent.qml:75
 msgid "Enable workspaces"
@@ -1664,42 +1664,50 @@ msgstr "Online kontoer…"
 #: plugins/security-privacy/Encryption.qml:33
 #: plugins/security-privacy/PageComponent.qml:157
 msgid "Encryption (Experimental)"
-msgstr ""
+msgstr "Kryptering (eksperimentell)"
 
 #: plugins/security-privacy/Encryption.qml:57
 msgid "Setup failed, please try again later."
-msgstr ""
+msgstr "Oppsett mislyktes, vennligst prøv igjen senere."
 
 #: plugins/security-privacy/Encryption.qml:59
 msgid ""
 "Storage is low. Please make available space by removing unnecessary files "
 "and try again."
 msgstr ""
+"Det er lite lagringsplass igjen. Vennligst frigjør mer plass ved å fjerne "
+"unødvendige filer og prøv igjen."
 
 #: plugins/security-privacy/Encryption.qml:61
 msgid "Encryption failed. Please try again later."
-msgstr ""
+msgstr "Kryptering mislyktes. Vennligst prøv igjen senere."
 
 #: plugins/security-privacy/Encryption.qml:63
 msgid ""
 "Migration failed. Please make available space by removing old files and try "
 "again."
 msgstr ""
+"Flytting mislyktes. Vennligst lag mer plass ved å fjerne gamle filer og prøv "
+"igjen."
 
 #: plugins/security-privacy/Encryption.qml:65
 msgid ""
 "Disabling autologin failed. Please report this incident to the developers."
 msgstr ""
+"Fjerning av automatisk pålogging mislyktes. Vennligst rapporter denne "
+"hendelsen til utviklerne."
 
 #: plugins/security-privacy/Encryption.qml:67
 msgid ""
 "Cleanup failed. This might indicate that migration has succeeded. Please "
 "reboot the device."
 msgstr ""
+"Opprydding mislyktes. Dette kan bety at flyttingen var vellykket. Vennligst "
+"start enheten på nytt."
 
 #: plugins/security-privacy/Encryption.qml:69
 msgid "Ending phase failed. Please reboot the device manually."
-msgstr ""
+msgstr "Sluttfasen mislyktes. Vennligst gjør en manuell omstart av enheten."
 
 #: plugins/security-privacy/Encryption.qml:72 plugins/wifi/Common.qml:36
 msgid "Unknown error"
@@ -1707,7 +1715,7 @@ msgstr "Ukjent feil"
 
 #: plugins/security-privacy/Encryption.qml:82
 msgid "Error"
-msgstr ""
+msgstr "Feil"
 
 #: plugins/security-privacy/Encryption.qml:98
 msgid "Encryption"
@@ -1715,57 +1723,51 @@ msgstr "Kryptering"
 
 #: plugins/security-privacy/Encryption.qml:99
 msgid "Encrypting device, please don't close this window."
-msgstr ""
+msgstr "Krypterer enheten, vennligst ikke lukk dette vinduet."
 
 #: plugins/security-privacy/Encryption.qml:100
 msgid "Please enter your PIN or password to continue"
-msgstr ""
+msgstr "Vennligst skriv inn pinkode eller passord for å fortsette"
 
 #: plugins/security-privacy/Encryption.qml:124
-#, fuzzy
-#| msgid "Show password"
 msgid "PIN or password"
-msgstr "Vis passord"
+msgstr "Pinkode eller passord"
 
 #: plugins/security-privacy/Encryption.qml:182
 msgid "About encryption on your device:"
-msgstr ""
+msgstr "Om kryptering på din enhet:"
 
 #: plugins/security-privacy/Encryption.qml:187
-#, fuzzy
-#| msgid ""
-#| "Encryption protects against access to phone data when the phone is "
-#| "connected to a PC or other device."
 msgid ""
 "• Encryption protects against access to phone data when the phone is "
 "connected to a PC or other device."
 msgstr ""
-"Kryptering beskytter mot lesing av telefondata når enheten er koblet til en "
-"PC eller annen enhet."
+"• Kryptering beskytter mot lesing av telefondata når enheten er koblet til "
+"en PC eller annen enhet."
 
 #: plugins/security-privacy/Encryption.qml:194
 msgid ""
 "• This device generation doesn't support encryption and container "
 "technologies with user data access at the same time. "
 msgstr ""
+"• Denne enhetsgenerasjonen støtter ikke kryptering og container-teknologier "
+"med tilgang på brukerdata samtidig. "
 
 #: plugins/security-privacy/Encryption.qml:202
 msgid ""
 "• Data will be migrated to encrypted storage. The device needs some free "
 "space for this migration. "
 msgstr ""
+"• Data vil bli flyttet til kryptert lagring. Enheten trenger litt ledig "
+"plass til denne flyttingen. "
 
 #: plugins/security-privacy/Encryption.qml:210
-#, fuzzy
-#| msgid "Encryption"
 msgid "Encrypt device"
-msgstr "Kryptering"
+msgstr "Krypter enhet"
 
 #: plugins/security-privacy/Encryption.qml:223
-#, fuzzy
-#| msgid "Encryption"
 msgid "Encryption is enabled."
-msgstr "Kryptering"
+msgstr "Kryptering er slått på."
 
 #: plugins/security-privacy/Location.qml:96
 msgid "Let the device detect your location:"
@@ -2231,13 +2233,11 @@ msgstr "Vibrer ved meldingslyd"
 
 #: plugins/sound/PageComponent.qml:298
 msgid "Calendar reminder sound:"
-msgstr ""
+msgstr "Kalender-varsellyd:"
 
 #: plugins/sound/PageComponent.qml:305 plugins/sound/PageComponent.qml:312
-#, fuzzy
-#| msgid "Calendar"
 msgid "Calendar sound"
-msgstr "Kalender"
+msgstr "Kalenderlyd"
 
 #: plugins/sound/PageComponent.qml:326
 msgid "Other sounds:"
@@ -2252,20 +2252,16 @@ msgid "Other vibrations"
 msgstr "Annen vibrering"
 
 #: plugins/sound/SoundSelector.qml:105
-#, fuzzy
-#| msgid "Other sounds:"
 msgid "System sounds"
-msgstr "Andre lyder:"
+msgstr "Systemlyder"
 
 #: plugins/sound/SoundSelector.qml:105
-#, fuzzy
-#| msgid "Custom message sound"
 msgid "Custom sounds"
-msgstr "Egendefinert meldingslyd"
+msgstr "Egendefinerte lyder"
 
 #: plugins/sound/SoundSelector.qml:189
 msgid "Use the \"+\" button to import new sound"
-msgstr ""
+msgstr "Bruk \"+\"-knappen for å importere en ny lyd"
 
 #: plugins/sound/SoundSelector.qml:289
 msgid "Choose from"
@@ -2348,26 +2344,20 @@ msgid "USB"
 msgstr "USB"
 
 #: plugins/usb/PageComponent.qml:30
-#, fuzzy
-#| msgid "Used for:"
 msgid "Use USB for:"
-msgstr "Brukt til:"
+msgstr "Bruk USB til:"
 
 #: plugins/usb/PageComponent.qml:34
-#, fuzzy
-#| msgid "Charging now"
 msgid "Charging only"
-msgstr "Lader nå"
+msgstr "Kun lading"
 
 #: plugins/usb/PageComponent.qml:35
 msgid "File transfer"
-msgstr ""
+msgstr "Filoverføring"
 
 #: plugins/usb/PageComponent.qml:36
-#, fuzzy
-#| msgid "tethering"
 msgid "USB tethering"
-msgstr "tjudring"
+msgstr "USB-deling av nett"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugins/vpn/PageComponent.qml:31 plugin-strings.generated.js:340
@@ -2560,18 +2550,18 @@ msgstr "IP-adresse"
 
 #: plugins/wifi/NetworkDetailsBrief.qml:95
 msgid "Netmask"
-msgstr ""
+msgstr "Nettmaske"
 
 #: plugins/wifi/NetworkDetailsBrief.qml:101
 msgid "Gateway"
-msgstr ""
+msgstr "Gateway"
 
 #: plugins/wifi/OtherNetwork.qml:116
 #, qt-format
 msgid "%1 will be filled with the SSID of the wifi network"
 msgid_plural "Connect to %1"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 vil bli fylt med det trådløse nettverkets SSID"
+msgstr[1] "Koble til %1"
 
 #: plugins/wifi/OtherNetwork.qml:117
 msgid "Connect to Hidden Network"
@@ -2606,10 +2596,8 @@ msgid "LEAP"
 msgstr "LEAP"
 
 #: plugins/wifi/OtherNetwork.qml:348
-#, fuzzy
-#| msgid "Personal"
 msgid "WPA3 Personal"
-msgstr "Personlig"
+msgstr "Personlig WPA3"
 
 #: plugins/wifi/OtherNetwork.qml:357
 msgid "This network is insecure!"
