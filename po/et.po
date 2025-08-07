@@ -8,10 +8,10 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-30 16:50+0000\n"
-"PO-Revision-Date: 2025-06-28 18:47+0000\n"
-"Last-Translator: Priit Jõerüüt <hwlate@joeruut.com>\n"
-"Language-Team: Estonian <https://hosted.weblate.org/projects/lomiri/lomiri-"
-"system-settings/et/>\n"
+"PO-Revision-Date: 2025-08-08 18:02+0000\n"
+"Last-Translator: Priit Jõerüüt <jrthwlate@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Estonian <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings/et/>\n"
 "Language: et\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -629,7 +629,7 @@ msgstr "Printer"
 
 #: plugins/bluetooth/DevicePage.qml:61
 msgid "Camera"
-msgstr ""
+msgstr "Kaamera"
 
 #: plugins/bluetooth/DevicePage.qml:62
 msgid "Watch"
@@ -1702,10 +1702,8 @@ msgid "Please enter your PIN or password to continue"
 msgstr ""
 
 #: plugins/security-privacy/Encryption.qml:124
-#, fuzzy
-#| msgid "Show password"
 msgid "PIN or password"
-msgstr "Näita salasõna"
+msgstr "PIN-kood või salasõna"
 
 #: plugins/security-privacy/Encryption.qml:182
 msgid "About encryption on your device:"
@@ -2184,10 +2182,8 @@ msgid "Calendar reminder sound:"
 msgstr ""
 
 #: plugins/sound/PageComponent.qml:305 plugins/sound/PageComponent.qml:312
-#, fuzzy
-#| msgid "Calendar"
 msgid "Calendar sound"
-msgstr "Kalender"
+msgstr "Kalendri heli"
 
 #: plugins/sound/PageComponent.qml:326
 msgid "Other sounds:"
@@ -2202,16 +2198,12 @@ msgid "Other vibrations"
 msgstr ""
 
 #: plugins/sound/SoundSelector.qml:105
-#, fuzzy
-#| msgid "System Settings"
 msgid "System sounds"
-msgstr "Süsteemi seadistused"
+msgstr "Süsteemi helid"
 
 #: plugins/sound/SoundSelector.qml:105
-#, fuzzy
-#| msgid "Custom"
 msgid "Custom sounds"
-msgstr "Sinu valitud"
+msgstr "Sinu valitud helid"
 
 #: plugins/sound/SoundSelector.qml:189
 msgid "Use the \"+\" button to import new sound"
@@ -2302,10 +2294,8 @@ msgid "Use USB for:"
 msgstr ""
 
 #: plugins/usb/PageComponent.qml:34
-#, fuzzy
-#| msgid "Charging now"
 msgid "Charging only"
-msgstr "Hetkel laadimisel"
+msgstr "Vaid laadimine"
 
 #: plugins/usb/PageComponent.qml:35
 msgid "File transfer"
