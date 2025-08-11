@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-30 16:50+0000\n"
-"PO-Revision-Date: 2025-05-14 23:12+0000\n"
-"Last-Translator: Jozef Mlich <jmlich83@gmail.com>\n"
-"Language-Team: Czech <https://hosted.weblate.org/projects/lomiri/lomiri-"
-"system-settings/cs/>\n"
+"PO-Revision-Date: 2025-08-17 22:02+0000\n"
+"Last-Translator: Adam Havelka <adam@uxes.cz>\n"
+"Language-Team: Czech <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings/cs/>\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=((n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2);\n"
-"X-Generator: Weblate 5.12-dev\n"
+"X-Generator: Weblate 5.13\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -1109,7 +1109,7 @@ msgstr "Plocha a Spouštěč"
 
 #: plugins/launcher/PageComponent.qml:67
 msgid "On desktop mode:"
-msgstr ""
+msgstr "V desktopovém režimu:"
 
 #: plugins/launcher/PageComponent.qml:75
 msgid "Enable workspaces"
@@ -1668,42 +1668,50 @@ msgstr "Online účty…"
 #: plugins/security-privacy/Encryption.qml:33
 #: plugins/security-privacy/PageComponent.qml:157
 msgid "Encryption (Experimental)"
-msgstr ""
+msgstr "Šifrování (experimentální)"
 
 #: plugins/security-privacy/Encryption.qml:57
 msgid "Setup failed, please try again later."
-msgstr ""
+msgstr "Nastavení se nezdařilo, zkuste to prosím znovu později."
 
 #: plugins/security-privacy/Encryption.qml:59
 msgid ""
 "Storage is low. Please make available space by removing unnecessary files "
 "and try again."
 msgstr ""
+"Úložiště je téměř plné. Uvolněte místo odstraněním nepotřebných souborů a "
+"zkuste to znovu."
 
 #: plugins/security-privacy/Encryption.qml:61
 msgid "Encryption failed. Please try again later."
-msgstr ""
+msgstr "Šifrování se nezdařilo. Zkuste to prosím znovu později."
 
 #: plugins/security-privacy/Encryption.qml:63
 msgid ""
 "Migration failed. Please make available space by removing old files and try "
 "again."
 msgstr ""
+"Migrace se nezdařila. Uvolněte místo odstraněním starých souborů a zkuste to "
+"znovu."
 
 #: plugins/security-privacy/Encryption.qml:65
 msgid ""
 "Disabling autologin failed. Please report this incident to the developers."
 msgstr ""
+"Zakázání automatického přihlášení se nezdařilo. Nahlaste tuto událost "
+"vývojářům."
 
 #: plugins/security-privacy/Encryption.qml:67
 msgid ""
 "Cleanup failed. This might indicate that migration has succeeded. Please "
 "reboot the device."
 msgstr ""
+"Čištění se nezdařilo. To může znamenat, že migrace proběhla úspěšně. "
+"Restartujte zařízení."
 
 #: plugins/security-privacy/Encryption.qml:69
 msgid "Ending phase failed. Please reboot the device manually."
-msgstr ""
+msgstr "Fáze ukončení selhala. Ručně restartujte zařízení."
 
 #: plugins/security-privacy/Encryption.qml:72 plugins/wifi/Common.qml:36
 msgid "Unknown error"
@@ -1711,7 +1719,7 @@ msgstr "Neznámá chyba"
 
 #: plugins/security-privacy/Encryption.qml:82
 msgid "Error"
-msgstr ""
+msgstr "Chyba"
 
 #: plugins/security-privacy/Encryption.qml:98
 msgid "Encryption"
@@ -1719,11 +1727,11 @@ msgstr "Šifrování"
 
 #: plugins/security-privacy/Encryption.qml:99
 msgid "Encrypting device, please don't close this window."
-msgstr ""
+msgstr "Probíhá šifrování zařízení, prosím nezavírejte toto okno."
 
 #: plugins/security-privacy/Encryption.qml:100
 msgid "Please enter your PIN or password to continue"
-msgstr ""
+msgstr "Zadejte svůj PIN nebo heslo, abyste mohli pokračovat"
 
 #: plugins/security-privacy/Encryption.qml:124
 #, fuzzy
@@ -1733,7 +1741,7 @@ msgstr "Zobrazit heslo"
 
 #: plugins/security-privacy/Encryption.qml:182
 msgid "About encryption on your device:"
-msgstr ""
+msgstr "O šifrování na vašem zařízení:"
 
 #: plugins/security-privacy/Encryption.qml:187
 #, fuzzy
@@ -1752,12 +1760,16 @@ msgid ""
 "• This device generation doesn't support encryption and container "
 "technologies with user data access at the same time. "
 msgstr ""
+"• Tato generace zařízení nepodporuje šifrování a kontejnerové technologie s "
+"přístupem k uživatelským datům současně. "
 
 #: plugins/security-privacy/Encryption.qml:202
 msgid ""
 "• Data will be migrated to encrypted storage. The device needs some free "
 "space for this migration. "
 msgstr ""
+"• Data budou přesunuta do šifrovaného úložiště. Zařízení potřebuje pro tento "
+"přesun volné místo. "
 
 #: plugins/security-privacy/Encryption.qml:210
 #, fuzzy
@@ -2241,7 +2253,7 @@ msgstr "Vibrace se zvukem zprávy"
 
 #: plugins/sound/PageComponent.qml:298
 msgid "Calendar reminder sound:"
-msgstr ""
+msgstr "Zvuk připomenutí kalendáře:"
 
 #: plugins/sound/PageComponent.qml:305 plugins/sound/PageComponent.qml:312
 #, fuzzy
@@ -2275,7 +2287,7 @@ msgstr "Vlastní zvuk zprávy"
 
 #: plugins/sound/SoundSelector.qml:189
 msgid "Use the \"+\" button to import new sound"
-msgstr ""
+msgstr "Pomocí tlačítka \"+\" importujte nový zvuk"
 
 #: plugins/sound/SoundSelector.qml:289
 msgid "Choose from"
@@ -2371,7 +2383,7 @@ msgstr "Nabíjí se"
 
 #: plugins/usb/PageComponent.qml:35
 msgid "File transfer"
-msgstr ""
+msgstr "Přenos souborů"
 
 #: plugins/usb/PageComponent.qml:36
 #, fuzzy
@@ -2571,11 +2583,11 @@ msgstr "IP adresa"
 
 #: plugins/wifi/NetworkDetailsBrief.qml:95
 msgid "Netmask"
-msgstr ""
+msgstr "Síťová maska"
 
 #: plugins/wifi/NetworkDetailsBrief.qml:101
 msgid "Gateway"
-msgstr ""
+msgstr "Brána"
 
 #: plugins/wifi/OtherNetwork.qml:116
 #, qt-format
