@@ -9,7 +9,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-30 16:50+0000\n"
 "PO-Revision-Date: 2025-08-17 22:02+0000\n"
-"Last-Translator: \"Bảo Nam (Namm)\" <namb20994@gmail.com>\n"
+"Last-Translator: phmqXPD <phmq.xpd@gmail.com>\n"
 "Language-Team: Vietnamese <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings/vi/>\n"
 "Language: vi\n"
@@ -273,7 +273,7 @@ msgstr "Tiêu đề không xác định"
 #: plugins/security-privacy/SimPin.qml:317 plugins/time-date/TimePicker.qml:76
 #: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:915
 msgid "Cancel"
-msgstr "Huỷ bỏ"
+msgstr "Hủy bỏ"
 
 #: plugins/background/Components/AddRemove.qml:54
 #: plugins/background/Components/AddRemove.qml:69
