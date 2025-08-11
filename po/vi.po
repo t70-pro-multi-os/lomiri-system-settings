@@ -9,7 +9,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-30 16:50+0000\n"
 "PO-Revision-Date: 2025-08-17 22:02+0000\n"
-"Last-Translator: phmqXPD <phmq.xpd@gmail.com>\n"
+"Last-Translator: \"Bảo Nam (Namm)\" <namb20994@gmail.com>\n"
 "Language-Team: Vietnamese <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings/vi/>\n"
 "Language: vi\n"
@@ -273,7 +273,7 @@ msgstr "Tiêu đề không xác định"
 #: plugins/security-privacy/SimPin.qml:317 plugins/time-date/TimePicker.qml:76
 #: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:915
 msgid "Cancel"
-msgstr "Hủy bỏ"
+msgstr "Huỷ bỏ"
 
 #: plugins/background/Components/AddRemove.qml:54
 #: plugins/background/Components/AddRemove.qml:69
@@ -938,7 +938,7 @@ msgstr "Ngôn ngữ hiển thị"
 #: plugins/printing/AddPrinterDetails.qml:44
 #: plugins/security-privacy/PincodePrompts.qml:22
 msgid "Back"
-msgstr "Trở lại"
+msgstr "Quay lại"
 
 #: plugins/language/DisplayLanguage.qml:66
 msgid "Confirm"
@@ -1099,7 +1099,7 @@ msgstr "Màn hình chính & Trình khởi chạy"
 
 #: plugins/launcher/PageComponent.qml:67
 msgid "On desktop mode:"
-msgstr ""
+msgstr "Ở chế độ Desktop:"
 
 #: plugins/launcher/PageComponent.qml:75
 msgid "Enable workspaces"
@@ -1124,7 +1124,7 @@ msgstr "Kích cỡ biểu tượng:"
 #: plugins/launcher/PageComponent.qml:163 plugins/reset/PageComponent.qml:76
 #: plugins/reset/ResetLauncherHome.qml:44
 msgid "Reset Launcher"
-msgstr ""
+msgstr "Đặt lại trình chạy"
 
 #: plugins/mouse/Connected.qml:62 plugins/mouse/Connected.qml:228
 msgid "Cursor speed:"
@@ -1176,138 +1176,143 @@ msgid ""
 "Bluetooth device isn’t detected, make sure it is turned on and its batteries "
 "are charged."
 msgstr ""
+"Kết nối chuột hoặc bàn di chuột qua cổng USB, hoặc sử dụng thiết bị "
+"Bluetooth. Nếu không phát hiện được thiết bị Bluetooth, hãy đảm bảo nó đã "
+"được bật và pin đã được sạc đầy."
 
 #: plugins/mouse/None.qml:36
 msgid ""
 "You need to use a Bluetooth mouse or touchpad with this display. Make sure "
 "it is close to the device and its batteries are charged."
 msgstr ""
+"Bạn cần sử dụng chuột hoặc bàn di chuột Bluetooth với màn hình này. Hãy đảm "
+"bảo thiết bị ở gần và pin đã được sạc đầy."
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
 #: plugins/mouse/PageComponent.qml:29 plugin-strings.generated.js:176
 msgid "Mouse & Touchpad"
-msgstr ""
+msgstr "Chuột & Bàn di chuột"
 
 #: plugins/mouse/PrimaryButtonSelector.qml:42
 msgid "Primary button:"
-msgstr ""
+msgstr "Nút chính:"
 
 #: plugins/mouse/PrimaryButtonSelector.qml:72
 msgid "Left"
-msgstr ""
+msgstr "Trái"
 
 #: plugins/mouse/PrimaryButtonSelector.qml:89
 msgid "Right"
-msgstr ""
+msgstr "Phải"
 
 #: plugins/mouse/TapArea.qml:38
 msgid "Not fast enough"
-msgstr ""
+msgstr "Không đủ nhanh"
 
 #: plugins/mouse/TapArea.qml:77
 msgid "Double-clicked"
-msgstr ""
+msgstr "Nhấp đúp"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugins/nfc/PageComponent.qml:29 plugins/nfc/PageComponent.qml:47
 #: plugin-strings.generated.js:190
 msgid "NFC"
-msgstr ""
+msgstr "NFC"
 
 #: plugins/notifications/CellBroadcast.qml:30
 #: plugins/notifications/CellBroadcast.qml:47
 #: plugins/notifications/PageComponent.qml:80
 msgid "Emergency Broadcast"
-msgstr ""
+msgstr "Cảnh báo khẩn cấp"
 
 #: plugins/notifications/CellBroadcast.qml:125
 msgid "Cell Broadcast is not available"
-msgstr ""
+msgstr "Phát sóng di động không khả dụng"
 
 #: plugins/notifications/CellBroadcast.qml:157
 msgid "Cell Broadcast Enabled"
-msgstr ""
+msgstr "Phát sóng di động đã bật"
 
 #: plugins/notifications/CellBroadcast.qml:157
 msgid "Cell Broadcast Disabled"
-msgstr ""
+msgstr "Phát sóng di động đã tắt"
 
 #: plugins/notifications/CellBroadcast.qml:167
 msgid "Alerts:"
-msgstr ""
+msgstr "Thông báo:"
 
 #: plugins/notifications/CellBroadcast.qml:173
 msgid "Receive emergency notifications"
-msgstr ""
+msgstr "Nhận thông báo khẩn cấp"
 
 #: plugins/notifications/CellBroadcast.qml:186
 msgid "Extreme threats"
-msgstr ""
+msgstr "Mối đe dọa nghiêm trọng"
 
 #: plugins/notifications/CellBroadcast.qml:187
 msgid "Extreme threats to life and property"
-msgstr ""
+msgstr "Mối đe dọa nghiêm trọng đến tính mạng và tài sản"
 
 #: plugins/notifications/CellBroadcast.qml:200
 msgid "Severe threats"
-msgstr ""
+msgstr "Mối đe dọa nghiêm trọng"
 
 #: plugins/notifications/CellBroadcast.qml:201
 msgid "Severe threats to life and property"
-msgstr ""
+msgstr "Mối đe dọa nghiêm trọng đến tính mạng và tài sản"
 
 #: plugins/notifications/CellBroadcast.qml:214
 msgid "AMBER Alerts"
-msgstr ""
+msgstr "Cảnh báo AMBER"
 
 #: plugins/notifications/CellBroadcast.qml:215
 msgid "Child abduction emergency bulletins"
-msgstr ""
+msgstr "Thông báo khẩn cấp bắt cóc trẻ em"
 
 #: plugins/notifications/CellBroadcast.qml:228
 msgid "Public safety messages"
-msgstr ""
+msgstr "Thông điệp an toàn cộng đồng"
 
 #: plugins/notifications/CellBroadcast.qml:229
 msgid "Recommended actions to save life and property"
-msgstr ""
+msgstr "Hành động đề xuất để bảo vệ tính mạng và tài sản"
 
 #: plugins/notifications/CellBroadcast.qml:242
 msgid "Tests"
-msgstr ""
+msgstr "Kiểm tra"
 
 #: plugins/notifications/CellBroadcast.qml:243
 msgid "Tests alerts"
-msgstr ""
+msgstr "Thông báo kiểm tra"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugins/notifications/ClickAppNotifications.qml:62
 #: plugins/notifications/PageComponent.qml:30 plugin-strings.generated.js:200
 msgid "Notifications"
-msgstr ""
+msgstr "Thông báo"
 
 #: plugins/notifications/ClickAppNotifications.qml:81
 msgid "Let this app alert me using:"
-msgstr ""
+msgstr "Cho phép ứng dụng này thông báo bằng:"
 
 #: plugins/notifications/ClickAppNotifications.qml:91
 #: plugins/notifications/PageComponent.qml:215
 msgid "Sounds"
-msgstr ""
+msgstr "Âm thanh"
 
 #: plugins/notifications/ClickAppNotifications.qml:114
 #: plugins/notifications/PageComponent.qml:218
 msgid "Vibrations"
-msgstr ""
+msgstr "Rung"
 
 #: plugins/notifications/ClickAppNotifications.qml:137
 msgid "Notification Bubbles"
-msgstr ""
+msgstr "Bong bóng thông báo"
 
 #: plugins/notifications/ClickAppNotifications.qml:160
 #: plugins/notifications/PageComponent.qml:224
 msgid "Notification List"
-msgstr ""
+msgstr "Danh sách thông báo"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
 #: plugins/notifications/ClickAppsSoundsNotify.qml:30
@@ -1317,7 +1322,7 @@ msgstr "Âm thanh"
 
 #: plugins/notifications/ClickAppsSoundsNotify.qml:44
 msgid "Apps that notify with sound:"
-msgstr ""
+msgstr "Ứng dụng thông báo bằng âm thanh:"
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:30
 msgid "Vibration"
@@ -1325,55 +1330,57 @@ msgstr "Rung"
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:50
 msgid "When in Silent mode:"
-msgstr ""
+msgstr "Khi ở chế độ im lặng:"
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:69
 msgid "Vibrate as normal"
-msgstr ""
+msgstr "Rung như bình thường"
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:70
 msgid "Don't vibrate"
-msgstr ""
+msgstr "Không rung"
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:85
 msgid "Apps that notify with vibrations:"
-msgstr ""
+msgstr "Ứng dụng thông báo bằng rung:"
 
 #: plugins/notifications/PageComponent.qml:91
 #: plugins/notifications/PageComponent.qml:181
 msgid "Applications:"
-msgstr ""
+msgstr "Ứng dụng:"
 
 #: plugins/notifications/PageComponent.qml:113
 msgid ""
 "Apps can alert you using sounds, vibrations, notification bubbles and the "
 "Notification list."
 msgstr ""
+"Ứng dụng có thể thông báo cho bạn bằng âm thanh, rung, bong bóng thông báo "
+"và danh sách thông báo."
 
 #: plugins/notifications/PageComponent.qml:129
 msgid "Apps that notify with sound"
-msgstr ""
+msgstr "Ứng dụng thông báo bằng âm thanh"
 
 #: plugins/notifications/PageComponent.qml:155
 msgid "Apps that notify with vibration"
-msgstr ""
+msgstr "Ứng dụng thông báo bằng rung"
 
 #: plugins/notifications/PageComponent.qml:210
 msgid "No notifications"
-msgstr ""
+msgstr "Không có thông báo"
 
 #: plugins/notifications/PageComponent.qml:221
 msgid "Bubbles"
-msgstr ""
+msgstr "Bong bóng"
 
 #: plugins/printing/AddPrinter.qml:34 plugins/printing/AddPrinterDetails.qml:54
 #: plugins/printing/PageComponent.qml:38
 msgid "Add printer"
-msgstr ""
+msgstr "Thêm máy in"
 
 #: plugins/printing/AddPrinter.qml:65
 msgid "Enter URI"
-msgstr ""
+msgstr "Nhập URI"
 
 #: plugins/printing/AddPrinter.qml:78
 msgid "Devices"
@@ -1381,86 +1388,86 @@ msgstr "Các thiết bị"
 
 #: plugins/printing/AddPrinter.qml:133
 msgid "No devices found."
-msgstr ""
+msgstr "Không tìm thấy thiết bị nào."
 
 #: plugins/printing/AddPrinterDetails.qml:37
 msgid "Describe printer"
-msgstr ""
+msgstr "Mô tả máy in"
 
 #: plugins/printing/AddPrinterDetails.qml:137
 msgid "Connection"
-msgstr ""
+msgstr "Kết nối"
 
 #: plugins/printing/AddPrinterDetails.qml:139
 msgid "Choose a connection"
-msgstr ""
+msgstr "Chọn kết nối"
 
 #: plugins/printing/AddPrinterDetails.qml:165
 msgid "Printer name"
-msgstr ""
+msgstr "Tên máy in"
 
 #: plugins/printing/AddPrinterDetails.qml:202
 #: plugins/printing/printer-sub-pages/GeneralSettings.qml:32
 #: plugins/printing/printer-sub-pages/Status.qml:66
 msgid "Description"
-msgstr ""
+msgstr "Mô tả"
 
 #: plugins/printing/AddPrinterDetails.qml:204
 #: plugins/printing/AddPrinterDetails.qml:211
 msgid "Optional"
-msgstr ""
+msgstr "Tùy chọn"
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
 #: plugins/security-privacy/Location.qml:34
 #: plugins/security-privacy/PageComponent.qml:203
 msgid "Location"
-msgstr "Vị trí"
+msgstr "Địa điểm"
 
 #: plugins/printing/AddPrinterDetails.qml:219
 msgid "Driver"
-msgstr ""
+msgstr "Choose driver"
 
 #: plugins/printing/AddPrinterDetails.qml:225
 msgid "Choose driver"
-msgstr ""
+msgstr "Chọn trình điều khiển"
 
 #: plugins/printing/AddPrinterDetails.qml:227
 msgid "Select printer from database"
-msgstr ""
+msgstr "Chọn máy in từ cơ sở dữ liệu"
 
 #: plugins/printing/AddPrinterDetails.qml:228
 msgid "Provide PPD file"
-msgstr ""
+msgstr "Cung cấp tập tin PPD"
 
 #: plugins/printing/AddPrinterDetails.qml:235
 msgid "Filter drivers"
-msgstr ""
+msgstr "Lọc trình điều khiển"
 
 #: plugins/printing/AddPrinterDetails.qml:304
 msgid "PPD file"
-msgstr ""
+msgstr "Tập tin PPD"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugins/printing/PageComponent.qml:32 plugin-strings.generated.js:236
 msgid "Printing"
-msgstr ""
+msgstr "In ấn"
 
 #: plugins/printing/PageComponent.qml:45
 msgid "Manager Printer Jobs"
-msgstr ""
+msgstr "Quản lý công việc in"
 
 #: plugins/printing/PageComponent.qml:106
 msgid "Default printer"
-msgstr ""
+msgstr "Máy in mặc định"
 
 #: plugins/printing/PageComponent.qml:107
 msgid "Configured printers"
-msgstr ""
+msgstr "Các máy in đã cấu hình"
 
 #: plugins/printing/PageComponent.qml:115
 msgid "Discovered printers"
-msgstr ""
+msgstr "Máy in đã phát hiện"
 
 #: plugins/printing/PageComponent.qml:136
 msgid "Delete"
@@ -1469,51 +1476,51 @@ msgstr "Xóa bỏ"
 #: plugins/printing/PageComponent.qml:149
 #: plugins/printing/printer-sub-pages/Policies.qml:50
 msgid "Set as Default"
-msgstr ""
+msgstr "Đặt làm mặc định"
 
 #: plugins/printing/PageComponent.qml:190
 msgid "There are no printers configured yet."
-msgstr ""
+msgstr "Chưa có máy in nào được cấu hình."
 
 #: plugins/printing/Printer.qml:42
 msgid "Printer status"
-msgstr ""
+msgstr "Trạng thái máy in"
 
 #: plugins/printing/Printer.qml:43
 msgid "General settings"
-msgstr ""
+msgstr "Cài đặt chung"
 
 #: plugins/printing/Printer.qml:44
 msgid "Policies"
-msgstr ""
+msgstr "Chính sách"
 
 #: plugins/printing/Printer.qml:47
 msgid "Copies and pages"
-msgstr ""
+msgstr "Số bản sao và trang"
 
 #: plugins/printing/PrinterConnection.qml:67
 msgid "Host"
-msgstr ""
+msgstr "Máy chủ"
 
 #: plugins/printing/printer-sub-pages/CopiesAndPages.qml:26
 msgid "Copies"
-msgstr ""
+msgstr "Số bản sao"
 
 #: plugins/printing/printer-sub-pages/CopiesAndPages.qml:46
 msgid "Paper size"
-msgstr ""
+msgstr "Kích thước giấy"
 
 #: plugins/printing/printer-sub-pages/GeneralSettings.qml:43
 msgid "Duplex"
-msgstr ""
+msgstr "In hai mặt"
 
 #: plugins/printing/printer-sub-pages/GeneralSettings.qml:59
 msgid "Color model"
-msgstr ""
+msgstr "Mẫu màu"
 
 #: plugins/printing/printer-sub-pages/GeneralSettings.qml:75
 msgid "Quality"
-msgstr ""
+msgstr "Chất lượng"
 
 #: plugins/printing/printer-sub-pages/Policies.qml:27
 msgid "Enabled"
@@ -1525,15 +1532,15 @@ msgstr "Mặc định"
 
 #: plugins/printing/printer-sub-pages/Policies.qml:47
 msgid "This is the default printer."
-msgstr ""
+msgstr "Đây là máy in mặc định."
 
 #: plugins/printing/printer-sub-pages/Policies.qml:60
 msgid "Accepting jobs"
-msgstr ""
+msgstr "Đang nhận công việc"
 
 #: plugins/printing/printer-sub-pages/Policies.qml:69
 msgid "Shared"
-msgstr ""
+msgstr "Đã chia sẻ"
 
 #: plugins/printing/printer-sub-pages/Status.qml:30
 msgid "Idle"
@@ -1556,7 +1563,7 @@ msgstr "Đã dừng"
 #: plugins/printing/printer-sub-pages/Status.qml:40
 #, qt-format
 msgid "%1 — %2"
-msgstr ""
+msgstr "%1 — %2"
 
 #: plugins/printing/printer-sub-pages/Status.qml:43
 msgid "No messages"
@@ -1564,15 +1571,15 @@ msgstr "Không có tin nhắn"
 
 #: plugins/printing/printer-sub-pages/Status.qml:48
 msgid "Jobs"
-msgstr ""
+msgstr "Công việc"
 
 #: plugins/printing/printer-sub-pages/Status.qml:53
 msgid "Manage Print Jobs"
-msgstr ""
+msgstr "Quản lý công việc in"
 
 #: plugins/printing/printer-sub-pages/Status.qml:84
 msgid "Model"
-msgstr ""
+msgstr "Mẫu máy"
 
 #: plugins/printing/printer-sub-pages/Status.qml:85
 msgid "Local Raw Printer"
@@ -1634,7 +1641,7 @@ msgstr ""
 
 #: plugins/security-privacy/AppAccess.qml:103
 msgid "0"
-msgstr ""
+msgstr "0"
 
 #: plugins/security-privacy/AppAccess.qml:118
 msgid "Apps may also request access to online accounts."
@@ -1686,11 +1693,11 @@ msgstr ""
 
 #: plugins/security-privacy/Encryption.qml:72 plugins/wifi/Common.qml:36
 msgid "Unknown error"
-msgstr "Không xác định được lỗi"
+msgstr "Lỗi không xác định"
 
 #: plugins/security-privacy/Encryption.qml:82
 msgid "Error"
-msgstr ""
+msgstr "Lỗi"
 
 #: plugins/security-privacy/Encryption.qml:98
 msgid "Encryption"
@@ -2275,7 +2282,7 @@ msgstr "Lịch"
 
 #: plugins/time-date/PageComponent.qml:164
 msgid "Show week numbers"
-msgstr ""
+msgstr "Hiển thị số tuần"
 
 #: plugins/time-date/PageComponent.qml:181
 msgid "Events"
@@ -2295,7 +2302,7 @@ msgstr ""
 
 #: plugins/time-date/TimePicker.qml:56
 msgid "Date"
-msgstr ""
+msgstr "Ngày"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugins/usb/PageComponent.qml:10 plugin-strings.generated.js:326
@@ -2371,120 +2378,123 @@ msgstr "Lưu"
 
 #: plugins/wifi/Common.qml:38
 msgid "No reason given"
-msgstr "Không có lí do nào được đưa ra"
+msgstr "Không có lý do"
 
 #: plugins/wifi/Common.qml:40
 msgid "Device is now managed"
-msgstr "Thiết bị đã được quản lí"
+msgstr "Thiết bị đã được quản lý"
 
 #: plugins/wifi/Common.qml:42
 msgid "Device is now unmanaged"
-msgstr "Thiết bị đang không được quản lí"
+msgstr "Thiết bị đã ngừng quản lý"
 
 #: plugins/wifi/Common.qml:44
 msgid "The device could not be readied for configuration"
-msgstr "Thiết bị không sẵn sàng để cấu hình"
+msgstr "Không thể chuẩn bị thiết bị để cấu hình"
 
 #: plugins/wifi/Common.qml:46
 msgid ""
 "IP configuration could not be reserved (no available address, timeout, etc.)"
 msgstr ""
+"Không thể cấu hình IP (không có địa chỉ khả dụng, hết thời gian chờ, v.v.)"
 
 #: plugins/wifi/Common.qml:48
 msgid "The IP configuration is no longer valid"
-msgstr "Cấu hình IP không còn hợp lệ"
+msgstr "Cấu hình IP đã hết hạn"
 
 #: plugins/wifi/Common.qml:50
 msgid "Your authentication details were incorrect"
-msgstr "Thông tin xác minh của bạn không chính xác"
+msgstr "Thông tin xác thực của bạn bị sai"
 
 #: plugins/wifi/Common.qml:52
+#, fuzzy
 msgid "802.1X supplicant disconnected"
-msgstr ""
+msgstr "802.1X đã bị ngắt kết nối"
 
 #: plugins/wifi/Common.qml:54
 msgid "802.1X supplicant configuration failed"
-msgstr ""
+msgstr "Không thể cấu hình 802.1X"
 
 #: plugins/wifi/Common.qml:56
 msgid "802.1X supplicant failed"
-msgstr ""
+msgstr "802.1X yêu cầu thất bại"
 
 #: plugins/wifi/Common.qml:58
 msgid "802.1X supplicant took too long to authenticate"
-msgstr ""
+msgstr "Tốn quá nhiều thời gian để xác thực bộ 802.1X"
 
 #: plugins/wifi/Common.qml:60
 msgid "DHCP client failed to start"
-msgstr ""
+msgstr "Dịch vụ DHCP không thể khởi động"
 
 #: plugins/wifi/Common.qml:62
 msgid "DHCP client error"
-msgstr ""
+msgstr "DHCP bị lỗi"
 
 #: plugins/wifi/Common.qml:64
 msgid "DHCP client failed"
-msgstr ""
+msgstr "DHCP thất bại"
 
 #: plugins/wifi/Common.qml:66
 msgid "Shared connection service failed to start"
-msgstr "Dịch vụ chia sẽ kết nối không thể khởi động"
+msgstr "Dịch vụ chia sẻ kết nối không thể khởi động"
 
 #: plugins/wifi/Common.qml:68
 msgid "Shared connection service failed"
-msgstr "Dịch vụ chia sẽ kết nối bị lỗi"
+msgstr "Dịch vụ chia sẻ kết nối thất bại"
 
 #: plugins/wifi/Common.qml:70
 msgid "Necessary firmware for the device may be missing"
-msgstr "Firmware cần thiết cho thiết bị có lẽ đã bị thiếu"
+msgstr "Firmware cần thiết cho thiết bị có lẽ đang bị thiếu"
 
 #: plugins/wifi/Common.qml:72
 msgid "The device was removed"
-msgstr "Thiết bị đã bị gỡ"
+msgstr "Thiết bị vừa được gỡ bỏ"
 
 #: plugins/wifi/Common.qml:74
 msgid "NetworkManager went to sleep"
-msgstr "Quản lí mạng đã vào trạng thái ngủ"
+msgstr "NetworkManager đã ở chế độ ngủ"
 
 #: plugins/wifi/Common.qml:76
 msgid "The device's active connection disappeared"
-msgstr ""
+msgstr "Kết nối của thiết bị đã biến mất"
 
 #: plugins/wifi/Common.qml:78
 msgid "Device disconnected by user or client"
-msgstr ""
+msgstr "Thiết bị đã bị ngắt kết nối bởi người dùng hoặc máy khách"
 
 #: plugins/wifi/Common.qml:80
 msgid "The device's existing connection was assumed"
-msgstr ""
+msgstr "Giả định rằng kết nối hiện có của thiết bị đã được thiết lập"
 
 #: plugins/wifi/Common.qml:82
+#, fuzzy
 msgid "The supplicant is now available"
-msgstr ""
+msgstr "Thiết bị yêu cầu đã sẵn sàng"
 
 #: plugins/wifi/Common.qml:84
 msgid "The modem could not be found"
-msgstr ""
+msgstr "Modem không thể tìm thấy"
 
 #: plugins/wifi/Common.qml:86
 msgid "The Bluetooth connection failed or timed out"
-msgstr ""
+msgstr "Kết nối Bluetooth thất bại hoặc hết giờ"
 
 #: plugins/wifi/Common.qml:88
 msgid "A dependency of the connection failed"
-msgstr ""
+msgstr "Một phần phụ thuộc cho kết nối đã thất bại"
 
 #: plugins/wifi/Common.qml:90
 msgid "ModemManager is unavailable"
-msgstr ""
+msgstr "ModemManager không khả dụng"
 
 #: plugins/wifi/Common.qml:92
 msgid "The Wi-Fi network could not be found"
-msgstr ""
+msgstr "Wi-Fi không thể được tìm thấy"
 
 #: plugins/wifi/Common.qml:94
 msgid "A secondary connection of the base connection failed"
-msgstr ""
+msgstr "Một kết nối phụ của kết nối cơ bản đã thất bại"
 
 #: plugins/wifi/NetworkDetails.qml:38 plugins/wifi/NetworkDetailsBrief.qml:33
 msgid "Network details"
@@ -2543,7 +2553,7 @@ msgstr ""
 
 #: plugins/wifi/OtherNetwork.qml:345
 msgid "WEP"
-msgstr ""
+msgstr "WEP"
 
 #: plugins/wifi/OtherNetwork.qml:346
 msgid "Dynamic WEP (802.1x)"
@@ -3055,10 +3065,8 @@ msgstr ""
 
 #. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
 #: plugin-strings.generated.js:120
-#, fuzzy
-#| msgid "Silent Mode"
 msgid "Flight Mode"
-msgstr "Chế độ im lặng"
+msgstr "Chế độ máy bay"
 
 #. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
 #: plugin-strings.generated.js:122
