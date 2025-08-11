@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-30 16:50+0000\n"
-"PO-Revision-Date: 2025-07-25 16:04+0000\n"
-"Last-Translator: phmqXPD <phmq.xpd@gmail.com>\n"
-"Language-Team: Vietnamese <https://hosted.weblate.org/projects/lomiri/lomiri-"
-"system-settings/vi/>\n"
+"PO-Revision-Date: 2025-08-17 22:02+0000\n"
+"Last-Translator: \"Bảo Nam (Namm)\" <namb20994@gmail.com>\n"
+"Language-Team: Vietnamese <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings/vi/>\n"
 "Language: vi\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.13-dev\n"
+"X-Generator: Weblate 5.13\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:42+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -273,7 +273,7 @@ msgstr "Tiêu đề không xác định"
 #: plugins/security-privacy/SimPin.qml:317 plugins/time-date/TimePicker.qml:76
 #: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:915
 msgid "Cancel"
-msgstr "Hủy bỏ"
+msgstr "Huỷ bỏ"
 
 #: plugins/background/Components/AddRemove.qml:54
 #: plugins/background/Components/AddRemove.qml:69
@@ -364,7 +364,7 @@ msgstr "Không thể xóa nền hình ảnh đang dùng!"
 #: plugins/brightness/WifiDisplaysAlert.qml:38
 #: plugins/vpn/PageComponent.qml:123
 msgid "OK"
-msgstr "Ô kê"
+msgstr "Chấp nhận"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
 #: plugins/battery/PageComponent.qml:35 plugin-strings.generated.js:60
