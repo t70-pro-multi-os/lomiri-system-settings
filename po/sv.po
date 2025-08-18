@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-30 16:50+0000\n"
-"PO-Revision-Date: 2025-04-28 17:03+0000\n"
-"Last-Translator: bittin1ddc447d824349b2 <bittin@reimu.nl>\n"
-"Language-Team: Swedish <https://hosted.weblate.org/projects/lomiri/lomiri-"
-"system-settings/sv/>\n"
+"PO-Revision-Date: 2025-08-25 11:02+0000\n"
+"Last-Translator: Kristoffer Grundström <swedishsailfishosuser@tutanota.com>\n"
+"Language-Team: Swedish <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings/sv/>\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.12-dev\n"
+"X-Generator: Weblate 5.13\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -1666,11 +1666,11 @@ msgstr "Onlinekonton…"
 #: plugins/security-privacy/Encryption.qml:33
 #: plugins/security-privacy/PageComponent.qml:157
 msgid "Encryption (Experimental)"
-msgstr ""
+msgstr "Kryptering (Experimentiell)"
 
 #: plugins/security-privacy/Encryption.qml:57
 msgid "Setup failed, please try again later."
-msgstr ""
+msgstr "Inställningen misslyckades, vänligen försök igen senare."
 
 #: plugins/security-privacy/Encryption.qml:59
 msgid ""
@@ -1680,7 +1680,7 @@ msgstr ""
 
 #: plugins/security-privacy/Encryption.qml:61
 msgid "Encryption failed. Please try again later."
-msgstr ""
+msgstr "Krypteringen misslyckades. Vänligen prova igen senare."
 
 #: plugins/security-privacy/Encryption.qml:63
 msgid ""
@@ -1709,7 +1709,7 @@ msgstr "Okänt fel"
 
 #: plugins/security-privacy/Encryption.qml:82
 msgid "Error"
-msgstr ""
+msgstr "Fel"
 
 #: plugins/security-privacy/Encryption.qml:98
 msgid "Encryption"
@@ -1717,7 +1717,7 @@ msgstr "Kryptering"
 
 #: plugins/security-privacy/Encryption.qml:99
 msgid "Encrypting device, please don't close this window."
-msgstr ""
+msgstr "Krypterar enheten, vänligen stäng inte det här fönstret."
 
 #: plugins/security-privacy/Encryption.qml:100
 msgid "Please enter your PIN or password to continue"
@@ -1731,7 +1731,7 @@ msgstr "Visa lösenord"
 
 #: plugins/security-privacy/Encryption.qml:182
 msgid "About encryption on your device:"
-msgstr ""
+msgstr "Om krypteringen i din enhet:"
 
 #: plugins/security-privacy/Encryption.qml:187
 #, fuzzy
@@ -2236,7 +2236,7 @@ msgstr "Vibrera med meddelandeljud"
 
 #: plugins/sound/PageComponent.qml:298
 msgid "Calendar reminder sound:"
-msgstr ""
+msgstr "Påminnelseljud för kalendern:"
 
 #: plugins/sound/PageComponent.qml:305 plugins/sound/PageComponent.qml:312
 #, fuzzy
@@ -2354,7 +2354,7 @@ msgstr "USB"
 
 #: plugins/usb/PageComponent.qml:30
 msgid "Use USB for:"
-msgstr ""
+msgstr "Använd USB för:"
 
 #: plugins/usb/PageComponent.qml:34
 #, fuzzy
@@ -2364,7 +2364,7 @@ msgstr "Laddar nu"
 
 #: plugins/usb/PageComponent.qml:35
 msgid "File transfer"
-msgstr ""
+msgstr "Filöverföring"
 
 #: plugins/usb/PageComponent.qml:36
 #, fuzzy
@@ -2563,11 +2563,11 @@ msgstr "IP-adress"
 
 #: plugins/wifi/NetworkDetailsBrief.qml:95
 msgid "Netmask"
-msgstr ""
+msgstr "Nätmask"
 
 #: plugins/wifi/NetworkDetailsBrief.qml:101
 msgid "Gateway"
-msgstr ""
+msgstr "Gateway"
 
 #: plugins/wifi/OtherNetwork.qml:116
 #, qt-format
