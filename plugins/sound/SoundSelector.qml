@@ -126,7 +126,7 @@ ItemPage {
 
     Connections {
         target: soundSelectorPage.activeTransfer
-        onStateChanged: {
+        function onStateChanged() {
             if (soundSelectorPage.activeTransfer.state === ContentTransfer.Charged) {
                 var importItem = soundSelectorPage.activeTransfer.items[0]
                 if (importItem && importItem.copy(customSoundPath)) {
@@ -145,7 +145,7 @@ ItemPage {
 
     Connections {
         target: Qt.application
-        onActiveChanged: {
+        function onActiveChanged() {
             if (Qt.application.state != Qt.ApplicationActive) {
                 previewSoundPlayer.stop()
             }

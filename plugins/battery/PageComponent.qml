@@ -78,7 +78,7 @@ ItemPage {
 
     Connections {
         target: Qt.application
-        onActiveChanged: {
+        function onActiveChanged() {
             if (Qt.application.state === Qt.ApplicationActive) {
                 canvas.requestPaint()
             }

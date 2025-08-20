@@ -189,7 +189,7 @@ ItemPage {
     // set up connections
     Connections {
         id: selectedItemConnection
-        onSave: {
+        function onSave() {
             Utilities.setBackground(target.uri)
         }
         function onStateChanged() {

@@ -253,7 +253,7 @@ ItemPage {
                     lockPinDialog.enabled = true;
                     PopupUtils.close(lockPinDialog);
                 }
-                onUnlockPinComplete: {
+                function onUnlockPinComplete(error, errorString) {
                     if (error === OfonoSimManager.FailedError) {
                         console.warn("Unlock PIN failed with: " + error);
                         incorrect.visible = true;
