@@ -22,6 +22,7 @@
 
 #include <QDebug>
 #include <QStringList>
+#include <QString>
 #include <LomiriSystemSettings/ItemBase>
 
 using namespace LomiriSystemSettings;
@@ -49,8 +50,10 @@ ExampleItem::~ExampleItem()
 
 QQmlComponent *ExampleItem::pageComponent(QQmlEngine *engine, QObject *parent)
 {
+    // Construct the path using QString and then convert it to QUrl
+    QString qmlPath = QString("file://%1/example/PageComponent.qml").arg(PLUGIN_QML_DIR);
     return new QQmlComponent(engine,
-                             QUrl("qrc:/PageComponent.qml"),
+                             QUrl(qmlPath),
                              parent);
 }
 
