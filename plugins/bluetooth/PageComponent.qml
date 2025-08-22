@@ -140,7 +140,7 @@ ItemPage {
 
     Connections {
         target: backend.agent
-        onCancelNeeded: finishDevicePairing()
+        function onCancelNeeded() { finishDevicePairing() }
         function onPasskeyConfirmationNeeded(tag, device, passkey) {
             var request_tag = tag
             var popup = PopupUtils.open(confirmPasskeyDialog, root, {passkey: passkey, name: device.name})
