@@ -19,15 +19,26 @@
  */
 
 import QtQuick 2.12
-import Lomiri.Components 1.3
 import SystemSettings 1.0
+import Lomiri.Components 1.3
+
 
 ItemPage {
     id: root
+    title: i18n.tr("Example")
+    objectName: "ExamplePage"
+    flickable: scrollWidget
 
-    Rectangle {
-        anchors.fill: parent
-        anchors.margins: 10
-        color: theme.palette.normal.negative
+    Column {
+        anchors.centerIn: parent
+        spacing: units.gu(1)
+
+        Label {
+            text: i18n.tr("Example Text")
+            font.pixelSize: units.gu(5) // Larger font size for visibility
+            color: Lomiri.Components.Theme.palette.normal.text // Use system text color
+            horizontalAlignment: Text.AlignHCenter
+            verticalAlignment: Text.AlignVCenter
+        }
     }
-}
+} 
