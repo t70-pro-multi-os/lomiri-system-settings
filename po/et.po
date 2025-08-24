@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-30 16:50+0000\n"
-"PO-Revision-Date: 2025-08-17 22:02+0000\n"
+"PO-Revision-Date: 2025-08-25 11:02+0000\n"
 "Last-Translator: Priit Jõerüüt <jrthwlate@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Estonian <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings/et/>\n"
@@ -355,7 +355,7 @@ msgstr ""
 
 #: plugins/background/WallpaperGrid.qml:267
 msgid "The currently active background image cannot be deleted!"
-msgstr ""
+msgstr "Hetkel kasutusel olevat taustapilti ei saa kustutada!"
 
 #: plugins/background/WallpaperGrid.qml:270
 #: plugins/brightness/WifiDisplaysAlert.qml:38
@@ -480,21 +480,21 @@ msgstr ""
 #: plugins/battery/PageComponent.qml:397 plugins/wifi/PageComponent.qml:28
 #: plugin-strings.generated.js:358
 msgid "Wi-Fi"
-msgstr ""
+msgstr "WiFi"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #: plugins/battery/PageComponent.qml:433 plugins/bluetooth/PageComponent.qml:35
 #: plugins/bluetooth/PageComponent.qml:258 plugin-strings.generated.js:76
 msgid "Bluetooth"
-msgstr ""
+msgstr "Bluetooth"
 
 #: plugins/battery/SleepValues.qml:68
 msgid "Lock the device when it's not in use:"
-msgstr ""
+msgstr "Lukusta nutiseade, kui ta pole kasutusel:"
 
 #: plugins/battery/SleepValues.qml:69
 msgid "Put the device to sleep when it is not in use:"
-msgstr ""
+msgstr "Uinuta nutiseade, kui ta pole kasutusel:"
 
 #. TRANSLATORS: %1 is the number of seconds
 #: plugins/battery/SleepValues.qml:81
@@ -771,7 +771,7 @@ msgstr ""
 
 #: plugins/brightness/PageComponent.qml:154
 msgid "External display"
-msgstr ""
+msgstr "Väline ekraan"
 
 #: plugins/brightness/PageComponent.qml:171
 msgid "Wireless display"
@@ -893,7 +893,7 @@ msgstr "Käivita"
 #: plugins/hotspot/PageComponent.qml:33 plugins/hotspot/PageComponent.qml:85
 #: plugin-strings.generated.js:136
 msgid "Hotspot"
-msgstr ""
+msgstr "Kuumkoht"
 
 #: plugins/hotspot/PageComponent.qml:114
 msgid ""
@@ -1009,17 +1009,17 @@ msgstr ""
 
 #: plugins/language/PageComponent.qml:202
 msgid "On-screen keyboard theme"
-msgstr ""
+msgstr "Ekraaniklahvistiku kujundus"
 
 #: plugins/language/PageComponent.qml:203
 msgid "Keyboard theme"
-msgstr ""
+msgstr "Klahvistiku kujundus"
 
 #: plugins/language/PageComponent.qml:216
 #: plugins/language/PageComponent.qml:225 plugins/language/SpellChecking.qml:29
 #: plugins/language/SpellChecking.qml:45
 msgid "Spell checking"
-msgstr ""
+msgstr "Õigekirjakontroll"
 
 #: plugins/language/PageComponent.qml:236
 msgid "Auto correction"
@@ -1112,36 +1112,36 @@ msgstr ""
 
 #: plugins/launcher/PageComponent.qml:108
 msgid "Icon size:"
-msgstr ""
+msgstr "Ikooni suurus:"
 
 #: plugins/launcher/PageComponent.qml:163 plugins/reset/PageComponent.qml:76
 #: plugins/reset/ResetLauncherHome.qml:44
 msgid "Reset Launcher"
-msgstr ""
+msgstr "Taasta käivitaja algseadistused"
 
 #: plugins/mouse/Connected.qml:62 plugins/mouse/Connected.qml:228
 msgid "Cursor speed:"
-msgstr ""
+msgstr "Kursori kiirus:"
 
 #: plugins/mouse/Connected.qml:98
 msgid "Wheel scrolling speed:"
-msgstr ""
+msgstr "Hiireratta kerimise kiirus:"
 
 #: plugins/mouse/Connected.qml:134 plugins/mouse/Connected.qml:301
 msgid "Double-click speed:"
-msgstr ""
+msgstr "Topeltklõpsu kiirus:"
 
 #: plugins/mouse/Connected.qml:168 plugins/mouse/Connected.qml:335
 msgid "Test double-click:"
-msgstr ""
+msgstr "Katseta topeltklõpsu kiirust:"
 
 #: plugins/mouse/Connected.qml:214
 msgid "Touchpad"
-msgstr ""
+msgstr "Puuteplaat"
 
 #: plugins/mouse/Connected.qml:264
 msgid "Finger scrolling speed:"
-msgstr ""
+msgstr "Sõrmega kerimise kiirus:"
 
 #: plugins/mouse/Connected.qml:389
 msgid "Tap to click"
@@ -1277,7 +1277,7 @@ msgstr ""
 #: plugins/notifications/ClickAppNotifications.qml:62
 #: plugins/notifications/PageComponent.qml:30 plugin-strings.generated.js:200
 msgid "Notifications"
-msgstr ""
+msgstr "Teavitused"
 
 #: plugins/notifications/ClickAppNotifications.qml:81
 msgid "Let this app alert me using:"
@@ -1382,11 +1382,11 @@ msgstr "Kirjelda printerit"
 
 #: plugins/printing/AddPrinterDetails.qml:137
 msgid "Connection"
-msgstr ""
+msgstr "Ühendus"
 
 #: plugins/printing/AddPrinterDetails.qml:139
 msgid "Choose a connection"
-msgstr ""
+msgstr "Vali ühendus"
 
 #: plugins/printing/AddPrinterDetails.qml:165
 msgid "Printer name"
@@ -1401,7 +1401,7 @@ msgstr "Kirjeldus"
 #: plugins/printing/AddPrinterDetails.qml:204
 #: plugins/printing/AddPrinterDetails.qml:211
 msgid "Optional"
-msgstr ""
+msgstr "Valikuline"
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
@@ -1412,27 +1412,27 @@ msgstr "Asukoht"
 
 #: plugins/printing/AddPrinterDetails.qml:219
 msgid "Driver"
-msgstr ""
+msgstr "Draiver"
 
 #: plugins/printing/AddPrinterDetails.qml:225
 msgid "Choose driver"
-msgstr ""
+msgstr "Vali draiver"
 
 #: plugins/printing/AddPrinterDetails.qml:227
 msgid "Select printer from database"
-msgstr ""
+msgstr "Vali andmebaasist printer"
 
 #: plugins/printing/AddPrinterDetails.qml:228
 msgid "Provide PPD file"
-msgstr ""
+msgstr "Või lisa PPD-fail"
 
 #: plugins/printing/AddPrinterDetails.qml:235
 msgid "Filter drivers"
-msgstr ""
+msgstr "Filtreeri draivereid"
 
 #: plugins/printing/AddPrinterDetails.qml:304
 msgid "PPD file"
-msgstr ""
+msgstr "PPD-fail"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugins/printing/PageComponent.qml:32 plugin-strings.generated.js:236
@@ -1510,7 +1510,7 @@ msgstr "Kvaliteet"
 
 #: plugins/printing/printer-sub-pages/Policies.qml:27
 msgid "Enabled"
-msgstr ""
+msgstr "Kasutusel"
 
 #: plugins/printing/printer-sub-pages/Policies.qml:46
 msgid "Default"
@@ -1683,7 +1683,7 @@ msgstr ""
 
 #: plugins/security-privacy/Encryption.qml:72 plugins/wifi/Common.qml:36
 msgid "Unknown error"
-msgstr ""
+msgstr "Tundmatu viga"
 
 #: plugins/security-privacy/Encryption.qml:82
 msgid "Error"
@@ -2354,19 +2354,19 @@ msgstr "Salvesta"
 
 #: plugins/wifi/Common.qml:38
 msgid "No reason given"
-msgstr ""
+msgstr "Põhjus on märkimata"
 
 #: plugins/wifi/Common.qml:40
 msgid "Device is now managed"
-msgstr ""
+msgstr "Seade on nüüd hallatud"
 
 #: plugins/wifi/Common.qml:42
 msgid "Device is now unmanaged"
-msgstr ""
+msgstr "Seade pole enam hallatud"
 
 #: plugins/wifi/Common.qml:44
 msgid "The device could not be readied for configuration"
-msgstr ""
+msgstr "Seadet polnud võimalik seadistamiseks ette valmistada"
 
 #: plugins/wifi/Common.qml:46
 msgid ""
@@ -2447,11 +2447,11 @@ msgstr ""
 
 #: plugins/wifi/Common.qml:84
 msgid "The modem could not be found"
-msgstr ""
+msgstr "Modemit ei leidu"
 
 #: plugins/wifi/Common.qml:86
 msgid "The Bluetooth connection failed or timed out"
-msgstr ""
+msgstr "Bluetoothi ühendude loomine ei õnnestunud või ühendus aegus"
 
 #: plugins/wifi/Common.qml:88
 msgid "A dependency of the connection failed"
@@ -2459,11 +2459,11 @@ msgstr ""
 
 #: plugins/wifi/Common.qml:90
 msgid "ModemManager is unavailable"
-msgstr ""
+msgstr "ModemManager pole saadaval"
 
 #: plugins/wifi/Common.qml:92
 msgid "The Wi-Fi network could not be found"
-msgstr ""
+msgstr "WiFi-võrku ei leidu"
 
 #: plugins/wifi/Common.qml:94
 msgid "A secondary connection of the base connection failed"
@@ -2527,7 +2527,7 @@ msgstr ""
 
 #: plugins/wifi/OtherNetwork.qml:345
 msgid "WEP"
-msgstr ""
+msgstr "WEP"
 
 #: plugins/wifi/OtherNetwork.qml:346
 msgid "Dynamic WEP (802.1x)"
@@ -3408,63 +3408,63 @@ msgstr ""
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:328
 msgid "usb"
-msgstr ""
+msgstr "usb"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:330
 msgid "adb"
-msgstr ""
+msgstr "adb"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:332
 msgid "mtp"
-msgstr ""
+msgstr "mtp"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:334
 msgid "rndis"
-msgstr ""
+msgstr "rndis"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:336
 msgid "charging"
-msgstr ""
+msgstr "laadin"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugin-strings.generated.js:348
 msgid "vpn"
-msgstr ""
+msgstr "vpn"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugin-strings.generated.js:350
 msgid "openvpn"
-msgstr ""
+msgstr "openvpn"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
 #: plugin-strings.generated.js:352 plugin-strings.generated.js:374
 msgid "ip"
-msgstr ""
+msgstr "ip-aadress"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugin-strings.generated.js:356
 msgid "routing"
-msgstr ""
+msgstr "ruuting"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
 #: plugin-strings.generated.js:364
 msgid "wifi"
-msgstr ""
+msgstr "wifi"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
 #: plugin-strings.generated.js:366
 msgid "WiFi"
-msgstr ""
+msgstr "WiFi"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
 #: plugin-strings.generated.js:372
 msgid "hidden"
-msgstr ""
+msgstr "peidetud"
 
 #~ msgid "On large screens:"
 #~ msgstr "Suurtel ekraanidel:"
