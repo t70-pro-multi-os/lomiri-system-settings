@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-30 16:50+0000\n"
-"PO-Revision-Date: 2025-08-08 18:02+0000\n"
+"PO-Revision-Date: 2025-08-25 11:02+0000\n"
 "Last-Translator: Ida Brenna <ida@larald.no>\n"
 "Language-Team: Norwegian Bokmål <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings/nb_NO/>\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.13-dev\n"
+"X-Generator: Weblate 5.13\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -831,7 +831,7 @@ msgstr "Ukjent feil ved tilkobling til %1."
 #. TRANSLATORS: This is a keyword or name for the gestures plugin which is used while searching
 #: plugins/gestures/PageComponent.qml:29 plugin-strings.generated.js:132
 msgid "Gestures"
-msgstr "Håndvendinger"
+msgstr "Gester"
 
 #: plugins/gestures/PageComponent.qml:58
 msgid "Tap to wake"
