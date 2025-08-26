@@ -224,6 +224,50 @@ QString StorageAbout::ubuntuBuildID()
     return m_ubuntuBuildID;
 }
 
+QString StorageAbout::getDistroLogoUri(bool forDarkMode) const
+{
+#ifdef DISTRIBUTOR_LOGO
+#ifdef DARK_MODE_DISTRIBUTOR_LOGO
+    if (forDarkMode) {
+        return QStringLiteral("file://" DARK_MODE_DISTRIBUTOR_LOGO);
+    }
+#endif
+    return QStringLiteral("file://" DISTRIBUTOR_LOGO);
+#else
+
+    // Logic inspired from gnome-control-center.
+    g_autofree char *logo_name_c = g_get_os_info ("LOGO");
+    if (!logo_name_c) {
+        // The fallback text will be displayed instead.
+        return QString();
+    }
+    QString logo_name = QString::fromUtf8(logo_name_c);
+
+    QStringList icon_names;
+
+    if (forDarkMode) {
+        icon_names << QStringLiteral("%1-text-dark").arg(logo_name);
+    }
+    icon_names << QStringLiteral("%1-text").arg(logo_name);
+
+    if (forDarkMode) {
+        icon_names << QStringLiteral("%1-dark").arg(logo_name);
+    }
+    icon_names << logo_name;
+
+    return QStringLiteral("image://theme/%1").arg(icon_names.join(','));
+#endif
+}
+
+QString StorageAbout::getDistroLogoFallbackText() const {
+    g_autofree gchar * name = g_get_os_info(G_OS_INFO_KEY_NAME);
+    if (name) {
+        return QString::fromUtf8(name);
+    }
+
+    return QStringLiteral("Lomiri");
+}
+
 QString StorageAbout::licenseInfo(const QString &subdir) const
 {
 

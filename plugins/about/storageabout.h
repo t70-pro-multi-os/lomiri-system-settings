@@ -123,6 +123,8 @@ public:
     QString vendorString();
     QString deviceBuildDisplayID();
     QString ubuntuBuildID();
+    Q_INVOKABLE QString getDistroLogoUri(bool darkTheme) const;
+    Q_INVOKABLE QString getDistroLogoFallbackText() const;
     Q_INVOKABLE QString licenseInfo(const QString &subdir) const;
     ClickModel::Roles getSortRole();
     void setSortRole(ClickModel::Roles newRole);
