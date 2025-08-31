@@ -8,17 +8,17 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-30 16:50+0000\n"
-"PO-Revision-Date: 2025-03-25 05:29+0000\n"
+"PO-Revision-Date: 2025-09-01 10:37+0000\n"
 "Last-Translator: Niko <nikomoto1@gmail.com>\n"
-"Language-Team: Serbian <https://hosted.weblate.org/projects/lomiri/lomiri-"
-"system-settings/sr/>\n"
+"Language-Team: Serbian <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings/sr/>\n"
 "Language: sr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 5.11-dev\n"
+"X-Generator: Weblate 5.13.1-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -42,17 +42,16 @@ msgid "Developer Mode"
 msgstr "Режим за развој"
 
 #: plugins/about/DevMode.qml:79
-#, fuzzy
 msgid ""
 "In Developer Mode, anyone can access, change or delete anything on this "
 "device by connecting it to another device."
 msgstr ""
-"У режиму за развој, било ко може да приступи, мења или обрише било шта на "
-"телефону повезивањем на други уређај."
+"У режиму за програмере, свако може приступити, променити или обрисати било "
+"шта на овом уређају повезивањем са другим уређајем."
 
 #: plugins/about/DevMode.qml:104
 msgid "You need a passcode or passphrase set to use Developer Mode."
-msgstr ""
+msgstr "Потребна вам је лозинка да бисте користили режим за програмере."
 
 #: plugins/about/DevMode.qml:111 plugins/security-privacy/LockSecurity.qml:37
 #: plugins/security-privacy/PhoneLocking.qml:66
@@ -385,7 +384,7 @@ msgstr ""
 #: plugins/brightness/WifiDisplaysAlert.qml:38
 #: plugins/vpn/PageComponent.qml:123
 msgid "OK"
-msgstr "OK"
+msgstr "ОК"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
 #: plugins/battery/PageComponent.qml:35 plugin-strings.generated.js:60
@@ -1798,7 +1797,7 @@ msgstr "Непозната грешка"
 
 #: plugins/security-privacy/Encryption.qml:82
 msgid "Error"
-msgstr ""
+msgstr "Грешка"
 
 #: plugins/security-privacy/Encryption.qml:98
 msgid "Encryption"
@@ -2081,7 +2080,7 @@ msgstr ""
 
 #: plugins/security-privacy/LockSecurity.qml:566
 msgid "Fingerprint ID"
-msgstr ""
+msgstr "Идентификација отиска прста"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugins/security-privacy/PageComponent.qml:39
@@ -2880,7 +2879,7 @@ msgstr ""
 
 #: plugins/wifi/OtherNetwork.qml:779
 msgid "Username"
-msgstr ""
+msgstr "Корисничко име"
 
 #: plugins/wifi/OtherNetwork.qml:809
 msgid "Private key password"
