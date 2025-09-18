@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-30 16:50+0000\n"
-"PO-Revision-Date: 2025-08-25 11:02+0000\n"
+"PO-Revision-Date: 2025-09-21 14:02+0000\n"
 "Last-Translator: Priit Jõerüüt <jrthwlate@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Estonian <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings/et/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.13\n"
+"X-Generator: Weblate 5.14-dev\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
 msgid "System Settings"
@@ -49,6 +49,8 @@ msgstr ""
 #: plugins/about/DevMode.qml:104
 msgid "You need a passcode or passphrase set to use Developer Mode."
 msgstr ""
+"Arendusrežiimi kasutamiseks pead olema seadistanud salakoodi või salafraasi "
+"kasutamise."
 
 #: plugins/about/DevMode.qml:111 plugins/security-privacy/LockSecurity.qml:37
 #: plugins/security-privacy/PhoneLocking.qml:66
@@ -1819,7 +1821,7 @@ msgstr ""
 #: plugins/security-privacy/LockSecurity.qml:136
 #: plugins/security-privacy/LockSecurity.qml:515
 msgid "Change passcode…"
-msgstr ""
+msgstr "Muuda salakoodi…"
 
 #: plugins/security-privacy/LockSecurity.qml:138
 #: plugins/security-privacy/LockSecurity.qml:516
@@ -1832,7 +1834,7 @@ msgstr ""
 
 #: plugins/security-privacy/LockSecurity.qml:147
 msgid "Switch to passcode"
-msgstr ""
+msgstr "Kasuta salakoodi"
 
 #: plugins/security-privacy/LockSecurity.qml:149
 msgid "Switch to passphrase"
@@ -1840,7 +1842,7 @@ msgstr ""
 
 #: plugins/security-privacy/LockSecurity.qml:158
 msgid "Existing passcode"
-msgstr ""
+msgstr "Olemasolev salakood"
 
 #: plugins/security-privacy/LockSecurity.qml:160
 msgid "Existing passphrase"
@@ -1864,7 +1866,7 @@ msgstr ""
 
 #: plugins/security-privacy/LockSecurity.qml:347
 msgid "Those passcodes don't match. Try again."
-msgstr ""
+msgstr "Need salakoodid ei klapi. Palun proovi uuesti."
 
 #: plugins/security-privacy/LockSecurity.qml:350
 msgid "Those passphrases don't match. Try again."
@@ -1884,7 +1886,7 @@ msgstr ""
 
 #: plugins/security-privacy/LockSecurity.qml:487
 msgid "Passcode..."
-msgstr ""
+msgstr "Salakood..."
 
 #: plugins/security-privacy/LockSecurity.qml:488
 msgid "Passphrase..."
@@ -1998,7 +2000,7 @@ msgstr ""
 #: plugins/security-privacy/PincodePrompts.qml:12
 #: plugins/security-privacy/PincodePrompts.qml:17
 msgid "Digits passcode"
-msgstr ""
+msgstr "Numbriline salakood"
 
 #: plugins/security-privacy/PincodePrompts.qml:29
 msgid "edit"
@@ -2115,7 +2117,7 @@ msgstr ""
 
 #: plugins/security-privacy/securityprivacy.cpp:419
 msgid "Incorrect passcode. Try again."
-msgstr ""
+msgstr "Vigane salakood. Proovi uuesti."
 
 #: plugins/security-privacy/securityprivacy.cpp:421
 msgid "Incorrect passphrase. Try again."
@@ -2308,7 +2310,7 @@ msgstr ""
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugins/vpn/PageComponent.qml:31 plugin-strings.generated.js:340
 msgid "VPN"
-msgstr ""
+msgstr "VPN"
 
 #: plugins/vpn/PageComponent.qml:76
 msgid ""
