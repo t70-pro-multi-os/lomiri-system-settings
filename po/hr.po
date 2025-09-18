@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-30 16:50+0000\n"
-"PO-Revision-Date: 2025-09-14 10:34+0000\n"
+"PO-Revision-Date: 2025-09-21 14:02+0000\n"
 "Last-Translator: Milo Ivir <mail@milotype.de>\n"
 "Language-Team: Croatian <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings/hr/>\n"
@@ -32,10 +32,12 @@ msgstr "Osobitosti;Postavke;"
 #: lib/LomiriSystemSettingsPrivate/systemimage.cpp:231
 msgid "Can't cancel current request (can't contact service)"
 msgstr ""
+"Nije moguće prekinuti trenutačni zahtjev (usluge se ne mogu kontaktirati)"
 
 #: lib/LomiriSystemSettingsPrivate/systemimage.cpp:244
 msgid "Can't pause current request (can't contact service)"
 msgstr ""
+"Nije moguće zaustaviti trenutačni zahtjev (usluge se ne mogu kontaktirati)"
 
 #: plugins/about/DevMode.qml:34 plugins/about/DevMode.qml:86
 msgid "Developer Mode"
@@ -46,19 +48,23 @@ msgid ""
 "In Developer Mode, anyone can access, change or delete anything on this "
 "device by connecting it to another device."
 msgstr ""
+"U modusu za programere svatko može pristupiti, promijeniti ili izbrisati "
+"bilo što na ovom uređaju putem njegovog povezivanja s jednim drugim uređajem."
 
 #: plugins/about/DevMode.qml:104
 msgid "You need a passcode or passphrase set to use Developer Mode."
 msgstr ""
+"Za korištenje modusa za programere potrebno je postaviti sigurnosni kod ili "
+"sigurnosnu frazu."
 
 #: plugins/about/DevMode.qml:111 plugins/security-privacy/LockSecurity.qml:37
 #: plugins/security-privacy/PhoneLocking.qml:66
 msgid "Lock security"
-msgstr ""
+msgstr "Sigurnosno zaključavanje"
 
 #: plugins/about/License.qml:29
 msgid "Sorry, this license could not be displayed."
-msgstr ""
+msgstr "Žao nam je, ova se licenca nije mogla prikazati."
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugins/about/PageComponent.qml:33 plugin-strings.generated.js:2
@@ -125,7 +131,7 @@ msgstr "Nikada"
 
 #: plugins/about/PageComponent.qml:198
 msgid "Check for updates"
-msgstr "Provjera za nadopunama"
+msgstr "Traži nove verzije"
 
 #: plugins/about/PageComponent.qml:229
 msgid "Legal:"
@@ -234,27 +240,27 @@ msgstr "ABI izdanja"
 
 #: plugins/about/Version.qml:86
 msgid "UBports Image part"
-msgstr ""
+msgstr "Dio slike UBportsa"
 
 #: plugins/about/Version.qml:94
 msgid "Ubuntu build description"
-msgstr ""
+msgstr "Opis Ubuntu izdanja"
 
 #: plugins/about/Version.qml:100
 msgid "Device Image part"
-msgstr ""
+msgstr "Dio slike uređaja"
 
 #: plugins/about/Version.qml:107
 msgid "Device build description"
-msgstr ""
+msgstr "Opis izdanja uređaja"
 
 #: plugins/about/Version.qml:114
 msgid "Customization Image part"
-msgstr ""
+msgstr "Prilagođavanje dijela slike"
 
 #: plugins/about/click.cpp:134
 msgid "Unknown title"
-msgstr ""
+msgstr "Nepoznat naslov"
 
 #: plugins/background/Components/AddRemove.qml:43
 #: plugins/bluetooth/ConfirmPasskeyDialog.qml:49
@@ -339,7 +345,7 @@ msgstr "Prilagođeno"
 
 #: plugins/background/MainPage.qml:225
 msgid "Choose application"
-msgstr "Odaberi aplikaciju"
+msgstr "Odaberite aplikaciju"
 
 #: plugins/background/Preview.qml:54
 msgid "Preview"
@@ -417,11 +423,11 @@ msgstr "Danas"
 
 #: plugins/battery/PageComponent.qml:270
 msgid "Charging now"
-msgstr ""
+msgstr "Punjenje u tijeku"
 
 #: plugins/battery/PageComponent.qml:272
 msgid "Last full charge"
-msgstr ""
+msgstr "Zadnje potpuno punjenje"
 
 #: plugins/battery/PageComponent.qml:274
 msgid "Fully charged"
@@ -429,15 +435,15 @@ msgstr "Potpuno napunjeno"
 
 #: plugins/battery/PageComponent.qml:301
 msgid "Show battery percentage in indicator"
-msgstr ""
+msgstr "Prikaži postotka baterije u indikatoru"
 
 #: plugins/battery/PageComponent.qml:313
 msgid "Show charging information on lock screen"
-msgstr ""
+msgstr "Prikaži podatke punjenja na zaključanom ekranu"
 
 #: plugins/battery/PageComponent.qml:317
 msgid "Ways to reduce battery use:"
-msgstr ""
+msgstr "Načini smanjenja potrošnje baterije:"
 
 #: plugins/battery/PageComponent.qml:321
 msgid "Display brightness"
@@ -446,7 +452,7 @@ msgstr "Svjetlina ekrana"
 #: plugins/battery/PageComponent.qml:346
 #: plugins/security-privacy/PhoneLocking.qml:90
 msgid "Lock when idle"
-msgstr ""
+msgstr "Zaključaj kada nema aktivnosti"
 
 #: plugins/battery/PageComponent.qml:346
 #: plugins/security-privacy/PhoneLocking.qml:91
@@ -497,7 +503,7 @@ msgstr "Bluetooth"
 
 #: plugins/battery/SleepValues.qml:68
 msgid "Lock the device when it's not in use:"
-msgstr ""
+msgstr "Zaključaj uređaj kada se ne koristi:"
 
 #: plugins/battery/SleepValues.qml:69
 msgid "Put the device to sleep when it is not in use:"
@@ -517,6 +523,8 @@ msgid ""
 "Shorter times are more secure. Device won't lock during calls or video "
 "playback."
 msgstr ""
+"Kraća vremena su sigurnija. Uređaj se ne zaključava tijekom poziva ili "
+"reprodukcije videa."
 
 #: plugins/battery/SleepValues.qml:133
 msgid "Device won’t sleep during calls or video playback."
@@ -540,7 +548,7 @@ msgstr "Dopusti"
 
 #: plugins/bluetooth/AuthorizationRequestDialog.qml:46
 msgid "Refuse"
-msgstr ""
+msgstr "Odbij"
 
 #: plugins/bluetooth/ConfirmPasskeyDialog.qml:28
 #: plugins/bluetooth/DisplayPasskeyDialog.qml:26
@@ -554,11 +562,11 @@ msgstr "Zahtjev za povezivanje putem Bluetootha"
 #: plugins/bluetooth/ConfirmPasskeyDialog.qml:37
 #, qt-format
 msgid "Please confirm that the PIN displayed on '%1' matches this one"
-msgstr ""
+msgstr "Potvrdite da se PIN koji je prikazan na '%1' podudara s ovim"
 
 #: plugins/bluetooth/ConfirmPasskeyDialog.qml:57
 msgid "Confirm PIN"
-msgstr ""
+msgstr "Potvrdi PIN"
 
 #: plugins/bluetooth/DevicePage.qml:37 plugins/bluetooth/PageComponent.qml:304
 #: plugins/brightness/PageComponent.qml:175
@@ -614,7 +622,7 @@ msgstr "Video"
 
 #: plugins/bluetooth/DevicePage.qml:55
 msgid "Other Audio"
-msgstr ""
+msgstr "Drugi audio uređaji"
 
 #: plugins/bluetooth/DevicePage.qml:56
 msgid "Joypad"
@@ -642,7 +650,7 @@ msgstr "Kamera"
 
 #: plugins/bluetooth/DevicePage.qml:62
 msgid "Watch"
-msgstr ""
+msgstr "Sat"
 
 #: plugins/bluetooth/DevicePage.qml:63
 msgid "Other"
@@ -713,11 +721,11 @@ msgstr "Upiši sljedeći PIN na %1 i pritisni „Enter” na tipkovnici:"
 
 #: plugins/bluetooth/PageComponent.qml:275
 msgid "Discoverable"
-msgstr ""
+msgstr "Vidljiv"
 
 #: plugins/bluetooth/PageComponent.qml:275
 msgid "Not discoverable"
-msgstr ""
+msgstr "Nije vidljiv"
 
 #: plugins/bluetooth/PageComponent.qml:283
 msgid "Paired devices:"
@@ -819,7 +827,7 @@ msgstr "Koristite jedan drugi ekran:"
 
 #: plugins/brightness/WifiDisplays.qml:158
 msgid "Choose a display:"
-msgstr "Odaberi ekran:"
+msgstr "Odaberite ekran:"
 
 #: plugins/brightness/WifiDisplaysAlert.qml:32
 #, qt-format
@@ -911,12 +919,16 @@ msgid ""
 "When hotspot is on, other devices can use your cellular data connection over "
 "Wi-Fi. Normal data charges apply."
 msgstr ""
+"Kada je hotspot uključen, drugi uređaji mogu koristiti vašu mobilnu vezu "
+"putem Wi-Fi veze. Primjenjuju se uobičajeni troškovi podataka."
 
 #: plugins/hotspot/PageComponent.qml:115
 msgid ""
 "Other devices can use your cellular data connection over the Wi-Fi network. "
 "Normal data charges apply."
 msgstr ""
+"Drugi uređaji mogu koristiti vašu mobilnu vezu putem Wi-Fi veze. Primjenjuju "
+"se uobičajeni troškovi podataka."
 
 #: plugins/hotspot/PageComponent.qml:124
 msgid "Change Password/Setup…"
@@ -968,59 +980,59 @@ msgstr "Jezik i tekst"
 
 #: plugins/language/PageComponent.qml:141
 msgid "Display language…"
-msgstr ""
+msgstr "Jezik prikaza…"
 
 #: plugins/language/PageComponent.qml:157
 msgid "Enable on-screen keyboard"
-msgstr "Aktiviraj tipkovnicu na ekranu"
+msgstr "Aktiviraj ekransku tipkovnicu"
 
 #: plugins/language/PageComponent.qml:169
 msgid "On-screen keyboard"
-msgstr ""
+msgstr "Ekranska tipkovnica"
 
 #: plugins/language/PageComponent.qml:180
 msgid "External keyboard"
-msgstr ""
+msgstr "Eksterna tipkovnica"
 
 #: plugins/language/PageComponent.qml:191
 msgid "Ambiance"
-msgstr ""
+msgstr "Ugođaj"
 
 #: plugins/language/PageComponent.qml:192
 msgid "Suru Dark"
-msgstr ""
+msgstr "Suru tamna"
 
 #: plugins/language/PageComponent.qml:193
 msgid "Suru Black"
-msgstr ""
+msgstr "Suru crna"
 
 #: plugins/language/PageComponent.qml:194
 msgid "Just White"
-msgstr ""
+msgstr "Samo bijela"
 
 #: plugins/language/PageComponent.qml:195
 msgid "Just Black"
-msgstr ""
+msgstr "Samo crna"
 
 #: plugins/language/PageComponent.qml:196
 msgid "Just Grey"
-msgstr ""
+msgstr "Samo siva"
 
 #: plugins/language/PageComponent.qml:197
 msgid "Bordered White"
-msgstr ""
+msgstr "Bijeli rubovi"
 
 #: plugins/language/PageComponent.qml:198
 msgid "Bordered Black"
-msgstr ""
+msgstr "Crni rubovi"
 
 #: plugins/language/PageComponent.qml:199
 msgid "Bordered Grey"
-msgstr ""
+msgstr "Sivi rubovi"
 
 #: plugins/language/PageComponent.qml:202
 msgid "On-screen keyboard theme"
-msgstr ""
+msgstr "Tema ekranske tipkovnice"
 
 #: plugins/language/PageComponent.qml:203
 msgid "Keyboard theme"
@@ -1038,27 +1050,27 @@ msgstr "Automatsko ispravljanje"
 
 #: plugins/language/PageComponent.qml:247
 msgid "Word suggestions"
-msgstr "Sugestije riječi"
+msgstr "Prijedlozi riječi"
 
 #: plugins/language/PageComponent.qml:261
 msgid "Auto capitalization"
-msgstr ""
+msgstr "Automatska početna velika slova"
 
 #: plugins/language/PageComponent.qml:272
 msgid "Turns on Shift to capitalize the first letter of each sentence."
-msgstr ""
+msgstr "Uključuje Shift kako bi svaka rečenica počela velikim slovom."
 
 #: plugins/language/PageComponent.qml:279
 msgid "Auto punctuation"
-msgstr ""
+msgstr "Automatska interpunkcija"
 
 #: plugins/language/PageComponent.qml:291
 msgid "Inserts a period when you tap Space twice."
-msgstr ""
+msgstr "Umeće točku kada dvaput dodirnete razmaknicu."
 
 #: plugins/language/PageComponent.qml:298
 msgid "Key magnifier"
-msgstr ""
+msgstr "Povećalo za tipke"
 
 #: plugins/language/PageComponent.qml:309 plugins/sound/PageComponent.qml:330
 msgid "Keyboard sound"
@@ -1074,11 +1086,11 @@ msgstr "Neprozirnost tipkovnice"
 
 #: plugins/language/PageHardwareKeyboard.qml:33
 msgid "Hardware keyboard"
-msgstr ""
+msgstr "Hardverska tipkovnica"
 
 #: plugins/language/PageHardwareKeyboard.qml:63
 msgid "Layouts and other sources"
-msgstr ""
+msgstr "Rasporedi i drugi izvori"
 
 #: plugins/language/RebootNecessary.qml:34
 msgid "The device needs to restart for changes to take effect."
@@ -1086,15 +1098,15 @@ msgstr "Urađaj se mora ponovo pokrenuti da bi promjene stupile na snagu."
 
 #: plugins/language/RebootNecessary.qml:38
 msgid "Restart Now"
-msgstr ""
+msgstr "Ponovo pokreni sada"
 
 #: plugins/language/SpellChecking.qml:64
 msgid "Current spelling languages:"
-msgstr ""
+msgstr "Trenutačni pravopisni jezici:"
 
 #: plugins/language/SpellChecking.qml:65
 msgid "All languages available:"
-msgstr ""
+msgstr "Svi dostupni jezici:"
 
 #. TRANSLATORS: This is a keyword or name for the launcher plugin which is used while searching
 #: plugins/launcher/PageComponent.qml:32 plugin-strings.generated.js:170
@@ -1103,7 +1115,7 @@ msgstr "Radna površina i pokretač"
 
 #: plugins/launcher/PageComponent.qml:67
 msgid "On desktop mode:"
-msgstr ""
+msgstr "U modusu radne površine:"
 
 #: plugins/launcher/PageComponent.qml:75
 msgid "Enable workspaces"
@@ -1111,7 +1123,7 @@ msgstr "Aktiviraj radne prostore"
 
 #: plugins/launcher/PageComponent.qml:76
 msgid "Support for multiple virtual workspaces"
-msgstr ""
+msgstr "Podrška za višestruke virtualne radne prostore"
 
 #: plugins/launcher/PageComponent.qml:90
 msgid "Always show the launcher"
@@ -1123,7 +1135,7 @@ msgstr "Videa i igre u cjeloekranskom prikazu mogu ga privremeno sakriti."
 
 #: plugins/launcher/PageComponent.qml:108
 msgid "Icon size:"
-msgstr ""
+msgstr "Veličina ikone:"
 
 #: plugins/launcher/PageComponent.qml:163 plugins/reset/PageComponent.qml:76
 #: plugins/reset/ResetLauncherHome.qml:44
@@ -1132,19 +1144,19 @@ msgstr "Resetiraj „Pokretač”"
 
 #: plugins/mouse/Connected.qml:62 plugins/mouse/Connected.qml:228
 msgid "Cursor speed:"
-msgstr ""
+msgstr "Brzina kursora:"
 
 #: plugins/mouse/Connected.qml:98
 msgid "Wheel scrolling speed:"
-msgstr ""
+msgstr "Brzina pomicanja kotačića:"
 
 #: plugins/mouse/Connected.qml:134 plugins/mouse/Connected.qml:301
 msgid "Double-click speed:"
-msgstr ""
+msgstr "Brzina dvostrukog klika:"
 
 #: plugins/mouse/Connected.qml:168 plugins/mouse/Connected.qml:335
 msgid "Test double-click:"
-msgstr ""
+msgstr "Isprobaj dvostruki klik:"
 
 #: plugins/mouse/Connected.qml:214
 msgid "Touchpad"
@@ -1152,7 +1164,7 @@ msgstr "Dodirna ploča"
 
 #: plugins/mouse/Connected.qml:264
 msgid "Finger scrolling speed:"
-msgstr ""
+msgstr "Brzina pomicanja prstima:"
 
 #: plugins/mouse/Connected.qml:389
 msgid "Tap to click"
@@ -1160,7 +1172,7 @@ msgstr "Klikni dodirom"
 
 #: plugins/mouse/Connected.qml:403
 msgid "Scroll with two fingers"
-msgstr ""
+msgstr "Pomiči s dva prsta"
 
 #: plugins/mouse/Connected.qml:410
 msgid "Ignore touchpad when:"
@@ -1172,7 +1184,7 @@ msgstr "Pri tipkanju"
 
 #: plugins/mouse/Connected.qml:446
 msgid "A mouse is connected"
-msgstr "Kad je miš povezan"
+msgstr "Kada je miš povezan"
 
 #: plugins/mouse/None.qml:34
 msgid ""
@@ -1180,12 +1192,17 @@ msgid ""
 "Bluetooth device isn’t detected, make sure it is turned on and its batteries "
 "are charged."
 msgstr ""
+"Povežite miš ili dodirnu ploču putem USB-a ili koristite Bluetooth uređaj. "
+"Ako Bluetooth uređaj nije otkriven, provjerite je li uključen i jesu li "
+"baterije napunjene."
 
 #: plugins/mouse/None.qml:36
 msgid ""
 "You need to use a Bluetooth mouse or touchpad with this display. Make sure "
 "it is close to the device and its batteries are charged."
 msgstr ""
+"S ovim ekranom morate koristiti Bluetooth miš ili dodirnu ploču. Osigurajte "
+"da se nalaze blizu uređaja i da su baterije napunjene."
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
 #: plugins/mouse/PageComponent.qml:29 plugin-strings.generated.js:176
@@ -1230,11 +1247,11 @@ msgstr "Emitiranje putem mobilne mreže nije dostupno"
 
 #: plugins/notifications/CellBroadcast.qml:157
 msgid "Cell Broadcast Enabled"
-msgstr ""
+msgstr "Emitiranje putem mobilne veze aktivirano"
 
 #: plugins/notifications/CellBroadcast.qml:157
 msgid "Cell Broadcast Disabled"
-msgstr ""
+msgstr "Emitiranje putem mobilne veze deaktivirano"
 
 #: plugins/notifications/CellBroadcast.qml:167
 msgid "Alerts:"
@@ -1242,47 +1259,47 @@ msgstr "Uzbune:"
 
 #: plugins/notifications/CellBroadcast.qml:173
 msgid "Receive emergency notifications"
-msgstr ""
+msgstr "Primaj hitne obavijesti"
 
 #: plugins/notifications/CellBroadcast.qml:186
 msgid "Extreme threats"
-msgstr ""
+msgstr "Ekstremne prijetnje"
 
 #: plugins/notifications/CellBroadcast.qml:187
 msgid "Extreme threats to life and property"
-msgstr ""
+msgstr "Ekstremne prijetnje za život i imovinu"
 
 #: plugins/notifications/CellBroadcast.qml:200
 msgid "Severe threats"
-msgstr ""
+msgstr "Ozbiljne prijetnje"
 
 #: plugins/notifications/CellBroadcast.qml:201
 msgid "Severe threats to life and property"
-msgstr ""
+msgstr "Ozbiljne prijetnje za život i imovinu"
 
 #: plugins/notifications/CellBroadcast.qml:214
 msgid "AMBER Alerts"
-msgstr ""
+msgstr "AMBER alarmi"
 
 #: plugins/notifications/CellBroadcast.qml:215
 msgid "Child abduction emergency bulletins"
-msgstr ""
+msgstr "Upozorenja o otmici djece"
 
 #: plugins/notifications/CellBroadcast.qml:228
 msgid "Public safety messages"
-msgstr ""
+msgstr "Poruke za javnu sigurnost"
 
 #: plugins/notifications/CellBroadcast.qml:229
 msgid "Recommended actions to save life and property"
-msgstr ""
+msgstr "Preporučene radnje za spašavanje života i imovine"
 
 #: plugins/notifications/CellBroadcast.qml:242
 msgid "Tests"
-msgstr ""
+msgstr "Testovi"
 
 #: plugins/notifications/CellBroadcast.qml:243
 msgid "Tests alerts"
-msgstr ""
+msgstr "Testovi alarma"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugins/notifications/ClickAppNotifications.qml:62
@@ -1292,7 +1309,7 @@ msgstr "Obavijesti"
 
 #: plugins/notifications/ClickAppNotifications.qml:81
 msgid "Let this app alert me using:"
-msgstr ""
+msgstr "Neka me ova aplikacija upozori pomoću:"
 
 #: plugins/notifications/ClickAppNotifications.qml:91
 #: plugins/notifications/PageComponent.qml:215
@@ -1321,7 +1338,7 @@ msgstr "Zvuk"
 
 #: plugins/notifications/ClickAppsSoundsNotify.qml:44
 msgid "Apps that notify with sound:"
-msgstr ""
+msgstr "Aplikacije koje obavještavaju zvukom:"
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:30
 msgid "Vibration"
@@ -1337,11 +1354,11 @@ msgstr "Vibriraj"
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:70
 msgid "Don't vibrate"
-msgstr ""
+msgstr "Nemoj vibrirati"
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:85
 msgid "Apps that notify with vibrations:"
-msgstr ""
+msgstr "Aplikacije koje obavještavaju vibracijama:"
 
 #: plugins/notifications/PageComponent.qml:91
 #: plugins/notifications/PageComponent.qml:181
@@ -1383,7 +1400,7 @@ msgstr "Unesite URI"
 
 #: plugins/printing/AddPrinter.qml:78
 msgid "Devices"
-msgstr "Urežaji"
+msgstr "Uređaji"
 
 #: plugins/printing/AddPrinter.qml:133
 msgid "No devices found."
@@ -1470,7 +1487,7 @@ msgstr "Otkriveni pisači"
 
 #: plugins/printing/PageComponent.qml:136
 msgid "Delete"
-msgstr "Obriši"
+msgstr "Izbriši"
 
 #: plugins/printing/PageComponent.qml:149
 #: plugins/printing/printer-sub-pages/Policies.qml:50
@@ -1499,7 +1516,7 @@ msgstr "Kopije i stranice"
 
 #: plugins/printing/PrinterConnection.qml:67
 msgid "Host"
-msgstr ""
+msgstr "Glavno računalo"
 
 #: plugins/printing/printer-sub-pages/CopiesAndPages.qml:26
 msgid "Copies"
@@ -1570,11 +1587,11 @@ msgstr "Nema poruka"
 
 #: plugins/printing/printer-sub-pages/Status.qml:48
 msgid "Jobs"
-msgstr ""
+msgstr "Zadaci"
 
 #: plugins/printing/printer-sub-pages/Status.qml:53
 msgid "Manage Print Jobs"
-msgstr ""
+msgstr "Upravljaj zadacima ispisa"
 
 #: plugins/printing/printer-sub-pages/Status.qml:84
 msgid "Model"
@@ -1582,11 +1599,11 @@ msgstr "Model"
 
 #: plugins/printing/printer-sub-pages/Status.qml:85
 msgid "Local Raw Printer"
-msgstr ""
+msgstr "Lokalni pisač bez obrade"
 
 #: plugins/printing/printer-sub-pages/Status.qml:88
 msgid "Print test page"
-msgstr ""
+msgstr "Ispiši probnu stranicu"
 
 #: plugins/reset/EraseEverything.qml:41 plugins/reset/PageComponent.qml:116
 msgid ""
@@ -1598,7 +1615,7 @@ msgstr ""
 
 #: plugins/reset/EraseEverything.qml:44
 msgid "Erase & Reset Everything"
-msgstr "Obriši i ponovno postavi sve"
+msgstr "Izbriši i resetiraj sve"
 
 #: plugins/reset/PageComponent.qml:35
 msgid "Reset device"
@@ -1622,7 +1639,7 @@ msgstr ""
 
 #: plugins/reset/PageComponent.qml:108
 msgid "Erase & Reset All"
-msgstr "Obriši i resetiraj sve"
+msgstr "Izbriši i resetiraj sve"
 
 #: plugins/reset/ResetAllSettings.qml:31
 msgid "Reset all system settings"
@@ -1631,11 +1648,11 @@ msgstr "Ponovo postavi sve postavke sustava"
 #: plugins/security-privacy/AppAccess.qml:29
 #: plugins/security-privacy/PageComponent.qml:222
 msgid "App permissions"
-msgstr ""
+msgstr "Dozvole za aplikacije"
 
 #: plugins/security-privacy/AppAccess.qml:69
 msgid "Apps that you have granted access to:"
-msgstr ""
+msgstr "Aplikacije kojima ste odobrili pristup:"
 
 #: plugins/security-privacy/AppAccess.qml:102
 #, qt-format
@@ -1648,36 +1665,40 @@ msgstr "0"
 
 #: plugins/security-privacy/AppAccess.qml:118
 msgid "Apps may also request access to online accounts."
-msgstr ""
+msgstr "Aplikacije također mogu zatražiti pristup internetskim računima."
 
 #: plugins/security-privacy/AppAccess.qml:123
 msgid "Online Accounts…"
-msgstr ""
+msgstr "Internetski računi …"
 
 #: plugins/security-privacy/Encryption.qml:33
 #: plugins/security-privacy/PageComponent.qml:157
 msgid "Encryption (Experimental)"
-msgstr ""
+msgstr "Šifriranje (eksperimentalno)"
 
 #: plugins/security-privacy/Encryption.qml:57
 msgid "Setup failed, please try again later."
-msgstr ""
+msgstr "Postavljanje nije uspjelo. Pokušajte ponovo kasnije."
 
 #: plugins/security-privacy/Encryption.qml:59
 msgid ""
 "Storage is low. Please make available space by removing unnecessary files "
 "and try again."
 msgstr ""
+"Malo memorije. Oslobodite memoriju uklanjanjem starih datoteka i pokušajte "
+"ponovo."
 
 #: plugins/security-privacy/Encryption.qml:61
 msgid "Encryption failed. Please try again later."
-msgstr ""
+msgstr "Šifriranje nije uspjelo. Pokušajte ponovo kasnije."
 
 #: plugins/security-privacy/Encryption.qml:63
 msgid ""
 "Migration failed. Please make available space by removing old files and try "
 "again."
 msgstr ""
+"Migracija nije uspjela. Oslobodite memoriju uklanjanjem starih datoteka i "
+"pokušajte ponovo."
 
 #: plugins/security-privacy/Encryption.qml:65
 msgid ""
@@ -1691,10 +1712,12 @@ msgid ""
 "Cleanup failed. This might indicate that migration has succeeded. Please "
 "reboot the device."
 msgstr ""
+"Čišćenje nije uspjelo. To bi moglo značiti da je migracija uspjela. Ponovo "
+"pokrenite uređaj."
 
 #: plugins/security-privacy/Encryption.qml:69
 msgid "Ending phase failed. Please reboot the device manually."
-msgstr ""
+msgstr "Završna faza nije uspjela. Ponovo pokrenite uređaj ručno."
 
 #: plugins/security-privacy/Encryption.qml:72 plugins/wifi/Common.qml:36
 msgid "Unknown error"
@@ -1706,15 +1729,15 @@ msgstr "Greška"
 
 #: plugins/security-privacy/Encryption.qml:98
 msgid "Encryption"
-msgstr "Enkripcija"
+msgstr "Šifriranje"
 
 #: plugins/security-privacy/Encryption.qml:99
 msgid "Encrypting device, please don't close this window."
-msgstr ""
+msgstr "Uređaj se šifrira, nemojte zatvoriti ovaj prozor."
 
 #: plugins/security-privacy/Encryption.qml:100
 msgid "Please enter your PIN or password to continue"
-msgstr ""
+msgstr "Za nastavljanje upišite svoj PIN ili lozinku"
 
 #: plugins/security-privacy/Encryption.qml:124
 msgid "PIN or password"
@@ -1722,25 +1745,31 @@ msgstr "PIN ili lozinka"
 
 #: plugins/security-privacy/Encryption.qml:182
 msgid "About encryption on your device:"
-msgstr ""
+msgstr "O šifriranju na Vašem uređaju:"
 
 #: plugins/security-privacy/Encryption.qml:187
 msgid ""
 "• Encryption protects against access to phone data when the phone is "
 "connected to a PC or other device."
 msgstr ""
+"• Šifriranje štiti od pristupa telefonskim podacima kada je telefon povezan "
+"s računalom ili drugim uređajem."
 
 #: plugins/security-privacy/Encryption.qml:194
 msgid ""
 "• This device generation doesn't support encryption and container "
 "technologies with user data access at the same time. "
 msgstr ""
+"• Ova generacija uređaja ne podržava tehnologije šifriranja i kontejnera s "
+"istovremenim pristupom korisničkim podacima. "
 
 #: plugins/security-privacy/Encryption.qml:202
 msgid ""
 "• Data will be migrated to encrypted storage. The device needs some free "
 "space for this migration. "
 msgstr ""
+"• Podaci će se migrirati u šifriranu memoriju. Za novu migraciju uređaj "
+"treba ponešto memorije. "
 
 #: plugins/security-privacy/Encryption.qml:210
 msgid "Encrypt device"
@@ -1752,15 +1781,15 @@ msgstr "Šifriranje je uključeno."
 
 #: plugins/security-privacy/Location.qml:96
 msgid "Let the device detect your location:"
-msgstr ""
+msgstr "Neka uređaj otkrije vašu lokaciju:"
 
 #: plugins/security-privacy/Location.qml:175
 msgid "Using GPS only (less accurate)"
-msgstr ""
+msgstr "Korištenje samo GPS-a (manje precizno)"
 
 #: plugins/security-privacy/Location.qml:176
 msgid "Using GPS"
-msgstr ""
+msgstr "Korištenje GPS-a"
 
 #: plugins/security-privacy/Location.qml:188
 #, qt-format
@@ -1768,6 +1797,9 @@ msgid ""
 "Using GPS, anonymized Wi-Fi and cellular network info.<br>By selecting this "
 "option you accept the <a href='%1'>Nokia HERE terms and conditions</a>."
 msgstr ""
+"Korištenje GPS-a, anonimiziranog Wi-Fi-ja i informacija o mobilnoj "
+"mreži.<br>Odabirom ove opcije prihvaćate <a href='%1'>uvjete i odredbe "
+"tvrtke Nokia HERE</a>."
 
 #: plugins/security-privacy/Location.qml:189
 #, qt-format
@@ -1775,46 +1807,62 @@ msgid ""
 "Using GPS and anonymized Wi-Fi info.<br>By selecting this option you accept "
 "the <a href='%1'>Nokia HERE terms and conditions</a>."
 msgstr ""
+"Korištenje GPS-a i anonimiziranih Wi-Fi informacija.<br>Odabirom ove opcije "
+"prihvaćate <a href='%1'>uvjete i odredbe tvrtke Nokia HERE</a>."
 
 #: plugins/security-privacy/Location.qml:195
 msgid "Not at all"
-msgstr ""
+msgstr "Uopće ne"
 
 #: plugins/security-privacy/Location.qml:212
 msgid ""
 "Uses GPS to detect your rough location. When off, GPS turns off to save "
 "battery."
 msgstr ""
+"Koristi GPS za otkrivanje vaše grube lokacije. Kada je isključen, GPS se "
+"isključuje radi štednje baterije."
 
 #: plugins/security-privacy/Location.qml:214
 msgid ""
 "Uses Wi-Fi and GPS to detect your rough location. Turning off location "
 "detection saves battery."
 msgstr ""
+"Koristi Wi-Fi i GPS za otkrivanje vaše grube lokacije. Isključivanje "
+"otkrivanja lokacije štedi potrošnju baterije."
 
 #: plugins/security-privacy/Location.qml:216
 msgid ""
 "Uses Wi-Fi (currently off) and GPS to detect your rough location. Turning "
 "off location detection saves battery."
 msgstr ""
+"Koristi Wi-Fi (trenutačno isključeno) i GPS za otkrivanje vaše grube "
+"lokacije. Isključivanje otkrivanja lokacije štedi potrošnju baterije."
 
 #: plugins/security-privacy/Location.qml:218
 msgid ""
 "Uses Wi-Fi, cell tower locations, and GPS to detect your rough location. "
 "Turning off location detection saves battery."
 msgstr ""
+"Koristi Wi-Fi, lokacije odašiljača i GPS za otkrivanje vaše grube lokacije. "
+"Isključivanje otkrivanja lokacije štedi potrošnju baterije."
 
 #: plugins/security-privacy/Location.qml:220
 msgid ""
 "Uses Wi-Fi, cell tower locations (no current cellular connection), and GPS "
 "to detect your rough location. Turning off location detection saves battery."
 msgstr ""
+"Koristi Wi-Fi, lokacije odašiljača (trenutačno nema mobilne veze i GPS za "
+"otkrivanje vaše grube lokacije. Isključivanje otkrivanja lokacije štedi "
+"potrošnju baterije."
 
 #: plugins/security-privacy/Location.qml:222
 msgid ""
 "Uses Wi-Fi (currently off), cell tower locations, and GPS to detect your "
 "rough location. Turning off location detection saves battery."
 msgstr ""
+"Koristi Wi-Fi (trenutačno isključeno), lokacije odašiljača i GPS za "
+"otkrivanje vaše grube lokacije. Isključivanje otkrivanja lokacije štedi "
+"potrošnju baterije."
 
 #: plugins/security-privacy/Location.qml:224
 msgid ""
@@ -1822,6 +1870,9 @@ msgid ""
 "connection), and GPS to detect your rough location. Turning off location "
 "detection saves battery."
 msgstr ""
+"Koristi Wi-Fi (trenutačno isključeno), lokacije odašiljača (trenutačno nema "
+"mobilna veza) i GPS za otkrivanje vaše grube lokacije. Isključivanje "
+"otkrivanja lokacije štedi potrošnju baterije."
 
 #: plugins/security-privacy/Location.qml:231
 msgid "Let apps access this location:"
@@ -2035,7 +2086,7 @@ msgstr "Kružna mustra"
 
 #: plugins/security-privacy/PincodePrompts.qml:56
 msgid "Click or swipe on digits to unlock"
-msgstr "Kliknite ili povlačite prstom preko brojki za otključavanje"
+msgstr "Za otključavanje kliknite ili povlačite prstom preko brojki"
 
 #: plugins/security-privacy/PincodePrompts.qml:78
 msgid "Select pin code prompt:"
@@ -2043,7 +2094,7 @@ msgstr "Upit za biranje pin koda:"
 
 #: plugins/security-privacy/SimPin.qml:47
 msgid "Change SIM PIN"
-msgstr "Promijni SIM PIN"
+msgstr "Promijnite SIM PIN"
 
 #: plugins/security-privacy/SimPin.qml:52
 #: plugins/security-privacy/SimPin.qml:218
@@ -2152,7 +2203,7 @@ msgstr "Nije bilo moguće postaviti sigurnosni savjet za ekran"
 
 #: plugins/security-privacy/securityprivacy.cpp:461
 msgid "Authentication token manipulation error"
-msgstr "Manipulacijska greška tokena ovjere"
+msgstr "Greška pri rukovanju autentifikacijskim tokenom"
 
 #: plugins/sound/PageComponent.qml:95
 msgid "Silent Mode"
@@ -2164,7 +2215,7 @@ msgstr "Glasnoća zvona:"
 
 #: plugins/sound/PageComponent.qml:161
 msgid "High volume can damage your hearing."
-msgstr "Jaka glasnoća može oštetiti vaš sluh."
+msgstr "Jaka glasnoća može oštetiti sluh."
 
 #: plugins/sound/PageComponent.qml:169
 msgid "Phone calls:"
@@ -2316,7 +2367,7 @@ msgstr "Koristi USB za:"
 
 #: plugins/usb/PageComponent.qml:34
 msgid "Charging only"
-msgstr "Samo napajanje"
+msgstr "Samo punjenje"
 
 #: plugins/usb/PageComponent.qml:35
 msgid "File transfer"
@@ -2324,7 +2375,7 @@ msgstr "Prijenos datotka"
 
 #: plugins/usb/PageComponent.qml:36
 msgid "USB tethering"
-msgstr ""
+msgstr "Dijeljenje USB veze"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugins/vpn/PageComponent.qml:31 plugin-strings.generated.js:340
@@ -2404,7 +2455,7 @@ msgstr "IP podešavanje nije više valjano"
 
 #: plugins/wifi/Common.qml:50
 msgid "Your authentication details were incorrect"
-msgstr "Vaše pojedinosti ovjere su pogrešne"
+msgstr "Vaši podaci za autentifikaciju se bili netočni"
 
 #: plugins/wifi/Common.qml:52
 msgid "802.1X supplicant disconnected"
@@ -2420,7 +2471,7 @@ msgstr "802.1X opskrbitelj nije uspio"
 
 #: plugins/wifi/Common.qml:58
 msgid "802.1X supplicant took too long to authenticate"
-msgstr "802.1X opskrbitelju je trebalo previše vremena za ovjeru"
+msgstr "802.1X opskrbitelju je trebalo previše vremena za autentifikaciju"
 
 #: plugins/wifi/Common.qml:60
 msgid "DHCP client failed to start"
@@ -2460,7 +2511,7 @@ msgstr "Aktivna veza uređaja je nestala"
 
 #: plugins/wifi/Common.qml:78
 msgid "Device disconnected by user or client"
-msgstr "Uređaj je odspojen od strane korisnika ili klijenta"
+msgstr "Korisnik ili klijent je odspojio uređaj"
 
 #: plugins/wifi/Common.qml:80
 msgid "The device's existing connection was assumed"
@@ -2517,19 +2568,19 @@ msgstr "IP Adresa"
 
 #: plugins/wifi/NetworkDetailsBrief.qml:95
 msgid "Netmask"
-msgstr ""
+msgstr "Maska podmreže"
 
 #: plugins/wifi/NetworkDetailsBrief.qml:101
 msgid "Gateway"
-msgstr ""
+msgstr "Mrežni prolaz"
 
 #: plugins/wifi/OtherNetwork.qml:116
 #, qt-format
 msgid "%1 will be filled with the SSID of the wifi network"
 msgid_plural "Connect to %1"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 će se ispuniti sa SSID-jem wifi mreže"
+msgstr[1] "Poveži se na %1"
+msgstr[2] "Poveži se na %1"
 
 #: plugins/wifi/OtherNetwork.qml:117
 msgid "Connect to Hidden Network"
@@ -2581,7 +2632,7 @@ msgstr "Unutarnja autentifikacija"
 
 #: plugins/wifi/OtherNetwork.qml:421
 msgid "CA certificate"
-msgstr ""
+msgstr "CA certifikat"
 
 #. TRANSLATORS: %1 is the name of a certificate file.
 #. The ellipsis indicates that the file name has been
@@ -2643,7 +2694,7 @@ msgstr "Pac datoteka"
 
 #: plugins/wifi/OtherNetwork.qml:697
 msgid "Pac provisioning"
-msgstr ""
+msgstr "Pružanje .pac datoteke"
 
 #: plugins/wifi/OtherNetwork.qml:711
 msgid "Disabled"
@@ -2699,7 +2750,7 @@ msgstr "Zapamti lozinku"
 
 #: plugins/wifi/PageComponent.qml:129
 msgid "Connect to hidden network…"
-msgstr "Poveži na skrivenu mrežu …"
+msgstr "Poveži se na skrivenu mrežu …"
 
 #: plugins/wifi/PageComponent.qml:139 plugins/wifi/PreviousNetworks.qml:27
 msgid "Previous networks"
@@ -2707,7 +2758,7 @@ msgstr "Prijašnje mreže"
 
 #: plugins/wifi/RemoveBackground.qml:28
 msgid "Clear"
-msgstr "Izbriši"
+msgstr "Poništi"
 
 #: plugins/wifi/certhandler.cpp:258
 msgid "Private key"
@@ -2882,12 +2933,12 @@ msgstr "baterija"
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
 #: plugin-strings.generated.js:64
 msgid "power"
-msgstr ""
+msgstr "energija"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
 #: plugin-strings.generated.js:66
 msgid "charge"
-msgstr ""
+msgstr "napunjenost"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
 #: plugin-strings.generated.js:68
@@ -3037,7 +3088,7 @@ msgstr "avion"
 #. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
 #: plugin-strings.generated.js:126
 msgid "offline"
-msgstr ""
+msgstr "offline"
 
 #. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
 #: plugin-strings.generated.js:128
@@ -3067,7 +3118,7 @@ msgstr "hotspot"
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:142 plugin-strings.generated.js:338
 msgid "tethering"
-msgstr ""
+msgstr "sijeljenje veze"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #: plugin-strings.generated.js:146
@@ -3314,7 +3365,7 @@ msgstr "resetiraj"
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
 #: plugin-strings.generated.js:266
 msgid "erase"
-msgstr "obriši"
+msgstr "izbriši"
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
 #: plugin-strings.generated.js:268
@@ -3439,22 +3490,22 @@ msgstr "usb"
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:330
 msgid "adb"
-msgstr ""
+msgstr "adb"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:332
 msgid "mtp"
-msgstr ""
+msgstr "mtp"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:334
 msgid "rndis"
-msgstr ""
+msgstr "rndis"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:336
 msgid "charging"
-msgstr ""
+msgstr "punjenje"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugin-strings.generated.js:348
@@ -3475,7 +3526,7 @@ msgstr "ip"
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugin-strings.generated.js:356
 msgid "routing"
-msgstr ""
+msgstr "usmjeravanje"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
 #: plugin-strings.generated.js:364
