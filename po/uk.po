@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-30 16:50+0000\n"
-"PO-Revision-Date: 2025-09-21 14:02+0000\n"
+"PO-Revision-Date: 2025-09-28 15:01+0000\n"
 "Last-Translator: Libre Fox <libre_fox@ilyamikcoder.com>\n"
 "Language-Team: Ukrainian <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings/uk/>\n"
@@ -24,7 +24,7 @@ msgstr ""
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
 msgid "System Settings"
-msgstr "Системні параметри"
+msgstr "Параметри"
 
 #: lomiri-system-settings.desktop.in:5
 msgid "Preferences;Settings;"
@@ -65,7 +65,7 @@ msgstr "Захист блокування"
 
 #: plugins/about/License.qml:29
 msgid "Sorry, this license could not be displayed."
-msgstr "Вибачте, ці умови ліцензування не може бути показано."
+msgstr "Вибачте, ці умови ліцензування не можуть бути показані."
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugins/about/PageComponent.qml:33 plugin-strings.generated.js:2
@@ -217,7 +217,7 @@ msgstr "За розміром"
 #: plugins/about/Storage.qml:274 plugins/battery/PageComponent.qml:103
 #: plugins/battery/PageComponent.qml:284
 msgid "N/A"
-msgstr "н/д"
+msgstr "Н/Д"
 
 #: plugins/about/Version.qml:33
 msgid "OS Build Details"
@@ -309,7 +309,7 @@ msgstr "Тло та зовнішній вигляд"
 
 #: plugins/background/MainPage.qml:97
 msgid "Global theme settings:"
-msgstr "Глобальні налаштування теми:"
+msgstr "Глобальні параметри теми:"
 
 #: plugins/background/MainPage.qml:101
 msgid "Enable dark mode for the environment"
@@ -878,7 +878,7 @@ msgstr "Зміна налаштувань точки доступу"
 
 #: plugins/hotspot/HotspotSetup.qml:61
 msgid "Set Up Hotspot"
-msgstr "Налаштування точки доступу"
+msgstr "Параметри точки доступу"
 
 #: plugins/hotspot/HotspotSetup.qml:145
 msgid "Hotspot name"
@@ -915,7 +915,7 @@ msgstr "Почати"
 #: plugins/hotspot/PageComponent.qml:33 plugins/hotspot/PageComponent.qml:85
 #: plugin-strings.generated.js:136
 msgid "Hotspot"
-msgstr "Точка"
+msgstr "Точка доступу"
 
 #: plugins/hotspot/PageComponent.qml:114
 msgid ""
@@ -1508,7 +1508,7 @@ msgstr "Стан принтера"
 
 #: plugins/printing/Printer.qml:43
 msgid "General settings"
-msgstr "Загальні налаштування"
+msgstr "Загальні параметри"
 
 #: plugins/printing/Printer.qml:44
 msgid "Policies"
@@ -1614,8 +1614,8 @@ msgid ""
 "All documents, saved games, settings, and other items will be permanently "
 "deleted from this device."
 msgstr ""
-"Усі документи, збережені ігри, налаштування та інші елементи будуть "
-"остаточно вилучені з цього пристрою."
+"Усі документи, збережені ігри, параметри та інші елементи будуть остаточно "
+"вилучені з цього пристрою."
 
 #: plugins/reset/EraseEverything.qml:44
 msgid "Erase & Reset Everything"
@@ -2287,7 +2287,7 @@ msgstr "Використовуйте кнопку «+» щоб імпортув�
 
 #: plugins/sound/SoundSelector.qml:289
 msgid "Choose from"
-msgstr "Оберіть форму"
+msgstr "Оберіть з"
 
 #: plugins/time-date/ChooseTimeZone.qml:30
 msgid "Time zone"
