@@ -9,17 +9,17 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-30 16:50+0000\n"
-"PO-Revision-Date: 2025-06-20 15:43+0000\n"
-"Last-Translator: Serhii Horichenko <serhii@horichenko.com>\n"
-"Language-Team: Ukrainian <https://hosted.weblate.org/projects/lomiri/lomiri-"
-"system-settings/uk/>\n"
+"PO-Revision-Date: 2025-09-21 14:02+0000\n"
+"Last-Translator: Libre Fox <libre_fox@ilyamikcoder.com>\n"
+"Language-Team: Ukrainian <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings/uk/>\n"
 "Language: uk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 5.13-dev\n"
+"X-Generator: Weblate 5.14-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:42+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -37,7 +37,8 @@ msgstr ""
 
 #: lib/LomiriSystemSettingsPrivate/systemimage.cpp:244
 msgid "Can't pause current request (can't contact service)"
-msgstr "Не вдалося призупити поточний запит (не вдалося з’єднатися зі службою)"
+msgstr ""
+"Не вдалося призупинити поточний запит (не вдалося з’єднатися зі службою)"
 
 #: plugins/about/DevMode.qml:34 plugins/about/DevMode.qml:86
 msgid "Developer Mode"
@@ -413,7 +414,7 @@ msgstr "Рівень заряду"
 #: plugins/battery/PageComponent.qml:108
 #, qt-format
 msgid "%1%"
-msgstr "%1 %"
+msgstr "%1%"
 
 #: plugins/battery/PageComponent.qml:187 plugins/battery/PageComponent.qml:189
 msgid "Yesterday"
@@ -647,7 +648,7 @@ msgstr "Принтер"
 
 #: plugins/bluetooth/DevicePage.qml:61
 msgid "Camera"
-msgstr "Відеокамера"
+msgstr "Камера"
 
 #: plugins/bluetooth/DevicePage.qml:62
 msgid "Watch"
@@ -894,7 +895,7 @@ msgstr "Потрібен пароль (рекомендовано)"
 #: plugins/hotspot/HotspotSetup.qml:197 plugins/wifi/NetworkDetails.qml:87
 #: plugins/wifi/NetworkDetailsBrief.qml:76 plugins/wifi/OtherNetwork.qml:847
 msgid "Show password"
-msgstr "Показувати пароль"
+msgstr "Показати пароль"
 
 #: plugins/hotspot/HotspotSetup.qml:219
 msgid "Starting the hotspot will turn on Wi-Fi."
@@ -1119,7 +1120,7 @@ msgstr "Робочий стіл та запускач програм"
 
 #: plugins/launcher/PageComponent.qml:67
 msgid "On desktop mode:"
-msgstr ""
+msgstr "У режимі робочого столу:"
 
 #: plugins/launcher/PageComponent.qml:75
 msgid "Enable workspaces"
@@ -1441,7 +1442,7 @@ msgstr "Додатково"
 #: plugins/security-privacy/Location.qml:34
 #: plugins/security-privacy/PageComponent.qml:203
 msgid "Location"
-msgstr "Місце перебування"
+msgstr "Розташування"
 
 #: plugins/printing/AddPrinterDetails.qml:219
 msgid "Driver"
@@ -1677,42 +1678,48 @@ msgstr "Онлайн-акаунти…"
 #: plugins/security-privacy/Encryption.qml:33
 #: plugins/security-privacy/PageComponent.qml:157
 msgid "Encryption (Experimental)"
-msgstr ""
+msgstr "Шифрування (Експериментально)"
 
 #: plugins/security-privacy/Encryption.qml:57
 msgid "Setup failed, please try again later."
-msgstr ""
+msgstr "Налаштування не вдалося, спробуйте пізніше."
 
 #: plugins/security-privacy/Encryption.qml:59
 msgid ""
 "Storage is low. Please make available space by removing unnecessary files "
 "and try again."
 msgstr ""
+"Недостатньо місця для зберігання. Звільніть місце, видаливши непотрібні "
+"файли, і спробуйте ще раз."
 
 #: plugins/security-privacy/Encryption.qml:61
 msgid "Encryption failed. Please try again later."
-msgstr ""
+msgstr "Шифрування не вдалося. Спробуйте пізніше."
 
 #: plugins/security-privacy/Encryption.qml:63
 msgid ""
 "Migration failed. Please make available space by removing old files and try "
 "again."
 msgstr ""
+"Міграція не вдалася. Звільніть місце, видаливши старі файли, і спробуйте ще "
+"раз."
 
 #: plugins/security-privacy/Encryption.qml:65
 msgid ""
 "Disabling autologin failed. Please report this incident to the developers."
-msgstr ""
+msgstr "Вимкнення автологіну не вдалося. Повідомте про цю проблему розробникам."
 
 #: plugins/security-privacy/Encryption.qml:67
 msgid ""
 "Cleanup failed. This might indicate that migration has succeeded. Please "
 "reboot the device."
 msgstr ""
+"Очищення не вдалося. Це може означати, що міграція пройшла успішно. "
+"Перезавантажте пристрій."
 
 #: plugins/security-privacy/Encryption.qml:69
 msgid "Ending phase failed. Please reboot the device manually."
-msgstr ""
+msgstr "Фаза завершення не вдалася. Будь ласка, перезавантажте пристрій вручну."
 
 #: plugins/security-privacy/Encryption.qml:72 plugins/wifi/Common.qml:36
 msgid "Unknown error"
@@ -1720,7 +1727,7 @@ msgstr "Невідома помилка"
 
 #: plugins/security-privacy/Encryption.qml:82
 msgid "Error"
-msgstr ""
+msgstr "Помилка"
 
 #: plugins/security-privacy/Encryption.qml:98
 msgid "Encryption"
@@ -1728,57 +1735,51 @@ msgstr "Шифрування"
 
 #: plugins/security-privacy/Encryption.qml:99
 msgid "Encrypting device, please don't close this window."
-msgstr ""
+msgstr "Шифрування пристрою, будь ласка не закривайте це вікно."
 
 #: plugins/security-privacy/Encryption.qml:100
 msgid "Please enter your PIN or password to continue"
-msgstr ""
+msgstr "Введіть PIN-код або пароль щоб продовжити"
 
 #: plugins/security-privacy/Encryption.qml:124
-#, fuzzy
-#| msgid "Show password"
 msgid "PIN or password"
-msgstr "Показувати пароль"
+msgstr "PIN-код або пароль"
 
 #: plugins/security-privacy/Encryption.qml:182
 msgid "About encryption on your device:"
-msgstr ""
+msgstr "Про шифрування на вашому пристрої:"
 
 #: plugins/security-privacy/Encryption.qml:187
-#, fuzzy
-#| msgid ""
-#| "Encryption protects against access to phone data when the phone is "
-#| "connected to a PC or other device."
 msgid ""
 "• Encryption protects against access to phone data when the phone is "
 "connected to a PC or other device."
 msgstr ""
-"Шифрування захистить дані вашого телефону від небажаного доступу під час "
-"з’єднання з комп’ютером або іншим пристроєм."
+"• Шифрування захистить дані вашого телефону від небажаного доступу під час з’"
+"єднання з комп’ютером або іншим пристроєм."
 
 #: plugins/security-privacy/Encryption.qml:194
 msgid ""
 "• This device generation doesn't support encryption and container "
 "technologies with user data access at the same time. "
 msgstr ""
+"• Це покоління пристрою не підтримує одночасне використання технологій "
+"шифрування та контейнеризації з доступом до даних користувача. "
 
 #: plugins/security-privacy/Encryption.qml:202
 msgid ""
 "• Data will be migrated to encrypted storage. The device needs some free "
 "space for this migration. "
 msgstr ""
+"• Дані будуть перенесені в зашифроване сховище. Для цього на пристрої має "
+"бути достатньо вільного місця. "
 
 #: plugins/security-privacy/Encryption.qml:210
-#, fuzzy
-#| msgid "Encryption"
 msgid "Encrypt device"
-msgstr "Шифрування"
+msgstr "Зашифрувати пристрій"
 
 #: plugins/security-privacy/Encryption.qml:223
-#, fuzzy
-#| msgid "Encryption"
 msgid "Encryption is enabled."
-msgstr "Шифрування"
+msgstr "Шифрування увімкнено."
 
 #: plugins/security-privacy/Location.qml:96
 msgid "Let the device detect your location:"
@@ -2013,7 +2014,7 @@ msgstr "Увімкн."
 #: plugins/security-privacy/PageComponent.qml:158
 #: plugins/security-privacy/PageComponent.qml:211
 msgid "Off"
-msgstr "Вимкн."
+msgstr "Вимк."
 
 #: plugins/security-privacy/PageComponent.qml:165
 msgid "Privacy"
@@ -2254,13 +2255,11 @@ msgstr "Вібрація зі звуком повідомлення"
 
 #: plugins/sound/PageComponent.qml:298
 msgid "Calendar reminder sound:"
-msgstr ""
+msgstr "Звук нагадування календаря:"
 
 #: plugins/sound/PageComponent.qml:305 plugins/sound/PageComponent.qml:312
-#, fuzzy
-#| msgid "Calendar"
 msgid "Calendar sound"
-msgstr "Календар"
+msgstr "Звук календаря"
 
 #: plugins/sound/PageComponent.qml:326
 msgid "Other sounds:"
@@ -2275,20 +2274,16 @@ msgid "Other vibrations"
 msgstr "Інші вібрації"
 
 #: plugins/sound/SoundSelector.qml:105
-#, fuzzy
-#| msgid "Other sounds:"
 msgid "System sounds"
-msgstr "Інші звуки:"
+msgstr "Інші системні звуки"
 
 #: plugins/sound/SoundSelector.qml:105
-#, fuzzy
-#| msgid "Custom message sound"
 msgid "Custom sounds"
-msgstr "Власний звук повідомлення"
+msgstr "Користувацькі звуки"
 
 #: plugins/sound/SoundSelector.qml:189
 msgid "Use the \"+\" button to import new sound"
-msgstr ""
+msgstr "Використовуйте кнопку «+» щоб імпортувати новий звук"
 
 #: plugins/sound/SoundSelector.qml:289
 msgid "Choose from"
@@ -2372,23 +2367,19 @@ msgstr "USB"
 
 #: plugins/usb/PageComponent.qml:30
 msgid "Use USB for:"
-msgstr ""
+msgstr "Використовувати USB для:"
 
 #: plugins/usb/PageComponent.qml:34
-#, fuzzy
-#| msgid "Charging now"
 msgid "Charging only"
-msgstr "Заряджання"
+msgstr "Лише заряджання"
 
 #: plugins/usb/PageComponent.qml:35
 msgid "File transfer"
-msgstr ""
+msgstr "Передача файлів"
 
 #: plugins/usb/PageComponent.qml:36
-#, fuzzy
-#| msgid "tethering"
 msgid "USB tethering"
-msgstr "модем"
+msgstr "USB-модем"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugins/vpn/PageComponent.qml:31 plugin-strings.generated.js:340
@@ -2445,7 +2436,7 @@ msgstr "Причину не вказано"
 
 #: plugins/wifi/Common.qml:40
 msgid "Device is now managed"
-msgstr "Тепер пристрій є керованим"
+msgstr "Пристрій обслуговується"
 
 #: plugins/wifi/Common.qml:42
 msgid "Device is now unmanaged"
@@ -2497,7 +2488,7 @@ msgstr "помилка клієнту DHCP"
 
 #: plugins/wifi/Common.qml:64
 msgid "DHCP client failed"
-msgstr "критична помилка клієнту DHCP"
+msgstr "Помилка клієнту DHCP"
 
 #: plugins/wifi/Common.qml:66
 msgid "Shared connection service failed to start"
@@ -2552,7 +2543,7 @@ msgstr "Не вдалося використати залежність з’є�
 
 #: plugins/wifi/Common.qml:90
 msgid "ModemManager is unavailable"
-msgstr "ModemManager недоступнийІ"
+msgstr "ModemManager недоступний"
 
 #: plugins/wifi/Common.qml:92
 msgid "The Wi-Fi network could not be found"
@@ -2585,19 +2576,19 @@ msgstr "IP-адреса"
 
 #: plugins/wifi/NetworkDetailsBrief.qml:95
 msgid "Netmask"
-msgstr ""
+msgstr "Маска мережі"
 
 #: plugins/wifi/NetworkDetailsBrief.qml:101
 msgid "Gateway"
-msgstr ""
+msgstr "Мережевий шлюз"
 
 #: plugins/wifi/OtherNetwork.qml:116
 #, qt-format
 msgid "%1 will be filled with the SSID of the wifi network"
 msgid_plural "Connect to %1"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 буде заповнено SSID мережі Wi-Fi"
+msgstr[1] "Підключення до %1"
+msgstr[2] "Підключення до %1"
 
 #: plugins/wifi/OtherNetwork.qml:117
 msgid "Connect to Hidden Network"
@@ -2632,10 +2623,8 @@ msgid "LEAP"
 msgstr "LEAP"
 
 #: plugins/wifi/OtherNetwork.qml:348
-#, fuzzy
-#| msgid "Personal"
 msgid "WPA3 Personal"
-msgstr "Особисте"
+msgstr "WPA3 Personal"
 
 #: plugins/wifi/OtherNetwork.qml:357
 msgid "This network is insecure!"
@@ -3093,7 +3082,7 @@ msgstr "зразок"
 #. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
 #: plugin-strings.generated.js:120
 msgid "Flight Mode"
-msgstr "Режим польоту"
+msgstr "Авіарежим"
 
 #. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
 #: plugin-strings.generated.js:122
