@@ -112,6 +112,12 @@ ItemPage {
                           timeDatePanel.timeZone == timeZone :
                           locationsListView.manuallySelected == displayName
         }
+
+        Component.onCompleted: {
+            var scaleFactor = units.gridUnit / 8;
+            maximumFlickVelocity = maximumFlickVelocity * scaleFactor;
+            flickDeceleration = flickDeceleration * scaleFactor;
+        }
     }
 
     ActivityIndicator {

@@ -65,6 +65,12 @@ ItemPage {
         contentWidth: parent.width
         contentHeight: contentItem.childrenRect.height
 
+        Component.onCompleted: {
+            var scaleFactor = units.gridUnit / 8;
+            maximumFlickVelocity = maximumFlickVelocity * scaleFactor;
+            flickDeceleration = flickDeceleration * scaleFactor;
+        }
+
         Column {
             anchors {
                 left: parent.left

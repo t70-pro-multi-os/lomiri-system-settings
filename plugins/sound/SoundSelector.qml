@@ -196,11 +196,16 @@ ItemPage {
 
             clip: true
             highlightMoveDuration: 1000
-            flickDeceleration: 200
             highlightRangeMode: ListView.ApplyRange
 
             model: section.selectedIndex === 0 ? systemSoundList : customSoundList
             currentIndex: -1
+
+            Component.onCompleted: {
+                var scaleFactor = units.gridUnit / 8;
+                maximumFlickVelocity = maximumFlickVelocity * scaleFactor;
+                flickDeceleration = flickDeceleration * scaleFactor;
+            }
 
             delegate: ListItem {
                 id: _soundDelegate

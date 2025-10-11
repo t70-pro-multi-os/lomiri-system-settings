@@ -223,6 +223,16 @@ MainView {
                    otherwise the UI might end up in a situation where scrolling doesn't work */
                 flickableDirection: Flickable.VerticalFlick
 
+                /* Flick velocity and deceleration are calculated through Qt's HiDPI device pixel ratio,
+                   which we currently don't use, so adapt them ourselves.
+                   This is copy-pasted into various places in the QML plugins as well.
+                   FIXME: Remove once Qt-internal HiDPI scaling takes care of this. */
+                Component.onCompleted: {
+                    var scaleFactor = units.gridUnit / 8;
+                    maximumFlickVelocity = maximumFlickVelocity * scaleFactor;
+                    flickDeceleration = flickDeceleration * scaleFactor;
+                }
+
                 Column {
                     anchors.left: parent.left
                     anchors.right: parent.right

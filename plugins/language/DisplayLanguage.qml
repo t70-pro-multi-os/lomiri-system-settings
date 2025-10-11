@@ -111,5 +111,11 @@ PopupBase {
         onCurrentIndexChanged: {
             i18n.language = plugin.languageCodes[currentIndex]
         }
+
+        Component.onCompleted: {
+            var scaleFactor = units.gridUnit / 8;
+            maximumFlickVelocity = maximumFlickVelocity * scaleFactor;
+            flickDeceleration = flickDeceleration * scaleFactor;
+        }
     }
 }

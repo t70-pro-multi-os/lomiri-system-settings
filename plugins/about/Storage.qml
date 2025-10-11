@@ -275,6 +275,12 @@ ItemPage {
                             }
                         }
                     }
+
+                    Component.onCompleted: {
+                        var scaleFactor = units.gridUnit / 8;
+                        maximumFlickVelocity = maximumFlickVelocity * scaleFactor;
+                        flickDeceleration = flickDeceleration * scaleFactor;
+                    }
                 }
             }
         }
