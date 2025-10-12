@@ -86,6 +86,12 @@ ItemPage {
         visible: true
         contentHeight: sourceColumn.height + sourceColumn.anchors.bottomMargin
 
+        Component.onCompleted: {
+            var scaleFactor = units.gridUnit / 8;
+            maximumFlickVelocity = maximumFlickVelocity * scaleFactor;
+            flickDeceleration = flickDeceleration * scaleFactor;
+        }
+
         Column {
             id: sourceColumn
             anchors {

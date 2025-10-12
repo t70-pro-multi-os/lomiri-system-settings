@@ -23,8 +23,6 @@ ItemPage {
     ListView {
         id: softwareList
         anchors.fill: parent
-        maximumFlickVelocity: height * 10
-        flickDeceleration: height * 2
 
         model: folderModel
         delegate: SettingsListItems.SingleValueProgression {
@@ -34,5 +32,10 @@ ItemPage {
             )
         }
 
+        Component.onCompleted: {
+            var scaleFactor = units.gridUnit / 8;
+            maximumFlickVelocity = maximumFlickVelocity * scaleFactor;
+            flickDeceleration = flickDeceleration * scaleFactor;
+        }
     }
 }
