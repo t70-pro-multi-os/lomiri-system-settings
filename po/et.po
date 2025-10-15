@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-30 16:50+0000\n"
-"PO-Revision-Date: 2025-09-21 14:02+0000\n"
+"PO-Revision-Date: 2025-10-22 17:02+0000\n"
 "Last-Translator: Priit Jõerüüt <jrthwlate@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Estonian <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings/et/>\n"
@@ -2377,11 +2377,11 @@ msgstr ""
 
 #: plugins/wifi/Common.qml:48
 msgid "The IP configuration is no longer valid"
-msgstr ""
+msgstr "Antud IP-seadistus pole enam kehtiv"
 
 #: plugins/wifi/Common.qml:50
 msgid "Your authentication details were incorrect"
-msgstr ""
+msgstr "Sinu autentimisandmed polnud korrektsed"
 
 #: plugins/wifi/Common.qml:52
 msgid "802.1X supplicant disconnected"
@@ -2401,15 +2401,15 @@ msgstr ""
 
 #: plugins/wifi/Common.qml:60
 msgid "DHCP client failed to start"
-msgstr ""
+msgstr "DHCP kliendi käivitamine ei õnnestunud"
 
 #: plugins/wifi/Common.qml:62
 msgid "DHCP client error"
-msgstr ""
+msgstr "DHCP kliendi viga"
 
 #: plugins/wifi/Common.qml:64
 msgid "DHCP client failed"
-msgstr ""
+msgstr "DHCP kliendi tegevus ebaõnnestus"
 
 #: plugins/wifi/Common.qml:66
 msgid "Shared connection service failed to start"
@@ -2425,19 +2425,19 @@ msgstr ""
 
 #: plugins/wifi/Common.qml:72
 msgid "The device was removed"
-msgstr ""
+msgstr "Seade on eemaldatud"
 
 #: plugins/wifi/Common.qml:74
 msgid "NetworkManager went to sleep"
-msgstr ""
+msgstr "NetworkManager jäi ooterežiimi"
 
 #: plugins/wifi/Common.qml:76
 msgid "The device's active connection disappeared"
-msgstr ""
+msgstr "Selle seadme aktiivne võrguühendus kadus"
 
 #: plugins/wifi/Common.qml:78
 msgid "Device disconnected by user or client"
-msgstr ""
+msgstr "Kasutaja või klient ühendas seadme lahti"
 
 #: plugins/wifi/Common.qml:80
 msgid "The device's existing connection was assumed"
