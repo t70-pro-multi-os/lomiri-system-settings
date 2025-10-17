@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-30 16:50+0000\n"
-"PO-Revision-Date: 2025-10-09 14:08+0000\n"
+"PO-Revision-Date: 2025-10-22 17:02+0000\n"
 "Last-Translator: Joana R <git@joana.click>\n"
 "Language-Team: Basque <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings/eu/>\n"
@@ -75,7 +75,7 @@ msgstr "Serie-zenbakia"
 
 #: plugins/about/PageComponent.qml:106
 msgid "Press to show"
-msgstr ""
+msgstr "Sakatu ikusteko"
 
 #: plugins/about/PageComponent.qml:115 plugins/about/PageComponent.qml:116
 #: plugins/about/PageComponent.qml:127 plugins/bluetooth/DevicePage.qml:73
@@ -1637,9 +1637,8 @@ msgid "%1 — %2"
 msgstr ""
 
 #: plugins/printing/printer-sub-pages/Status.qml:43
-#, fuzzy
 msgid "No messages"
-msgstr "mezua"
+msgstr "Mezurik ez"
 
 #: plugins/printing/printer-sub-pages/Status.qml:48
 msgid "Jobs"
@@ -2066,7 +2065,7 @@ msgstr ""
 
 #: plugins/security-privacy/LockSecurity.qml:566
 msgid "Fingerprint ID"
-msgstr ""
+msgstr "Hatz-markaren ID"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugins/security-privacy/PageComponent.qml:39
@@ -2866,7 +2865,7 @@ msgstr ""
 
 #: plugins/wifi/OtherNetwork.qml:779
 msgid "Username"
-msgstr "Erabiltzaile izena"
+msgstr "Erabiltzaile-izena"
 
 #: plugins/wifi/OtherNetwork.qml:809
 msgid "Private key password"
