@@ -365,6 +365,37 @@ ItemPage {
                 text: i18n.tr("None detected")
                 visible: !disconnectedList.visible && disconnectedHeader.visible
             }
+
+            SettingsItemTitle {
+                id: autoconnectHeader
+                text: i18n.tr("Connect automatically when detected:")
+                visible: autoconnectList.visible
+                enabled: bluetoothActionGroup.enabled
+            }
+            Column {
+                id: autoconnectList
+                anchors {
+                    left: parent.left
+                    right: parent.right
+                }
+
+                visible: bluetoothActionGroup.enabled && (autoconnectRepeater.count > 0)
+
+                Repeater {
+                    id: autoconnectRepeater
+                    model: backend.autoconnectDevices
+                    delegate: SettingsListItems.IconProgression {
+                        iconSource: iconPath
+                        text: getDisplayName(type, displayName)
+                        onClicked: {
+                            backend.setSelectedDevice(addressName);
+                            pageStack.addPageToNextColumn(root,
+                                Qt.resolvedUrl("DevicePage.qml"),
+                                {backend: backend, root: root});
+                        }
+                    }
+                }
+            }
         }
     }
 }
