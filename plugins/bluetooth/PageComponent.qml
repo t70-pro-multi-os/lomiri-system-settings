@@ -301,8 +301,9 @@ ItemPage {
                     delegate: SettingsListItems.IconProgression {
                         iconSource: iconPath
                         text: getDisplayName(type, displayName)
-                        layout.subtitle.text: connection == Device.Connecting ? i18n.tr("Connecting…") : connection == Device.Connected ? i18n.tr("Connected") : i18n.tr("Disconnected")
-                        layout.subtitle.color: connection == Device.Connected ? theme.palette.normal.positive : theme.palette.normal.backgroundSecondaryText
+                        layout.subtitle.text: connection == Device.Connecting ? i18n.tr("Connecting…") : i18n.tr("Connected")
+                        layout.subtitle.color: theme.palette.normal.positive
+
                         ActivityIndicator {
                             visible: connection == Device.Connecting
                             running: visible
@@ -332,6 +333,8 @@ ItemPage {
                     delegate: SettingsListItems.IconProgression {
                         iconSource: iconPath
                         text: getDisplayName(type, displayName)
+                        layout.subtitle.text: i18n.tr("Disconnected")
+                        layout.subtitle.color: theme.palette.normal.backgroundSecondaryText
                         onClicked: {
                             backend.setSelectedDevice(addressName);
                             pageStack.addPageToNextColumn(root,
