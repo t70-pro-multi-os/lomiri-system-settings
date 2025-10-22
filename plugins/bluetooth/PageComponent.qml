@@ -347,7 +347,7 @@ ItemPage {
 
             SettingsItemTitle {
                 id: disconnectedHeader
-                text: connectedHeader.visible ? i18n.tr("Connect another device:") : i18n.tr("Connect a device:")
+                text: i18n.tr("Available devices:")
                 enabled: bluetoothActionGroup.enabled.state != undefined ? bluetoothActionGroup.enabled.state : false
                 Label {
                     anchors {
