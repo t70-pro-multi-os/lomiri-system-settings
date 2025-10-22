@@ -283,7 +283,7 @@ ItemPage {
                 text: i18n.tr("Paired devices:")
 
                 enabled: bluetoothActionGroup.enabled
-                visible: connectedList.visible
+                visible: connectedList.visible || autoconnectList.visible
             }
 
             Column {
@@ -301,8 +301,9 @@ ItemPage {
                     delegate: SettingsListItems.IconProgression {
                         iconSource: iconPath
                         text: getDisplayName(type, displayName)
-                        layout.subtitle.text: connection == Device.Connecting ? i18n.tr("Connecting…") : connection == Device.Connected ? i18n.tr("Connected") : i18n.tr("Disconnected")
-                        layout.subtitle.color: connection == Device.Connected ? theme.palette.normal.positive : theme.palette.normal.backgroundSecondaryText
+                        layout.subtitle.text: connection == Device.Connecting ? i18n.tr("Connecting…") : i18n.tr("Connected")
+                        layout.subtitle.color: theme.palette.normal.positive
+
                         ActivityIndicator {
                             visible: connection == Device.Connecting
                             running: visible
@@ -317,9 +318,36 @@ ItemPage {
                 }
             }
 
+            Column {
+                id: autoconnectList
+                anchors {
+                    left: parent.left
+                    right: parent.right
+                }
+
+                visible: bluetoothActionGroup.enabled && (autoconnectRepeater.count > 0)
+
+                Repeater {
+                    id: autoconnectRepeater
+                    model: backend.autoconnectDevices
+                    delegate: SettingsListItems.IconProgression {
+                        iconSource: iconPath
+                        text: getDisplayName(type, displayName)
+                        layout.subtitle.text: i18n.tr("Disconnected")
+                        layout.subtitle.color: theme.palette.normal.backgroundSecondaryText
+                        onClicked: {
+                            backend.setSelectedDevice(addressName);
+                            pageStack.addPageToNextColumn(root,
+                                Qt.resolvedUrl("DevicePage.qml"),
+                                {backend: backend, root: root});
+                        }
+                    }
+                }
+            }
+
             SettingsItemTitle {
                 id: disconnectedHeader
-                text: connectedList.visible ? i18n.tr("Connect another device:") : i18n.tr("Connect a device:")
+                text: connectedHeader.visible ? i18n.tr("Connect another device:") : i18n.tr("Connect a device:")
                 enabled: bluetoothActionGroup.enabled.state != undefined ? bluetoothActionGroup.enabled.state : false
                 Label {
                     anchors {
