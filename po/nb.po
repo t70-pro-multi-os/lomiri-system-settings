@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-07-30 16:50+0000\n"
+"POT-Creation-Date: 2025-10-22 15:35+0000\n"
 "PO-Revision-Date: 2025-08-25 11:02+0000\n"
 "Last-Translator: Ida Brenna <ida@larald.no>\n"
 "Language-Team: Norwegian Bokmål <https://hosted.weblate.org/projects/lomiri/"
@@ -67,16 +67,16 @@ msgstr "Klarte ikke å vise lisensen."
 msgid "System information"
 msgstr "Systeminformasjon"
 
-#: plugins/about/PageComponent.qml:98
+#: plugins/about/PageComponent.qml:118
 msgid "Serial"
 msgstr "Serienummer"
 
-#: plugins/about/PageComponent.qml:106
+#: plugins/about/PageComponent.qml:126
 msgid "Press to show"
 msgstr "Klikk for å vise"
 
-#: plugins/about/PageComponent.qml:115 plugins/about/PageComponent.qml:116
-#: plugins/about/PageComponent.qml:127 plugins/bluetooth/DevicePage.qml:73
+#: plugins/about/PageComponent.qml:135 plugins/about/PageComponent.qml:136
+#: plugins/about/PageComponent.qml:147 plugins/bluetooth/DevicePage.qml:73
 #: plugins/bluetooth/DevicePage.qml:82 plugins/bluetooth/DevicePage.qml:110
 #: plugins/printing/printer-sub-pages/Status.qml:50
 #: plugins/wifi/OtherNetwork.qml:342 plugins/wifi/OtherNetwork.qml:482
@@ -87,37 +87,37 @@ msgstr "Klikk for å vise"
 msgid "None"
 msgstr "Ingen"
 
-#: plugins/about/PageComponent.qml:136
+#: plugins/about/PageComponent.qml:156
 msgid "Wi-Fi address"
 msgstr "Trådløs adresse"
 
-#: plugins/about/PageComponent.qml:144
+#: plugins/about/PageComponent.qml:164
 msgid "Bluetooth address"
 msgstr "Blåtannadresse"
 
-#: plugins/about/PageComponent.qml:155 plugins/about/Storage.qml:31
+#: plugins/about/PageComponent.qml:175 plugins/about/Storage.qml:31
 msgid "Storage"
 msgstr "Lagring"
 
 #. TRANSLATORS: that's the free disk space, indicated in the most appropriate storage unit
-#: plugins/about/PageComponent.qml:157
+#: plugins/about/PageComponent.qml:177
 #, qt-format
 msgid "%1 free"
 msgstr "%1 ledig"
 
-#: plugins/about/PageComponent.qml:164
+#: plugins/about/PageComponent.qml:184
 msgid "Software:"
 msgstr "Programvare:"
 
-#: plugins/about/PageComponent.qml:176
+#: plugins/about/PageComponent.qml:196
 msgid "OS"
 msgstr "OS"
 
-#: plugins/about/PageComponent.qml:188
+#: plugins/about/PageComponent.qml:208
 msgid "Last updated"
 msgstr "Sist oppdatert"
 
-#: plugins/about/PageComponent.qml:190 plugins/battery/PageComponent.qml:351
+#: plugins/about/PageComponent.qml:210 plugins/battery/PageComponent.qml:351
 #: plugins/battery/PageComponent.qml:369 plugins/battery/SleepValues.qml:116
 #: plugins/security-privacy/PhoneLocking.qml:96
 #: plugins/security-privacy/PhoneLocking.qml:114
@@ -125,23 +125,23 @@ msgstr "Sist oppdatert"
 msgid "Never"
 msgstr "Aldri"
 
-#: plugins/about/PageComponent.qml:198
+#: plugins/about/PageComponent.qml:218
 msgid "Check for updates"
 msgstr "Se etter oppdateringer"
 
-#: plugins/about/PageComponent.qml:229
+#: plugins/about/PageComponent.qml:249
 msgid "Legal:"
 msgstr "Juridisk:"
 
-#: plugins/about/PageComponent.qml:234 plugins/about/Software.qml:11
+#: plugins/about/PageComponent.qml:254 plugins/about/Software.qml:11
 msgid "Software licenses"
 msgstr "Programvarelisenser"
 
-#: plugins/about/PageComponent.qml:241
+#: plugins/about/PageComponent.qml:261
 msgid "Regulatory info"
 msgstr "Regulasjonsinfo"
 
-#: plugins/about/PageComponent.qml:248
+#: plugins/about/PageComponent.qml:268
 msgid "Developer mode"
 msgstr "Utviklermodus"
 
@@ -301,44 +301,44 @@ msgstr "Fjern bilder …"
 msgid "Background & Appearance"
 msgstr "Bakgrunn & Utseende"
 
-#: plugins/background/MainPage.qml:97
+#: plugins/background/MainPage.qml:103
 msgid "Global theme settings:"
 msgstr "Globale draktinnstillinger:"
 
-#: plugins/background/MainPage.qml:101
+#: plugins/background/MainPage.qml:107
 msgid "Enable dark mode for the environment"
 msgstr "Sett mørk drakt for miljøet"
 
-#: plugins/background/MainPage.qml:112
+#: plugins/background/MainPage.qml:118
 msgid "Enable dark mode for apps"
 msgstr "Mørk drakt for apper"
 
-#: plugins/background/MainPage.qml:121
+#: plugins/background/MainPage.qml:127
 msgid ""
 "Note: You may have to restart the applications for the change to take effect."
 msgstr "NB! Enheten må kanskje omstartes for at endringene skal tre i kraft."
 
-#: plugins/background/MainPage.qml:127
+#: plugins/background/MainPage.qml:133
 msgid "Visual effects:"
 msgstr "Visuelle effekter:"
 
-#: plugins/background/MainPage.qml:131
+#: plugins/background/MainPage.qml:137
 msgid "Enable blur effects"
 msgstr "Skru på tilsløringseffekt"
 
-#: plugins/background/MainPage.qml:140
+#: plugins/background/MainPage.qml:146
 msgid "Background image:"
 msgstr "Bakgrunnsbilde:"
 
-#: plugins/background/MainPage.qml:151
+#: plugins/background/MainPage.qml:157
 msgid "System art"
 msgstr "Systemkunst"
 
-#: plugins/background/MainPage.qml:165
+#: plugins/background/MainPage.qml:171
 msgid "Custom"
 msgstr "Tilpasset"
 
-#: plugins/background/MainPage.qml:225
+#: plugins/background/MainPage.qml:231
 msgid "Choose application"
 msgstr "Velg program"
 
@@ -573,7 +573,7 @@ msgstr "Kobler til …"
 msgid "Disconnecting…"
 msgstr "Kobler fra …"
 
-#: plugins/bluetooth/DevicePage.qml:40 plugins/bluetooth/PageComponent.qml:304
+#: plugins/bluetooth/DevicePage.qml:40 plugins/bluetooth/PageComponent.qml:336
 msgid "Disconnected"
 msgstr "Frakoblet"
 
@@ -593,7 +593,7 @@ msgstr "Telefon"
 msgid "Modem"
 msgstr "Modem"
 
-#: plugins/bluetooth/DevicePage.qml:51 src/qml/MainWindow.qml:236
+#: plugins/bluetooth/DevicePage.qml:51 src/qml/MainWindow.qml:246
 msgid "Network"
 msgstr "Nettverk"
 
@@ -720,19 +720,17 @@ msgstr "Kan ikke oppdages"
 msgid "Paired devices:"
 msgstr "Parede enheter:"
 
-#: plugins/bluetooth/PageComponent.qml:322
-msgid "Connect another device:"
-msgstr "Koble til en annen enhet:"
+#: plugins/bluetooth/PageComponent.qml:350
+#, fuzzy
+#| msgid "Paired devices:"
+msgid "Available devices:"
+msgstr "Parede enheter:"
 
-#: plugins/bluetooth/PageComponent.qml:322
-msgid "Connect a device:"
-msgstr "Koble til en enhet:"
-
-#: plugins/bluetooth/PageComponent.qml:332
+#: plugins/bluetooth/PageComponent.qml:360
 msgid "Searching…"
 msgstr "Søker…"
 
-#: plugins/bluetooth/PageComponent.qml:365
+#: plugins/bluetooth/PageComponent.qml:393
 msgid "None detected"
 msgstr "Fant ingen"
 
@@ -827,6 +825,17 @@ msgstr "Enheten klarte ikke å koble seg til %1."
 #, qt-format
 msgid "There was an unknown error connecting to %1."
 msgstr "Ukjent feil ved tilkobling til %1."
+
+#. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
+#: plugins/example/PageComponent.qml:28 plugin-strings.generated.js:112
+msgid "Example"
+msgstr "Eksempel"
+
+#: plugins/example/PageComponent.qml:37
+#, fuzzy
+#| msgid "Example"
+msgid "Example Text"
+msgstr "Eksempel"
 
 #. TRANSLATORS: This is a keyword or name for the gestures plugin which is used while searching
 #: plugins/gestures/PageComponent.qml:29 plugin-strings.generated.js:132
@@ -2263,7 +2272,7 @@ msgstr "Egendefinerte lyder"
 msgid "Use the \"+\" button to import new sound"
 msgstr "Bruk \"+\"-knappen for å importere en ny lyd"
 
-#: plugins/sound/SoundSelector.qml:289
+#: plugins/sound/SoundSelector.qml:294
 msgid "Choose from"
 msgstr "Velg fra"
 
@@ -2285,11 +2294,11 @@ msgstr "Automatisk"
 msgid "Manually"
 msgstr "Manuelt"
 
-#: plugins/time-date/ChooseTimeZone.qml:131
+#: plugins/time-date/ChooseTimeZone.qml:137
 msgid "Enter your current location."
 msgstr "Skriv inn hvor du befinner deg."
 
-#: plugins/time-date/ChooseTimeZone.qml:132
+#: plugins/time-date/ChooseTimeZone.qml:138
 msgid "No matching place"
 msgstr "Fant ingen steder som samsvarer"
 
@@ -2729,11 +2738,11 @@ msgstr "Privat nøkkelpassord"
 msgid "Remember password"
 msgstr "Husk passord"
 
-#: plugins/wifi/PageComponent.qml:129
+#: plugins/wifi/PageComponent.qml:135
 msgid "Connect to hidden network…"
 msgstr "Koble til skjult nettverk …"
 
-#: plugins/wifi/PageComponent.qml:139 plugins/wifi/PreviousNetworks.qml:27
+#: plugins/wifi/PageComponent.qml:145 plugins/wifi/PreviousNetworks.qml:27
 msgid "Previous networks"
 msgstr "Tidligere nettverk"
 
@@ -2757,11 +2766,11 @@ msgstr "Ugjennomsiktighet"
 msgid "Search"
 msgstr "Søk"
 
-#: src/qml/MainWindow.qml:241
+#: src/qml/MainWindow.qml:251
 msgid "Personal"
 msgstr "Personlig"
 
-#: src/qml/MainWindow.qml:246
+#: src/qml/MainWindow.qml:256
 msgid "System"
 msgstr "System"
 
@@ -3030,11 +3039,6 @@ msgstr "automatisk"
 #: plugin-strings.generated.js:110
 msgid "adjust"
 msgstr "juster"
-
-#. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
-#: plugin-strings.generated.js:112
-msgid "Example"
-msgstr "Eksempel"
 
 #. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
 #: plugin-strings.generated.js:114
@@ -3523,6 +3527,12 @@ msgstr "WiFi"
 #: plugin-strings.generated.js:372
 msgid "hidden"
 msgstr "skjult"
+
+#~ msgid "Connect another device:"
+#~ msgstr "Koble til en annen enhet:"
+
+#~ msgid "Connect a device:"
+#~ msgstr "Koble til en enhet:"
 
 #~ msgid "On large screens:"
 #~ msgstr "På store skjermer:"

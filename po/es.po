@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-07-30 16:50+0000\n"
+"POT-Creation-Date: 2025-10-22 15:35+0000\n"
 "PO-Revision-Date: 2025-03-25 22:27+0000\n"
 "Last-Translator: Freefall8405 <mweblate@menendezportela.com>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -70,16 +70,16 @@ msgstr "No se puede mostrar esta licencia."
 msgid "System information"
 msgstr "Información del sistema"
 
-#: plugins/about/PageComponent.qml:98
+#: plugins/about/PageComponent.qml:118
 msgid "Serial"
 msgstr "N.º de serie"
 
-#: plugins/about/PageComponent.qml:106
+#: plugins/about/PageComponent.qml:126
 msgid "Press to show"
 msgstr "Pulse para mostrar"
 
-#: plugins/about/PageComponent.qml:115 plugins/about/PageComponent.qml:116
-#: plugins/about/PageComponent.qml:127 plugins/bluetooth/DevicePage.qml:73
+#: plugins/about/PageComponent.qml:135 plugins/about/PageComponent.qml:136
+#: plugins/about/PageComponent.qml:147 plugins/bluetooth/DevicePage.qml:73
 #: plugins/bluetooth/DevicePage.qml:82 plugins/bluetooth/DevicePage.qml:110
 #: plugins/printing/printer-sub-pages/Status.qml:50
 #: plugins/wifi/OtherNetwork.qml:342 plugins/wifi/OtherNetwork.qml:482
@@ -90,37 +90,37 @@ msgstr "Pulse para mostrar"
 msgid "None"
 msgstr "Ninguno"
 
-#: plugins/about/PageComponent.qml:136
+#: plugins/about/PageComponent.qml:156
 msgid "Wi-Fi address"
 msgstr "Dirección wifi"
 
-#: plugins/about/PageComponent.qml:144
+#: plugins/about/PageComponent.qml:164
 msgid "Bluetooth address"
 msgstr "Dirección Bluetooth"
 
-#: plugins/about/PageComponent.qml:155 plugins/about/Storage.qml:31
+#: plugins/about/PageComponent.qml:175 plugins/about/Storage.qml:31
 msgid "Storage"
 msgstr "Almacenamiento"
 
 #. TRANSLATORS: that's the free disk space, indicated in the most appropriate storage unit
-#: plugins/about/PageComponent.qml:157
+#: plugins/about/PageComponent.qml:177
 #, qt-format
 msgid "%1 free"
 msgstr "%1 libre"
 
-#: plugins/about/PageComponent.qml:164
+#: plugins/about/PageComponent.qml:184
 msgid "Software:"
 msgstr "Software:"
 
-#: plugins/about/PageComponent.qml:176
+#: plugins/about/PageComponent.qml:196
 msgid "OS"
 msgstr "SO"
 
-#: plugins/about/PageComponent.qml:188
+#: plugins/about/PageComponent.qml:208
 msgid "Last updated"
 msgstr "Última actualización"
 
-#: plugins/about/PageComponent.qml:190 plugins/battery/PageComponent.qml:351
+#: plugins/about/PageComponent.qml:210 plugins/battery/PageComponent.qml:351
 #: plugins/battery/PageComponent.qml:369 plugins/battery/SleepValues.qml:116
 #: plugins/security-privacy/PhoneLocking.qml:96
 #: plugins/security-privacy/PhoneLocking.qml:114
@@ -128,23 +128,23 @@ msgstr "Última actualización"
 msgid "Never"
 msgstr "Nunca"
 
-#: plugins/about/PageComponent.qml:198
+#: plugins/about/PageComponent.qml:218
 msgid "Check for updates"
 msgstr "Comprobar actualizaciones"
 
-#: plugins/about/PageComponent.qml:229
+#: plugins/about/PageComponent.qml:249
 msgid "Legal:"
 msgstr "Legal:"
 
-#: plugins/about/PageComponent.qml:234 plugins/about/Software.qml:11
+#: plugins/about/PageComponent.qml:254 plugins/about/Software.qml:11
 msgid "Software licenses"
 msgstr "Licencias de software"
 
-#: plugins/about/PageComponent.qml:241
+#: plugins/about/PageComponent.qml:261
 msgid "Regulatory info"
 msgstr "Información regulatoria"
 
-#: plugins/about/PageComponent.qml:248
+#: plugins/about/PageComponent.qml:268
 msgid "Developer mode"
 msgstr "Modo de desarrollo"
 
@@ -304,46 +304,46 @@ msgstr "Eliminar imágenes…"
 msgid "Background & Appearance"
 msgstr "Fondo y apariencia"
 
-#: plugins/background/MainPage.qml:97
+#: plugins/background/MainPage.qml:103
 msgid "Global theme settings:"
 msgstr "Configuración global del tema:"
 
-#: plugins/background/MainPage.qml:101
+#: plugins/background/MainPage.qml:107
 msgid "Enable dark mode for the environment"
 msgstr "Habilitar el modo oscuro para el entorno"
 
-#: plugins/background/MainPage.qml:112
+#: plugins/background/MainPage.qml:118
 msgid "Enable dark mode for apps"
 msgstr "Activar el modo oscuro en las aplicaciones"
 
-#: plugins/background/MainPage.qml:121
+#: plugins/background/MainPage.qml:127
 msgid ""
 "Note: You may have to restart the applications for the change to take effect."
 msgstr ""
 "Nota: Es posible que tenga que reiniciar las aplicaciones para que el cambio "
 "surta efecto."
 
-#: plugins/background/MainPage.qml:127
+#: plugins/background/MainPage.qml:133
 msgid "Visual effects:"
 msgstr "Efectos visuales:"
 
-#: plugins/background/MainPage.qml:131
+#: plugins/background/MainPage.qml:137
 msgid "Enable blur effects"
 msgstr "Activar efectos de desenfoque"
 
-#: plugins/background/MainPage.qml:140
+#: plugins/background/MainPage.qml:146
 msgid "Background image:"
 msgstr "Fondo de pantalla:"
 
-#: plugins/background/MainPage.qml:151
+#: plugins/background/MainPage.qml:157
 msgid "System art"
 msgstr "Diseño del sistema"
 
-#: plugins/background/MainPage.qml:165
+#: plugins/background/MainPage.qml:171
 msgid "Custom"
 msgstr "Personalizado"
 
-#: plugins/background/MainPage.qml:225
+#: plugins/background/MainPage.qml:231
 msgid "Choose application"
 msgstr "Elija la aplicación"
 
@@ -580,7 +580,7 @@ msgstr "Conectando…"
 msgid "Disconnecting…"
 msgstr "Desconectando…"
 
-#: plugins/bluetooth/DevicePage.qml:40 plugins/bluetooth/PageComponent.qml:304
+#: plugins/bluetooth/DevicePage.qml:40 plugins/bluetooth/PageComponent.qml:336
 msgid "Disconnected"
 msgstr "Desconectado"
 
@@ -600,7 +600,7 @@ msgstr "Teléfono"
 msgid "Modem"
 msgstr "Módem"
 
-#: plugins/bluetooth/DevicePage.qml:51 src/qml/MainWindow.qml:236
+#: plugins/bluetooth/DevicePage.qml:51 src/qml/MainWindow.qml:246
 msgid "Network"
 msgstr "Red"
 
@@ -727,19 +727,17 @@ msgstr "No visible"
 msgid "Paired devices:"
 msgstr "Dispositivos emparejados:"
 
-#: plugins/bluetooth/PageComponent.qml:322
-msgid "Connect another device:"
-msgstr "Conectar otro dispositivo:"
+#: plugins/bluetooth/PageComponent.qml:350
+#, fuzzy
+#| msgid "Paired devices:"
+msgid "Available devices:"
+msgstr "Dispositivos emparejados:"
 
-#: plugins/bluetooth/PageComponent.qml:322
-msgid "Connect a device:"
-msgstr "Conectar un dispositivo:"
-
-#: plugins/bluetooth/PageComponent.qml:332
+#: plugins/bluetooth/PageComponent.qml:360
 msgid "Searching…"
 msgstr "Buscando…"
 
-#: plugins/bluetooth/PageComponent.qml:365
+#: plugins/bluetooth/PageComponent.qml:393
 msgid "None detected"
 msgstr "Ninguno detectado"
 
@@ -834,6 +832,17 @@ msgstr "Este dispositivo no pudo conectarse a %1."
 #, qt-format
 msgid "There was an unknown error connecting to %1."
 msgstr "Hubo un error desconocido conectando a %1."
+
+#. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
+#: plugins/example/PageComponent.qml:28 plugin-strings.generated.js:112
+msgid "Example"
+msgstr "Ejemplo"
+
+#: plugins/example/PageComponent.qml:37
+#, fuzzy
+#| msgid "Example"
+msgid "Example Text"
+msgstr "Ejemplo"
 
 #. TRANSLATORS: This is a keyword or name for the gestures plugin which is used while searching
 #: plugins/gestures/PageComponent.qml:29 plugin-strings.generated.js:132
@@ -2284,7 +2293,7 @@ msgstr "Sonido de mensaje personalizado"
 msgid "Use the \"+\" button to import new sound"
 msgstr ""
 
-#: plugins/sound/SoundSelector.qml:289
+#: plugins/sound/SoundSelector.qml:294
 msgid "Choose from"
 msgstr "Elige desde"
 
@@ -2306,11 +2315,11 @@ msgstr "Automáticamente"
 msgid "Manually"
 msgstr "Manualmente"
 
-#: plugins/time-date/ChooseTimeZone.qml:131
+#: plugins/time-date/ChooseTimeZone.qml:137
 msgid "Enter your current location."
 msgstr "Escriba su ubicación actual."
 
-#: plugins/time-date/ChooseTimeZone.qml:132
+#: plugins/time-date/ChooseTimeZone.qml:138
 msgid "No matching place"
 msgstr "No hay ubicaciones que coincidan"
 
@@ -2758,11 +2767,11 @@ msgstr "Contraseña de clave privada"
 msgid "Remember password"
 msgstr "Recordar contraseña"
 
-#: plugins/wifi/PageComponent.qml:129
+#: plugins/wifi/PageComponent.qml:135
 msgid "Connect to hidden network…"
 msgstr "Conectar con red oculta…"
 
-#: plugins/wifi/PageComponent.qml:139 plugins/wifi/PreviousNetworks.qml:27
+#: plugins/wifi/PageComponent.qml:145 plugins/wifi/PreviousNetworks.qml:27
 msgid "Previous networks"
 msgstr "Redes anteriores"
 
@@ -2786,11 +2795,11 @@ msgstr "Opaco"
 msgid "Search"
 msgstr "Buscar"
 
-#: src/qml/MainWindow.qml:241
+#: src/qml/MainWindow.qml:251
 msgid "Personal"
 msgstr "Personal"
 
-#: src/qml/MainWindow.qml:246
+#: src/qml/MainWindow.qml:256
 msgid "System"
 msgstr "Sistema"
 
@@ -3059,11 +3068,6 @@ msgstr "automático"
 #: plugin-strings.generated.js:110
 msgid "adjust"
 msgstr "ajuste"
-
-#. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
-#: plugin-strings.generated.js:112
-msgid "Example"
-msgstr "Ejemplo"
 
 #. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
 #: plugin-strings.generated.js:114
@@ -3552,6 +3556,12 @@ msgstr "WiFi"
 #: plugin-strings.generated.js:372
 msgid "hidden"
 msgstr "oculta"
+
+#~ msgid "Connect another device:"
+#~ msgstr "Conectar otro dispositivo:"
+
+#~ msgid "Connect a device:"
+#~ msgstr "Conectar un dispositivo:"
 
 #~ msgid "On large screens:"
 #~ msgstr "En pantallas grandes:"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-07-30 16:50+0000\n"
+"POT-Creation-Date: 2025-10-22 15:35+0000\n"
 "PO-Revision-Date: 2024-08-23 11:08+0000\n"
 "Last-Translator: Jack Torrent <mertgor@masscollabs.xyz>\n"
 "Language-Team: Turkish <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -69,16 +69,16 @@ msgstr "Üzgünüz, bu lisans gösterilemedi."
 msgid "System information"
 msgstr "Sistem resmi"
 
-#: plugins/about/PageComponent.qml:98
+#: plugins/about/PageComponent.qml:118
 msgid "Serial"
 msgstr "Seri numarası"
 
-#: plugins/about/PageComponent.qml:106
+#: plugins/about/PageComponent.qml:126
 msgid "Press to show"
 msgstr ""
 
-#: plugins/about/PageComponent.qml:115 plugins/about/PageComponent.qml:116
-#: plugins/about/PageComponent.qml:127 plugins/bluetooth/DevicePage.qml:73
+#: plugins/about/PageComponent.qml:135 plugins/about/PageComponent.qml:136
+#: plugins/about/PageComponent.qml:147 plugins/bluetooth/DevicePage.qml:73
 #: plugins/bluetooth/DevicePage.qml:82 plugins/bluetooth/DevicePage.qml:110
 #: plugins/printing/printer-sub-pages/Status.qml:50
 #: plugins/wifi/OtherNetwork.qml:342 plugins/wifi/OtherNetwork.qml:482
@@ -89,37 +89,37 @@ msgstr ""
 msgid "None"
 msgstr "Yok"
 
-#: plugins/about/PageComponent.qml:136
+#: plugins/about/PageComponent.qml:156
 msgid "Wi-Fi address"
 msgstr "Wi-Fi adresi"
 
-#: plugins/about/PageComponent.qml:144
+#: plugins/about/PageComponent.qml:164
 msgid "Bluetooth address"
 msgstr "Bluetooth adresi"
 
-#: plugins/about/PageComponent.qml:155 plugins/about/Storage.qml:31
+#: plugins/about/PageComponent.qml:175 plugins/about/Storage.qml:31
 msgid "Storage"
 msgstr "Depolama"
 
 #. TRANSLATORS: that's the free disk space, indicated in the most appropriate storage unit
-#: plugins/about/PageComponent.qml:157
+#: plugins/about/PageComponent.qml:177
 #, qt-format
 msgid "%1 free"
 msgstr "%1 boş"
 
-#: plugins/about/PageComponent.qml:164
+#: plugins/about/PageComponent.qml:184
 msgid "Software:"
 msgstr "Yazılım:"
 
-#: plugins/about/PageComponent.qml:176
+#: plugins/about/PageComponent.qml:196
 msgid "OS"
 msgstr "İşletim Sistemi"
 
-#: plugins/about/PageComponent.qml:188
+#: plugins/about/PageComponent.qml:208
 msgid "Last updated"
 msgstr "Son güncelleştirme"
 
-#: plugins/about/PageComponent.qml:190 plugins/battery/PageComponent.qml:351
+#: plugins/about/PageComponent.qml:210 plugins/battery/PageComponent.qml:351
 #: plugins/battery/PageComponent.qml:369 plugins/battery/SleepValues.qml:116
 #: plugins/security-privacy/PhoneLocking.qml:96
 #: plugins/security-privacy/PhoneLocking.qml:114
@@ -127,23 +127,23 @@ msgstr "Son güncelleştirme"
 msgid "Never"
 msgstr "Asla"
 
-#: plugins/about/PageComponent.qml:198
+#: plugins/about/PageComponent.qml:218
 msgid "Check for updates"
 msgstr "Güncelleştirmeleri denetle"
 
-#: plugins/about/PageComponent.qml:229
+#: plugins/about/PageComponent.qml:249
 msgid "Legal:"
 msgstr "Yasal:"
 
-#: plugins/about/PageComponent.qml:234 plugins/about/Software.qml:11
+#: plugins/about/PageComponent.qml:254 plugins/about/Software.qml:11
 msgid "Software licenses"
 msgstr "Yazılım lisansları"
 
-#: plugins/about/PageComponent.qml:241
+#: plugins/about/PageComponent.qml:261
 msgid "Regulatory info"
 msgstr "Yasal bilgi"
 
-#: plugins/about/PageComponent.qml:248
+#: plugins/about/PageComponent.qml:268
 msgid "Developer mode"
 msgstr "Geliştirici modu"
 
@@ -303,50 +303,50 @@ msgstr "Resimleri kaldır…"
 msgid "Background & Appearance"
 msgstr "Arka Plan ve Görünüm"
 
-#: plugins/background/MainPage.qml:97
+#: plugins/background/MainPage.qml:103
 msgid "Global theme settings:"
 msgstr "Genel tema ayarları:"
 
-#: plugins/background/MainPage.qml:101
+#: plugins/background/MainPage.qml:107
 #, fuzzy
 #| msgid "Enable dark mode"
 msgid "Enable dark mode for the environment"
 msgstr "Karanlık modu etkinleştir"
 
-#: plugins/background/MainPage.qml:112
+#: plugins/background/MainPage.qml:118
 #, fuzzy
 #| msgid "Enable dark mode"
 msgid "Enable dark mode for apps"
 msgstr "Karanlık modu etkinleştir"
 
-#: plugins/background/MainPage.qml:121
+#: plugins/background/MainPage.qml:127
 msgid ""
 "Note: You may have to restart the applications for the change to take effect."
 msgstr ""
 "Not: Değişikliğin etkili olması için uygulamaları yeniden başlatmanız "
 "gerekebilir."
 
-#: plugins/background/MainPage.qml:127
+#: plugins/background/MainPage.qml:133
 msgid "Visual effects:"
 msgstr "Görsel efektler:"
 
-#: plugins/background/MainPage.qml:131
+#: plugins/background/MainPage.qml:137
 msgid "Enable blur effects"
 msgstr "Bulanıklaştırma efektlerini etkinleştir"
 
-#: plugins/background/MainPage.qml:140
+#: plugins/background/MainPage.qml:146
 msgid "Background image:"
 msgstr "Arka plan görüntüsü:"
 
-#: plugins/background/MainPage.qml:151
+#: plugins/background/MainPage.qml:157
 msgid "System art"
 msgstr "Sistem resmi"
 
-#: plugins/background/MainPage.qml:165
+#: plugins/background/MainPage.qml:171
 msgid "Custom"
 msgstr "Özel"
 
-#: plugins/background/MainPage.qml:225
+#: plugins/background/MainPage.qml:231
 msgid "Choose application"
 msgstr "Uygulama seç"
 
@@ -581,7 +581,7 @@ msgstr "Bağlanıyor…"
 msgid "Disconnecting…"
 msgstr "Bağlantı kesiliyor…"
 
-#: plugins/bluetooth/DevicePage.qml:40 plugins/bluetooth/PageComponent.qml:304
+#: plugins/bluetooth/DevicePage.qml:40 plugins/bluetooth/PageComponent.qml:336
 msgid "Disconnected"
 msgstr "Bağlı değil"
 
@@ -601,7 +601,7 @@ msgstr "Telefon"
 msgid "Modem"
 msgstr "Modem"
 
-#: plugins/bluetooth/DevicePage.qml:51 src/qml/MainWindow.qml:236
+#: plugins/bluetooth/DevicePage.qml:51 src/qml/MainWindow.qml:246
 msgid "Network"
 msgstr "Ağ"
 
@@ -729,19 +729,17 @@ msgstr "Keşfedilemez"
 msgid "Paired devices:"
 msgstr "Eşleştirilen cihazlar:"
 
-#: plugins/bluetooth/PageComponent.qml:322
-msgid "Connect another device:"
-msgstr "Başka cihaz bağla:"
+#: plugins/bluetooth/PageComponent.qml:350
+#, fuzzy
+#| msgid "Paired devices:"
+msgid "Available devices:"
+msgstr "Eşleştirilen cihazlar:"
 
-#: plugins/bluetooth/PageComponent.qml:322
-msgid "Connect a device:"
-msgstr "Bir cihaz bağla:"
-
-#: plugins/bluetooth/PageComponent.qml:332
+#: plugins/bluetooth/PageComponent.qml:360
 msgid "Searching…"
 msgstr "Aranıyor…"
 
-#: plugins/bluetooth/PageComponent.qml:365
+#: plugins/bluetooth/PageComponent.qml:393
 msgid "None detected"
 msgstr "Hiçbir şey algılanmadı"
 
@@ -836,6 +834,17 @@ msgstr "Bu cihaz %1 'e bağlanamadı."
 #, qt-format
 msgid "There was an unknown error connecting to %1."
 msgstr "%1 'e bağlanmada bilinmeyen bir hata oluştu."
+
+#. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
+#: plugins/example/PageComponent.qml:28 plugin-strings.generated.js:112
+msgid "Example"
+msgstr "Örnek"
+
+#: plugins/example/PageComponent.qml:37
+#, fuzzy
+#| msgid "Example"
+msgid "Example Text"
+msgstr "Örnek"
 
 #. TRANSLATORS: This is a keyword or name for the gestures plugin which is used while searching
 #: plugins/gestures/PageComponent.qml:29 plugin-strings.generated.js:132
@@ -2282,7 +2291,7 @@ msgstr "Özelleştirilmiş mesaj sesi"
 msgid "Use the \"+\" button to import new sound"
 msgstr ""
 
-#: plugins/sound/SoundSelector.qml:289
+#: plugins/sound/SoundSelector.qml:294
 msgid "Choose from"
 msgstr "Şundan seç"
 
@@ -2304,11 +2313,11 @@ msgstr "Otomatik"
 msgid "Manually"
 msgstr "Manuel"
 
-#: plugins/time-date/ChooseTimeZone.qml:131
+#: plugins/time-date/ChooseTimeZone.qml:137
 msgid "Enter your current location."
 msgstr "Şu anki konumunuzu girin."
 
-#: plugins/time-date/ChooseTimeZone.qml:132
+#: plugins/time-date/ChooseTimeZone.qml:138
 msgid "No matching place"
 msgstr "Eşleşen konum yok"
 
@@ -2756,11 +2765,11 @@ msgstr "Özel anahtar şifresi"
 msgid "Remember password"
 msgstr "Şifreyi hatırla"
 
-#: plugins/wifi/PageComponent.qml:129
+#: plugins/wifi/PageComponent.qml:135
 msgid "Connect to hidden network…"
 msgstr "Gizli ağa bağlan…"
 
-#: plugins/wifi/PageComponent.qml:139 plugins/wifi/PreviousNetworks.qml:27
+#: plugins/wifi/PageComponent.qml:145 plugins/wifi/PreviousNetworks.qml:27
 msgid "Previous networks"
 msgstr "Önceki ağlar"
 
@@ -2784,11 +2793,11 @@ msgstr "Opak"
 msgid "Search"
 msgstr "Ara"
 
-#: src/qml/MainWindow.qml:241
+#: src/qml/MainWindow.qml:251
 msgid "Personal"
 msgstr "Kişisel"
 
-#: src/qml/MainWindow.qml:246
+#: src/qml/MainWindow.qml:256
 msgid "System"
 msgstr "Sistem"
 
@@ -3059,11 +3068,6 @@ msgstr "otomatik"
 #: plugin-strings.generated.js:110
 msgid "adjust"
 msgstr "ayarla"
-
-#. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
-#: plugin-strings.generated.js:112
-msgid "Example"
-msgstr "Örnek"
 
 #. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
 #: plugin-strings.generated.js:114
@@ -3556,6 +3560,12 @@ msgstr "WiFi"
 #: plugin-strings.generated.js:372
 msgid "hidden"
 msgstr "gizli"
+
+#~ msgid "Connect another device:"
+#~ msgstr "Başka cihaz bağla:"
+
+#~ msgid "Connect a device:"
+#~ msgstr "Bir cihaz bağla:"
 
 #~ msgid "On large screens:"
 #~ msgstr "Büyük ekranlar üzerinde:"

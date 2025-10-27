@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-07-30 16:50+0000\n"
+"POT-Creation-Date: 2025-10-22 15:35+0000\n"
 "PO-Revision-Date: 2024-10-09 19:40+0000\n"
 "Last-Translator: umesaburo sagawa <atowa-notonare-yamatonare427@pm.me>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -69,16 +69,16 @@ msgstr "このライセンスは表示できません。"
 msgid "System information"
 msgstr "システム情報"
 
-#: plugins/about/PageComponent.qml:98
+#: plugins/about/PageComponent.qml:118
 msgid "Serial"
 msgstr "シリアル番号"
 
-#: plugins/about/PageComponent.qml:106
+#: plugins/about/PageComponent.qml:126
 msgid "Press to show"
 msgstr "押すと表示されます"
 
-#: plugins/about/PageComponent.qml:115 plugins/about/PageComponent.qml:116
-#: plugins/about/PageComponent.qml:127 plugins/bluetooth/DevicePage.qml:73
+#: plugins/about/PageComponent.qml:135 plugins/about/PageComponent.qml:136
+#: plugins/about/PageComponent.qml:147 plugins/bluetooth/DevicePage.qml:73
 #: plugins/bluetooth/DevicePage.qml:82 plugins/bluetooth/DevicePage.qml:110
 #: plugins/printing/printer-sub-pages/Status.qml:50
 #: plugins/wifi/OtherNetwork.qml:342 plugins/wifi/OtherNetwork.qml:482
@@ -89,37 +89,37 @@ msgstr "押すと表示されます"
 msgid "None"
 msgstr "なし"
 
-#: plugins/about/PageComponent.qml:136
+#: plugins/about/PageComponent.qml:156
 msgid "Wi-Fi address"
 msgstr "Wi-Fiアドレス"
 
-#: plugins/about/PageComponent.qml:144
+#: plugins/about/PageComponent.qml:164
 msgid "Bluetooth address"
 msgstr "Bluetoothアドレス"
 
-#: plugins/about/PageComponent.qml:155 plugins/about/Storage.qml:31
+#: plugins/about/PageComponent.qml:175 plugins/about/Storage.qml:31
 msgid "Storage"
 msgstr "ストレージ"
 
 #. TRANSLATORS: that's the free disk space, indicated in the most appropriate storage unit
-#: plugins/about/PageComponent.qml:157
+#: plugins/about/PageComponent.qml:177
 #, qt-format
 msgid "%1 free"
 msgstr "%1 空き"
 
-#: plugins/about/PageComponent.qml:164
+#: plugins/about/PageComponent.qml:184
 msgid "Software:"
 msgstr "ソフトウェア:"
 
-#: plugins/about/PageComponent.qml:176
+#: plugins/about/PageComponent.qml:196
 msgid "OS"
 msgstr "OS"
 
-#: plugins/about/PageComponent.qml:188
+#: plugins/about/PageComponent.qml:208
 msgid "Last updated"
 msgstr "最終更新"
 
-#: plugins/about/PageComponent.qml:190 plugins/battery/PageComponent.qml:351
+#: plugins/about/PageComponent.qml:210 plugins/battery/PageComponent.qml:351
 #: plugins/battery/PageComponent.qml:369 plugins/battery/SleepValues.qml:116
 #: plugins/security-privacy/PhoneLocking.qml:96
 #: plugins/security-privacy/PhoneLocking.qml:114
@@ -127,23 +127,23 @@ msgstr "最終更新"
 msgid "Never"
 msgstr "繰り返さない"
 
-#: plugins/about/PageComponent.qml:198
+#: plugins/about/PageComponent.qml:218
 msgid "Check for updates"
 msgstr "アップデートの確認"
 
-#: plugins/about/PageComponent.qml:229
+#: plugins/about/PageComponent.qml:249
 msgid "Legal:"
 msgstr "法定情報:"
 
-#: plugins/about/PageComponent.qml:234 plugins/about/Software.qml:11
+#: plugins/about/PageComponent.qml:254 plugins/about/Software.qml:11
 msgid "Software licenses"
 msgstr "ソフトウェアライセンス"
 
-#: plugins/about/PageComponent.qml:241
+#: plugins/about/PageComponent.qml:261
 msgid "Regulatory info"
 msgstr "規制情報"
 
-#: plugins/about/PageComponent.qml:248
+#: plugins/about/PageComponent.qml:268
 msgid "Developer mode"
 msgstr "開発者モード"
 
@@ -302,46 +302,46 @@ msgstr "画像を削除…"
 msgid "Background & Appearance"
 msgstr "背景と外観"
 
-#: plugins/background/MainPage.qml:97
+#: plugins/background/MainPage.qml:103
 msgid "Global theme settings:"
 msgstr "グローバルなテーマ設定："
 
-#: plugins/background/MainPage.qml:101
+#: plugins/background/MainPage.qml:107
 msgid "Enable dark mode for the environment"
 msgstr "環境に合わせてダークモードを有効にする"
 
-#: plugins/background/MainPage.qml:112
+#: plugins/background/MainPage.qml:118
 msgid "Enable dark mode for apps"
 msgstr "アプリのダークモードを有効にする"
 
-#: plugins/background/MainPage.qml:121
+#: plugins/background/MainPage.qml:127
 msgid ""
 "Note: You may have to restart the applications for the change to take effect."
 msgstr ""
 "注：変更を有効にするには、アプリケーションを再起動する必要があるかもしれませ"
 "ん。"
 
-#: plugins/background/MainPage.qml:127
+#: plugins/background/MainPage.qml:133
 msgid "Visual effects:"
 msgstr "視覚効果："
 
-#: plugins/background/MainPage.qml:131
+#: plugins/background/MainPage.qml:137
 msgid "Enable blur effects"
 msgstr "ぼかし効果を有効にする"
 
-#: plugins/background/MainPage.qml:140
+#: plugins/background/MainPage.qml:146
 msgid "Background image:"
 msgstr "背景画像:"
 
-#: plugins/background/MainPage.qml:151
+#: plugins/background/MainPage.qml:157
 msgid "System art"
 msgstr "システムアート"
 
-#: plugins/background/MainPage.qml:165
+#: plugins/background/MainPage.qml:171
 msgid "Custom"
 msgstr "カスタム"
 
-#: plugins/background/MainPage.qml:225
+#: plugins/background/MainPage.qml:231
 msgid "Choose application"
 msgstr "アプリケーションを選択"
 
@@ -567,7 +567,7 @@ msgstr "接続しています..."
 msgid "Disconnecting…"
 msgstr "切断しています…"
 
-#: plugins/bluetooth/DevicePage.qml:40 plugins/bluetooth/PageComponent.qml:304
+#: plugins/bluetooth/DevicePage.qml:40 plugins/bluetooth/PageComponent.qml:336
 msgid "Disconnected"
 msgstr "未接続"
 
@@ -587,7 +587,7 @@ msgstr "電話"
 msgid "Modem"
 msgstr "モデム"
 
-#: plugins/bluetooth/DevicePage.qml:51 src/qml/MainWindow.qml:236
+#: plugins/bluetooth/DevicePage.qml:51 src/qml/MainWindow.qml:246
 msgid "Network"
 msgstr "ネットワーク"
 
@@ -714,19 +714,17 @@ msgstr "他のデバイスには非表示"
 msgid "Paired devices:"
 msgstr "接続済みのデバイス："
 
-#: plugins/bluetooth/PageComponent.qml:322
-msgid "Connect another device:"
-msgstr "他のデバイスに接続する："
+#: plugins/bluetooth/PageComponent.qml:350
+#, fuzzy
+#| msgid "Paired devices:"
+msgid "Available devices:"
+msgstr "接続済みのデバイス："
 
-#: plugins/bluetooth/PageComponent.qml:322
-msgid "Connect a device:"
-msgstr "次のデバイスに接続する："
-
-#: plugins/bluetooth/PageComponent.qml:332
+#: plugins/bluetooth/PageComponent.qml:360
 msgid "Searching…"
 msgstr "検索中…"
 
-#: plugins/bluetooth/PageComponent.qml:365
+#: plugins/bluetooth/PageComponent.qml:393
 msgid "None detected"
 msgstr "見つかりませんでした"
 
@@ -821,6 +819,17 @@ msgstr "%1に接続できませんでした。"
 #, qt-format
 msgid "There was an unknown error connecting to %1."
 msgstr "%1に接続中にエラーが発生しました。"
+
+#. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
+#: plugins/example/PageComponent.qml:28 plugin-strings.generated.js:112
+msgid "Example"
+msgstr "例"
+
+#: plugins/example/PageComponent.qml:37
+#, fuzzy
+#| msgid "Example"
+msgid "Example Text"
+msgstr "例"
 
 #. TRANSLATORS: This is a keyword or name for the gestures plugin which is used while searching
 #: plugins/gestures/PageComponent.qml:29 plugin-strings.generated.js:132
@@ -2262,7 +2271,7 @@ msgstr "カスタムメッセージ音"
 msgid "Use the \"+\" button to import new sound"
 msgstr ""
 
-#: plugins/sound/SoundSelector.qml:289
+#: plugins/sound/SoundSelector.qml:294
 msgid "Choose from"
 msgstr "選択："
 
@@ -2284,11 +2293,11 @@ msgstr "自動"
 msgid "Manually"
 msgstr "手動"
 
-#: plugins/time-date/ChooseTimeZone.qml:131
+#: plugins/time-date/ChooseTimeZone.qml:137
 msgid "Enter your current location."
 msgstr "現在の場所を入力してください。"
 
-#: plugins/time-date/ChooseTimeZone.qml:132
+#: plugins/time-date/ChooseTimeZone.qml:138
 msgid "No matching place"
 msgstr "場所が一致しません"
 
@@ -2731,11 +2740,11 @@ msgstr "秘密鍵のパスワード"
 msgid "Remember password"
 msgstr "パスワードを保存"
 
-#: plugins/wifi/PageComponent.qml:129
+#: plugins/wifi/PageComponent.qml:135
 msgid "Connect to hidden network…"
 msgstr "隠れたネットワークに接続..."
 
-#: plugins/wifi/PageComponent.qml:139 plugins/wifi/PreviousNetworks.qml:27
+#: plugins/wifi/PageComponent.qml:145 plugins/wifi/PreviousNetworks.qml:27
 msgid "Previous networks"
 msgstr "以前のネットワーク"
 
@@ -2759,11 +2768,11 @@ msgstr "不透明な"
 msgid "Search"
 msgstr "検索"
 
-#: src/qml/MainWindow.qml:241
+#: src/qml/MainWindow.qml:251
 msgid "Personal"
 msgstr "個人設定"
 
-#: src/qml/MainWindow.qml:246
+#: src/qml/MainWindow.qml:256
 msgid "System"
 msgstr "システム"
 
@@ -3032,11 +3041,6 @@ msgstr "自動"
 #: plugin-strings.generated.js:110
 msgid "adjust"
 msgstr "調整する"
-
-#. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
-#: plugin-strings.generated.js:112
-msgid "Example"
-msgstr "例"
 
 #. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
 #: plugin-strings.generated.js:114
@@ -3527,6 +3531,12 @@ msgstr "WiFi"
 #: plugin-strings.generated.js:372
 msgid "hidden"
 msgstr "非表示"
+
+#~ msgid "Connect another device:"
+#~ msgstr "他のデバイスに接続する："
+
+#~ msgid "Connect a device:"
+#~ msgstr "次のデバイスに接続する："
 
 #~ msgid "On large screens:"
 #~ msgstr "大画面では:"
