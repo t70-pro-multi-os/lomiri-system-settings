@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-10-22 15:35+0000\n"
-"PO-Revision-Date: 2025-10-22 17:02+0000\n"
+"PO-Revision-Date: 2025-11-01 16:05+0000\n"
 "Last-Translator: Priit Jõerüüt <jrthwlate@users.noreply.hosted.weblate.org>\n"
-"Language-Team: Estonian <https://hosted.weblate.org/projects/lomiri/lomiri-"
-"system-settings/et/>\n"
+"Language-Team: Estonian <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings/et/>\n"
 "Language: et\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.14-dev\n"
+"X-Generator: Weblate 5.14.1-dev\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
 msgid "System Settings"
@@ -146,11 +146,11 @@ msgstr "Arendaja režiim"
 
 #: plugins/about/Storage.qml:43
 msgid "Scanning"
-msgstr ""
+msgstr "Otsin"
 
 #: plugins/about/Storage.qml:123
 msgid "System Reserved"
-msgstr ""
+msgstr "Reserveeritud süsteemi poolt"
 
 #: plugins/about/Storage.qml:124
 msgid "Used by system"
@@ -353,7 +353,7 @@ msgstr "Määra"
 
 #: plugins/background/WallpaperGrid.qml:265
 msgid "Not possible"
-msgstr ""
+msgstr "Pole võimalik"
 
 #: plugins/background/WallpaperGrid.qml:267
 msgid "The currently active background image cannot be deleted!"
@@ -714,35 +714,35 @@ msgstr ""
 
 #: plugins/bluetooth/PageComponent.qml:283
 msgid "Paired devices:"
-msgstr ""
+msgstr "Paardunud seadmed:"
 
 #: plugins/bluetooth/PageComponent.qml:350
 msgid "Available devices:"
-msgstr ""
+msgstr "Saadaval seadmed:"
 
 #: plugins/bluetooth/PageComponent.qml:360
 msgid "Searching…"
-msgstr ""
+msgstr "Otsin…"
 
 #: plugins/bluetooth/PageComponent.qml:393
 msgid "None detected"
-msgstr ""
+msgstr "Mitte midagi ei tuvastanud"
 
 #: plugins/bluetooth/ProvidePasskeyDialog.qml:36
 #: plugins/bluetooth/ProvidePinCodeDialog.qml:36
 #, qt-format
 msgid "PIN for '%1'"
-msgstr ""
+msgstr "PIN-kood: %1"
 
 #: plugins/bluetooth/ProvidePasskeyDialog.qml:62
 #: plugins/bluetooth/ProvidePinCodeDialog.qml:63
 msgid "Pair"
-msgstr ""
+msgstr "Paardu"
 
 #: plugins/brightness/PageComponent.qml:35
 #: plugins/brightness/plugin/brightness-plugin.cpp:67
 msgid "Brightness & Display"
-msgstr ""
+msgstr "Eredus ja ekraan"
 
 #. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
 #: plugins/brightness/PageComponent.qml:35
@@ -778,13 +778,13 @@ msgstr ""
 #: plugins/brightness/PageComponent.qml:174
 #: plugins/hotspot/PageComponent.qml:155
 msgid "Wi-Fi is off"
-msgstr ""
+msgstr "WiFi on lülitatud välja"
 
 #: plugins/brightness/PageComponent.qml:175
 #: plugins/brightness/WifiDisplays.qml:140
 #: plugins/brightness/WifiDisplays.qml:184
 msgid "Not connected"
-msgstr ""
+msgstr "Pole ühendatud"
 
 #: plugins/brightness/WifiDisplays.qml:27
 msgid "Wireless Display"
@@ -867,11 +867,11 @@ msgstr ""
 
 #: plugins/hotspot/HotspotSetup.qml:145
 msgid "Hotspot name"
-msgstr ""
+msgstr "Kuumkoha nimi"
 
 #: plugins/hotspot/HotspotSetup.qml:146
 msgid "Choose a name"
-msgstr ""
+msgstr "Sisesta nimi"
 
 #: plugins/hotspot/HotspotSetup.qml:166
 msgid "Require a password (recommended)"
@@ -884,7 +884,7 @@ msgstr "Näita salasõna"
 
 #: plugins/hotspot/HotspotSetup.qml:219
 msgid "Starting the hotspot will turn on Wi-Fi."
-msgstr ""
+msgstr "Kuumkoha käivitamine lülitab ka WiFi sisse."
 
 #: plugins/hotspot/HotspotSetup.qml:249
 #: plugins/security-privacy/LockSecurity.qml:383
@@ -984,35 +984,35 @@ msgstr "Ambiance"
 
 #: plugins/language/PageComponent.qml:192
 msgid "Suru Dark"
-msgstr ""
+msgstr "Suru tume kujundus"
 
 #: plugins/language/PageComponent.qml:193
 msgid "Suru Black"
-msgstr ""
+msgstr "Suru must kujundus"
 
 #: plugins/language/PageComponent.qml:194
 msgid "Just White"
-msgstr ""
+msgstr "Lihtsalt valge"
 
 #: plugins/language/PageComponent.qml:195
 msgid "Just Black"
-msgstr ""
+msgstr "Lihtsalt must"
 
 #: plugins/language/PageComponent.qml:196
 msgid "Just Grey"
-msgstr ""
+msgstr "Lihtsalt hall"
 
 #: plugins/language/PageComponent.qml:197
 msgid "Bordered White"
-msgstr ""
+msgstr "Piiretega valge"
 
 #: plugins/language/PageComponent.qml:198
 msgid "Bordered Black"
-msgstr ""
+msgstr "Piiretega must"
 
 #: plugins/language/PageComponent.qml:199
 msgid "Bordered Grey"
-msgstr ""
+msgstr "Piiretega hall"
 
 #: plugins/language/PageComponent.qml:202
 msgid "On-screen keyboard theme"
@@ -1111,7 +1111,7 @@ msgstr ""
 
 #: plugins/launcher/PageComponent.qml:90
 msgid "Always show the launcher"
-msgstr ""
+msgstr "Näita alati käivitajat"
 
 #: plugins/launcher/PageComponent.qml:91
 msgid "Videos and full-screen games may hide it temporarily."
