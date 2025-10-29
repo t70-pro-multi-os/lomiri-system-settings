@@ -150,7 +150,6 @@ private:
 
     QString badPasswordMessage(SecurityType type);
     bool setDisplayHint(SecurityType type);
-    bool setPasswordMode(SecurityType type);
     bool setPasswordModeWithPolicykit(SecurityType type, QString password);
     QString setPassword(QString oldValue, QString value);
 
