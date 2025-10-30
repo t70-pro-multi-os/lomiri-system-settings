@@ -8,16 +8,17 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-10-22 15:35+0000\n"
-"PO-Revision-Date: 2023-01-04 18:20+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
-"Language-Team: Tajik <https://hosted.weblate.org/projects/lomiri/lomiri-"
-"system-settings/tg/>\n"
+"PO-Revision-Date: 2025-11-01 16:05+0000\n"
+"Last-Translator: \"Хмеляускас Александр (JasonWalt Bab@)\" "
+"<mardimusa8@gmail.com>\n"
+"Language-Team: Tajik <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings/tg/>\n"
 "Language: tg\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 4.15.1-dev\n"
+"X-Generator: Weblate 5.14.1-dev\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
 msgid "System Settings"
@@ -573,7 +574,7 @@ msgstr ""
 
 #: plugins/bluetooth/DevicePage.qml:41 plugins/wifi/Common.qml:96
 msgid "Unknown"
-msgstr ""
+msgstr "Номаълум"
 
 #: plugins/bluetooth/DevicePage.qml:47
 msgid "Computer"
@@ -2659,8 +2660,9 @@ msgid "Identity"
 msgstr ""
 
 #: plugins/wifi/OtherNetwork.qml:779
+#, fuzzy
 msgid "Username"
-msgstr ""
+msgstr "Номи корбар"
 
 #: plugins/wifi/OtherNetwork.qml:809
 msgid "Private key password"
