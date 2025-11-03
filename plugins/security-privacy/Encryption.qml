@@ -191,6 +191,13 @@ ItemPage {
 
             ListItems.Caption {
                 text: i18n.tr(
+                          "• Encryption requires a PIN or passphrase to be set. Please set a PIN or passphrase before continuing.") + "\n\n"
+                visible: securityPrivacy.securityType === LomiriSecurityPrivacyPanel.Swipe
+                Layout.preferredWidth: parent.width
+            }
+
+            ListItems.Caption {
+                text: i18n.tr(
                           "• This device generation doesn't support encryption and container technologies with user data access at the same time. " +
                           "Beware that this will break technologies like Waydroid and Docker in certain ways.") + "\n\n"
                 visible: encryptionPage.usesV1Policies
@@ -210,6 +217,7 @@ ItemPage {
                 text: i18n.tr("Encrypt device")
                 color: LomiriColors.green
                 visible: !encryptionPage.isSetUp
+                enabled: securityPrivacy.securityType !== LomiriSecurityPrivacyPanel.Swipe
                 Layout.alignment: Qt.AlignCenter
 
                 onClicked: {

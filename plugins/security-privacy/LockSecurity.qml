@@ -494,6 +494,15 @@ ItemPage {
 
                 delegate: OptionSelectorDelegate {
                     text: modelData.text
+                    enabled: {
+                        // Swipe-only unlock conflicts with file system encryption
+
+                        if (!securityPrivacy.encryptionIsSetUp())
+                            return true;
+
+                        return (modelData.method === LomiriSecurityPrivacyPanel.Passcode ||
+                                modelData.method === LomiriSecurityPrivacyPanel.Passphrase);
+                    }
                 }
                 selectedIndex: model.findIndex(element => element.method === securityPrivacy.securityType)
                 onDelegateClicked: {
