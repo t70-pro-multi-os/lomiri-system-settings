@@ -1,0 +1,2 @@
+module Lomiri.SystemSettings.Printing
+plugin LomiriPrintingPanel
