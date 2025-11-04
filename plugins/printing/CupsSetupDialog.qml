@@ -20,7 +20,7 @@
 import QtQuick 2.15
 import Lomiri.Components 1.3
 import Lomiri.Components.Popups 1.3
-import Snapd 1.0
+import Snapd2 1.0
 
 Item {
     id: root
