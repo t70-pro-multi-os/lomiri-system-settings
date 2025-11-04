@@ -101,15 +101,16 @@ ItemPage {
             }
         }
     }
-
+             
     Timer {
         id: reconnectTimer
         interval: 1000
         repeat: false
         onTriggered: {
-            console.log("(Re-)connecting to CUPS")
+            // TODO: check whether this works with an actual network printer 
+            /*console.log("(Re-)connecting to CUPS")
             const success = Printers.reconnect();
-            console.log("Reconnection attempt success? " + success);
+            console.log("Reconnection attempt success? " + success);*/
         }
     }
 
