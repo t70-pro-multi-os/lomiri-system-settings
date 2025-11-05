@@ -36,6 +36,7 @@
 #include <QtDBus/QDBusVariant>
 
 #include <unistd.h>
+#include <sys/vfs.h>
 
 // FIXME: need to do this better including #include "../../src/i18n.h"
 // and linking to it
@@ -67,6 +68,8 @@ QString _(const char *text)
 #define PINCODE_LENGTH "PinCodeLength"
 #define AS_INTERFACE "com.lomiri.AccountsService.SecurityPrivacy"
 #define AS_TOUCH_INTERFACE "com.lomiri.touch.AccountsService.SecurityPrivacy"
+
+#define EXT234_MAGIC 0xEF53
 
 SecurityPrivacy::SecurityPrivacy(QObject* parent)
   : QObject(parent)
@@ -647,25 +650,35 @@ void SecurityPrivacy::startEncryption(const QString passwd) {
                 }}
             };
 
-            // Find the actually mounted partition for enabling encryption
-            // on a file system level.
-            QByteArray findmntContents;
-            if (runner.shell(QStringList() << "findmnt" << "--mtab" << "--noheadings" << "--output" << "source" << "/userdata",
-                  true, &findmntContents) != 0) {
+            // Enable encryption features on a file system level when on ext4
+            // f2fs for example doesn't require additional setup.
+            struct statfs mntStat;
+            if (statfs("/userdata", &mntStat)) {
                 securityPrivacy->signalEncryptionErrorOccurred(EncryptionErrorReason::SetupFailed);
                 return;
             }
 
-            const QString userdataPartition = QString::fromUtf8(findmntContents).trimmed();
-            if (userdataPartition.isEmpty()) {
-                securityPrivacy->signalEncryptionErrorOccurred(EncryptionErrorReason::SetupFailed);
-                return;
-            }
+            if (mntStat.f_type == EXT234_MAGIC) {
+                // Find the actually mounted partition for enabling encryption
+                // on a file system level.
+                QByteArray findmntContents;
+                if (runner.shell(QStringList() << "findmnt" << "--mtab" << "--noheadings" << "--output" << "source" << "/userdata",
+                      true, &findmntContents) != 0) {
+                    securityPrivacy->signalEncryptionErrorOccurred(EncryptionErrorReason::SetupFailed);
+                    return;
+                }
 
-            // Set up encryption for the disk
-            if (runner.sudo(QStringList() << "tune2fs" << "-O" << "encrypt" << userdataPartition, true) != 0) {
-                securityPrivacy->signalEncryptionErrorOccurred(EncryptionErrorReason::SetupFailed);
-                return;
+                const QString userdataPartition = QString::fromUtf8(findmntContents).trimmed();
+                if (userdataPartition.isEmpty()) {
+                    securityPrivacy->signalEncryptionErrorOccurred(EncryptionErrorReason::SetupFailed);
+                    return;
+                }
+
+                // Set up encryption for the disk
+                if (runner.sudo(QStringList() << "tune2fs" << "-O" << "encrypt" << userdataPartition, true) != 0) {
+                    securityPrivacy->signalEncryptionErrorOccurred(EncryptionErrorReason::SetupFailed);
+                    return;
+                }
             }
 
             // Set up temporary directory
