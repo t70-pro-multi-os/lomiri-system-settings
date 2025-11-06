@@ -104,36 +104,12 @@ bool uss_polkit_listener_register(UssPolkitListener *listener)
 {
     UssPolkitListenerPrivate *priv = listener->priv;
 
-    // Use session subject rather than process subject because polkitd doesn't
-    // yet support revoking process subject authorizations yet.  Note that this
-    // means for a brief moment we will be answering authorization requests for
-    // everyone.  But that's OK.  It also means when we revoke authorization,
-    // we clear the whole session's cached auths.  But that's also OK because
-    // we are changing passwords here.  Not unreasonable to do so.  And they're
-    // only cached auths.  It's not critical that they are preserved.
-    char *sessionId = g_strdup(getenv("XDG_SESSION_ID"));
-    if (!sessionId) {
-        if (sd_uid_get_display(getuid(), &sessionId) != 0) {
-            return false;
-        }
-    }
-    PolkitSubject *subject = polkit_unix_session_new(sessionId);
-    g_free(sessionId);
-    if (!subject) {
-        return false;
-    }
+    // We set ourselves up as the process subject as we do the DBus call to AccountsService in main().
+    // Do this to avoid conflicts with any session subject agent, like lomiri-polkit-agent.
+    PolkitSubject *subject = polkit_unix_process_new_for_owner(getpid(), 0, -1);
 
-    // Revoke any authentication.  This is to ensure that policykit actually
-    // verifies the password we took from the user.  If policykit has a cached
-    // auth token, the user could have entered the wrong password and wonder
-    // why we asked for it if we don't check it.  We value a consistent
-    // interface over the rare times a user will be pleasantly surprised we
-    // kept track of the authorization (for only the swipe option really...).
-    // There will still be a tiny race between revokation and asking policykit,
-    // where the user could be granted authorization again.  But that seems
-    // vanishingly unlikely and to fix it, we'd need to pass the password
-    // prompt signal up to UI and back down again.  Let's just not worry
-    // about it.
+    // There is no actual need to revoke any temporary authorizations, as polkit tracks subjects.
+    // But keep this regardless, should process subject authorizations ever become revokable.
     PolkitAuthority *authority = polkit_authority_get_sync(nullptr, nullptr);
     polkit_authority_revoke_temporary_authorizations_sync(authority, subject,
                                                           nullptr, nullptr);

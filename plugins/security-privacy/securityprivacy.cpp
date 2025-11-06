@@ -281,52 +281,13 @@ void SecurityPrivacy::setPinCodePromptManager(QString value)
     Q_EMIT pinCodePromptManagerChanged();
 }
 
-bool SecurityPrivacy::setPasswordMode(SecurityType type)
-{
-    ActUserPasswordMode newMode = (type == SecurityPrivacy::Swipe) ?
-                                  ACT_USER_PASSWORD_MODE_NONE :
-                                  ACT_USER_PASSWORD_MODE_REGULAR;
-
-    /* We call SetPasswordMode directly over DBus ourselves, rather than rely
-       on the act_user_set_password_mode call, because that call gives no
-       feedback! How hard would it have been to add a bool return? Ah well. */
-
-    QString path = "/org/freedesktop/Accounts/User" + QString::number(geteuid());
-    auto callMsg = QDBusMessage::createMethodCall("org.freedesktop.Accounts",
-                                                  path,
-                                                  "org.freedesktop.Accounts.User",
-                                                  "SetPasswordMode");
-    callMsg.setArguments({ newMode, });
-    callMsg.setInteractiveAuthorizationAllowed(true);
-
-    QDBusReply<void> reply = QDBusConnection::systemBus().call(callMsg);
-    if (reply.isValid() || reply.error().name() == "org.freedesktop.Accounts.Error.Failed") {
-        // We allow "org.freedesktop.Accounts.Error.Failed" because we actually
-        // expect that error in some cases.  In Ubuntu Touch, group memberships
-        // are not allowed to be changed (/etc/group is read-only).  So when
-        // AccountsService tries to add/remove the user from the nopasswdlogin
-        // group, it will fail.  Thankfully, this will be after it does what we
-        // actually care about it doing (deleting user password).  But it will
-        // return an error in this case, with a message about gpasswd failing
-        // and the above error name.  In other cases (like bad authentication),
-        // it will return something else (like Error.PermissionDenied).
-        return true;
-    } else {
-        qWarning() << "Could not set password mode:" << reply.error().message();
-        return false;
-    }
-}
-
 bool SecurityPrivacy::setPasswordModeWithPolicykit(SecurityType type, QString password)
 {
     // SetPasswordMode will involve a check with policykit to see
-    // if we have admin authorization.  Since Touch doesn't have a general
-    // policykit agent yet (and the design for this panel involves asking for
-    // the password directly anyway), we will spawn our own agent just for this
-    // call.  It will only authorize one request for this pid and it will use
-    // the password we pass it via stdin.  We can drop this helper code when
-    // Touch has a real policykit agent and/or the design for this panel
-    // changes.
+    // if we have admin authorization. For UX reasons we spawn our own
+    // non-interactive agent instead of relying on lomiri-polkit-agent.
+    // For those two not to clash, our agent registers as process subject
+    // instead of session subject like lomiri-polkit-agent.
     //
     // The reason we do this as a separate helper rather than in-process is
     // that glib's thread signal handling (needed to not block on the agent)
@@ -336,34 +297,18 @@ bool SecurityPrivacy::setPasswordModeWithPolicykit(SecurityType type, QString pa
     if (password.isEmpty())
         return false;
 
+    ActUserPasswordMode newMode = (type == SecurityPrivacy::Swipe) ?
+                                      ACT_USER_PASSWORD_MODE_NONE :
+                                      ACT_USER_PASSWORD_MODE_REGULAR;
+
     QProcess polkitHelper;
     polkitHelper.setProgram(HELPER_EXEC);
     polkitHelper.start();
     polkitHelper.write(password.toUtf8() + "\n");
+    polkitHelper.write(QString::number(static_cast<int>(newMode)).toUtf8() + "\n");
     polkitHelper.closeWriteChannel();
 
     qint64 endTime = QDateTime::currentMSecsSinceEpoch() + 10000;
-
-    while (polkitHelper.state() != QProcess::NotRunning) {
-        if (polkitHelper.canReadLine()) {
-            QString output = polkitHelper.readLine();
-            if (output == "ready\n")
-                break;
-        }
-        qint64 waitTime = endTime - QDateTime::currentMSecsSinceEpoch();
-        if (waitTime <= 0) {
-            polkitHelper.kill();
-            qWarning() << "timeout:" << polkitHelper.program() << "was killed";
-            return false;
-        }
-        QCoreApplication::processEvents(QEventLoop::AllEvents, waitTime);
-    }
-    if (polkitHelper.state() == QProcess::NotRunning) {
-        qWarning() << polkitHelper.program() << "failed to start with exit status:" << polkitHelper.exitCode();
-        return false;
-    }
-
-    bool success = setPasswordMode(type);
 
     while (polkitHelper.state() != QProcess::NotRunning) {
         qint64 waitTime = endTime - QDateTime::currentMSecsSinceEpoch();
@@ -379,7 +324,7 @@ bool SecurityPrivacy::setPasswordModeWithPolicykit(SecurityType type, QString pa
         qWarning() << polkitHelper.program() << "failed to run with exit status:" << polkitHelper.exitCode();
     }
 
-    return success;
+    return (status == 0);
 }
 
 QString SecurityPrivacy::setPassword(QString oldValue, QString value)
