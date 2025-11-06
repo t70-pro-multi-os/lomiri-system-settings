@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-10-22 15:35+0000\n"
-"PO-Revision-Date: 2024-06-12 14:51+0000\n"
-"Last-Translator: Xuan Yun <uimcism@gmail.com>\n"
+"PO-Revision-Date: 2025-11-10 12:51+0000\n"
+"Last-Translator: Wenwen Luo <wenwenluo130@gmail.com>\n"
 "Language-Team: Chinese (Simplified) <https://hosted.weblate.org/projects/"
 "lomiri/lomiri-system-settings/zh_LATN@pinyin/>\n"
 "Language: zh_LATN@pinyin\n"
@@ -17,19 +17,19 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.6-dev\n"
+"X-Generator: Weblate 5.15-dev\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
 msgid "System Settings"
-msgstr ""
+msgstr "系统设置"
 
 #: lomiri-system-settings.desktop.in:5
 msgid "Preferences;Settings;"
-msgstr ""
+msgstr "偏好；设置；"
 
 #: lib/LomiriSystemSettingsPrivate/systemimage.cpp:231
 msgid "Can't cancel current request (can't contact service)"
-msgstr ""
+msgstr "无法取消当前请求（无法连接服务）"
 
 #: lib/LomiriSystemSettingsPrivate/systemimage.cpp:244
 msgid "Can't pause current request (can't contact service)"
@@ -119,7 +119,7 @@ msgstr ""
 #: plugins/security-privacy/PhoneLocking.qml:114
 #: plugins/wifi/NetworkDetails.qml:67
 msgid "Never"
-msgstr ""
+msgstr "从不"
 
 #: plugins/about/PageComponent.qml:218
 msgid "Check for updates"
@@ -167,11 +167,11 @@ msgstr ""
 
 #: plugins/about/Storage.qml:128
 msgid "Documents"
-msgstr ""
+msgstr "文档"
 
 #: plugins/about/Storage.qml:129
 msgid "Downloads"
-msgstr ""
+msgstr "下载"
 
 #: plugins/about/Storage.qml:130
 msgid "Anbox"
@@ -526,7 +526,7 @@ msgstr ""
 
 #: plugins/bluetooth/AuthorizationRequestDialog.qml:39
 msgid "Allow"
-msgstr ""
+msgstr "同意"
 
 #: plugins/bluetooth/AuthorizationRequestDialog.qml:46
 msgid "Refuse"
@@ -580,7 +580,7 @@ msgstr ""
 
 #: plugins/bluetooth/DevicePage.qml:48 plugins/bluetooth/DevicePage.qml:49
 msgid "Phone"
-msgstr ""
+msgstr "手机"
 
 #: plugins/bluetooth/DevicePage.qml:50
 msgid "Modem"
@@ -628,7 +628,7 @@ msgstr ""
 
 #: plugins/bluetooth/DevicePage.qml:61
 msgid "Camera"
-msgstr ""
+msgstr "相机"
 
 #: plugins/bluetooth/DevicePage.qml:62
 msgid "Watch"
@@ -1412,7 +1412,7 @@ msgstr ""
 #: plugins/security-privacy/Location.qml:34
 #: plugins/security-privacy/PageComponent.qml:203
 msgid "Location"
-msgstr ""
+msgstr "位置"
 
 #: plugins/printing/AddPrinterDetails.qml:219
 msgid "Driver"
@@ -1538,11 +1538,11 @@ msgstr ""
 
 #: plugins/printing/printer-sub-pages/Status.qml:32
 msgid "Aborted"
-msgstr ""
+msgstr "已中止"
 
 #: plugins/printing/printer-sub-pages/Status.qml:34
 msgid "Active"
-msgstr ""
+msgstr "激活"
 
 #: plugins/printing/printer-sub-pages/Status.qml:36
 msgid "Stopped"
@@ -2256,7 +2256,7 @@ msgstr ""
 
 #: plugins/time-date/PageComponent.qml:149
 msgid "Calendar"
-msgstr ""
+msgstr "日历"
 
 #: plugins/time-date/PageComponent.qml:164
 msgid "Show week numbers"
@@ -3135,7 +3135,7 @@ msgstr ""
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugin-strings.generated.js:196
 msgid "field"
-msgstr ""
+msgstr "域"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugin-strings.generated.js:198
