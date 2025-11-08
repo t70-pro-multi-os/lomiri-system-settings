@@ -1,13 +1,13 @@
 /*
  * Copyright 2025 UBports Foundation
  *
- * This file is part of lomiri-printing-app.
+ * This file is part of lomiri-system-settings.
  *
- * lomiri-printing-app is free software; you can redistribute it and/or modify
+ * lomiri-system-settings is free software; you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
  * the Free Software Foundation; version 3.
  *
- * lomiri-printing-app is distributed in the hope that it will be useful,
+ * lomiri-system-settings is distributed in the hope that it will be useful,
  * but WITHOUT ANY WARRANTY; without even the implied warranty of
  * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
  * GNU General Public License for more details.
