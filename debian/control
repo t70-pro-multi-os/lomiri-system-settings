@@ -98,7 +98,7 @@ Depends:
  qml-module-qt-labs-folderlistmodel,
  qml-module-qtmultimedia | qml-module-qtmultimedia-gles,
  qml-module-qtsysteminfo,
- qml-module-snapd,
+ qml-module-snapd2,
  suru-icon-theme (>= 14.04+15.04.20150813~),
  lomiri-wallpapers,
  ubuntutouch-artwork,
