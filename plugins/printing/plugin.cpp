@@ -27,8 +27,11 @@ PrintingHelper *s = nullptr;
 
 QObject* printingHelper(QQmlEngine* engine, QJSEngine* /* scriptEngine */)
 {
-    if(!s)
+    if(!s) {
         s = new PrintingHelper(engine);
+        QQmlEngine::setObjectOwnership(s, QQmlEngine::CppOwnership);
+    }
+
     return s;
 }
 
