@@ -33,7 +33,7 @@ Item {
     }
 
     function hasSnap(name) {
-        let request = snapd.list();
+        let request = snapd.getSnaps();
         request.runSync()
 
         for (let i = 0; i < request.snapCount; i++) {
