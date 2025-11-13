@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-10-22 15:35+0000\n"
-"PO-Revision-Date: 2025-01-04 11:00+0000\n"
-"Last-Translator: Jiri Grönroos <jiri.gronroos@iki.fi>\n"
-"Language-Team: Finnish <https://hosted.weblate.org/projects/lomiri/lomiri-"
-"system-settings/fi/>\n"
+"PO-Revision-Date: 2025-11-17 13:51+0000\n"
+"Last-Translator: Priit Jõerüüt <jrthwlate@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Finnish <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings/fi/>\n"
 "Language: fi\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.10-dev\n"
+"X-Generator: Weblate 5.15-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -126,7 +126,7 @@ msgstr "Ei koskaan"
 
 #: plugins/about/PageComponent.qml:218
 msgid "Check for updates"
-msgstr "Tarkista päivitykset"
+msgstr "Tarkistetaan päivityksiä"
 
 #: plugins/about/PageComponent.qml:249
 msgid "Legal:"
@@ -2271,10 +2271,8 @@ msgid "Other vibrations"
 msgstr "Muut värinät"
 
 #: plugins/sound/SoundSelector.qml:105
-#, fuzzy
-#| msgid "Other sounds:"
 msgid "System sounds"
-msgstr "Muut äänet:"
+msgstr "Järjestelmääänet"
 
 #: plugins/sound/SoundSelector.qml:105
 #, fuzzy
