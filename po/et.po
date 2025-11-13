@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-10-22 15:35+0000\n"
-"PO-Revision-Date: 2025-11-01 16:05+0000\n"
+"PO-Revision-Date: 2025-11-17 13:51+0000\n"
 "Last-Translator: Priit Jõerüüt <jrthwlate@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Estonian <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings/et/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.14.1-dev\n"
+"X-Generator: Weblate 5.15-dev\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
 msgid "System Settings"
@@ -45,6 +45,8 @@ msgid ""
 "In Developer Mode, anyone can access, change or delete anything on this "
 "device by connecting it to another device."
 msgstr ""
+"Arendaja režiimis saab kes iganes siin seadmes kõike näha, muuta ja "
+"kustutada niipea, kui ühendab oma seadme sellega."
 
 #: plugins/about/DevMode.qml:104
 msgid "You need a passcode or passphrase set to use Developer Mode."
@@ -59,7 +61,7 @@ msgstr ""
 
 #: plugins/about/License.qml:29
 msgid "Sorry, this license could not be displayed."
-msgstr ""
+msgstr "Vabandust, seda litsentsi polnud võimalik näidata."
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugins/about/PageComponent.qml:33 plugin-strings.generated.js:2
@@ -215,23 +217,23 @@ msgstr "pole teada"
 
 #: plugins/about/Version.qml:33
 msgid "OS Build Details"
-msgstr ""
+msgstr "Operatsioonisüsteemi kompileerimise üksikasjad"
 
 #: plugins/about/Version.qml:60
 msgid "OS update channel"
-msgstr ""
+msgstr "Operatsioonisüsteemi uuenduskanal"
 
 #: plugins/about/Version.qml:67
 msgid "OS build number"
-msgstr ""
+msgstr "Operatsioonisüsteemi kompileerimise järjekorranumber"
 
 #: plugins/about/Version.qml:74
 msgid "Kernel"
-msgstr ""
+msgstr "Tuum/Kernel"
 
 #: plugins/about/Version.qml:80
 msgid "Build ABI"
-msgstr ""
+msgstr "Kompileerimise ABI"
 
 #: plugins/about/Version.qml:86
 msgid "UBports Image part"
@@ -319,15 +321,15 @@ msgstr ""
 
 #: plugins/background/MainPage.qml:133
 msgid "Visual effects:"
-msgstr ""
+msgstr "Visuaalsed efektid:"
 
 #: plugins/background/MainPage.qml:137
 msgid "Enable blur effects"
-msgstr ""
+msgstr "Kasuta hägustamisefekti"
 
 #: plugins/background/MainPage.qml:146
 msgid "Background image:"
-msgstr ""
+msgstr "Taustapilt:"
 
 #: plugins/background/MainPage.qml:157
 msgid "System art"
@@ -476,7 +478,7 @@ msgstr[1] "%1 minuti pärast"
 #. TRANSLATORS: “Wi-Fi used for hotspot” is hidden.
 #: plugins/battery/PageComponent.qml:397
 msgid "Wi-Fi used for hotspot"
-msgstr ""
+msgstr "WiFi on kasutusel kuumkoha jaoks"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
 #: plugins/battery/PageComponent.qml:397 plugins/wifi/PageComponent.qml:28
@@ -706,11 +708,11 @@ msgstr ""
 
 #: plugins/bluetooth/PageComponent.qml:275
 msgid "Discoverable"
-msgstr ""
+msgstr "Leitav"
 
 #: plugins/bluetooth/PageComponent.qml:275
 msgid "Not discoverable"
-msgstr ""
+msgstr "Pole leitav"
 
 #: plugins/bluetooth/PageComponent.qml:283
 msgid "Paired devices:"
@@ -823,11 +825,11 @@ msgstr ""
 #. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
 #: plugins/example/PageComponent.qml:28 plugin-strings.generated.js:112
 msgid "Example"
-msgstr ""
+msgstr "Näidis"
 
 #: plugins/example/PageComponent.qml:37
 msgid "Example Text"
-msgstr ""
+msgstr "Näidistekst"
 
 #. TRANSLATORS: This is a keyword or name for the gestures plugin which is used while searching
 #: plugins/gestures/PageComponent.qml:29 plugin-strings.generated.js:132
@@ -836,11 +838,11 @@ msgstr "Viiped"
 
 #: plugins/gestures/PageComponent.qml:58
 msgid "Tap to wake"
-msgstr ""
+msgstr "Äratamiseks klõpsa"
 
 #: plugins/gestures/PageComponent.qml:78
 msgid "Double-tap anywhere on the screen to wake device."
-msgstr ""
+msgstr "Nutiseadme äratamiseks topeltklõpsa ükspuha missuguses ekraaniosas."
 
 #: plugins/gestures/PageComponent.qml:92
 msgid "Edge drag areas width:"
@@ -849,7 +851,7 @@ msgstr ""
 #: plugins/gestures/PageComponent.qml:106
 #, qt-format
 msgid "Current value: %1"
-msgstr ""
+msgstr "Praegune väärtus: %1"
 
 #: plugins/gestures/PageComponent.qml:152
 msgid ""
@@ -920,11 +922,11 @@ msgstr "Muuda salasõna või seadistust…"
 
 #: plugins/hotspot/PageComponent.qml:124
 msgid "Set Up Hotspot…"
-msgstr ""
+msgstr "Lisa kuumkoht/pääsupunkt…"
 
 #: plugins/hotspot/PageComponent.qml:156
 msgid "In order to create a hotspot, you need to turn Wi-Fi on."
-msgstr ""
+msgstr "Kuumkoha/pääsupunkti käivitamiseks peab WiFi töötama."
 
 #: plugins/hotspot/PageComponent.qml:160
 msgid "Turn on Wi-Fi"
@@ -1030,55 +1032,55 @@ msgstr "Õigekirjakontroll"
 
 #: plugins/language/PageComponent.qml:236
 msgid "Auto correction"
-msgstr ""
+msgstr "Automaatne veaparandus"
 
 #: plugins/language/PageComponent.qml:247
 msgid "Word suggestions"
-msgstr ""
+msgstr "Sõnade soovitused"
 
 #: plugins/language/PageComponent.qml:261
 msgid "Auto capitalization"
-msgstr ""
+msgstr "Automaatsed suurtähed"
 
 #: plugins/language/PageComponent.qml:272
 msgid "Turns on Shift to capitalize the first letter of each sentence."
-msgstr ""
+msgstr "Lülitab sisse Shift-klahvi ning muudab iga lause esimese tähe suureks."
 
 #: plugins/language/PageComponent.qml:279
 msgid "Auto punctuation"
-msgstr ""
+msgstr "Automaatsed kirjavahemärgid"
 
 #: plugins/language/PageComponent.qml:291
 msgid "Inserts a period when you tap Space twice."
-msgstr ""
+msgstr "Tühiku topeltklõpsamisel lisab kirjavahemärgi."
 
 #: plugins/language/PageComponent.qml:298
 msgid "Key magnifier"
-msgstr ""
+msgstr "Klahvistiku suurendusklaas"
 
 #: plugins/language/PageComponent.qml:309 plugins/sound/PageComponent.qml:330
 msgid "Keyboard sound"
-msgstr ""
+msgstr "Klahvistiku helid"
 
 #: plugins/language/PageComponent.qml:320
 msgid "Keyboard vibration"
-msgstr ""
+msgstr "Klahvistiku värinad"
 
 #: plugins/language/PageComponent.qml:331
 msgid "Keyboard opacity"
-msgstr ""
+msgstr "Klahvistiku läbipaistmatus"
 
 #: plugins/language/PageHardwareKeyboard.qml:33
 msgid "Hardware keyboard"
-msgstr ""
+msgstr "Tarkvaraline klahvistik"
 
 #: plugins/language/PageHardwareKeyboard.qml:63
 msgid "Layouts and other sources"
-msgstr ""
+msgstr "Klahvistikupaigutused ja muud allikad"
 
 #: plugins/language/RebootNecessary.qml:34
 msgid "The device needs to restart for changes to take effect."
-msgstr ""
+msgstr "Muudatuste jõustamiseks pead nutiseadme uuesti käivitama."
 
 #: plugins/language/RebootNecessary.qml:38
 msgid "Restart Now"
@@ -1099,15 +1101,15 @@ msgstr "Töölaud ja käivitaja"
 
 #: plugins/launcher/PageComponent.qml:67
 msgid "On desktop mode:"
-msgstr ""
+msgstr "Töölauavaates:"
 
 #: plugins/launcher/PageComponent.qml:75
 msgid "Enable workspaces"
-msgstr ""
+msgstr "Kasuta tööalasid"
 
 #: plugins/launcher/PageComponent.qml:76
 msgid "Support for multiple virtual workspaces"
-msgstr ""
+msgstr "Mitme virtuaalse tööala tugi"
 
 #: plugins/launcher/PageComponent.qml:90
 msgid "Always show the launcher"
@@ -1115,7 +1117,7 @@ msgstr "Näita alati käivitajat"
 
 #: plugins/launcher/PageComponent.qml:91
 msgid "Videos and full-screen games may hide it temporarily."
-msgstr ""
+msgstr "Videod ja täisekraanivaates mängud võivad selle ajutuselt peita."
 
 #: plugins/launcher/PageComponent.qml:108
 msgid "Icon size:"
@@ -1152,15 +1154,15 @@ msgstr "Sõrmega kerimise kiirus:"
 
 #: plugins/mouse/Connected.qml:389
 msgid "Tap to click"
-msgstr ""
+msgstr "Klõpsamiseks puuduta"
 
 #: plugins/mouse/Connected.qml:403
 msgid "Scroll with two fingers"
-msgstr ""
+msgstr "Keri kahe sõrmega"
 
 #: plugins/mouse/Connected.qml:410
 msgid "Ignore touchpad when:"
-msgstr ""
+msgstr "Eira puuteplaati, kui:"
 
 #: plugins/mouse/Connected.qml:432
 msgid "Typing"
@@ -1186,23 +1188,23 @@ msgstr ""
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
 #: plugins/mouse/PageComponent.qml:29 plugin-strings.generated.js:176
 msgid "Mouse & Touchpad"
-msgstr ""
+msgstr "Hiir ja puuteplaat"
 
 #: plugins/mouse/PrimaryButtonSelector.qml:42
 msgid "Primary button:"
-msgstr ""
+msgstr "Põhinupp:"
 
 #: plugins/mouse/PrimaryButtonSelector.qml:72
 msgid "Left"
-msgstr ""
+msgstr "Vasakul"
 
 #: plugins/mouse/PrimaryButtonSelector.qml:89
 msgid "Right"
-msgstr ""
+msgstr "Paremal"
 
 #: plugins/mouse/TapArea.qml:38
 msgid "Not fast enough"
-msgstr ""
+msgstr "Pole piisavalt kiire"
 
 #: plugins/mouse/TapArea.qml:77
 msgid "Double-clicked"
@@ -1369,11 +1371,11 @@ msgstr ""
 #: plugins/printing/AddPrinter.qml:34 plugins/printing/AddPrinterDetails.qml:54
 #: plugins/printing/PageComponent.qml:38
 msgid "Add printer"
-msgstr ""
+msgstr "Lisa printer"
 
 #: plugins/printing/AddPrinter.qml:65
 msgid "Enter URI"
-msgstr ""
+msgstr "Sisesta URI/aadress"
 
 #: plugins/printing/AddPrinter.qml:78
 msgid "Devices"
@@ -1448,19 +1450,19 @@ msgstr "Prindin"
 
 #: plugins/printing/PageComponent.qml:45
 msgid "Manager Printer Jobs"
-msgstr ""
+msgstr "Halda printimisi"
 
 #: plugins/printing/PageComponent.qml:106
 msgid "Default printer"
-msgstr ""
+msgstr "Vaikimisi printer"
 
 #: plugins/printing/PageComponent.qml:107
 msgid "Configured printers"
-msgstr ""
+msgstr "Seadistatud printerid"
 
 #: plugins/printing/PageComponent.qml:115
 msgid "Discovered printers"
-msgstr ""
+msgstr "Tuvastatud printerid"
 
 #: plugins/printing/PageComponent.qml:136
 msgid "Delete"
@@ -1469,15 +1471,15 @@ msgstr "Kustuta"
 #: plugins/printing/PageComponent.qml:149
 #: plugins/printing/printer-sub-pages/Policies.qml:50
 msgid "Set as Default"
-msgstr ""
+msgstr "Määra vaikimisi printeriks"
 
 #: plugins/printing/PageComponent.qml:190
 msgid "There are no printers configured yet."
-msgstr ""
+msgstr "Seadistatud printereid veel pole."
 
 #: plugins/printing/Printer.qml:42
 msgid "Printer status"
-msgstr ""
+msgstr "Printeri olek"
 
 #: plugins/printing/Printer.qml:43
 msgid "General settings"
@@ -2222,11 +2224,11 @@ msgstr "Vali siit"
 
 #: plugins/time-date/ChooseTimeZone.qml:30
 msgid "Time zone"
-msgstr ""
+msgstr "Ajavöönd"
 
 #: plugins/time-date/ChooseTimeZone.qml:50
 msgid "Set the time zone:"
-msgstr ""
+msgstr "Seadista ajavöönd:"
 
 #: plugins/time-date/ChooseTimeZone.qml:51
 #: plugins/time-date/PageComponent.qml:91
@@ -2236,28 +2238,28 @@ msgstr "Automaatselt"
 #: plugins/time-date/ChooseTimeZone.qml:51
 #: plugins/time-date/PageComponent.qml:91
 msgid "Manually"
-msgstr ""
+msgstr "Käsitsi"
 
 #: plugins/time-date/ChooseTimeZone.qml:137
 msgid "Enter your current location."
-msgstr ""
+msgstr "Sisesta oma praegune asukoht."
 
 #: plugins/time-date/ChooseTimeZone.qml:138
 msgid "No matching place"
-msgstr ""
+msgstr "Sellist kohta ei leidu"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
 #: plugins/time-date/PageComponent.qml:32 plugin-strings.generated.js:316
 msgid "Time and Date"
-msgstr ""
+msgstr "Kellaaeg ja kuupäev"
 
 #: plugins/time-date/PageComponent.qml:70
 msgid "Time zone:"
-msgstr ""
+msgstr "Ajavöönd:"
 
 #: plugins/time-date/PageComponent.qml:85
 msgid "Set the time and date:"
-msgstr ""
+msgstr "Seadista kellaaeg ja kuupäev:"
 
 #: plugins/time-date/PageComponent.qml:143
 msgid "Show in indicator:"
@@ -3175,37 +3177,37 @@ msgstr ""
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:212
 msgid "permissions"
-msgstr ""
+msgstr "õigused"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:214
 msgid "badges"
-msgstr ""
+msgstr "sildid"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:216
 msgid "facebook"
-msgstr ""
+msgstr "facebook"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:218
 msgid "twitter"
-msgstr ""
+msgstr "twitter"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:220
 msgid "flickr"
-msgstr ""
+msgstr "flickr"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:222
 msgid "gmail"
-msgstr ""
+msgstr "gmail"
 
 #. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
 #: plugin-strings.generated.js:224
 msgid "Rotation Lock"
-msgstr ""
+msgstr "Pööramise lukustus"
 
 #. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
 #: plugin-strings.generated.js:226
@@ -3220,27 +3222,27 @@ msgstr ""
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:238
 msgid "printer"
-msgstr ""
+msgstr "printer"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:240
 msgid "printers"
-msgstr ""
+msgstr "printerid"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:242
 msgid "printing"
-msgstr ""
+msgstr "printimine"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:244
 msgid "pdf"
-msgstr ""
+msgstr "pdf"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:246
 msgid "ppd"
-msgstr ""
+msgstr "ppd"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:248
@@ -3250,32 +3252,32 @@ msgstr ""
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:250
 msgid "copies"
-msgstr ""
+msgstr "koopiad"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:252
 msgid "colormodel"
-msgstr ""
+msgstr "värvimudel"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:254
 msgid "greyscale"
-msgstr ""
+msgstr "halltoonides"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:256
 msgid "color"
-msgstr ""
+msgstr "värviline"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:258
 msgid "laser"
-msgstr ""
+msgstr "laserprinter"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:260
 msgid "ink"
-msgstr ""
+msgstr "tindiprinter"
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
 #: plugin-strings.generated.js:262
@@ -3285,17 +3287,17 @@ msgstr "Lähtesta suum"
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
 #: plugin-strings.generated.js:264
 msgid "reset"
-msgstr ""
+msgstr "lähtesta"
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
 #: plugin-strings.generated.js:266
 msgid "erase"
-msgstr ""
+msgstr "kustuta"
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
 #: plugin-strings.generated.js:268
 msgid "factory"
-msgstr ""
+msgstr "tehas"
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
 #: plugin-strings.generated.js:270
@@ -3305,17 +3307,17 @@ msgstr "pilvitu"
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
 #: plugin-strings.generated.js:272
 msgid "restore"
-msgstr ""
+msgstr "taasta"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:276
 msgid "security"
-msgstr ""
+msgstr "turvalisus"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:278
 msgid "privacy"
-msgstr ""
+msgstr "privaatsus"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:282
@@ -3325,12 +3327,12 @@ msgstr "sim"
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:284
 msgid "pin"
-msgstr ""
+msgstr "pin"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:286
 msgid "code"
-msgstr ""
+msgstr "kood"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:288
@@ -3340,7 +3342,7 @@ msgstr "salasõna"
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:290
 msgid "passphrase"
-msgstr ""
+msgstr "salafraas"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:292
@@ -3395,17 +3397,17 @@ msgstr ""
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
 #: plugin-strings.generated.js:318
 msgid "time"
-msgstr ""
+msgstr "kellaaeg"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
 #: plugin-strings.generated.js:320
 msgid "date"
-msgstr ""
+msgstr "kuupäev"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
 #: plugin-strings.generated.js:322
 msgid "timezone"
-msgstr ""
+msgstr "ajavöönd"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:328
