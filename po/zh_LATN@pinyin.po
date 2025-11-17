@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-10-22 15:35+0000\n"
-"PO-Revision-Date: 2025-11-17 13:51+0000\n"
+"PO-Revision-Date: 2025-11-24 14:51+0000\n"
 "Last-Translator: Wenwen Luo <wenwenluo130@gmail.com>\n"
 "Language-Team: Chinese (Simplified) <https://hosted.weblate.org/projects/"
 "lomiri/lomiri-system-settings/zh_LATN@pinyin/>\n"
@@ -53,7 +53,7 @@ msgstr "您需要密码或密码组才能使用开发者模式。"
 #: plugins/about/DevMode.qml:111 plugins/security-privacy/LockSecurity.qml:37
 #: plugins/security-privacy/PhoneLocking.qml:66
 msgid "Lock security"
-msgstr ""
+msgstr "安全锁定"
 
 #: plugins/about/License.qml:29
 msgid "Sorry, this license could not be displayed."
@@ -2660,7 +2660,7 @@ msgstr ""
 
 #: plugins/wifi/OtherNetwork.qml:779
 msgid "Username"
-msgstr ""
+msgstr "用户名"
 
 #: plugins/wifi/OtherNetwork.qml:809
 msgid "Private key password"
@@ -2990,7 +2990,7 @@ msgstr ""
 #. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
 #: plugin-strings.generated.js:120
 msgid "Flight Mode"
-msgstr ""
+msgstr "飞行模式"
 
 #. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
 #: plugin-strings.generated.js:122
