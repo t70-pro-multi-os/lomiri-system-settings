@@ -27,6 +27,7 @@ add_library(LomiriWifiPanel MODULE
   unitymenumodelstack.cpp
   wifidbushelper.cpp
   networkproperties.cpp
+  servicemanager.cpp
   certhandler.h
   nm_manager_proxy.h
   nm_settings_proxy.h
@@ -36,9 +37,11 @@ add_library(LomiriWifiPanel MODULE
   unitymenumodelstack.h
   wifidbushelper.h
   networkproperties.h
+  servicemanager.h
   ${QML_SOURCES}
 )
-target_link_libraries(LomiriWifiPanel Qt5::Qml Qt5::Quick Qt5::DBus)
+target_include_directories (LomiriWifiPanel PRIVATE ${GLIB_INCLUDE_DIRS})
+target_link_libraries(LomiriWifiPanel Qt5::Qml Qt5::Quick Qt5::DBus ${GLIB_LDFLAGS})
 
 set(PLUG_DIR ${PLUGIN_PRIVATE_MODULE_DIR}/Lomiri/SystemSettings/Wifi)
 install(TARGETS LomiriWifiPanel DESTINATION ${PLUG_DIR})

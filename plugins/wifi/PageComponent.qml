@@ -59,6 +59,10 @@ ItemPage {
         }
     }
 
+    ServiceManager {
+        id: serviceManager
+    }
+
     Flickable {
         id: pageFlickable
         anchors.fill: parent
@@ -125,6 +129,32 @@ ItemPage {
                             if (item.hasOwnProperty("menuIndex")) {
                                 item.menuIndex = Qt.binding(function() { return modelIndex; });
                             }
+                        }
+                    }
+                }
+            }
+
+            SettingsListItems.Standard {
+                visible: serviceManager.isSupported()
+                text: i18n.tr("Automatically discover network services")
+
+                Switch {
+                    id: avahiSwitch
+                    checked: serviceManager.isAvahiEnabled()
+                    onClicked: {
+                        if (serviceManager.isAvahiEnabled()) {
+                            serviceManager.disableAvahi();
+                        } else {
+                            serviceManager.enableAvahi();
+                        }
+                    }
+
+                    Connections {
+                        target: serviceManager
+                        function onAvahiEnabledChanged() {
+                            const state = serviceManager.isAvahiEnabled();
+                            console.debug("Avahi enabled: " + state);
+                            avahiSwitch.checked = state;
                         }
                     }
                 }
