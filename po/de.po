@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-10-22 15:35+0000\n"
-"PO-Revision-Date: 2025-08-17 22:02+0000\n"
-"Last-Translator: Ettore Atalan <atalanttore@googlemail.com>\n"
-"Language-Team: German <https://hosted.weblate.org/projects/lomiri/lomiri-"
-"system-settings/de/>\n"
+"PO-Revision-Date: 2025-11-24 14:51+0000\n"
+"Last-Translator: Daniel Frost <one@frostinfo.de>\n"
+"Language-Team: German <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings/de/>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.13\n"
+"X-Generator: Weblate 5.15-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -729,10 +729,8 @@ msgid "Paired devices:"
 msgstr "Verbundene Geräte:"
 
 #: plugins/bluetooth/PageComponent.qml:350
-#, fuzzy
-#| msgid "Paired devices:"
 msgid "Available devices:"
-msgstr "Verbundene Geräte:"
+msgstr "Verfügbare Geräte:"
 
 #: plugins/bluetooth/PageComponent.qml:360
 msgid "Searching…"
@@ -840,10 +838,8 @@ msgid "Example"
 msgstr "Beispiel"
 
 #: plugins/example/PageComponent.qml:37
-#, fuzzy
-#| msgid "Example"
 msgid "Example Text"
-msgstr "Beispiel"
+msgstr "Beispieltext"
 
 #. TRANSLATORS: This is a keyword or name for the gestures plugin which is used while searching
 #: plugins/gestures/PageComponent.qml:29 plugin-strings.generated.js:132
