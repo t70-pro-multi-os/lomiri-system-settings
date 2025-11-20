@@ -80,6 +80,7 @@ Depends:
  lomiri-indicator-network,
  lomiri-keyboard-data,
  lomiri-schemas,
+ pkexec,
  python3,
  python3-dbus,
  python3-gi,
