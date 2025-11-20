@@ -135,6 +135,23 @@ ItemPage {
             }
 
             SettingsListItems.Standard {
+                objectName: "connectToHiddenNetwork"
+                text: i18n.tr("Connect to hidden network…")
+                visible : wifibase.wifiEnabled
+                onClicked: {
+                    otherNetworLoader.source = "OtherNetwork.qml";
+                    PopupUtils.open(otherNetworLoader.item);
+                }
+            }
+
+            SettingsListItems.StandardProgression {
+                objectName: "previousNetwork"
+                text: i18n.tr("Previous networks")
+                onClicked: pageStack.addPageToNextColumn(wifibase,
+                    Qt.resolvedUrl("PreviousNetworks.qml"))
+            }
+
+            SettingsListItems.Standard {
                 visible: serviceManager.isSupported()
                 text: i18n.tr("Automatically discover network services")
 
@@ -158,23 +175,6 @@ ItemPage {
                         }
                     }
                 }
-            }
-
-            SettingsListItems.Standard {
-                objectName: "connectToHiddenNetwork"
-                text: i18n.tr("Connect to hidden network…")
-                visible : wifibase.wifiEnabled
-                onClicked: {
-                    otherNetworLoader.source = "OtherNetwork.qml";
-                    PopupUtils.open(otherNetworLoader.item);
-                }
-            }
-
-            SettingsListItems.StandardProgression {
-                objectName: "previousNetwork"
-                text: i18n.tr("Previous networks")
-                onClicked: pageStack.addPageToNextColumn(wifibase,
-                    Qt.resolvedUrl("PreviousNetworks.qml"))
             }
 
             Loader {
