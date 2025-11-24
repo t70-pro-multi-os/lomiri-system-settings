@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-10-22 15:35+0000\n"
-"PO-Revision-Date: 2025-08-17 22:02+0000\n"
-"Last-Translator: Adam Havelka <adam@uxes.cz>\n"
-"Language-Team: Czech <https://hosted.weblate.org/projects/lomiri/lomiri-"
-"system-settings/cs/>\n"
+"PO-Revision-Date: 2025-11-24 14:51+0000\n"
+"Last-Translator: Jozef Mlich <jmlich83@gmail.com>\n"
+"Language-Team: Czech <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings/cs/>\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=((n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2);\n"
-"X-Generator: Weblate 5.13\n"
+"X-Generator: Weblate 5.15-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -1262,7 +1262,7 @@ msgstr "Výstrahy:"
 
 #: plugins/notifications/CellBroadcast.qml:173
 msgid "Receive emergency notifications"
-msgstr "Příjmat nouzové uporonění"
+msgstr "Příjmat nouzové upozornění"
 
 #: plugins/notifications/CellBroadcast.qml:186
 msgid "Extreme threats"
