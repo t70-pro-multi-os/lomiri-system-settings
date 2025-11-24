@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-10-22 15:35+0000\n"
-"PO-Revision-Date: 2025-11-17 13:51+0000\n"
+"PO-Revision-Date: 2025-11-24 14:51+0000\n"
 "Last-Translator: Priit Jõerüüt <jrthwlate@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Estonian <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings/et/>\n"
@@ -57,7 +57,7 @@ msgstr ""
 #: plugins/about/DevMode.qml:111 plugins/security-privacy/LockSecurity.qml:37
 #: plugins/security-privacy/PhoneLocking.qml:66
 msgid "Lock security"
-msgstr ""
+msgstr "Lukustuse turvalisus"
 
 #: plugins/about/License.qml:29
 msgid "Sorry, this license could not be displayed."
@@ -70,11 +70,11 @@ msgstr "Süsteemiteave"
 
 #: plugins/about/PageComponent.qml:118
 msgid "Serial"
-msgstr ""
+msgstr "Seerianumber"
 
 #: plugins/about/PageComponent.qml:126
 msgid "Press to show"
-msgstr ""
+msgstr "Näitamieks vajuta"
 
 #: plugins/about/PageComponent.qml:135 plugins/about/PageComponent.qml:136
 #: plugins/about/PageComponent.qml:147 plugins/bluetooth/DevicePage.qml:73
@@ -140,7 +140,7 @@ msgstr "Tarkvara litsentsid"
 
 #: plugins/about/PageComponent.qml:261
 msgid "Regulatory info"
-msgstr ""
+msgstr "Regulatiivne teave"
 
 #: plugins/about/PageComponent.qml:268
 msgid "Developer mode"
@@ -237,23 +237,23 @@ msgstr "Kompileerimise ABI"
 
 #: plugins/about/Version.qml:86
 msgid "UBports Image part"
-msgstr ""
+msgstr "UBportsi süsteemitõmmise osa"
 
 #: plugins/about/Version.qml:94
 msgid "Ubuntu build description"
-msgstr ""
+msgstr "Ubuntu kompileerimisjärgu kirjeldus"
 
 #: plugins/about/Version.qml:100
 msgid "Device Image part"
-msgstr ""
+msgstr "Seadme süsteemitõmmise osa"
 
 #: plugins/about/Version.qml:107
 msgid "Device build description"
-msgstr ""
+msgstr "Seadme kompileerimisjärgu kirjeldus"
 
 #: plugins/about/Version.qml:114
 msgid "Customization Image part"
-msgstr ""
+msgstr "Kohandamise kompileerimisjärgu kirjeldus"
 
 #: plugins/about/click.cpp:134
 msgid "Unknown title"
@@ -308,16 +308,16 @@ msgstr "Kujunduse üldised seadistused:"
 
 #: plugins/background/MainPage.qml:107
 msgid "Enable dark mode for the environment"
-msgstr ""
+msgstr "Pruugi kasutajaliideses tumedat kujundust"
 
 #: plugins/background/MainPage.qml:118
 msgid "Enable dark mode for apps"
-msgstr ""
+msgstr "Pruugi rakendustes tumedat kujundust"
 
 #: plugins/background/MainPage.qml:127
 msgid ""
 "Note: You may have to restart the applications for the change to take effect."
-msgstr ""
+msgstr "Võib-olla on sul vaja jõustamiseks rakendused uuesti käivitada."
 
 #: plugins/background/MainPage.qml:133
 msgid "Visual effects:"
@@ -333,7 +333,7 @@ msgstr "Taustapilt:"
 
 #: plugins/background/MainPage.qml:157
 msgid "System art"
-msgstr ""
+msgstr "Süsteemigraafika"
 
 #: plugins/background/MainPage.qml:171
 msgid "Custom"
@@ -428,29 +428,29 @@ msgstr "Täislaetud"
 
 #: plugins/battery/PageComponent.qml:301
 msgid "Show battery percentage in indicator"
-msgstr ""
+msgstr "Näita indikaatoris aku täituvuse protsenti"
 
 #: plugins/battery/PageComponent.qml:313
 msgid "Show charging information on lock screen"
-msgstr ""
+msgstr "Näita lukustusvaates laadimise teavet"
 
 #: plugins/battery/PageComponent.qml:317
 msgid "Ways to reduce battery use:"
-msgstr ""
+msgstr "Võimalusi akukasutuse vähendamiseks:"
 
 #: plugins/battery/PageComponent.qml:321
 msgid "Display brightness"
-msgstr ""
+msgstr "Ekraani eredus"
 
 #: plugins/battery/PageComponent.qml:346
 #: plugins/security-privacy/PhoneLocking.qml:90
 msgid "Lock when idle"
-msgstr ""
+msgstr "Jõudeolekus lukusta seade"
 
 #: plugins/battery/PageComponent.qml:346
 #: plugins/security-privacy/PhoneLocking.qml:91
 msgid "Sleep when idle"
-msgstr ""
+msgstr "Jõudeolekus lülita seade unerežiimi"
 
 #. TRANSLATORS: %1 is the number of seconds
 #: plugins/battery/PageComponent.qml:354
@@ -2381,6 +2381,8 @@ msgstr "Seadet polnud võimalik seadistamiseks ette valmistada"
 msgid ""
 "IP configuration could not be reserved (no available address, timeout, etc.)"
 msgstr ""
+"IP-seadistust ei õnnestunud reserveerida "
+"(aadress pole saadaval, aegumine, jne.)"
 
 #: plugins/wifi/Common.qml:48
 msgid "The IP configuration is no longer valid"
@@ -2392,19 +2394,19 @@ msgstr "Sinu autentimisandmed polnud korrektsed"
 
 #: plugins/wifi/Common.qml:52
 msgid "802.1X supplicant disconnected"
-msgstr ""
+msgstr "802.1X päringuhaldur katkestas ühenduse"
 
 #: plugins/wifi/Common.qml:54
 msgid "802.1X supplicant configuration failed"
-msgstr ""
+msgstr "802.1X päringuhalduri seadistamine ei õnnestunud"
 
 #: plugins/wifi/Common.qml:56
 msgid "802.1X supplicant failed"
-msgstr ""
+msgstr "802.1X päringuhaldur ebaõnnestus"
 
 #: plugins/wifi/Common.qml:58
 msgid "802.1X supplicant took too long to authenticate"
-msgstr ""
+msgstr "802.1X päringuhalduril kulus autentimiseks liiga kaua aega"
 
 #: plugins/wifi/Common.qml:60
 msgid "DHCP client failed to start"
@@ -2420,15 +2422,15 @@ msgstr "DHCP kliendi tegevus ebaõnnestus"
 
 #: plugins/wifi/Common.qml:66
 msgid "Shared connection service failed to start"
-msgstr ""
+msgstr "Jagatud ühenduse teenuse käivitamine ei õnnestunud"
 
 #: plugins/wifi/Common.qml:68
 msgid "Shared connection service failed"
-msgstr ""
+msgstr "Jagatud ühenduse teenus ebaõnnestus"
 
 #: plugins/wifi/Common.qml:70
 msgid "Necessary firmware for the device may be missing"
-msgstr ""
+msgstr "Selle seadme jaoks vajalik püsivara võib olla puudu"
 
 #: plugins/wifi/Common.qml:72
 msgid "The device was removed"
@@ -2448,11 +2450,11 @@ msgstr "Kasutaja või klient ühendas seadme lahti"
 
 #: plugins/wifi/Common.qml:80
 msgid "The device's existing connection was assumed"
-msgstr ""
+msgstr "Seadme olemasolev ühendus on eeldatud"
 
 #: plugins/wifi/Common.qml:82
 msgid "The supplicant is now available"
-msgstr ""
+msgstr "802.1X päringuhaldur on nüüd saadaval"
 
 #: plugins/wifi/Common.qml:84
 msgid "The modem could not be found"
@@ -2464,7 +2466,7 @@ msgstr "Bluetoothi ühendude loomine ei õnnestunud või ühendus aegus"
 
 #: plugins/wifi/Common.qml:88
 msgid "A dependency of the connection failed"
-msgstr ""
+msgstr "Ühenduse sõltuvus ei toiminud"
 
 #: plugins/wifi/Common.qml:90
 msgid "ModemManager is unavailable"
@@ -2476,7 +2478,7 @@ msgstr "WiFi-võrku ei leidu"
 
 #: plugins/wifi/Common.qml:94
 msgid "A secondary connection of the base connection failed"
-msgstr ""
+msgstr "Põhiühenduse teisena ühendus ei toiminud"
 
 #: plugins/wifi/NetworkDetails.qml:38 plugins/wifi/NetworkDetailsBrief.qml:33
 msgid "Network details"
@@ -2690,7 +2692,7 @@ msgstr ""
 
 #: plugins/wifi/RemoveBackground.qml:28
 msgid "Clear"
-msgstr "Eemalda"
+msgstr "Tühjenda"
 
 #: plugins/wifi/certhandler.cpp:258
 msgid "Private key"
