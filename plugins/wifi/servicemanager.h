@@ -2,7 +2,7 @@
 #define SERVICEMANAGER_H
 
 #include <QObject>
-#include <QString>
+#include <QDBusInterface>
 
 class ServiceManager : public QObject {
     Q_OBJECT
@@ -17,7 +17,7 @@ public:
     Q_INVOKABLE bool isAvahiEnabled();
 
 private:
-    void runAvahiCommand(const QString action);
+    QDBusInterface m_systemd;
 
 Q_SIGNALS:
     void avahiEnabledChanged();
