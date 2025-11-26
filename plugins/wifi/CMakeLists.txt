@@ -18,6 +18,7 @@ RemoveBackground.qml
 SectionMenuItem.qml
 StandardMenuItem.qml
 SwitchMenuItem.qml
+AdvancedSettings.qml
 )
 
 add_library(LomiriWifiPanel MODULE

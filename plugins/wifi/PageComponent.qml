@@ -63,6 +63,24 @@ ItemPage {
         id: serviceManager
     }
 
+    header: PageHeader {
+        id: wifiHeader
+        title: wifibase.title
+        flickable: pageFlickable
+        trailingActionBar {
+            actions: [
+                Action {
+                    visible: serviceManager.isSupported()
+                    iconName: "settings"
+                    text: i18n.tr("Advanced settings")
+                    onTriggered: pageStack.addPageToNextColumn(wifibase, Qt.resolvedUrl("AdvancedSettings.qml"), {
+                        serviceManager : serviceManager
+                    })
+                }
+            ]
+        }
+    }
+
     Flickable {
         id: pageFlickable
         anchors.fill: parent
@@ -149,32 +167,6 @@ ItemPage {
                 text: i18n.tr("Previous networks")
                 onClicked: pageStack.addPageToNextColumn(wifibase,
                     Qt.resolvedUrl("PreviousNetworks.qml"))
-            }
-
-            SettingsListItems.Standard {
-                visible: serviceManager.isSupported()
-                text: i18n.tr("Automatically discover network services")
-
-                Switch {
-                    id: avahiSwitch
-                    checked: serviceManager.isAvahiEnabled()
-                    onClicked: {
-                        if (serviceManager.isAvahiEnabled()) {
-                            serviceManager.disableAvahi();
-                        } else {
-                            serviceManager.enableAvahi();
-                        }
-                    }
-
-                    Connections {
-                        target: serviceManager
-                        function onAvahiEnabledChanged() {
-                            const state = serviceManager.isAvahiEnabled();
-                            console.debug("Avahi enabled: " + state);
-                            avahiSwitch.checked = state;
-                        }
-                    }
-                }
             }
 
             Loader {
