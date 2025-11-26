@@ -18,9 +18,6 @@ public:
 
 private:
     QDBusInterface m_systemd;
-
-Q_SIGNALS:
-    void avahiEnabledChanged();
 };
 
 #endif // SERVICEMANAGER_H

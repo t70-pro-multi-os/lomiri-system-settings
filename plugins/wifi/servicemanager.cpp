@@ -101,8 +101,6 @@ void ServiceManager::enableAvahi()
             return;
         }
     }
-
-    Q_EMIT avahiEnabledChanged();
 }
 
 void ServiceManager::disableAvahi()
@@ -115,6 +113,7 @@ void ServiceManager::disableAvahi()
     msg.setInteractiveAuthorizationAllowed(true);
 
     QDBusReply<ChangeList> reply = QDBusConnection::systemBus().call(msg);
+
     if (!reply.isValid()) {
         qWarning() << Q_FUNC_INFO << "DBus error (DisableUnitFiles):" << reply.error().message();
         return;
@@ -131,8 +130,6 @@ void ServiceManager::disableAvahi()
             return;
         }
     }
-
-    Q_EMIT avahiEnabledChanged();
 }
 
 bool ServiceManager::isAvahiEnabled()

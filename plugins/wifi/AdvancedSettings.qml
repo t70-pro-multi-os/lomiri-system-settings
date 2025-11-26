@@ -58,15 +58,7 @@ ItemPage {
                         } else {
                             serviceManager.enableAvahi();
                         }
-                    }
-
-                    Connections {
-                        target: serviceManager
-                        function onAvahiEnabledChanged() {
-                            const state = serviceManager.isAvahiEnabled();
-                            console.debug("Avahi enabled: " + state);
-                            avahiSwitch.checked = state;
-                        }
+                        checked = serviceManager.isAvahiEnabled();
                     }
                 }
             }
