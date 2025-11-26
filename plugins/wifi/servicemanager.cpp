@@ -24,9 +24,9 @@ struct Change
     QString unit;
     QString target;
 };
-typedef QList<Change> Changes;
+typedef QList<Change> ChangeList;
 Q_DECLARE_METATYPE(Change)
-Q_DECLARE_METATYPE(Changes)
+Q_DECLARE_METATYPE(ChangeList)
 
 QDBusArgument &operator<<(QDBusArgument &argument, const Change &change)
 {
@@ -61,7 +61,7 @@ ServiceManager::ServiceManager(QObject *parent)
                 QDBusConnection::systemBus())
 {
     qDBusRegisterMetaType<Change>();
-    qDBusRegisterMetaType<Changes>();
+    qDBusRegisterMetaType<ChangeList>();
 }
 
 ServiceManager::~ServiceManager()
@@ -80,13 +80,13 @@ void ServiceManager::enableAvahi()
     auto msg = QDBusMessage::createMethodCall(SYSTEMD_SERVICE,
                                               SYSTEMD_PATH,
                                               SYSTEMD_MANAGER_INTERFACE,
-                                              "UnmaskUnitFiles");
-    msg.setArguments({AVAHI_UNITS, false});
+                                              "EnableUnitFiles");
+    msg.setArguments({AVAHI_UNITS /*files*/, false /*runtime*/, false /*force*/});
     msg.setInteractiveAuthorizationAllowed(true);
 
-    QDBusReply<Changes> reply = QDBusConnection::systemBus().call(msg);
+    QDBusReply<bool> reply = QDBusConnection::systemBus().call(msg);
     if (!reply.isValid()) {
-        qWarning() << Q_FUNC_INFO << "DBus error:" << reply.error().message();
+        qWarning() << Q_FUNC_INFO << "DBus error (EnableUnitFiles):" << reply.error().message();
         return;
     } else {
         qDebug() << reply.value();
@@ -110,13 +110,13 @@ void ServiceManager::disableAvahi()
     auto msg = QDBusMessage::createMethodCall(SYSTEMD_SERVICE,
                                               SYSTEMD_PATH,
                                               SYSTEMD_MANAGER_INTERFACE,
-                                              "MaskUnitFiles");
-    msg.setArguments({AVAHI_UNITS, false, false});
+                                              "DisableUnitFiles");
+    msg.setArguments({AVAHI_UNITS /*files*/, false /*runtime*/});
     msg.setInteractiveAuthorizationAllowed(true);
 
-    QDBusReply<Changes> reply = QDBusConnection::systemBus().call(msg);
+    QDBusReply<ChangeList> reply = QDBusConnection::systemBus().call(msg);
     if (!reply.isValid()) {
-        qWarning() << Q_FUNC_INFO << "DBus error:" << reply.error().message();
+        qWarning() << Q_FUNC_INFO << "DBus error (DisableUnitFiles):" << reply.error().message();
         return;
     } else {
         qDebug() << reply.value();
@@ -142,12 +142,12 @@ bool ServiceManager::isAvahiEnabled()
     for (const auto& unit : AVAHI_UNITS) {
         QDBusReply<QString> reply = m_systemd.call("GetUnitFileState", unit);
         if (!reply.isValid()) {
-            qWarning() << Q_FUNC_INFO << "DBus error:" << reply.error().message();
+            qWarning() << Q_FUNC_INFO << "DBus error (GetUnitFileState):" << reply.error().message();
             return false;
         }
 
         const auto state = reply.value();
-        if (state != QStringLiteral("masked"))
+        if (state != QStringLiteral("masked") && state != QStringLiteral("disabled"))
             ret = true;
     }
 
