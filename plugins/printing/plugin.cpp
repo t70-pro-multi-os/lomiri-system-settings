@@ -25,10 +25,10 @@ namespace {
 
 PrintingHelper *s = nullptr;
 
-QObject* printingHelper(QQmlEngine* engine, QJSEngine* /* scriptEngine */)
+QObject* printingHelper(QQmlEngine* /* engine */, QJSEngine* /* scriptEngine */)
 {
     if(!s) {
-        s = new PrintingHelper(engine);
+        s = new PrintingHelper();
         QQmlEngine::setObjectOwnership(s, QQmlEngine::CppOwnership);
     }
 
