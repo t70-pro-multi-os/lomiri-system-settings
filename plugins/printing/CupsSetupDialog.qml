@@ -57,8 +57,8 @@ Item {
          id: dialog
          Dialog {
              id: dialogue
-             title: i18n.tr("Printer support")
-             text: i18n.tr("Support for printers must be downloaded and activated. Press 'Continue' to proceed.")
+             title: i18n.tr("Install printing support")
+             text: i18n.tr("To support printing, an optional component has to be installed.")
              ProgressBar {
                  id: indeterminateBar
                  indeterminate: true
@@ -66,7 +66,7 @@ Item {
              }
              Button {
                  id: continueButton
-                 text: i18n.tr("Continue")
+                 text: i18n.tr("Download & install")
                  color: theme.palette.normal.positive
                  onClicked: {
                      indeterminateBar.visible = true;
@@ -87,7 +87,7 @@ Item {
              }
              Button {
                  id: cancelButton
-                 text: i18n.tr("Cancel")
+                 text: i18n.tr("Not now")
                  onClicked: root.setupCancelled();
              }
          }
@@ -100,7 +100,7 @@ Item {
              text: i18n.tr("Failed to activate printer support, please try again later.")
              Button {
                  id: cancelButton
-                 text: i18n.tr("Cancel")
+                 text: i18n.tr("OK")
                  onClicked: root.setupCancelled();
              }
          }
