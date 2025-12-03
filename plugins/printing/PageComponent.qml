@@ -22,6 +22,7 @@ import QtQuick 2.12
 import SystemSettings 1.0
 import Lomiri.Components 1.3
 import Lomiri.Components.Extras.Printers 0.1
+import Lomiri.SystemSettings.Printing 1.0
 
 ItemPage {
     id: root
@@ -78,6 +79,38 @@ ItemPage {
         }
         if (page) {
             pageStack.addPageToNextColumn(root, page, opts);
+        }
+    }
+
+    readonly property Component cupsSetupComponent :
+        Qt.createComponent(Qt.resolvedUrl("CupsSetupDialog.qml"),
+                           Component.PreferSynchronous);
+
+    Component.onCompleted: {
+        if (PrintingHelper.useCupsSnap) {
+            let obj = cupsSetupComponent.createObject(root, {});
+            if (cupsSetupComponent.status == Component.Error) {
+                console.log("Error loading component:", cupsSetupComponent.errorString());
+            } else {
+                obj.setupComplete.connect(function () {
+                    reconnectTimer.start();
+                });
+                obj.setupCancelled.connect(function() {
+                    pageStack.removePages(root);
+                });
+            }
+        }
+    }
+             
+    Timer {
+        id: reconnectTimer
+        interval: 1000
+        repeat: false
+        onTriggered: {
+            // TODO: check whether this works with an actual network printer 
+            /*console.log("(Re-)connecting to CUPS")
+            const success = Printers.reconnect();
+            console.log("Reconnection attempt success? " + success);*/
         }
     }
 

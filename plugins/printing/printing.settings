@@ -1,4 +1,5 @@
 {
+    "plugin": "printing-plugin",
     "icon": "printer-symbolic",
     "name": "Printing",
     "translations": "lomiri-system-settings",
@@ -19,7 +20,6 @@
         "ink"
     ],
     "has-dynamic-keywords": false,
-    "has-dynamic-visibility": false,
-    "visible-if-file-exists": "/run/cups/cups.sock",
+    "has-dynamic-visibility": true,
     "page-component": "PageComponent.qml"
 }
