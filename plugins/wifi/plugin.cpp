@@ -24,6 +24,7 @@
 #include "previousnetworkmodel.h"
 #include "certhandler.h"
 #include "networkproperties.h"
+#include "servicemanager.h"
 
 namespace {
 
@@ -51,6 +52,7 @@ void BackendPlugin::registerTypes(const char *uri)
     qmlRegisterType<PrivatekeyListModel>(uri, 1, 0, "PrivatekeyListModel");
     qmlRegisterType<PacFileListModel>(uri, 1, 0, "PacFileListModel");
     qmlRegisterType<FileHandler>(uri, 1, 0, "FileHandler");
+    qmlRegisterType<ServiceManager>(uri, 1, 0, "ServiceManager");
 }
 
 void BackendPlugin::initializeEngine(QQmlEngine *engine, const char *uri)
