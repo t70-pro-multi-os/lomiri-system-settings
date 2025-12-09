@@ -22,7 +22,7 @@
 #include <QtCore/QAbstractListModel>
 #include <QtCore/QUrl>
 
-#include <QGSettings/QGSettings>
+#include <QGSettings>
 
 class QTimer;
 
