@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-10-22 15:35+0000\n"
-"PO-Revision-Date: 2025-12-03 05:00+0000\n"
+"PO-Revision-Date: 2025-12-09 17:53+0000\n"
 "Last-Translator: phmqXPD <phmq.xpd@gmail.com>\n"
 "Language-Team: Vietnamese <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings/vi/>\n"
@@ -1478,7 +1478,7 @@ msgstr "Máy in đã phát hiện"
 
 #: plugins/printing/PageComponent.qml:136
 msgid "Delete"
-msgstr "Xóa bỏ"
+msgstr "Xóa"
 
 #: plugins/printing/PageComponent.qml:149
 #: plugins/printing/printer-sub-pages/Policies.qml:50
@@ -1511,7 +1511,7 @@ msgstr "Máy chủ"
 
 #: plugins/printing/printer-sub-pages/CopiesAndPages.qml:26
 msgid "Copies"
-msgstr "Số bản sao"
+msgstr "Bản sao"
 
 #: plugins/printing/printer-sub-pages/CopiesAndPages.qml:46
 msgid "Paper size"
@@ -2728,7 +2728,7 @@ msgstr ""
 
 #: src/qml/MainWindow.qml:198
 msgid "Search"
-msgstr "mới"
+msgstr "Tìm kiếm"
 
 #: src/qml/MainWindow.qml:251
 msgid "Personal"
