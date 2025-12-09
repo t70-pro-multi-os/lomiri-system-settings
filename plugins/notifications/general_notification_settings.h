@@ -21,7 +21,7 @@
 // Qt
 #include <QtCore/QObject>
 
-#include <QGSettings/QGSettings>
+#include <QGSettings>
 
 class GeneralNotificationSettings : public QObject
 {
