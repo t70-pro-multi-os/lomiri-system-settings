@@ -8,10 +8,10 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-10-22 15:35+0000\n"
-"PO-Revision-Date: 2025-11-24 14:51+0000\n"
+"PO-Revision-Date: 2025-12-09 17:53+0000\n"
 "Last-Translator: Priit Jõerüüt <jrthwlate@users.noreply.hosted.weblate.org>\n"
-"Language-Team: Estonian <https://hosted.weblate.org/projects/lomiri/"
-"lomiri-system-settings/et/>\n"
+"Language-Team: Estonian <https://hosted.weblate.org/projects/lomiri/lomiri-"
+"system-settings/et/>\n"
 "Language: et\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -1570,7 +1570,7 @@ msgstr ""
 
 #: plugins/printing/printer-sub-pages/Status.qml:53
 msgid "Manage Print Jobs"
-msgstr ""
+msgstr "Halda printimisi"
 
 #: plugins/printing/printer-sub-pages/Status.qml:84
 msgid "Model"
@@ -1578,11 +1578,11 @@ msgstr ""
 
 #: plugins/printing/printer-sub-pages/Status.qml:85
 msgid "Local Raw Printer"
-msgstr ""
+msgstr "Kohalik otseprinter"
 
 #: plugins/printing/printer-sub-pages/Status.qml:88
 msgid "Print test page"
-msgstr ""
+msgstr "Prindi testleht"
 
 #: plugins/reset/EraseEverything.qml:41 plugins/reset/PageComponent.qml:116
 msgid ""
@@ -1906,11 +1906,11 @@ msgstr ""
 #: plugins/security-privacy/LockSecurity.qml:542
 #: plugins/security-privacy/PhoneLocking.qml:63
 msgid "Fingerprint"
-msgstr ""
+msgstr "Sõrmejälg"
 
 #: plugins/security-privacy/LockSecurity.qml:545
 msgid "No fingerprints set"
-msgstr ""
+msgstr "Ühtegi sõrmejälge pole lisatud"
 
 #: plugins/security-privacy/LockSecurity.qml:562
 msgid "Fingerprint can only be used with passcode or password unlock method"
