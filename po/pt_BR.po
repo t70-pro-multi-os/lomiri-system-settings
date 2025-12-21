@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-10-22 15:35+0000\n"
-"PO-Revision-Date: 2020-08-02 19:22+0000\n"
-"Last-Translator: ffsi <fabioihle@hotmail.com>\n"
-"Language-Team: Portuguese (Brazil) <https://translate.ubports.com/projects/"
-"ubports/system-settings/pt_BR/>\n"
+"PO-Revision-Date: 2025-12-25 03:39+0000\n"
+"Last-Translator: Vini Moraes <viniciussmoraes40@gmail.com>\n"
+"Language-Team: Portuguese (Brazil) <https://hosted.weblate.org/projects/"
+"lomiri/lomiri-system-settings/pt_BR/>\n"
 "Language: pt_BR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 3.11.3\n"
+"X-Generator: Weblate 5.15.1\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:42+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -69,10 +69,8 @@ msgstr "Desculpe, esta licença não pôde ser exibida."
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugins/about/PageComponent.qml:33 plugin-strings.generated.js:2
-#, fuzzy
-#| msgid "System"
 msgid "System information"
-msgstr "Sistema"
+msgstr "Informações do sistema"
 
 #: plugins/about/PageComponent.qml:118
 msgid "Serial"
@@ -80,7 +78,7 @@ msgstr "Número de série"
 
 #: plugins/about/PageComponent.qml:126
 msgid "Press to show"
-msgstr ""
+msgstr "Pressione para mostrar"
 
 #: plugins/about/PageComponent.qml:135 plugins/about/PageComponent.qml:136
 #: plugins/about/PageComponent.qml:147 plugins/bluetooth/DevicePage.qml:73
@@ -157,16 +155,12 @@ msgid "Scanning"
 msgstr "Escaneando"
 
 #: plugins/about/Storage.qml:123
-#, fuzzy
-#| msgid "System Settings"
 msgid "System Reserved"
-msgstr "Configurações"
+msgstr "Reservado para Sistema"
 
 #: plugins/about/Storage.qml:124
-#, fuzzy
-#| msgid "Used by apps"
 msgid "Used by system"
-msgstr "Usado pelos aplicativos"
+msgstr "Usado pelo sistema"
 
 #: plugins/about/Storage.qml:125
 msgid "Videos"
@@ -182,19 +176,19 @@ msgstr "Imagens"
 
 #: plugins/about/Storage.qml:128
 msgid "Documents"
-msgstr ""
+msgstr "Documentos"
 
 #: plugins/about/Storage.qml:129
 msgid "Downloads"
-msgstr ""
+msgstr "Downloads"
 
 #: plugins/about/Storage.qml:130
 msgid "Anbox"
-msgstr ""
+msgstr "Anbox"
 
 #: plugins/about/Storage.qml:131
 msgid "Libertine"
-msgstr ""
+msgstr "Libertine"
 
 #: plugins/about/Storage.qml:132
 msgid "Other files"
@@ -231,7 +225,7 @@ msgstr "Detalhes da versão"
 
 #: plugins/about/Version.qml:60
 msgid "OS update channel"
-msgstr ""
+msgstr "Canal de atualizações do SO"
 
 #: plugins/about/Version.qml:67
 msgid "OS build number"
@@ -239,11 +233,11 @@ msgstr "Número de compilação do SO"
 
 #: plugins/about/Version.qml:74
 msgid "Kernel"
-msgstr ""
+msgstr "Núcleo"
 
 #: plugins/about/Version.qml:80
 msgid "Build ABI"
-msgstr ""
+msgstr "Compilação ABI"
 
 #: plugins/about/Version.qml:86
 msgid "UBports Image part"
@@ -309,66 +303,50 @@ msgstr "Remover imagens…"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugins/background/MainPage.qml:37 plugin-strings.generated.js:40
-#, fuzzy
-#| msgid "Background"
 msgid "Background & Appearance"
-msgstr "Plano de fundo"
+msgstr "Plano de fundo & Aparência"
 
 #: plugins/background/MainPage.qml:103
-#, fuzzy
-#| msgid "Reset all system settings"
 msgid "Global theme settings:"
-msgstr "Redefinir todas as configurações do sistema"
+msgstr "Configurações globais de tema:"
 
 #: plugins/background/MainPage.qml:107
-#, fuzzy
-#| msgid "Enabled"
 msgid "Enable dark mode for the environment"
-msgstr "Habilitado"
+msgstr "Habilitar tema escuro para o ambiente"
 
 #: plugins/background/MainPage.qml:118
-#, fuzzy
-#| msgid "Enabled"
 msgid "Enable dark mode for apps"
-msgstr "Habilitado"
+msgstr "Habilitar tema escuro para aplicativos"
 
 #: plugins/background/MainPage.qml:127
-#, fuzzy
-#| msgid "The device needs to restart for changes to take effect."
 msgid ""
 "Note: You may have to restart the applications for the change to take effect."
 msgstr ""
-"O aparelho precisa ser reiniciado para que as alterações tenham efeito."
+"Aviso: Você pode ter que reiniciar os aplicativos para a mudança ter efeito."
 
 #: plugins/background/MainPage.qml:133
 msgid "Visual effects:"
-msgstr ""
+msgstr "Efeitos visuais:"
 
 #: plugins/background/MainPage.qml:137
 msgid "Enable blur effects"
-msgstr ""
+msgstr "Ativar efeitos de transparência"
 
 #: plugins/background/MainPage.qml:146
-#, fuzzy
-#| msgid "background"
 msgid "Background image:"
-msgstr "plano de fundo"
+msgstr "Imagem de fundo:"
 
 #: plugins/background/MainPage.qml:157
-#, fuzzy
-#| msgid "System"
 msgid "System art"
-msgstr "Sistema"
+msgstr "Arte do sistema"
 
 #: plugins/background/MainPage.qml:171
 msgid "Custom"
 msgstr "Personalizado"
 
 #: plugins/background/MainPage.qml:231
-#, fuzzy
-#| msgid "Choose a connection"
 msgid "Choose application"
-msgstr "Escolher uma conexão"
+msgstr "Escolher um aplicativo"
 
 #: plugins/background/Preview.qml:54
 msgid "Preview"
@@ -382,17 +360,17 @@ msgstr "Definir"
 
 #: plugins/background/WallpaperGrid.qml:265
 msgid "Not possible"
-msgstr ""
+msgstr "Não é possível"
 
 #: plugins/background/WallpaperGrid.qml:267
 msgid "The currently active background image cannot be deleted!"
-msgstr ""
+msgstr "A imagem atualmente como plano de fundo não pode ser excluída!"
 
 #: plugins/background/WallpaperGrid.qml:270
 #: plugins/brightness/WifiDisplaysAlert.qml:38
 #: plugins/vpn/PageComponent.qml:123
 msgid "OK"
-msgstr "OK"
+msgstr "Ok"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
 #: plugins/battery/PageComponent.qml:35 plugin-strings.generated.js:60
@@ -455,11 +433,11 @@ msgstr "Totalmente carregado"
 
 #: plugins/battery/PageComponent.qml:301
 msgid "Show battery percentage in indicator"
-msgstr ""
+msgstr "Mostrar porcentagem da bateria no indicador"
 
 #: plugins/battery/PageComponent.qml:313
 msgid "Show charging information on lock screen"
-msgstr ""
+msgstr "Mostrar informação de carregamento na tela de bloqueio"
 
 #: plugins/battery/PageComponent.qml:317
 msgid "Ways to reduce battery use:"
@@ -746,16 +724,12 @@ msgid "Not discoverable"
 msgstr "Não detectável"
 
 #: plugins/bluetooth/PageComponent.qml:283
-#, fuzzy
-#| msgid "Connected devices:"
 msgid "Paired devices:"
-msgstr "Dispositivos conectados:"
+msgstr "Dispositivos pareados:"
 
 #: plugins/bluetooth/PageComponent.qml:350
-#, fuzzy
-#| msgid "Connected devices:"
 msgid "Available devices:"
-msgstr "Dispositivos conectados:"
+msgstr "Dispositivos disponíveis:"
 
 #: plugins/bluetooth/PageComponent.qml:360
 msgid "Searching…"
@@ -789,10 +763,8 @@ msgid "Brightness"
 msgstr "Brilho"
 
 #: plugins/brightness/PageComponent.qml:88
-#, fuzzy
-#| msgid "Display brightness"
 msgid "Display brightness:"
-msgstr "Brilho da tela"
+msgstr "Brilho da tela:"
 
 #: plugins/brightness/PageComponent.qml:126
 msgid "Adjust automatically"
@@ -803,10 +775,8 @@ msgid "Brightens and dims the display to suit the surroundings."
 msgstr "Iluminar a tela de acordo com o ambiente."
 
 #: plugins/brightness/PageComponent.qml:148
-#, fuzzy
-#| msgid "display"
 msgid "Display:"
-msgstr "exibir"
+msgstr "Tela:"
 
 #: plugins/brightness/PageComponent.qml:154
 msgid "External display"
@@ -867,43 +837,38 @@ msgid "Example"
 msgstr "Exemplo"
 
 #: plugins/example/PageComponent.qml:37
-#, fuzzy
-#| msgid "Example"
 msgid "Example Text"
-msgstr "Exemplo"
+msgstr "Texto de Exemplo"
 
 #. TRANSLATORS: This is a keyword or name for the gestures plugin which is used while searching
 #: plugins/gestures/PageComponent.qml:29 plugin-strings.generated.js:132
-#, fuzzy
-#| msgid "Pictures"
 msgid "Gestures"
-msgstr "Imagens"
+msgstr "Gestos"
 
 #: plugins/gestures/PageComponent.qml:58
-#, fuzzy
-#| msgid "Tap to click"
 msgid "Tap to wake"
-msgstr "Tocar para clicar"
+msgstr "Tocar para acordar"
 
 #: plugins/gestures/PageComponent.qml:78
 msgid "Double-tap anywhere on the screen to wake device."
-msgstr ""
+msgstr "Toque duplo em qualquer ponto da tela para acordar dispositivo."
 
 #: plugins/gestures/PageComponent.qml:92
 msgid "Edge drag areas width:"
-msgstr ""
+msgstr "Largura da área de arrasto:"
 
 #: plugins/gestures/PageComponent.qml:106
-#, fuzzy, qt-format
-#| msgid "Current layouts:"
+#, qt-format
 msgid "Current value: %1"
-msgstr "Disposições atuais:"
+msgstr "Valor atual: %1"
 
 #: plugins/gestures/PageComponent.qml:152
 msgid ""
 "With a higher value, the swipe area at the edges to trigger an action is "
 "wider. The default value is 2."
 msgstr ""
+"Com um valor mais alto, a área de deslize nas bordas para iniciar uma ação é "
+"maior. O valor padrão é 2."
 
 #: plugins/hotspot/HotspotSetup.qml:61
 msgid "Change Hotspot Setup"
@@ -922,10 +887,8 @@ msgid "Choose a name"
 msgstr "Escolher um nome"
 
 #: plugins/hotspot/HotspotSetup.qml:166
-#, fuzzy
-#| msgid "Require a password (recommended):"
 msgid "Require a password (recommended)"
-msgstr "Solicite uma senha (recomendado):"
+msgstr "Solicite uma senha (recomendado)"
 
 #: plugins/hotspot/HotspotSetup.qml:197 plugins/wifi/NetworkDetails.qml:87
 #: plugins/wifi/NetworkDetailsBrief.qml:76 plugins/wifi/OtherNetwork.qml:847
@@ -1108,7 +1071,7 @@ msgstr "Adiciona um período quando você tocar Espaço duas vezes."
 
 #: plugins/language/PageComponent.qml:298
 msgid "Key magnifier"
-msgstr ""
+msgstr "Tecla ampliadora"
 
 #: plugins/language/PageComponent.qml:309 plugins/sound/PageComponent.qml:330
 msgid "Keyboard sound"
@@ -1149,22 +1112,20 @@ msgstr "Todos os idiomas disponíveis:"
 
 #. TRANSLATORS: This is a keyword or name for the launcher plugin which is used while searching
 #: plugins/launcher/PageComponent.qml:32 plugin-strings.generated.js:170
-#, fuzzy
-#| msgid "Reset Launcher"
 msgid "Desktop & Launcher"
-msgstr "Redefinir lançador"
+msgstr "Área de Trabalho & Lançador"
 
 #: plugins/launcher/PageComponent.qml:67
 msgid "On desktop mode:"
-msgstr ""
+msgstr "No modo desktop:"
 
 #: plugins/launcher/PageComponent.qml:75
 msgid "Enable workspaces"
-msgstr ""
+msgstr "Ativar espaços de trabalho"
 
 #: plugins/launcher/PageComponent.qml:76
 msgid "Support for multiple virtual workspaces"
-msgstr ""
+msgstr "Suporte para múltiplos espaços de trabalho virtuais"
 
 #: plugins/launcher/PageComponent.qml:90
 msgid "Always show the launcher"
@@ -1274,33 +1235,29 @@ msgstr "Duplo clique"
 #: plugins/nfc/PageComponent.qml:29 plugins/nfc/PageComponent.qml:47
 #: plugin-strings.generated.js:190
 msgid "NFC"
-msgstr ""
+msgstr "NFC"
 
 #: plugins/notifications/CellBroadcast.qml:30
 #: plugins/notifications/CellBroadcast.qml:47
 #: plugins/notifications/PageComponent.qml:80
 msgid "Emergency Broadcast"
-msgstr ""
+msgstr "Transmissão de Emergência"
 
 #: plugins/notifications/CellBroadcast.qml:125
-#, fuzzy
-#| msgid "The supplicant is now available"
 msgid "Cell Broadcast is not available"
-msgstr "O requerente está disponível"
+msgstr "Transmissão Celular não está disponível"
 
 #: plugins/notifications/CellBroadcast.qml:157
 msgid "Cell Broadcast Enabled"
-msgstr ""
+msgstr "Transmissão Celular Ativada"
 
 #: plugins/notifications/CellBroadcast.qml:157
 msgid "Cell Broadcast Disabled"
-msgstr ""
+msgstr "Transmissão Celular Desativada"
 
 #: plugins/notifications/CellBroadcast.qml:167
-#, fuzzy
-#| msgid "alerts"
 msgid "Alerts:"
-msgstr "alertas"
+msgstr "Alertas:"
 
 #: plugins/notifications/CellBroadcast.qml:173
 msgid "Receive emergency notifications"
@@ -2308,7 +2265,7 @@ msgstr "Chamadas de telefone:"
 
 #: plugins/sound/PageComponent.qml:174 plugins/sound/PageComponent.qml:180
 msgid "Ringtone"
-msgstr "Toque de chamada"
+msgstr "Toque"
 
 #: plugins/sound/PageComponent.qml:204
 msgid "Vibrate on ring"
@@ -2376,7 +2333,7 @@ msgstr ""
 
 #: plugins/sound/SoundSelector.qml:294
 msgid "Choose from"
-msgstr "Escolher de"
+msgstr "Escolha de"
 
 #: plugins/time-date/ChooseTimeZone.qml:30
 msgid "Time zone"
