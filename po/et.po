@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-10-22 15:35+0000\n"
-"PO-Revision-Date: 2025-12-09 17:53+0000\n"
+"PO-Revision-Date: 2025-12-25 03:39+0000\n"
 "Last-Translator: Priit Jõerüüt <jrthwlate@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Estonian <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings/et/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15-dev\n"
+"X-Generator: Weblate 5.15.1\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
 msgid "System Settings"
@@ -513,14 +513,16 @@ msgid ""
 "Shorter times are more secure. Device won't lock during calls or video "
 "playback."
 msgstr ""
+"Lühemad ajad on turvalisemad. Nutiseade ei lukustu kõnede ja video "
+"taasesituse ajal."
 
 #: plugins/battery/SleepValues.qml:133
 msgid "Device won’t sleep during calls or video playback."
-msgstr ""
+msgstr "Nutiseade ei vaju unne kõnede ja video taasesituse ajal."
 
 #: plugins/bluetooth/AuthorizationRequestDialog.qml:26
 msgid "Bluetooth Pairing Authorization Request"
-msgstr ""
+msgstr "Autentimispäring Bluetoothi paardumisel"
 
 #. TRANSLATORS: %1 is the name of the bluetooth device which requires authorization
 #: plugins/bluetooth/AuthorizationRequestDialog.qml:34
@@ -528,6 +530,7 @@ msgstr ""
 msgid ""
 "The device %1 wants to pair with this device. Do you want to allow this?"
 msgstr ""
+"„%1“ seade soovib selle nutiseadmega paarduda. Kas sa soovid seda lubada?"
 
 #: plugins/bluetooth/AuthorizationRequestDialog.qml:39
 msgid "Allow"
@@ -705,6 +708,8 @@ msgstr "Unusta see seade"
 #, qt-format
 msgid "Please enter the following PIN on %1 and press “Enter” on the keyboard:"
 msgstr ""
+"Palun sisesta „%1“ seadmes järgnev PIN-kood ja vajuta klahvistukult "
+"sisestusklahvi:"
 
 #: plugins/bluetooth/PageComponent.qml:275
 msgid "Discoverable"
@@ -764,10 +769,11 @@ msgstr "Kohenda automaatselt"
 #: plugins/brightness/PageComponent.qml:141
 msgid "Brightens and dims the display to suit the surroundings."
 msgstr ""
+"Muudab ekraani eredamaks või tumedamaks vastavalt ümbritsevale keskkonnale."
 
 #: plugins/brightness/PageComponent.qml:148
 msgid "Display:"
-msgstr ""
+msgstr "Ekraan:"
 
 #: plugins/brightness/PageComponent.qml:154
 msgid "External display"
@@ -775,7 +781,7 @@ msgstr "Väline ekraan"
 
 #: plugins/brightness/PageComponent.qml:171
 msgid "Wireless display"
-msgstr ""
+msgstr "Traadita ühendusega ekraan"
 
 #: plugins/brightness/PageComponent.qml:174
 #: plugins/hotspot/PageComponent.qml:155
@@ -790,37 +796,37 @@ msgstr "Pole ühendatud"
 
 #: plugins/brightness/WifiDisplays.qml:27
 msgid "Wireless Display"
-msgstr ""
+msgstr "Traadita ühendusega ekraan"
 
 #: plugins/brightness/WifiDisplays.qml:112
 msgid "No displays detected"
-msgstr ""
+msgstr "Ühtegi ekraani ei õnnestunud tuvastada"
 
 #: plugins/brightness/WifiDisplays.qml:125
 msgid "Connected display:"
-msgstr ""
+msgstr "Ühendatud ekraan:"
 
 #: plugins/brightness/WifiDisplays.qml:140
 msgid "Connecting"
-msgstr ""
+msgstr "Ühendan"
 
 #: plugins/brightness/WifiDisplays.qml:158
 msgid "Use another display:"
-msgstr ""
+msgstr "Kasuta muud ekraani:"
 
 #: plugins/brightness/WifiDisplays.qml:158
 msgid "Choose a display:"
-msgstr ""
+msgstr "Vali ekraan:"
 
 #: plugins/brightness/WifiDisplaysAlert.qml:32
 #, qt-format
 msgid "This device failed to connect to %1."
-msgstr ""
+msgstr "Seda seadet ei õnnestunud ühendada ekraaniga „%1“."
 
 #: plugins/brightness/WifiDisplaysAlert.qml:34
 #, qt-format
 msgid "There was an unknown error connecting to %1."
-msgstr ""
+msgstr "Selle seadme ühendamisel ekraaniga „%1“ tekkis viga."
 
 #. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
 #: plugins/example/PageComponent.qml:28 plugin-strings.generated.js:112
@@ -846,7 +852,7 @@ msgstr "Nutiseadme äratamiseks topeltklõpsa ükspuha missuguses ekraaniosas."
 
 #: plugins/gestures/PageComponent.qml:92
 msgid "Edge drag areas width:"
-msgstr ""
+msgstr "Ekraani äärte kinninaksamisala laius:"
 
 #: plugins/gestures/PageComponent.qml:106
 #, qt-format
@@ -858,14 +864,16 @@ msgid ""
 "With a higher value, the swipe area at the edges to trigger an action is "
 "wider. The default value is 2."
 msgstr ""
+"Suurema väärtuse puhul on ekraani äärtest viipamise ala laiem. Vaikimisi "
+"väärtus on 2."
 
 #: plugins/hotspot/HotspotSetup.qml:61
 msgid "Change Hotspot Setup"
-msgstr ""
+msgstr "Muuda kuumkoha seadistusi"
 
 #: plugins/hotspot/HotspotSetup.qml:61
 msgid "Set Up Hotspot"
-msgstr ""
+msgstr "Võta kuumkoht kasutusele"
 
 #: plugins/hotspot/HotspotSetup.qml:145
 msgid "Hotspot name"
@@ -909,12 +917,17 @@ msgid ""
 "When hotspot is on, other devices can use your cellular data connection over "
 "Wi-Fi. Normal data charges apply."
 msgstr ""
+"Kui kuumkoht on lülitatud sisse, siis muud seadmed saavad kasutada sinu "
+"nutiseadme mobiilset internetiühendust üle WiFi ja sel puhul kehtivad "
+"tavapärased andmesidekulud."
 
 #: plugins/hotspot/PageComponent.qml:115
 msgid ""
 "Other devices can use your cellular data connection over the Wi-Fi network. "
 "Normal data charges apply."
 msgstr ""
+"Muud seadmed saavad kasutada sinu nutiseadme mobiilset internetiühendust üle "
+"WiFi ja sel puhul kehtivad tavapärased andmesidekulud."
 
 #: plugins/hotspot/PageComponent.qml:124
 msgid "Change Password/Setup…"
@@ -1166,11 +1179,11 @@ msgstr "Eira puuteplaati, kui:"
 
 #: plugins/mouse/Connected.qml:432
 msgid "Typing"
-msgstr ""
+msgstr "Kirjutamisel"
 
 #: plugins/mouse/Connected.qml:446
 msgid "A mouse is connected"
-msgstr ""
+msgstr "Hiire ühendamisel"
 
 #: plugins/mouse/None.qml:34
 msgid ""
@@ -1178,12 +1191,17 @@ msgid ""
 "Bluetooth device isn’t detected, make sure it is turned on and its batteries "
 "are charged."
 msgstr ""
+"Ühenda hiir või puuteplaat USB-kaabli abil või kasuta Bluetoothiga seadet. "
+"Kui Bluetoothi tuvastamine ei toimi, siis kontrolli, et seade on lülitatud "
+"sisse ja akud on laetud täis."
 
 #: plugins/mouse/None.qml:36
 msgid ""
 "You need to use a Bluetooth mouse or touchpad with this display. Make sure "
 "it is close to the device and its batteries are charged."
 msgstr ""
+"Selle ekraani puhul pead hiirt või puuteplaati. Palun kontrolli, et need "
+"asuvad nutiseadme lähedal ja akud on laetud täis."
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
 #: plugins/mouse/PageComponent.qml:29 plugin-strings.generated.js:176
@@ -1208,13 +1226,13 @@ msgstr "Pole piisavalt kiire"
 
 #: plugins/mouse/TapArea.qml:77
 msgid "Double-clicked"
-msgstr ""
+msgstr "Topeltklõpsatud"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugins/nfc/PageComponent.qml:29 plugins/nfc/PageComponent.qml:47
 #: plugin-strings.generated.js:190
 msgid "NFC"
-msgstr ""
+msgstr "NFC / lähiväljaside"
 
 #: plugins/notifications/CellBroadcast.qml:30
 #: plugins/notifications/CellBroadcast.qml:47
@@ -1290,17 +1308,17 @@ msgstr "Teavitused"
 
 #: plugins/notifications/ClickAppNotifications.qml:81
 msgid "Let this app alert me using:"
-msgstr ""
+msgstr "Luba sel rakendusel mind teavitada:"
 
 #: plugins/notifications/ClickAppNotifications.qml:91
 #: plugins/notifications/PageComponent.qml:215
 msgid "Sounds"
-msgstr ""
+msgstr "Helidega"
 
 #: plugins/notifications/ClickAppNotifications.qml:114
 #: plugins/notifications/PageComponent.qml:218
 msgid "Vibrations"
-msgstr ""
+msgstr "Värinaga"
 
 #: plugins/notifications/ClickAppNotifications.qml:137
 msgid "Notification Bubbles"
@@ -1327,46 +1345,48 @@ msgstr "Värinaalarm"
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:50
 msgid "When in Silent mode:"
-msgstr ""
+msgstr "Vaikses režiimis:"
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:69
 msgid "Vibrate as normal"
-msgstr ""
+msgstr "Vibreeri nagu tavaliselt"
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:70
 msgid "Don't vibrate"
-msgstr ""
+msgstr "Ära vibreeri"
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:85
 msgid "Apps that notify with vibrations:"
-msgstr ""
+msgstr "Rakendused, mis teavitavad värinaga:"
 
 #: plugins/notifications/PageComponent.qml:91
 #: plugins/notifications/PageComponent.qml:181
 msgid "Applications:"
-msgstr ""
+msgstr "Rakendused:"
 
 #: plugins/notifications/PageComponent.qml:113
 msgid ""
 "Apps can alert you using sounds, vibrations, notification bubbles and the "
 "Notification list."
 msgstr ""
+"Rakendused võivad teavitada helimärguandega, värinaga, jutumullidega ja "
+"teavituste loendi abil."
 
 #: plugins/notifications/PageComponent.qml:129
 msgid "Apps that notify with sound"
-msgstr ""
+msgstr "Rakendused, mis teavitavad heliga"
 
 #: plugins/notifications/PageComponent.qml:155
 msgid "Apps that notify with vibration"
-msgstr ""
+msgstr "Rakendused, mis teavitavad värinaga"
 
 #: plugins/notifications/PageComponent.qml:210
 msgid "No notifications"
-msgstr ""
+msgstr "Teavitusi pole"
 
 #: plugins/notifications/PageComponent.qml:221
 msgid "Bubbles"
-msgstr ""
+msgstr "Jutumullid"
 
 #: plugins/printing/AddPrinter.qml:34 plugins/printing/AddPrinterDetails.qml:54
 #: plugins/printing/PageComponent.qml:38
@@ -1487,15 +1507,15 @@ msgstr "Üldised seadistused"
 
 #: plugins/printing/Printer.qml:44
 msgid "Policies"
-msgstr ""
+msgstr "Reeglid"
 
 #: plugins/printing/Printer.qml:47
 msgid "Copies and pages"
-msgstr ""
+msgstr "Koopiad ja lehed"
 
 #: plugins/printing/PrinterConnection.qml:67
 msgid "Host"
-msgstr ""
+msgstr "Host"
 
 #: plugins/printing/printer-sub-pages/CopiesAndPages.qml:26
 msgid "Copies"
@@ -1503,15 +1523,15 @@ msgstr "Koopiaid"
 
 #: plugins/printing/printer-sub-pages/CopiesAndPages.qml:46
 msgid "Paper size"
-msgstr ""
+msgstr "Paberi suurus"
 
 #: plugins/printing/printer-sub-pages/GeneralSettings.qml:43
 msgid "Duplex"
-msgstr ""
+msgstr "Dupleks"
 
 #: plugins/printing/printer-sub-pages/GeneralSettings.qml:59
 msgid "Color model"
-msgstr ""
+msgstr "Värvimudel"
 
 #: plugins/printing/printer-sub-pages/GeneralSettings.qml:75
 msgid "Quality"
@@ -1531,11 +1551,11 @@ msgstr "See on vaikimisi printer."
 
 #: plugins/printing/printer-sub-pages/Policies.qml:60
 msgid "Accepting jobs"
-msgstr ""
+msgstr "Printimistööde ootel"
 
 #: plugins/printing/printer-sub-pages/Policies.qml:69
 msgid "Shared"
-msgstr ""
+msgstr "Jagatud"
 
 #: plugins/printing/printer-sub-pages/Status.qml:30
 msgid "Idle"
@@ -1558,7 +1578,7 @@ msgstr "Lõpetatud"
 #: plugins/printing/printer-sub-pages/Status.qml:40
 #, qt-format
 msgid "%1 — %2"
-msgstr ""
+msgstr "%1: %2"
 
 #: plugins/printing/printer-sub-pages/Status.qml:43
 msgid "No messages"
@@ -1566,7 +1586,7 @@ msgstr "Sõnumeid pole"
 
 #: plugins/printing/printer-sub-pages/Status.qml:48
 msgid "Jobs"
-msgstr ""
+msgstr "Printimstööd"
 
 #: plugins/printing/printer-sub-pages/Status.qml:53
 msgid "Manage Print Jobs"
@@ -1574,7 +1594,7 @@ msgstr "Halda printimisi"
 
 #: plugins/printing/printer-sub-pages/Status.qml:84
 msgid "Model"
-msgstr ""
+msgstr "Mudel"
 
 #: plugins/printing/printer-sub-pages/Status.qml:85
 msgid "Local Raw Printer"
@@ -1594,15 +1614,15 @@ msgstr ""
 
 #: plugins/reset/EraseEverything.qml:44
 msgid "Erase & Reset Everything"
-msgstr ""
+msgstr "Kustuta ja taasta algseadistused"
 
 #: plugins/reset/PageComponent.qml:35
 msgid "Reset device"
-msgstr ""
+msgstr "Lähtesta seade"
 
 #: plugins/reset/PageComponent.qml:84 plugins/reset/ResetLauncherHome.qml:40
 msgid "The Launcher will be returned to its original contents."
-msgstr ""
+msgstr "Käivitaja sisu lähtestub algseks."
 
 #: plugins/reset/PageComponent.qml:92
 msgid "Reset all system settings…"
@@ -1618,7 +1638,7 @@ msgstr ""
 
 #: plugins/reset/PageComponent.qml:108
 msgid "Erase & Reset All"
-msgstr ""
+msgstr "Kustuta ja lähtesta kõik"
 
 #: plugins/reset/ResetAllSettings.qml:31
 msgid "Reset all system settings"
@@ -1627,16 +1647,16 @@ msgstr "Lähtesta süsteemi kõik seadistused"
 #: plugins/security-privacy/AppAccess.qml:29
 #: plugins/security-privacy/PageComponent.qml:222
 msgid "App permissions"
-msgstr ""
+msgstr "Rakenduse õigused"
 
 #: plugins/security-privacy/AppAccess.qml:69
 msgid "Apps that you have granted access to:"
-msgstr ""
+msgstr "Rakendused, millele sa oled loa andnud:"
 
 #: plugins/security-privacy/AppAccess.qml:102
 #, qt-format
 msgid "%1/%2"
-msgstr ""
+msgstr "%1/%2"
 
 #: plugins/security-privacy/AppAccess.qml:103
 msgid "0"
@@ -1644,30 +1664,32 @@ msgstr "0"
 
 #: plugins/security-privacy/AppAccess.qml:118
 msgid "Apps may also request access to online accounts."
-msgstr ""
+msgstr "Rakendused võivad ka küsida luba võrgupõhiste kontode kasutamiseks."
 
 #: plugins/security-privacy/AppAccess.qml:123
 msgid "Online Accounts…"
-msgstr ""
+msgstr "Võrgupõhised kasutajakontod…"
 
 #: plugins/security-privacy/Encryption.qml:33
 #: plugins/security-privacy/PageComponent.qml:157
 msgid "Encryption (Experimental)"
-msgstr ""
+msgstr "Krüptimine (katseline)"
 
 #: plugins/security-privacy/Encryption.qml:57
 msgid "Setup failed, please try again later."
-msgstr ""
+msgstr "Seadistamine ei õnnestunud, palun proovi hiljem uuesti."
 
 #: plugins/security-privacy/Encryption.qml:59
 msgid ""
 "Storage is low. Please make available space by removing unnecessary files "
 "and try again."
 msgstr ""
+"Andmeruumi napib. Vaba ruumi lisamiseks palun kustuta mittevajalikke faile "
+"ja proovi uuesti."
 
 #: plugins/security-privacy/Encryption.qml:61
 msgid "Encryption failed. Please try again later."
-msgstr ""
+msgstr "Krüptimine ei õnnestunud, palun proovi hiljem uuesti."
 
 #: plugins/security-privacy/Encryption.qml:63
 msgid ""
@@ -1700,15 +1722,15 @@ msgstr "Viga"
 
 #: plugins/security-privacy/Encryption.qml:98
 msgid "Encryption"
-msgstr ""
+msgstr "Krüptimine"
 
 #: plugins/security-privacy/Encryption.qml:99
 msgid "Encrypting device, please don't close this window."
-msgstr ""
+msgstr "Krüptin seadet, palun ära sulge seda akent."
 
 #: plugins/security-privacy/Encryption.qml:100
 msgid "Please enter your PIN or password to continue"
-msgstr ""
+msgstr "Jätkamiseks palun sisesta oma PIN-kood või salasõna"
 
 #: plugins/security-privacy/Encryption.qml:124
 msgid "PIN or password"
@@ -1716,7 +1738,7 @@ msgstr "PIN-kood või salasõna"
 
 #: plugins/security-privacy/Encryption.qml:182
 msgid "About encryption on your device:"
-msgstr ""
+msgstr "Teave sinu nutiseadme krüptimise kohta:"
 
 #: plugins/security-privacy/Encryption.qml:187
 msgid ""
@@ -1738,23 +1760,23 @@ msgstr ""
 
 #: plugins/security-privacy/Encryption.qml:210
 msgid "Encrypt device"
-msgstr ""
+msgstr "Krüpti see seade"
 
 #: plugins/security-privacy/Encryption.qml:223
 msgid "Encryption is enabled."
-msgstr ""
+msgstr "Krüptimine on kasutusel."
 
 #: plugins/security-privacy/Location.qml:96
 msgid "Let the device detect your location:"
-msgstr ""
+msgstr "Luba sel seadmel tuvastada sinu asukohta:"
 
 #: plugins/security-privacy/Location.qml:175
 msgid "Using GPS only (less accurate)"
-msgstr ""
+msgstr "Kasutades vaid GPS-i (vähem täpne)"
 
 #: plugins/security-privacy/Location.qml:176
 msgid "Using GPS"
-msgstr ""
+msgstr "Kasutades GPS-i"
 
 #: plugins/security-privacy/Location.qml:188
 #, qt-format
@@ -1762,6 +1784,9 @@ msgid ""
 "Using GPS, anonymized Wi-Fi and cellular network info.<br>By selecting this "
 "option you accept the <a href='%1'>Nokia HERE terms and conditions</a>."
 msgstr ""
+"Kasutades GPS-i, anonüümset teavet WiFi-võrkude ja mobiilsidevõrkude "
+"kohta.<br>Selle eelistuse valimisel nõustud sa <a href='%1'>Here "
+"Technologies'i kasutustingimustega</a>."
 
 #: plugins/security-privacy/Location.qml:189
 #, qt-format
@@ -1769,10 +1794,13 @@ msgid ""
 "Using GPS and anonymized Wi-Fi info.<br>By selecting this option you accept "
 "the <a href='%1'>Nokia HERE terms and conditions</a>."
 msgstr ""
+"Kasutades GPS-i ja anonüümset teavet WiFi-võrkude kohta.<br>Selle eelistuse "
+"valimisel nõustud sa <a href='%1'>Here Technologies'i kasutustingimustega</a>"
+"."
 
 #: plugins/security-privacy/Location.qml:195
 msgid "Not at all"
-msgstr ""
+msgstr "Sootuks mitte"
 
 #: plugins/security-privacy/Location.qml:212
 msgid ""
@@ -1819,11 +1847,11 @@ msgstr ""
 
 #: plugins/security-privacy/Location.qml:231
 msgid "Let apps access this location:"
-msgstr ""
+msgstr "Luba rakendustel ligipääsu sellele asukohale:"
 
 #: plugins/security-privacy/Location.qml:254
 msgid "None requested"
-msgstr ""
+msgstr "Ühtegi päringut pole veel olnud"
 
 #: plugins/security-privacy/LockSecurity.qml:136
 #: plugins/security-privacy/LockSecurity.qml:515
@@ -1833,11 +1861,11 @@ msgstr "Muuda salakoodi…"
 #: plugins/security-privacy/LockSecurity.qml:138
 #: plugins/security-privacy/LockSecurity.qml:516
 msgid "Change passphrase…"
-msgstr ""
+msgstr "Muuda salafraasi…"
 
 #: plugins/security-privacy/LockSecurity.qml:145
 msgid "Switch to swipe"
-msgstr ""
+msgstr "Asu kasutama viipamist"
 
 #: plugins/security-privacy/LockSecurity.qml:147
 msgid "Switch to passcode"
@@ -1845,7 +1873,7 @@ msgstr "Kasuta salakoodi"
 
 #: plugins/security-privacy/LockSecurity.qml:149
 msgid "Switch to passphrase"
-msgstr ""
+msgstr "Asu kasutama salafraasi"
 
 #: plugins/security-privacy/LockSecurity.qml:158
 msgid "Existing passcode"
@@ -1853,7 +1881,7 @@ msgstr "Olemasolev salakood"
 
 #: plugins/security-privacy/LockSecurity.qml:160
 msgid "Existing passphrase"
-msgstr ""
+msgstr "Olemasolev salafraas"
 
 #: plugins/security-privacy/LockSecurity.qml:230
 msgid "Choose passcode"
@@ -1861,7 +1889,7 @@ msgstr "Sisesta salakood"
 
 #: plugins/security-privacy/LockSecurity.qml:232
 msgid "Choose passphrase"
-msgstr ""
+msgstr "Vali salafraas"
 
 #: plugins/security-privacy/LockSecurity.qml:290
 msgid "Confirm passcode"
@@ -1869,7 +1897,7 @@ msgstr "Korda salakoodi"
 
 #: plugins/security-privacy/LockSecurity.qml:292
 msgid "Confirm passphrase"
-msgstr ""
+msgstr "Korda salafraasi"
 
 #: plugins/security-privacy/LockSecurity.qml:347
 msgid "Those passcodes don't match. Try again."
@@ -1877,19 +1905,19 @@ msgstr "Need salakoodid ei klapi. Palun proovi uuesti."
 
 #: plugins/security-privacy/LockSecurity.qml:350
 msgid "Those passphrases don't match. Try again."
-msgstr ""
+msgstr "Need salafraasid ei klapi. Palun proovi uuesti."
 
 #: plugins/security-privacy/LockSecurity.qml:380
 msgid "Unset"
-msgstr ""
+msgstr "Määratlemata"
 
 #: plugins/security-privacy/LockSecurity.qml:479
 msgid "Unlock the device using:"
-msgstr ""
+msgstr "Seadme lukustamisel on kasutusel:"
 
 #: plugins/security-privacy/LockSecurity.qml:486
 msgid "Swipe (no security)"
-msgstr ""
+msgstr "Viipamine (pole turvaline)"
 
 #: plugins/security-privacy/LockSecurity.qml:487
 msgid "Passcode..."
@@ -1897,11 +1925,11 @@ msgstr "Salakood..."
 
 #: plugins/security-privacy/LockSecurity.qml:488
 msgid "Passphrase..."
-msgstr ""
+msgstr "Salafraas..."
 
 #: plugins/security-privacy/LockSecurity.qml:537
 msgid "Biometrics:"
-msgstr ""
+msgstr "Biomeetria:"
 
 #: plugins/security-privacy/LockSecurity.qml:542
 #: plugins/security-privacy/PhoneLocking.qml:63
@@ -1916,7 +1944,7 @@ msgstr "Ühtegi sõrmejälge pole lisatud"
 msgid "Fingerprint can only be used with passcode or password unlock method"
 msgstr ""
 "Tuvastamist sõrmejäljega saad kasutada vaid siis, kui salasõnaga või "
-"salakoodiga lukustuse eemaldamine on juba kasutusel"
+"salakoodiga lukustuse avamine on juba kasutusel"
 
 #: plugins/security-privacy/LockSecurity.qml:566
 msgid "Fingerprint ID"
@@ -1936,7 +1964,7 @@ msgstr "Turvalisus"
 #: plugins/security-privacy/PageComponent.qml:131
 #: plugins/security-privacy/PhoneLocking.qml:32
 msgid "Locking and unlocking"
-msgstr ""
+msgstr "Lukustus ja selle avamine"
 
 #: plugins/security-privacy/PageComponent.qml:141
 #: plugins/security-privacy/SimPin.qml:36
@@ -1978,15 +2006,15 @@ msgstr "Salafraas"
 
 #: plugins/security-privacy/PhoneLocking.qml:127
 msgid "Sleep locks immediately"
-msgstr ""
+msgstr "Unne jäämisel seade lukustub koheselt"
 
 #: plugins/security-privacy/PhoneLocking.qml:133
 msgid "When locked:"
-msgstr ""
+msgstr "Lukustatuna:"
 
 #: plugins/security-privacy/PhoneLocking.qml:139
 msgid "Allow Launcher"
-msgstr ""
+msgstr "Luba kasutada käivitajat"
 
 #: plugins/security-privacy/PhoneLocking.qml:153
 msgid "Allow quick settings"
@@ -1994,15 +2022,15 @@ msgstr "Luba kasutada kiirseadistusi"
 
 #: plugins/security-privacy/PhoneLocking.qml:167
 msgid "Hide notifications content"
-msgstr ""
+msgstr "Peida teavituste sisu"
 
 #: plugins/security-privacy/PhoneLocking.qml:182
 msgid "Turn on lock security to restrict access when the device is locked."
-msgstr ""
+msgstr "Kui seade on lukustatud, siis ligipääsu piiramiseks eelda autentimist."
 
 #: plugins/security-privacy/PhoneLocking.qml:183
 msgid "Other apps and functions will prompt you to unlock."
-msgstr ""
+msgstr "Muud rakendused ja funktsionaalsused paluvad sul lukustus avada."
 
 #: plugins/security-privacy/PincodePrompts.qml:12
 #: plugins/security-privacy/PincodePrompts.qml:17
@@ -2015,108 +2043,112 @@ msgstr "muuda"
 
 #: plugins/security-privacy/PincodePrompts.qml:55
 msgid "Keyboard prompt"
-msgstr ""
+msgstr "Sisend klahvistikult"
 
 #: plugins/security-privacy/PincodePrompts.qml:55
 msgid "Default keyboard input"
-msgstr ""
+msgstr "Sisend vaikimisi klahvistikult"
 
 #: plugins/security-privacy/PincodePrompts.qml:56
 msgid "Circle pattern"
-msgstr ""
+msgstr "Ringikujuline muster"
 
 #: plugins/security-privacy/PincodePrompts.qml:56
 msgid "Click or swipe on digits to unlock"
-msgstr ""
+msgstr "Lukustuse avamiseks klõpsi numbreid või viipa neil"
 
 #: plugins/security-privacy/PincodePrompts.qml:78
 msgid "Select pin code prompt:"
-msgstr ""
+msgstr "Vali PIN-koodi küsimise viis:"
 
 #: plugins/security-privacy/SimPin.qml:47
 msgid "Change SIM PIN"
-msgstr ""
+msgstr "Muuda SIM-kaardi PIN-koodi"
 
 #: plugins/security-privacy/SimPin.qml:52
 #: plugins/security-privacy/SimPin.qml:218
 #, qt-format
 msgid "Incorrect PIN. %1 attempt remaining."
 msgid_plural "Incorrect PIN. %1 attempts remaining."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Vigane PIN-kood. Saad proovida veel %1 korra."
+msgstr[1] "Vigane PIN-kood. Saad proovida veel %1 korda."
 
 #: plugins/security-privacy/SimPin.qml:57
 #: plugins/security-privacy/SimPin.qml:119
 #: plugins/security-privacy/SimPin.qml:223
 #: plugins/security-privacy/SimPin.qml:296
 msgid "No more attempts allowed"
-msgstr ""
+msgstr "Rohkem katseid pole enam lubatud"
 
 #: plugins/security-privacy/SimPin.qml:92
 msgid "Current PIN:"
-msgstr ""
+msgstr "Senine PIN-kood:"
 
 #: plugins/security-privacy/SimPin.qml:114
 #: plugins/security-privacy/SimPin.qml:291
 #, qt-format
 msgid "%1 attempt allowed."
 msgid_plural "%1 attempts allowed."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 lubatud katse."
+msgstr[1] "%1 lubatud katset."
 
 #: plugins/security-privacy/SimPin.qml:134
 msgid "Choose new PIN:"
-msgstr ""
+msgstr "Sisesta uus PIN-kood:"
 
 #: plugins/security-privacy/SimPin.qml:145
 msgid "Confirm new PIN:"
-msgstr ""
+msgstr "Korda uut PIN-koodi:"
 
 #: plugins/security-privacy/SimPin.qml:167
 msgid "PINs don't match. Try again."
-msgstr ""
+msgstr "PIN-koodid ei klapi omavahel. Palun proovi uuesti."
 
 #: plugins/security-privacy/SimPin.qml:212
 msgid "Enter SIM PIN"
-msgstr ""
+msgstr "Palun sisesta SIM-kaardi PIN-kood"
 
 #: plugins/security-privacy/SimPin.qml:213
 msgid "Enter Previous SIM PIN"
-msgstr ""
+msgstr "Palun sisesta SIM-kaardi eelmine PIN-kood"
 
 #: plugins/security-privacy/SimPin.qml:333
 msgid "Unlock"
-msgstr "Eemalda lukustus"
+msgstr "Ava lukustus"
 
 #: plugins/security-privacy/SimPin.qml:333
 msgid "Lock"
-msgstr ""
+msgstr "Lukusta"
 
 #: plugins/security-privacy/SimPin.qml:412
 msgid "Unlocked"
-msgstr ""
+msgstr "Lukustus on avatud"
 
 #: plugins/security-privacy/SimPin.qml:415
 msgid "Change PIN…"
-msgstr ""
+msgstr "Muuda PIN-koodi…"
 
 #: plugins/security-privacy/SimPin.qml:426
 msgid "Locked"
-msgstr ""
+msgstr "Lukus"
 
 #: plugins/security-privacy/SimPin.qml:430
 msgid "Unlock…"
-msgstr ""
+msgstr "Ava lukustus…"
 
 #: plugins/security-privacy/SimPin.qml:444
 msgid ""
 "When a SIM PIN is set, it must be entered to access cellular services after "
 "restarting the device or swapping the SIM."
 msgstr ""
+"Kui oled SIM-kaardile lisanud PIN-koodi, siis pead mobiilsideteenuste "
+"kasutamiseks selle seadme käivitamisel ja kaardi vahetamisel sisestama."
 
 #: plugins/security-privacy/SimPin.qml:448
 msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
 msgstr ""
+"Kui sisestad PIN-koodi korduvalt valesti, siis võib SIM-kaart jäädavalt "
+"lukustuda."
 
 #: plugins/security-privacy/here-terms.qml:24
 msgid "Nokia HERE"
@@ -2144,19 +2176,19 @@ msgstr ""
 
 #: plugins/sound/PageComponent.qml:95
 msgid "Silent Mode"
-msgstr ""
+msgstr "Vaikne režiim"
 
 #: plugins/sound/PageComponent.qml:119
 msgid "Ringer volume:"
-msgstr ""
+msgstr "Helina valjus:"
 
 #: plugins/sound/PageComponent.qml:161
 msgid "High volume can damage your hearing."
-msgstr ""
+msgstr "Vali heli võib kahjustada sinu kuulmist."
 
 #: plugins/sound/PageComponent.qml:169
 msgid "Phone calls:"
-msgstr ""
+msgstr "Telefonikõned:"
 
 #: plugins/sound/PageComponent.qml:174 plugins/sound/PageComponent.qml:180
 msgid "Ringtone"
@@ -2164,11 +2196,11 @@ msgstr "Helin"
 
 #: plugins/sound/PageComponent.qml:204
 msgid "Vibrate on ring"
-msgstr ""
+msgstr "Helisemisel vibreeri"
 
 #: plugins/sound/PageComponent.qml:218 plugins/sound/PageComponent.qml:293
 msgid "Vibrate in Silent Mode"
-msgstr ""
+msgstr "Vibreeri vaikses režiimis"
 
 #: plugins/sound/PageComponent.qml:231
 msgid "Dialpad tones"
@@ -2176,19 +2208,19 @@ msgstr "Numbriklahvistiku toonid"
 
 #: plugins/sound/PageComponent.qml:240
 msgid "Messages:"
-msgstr ""
+msgstr "Sõnumid:"
 
 #: plugins/sound/PageComponent.qml:247 plugins/sound/PageComponent.qml:254
 msgid "Message sound"
-msgstr ""
+msgstr "Sõnumite helimärguanne"
 
 #: plugins/sound/PageComponent.qml:279
 msgid "Vibrate with message sound"
-msgstr ""
+msgstr "Vibreeri koos sõnumi helimärguandega"
 
 #: plugins/sound/PageComponent.qml:298
 msgid "Calendar reminder sound:"
-msgstr ""
+msgstr "Kalendri meeldetuletuse helimärguanne:"
 
 #: plugins/sound/PageComponent.qml:305 plugins/sound/PageComponent.qml:312
 msgid "Calendar sound"
@@ -2196,15 +2228,15 @@ msgstr "Kalendri heli"
 
 #: plugins/sound/PageComponent.qml:326
 msgid "Other sounds:"
-msgstr ""
+msgstr "Muud helid:"
 
 #: plugins/sound/PageComponent.qml:349
 msgid "Lock sound"
-msgstr ""
+msgstr "Lukusta helid"
 
 #: plugins/sound/PageComponent.qml:363
 msgid "Other vibrations"
-msgstr ""
+msgstr "Muud vibreerimised"
 
 #: plugins/sound/SoundSelector.qml:105
 msgid "System sounds"
@@ -2216,7 +2248,7 @@ msgstr "Sinu valitud helid"
 
 #: plugins/sound/SoundSelector.qml:189
 msgid "Use the \"+\" button to import new sound"
-msgstr ""
+msgstr "Impordi uus heli + nupust"
 
 #: plugins/sound/SoundSelector.qml:294
 msgid "Choose from"
@@ -2283,11 +2315,11 @@ msgstr ""
 
 #: plugins/time-date/TimePicker.qml:26
 msgid "Set time & date"
-msgstr ""
+msgstr "Kuupäeva ja kellaaja seadistamine"
 
 #: plugins/time-date/TimePicker.qml:47
 msgid "Time"
-msgstr ""
+msgstr "Kellaaeg"
 
 #: plugins/time-date/TimePicker.qml:56
 msgid "Date"
@@ -2300,7 +2332,7 @@ msgstr ""
 
 #: plugins/usb/PageComponent.qml:30
 msgid "Use USB for:"
-msgstr ""
+msgstr "Kasuta USB-d:"
 
 #: plugins/usb/PageComponent.qml:34
 msgid "Charging only"
@@ -2308,11 +2340,11 @@ msgstr "Vaid laadimine"
 
 #: plugins/usb/PageComponent.qml:35
 msgid "File transfer"
-msgstr ""
+msgstr "Failide edastamiseks"
 
 #: plugins/usb/PageComponent.qml:36
 msgid "USB tethering"
-msgstr ""
+msgstr "USB-lõastamiseks"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugins/vpn/PageComponent.qml:31 plugin-strings.generated.js:340
@@ -2339,23 +2371,23 @@ msgstr ""
 
 #: plugins/wifi/CertDialog.qml:22
 msgid "Add certificate?"
-msgstr ""
+msgstr "Kas lisad sertifikaadi?"
 
 #: plugins/wifi/CertDialog.qml:24
 msgid "Add key?"
-msgstr ""
+msgstr "Kas lisad võtme?"
 
 #: plugins/wifi/CertDialog.qml:26
 msgid "Add pac file?"
-msgstr ""
+msgstr "Kas lisad pac-faili?"
 
 #: plugins/wifi/CertDialog.qml:36
 msgid "Content:"
-msgstr ""
+msgstr "Sisu:"
 
 #: plugins/wifi/CertDialog.qml:49
 msgid "No data available."
-msgstr ""
+msgstr "Andmeid pole saadaval."
 
 #: plugins/wifi/CertDialog.qml:74
 msgid "Save"
@@ -2482,11 +2514,11 @@ msgstr "Põhiühenduse teisena ühendus ei toiminud"
 
 #: plugins/wifi/NetworkDetails.qml:38 plugins/wifi/NetworkDetailsBrief.qml:33
 msgid "Network details"
-msgstr ""
+msgstr "Võrgu üksikasjad"
 
 #: plugins/wifi/NetworkDetails.qml:65
 msgid "Last connected"
-msgstr ""
+msgstr "Viimati ühendatud"
 
 #: plugins/wifi/NetworkDetails.qml:72 plugins/wifi/NetworkDetailsBrief.qml:61
 #: plugins/wifi/OtherNetwork.qml:811
@@ -2495,46 +2527,46 @@ msgstr "Salasõna"
 
 #: plugins/wifi/NetworkDetails.qml:99 plugins/wifi/NetworkDetailsBrief.qml:108
 msgid "Forget this network"
-msgstr ""
+msgstr "Unusta see võrk"
 
 #: plugins/wifi/NetworkDetailsBrief.qml:89
 msgid "IP address"
-msgstr ""
+msgstr "IP-aadress"
 
 #: plugins/wifi/NetworkDetailsBrief.qml:95
 msgid "Netmask"
-msgstr ""
+msgstr "Võrgumask"
 
 #: plugins/wifi/NetworkDetailsBrief.qml:101
 msgid "Gateway"
-msgstr ""
+msgstr "Lüüs"
 
 #: plugins/wifi/OtherNetwork.qml:116
 #, qt-format
 msgid "%1 will be filled with the SSID of the wifi network"
 msgid_plural "Connect to %1"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Ühenda „%1“ võrguga"
+msgstr[1] "Ühenda „%1“ võrguga"
 
 #: plugins/wifi/OtherNetwork.qml:117
 msgid "Connect to Hidden Network"
-msgstr ""
+msgstr "Ühenda peidetud võrguga"
 
 #: plugins/wifi/OtherNetwork.qml:309
 msgid "Network name"
-msgstr ""
+msgstr "WiFi-võrgu nimi"
 
 #: plugins/wifi/OtherNetwork.qml:322
 msgid "SSID"
-msgstr ""
+msgstr "Võrgu SSID"
 
 #: plugins/wifi/OtherNetwork.qml:343
 msgid "WPA & WPA2 Personal"
-msgstr ""
+msgstr "WPA ja WPA2 Personal"
 
 #: plugins/wifi/OtherNetwork.qml:344
 msgid "WPA & WPA2 Enterprise"
-msgstr ""
+msgstr "WPA ja WPA2 Enterprise"
 
 #: plugins/wifi/OtherNetwork.qml:345
 msgid "WEP"
@@ -2542,19 +2574,19 @@ msgstr "WEP"
 
 #: plugins/wifi/OtherNetwork.qml:346
 msgid "Dynamic WEP (802.1x)"
-msgstr ""
+msgstr "Dünaamiline WEP (802.1x)"
 
 #: plugins/wifi/OtherNetwork.qml:347
 msgid "LEAP"
-msgstr ""
+msgstr "LEAP"
 
 #: plugins/wifi/OtherNetwork.qml:348
 msgid "WPA3 Personal"
-msgstr ""
+msgstr "WPA3 Personal"
 
 #: plugins/wifi/OtherNetwork.qml:357
 msgid "This network is insecure!"
-msgstr ""
+msgstr "See võrk pole turvaline!"
 
 #: plugins/wifi/OtherNetwork.qml:363
 msgid "Authentication"
@@ -2664,11 +2696,11 @@ msgstr "Automaatne"
 
 #: plugins/wifi/OtherNetwork.qml:750
 msgid "Anonymous identity"
-msgstr ""
+msgstr "Anonüümne identiteet"
 
 #: plugins/wifi/OtherNetwork.qml:777
 msgid "Identity"
-msgstr ""
+msgstr "Identiteet"
 
 #: plugins/wifi/OtherNetwork.qml:779
 msgid "Username"
@@ -2684,11 +2716,11 @@ msgstr "Jäta salasõna meelde"
 
 #: plugins/wifi/PageComponent.qml:135
 msgid "Connect to hidden network…"
-msgstr ""
+msgstr "Ühenda peidetud võrguga…"
 
 #: plugins/wifi/PageComponent.qml:145 plugins/wifi/PreviousNetworks.qml:27
 msgid "Previous networks"
-msgstr ""
+msgstr "Eelmised võrgud"
 
 #: plugins/wifi/RemoveBackground.qml:28
 msgid "Clear"
@@ -2696,15 +2728,15 @@ msgstr "Tühjenda"
 
 #: plugins/wifi/certhandler.cpp:258
 msgid "Private key"
-msgstr ""
+msgstr "Privaatvõti"
 
 #: plugins/wifi/certhandler.cpp:259
 msgid "Public key"
-msgstr ""
+msgstr "Avalik võti"
 
 #: plugins/wifi/certhandler.cpp:264
 msgid "Opaque"
-msgstr ""
+msgstr "Läbipaistmatu"
 
 #: src/qml/MainWindow.qml:198
 msgid "Search"
