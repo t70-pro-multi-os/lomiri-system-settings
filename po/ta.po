@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-10-22 15:35+0000\n"
-"PO-Revision-Date: 2025-08-08 18:02+0000\n"
-"Last-Translator: Alagirisamy Rengaraj <radhaalagirisamy@gmail.com>\n"
+"PO-Revision-Date: 2026-01-03 19:01+0000\n"
+"Last-Translator: Purushotham N <purshoth2005@gmail.com>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings/ta/>\n"
 "Language: ta\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.13-dev\n"
+"X-Generator: Weblate 5.15.1\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -86,7 +86,7 @@ msgstr "காட்ட அழுத்தவும்"
 #: plugins/wifi/certhandler.cpp:224 plugins/wifi/certhandler.cpp:289
 #: plugins/wifi/certhandler.cpp:318
 msgid "None"
-msgstr "எதுவுமில்லை"
+msgstr "ஒன்றுமில்லை"
 
 #: plugins/about/PageComponent.qml:156
 msgid "Wi-Fi address"
@@ -275,7 +275,7 @@ msgstr "தெரியாத தலைப்பு"
 #: plugins/security-privacy/SimPin.qml:317 plugins/time-date/TimePicker.qml:76
 #: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:915
 msgid "Cancel"
-msgstr "ரத்துசெய்"
+msgstr "ரத்துசெய்க"
 
 #: plugins/background/Components/AddRemove.qml:54
 #: plugins/background/Components/AddRemove.qml:69
@@ -893,7 +893,7 @@ msgstr "கடவுச்சொல் தேவை (பரிந்துரை
 #: plugins/hotspot/HotspotSetup.qml:197 plugins/wifi/NetworkDetails.qml:87
 #: plugins/wifi/NetworkDetailsBrief.qml:76 plugins/wifi/OtherNetwork.qml:847
 msgid "Show password"
-msgstr "கடவுச்சொல்லைக் காண்பி"
+msgstr "கடவுச்சொல் காண்க"
 
 #: plugins/hotspot/HotspotSetup.qml:219
 msgid "Starting the hotspot will turn on Wi-Fi."
@@ -955,7 +955,7 @@ msgstr "மொழியை காட்டு"
 #: plugins/printing/AddPrinterDetails.qml:44
 #: plugins/security-privacy/PincodePrompts.qml:22
 msgid "Back"
-msgstr "பின்"
+msgstr "பின்னே"
 
 #: plugins/language/DisplayLanguage.qml:66
 msgid "Confirm"
@@ -1489,7 +1489,7 @@ msgstr "கண்டுபிடிக்கப்பட்ட அச்சு�
 
 #: plugins/printing/PageComponent.qml:136
 msgid "Delete"
-msgstr "நீக்கு"
+msgstr "அகற்று"
 
 #: plugins/printing/PageComponent.qml:149
 #: plugins/printing/printer-sub-pages/Policies.qml:50
@@ -1976,7 +1976,7 @@ msgstr ""
 
 #: plugins/security-privacy/LockSecurity.qml:566
 msgid "Fingerprint ID"
-msgstr ""
+msgstr "கைரேகை அடையாளம்"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugins/security-privacy/PageComponent.qml:39
@@ -2142,7 +2142,7 @@ msgstr "முந்தைய சிம் முள் உள்ளிடவு
 
 #: plugins/security-privacy/SimPin.qml:333
 msgid "Unlock"
-msgstr "பூட்டை நீக்கு"
+msgstr "திறப்பு"
 
 #: plugins/security-privacy/SimPin.qml:333
 msgid "Lock"
@@ -2388,7 +2388,7 @@ msgstr "டெதரிங்"
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugins/vpn/PageComponent.qml:31 plugin-strings.generated.js:340
 msgid "VPN"
-msgstr ""
+msgstr "மெய்நிகர் தனிப்பட்ட பிணையம்"
 
 #: plugins/vpn/PageComponent.qml:76
 msgid ""
@@ -2655,7 +2655,7 @@ msgstr "%1…"
 #: plugins/wifi/certhandler.cpp:193 plugins/wifi/certhandler.cpp:225
 #: plugins/wifi/certhandler.cpp:290 plugins/wifi/certhandler.cpp:319
 msgid "Choose…"
-msgstr ""
+msgstr "தேர்ந்தெடுக்க…"
 
 #. TRANSLATORS: The first position is the name of
 #. the organization that has issued the certificate.
