@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-10-22 15:35+0000\n"
-"PO-Revision-Date: 2023-01-04 18:20+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"PO-Revision-Date: 2026-01-10 11:04+0000\n"
+"Last-Translator: BoneNI <bounkirdni@gmail.com>\n"
 "Language-Team: Lao <https://hosted.weblate.org/projects/lomiri/lomiri-system-"
 "settings/lo/>\n"
 "Language: lo\n"
@@ -17,60 +17,62 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 4.15.1-dev\n"
+"X-Generator: Weblate 5.15.1\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
 msgid "System Settings"
-msgstr ""
+msgstr "ການຕັ້ງຄ່າລະບົບ"
 
 #: lomiri-system-settings.desktop.in:5
 msgid "Preferences;Settings;"
-msgstr ""
+msgstr "ການປັບແຕ່ງ;ການຕັ້ງຄ່າ;"
 
 #: lib/LomiriSystemSettingsPrivate/systemimage.cpp:231
 msgid "Can't cancel current request (can't contact service)"
-msgstr ""
+msgstr "ບໍ່ສາມາດຍົກເລີກການຮ້ອງຂໍປັດຈຸບັນໄດ້ (ບໍ່ສາມາດຕິດຕໍ່ການບໍລິການໄດ້)"
 
 #: lib/LomiriSystemSettingsPrivate/systemimage.cpp:244
 msgid "Can't pause current request (can't contact service)"
-msgstr ""
+msgstr "ບໍ່ສາມາດຢຸດຊົ່ວຄາວການຮ້ອງຂໍປັດຈຸບັນໄດ້ (ບໍ່ສາມາດຕິດຕໍ່ການບໍລິການໄດ້)"
 
 #: plugins/about/DevMode.qml:34 plugins/about/DevMode.qml:86
 msgid "Developer Mode"
-msgstr ""
+msgstr "ໂໝດນັກພັດທະນາ"
 
 #: plugins/about/DevMode.qml:79
 msgid ""
 "In Developer Mode, anyone can access, change or delete anything on this "
 "device by connecting it to another device."
 msgstr ""
+"ໃນໂໝດນັກພັດທະນາ, ທຸກຄົນສາມາດເຂົ້າເຖິງ, ປ່ຽນແປງ ຫຼື ລຶບທຸກຢ່າງໃນອຸປະກອນນີ້ໄດ້ ໂດຍການເຊື່ອມຕໍ່ກັບອຸປະກ"
+"ອນອື່ນ."
 
 #: plugins/about/DevMode.qml:104
 msgid "You need a passcode or passphrase set to use Developer Mode."
-msgstr ""
+msgstr "ເຈົ້າຕ້ອງຕັ້ງລະຫັດຜ່ານ ຫຼື ວະລີຜ່ານ ເພື່ອໃຊ້ໂໝດນັກພັດທະນາ."
 
 #: plugins/about/DevMode.qml:111 plugins/security-privacy/LockSecurity.qml:37
 #: plugins/security-privacy/PhoneLocking.qml:66
 msgid "Lock security"
-msgstr "ຄວາມປອດໄຟລ໋ອກ"
+msgstr "ຄວາມປອດໄພການລັອກ"
 
 #: plugins/about/License.qml:29
 msgid "Sorry, this license could not be displayed."
-msgstr ""
+msgstr "ຂໍອະໄພ, ບໍ່ສາມາດສະແດງໃບອະນຸຍາດນີ້ໄດ້."
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugins/about/PageComponent.qml:33 plugin-strings.generated.js:2
 msgid "System information"
-msgstr ""
+msgstr "ຂໍ້ມູນລະບົບ"
 
 #: plugins/about/PageComponent.qml:118
 msgid "Serial"
-msgstr "ຊີເລຍ"
+msgstr "ເລກລຳດັບ"
 
 #: plugins/about/PageComponent.qml:126
 msgid "Press to show"
-msgstr ""
+msgstr "ກົດເພື່ອສະແດງ"
 
 #: plugins/about/PageComponent.qml:135 plugins/about/PageComponent.qml:136
 #: plugins/about/PageComponent.qml:147 plugins/bluetooth/DevicePage.qml:73
@@ -82,29 +84,29 @@ msgstr ""
 #: plugins/wifi/certhandler.cpp:224 plugins/wifi/certhandler.cpp:289
 #: plugins/wifi/certhandler.cpp:318
 msgid "None"
-msgstr "ບໍ່ມີຫຍັງ"
+msgstr "ບໍ່ມີ"
 
 #: plugins/about/PageComponent.qml:156
 msgid "Wi-Fi address"
-msgstr ""
+msgstr "ທີ່ຢູ່ Wi-Fi"
 
 #: plugins/about/PageComponent.qml:164
 msgid "Bluetooth address"
-msgstr ""
+msgstr "ທີ່ຢູ່ Bluetooth"
 
 #: plugins/about/PageComponent.qml:175 plugins/about/Storage.qml:31
 msgid "Storage"
-msgstr "ສະຖານທີ່ເກັບຮັກສາ"
+msgstr "ພື້ນທີ່ຈັດເກັບ"
 
 #. TRANSLATORS: that's the free disk space, indicated in the most appropriate storage unit
 #: plugins/about/PageComponent.qml:177
 #, qt-format
 msgid "%1 free"
-msgstr ""
+msgstr "ວ່າງ %1"
 
 #: plugins/about/PageComponent.qml:184
 msgid "Software:"
-msgstr "ຊອບເເວລ໌:"
+msgstr "ຊອບແວ:"
 
 #: plugins/about/PageComponent.qml:196
 msgid "OS"
@@ -112,7 +114,7 @@ msgstr "OS"
 
 #: plugins/about/PageComponent.qml:208
 msgid "Last updated"
-msgstr "ອັບເດດລ້າສຸດ"
+msgstr "ອັບເດດລ່າສຸດ"
 
 #: plugins/about/PageComponent.qml:210 plugins/battery/PageComponent.qml:351
 #: plugins/battery/PageComponent.qml:369 plugins/battery/SleepValues.qml:116
@@ -124,31 +126,31 @@ msgstr "ບໍ່ເຄີຍ"
 
 #: plugins/about/PageComponent.qml:218
 msgid "Check for updates"
-msgstr "ກວດເພື່ອອັບເດດ"
+msgstr "ກວດສອບການອັບເດດ"
 
 #: plugins/about/PageComponent.qml:249
 msgid "Legal:"
-msgstr "ກົດຫມາຍ:"
+msgstr "ກົດໝາຍ:"
 
 #: plugins/about/PageComponent.qml:254 plugins/about/Software.qml:11
 msgid "Software licenses"
-msgstr "ໃບອະນຸຍາດຊອບແວລ໌"
+msgstr "ໃບອະນຸຍາດຊອບແວ"
 
 #: plugins/about/PageComponent.qml:261
 msgid "Regulatory info"
-msgstr "ຂໍ້ມູນກົດລະບຽບ"
+msgstr "ຂໍ້ມູນລະບຽບການ"
 
 #: plugins/about/PageComponent.qml:268
 msgid "Developer mode"
-msgstr ""
+msgstr "ໂໝດນັກພັດທະນາ"
 
 #: plugins/about/Storage.qml:43
 msgid "Scanning"
-msgstr ""
+msgstr "ກຳລັງສະແກນ"
 
 #: plugins/about/Storage.qml:123
 msgid "System Reserved"
-msgstr ""
+msgstr "ລະບົບຈອງໄວ້"
 
 #: plugins/about/Storage.qml:124
 #, fuzzy
@@ -158,7 +160,7 @@ msgstr "ນໍາໃຊ້ໂດຍ ໂປຣເເກຣມ"
 
 #: plugins/about/Storage.qml:125
 msgid "Videos"
-msgstr ""
+msgstr "ວິດີໂອ"
 
 #: plugins/about/Storage.qml:126
 msgid "Audio"
@@ -170,92 +172,92 @@ msgstr "ຮູບພາບ"
 
 #: plugins/about/Storage.qml:128
 msgid "Documents"
-msgstr ""
+msgstr "ເອກະສານ"
 
 #: plugins/about/Storage.qml:129
 msgid "Downloads"
-msgstr ""
+msgstr "ການດາວໂຫຼດ"
 
 #: plugins/about/Storage.qml:130
 msgid "Anbox"
-msgstr ""
+msgstr "Anbox"
 
 #: plugins/about/Storage.qml:131
 msgid "Libertine"
-msgstr ""
+msgstr "Libertine"
 
 #: plugins/about/Storage.qml:132
 msgid "Other files"
-msgstr "ເເຟ້ມອື່ນໆ"
+msgstr "ໄຟລ໌ອື່ນໆ"
 
 #: plugins/about/Storage.qml:133
 msgid "Used by apps"
-msgstr "ນໍາໃຊ້ໂດຍ ໂປຣເເກຣມ"
+msgstr "ໃຊ້ໂດຍແອັບ"
 
 #: plugins/about/Storage.qml:191
 msgid "Total storage"
-msgstr "ເນື້ອທີ່ເກັບຮັກສາທັງຫມົດ"
+msgstr "ພື້ນທີ່ຈັດເກັບທັງໝົດ"
 
 #: plugins/about/Storage.qml:215
 msgid "Free space"
-msgstr "ເນື້ອທີ່ວ່າງ"
+msgstr "ພື້ນທີ່ວ່າງ"
 
 #: plugins/about/Storage.qml:229
 msgid "By name"
-msgstr "ໂດຍຊື່"
+msgstr "ຕາມຊື່"
 
 #: plugins/about/Storage.qml:229
 msgid "By size"
-msgstr "ໂດຍຂະຫນາດ"
+msgstr "ຕາມຂະໜາດ"
 
 #: plugins/about/Storage.qml:274 plugins/battery/PageComponent.qml:103
 #: plugins/battery/PageComponent.qml:284
 msgid "N/A"
-msgstr "ບໍ່ມີຜົນບັງຄັບໃຊ້"
+msgstr "ບໍ່ມີຂໍ້ມູນ"
 
 #: plugins/about/Version.qml:33
 msgid "OS Build Details"
-msgstr ""
+msgstr "ລາຍລະອຽດ Build ຂອງ OS"
 
 #: plugins/about/Version.qml:60
 msgid "OS update channel"
-msgstr ""
+msgstr "ຊ່ອງທາງອັບເດດ OS"
 
 #: plugins/about/Version.qml:67
 msgid "OS build number"
-msgstr ""
+msgstr "ໝາຍເລກ Build ຂອງ OS"
 
 #: plugins/about/Version.qml:74
 msgid "Kernel"
-msgstr ""
+msgstr "Kernel"
 
 #: plugins/about/Version.qml:80
 msgid "Build ABI"
-msgstr ""
+msgstr "Build ABI"
 
 #: plugins/about/Version.qml:86
 msgid "UBports Image part"
-msgstr ""
+msgstr "ສ່ວນ Image ຂອງ UBports"
 
 #: plugins/about/Version.qml:94
 msgid "Ubuntu build description"
-msgstr ""
+msgstr "ຄຳອະທິບາຍ Ubuntu build"
 
 #: plugins/about/Version.qml:100
 msgid "Device Image part"
-msgstr ""
+msgstr "ສ່ວນ Image ຂອງອຸປະກອນ"
 
 #: plugins/about/Version.qml:107
 msgid "Device build description"
-msgstr ""
+msgstr "ຄຳອະທິບາຍ Device build"
 
 #: plugins/about/Version.qml:114
 msgid "Customization Image part"
-msgstr ""
+msgstr "ສ່ວນ Image ການປັບແຕ່ງ"
 
 #: plugins/about/click.cpp:134
 msgid "Unknown title"
-msgstr ""
+msgstr "ຫົວຂໍ້ທີ່ບໍ່ຮູ້ຈັກ"
 
 #: plugins/background/Components/AddRemove.qml:43
 #: plugins/bluetooth/ConfirmPasskeyDialog.qml:49
@@ -272,29 +274,27 @@ msgstr ""
 #: plugins/security-privacy/SimPin.qml:178
 #: plugins/security-privacy/SimPin.qml:317 plugins/time-date/TimePicker.qml:76
 #: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:915
-#, fuzzy
 msgid "Cancel"
-msgstr "Cancel"
+msgstr "ຍົກເລີກ"
 
 #: plugins/background/Components/AddRemove.qml:54
 #: plugins/background/Components/AddRemove.qml:69
 msgid "No images selected"
-msgstr ""
+msgstr "ບໍ່ມີຮູບຖືກເລືອກ"
 
 #: plugins/background/Components/AddRemove.qml:72
 #, qt-format
 msgid "Remove %1 image"
 msgid_plural "Remove %1 images"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "ລຶບ %1 ຮູບ"
 
 #: plugins/background/Components/AddRemove.qml:87
 msgid "Add an image…"
-msgstr ""
+msgstr "ເພີ່ມຮູບ…"
 
 #: plugins/background/Components/AddRemove.qml:97
 msgid "Remove images…"
-msgstr ""
+msgstr "ລຶບຮູບ…"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugins/background/MainPage.qml:37 plugin-strings.generated.js:40
@@ -322,15 +322,15 @@ msgstr "ເເທບເລດທ໌"
 #: plugins/background/MainPage.qml:127
 msgid ""
 "Note: You may have to restart the applications for the change to take effect."
-msgstr ""
+msgstr "ໝາຍເຫດ: ເຈົ້າອາດຈະຕ້ອງເປີດແອັບພລິເຄຊັນຄືນໃໝ່ ເພື່ອໃຫ້ການປ່ຽນແປງມີຜົນ."
 
 #: plugins/background/MainPage.qml:133
 msgid "Visual effects:"
-msgstr ""
+msgstr "ເອັບເຟັກພາບ:"
 
 #: plugins/background/MainPage.qml:137
 msgid "Enable blur effects"
-msgstr ""
+msgstr "ເປີດໃຊ້ເອັບເຟັກມົວ"
 
 #: plugins/background/MainPage.qml:146
 #, fuzzy
@@ -340,11 +340,11 @@ msgstr "ພື້ນ"
 
 #: plugins/background/MainPage.qml:157
 msgid "System art"
-msgstr ""
+msgstr "ຮູບຂອງລະບົບ"
 
 #: plugins/background/MainPage.qml:171
 msgid "Custom"
-msgstr ""
+msgstr "ກຳນົດເອງ"
 
 #: plugins/background/MainPage.qml:231
 #, fuzzy
@@ -353,57 +353,57 @@ msgstr "ເລືອກຄໍາສັບລະຫັດ"
 
 #: plugins/background/Preview.qml:54
 msgid "Preview"
-msgstr ""
+msgstr "ສະແດງຕົວຢ່າງ"
 
 #: plugins/background/Preview.qml:58
 #: plugins/security-privacy/LockSecurity.qml:385
 #: plugins/time-date/TimePicker.qml:85
 msgid "Set"
-msgstr "ກໍານົດ"
+msgstr "ຕັ້ງຄ່າ"
 
 #: plugins/background/WallpaperGrid.qml:265
 msgid "Not possible"
-msgstr ""
+msgstr "ເປັນໄປບໍ່ໄດ້"
 
 #: plugins/background/WallpaperGrid.qml:267
 msgid "The currently active background image cannot be deleted!"
-msgstr ""
+msgstr "ຮູບພື້ນຫຼັງທີ່ກຳລັງໃຊ້ງານຢູ່ ບໍ່ສາມາດລຶບໄດ້!"
 
 #: plugins/background/WallpaperGrid.qml:270
 #: plugins/brightness/WifiDisplaysAlert.qml:38
 #: plugins/vpn/PageComponent.qml:123
 msgid "OK"
-msgstr ""
+msgstr "ຕົກລົງ"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
 #: plugins/battery/PageComponent.qml:35 plugin-strings.generated.js:60
 msgid "Battery"
-msgstr "ເເບດ"
+msgstr "ແບັດເຕີຣີ"
 
 #. TRANSLATORS: %1 is the number of seconds
 #: plugins/battery/PageComponent.qml:46
 #, qt-format
 msgid "%1 second ago"
 msgid_plural "%1 seconds ago"
-msgstr[0] "%1 ວິນາທີພ່ານໄປ"
+msgstr[0] "%1 ວິນາທີຜ່ານມາ"
 
 #. TRANSLATORS: %1 is the number of minutes
 #: plugins/battery/PageComponent.qml:49
 #, qt-format
 msgid "%1 minute ago"
 msgid_plural "%1 minutes ago"
-msgstr[0] "%1 ວິນາທີພ່ານມາ"
+msgstr[0] "%1 ນາທີຜ່ານມາ"
 
 #. TRANSLATORS: %1 is the number of hours
 #: plugins/battery/PageComponent.qml:52
 #, qt-format
 msgid "%1 hour ago"
 msgid_plural "%1 hours ago"
-msgstr[0] "%1 ຊົ່ວໂມງພ່ານມາ"
+msgstr[0] "%1 ຊົ່ວໂມງຜ່ານມາ"
 
 #: plugins/battery/PageComponent.qml:100
 msgid "Charge level"
-msgstr "ລະດັບສາກໄຟເເບດ"
+msgstr "ລະດັບການສາກ"
 
 #. TRANSLATORS: %1 refers to a percentage that indicates the charging level of the battery
 #: plugins/battery/PageComponent.qml:108
@@ -413,49 +413,49 @@ msgstr "%1%"
 
 #: plugins/battery/PageComponent.qml:187 plugins/battery/PageComponent.qml:189
 msgid "Yesterday"
-msgstr ""
+msgstr "ມື້ວານນີ້"
 
 #: plugins/battery/PageComponent.qml:195 plugins/battery/PageComponent.qml:197
 msgid "Today"
-msgstr ""
+msgstr "ມື້ນີ້"
 
 #: plugins/battery/PageComponent.qml:270
 msgid "Charging now"
-msgstr "ປະຈຸບັນກໍາລັງສາກໄຟເເບດ"
+msgstr "ກຳລັງສາກ"
 
 #: plugins/battery/PageComponent.qml:272
 msgid "Last full charge"
-msgstr "ສາກໄຟເເບດເຕັມຄັ້ງສຸດທ້າຍ"
+msgstr "ສາກເຕັມຄັ້ງລ່າສຸດ"
 
 #: plugins/battery/PageComponent.qml:274
 msgid "Fully charged"
-msgstr "ສາກໄຟເເບດເຕັມ"
+msgstr "ສາກເຕັມແລ້ວ"
 
 #: plugins/battery/PageComponent.qml:301
 msgid "Show battery percentage in indicator"
-msgstr ""
+msgstr "ສະແດງເປີເຊັນແບັດເຕີຣີໃນແຖບສະຖານະ"
 
 #: plugins/battery/PageComponent.qml:313
 msgid "Show charging information on lock screen"
-msgstr ""
+msgstr "ສະແດງຂໍ້ມູນການສາກໃນໜ້າຈໍລັອກ"
 
 #: plugins/battery/PageComponent.qml:317
 msgid "Ways to reduce battery use:"
-msgstr "ວິທີການທີ່ຈະຫຼຸດຜ່ອນການນໍາໃຊ້ໄຟເເບດ:"
+msgstr "ວິທີຫຼຸດຜ່ອນການໃຊ້ແບັດເຕີຣີ:"
 
 #: plugins/battery/PageComponent.qml:321
 msgid "Display brightness"
-msgstr ""
+msgstr "ຄວາມແຈ້ງໜ້າຈໍ"
 
 #: plugins/battery/PageComponent.qml:346
 #: plugins/security-privacy/PhoneLocking.qml:90
 msgid "Lock when idle"
-msgstr "ລ໋ອກໃນເວລາບໍ່ໃຊ້ງານ"
+msgstr "ລັອກເມື່ອບໍ່ໄດ້ໃຊ້ງານ"
 
 #: plugins/battery/PageComponent.qml:346
 #: plugins/security-privacy/PhoneLocking.qml:91
 msgid "Sleep when idle"
-msgstr "ນອນໃນເວລາບໍ່ໃຊ້ງານ"
+msgstr "ພັກໜ້າຈໍເມື່ອບໍ່ໄດ້ໃຊ້ງານ"
 
 #. TRANSLATORS: %1 is the number of seconds
 #: plugins/battery/PageComponent.qml:354
@@ -481,7 +481,7 @@ msgstr[0] "ຫຼັງຈາກ %1 ນາທີ"
 #. TRANSLATORS: “Wi-Fi used for hotspot” is hidden.
 #: plugins/battery/PageComponent.qml:397
 msgid "Wi-Fi used for hotspot"
-msgstr ""
+msgstr "Wi-Fi ຖືກໃຊ້ສຳລັບຮອດສະປອດ"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
 #: plugins/battery/PageComponent.qml:397 plugins/wifi/PageComponent.qml:28
@@ -493,7 +493,7 @@ msgstr "Wi-Fi"
 #: plugins/battery/PageComponent.qml:433 plugins/bluetooth/PageComponent.qml:35
 #: plugins/bluetooth/PageComponent.qml:258 plugin-strings.generated.js:76
 msgid "Bluetooth"
-msgstr "ບຣູທຸດ໌"
+msgstr "Bluetooth"
 
 #: plugins/battery/SleepValues.qml:68
 #, fuzzy
@@ -534,15 +534,15 @@ msgstr "ບຣູທູດຮ້ອງຂໍຈັບຄູ່"
 #, qt-format
 msgid ""
 "The device %1 wants to pair with this device. Do you want to allow this?"
-msgstr ""
+msgstr "ອຸປະກອນ %1 ຕ້ອງການຈັບຄູ່ກັບອຸປະກອນນີ້. ເຈົ້າຕ້ອງການອະນຸຍາດຫຼືບໍ່?"
 
 #: plugins/bluetooth/AuthorizationRequestDialog.qml:39
 msgid "Allow"
-msgstr ""
+msgstr "ອະນຸຍາດ"
 
 #: plugins/bluetooth/AuthorizationRequestDialog.qml:46
 msgid "Refuse"
-msgstr ""
+msgstr "ປະຕິເສດ"
 
 #: plugins/bluetooth/ConfirmPasskeyDialog.qml:28
 #: plugins/bluetooth/DisplayPasskeyDialog.qml:26
@@ -550,13 +550,13 @@ msgstr ""
 #: plugins/bluetooth/ProvidePasskeyDialog.qml:28
 #: plugins/bluetooth/ProvidePinCodeDialog.qml:28
 msgid "Bluetooth Pairing Request"
-msgstr "ບຣູທູດຮ້ອງຂໍຈັບຄູ່"
+msgstr "ການຮ້ອງຂໍຈັບຄູ່ Bluetooth"
 
 #. TRANSLATORS: %1 is the name of the bluetooth device being paired
 #: plugins/bluetooth/ConfirmPasskeyDialog.qml:37
 #, qt-format
 msgid "Please confirm that the PIN displayed on '%1' matches this one"
-msgstr "ກະລຸນາຢືນຢັນວ່າ PIN ສະແດງກ່ຽວກັບ '%1' ເເມ່ຖຶກກັນກັບອັນນີ້"
+msgstr "ກະລຸນາຢືນຢັນວ່າ PIN ທີ່ສະແດງຢູ່ '%1' ກົງກັບອັນນີ້"
 
 #: plugins/bluetooth/ConfirmPasskeyDialog.qml:57
 msgid "Confirm PIN"
@@ -568,23 +568,23 @@ msgstr "ຢືນຢັນ PIN"
 #: plugins/brightness/WifiDisplays.qml:184 plugins/wifi/AccessPoint.qml:51
 #: plugins/wifi/StandardMenuItem.qml:31
 msgid "Connected"
-msgstr ""
+msgstr "ເຊື່ອມຕໍ່ແລ້ວ"
 
 #: plugins/bluetooth/DevicePage.qml:38 plugins/bluetooth/PageComponent.qml:304
 msgid "Connecting…"
-msgstr ""
+msgstr "ກຳລັງເຊື່ອມຕໍ່…"
 
 #: plugins/bluetooth/DevicePage.qml:39
 msgid "Disconnecting…"
-msgstr ""
+msgstr "ກຳລັງຕັດການເຊື່ອມຕໍ່…"
 
 #: plugins/bluetooth/DevicePage.qml:40 plugins/bluetooth/PageComponent.qml:336
 msgid "Disconnected"
-msgstr ""
+msgstr "ຕັດການເຊື່ອມຕໍ່ແລ້ວ"
 
 #: plugins/bluetooth/DevicePage.qml:41 plugins/wifi/Common.qml:96
 msgid "Unknown"
-msgstr ""
+msgstr "ບໍ່ຮູ້ຈັກ"
 
 #: plugins/bluetooth/DevicePage.qml:47
 msgid "Computer"
@@ -604,35 +604,35 @@ msgstr "ເຄືອຂ່າຍ"
 
 #: plugins/bluetooth/DevicePage.qml:52
 msgid "Headset"
-msgstr "ເຄື່ອງຫູຟັງ"
+msgstr "ຊຸດຫູຟັງ"
 
 #: plugins/bluetooth/DevicePage.qml:53
 msgid "Headphones"
-msgstr "ເຄື່ອງຫູຟັງ"
+msgstr "ຫູຟັງ"
 
 #: plugins/bluetooth/DevicePage.qml:54
 msgid "Video"
-msgstr "ວີດີໂອ"
+msgstr "ວິດີໂອ"
 
 #: plugins/bluetooth/DevicePage.qml:55
 msgid "Other Audio"
-msgstr "ສຽງອື່ນ"
+msgstr "ສຽງອື່ນໆ"
 
 #: plugins/bluetooth/DevicePage.qml:56
 msgid "Joypad"
-msgstr "ຈອຍເເພດ"
+msgstr "ຈອຍເກມ"
 
 #: plugins/bluetooth/DevicePage.qml:57
 msgid "Keyboard"
-msgstr "ເເປ້ນພີມ"
+msgstr "ແປ້ນພິມ"
 
 #: plugins/bluetooth/DevicePage.qml:58
 msgid "Tablet"
-msgstr "ເເທບເລດທ໌"
+msgstr "ແທັບເລັດ"
 
 #: plugins/bluetooth/DevicePage.qml:59 plugins/mouse/Connected.qml:48
 msgid "Mouse"
-msgstr "ມ້າວຊ໌"
+msgstr "ເມົາສ໌"
 
 #: plugins/bluetooth/DevicePage.qml:60
 msgid "Printer"
@@ -644,7 +644,7 @@ msgstr "ກ້ອງ"
 
 #: plugins/bluetooth/DevicePage.qml:62
 msgid "Watch"
-msgstr ""
+msgstr "ໂມງ"
 
 #: plugins/bluetooth/DevicePage.qml:63
 msgid "Other"
@@ -660,11 +660,11 @@ msgstr "ດີ"
 
 #: plugins/bluetooth/DevicePage.qml:71
 msgid "Fair"
-msgstr "ພໍໃຊ້ໃດ້"
+msgstr "ພໍໃຊ້"
 
 #: plugins/bluetooth/DevicePage.qml:72
 msgid "Poor"
-msgstr "ບໍ່ດີ"
+msgstr "ອ່ອນ"
 
 #: plugins/bluetooth/DevicePage.qml:106
 #: plugins/printing/printer-sub-pages/Status.qml:61
@@ -679,98 +679,98 @@ msgstr "ປະເພດ"
 #: plugins/bluetooth/DevicePage.qml:124
 #: plugins/printing/printer-sub-pages/Status.qml:26
 msgid "Status"
-msgstr ""
+msgstr "ສະຖານະ"
 
 #: plugins/bluetooth/DevicePage.qml:128
 #: plugins/printing/printer-sub-pages/Status.qml:78
 msgid "Address"
-msgstr ""
+msgstr "ທີ່ຢູ່"
 
 #: plugins/bluetooth/DevicePage.qml:132
 msgid "Signal Strength"
-msgstr "ຄວາມເຂັ້ມແຂງຂອງສັນຍານ"
+msgstr "ຄວາມແຮງສັນຍານ"
 
 #: plugins/bluetooth/DevicePage.qml:137
 msgid "Connect automatically when detected:"
-msgstr ""
+msgstr "ເຊື່ອມຕໍ່ອັດຕະໂນມັດເມື່ອກວດພົບ:"
 
 #: plugins/bluetooth/DevicePage.qml:154
 msgid "Disconnect"
-msgstr "ຖອນອອກ"
+msgstr "ຕັດການເຊື່ອມຕໍ່"
 
 #: plugins/bluetooth/DevicePage.qml:154 plugins/wifi/OtherNetwork.qml:931
 msgid "Connect"
-msgstr ""
+msgstr "ເຊື່ອມຕໍ່"
 
 #: plugins/bluetooth/DevicePage.qml:176
 msgid "Forget this device"
-msgstr ""
+msgstr "ລືມອຸປະກອນນີ້"
 
 #. TRANSLATORS: %1 is the name of the bluetooth device being paired
 #: plugins/bluetooth/DisplayPasskeyDialog.qml:35
 #: plugins/bluetooth/DisplayPinCodeDialog.qml:34
 #, qt-format
 msgid "Please enter the following PIN on %1 and press “Enter” on the keyboard:"
-msgstr ""
+msgstr "ກະລຸນາປ້ອນ PIN ຕໍ່ໄປນີ້ໃສ່ %1 ແລະ ກົດ “Enter” ຢູ່ແປ້ນພິມ:"
 
 #: plugins/bluetooth/PageComponent.qml:275
 msgid "Discoverable"
-msgstr ""
+msgstr "ສາມາດຄົ້ນຫາໄດ້"
 
 #: plugins/bluetooth/PageComponent.qml:275
 msgid "Not discoverable"
-msgstr ""
+msgstr "ບໍ່ສາມາດຄົ້ນຫາໄດ້"
 
 #: plugins/bluetooth/PageComponent.qml:283
 msgid "Paired devices:"
-msgstr ""
+msgstr "ອຸປະກອນທີ່ຈັບຄູ່ແລ້ວ:"
 
 #: plugins/bluetooth/PageComponent.qml:350
 msgid "Available devices:"
-msgstr ""
+msgstr "ອຸປະກອນທີ່ມີ:"
 
 #: plugins/bluetooth/PageComponent.qml:360
 msgid "Searching…"
-msgstr ""
+msgstr "ກຳລັງຄົ້ນຫາ…"
 
 #: plugins/bluetooth/PageComponent.qml:393
 msgid "None detected"
-msgstr "ບໍ່ພໍ້ຫຍັງ"
+msgstr "ກວດບໍ່ພົບ"
 
 #: plugins/bluetooth/ProvidePasskeyDialog.qml:36
 #: plugins/bluetooth/ProvidePinCodeDialog.qml:36
 #, qt-format
 msgid "PIN for '%1'"
-msgstr "PIN ສະເພາະ '%1'"
+msgstr "PIN ສຳລັບ '%1'"
 
 #: plugins/bluetooth/ProvidePasskeyDialog.qml:62
 #: plugins/bluetooth/ProvidePinCodeDialog.qml:63
 msgid "Pair"
-msgstr "ຄູ່"
+msgstr "ຈັບຄູ່"
 
 #: plugins/brightness/PageComponent.qml:35
 #: plugins/brightness/plugin/brightness-plugin.cpp:67
 msgid "Brightness & Display"
-msgstr ""
+msgstr "ຄວາມແຈ້ງ ແລະ ໜ້າຈໍ"
 
 #. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
 #: plugins/brightness/PageComponent.qml:35
 #: plugins/brightness/plugin/brightness-plugin.cpp:65
 #: plugin-strings.generated.js:100
 msgid "Brightness"
-msgstr ""
+msgstr "ຄວາມແຈ້ງ"
 
 #: plugins/brightness/PageComponent.qml:88
 msgid "Display brightness:"
-msgstr ""
+msgstr "ຄວາມແຈ້ງໜ້າຈໍ:"
 
 #: plugins/brightness/PageComponent.qml:126
 msgid "Adjust automatically"
-msgstr ""
+msgstr "ປັບອັດຕະໂນມັດ"
 
 #: plugins/brightness/PageComponent.qml:141
 msgid "Brightens and dims the display to suit the surroundings."
-msgstr ""
+msgstr "ເພີ່ມ ແລະ ຫຼຸດຄວາມແຈ້ງຂອງໜ້າຈໍໃຫ້ເໝາະສົມກັບສະພາບແວດລ້ອມ."
 
 #: plugins/brightness/PageComponent.qml:148
 #, fuzzy
@@ -780,16 +780,16 @@ msgstr "ສະແດງພາສາ"
 
 #: plugins/brightness/PageComponent.qml:154
 msgid "External display"
-msgstr ""
+msgstr "ໜ້າຈໍພາຍນອກ"
 
 #: plugins/brightness/PageComponent.qml:171
 msgid "Wireless display"
-msgstr ""
+msgstr "ໜ້າຈໍໄຮ້ສາຍ"
 
 #: plugins/brightness/PageComponent.qml:174
 #: plugins/hotspot/PageComponent.qml:155
 msgid "Wi-Fi is off"
-msgstr ""
+msgstr "Wi-Fi ປິດຢູ່"
 
 #: plugins/brightness/PageComponent.qml:175
 #: plugins/brightness/WifiDisplays.qml:140
@@ -800,7 +800,7 @@ msgstr "ບໍ່ພໍ້ຫຍັງ"
 
 #: plugins/brightness/WifiDisplays.qml:27
 msgid "Wireless Display"
-msgstr ""
+msgstr "ໜ້າຈໍໄຮ້ສາຍ"
 
 #: plugins/brightness/WifiDisplays.qml:112
 #, fuzzy
@@ -809,7 +809,7 @@ msgstr "ບໍ່ພໍ້ຫຍັງ"
 
 #: plugins/brightness/WifiDisplays.qml:125
 msgid "Connected display:"
-msgstr ""
+msgstr "ໜ້າຈໍທີ່ເຊື່ອມຕໍ່:"
 
 #: plugins/brightness/WifiDisplays.qml:140
 #, fuzzy
@@ -818,7 +818,7 @@ msgstr "ຖອນອອກ"
 
 #: plugins/brightness/WifiDisplays.qml:158
 msgid "Use another display:"
-msgstr ""
+msgstr "ໃຊ້ໜ້າຈໍອື່ນ:"
 
 #: plugins/brightness/WifiDisplays.qml:158
 #, fuzzy
@@ -833,16 +833,16 @@ msgstr "ຖອນອອກ"
 #: plugins/brightness/WifiDisplaysAlert.qml:34
 #, qt-format
 msgid "There was an unknown error connecting to %1."
-msgstr ""
+msgstr "ເກີດຂໍ້ຜິດພາດທີ່ບໍ່ຮູ້ຈັກໃນການເຊື່ອມຕໍ່ກັບ %1."
 
 #. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
 #: plugins/example/PageComponent.qml:28 plugin-strings.generated.js:112
 msgid "Example"
-msgstr ""
+msgstr "ຕົວຢ່າງ"
 
 #: plugins/example/PageComponent.qml:37
 msgid "Example Text"
-msgstr ""
+msgstr "ຂໍ້ຄວາມຕົວຢ່າງ"
 
 #. TRANSLATORS: This is a keyword or name for the gestures plugin which is used while searching
 #: plugins/gestures/PageComponent.qml:29 plugin-strings.generated.js:132
@@ -853,15 +853,15 @@ msgstr "ຮູບພາບ"
 
 #: plugins/gestures/PageComponent.qml:58
 msgid "Tap to wake"
-msgstr ""
+msgstr "ແຕະເພື່ອປຸກ"
 
 #: plugins/gestures/PageComponent.qml:78
 msgid "Double-tap anywhere on the screen to wake device."
-msgstr ""
+msgstr "ແຕະສອງຄັ້ງບ່ອນໃດກໍໄດ້ໃນໜ້າຈໍເພື່ອປຸກອຸປະກອນ."
 
 #: plugins/gestures/PageComponent.qml:92
 msgid "Edge drag areas width:"
-msgstr ""
+msgstr "ຄວາມກວ້າງຂອງພື້ນທີ່ລາກຂອບ:"
 
 #: plugins/gestures/PageComponent.qml:106
 #, fuzzy, qt-format
@@ -874,18 +874,19 @@ msgid ""
 "With a higher value, the swipe area at the edges to trigger an action is "
 "wider. The default value is 2."
 msgstr ""
+"ດ້ວຍຄ່າທີ່ສູງກວ່າ, ພື້ນທີ່ປັດຢູ່ຂອບເພື່ອສັ່ງການຈະກວ້າງຂຶ້ນ. ຄ່າເລີ່ມຕົ້ນແມ່ນ 2."
 
 #: plugins/hotspot/HotspotSetup.qml:61
 msgid "Change Hotspot Setup"
-msgstr ""
+msgstr "ປ່ຽນການຕັ້ງຄ່າຮອດສະປອດ"
 
 #: plugins/hotspot/HotspotSetup.qml:61
 msgid "Set Up Hotspot"
-msgstr ""
+msgstr "ຕັ້ງຄ່າຮອດສະປອດ"
 
 #: plugins/hotspot/HotspotSetup.qml:145
 msgid "Hotspot name"
-msgstr ""
+msgstr "ຊື່ຮອດສະປອດ"
 
 #: plugins/hotspot/HotspotSetup.qml:146
 #, fuzzy
@@ -894,44 +895,47 @@ msgstr "ເລືອກຄໍາສັບລະຫັດ"
 
 #: plugins/hotspot/HotspotSetup.qml:166
 msgid "Require a password (recommended)"
-msgstr ""
+msgstr "ຕ້ອງການລະຫັດຜ່ານ (ແນະນຳ)"
 
 #: plugins/hotspot/HotspotSetup.qml:197 plugins/wifi/NetworkDetails.qml:87
 #: plugins/wifi/NetworkDetailsBrief.qml:76 plugins/wifi/OtherNetwork.qml:847
 msgid "Show password"
-msgstr ""
+msgstr "ສະແດງລະຫັດຜ່ານ"
 
 #: plugins/hotspot/HotspotSetup.qml:219
 msgid "Starting the hotspot will turn on Wi-Fi."
-msgstr ""
+msgstr "ການເລີ່ມຕົ້ນຮອດສະປອດຈະເປີດ Wi-Fi."
 
 #: plugins/hotspot/HotspotSetup.qml:249
 #: plugins/security-privacy/LockSecurity.qml:383
 #: plugins/security-privacy/SimPin.qml:186
 msgid "Change"
-msgstr ""
+msgstr "ປ່ຽນ"
 
 #: plugins/hotspot/HotspotSetup.qml:250
 msgid "Start"
-msgstr ""
+msgstr "ເລີ່ມ"
 
 #. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
 #: plugins/hotspot/PageComponent.qml:33 plugins/hotspot/PageComponent.qml:85
 #: plugin-strings.generated.js:136
 msgid "Hotspot"
-msgstr ""
+msgstr "ຮອດສະປອດ"
 
 #: plugins/hotspot/PageComponent.qml:114
 msgid ""
 "When hotspot is on, other devices can use your cellular data connection over "
 "Wi-Fi. Normal data charges apply."
 msgstr ""
+"ເມື່ອຮອດສະປອດເປີດຢູ່, ອຸປະກອນອື່ນສາມາດໃຊ້ການເຊື່ອມຕໍ່ຂໍ້ມູນມືຖືຂອງທ່ານຜ່ານ Wi-Fi ໄດ້. ຄ່າບໍລິການຂໍ້ມູນປົກ"
+"ກະຕິຈະຖືກນຳໃຊ້."
 
 #: plugins/hotspot/PageComponent.qml:115
 msgid ""
 "Other devices can use your cellular data connection over the Wi-Fi network. "
 "Normal data charges apply."
 msgstr ""
+"ອຸປະກອນອື່ນສາມາດໃຊ້ການເຊື່ອມຕໍ່ຂໍ້ມູນມືຖືຂອງທ່ານຜ່ານເຄືອຂ່າຍ Wi-Fi. ຄ່າບໍລິການຂໍ້ມູນປົກກະຕິຈະຖືກນຳໃຊ້."
 
 #: plugins/hotspot/PageComponent.qml:124
 #, fuzzy
@@ -940,25 +944,25 @@ msgstr "ປ່ຽນຄໍາສັບສະຫັດພານ..."
 
 #: plugins/hotspot/PageComponent.qml:124
 msgid "Set Up Hotspot…"
-msgstr ""
+msgstr "ຕັ້ງຄ່າຮອດສະປອດ…"
 
 #: plugins/hotspot/PageComponent.qml:156
 msgid "In order to create a hotspot, you need to turn Wi-Fi on."
-msgstr ""
+msgstr "ເພື່ອສ້າງຮອດສະປອດ, ເຈົ້າຕ້ອງເປີດ Wi-Fi."
 
 #: plugins/hotspot/PageComponent.qml:160
 msgid "Turn on Wi-Fi"
-msgstr ""
+msgstr "ເປີດ Wi-Fi"
 
 #: plugins/language/DisplayLanguage.qml:51
 msgid "Display language"
-msgstr "ສະແດງພາສາ"
+msgstr "ພາສາສະແດງຜົນ"
 
 #: plugins/language/DisplayLanguage.qml:55
 #: plugins/printing/AddPrinterDetails.qml:44
 #: plugins/security-privacy/PincodePrompts.qml:22
 msgid "Back"
-msgstr ""
+msgstr "ກັບຄືນ"
 
 #: plugins/language/DisplayLanguage.qml:66
 msgid "Confirm"
@@ -967,76 +971,76 @@ msgstr "ຢືນຢັນ"
 #: plugins/language/KeyboardLayouts.qml:29
 #: plugins/language/PageComponent.qml:170
 msgid "Keyboard layouts"
-msgstr "ຮູບຮ່າງແປ້ນພິມ"
+msgstr "ຮູບແບບແປ້ນພິມ"
 
 #: plugins/language/KeyboardLayouts.qml:49
 msgid "Current layouts:"
-msgstr "ຮູບເເບບປະຈຸບັນ"
+msgstr "ຮູບແບບປັດຈຸບັນ:"
 
 #: plugins/language/KeyboardLayouts.qml:49
 msgid "All layouts available:"
-msgstr "ທຸກໆຮູບເເບບທີ່ມີ:"
+msgstr "ຮູບແບບທີ່ມີທັງໝົດ:"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #: plugins/language/PageComponent.qml:37 plugin-strings.generated.js:144
 msgid "Language & Text"
-msgstr "ພາສາ ເເລະ ບົດຄວາມ"
+msgstr "ພາສາ ແລະ ຂໍ້ຄວາມ"
 
 #: plugins/language/PageComponent.qml:141
 msgid "Display language…"
-msgstr ""
+msgstr "ພາສາສະແດງຜົນ…"
 
 #: plugins/language/PageComponent.qml:157
 msgid "Enable on-screen keyboard"
-msgstr ""
+msgstr "ເປີດໃຊ້ແປ້ນພິມໃນໜ້າຈໍ"
 
 #: plugins/language/PageComponent.qml:169
 msgid "On-screen keyboard"
-msgstr ""
+msgstr "ແປ້ນພິມໃນໜ້າຈໍ"
 
 #: plugins/language/PageComponent.qml:180
 msgid "External keyboard"
-msgstr ""
+msgstr "ແປ້ນພິມພາຍນອກ"
 
 #: plugins/language/PageComponent.qml:191
 msgid "Ambiance"
-msgstr ""
+msgstr "Ambiance"
 
 #: plugins/language/PageComponent.qml:192
 msgid "Suru Dark"
-msgstr ""
+msgstr "Suru Dark"
 
 #: plugins/language/PageComponent.qml:193
 msgid "Suru Black"
-msgstr ""
+msgstr "Suru Black"
 
 #: plugins/language/PageComponent.qml:194
 msgid "Just White"
-msgstr ""
+msgstr "ສີຂາວລ້ວນ"
 
 #: plugins/language/PageComponent.qml:195
 msgid "Just Black"
-msgstr ""
+msgstr "ສີດຳລ້ວນ"
 
 #: plugins/language/PageComponent.qml:196
 msgid "Just Grey"
-msgstr ""
+msgstr "ສີເທົາລ້ວນ"
 
 #: plugins/language/PageComponent.qml:197
 msgid "Bordered White"
-msgstr ""
+msgstr "ສີຂາວມີຂອບ"
 
 #: plugins/language/PageComponent.qml:198
 msgid "Bordered Black"
-msgstr ""
+msgstr "ສີດຳມີຂອບ"
 
 #: plugins/language/PageComponent.qml:199
 msgid "Bordered Grey"
-msgstr ""
+msgstr "ສີເທົາມີຂອບ"
 
 #: plugins/language/PageComponent.qml:202
 msgid "On-screen keyboard theme"
-msgstr ""
+msgstr "ຫົວຂໍ້ແປ້ນພິມໃນໜ້າຈໍ"
 
 #: plugins/language/PageComponent.qml:203
 #, fuzzy
@@ -1047,43 +1051,43 @@ msgstr "ເເປ້ນພີມ"
 #: plugins/language/PageComponent.qml:225 plugins/language/SpellChecking.qml:29
 #: plugins/language/SpellChecking.qml:45
 msgid "Spell checking"
-msgstr "ການກວດສອບສະກົດ"
+msgstr "ການກວດການສະກົດຄຳ"
 
 #: plugins/language/PageComponent.qml:236
 msgid "Auto correction"
-msgstr ""
+msgstr "ແກ້ໄຂອັດຕະໂນມັດ"
 
 #: plugins/language/PageComponent.qml:247
 msgid "Word suggestions"
-msgstr ""
+msgstr "ການແນະນຳຄຳສັບ"
 
 #: plugins/language/PageComponent.qml:261
 msgid "Auto capitalization"
-msgstr "ການປັບອັກສອນອັດຕະໂນມັດ"
+msgstr "ໂຕພິມໃຫຍ່ອັດຕະໂນມັດ"
 
 #: plugins/language/PageComponent.qml:272
 msgid "Turns on Shift to capitalize the first letter of each sentence."
-msgstr "ກົດ Shift ເພື່ອປັບອັກສອນຕົວທໍາອິດໃຫ້ໃຫຍ່ຂອງແຕ່ລະປະໂຫຍກ."
+msgstr "ເປີດ Shift ເພື່ອເຮັດໃຫ້ຕົວອັກສອນທຳອິດຂອງແຕ່ລະປະໂຫຍກເປັນໂຕພິມໃຫຍ່."
 
 #: plugins/language/PageComponent.qml:279
 msgid "Auto punctuation"
-msgstr ""
+msgstr "ເຄື່ອງໝາຍວັກຕອນອັດຕະໂນມັດ"
 
 #: plugins/language/PageComponent.qml:291
 msgid "Inserts a period when you tap Space twice."
-msgstr ""
+msgstr "ໃສ່ເຄື່ອງໝາຍຈຸດ (.) ເມື່ອເຈົ້າແຕະ Space ສອງຄັ້ງ."
 
 #: plugins/language/PageComponent.qml:298
 msgid "Key magnifier"
-msgstr ""
+msgstr "ແວ່ນຂະຫຍາຍປຸ່ມ"
 
 #: plugins/language/PageComponent.qml:309 plugins/sound/PageComponent.qml:330
 msgid "Keyboard sound"
-msgstr ""
+msgstr "ສຽງແປ້ນພິມ"
 
 #: plugins/language/PageComponent.qml:320
 msgid "Keyboard vibration"
-msgstr ""
+msgstr "ການສັ່ນຂອງແປ້ນພິມ"
 
 #: plugins/language/PageComponent.qml:331
 #, fuzzy
@@ -1092,101 +1096,101 @@ msgstr "ຮູບຮ່າງແປ້ນພິມ"
 
 #: plugins/language/PageHardwareKeyboard.qml:33
 msgid "Hardware keyboard"
-msgstr ""
+msgstr "ແປ້ນພິມຮາດແວ"
 
 #: plugins/language/PageHardwareKeyboard.qml:63
 msgid "Layouts and other sources"
-msgstr ""
+msgstr "ຮູບແບບ ແລະ ແຫຼ່ງອື່ນໆ"
 
 #: plugins/language/RebootNecessary.qml:34
 msgid "The device needs to restart for changes to take effect."
-msgstr ""
+msgstr "ອຸປະກອນຕ້ອງເລີ່ມຄືນໃໝ່ເພື່ອໃຫ້ການປ່ຽນແປງມີຜົນ."
 
 #: plugins/language/RebootNecessary.qml:38
 msgid "Restart Now"
-msgstr ""
+msgstr "ເລີ່ມຄືນໃໝ່ດຽວນີ້"
 
 #: plugins/language/SpellChecking.qml:64
 msgid "Current spelling languages:"
-msgstr "ປະຈຸບັນການສະກົດພາສາທັງຫມົດ:"
+msgstr "ພາສາສະກົດຄຳປັດຈຸບັນ:"
 
 #: plugins/language/SpellChecking.qml:65
 msgid "All languages available:"
-msgstr "ພາສາທັງຫມົດມີ:"
+msgstr "ພາສາທີ່ມີທັງໝົດ:"
 
 #. TRANSLATORS: This is a keyword or name for the launcher plugin which is used while searching
 #: plugins/launcher/PageComponent.qml:32 plugin-strings.generated.js:170
 msgid "Desktop & Launcher"
-msgstr ""
+msgstr "ເດັສທັອບ & ຕົວເປີດ"
 
 #: plugins/launcher/PageComponent.qml:67
 msgid "On desktop mode:"
-msgstr ""
+msgstr "ໃນໂໝດເດັສທັອບ:"
 
 #: plugins/launcher/PageComponent.qml:75
 msgid "Enable workspaces"
-msgstr ""
+msgstr "ເປີດໃຊ້ພື້ນທີ່ເຮັດວຽກ"
 
 #: plugins/launcher/PageComponent.qml:76
 msgid "Support for multiple virtual workspaces"
-msgstr ""
+msgstr "ຮອງຮັບພື້ນທີ່ເຮັດວຽກສະເໝືອນຫຼາຍອັນ"
 
 #: plugins/launcher/PageComponent.qml:90
 msgid "Always show the launcher"
-msgstr ""
+msgstr "ສະແດງຕົວເປີດສະເໝີ"
 
 #: plugins/launcher/PageComponent.qml:91
 msgid "Videos and full-screen games may hide it temporarily."
-msgstr ""
+msgstr "ວິດີໂອ ແລະ ເກມເຕັມໜ້າຈໍອາດຈະເຊື່ອງມັນໄວ້ຊົ່ວຄາວ."
 
 #: plugins/launcher/PageComponent.qml:108
 msgid "Icon size:"
-msgstr ""
+msgstr "ຂະໜາດໄອຄອນ:"
 
 #: plugins/launcher/PageComponent.qml:163 plugins/reset/PageComponent.qml:76
 #: plugins/reset/ResetLauncherHome.qml:44
 msgid "Reset Launcher"
-msgstr ""
+msgstr "ຣີເຊັດຕົວເປີດ"
 
 #: plugins/mouse/Connected.qml:62 plugins/mouse/Connected.qml:228
 msgid "Cursor speed:"
-msgstr ""
+msgstr "ຄວາມໄວເຄີເຊີ:"
 
 #: plugins/mouse/Connected.qml:98
 msgid "Wheel scrolling speed:"
-msgstr ""
+msgstr "ຄວາມໄວການເລື່ອນລໍ້:"
 
 #: plugins/mouse/Connected.qml:134 plugins/mouse/Connected.qml:301
 msgid "Double-click speed:"
-msgstr ""
+msgstr "ຄວາມໄວການຄລິກສອງຄັ້ງ:"
 
 #: plugins/mouse/Connected.qml:168 plugins/mouse/Connected.qml:335
 msgid "Test double-click:"
-msgstr ""
+msgstr "ທົດສອບການຄລິກສອງຄັ້ງ:"
 
 #: plugins/mouse/Connected.qml:214
 msgid "Touchpad"
-msgstr ""
+msgstr "ທັດແພັດ"
 
 #: plugins/mouse/Connected.qml:264
 msgid "Finger scrolling speed:"
-msgstr ""
+msgstr "ຄວາມໄວການເລື່ອນນິ້ວ:"
 
 #: plugins/mouse/Connected.qml:389
 msgid "Tap to click"
-msgstr ""
+msgstr "ແຕະເພື່ອຄລິກ"
 
 #: plugins/mouse/Connected.qml:403
 msgid "Scroll with two fingers"
-msgstr ""
+msgstr "ເລື່ອນດ້ວຍສອງນິ້ວ"
 
 #: plugins/mouse/Connected.qml:410
 msgid "Ignore touchpad when:"
-msgstr ""
+msgstr "ບໍ່ສົນໃຈທັດແພັດເມື່ອ:"
 
 #: plugins/mouse/Connected.qml:432
 msgid "Typing"
-msgstr ""
+msgstr "ກຳລັງພິມ"
 
 #: plugins/mouse/Connected.qml:446
 #, fuzzy
@@ -1199,49 +1203,53 @@ msgid ""
 "Bluetooth device isn’t detected, make sure it is turned on and its batteries "
 "are charged."
 msgstr ""
+"ເຊື່ອມຕໍ່ເມົາສ໌ ຫຼື ທັດແພັດ ຜ່ານ USB ຫຼື ໃຊ້ອຸປະກອນ Bluetooth. ຖ້າກວດບໍ່ພົບອຸປະກອນ Bluetooth, ໃຫ້ແ"
+"ນ່ໃຈວ່າມັນເປີດຢູ່ ແລະ ແບັດເຕີຣີຖືກສາກແລ້ວ."
 
 #: plugins/mouse/None.qml:36
 msgid ""
 "You need to use a Bluetooth mouse or touchpad with this display. Make sure "
 "it is close to the device and its batteries are charged."
 msgstr ""
+"ເຈົ້າຕ້ອງໃຊ້ເມົາສ໌ ຫຼື ທັດແພັດ Bluetooth ກັບໜ້າຈໍນີ້. ໃຫ້ແນ່ໃຈວ່າມັນຢູ່ໃກ້ກັບອຸປະກອນ ແລະ ແບັດເຕີຣີຖືກສາກແ"
+"ລ້ວ."
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
 #: plugins/mouse/PageComponent.qml:29 plugin-strings.generated.js:176
 msgid "Mouse & Touchpad"
-msgstr ""
+msgstr "ເມົາສ໌ & ທັດແພັດ"
 
 #: plugins/mouse/PrimaryButtonSelector.qml:42
 msgid "Primary button:"
-msgstr ""
+msgstr "ປຸ່ມຫຼັກ:"
 
 #: plugins/mouse/PrimaryButtonSelector.qml:72
 msgid "Left"
-msgstr ""
+msgstr "ຊ້າຍ"
 
 #: plugins/mouse/PrimaryButtonSelector.qml:89
 msgid "Right"
-msgstr ""
+msgstr "ຂວາ"
 
 #: plugins/mouse/TapArea.qml:38
 msgid "Not fast enough"
-msgstr ""
+msgstr "ໄວບໍ່ພໍ"
 
 #: plugins/mouse/TapArea.qml:77
 msgid "Double-clicked"
-msgstr ""
+msgstr "ຄລິກສອງຄັ້ງແລ້ວ"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugins/nfc/PageComponent.qml:29 plugins/nfc/PageComponent.qml:47
 #: plugin-strings.generated.js:190
 msgid "NFC"
-msgstr ""
+msgstr "NFC"
 
 #: plugins/notifications/CellBroadcast.qml:30
 #: plugins/notifications/CellBroadcast.qml:47
 #: plugins/notifications/PageComponent.qml:80
 msgid "Emergency Broadcast"
-msgstr ""
+msgstr "ການກະຈາຍສຽງສຸກເສີນ"
 
 #: plugins/notifications/CellBroadcast.qml:125
 #, fuzzy
@@ -1251,98 +1259,98 @@ msgstr "ທຸກໆຮູບເເບບທີ່ມີ:"
 
 #: plugins/notifications/CellBroadcast.qml:157
 msgid "Cell Broadcast Enabled"
-msgstr ""
+msgstr "ເປີດໃຊ້ Cell Broadcast ແລ້ວ"
 
 #: plugins/notifications/CellBroadcast.qml:157
 msgid "Cell Broadcast Disabled"
-msgstr ""
+msgstr "ປິດໃຊ້ Cell Broadcast ແລ້ວ"
 
 #: plugins/notifications/CellBroadcast.qml:167
 msgid "Alerts:"
-msgstr ""
+msgstr "ການແຈ້ງເຕືອນ:"
 
 #: plugins/notifications/CellBroadcast.qml:173
 msgid "Receive emergency notifications"
-msgstr ""
+msgstr "ຮັບການແຈ້ງເຕືອນສຸກເສີນ"
 
 #: plugins/notifications/CellBroadcast.qml:186
 msgid "Extreme threats"
-msgstr ""
+msgstr "ໄພຂົ່ມຂູ່ຮ້າຍແຮງ"
 
 #: plugins/notifications/CellBroadcast.qml:187
 msgid "Extreme threats to life and property"
-msgstr ""
+msgstr "ໄພຂົ່ມຂູ່ຮ້າຍແຮງຕໍ່ຊີວິດ ແລະ ຊັບສິນ"
 
 #: plugins/notifications/CellBroadcast.qml:200
 msgid "Severe threats"
-msgstr ""
+msgstr "ໄພຂົ່ມຂູ່ຮຸນແຮງ"
 
 #: plugins/notifications/CellBroadcast.qml:201
 msgid "Severe threats to life and property"
-msgstr ""
+msgstr "ໄພຂົ່ມຂູ່ຮຸນແຮງຕໍ່ຊີວິດ ແລະ ຊັບສິນ"
 
 #: plugins/notifications/CellBroadcast.qml:214
 msgid "AMBER Alerts"
-msgstr ""
+msgstr "ແຈ້ງເຕືອນ AMBER"
 
 #: plugins/notifications/CellBroadcast.qml:215
 msgid "Child abduction emergency bulletins"
-msgstr ""
+msgstr "ຂ່າວດ່ວນເຫດການລັກພາຕົວເດັກ"
 
 #: plugins/notifications/CellBroadcast.qml:228
 msgid "Public safety messages"
-msgstr ""
+msgstr "ຂໍ້ຄວາມຄວາມປອດໄພສາທາລະນະ"
 
 #: plugins/notifications/CellBroadcast.qml:229
 msgid "Recommended actions to save life and property"
-msgstr ""
+msgstr "ການກະທຳທີ່ແນະນຳເພື່ອຮັກສາຊີວິດ ແລະ ຊັບສິນ"
 
 #: plugins/notifications/CellBroadcast.qml:242
 msgid "Tests"
-msgstr ""
+msgstr "ການທົດສອບ"
 
 #: plugins/notifications/CellBroadcast.qml:243
 msgid "Tests alerts"
-msgstr ""
+msgstr "ແຈ້ງເຕືອນການທົດສອບ"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugins/notifications/ClickAppNotifications.qml:62
 #: plugins/notifications/PageComponent.qml:30 plugin-strings.generated.js:200
 msgid "Notifications"
-msgstr ""
+msgstr "ການແຈ້ງເຕືອນ"
 
 #: plugins/notifications/ClickAppNotifications.qml:81
 msgid "Let this app alert me using:"
-msgstr ""
+msgstr "ໃຫ້ແອັບນີ້ແຈ້ງເຕືອນຂ້ອຍໂດຍໃຊ້:"
 
 #: plugins/notifications/ClickAppNotifications.qml:91
 #: plugins/notifications/PageComponent.qml:215
 msgid "Sounds"
-msgstr ""
+msgstr "ສຽງ"
 
 #: plugins/notifications/ClickAppNotifications.qml:114
 #: plugins/notifications/PageComponent.qml:218
 msgid "Vibrations"
-msgstr ""
+msgstr "ການສັ່ນ"
 
 #: plugins/notifications/ClickAppNotifications.qml:137
 msgid "Notification Bubbles"
-msgstr ""
+msgstr "ຟອງການແຈ້ງເຕືອນ"
 
 #: plugins/notifications/ClickAppNotifications.qml:160
 #: plugins/notifications/PageComponent.qml:224
 msgid "Notification List"
-msgstr ""
+msgstr "ລາຍການແຈ້ງເຕືອນ"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
 #: plugins/notifications/ClickAppsSoundsNotify.qml:30
 #: plugins/sound/PageComponent.qml:39 plugin-strings.generated.js:298
 msgid "Sound"
-msgstr ""
+msgstr "ສຽງ"
 
 #: plugins/notifications/ClickAppsSoundsNotify.qml:44
 msgid "Apps that notify with sound:"
-msgstr ""
+msgstr "ແອັບທີ່ແຈ້ງເຕືອນດ້ວຍສຽງ:"
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:30
 #, fuzzy
@@ -1351,19 +1359,19 @@ msgstr "ສະຖານທີ່"
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:50
 msgid "When in Silent mode:"
-msgstr ""
+msgstr "ເມື່ອຢູ່ໃນໂໝດງຽບ:"
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:69
 msgid "Vibrate as normal"
-msgstr ""
+msgstr "ສັ່ນຕາມປົກກະຕິ"
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:70
 msgid "Don't vibrate"
-msgstr ""
+msgstr "ບໍ່ສັ່ນ"
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:85
 msgid "Apps that notify with vibrations:"
-msgstr ""
+msgstr "ແອັບທີ່ແຈ້ງເຕືອນດ້ວຍການສັ່ນ:"
 
 #: plugins/notifications/PageComponent.qml:91
 #: plugins/notifications/PageComponent.qml:181
@@ -1376,14 +1384,15 @@ msgid ""
 "Apps can alert you using sounds, vibrations, notification bubbles and the "
 "Notification list."
 msgstr ""
+"ແອັບສາມາດແຈ້ງເຕືອນເຈົ້າໄດ້ໂດຍໃຊ້ສຽງ, ການສັ່ນ, ຟອງການແຈ້ງເຕືອນ ແລະ ລາຍການແຈ້ງເຕືອນ."
 
 #: plugins/notifications/PageComponent.qml:129
 msgid "Apps that notify with sound"
-msgstr ""
+msgstr "ແອັບທີ່ແຈ້ງເຕືອນດ້ວຍສຽງ"
 
 #: plugins/notifications/PageComponent.qml:155
 msgid "Apps that notify with vibration"
-msgstr ""
+msgstr "ແອັບທີ່ແຈ້ງເຕືອນດ້ວຍການສັ່ນ"
 
 #: plugins/notifications/PageComponent.qml:210
 #, fuzzy
@@ -1392,7 +1401,7 @@ msgstr "ການປັບອັກສອນອັດຕະໂນມັດ"
 
 #: plugins/notifications/PageComponent.qml:221
 msgid "Bubbles"
-msgstr ""
+msgstr "ຟອງ"
 
 #: plugins/printing/AddPrinter.qml:34 plugins/printing/AddPrinterDetails.qml:54
 #: plugins/printing/PageComponent.qml:38
@@ -1402,7 +1411,7 @@ msgstr "ເຄື່ອງພິມ"
 
 #: plugins/printing/AddPrinter.qml:65
 msgid "Enter URI"
-msgstr ""
+msgstr "ປ້ອນ URI"
 
 #: plugins/printing/AddPrinter.qml:78
 #, fuzzy
@@ -1411,11 +1420,11 @@ msgstr "ບໍລິການ %1"
 
 #: plugins/printing/AddPrinter.qml:133
 msgid "No devices found."
-msgstr ""
+msgstr "ບໍ່ພົບອຸປະກອນ."
 
 #: plugins/printing/AddPrinterDetails.qml:37
 msgid "Describe printer"
-msgstr ""
+msgstr "ອະທິບາຍເຄື່ອງພິມ"
 
 #: plugins/printing/AddPrinterDetails.qml:137
 #, fuzzy
@@ -1436,12 +1445,12 @@ msgstr "ເຄື່ອງພິມ"
 #: plugins/printing/printer-sub-pages/GeneralSettings.qml:32
 #: plugins/printing/printer-sub-pages/Status.qml:66
 msgid "Description"
-msgstr ""
+msgstr "ຄຳອະທິບາຍ"
 
 #: plugins/printing/AddPrinterDetails.qml:204
 #: plugins/printing/AddPrinterDetails.qml:211
 msgid "Optional"
-msgstr ""
+msgstr "ທາງເລືອກ"
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
@@ -1452,7 +1461,7 @@ msgstr "ສະຖານທີ່"
 
 #: plugins/printing/AddPrinterDetails.qml:219
 msgid "Driver"
-msgstr ""
+msgstr "ໄດຣເວີ"
 
 #: plugins/printing/AddPrinterDetails.qml:225
 #, fuzzy
@@ -1461,19 +1470,19 @@ msgstr "ເລືອກຜູ້ໃຫ້ບໍລິການ:"
 
 #: plugins/printing/AddPrinterDetails.qml:227
 msgid "Select printer from database"
-msgstr ""
+msgstr "ເລືອກເຄື່ອງພິມຈາກຖານຂໍ້ມູນ"
 
 #: plugins/printing/AddPrinterDetails.qml:228
 msgid "Provide PPD file"
-msgstr ""
+msgstr "ໃຫ້ໄຟລ໌ PPD"
 
 #: plugins/printing/AddPrinterDetails.qml:235
 msgid "Filter drivers"
-msgstr ""
+msgstr "ກັ່ນຕອງໄດຣເວີ"
 
 #: plugins/printing/AddPrinterDetails.qml:304
 msgid "PPD file"
-msgstr ""
+msgstr "ໄຟລ໌ PPD"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugins/printing/PageComponent.qml:32 plugin-strings.generated.js:236
@@ -1483,33 +1492,32 @@ msgstr "ເຄື່ອງພິມ"
 
 #: plugins/printing/PageComponent.qml:45
 msgid "Manager Printer Jobs"
-msgstr ""
+msgstr "ຈັດການວຽກເຄື່ອງພິມ"
 
 #: plugins/printing/PageComponent.qml:106
 msgid "Default printer"
-msgstr ""
+msgstr "ເຄື່ອງພິມເລີ່ມຕົ້ນ"
 
 #: plugins/printing/PageComponent.qml:107
 msgid "Configured printers"
-msgstr ""
+msgstr "ເຄື່ອງພິມທີ່ຕັ້ງຄ່າແລ້ວ"
 
 #: plugins/printing/PageComponent.qml:115
 msgid "Discovered printers"
-msgstr ""
+msgstr "ເຄື່ອງພິມທີ່ຄົ້ນພົບ"
 
 #: plugins/printing/PageComponent.qml:136
-#, fuzzy
 msgid "Delete"
-msgstr "Delete"
+msgstr "ລຶບ"
 
 #: plugins/printing/PageComponent.qml:149
 #: plugins/printing/printer-sub-pages/Policies.qml:50
 msgid "Set as Default"
-msgstr ""
+msgstr "ຕັ້ງເປັນຄ່າເລີ່ມຕົ້ນ"
 
 #: plugins/printing/PageComponent.qml:190
 msgid "There are no printers configured yet."
-msgstr ""
+msgstr "ຍັງບໍ່ມີເຄື່ອງພິມທີ່ຕັ້ງຄ່າເທື່ອ."
 
 #: plugins/printing/Printer.qml:42
 #, fuzzy
@@ -1523,35 +1531,35 @@ msgstr "ປັບທຸກລະບົບຕັ້ງຂ່າ"
 
 #: plugins/printing/Printer.qml:44
 msgid "Policies"
-msgstr ""
+msgstr "ນະໂຍບາຍ"
 
 #: plugins/printing/Printer.qml:47
 msgid "Copies and pages"
-msgstr ""
+msgstr "ສຳເນົາ ແລະ ໜ້າ"
 
 #: plugins/printing/PrinterConnection.qml:67
 msgid "Host"
-msgstr ""
+msgstr "ໂຮສຕ໌"
 
 #: plugins/printing/printer-sub-pages/CopiesAndPages.qml:26
 msgid "Copies"
-msgstr ""
+msgstr "ຈຳນວນສຳເນົາ"
 
 #: plugins/printing/printer-sub-pages/CopiesAndPages.qml:46
 msgid "Paper size"
-msgstr ""
+msgstr "ຂະໜາດເຈ້ຍ"
 
 #: plugins/printing/printer-sub-pages/GeneralSettings.qml:43
 msgid "Duplex"
-msgstr ""
+msgstr "ພິມສອງໜ້າ"
 
 #: plugins/printing/printer-sub-pages/GeneralSettings.qml:59
 msgid "Color model"
-msgstr ""
+msgstr "ຮູບແບບສີ"
 
 #: plugins/printing/printer-sub-pages/GeneralSettings.qml:75
 msgid "Quality"
-msgstr ""
+msgstr "ຄຸນນະພາບ"
 
 #: plugins/printing/printer-sub-pages/Policies.qml:27
 #, fuzzy
@@ -1560,54 +1568,54 @@ msgstr "ເເທບເລດທ໌"
 
 #: plugins/printing/printer-sub-pages/Policies.qml:46
 msgid "Default"
-msgstr ""
+msgstr "ຄ່າເລີ່ມຕົ້ນ"
 
 #: plugins/printing/printer-sub-pages/Policies.qml:47
 msgid "This is the default printer."
-msgstr ""
+msgstr "ນີ້ແມ່ນເຄື່ອງພິມເລີ່ມຕົ້ນ."
 
 #: plugins/printing/printer-sub-pages/Policies.qml:60
 msgid "Accepting jobs"
-msgstr ""
+msgstr "ຮັບວຽກພິມ"
 
 #: plugins/printing/printer-sub-pages/Policies.qml:69
 msgid "Shared"
-msgstr ""
+msgstr "ແບ່ງປັນ"
 
 #: plugins/printing/printer-sub-pages/Status.qml:30
 msgid "Idle"
-msgstr ""
+msgstr "ວ່າງ"
 
 #: plugins/printing/printer-sub-pages/Status.qml:32
 msgid "Aborted"
-msgstr ""
+msgstr "ຍົກເລີກແລ້ວ"
 
 #: plugins/printing/printer-sub-pages/Status.qml:34
 msgid "Active"
-msgstr ""
+msgstr "ກຳລັງເຮັດວຽກ"
 
 #: plugins/printing/printer-sub-pages/Status.qml:36
 msgid "Stopped"
-msgstr ""
+msgstr "ຢຸດແລ້ວ"
 
 #. TRANSLATORS: %1 is the overall state of the printer, %2 is a more
 #. detailed message from the printer itself.
 #: plugins/printing/printer-sub-pages/Status.qml:40
 #, qt-format
 msgid "%1 — %2"
-msgstr ""
+msgstr "%1 — %2"
 
 #: plugins/printing/printer-sub-pages/Status.qml:43
 msgid "No messages"
-msgstr ""
+msgstr "ບໍ່ມີຂໍ້ຄວາມ"
 
 #: plugins/printing/printer-sub-pages/Status.qml:48
 msgid "Jobs"
-msgstr ""
+msgstr "ວຽກ"
 
 #: plugins/printing/printer-sub-pages/Status.qml:53
 msgid "Manage Print Jobs"
-msgstr ""
+msgstr "ຈັດການວຽກພິມ"
 
 #: plugins/printing/printer-sub-pages/Status.qml:84
 #, fuzzy
@@ -1616,11 +1624,11 @@ msgstr "ໂມເດັມ"
 
 #: plugins/printing/printer-sub-pages/Status.qml:85
 msgid "Local Raw Printer"
-msgstr ""
+msgstr "Local Raw Printer"
 
 #: plugins/printing/printer-sub-pages/Status.qml:88
 msgid "Print test page"
-msgstr ""
+msgstr "ພິມໜ້າທົດສອບ"
 
 #: plugins/reset/EraseEverything.qml:41 plugins/reset/PageComponent.qml:116
 #, fuzzy
@@ -1632,7 +1640,7 @@ msgstr ""
 
 #: plugins/reset/EraseEverything.qml:44
 msgid "Erase & Reset Everything"
-msgstr ""
+msgstr "ລຶບ & ຣີເຊັດທຸກຢ່າງ"
 
 #: plugins/reset/PageComponent.qml:35
 #, fuzzy
@@ -1641,138 +1649,146 @@ msgstr "ປັບໂທລະສັບ"
 
 #: plugins/reset/PageComponent.qml:84 plugins/reset/ResetLauncherHome.qml:40
 msgid "The Launcher will be returned to its original contents."
-msgstr ""
+msgstr "ຕົວເປີດຈະຖືກຄືນຄ່າເປັນເນື້ອຫາເດີມ."
 
 #: plugins/reset/PageComponent.qml:92
 msgid "Reset all system settings…"
-msgstr "ປັບທຸກສິ່ງທຸກຢ່າງຂອງລະບົບຕັ້ງຄ່າ"
+msgstr "ຣີເຊັດການຕັ້ງຄ່າລະບົບທັງໝົດ…"
 
 #: plugins/reset/PageComponent.qml:101 plugins/reset/ResetAllSettings.qml:29
 msgid ""
 "The contents and layout of the launcher, and the filters in the home screen "
 "will be returned to their original settings."
 msgstr ""
-"ເນື້ອໃນ ແລະ ຮູບຮ່າງຂອງຕົວເລີ່ມ, ແລະການກັ່ນຕອງໃນຫນ້າຈໍຫຼັກຈະໄດ້ຮັບການກັບຄືນໄປຕັ້ງຕົ້ນສະບັບຂອງເຂົາເຈົ້າ."
+"ເນື້ອຫາ ແລະ ຮູບແບບຂອງຕົວເປີດ, ແລະ ຕົວອງໃນໜ້າຈໍຫຼັກ ຈະຖືກຄືນຄ່າເປັນການຕັ້ງຄ່າເດີມ."
 
 #: plugins/reset/PageComponent.qml:108
 msgid "Erase & Reset All"
-msgstr ""
+msgstr "ລຶບ & ຣີເຊັດທັງໝົດ"
 
 #: plugins/reset/ResetAllSettings.qml:31
 msgid "Reset all system settings"
-msgstr "ປັບທຸກລະບົບຕັ້ງຂ່າ"
+msgstr "ຣີເຊັດການຕັ້ງຄ່າລະບົບທັງໝົດ"
 
 #: plugins/security-privacy/AppAccess.qml:29
 #: plugins/security-privacy/PageComponent.qml:222
 msgid "App permissions"
-msgstr ""
+msgstr "ການອະນຸຍາດແອັບ"
 
 #: plugins/security-privacy/AppAccess.qml:69
 msgid "Apps that you have granted access to:"
-msgstr ""
+msgstr "ແອັບທີ່ເຈົ້າໄດ້ອະນຸຍາດໃຫ້ເຂົ້າເຖິງ:"
 
 #: plugins/security-privacy/AppAccess.qml:102
 #, qt-format
 msgid "%1/%2"
-msgstr ""
+msgstr "%1/%2"
 
 #: plugins/security-privacy/AppAccess.qml:103
 msgid "0"
-msgstr ""
+msgstr "0"
 
 #: plugins/security-privacy/AppAccess.qml:118
 msgid "Apps may also request access to online accounts."
-msgstr ""
+msgstr "ແອັບອາດຈະຂໍການເຂົ້າເຖິງບັນຊີອອນໄລນ໌."
 
 #: plugins/security-privacy/AppAccess.qml:123
 msgid "Online Accounts…"
-msgstr ""
+msgstr "ບັນຊີອອນໄລນ໌…"
 
 #: plugins/security-privacy/Encryption.qml:33
 #: plugins/security-privacy/PageComponent.qml:157
 msgid "Encryption (Experimental)"
-msgstr ""
+msgstr "ການເຂົ້າລະຫັດ (ທົດລອງ)"
 
 #: plugins/security-privacy/Encryption.qml:57
 msgid "Setup failed, please try again later."
-msgstr ""
+msgstr "ການຕັ້ງຄ່າລົ້ມເຫຼວ, ກະລຸນາລອງໃໝ່ພາຍຫຼັງ."
 
 #: plugins/security-privacy/Encryption.qml:59
 msgid ""
 "Storage is low. Please make available space by removing unnecessary files "
 "and try again."
 msgstr ""
+"ພື້ນທີ່ຈັດເກັບຕ່ຳ. ກະລຸນາເຮັດໃຫ້ມີພື້ນທີ່ວ່າງໂດຍການລຶບໄຟລ໌ທີ່ບໍ່ຈຳເປັນ ແລ້ວລອງໃໝ່."
 
 #: plugins/security-privacy/Encryption.qml:61
 msgid "Encryption failed. Please try again later."
-msgstr ""
+msgstr "ການເຂົ້າລະຫັດລົ້ມເຫຼວ. ກະລຸນາລອງໃໝ່ພາຍຫຼັງ."
 
 #: plugins/security-privacy/Encryption.qml:63
 msgid ""
 "Migration failed. Please make available space by removing old files and try "
 "again."
 msgstr ""
+"ການຍ້າຍຂໍ້ມູນລົ້ມເຫຼວ. ກະລຸນາເຮັດໃຫ້ມີພື້ນທີ່ວ່າງໂດຍການລຶບໄຟລ໌ເກົ່າ ແລ້ວລອງໃໝ່."
 
 #: plugins/security-privacy/Encryption.qml:65
 msgid ""
 "Disabling autologin failed. Please report this incident to the developers."
 msgstr ""
+"ການປິດການເຂົ້າລະບົບອັດຕະໂນມັດລົ້ມເຫຼວ. ກະລຸນາລາຍງານເຫດການນີ້ໃຫ້ນັກພັດທະນາ."
 
 #: plugins/security-privacy/Encryption.qml:67
 msgid ""
 "Cleanup failed. This might indicate that migration has succeeded. Please "
 "reboot the device."
 msgstr ""
+"ການທຳຄວາມສະອາດລົ້ມເຫຼວ. ນີ້ອາດຈະສະແດງວ່າການຍ້າຍຂໍ້ມູນສຳເລັດແລ້ວ. ກະລຸນາຣີບູດອຸປະກອນ."
 
 #: plugins/security-privacy/Encryption.qml:69
 msgid "Ending phase failed. Please reboot the device manually."
-msgstr ""
+msgstr "ໄລຍະສິ້ນສຸດລົ້ມເຫຼວ. ກະລຸນາຣີບູດອຸປະກອນດ້ວຍຕົນເອງ."
 
 #: plugins/security-privacy/Encryption.qml:72 plugins/wifi/Common.qml:36
 msgid "Unknown error"
-msgstr ""
+msgstr "ຂໍ້ຜິດພາດທີ່ບໍ່ຮູ້ຈັກ"
 
 #: plugins/security-privacy/Encryption.qml:82
 msgid "Error"
-msgstr ""
+msgstr "ຂໍ້ຜິດພາດ"
 
 #: plugins/security-privacy/Encryption.qml:98
 msgid "Encryption"
-msgstr ""
+msgstr "ການເຂົ້າລະຫັດ"
 
 #: plugins/security-privacy/Encryption.qml:99
 msgid "Encrypting device, please don't close this window."
-msgstr ""
+msgstr "ກຳລັງເຂົ້າລະຫັດອຸປະກອນ, ກະລຸນາຢ່າປິດໜ້າຕ່າງນີ້."
 
 #: plugins/security-privacy/Encryption.qml:100
 msgid "Please enter your PIN or password to continue"
-msgstr ""
+msgstr "ກະລຸນາປ້ອນ PIN ຫຼື ລະຫັດຜ່ານຂອງທ່ານເພື່ອດຳເນີນການຕໍ່"
 
 #: plugins/security-privacy/Encryption.qml:124
 msgid "PIN or password"
-msgstr ""
+msgstr "PIN ຫຼື ລະຫັດຜ່ານ"
 
 #: plugins/security-privacy/Encryption.qml:182
 msgid "About encryption on your device:"
-msgstr ""
+msgstr "ກ່ຽວກັບການເຂົ້າລະຫັດລັບໃນອຸປະກອນຂອງທ່ານ:"
 
 #: plugins/security-privacy/Encryption.qml:187
 msgid ""
 "• Encryption protects against access to phone data when the phone is "
 "connected to a PC or other device."
 msgstr ""
+"• ການເຂົ້າລະຫັດລັບຊ່ວຍປ້ອງກັນການເຂົ້າເຖິງຂໍ້ມູນໂທລະສັບ ເມື່ອໂທລະສັບເຊື່ອມຕໍ່ກັບຄອມພິວເຕີ ຫຼື ອຸປະກອນອື່ນ."
 
 #: plugins/security-privacy/Encryption.qml:194
 msgid ""
 "• This device generation doesn't support encryption and container "
 "technologies with user data access at the same time. "
 msgstr ""
+"• ອຸປະກອນລຸ້ນນີ້ບໍ່ຮອງຮັບເທັກໂນໂລຊີການເຂົ້າລະຫັດລັບ ແລະ ຄອນເທນເນີ ພ້ອມກັບການເຂົ້າເຖິງຂໍ້ມູນຜູ້ໃຊ້ໃນເວລາ"
+"ດຽວກັນ. "
 
 #: plugins/security-privacy/Encryption.qml:202
 msgid ""
 "• Data will be migrated to encrypted storage. The device needs some free "
 "space for this migration. "
 msgstr ""
+"• ຂໍ້ມູນຈະຖືກຍ້າຍໄປບ່ອນຈັດເກັບຂໍ້ມູນທີ່ເຂົ້າລະຫັດລັບ. ອຸປະກອນຕ້ອງການພື້ນທີ່ຫວ່າງສຳລັບການຍ້າຍນີ້. "
 
 #: plugins/security-privacy/Encryption.qml:210
 #, fuzzy
@@ -1781,19 +1797,19 @@ msgstr "ປັບໂທລະສັບ"
 
 #: plugins/security-privacy/Encryption.qml:223
 msgid "Encryption is enabled."
-msgstr ""
+msgstr "ການເຂົ້າລະຫັດລັບຖືກເປີດໃຊ້ງານແລ້ວ."
 
 #: plugins/security-privacy/Location.qml:96
 msgid "Let the device detect your location:"
-msgstr ""
+msgstr "ໃຫ້ອຸປະກອນກວດຫາສະຖານທີ່ຂອງທ່ານ:"
 
 #: plugins/security-privacy/Location.qml:175
 msgid "Using GPS only (less accurate)"
-msgstr ""
+msgstr "ໃຊ້ GPS ຢ່າງດຽວ (ມີຄວາມຖືກຕ້ອງໜ້ອຍກວ່າ)"
 
 #: plugins/security-privacy/Location.qml:176
 msgid "Using GPS"
-msgstr ""
+msgstr "ໃຊ້ GPS"
 
 #: plugins/security-privacy/Location.qml:188
 #, qt-format
@@ -1801,6 +1817,8 @@ msgid ""
 "Using GPS, anonymized Wi-Fi and cellular network info.<br>By selecting this "
 "option you accept the <a href='%1'>Nokia HERE terms and conditions</a>."
 msgstr ""
+"ໃຊ້ GPS, ຂໍ້ມູນ Wi-Fi ແບບບໍ່ລະບຸຕົວຕົນ ແລະ ເຄືອຂ່າຍມືຖື.<br>ໂດຍການເລືອກຕົວເລືອກນີ້ ທ່ານຍອມຮັບ <a "
+"href='%1'>ຂໍ້ກຳນົດ ແລະ ເງື່ອນໄຂຂອງ Nokia HERE</a>."
 
 #: plugins/security-privacy/Location.qml:189
 #, qt-format
@@ -1808,16 +1826,19 @@ msgid ""
 "Using GPS and anonymized Wi-Fi info.<br>By selecting this option you accept "
 "the <a href='%1'>Nokia HERE terms and conditions</a>."
 msgstr ""
+"ໃຊ້ GPS ແລະ ຂໍ້ມູນ Wi-Fi ແບບບໍ່ລະບຸຕົວຕົນ.<br>ໂດຍການເລືອກຕົວເລືອກນີ້ ທ່ານຍອມຮັບ <a href='%1'>"
+"ຂໍ້ກຳນົດ ແລະ ເງື່ອນໄຂຂອງ Nokia HERE</a>."
 
 #: plugins/security-privacy/Location.qml:195
 msgid "Not at all"
-msgstr ""
+msgstr "ບໍ່ໃຊ້ເລີຍ"
 
 #: plugins/security-privacy/Location.qml:212
 msgid ""
 "Uses GPS to detect your rough location. When off, GPS turns off to save "
 "battery."
-msgstr "ນໍາໃຊ້ GPS ເພື່ອກວດຫາສະຖານທີ່ຂອງເຈົ້າ. ໃນເວລາປິດ, GPS ປິດນໍາຊ່ວຍປະຢັດໄຟ."
+msgstr ""
+"ໃຊ້ GPS ເພື່ອກວດຫາສະຖານທີ່ຄ່າວໆຂອງທ່ານ. ເມື່ອປິດ, GPS ຈະປິດເພື່ອປະຢັດແບັດເຕີຣີ."
 
 #: plugins/security-privacy/Location.qml:214
 #, fuzzy
@@ -1903,60 +1924,60 @@ msgstr "ບໍ່ພໍ້ຫຍັງ"
 #: plugins/security-privacy/LockSecurity.qml:136
 #: plugins/security-privacy/LockSecurity.qml:515
 msgid "Change passcode…"
-msgstr ""
+msgstr "ປ່ຽນລະຫັດຜ່ານ…"
 
 #: plugins/security-privacy/LockSecurity.qml:138
 #: plugins/security-privacy/LockSecurity.qml:516
 msgid "Change passphrase…"
-msgstr "ປ່ຽນຄໍາສັບສະຫັດພານ..."
+msgstr "ປ່ຽນວະລີຜ່ານ…"
 
 #: plugins/security-privacy/LockSecurity.qml:145
 msgid "Switch to swipe"
-msgstr "ສະໄວ້ເພື່ອປ່ຽນ"
+msgstr "ປ່ຽນເປັນແບບປັດ"
 
 #: plugins/security-privacy/LockSecurity.qml:147
 msgid "Switch to passcode"
-msgstr ""
+msgstr "ປ່ຽນເປັນແບບໃຊ້ລະຫັດຜ່ານ"
 
 #: plugins/security-privacy/LockSecurity.qml:149
 msgid "Switch to passphrase"
-msgstr "ປ່ຽນໄປຫາຄໍາສັບລະຫັດ"
+msgstr "ປ່ຽນເປັນແບບວະລີຜ່ານ"
 
 #: plugins/security-privacy/LockSecurity.qml:158
 msgid "Existing passcode"
-msgstr ""
+msgstr "ລະຫັດຜ່ານທີ່ມີຢູ່"
 
 #: plugins/security-privacy/LockSecurity.qml:160
 msgid "Existing passphrase"
-msgstr "ຄໍາສັບຫາສະຫັດມີເເລ້ວ"
+msgstr "ວະລີຜ່ານທີ່ມີຢູ່"
 
 #: plugins/security-privacy/LockSecurity.qml:230
 msgid "Choose passcode"
-msgstr ""
+msgstr "ເລືອກລະຫັດຜ່ານ"
 
 #: plugins/security-privacy/LockSecurity.qml:232
 msgid "Choose passphrase"
-msgstr "ເລືອກຄໍາສັບລະຫັດ"
+msgstr "ເລືອກວະລີຜ່ານ"
 
 #: plugins/security-privacy/LockSecurity.qml:290
 msgid "Confirm passcode"
-msgstr ""
+msgstr "ຢືນຢັນລະຫັດຜ່ານ"
 
 #: plugins/security-privacy/LockSecurity.qml:292
 msgid "Confirm passphrase"
-msgstr "ຢັ້ງຢືນຄໍາສັບລະຫັດ"
+msgstr "ຢືນຢັນວະລີຜ່ານ"
 
 #: plugins/security-privacy/LockSecurity.qml:347
 msgid "Those passcodes don't match. Try again."
-msgstr ""
+msgstr "ລະຫັດຜ່ານເຫຼົ່ານັ້ນບໍ່ກົງກັນ. ລອງໃໝ່ອີກຄັ້ງ."
 
 #: plugins/security-privacy/LockSecurity.qml:350
 msgid "Those passphrases don't match. Try again."
-msgstr "ຄໍາສັບລະຫັດເລົ່ານັ້ນເເມ່ນບໍາຖຶກກັນ. ລອງອີກເທື່ອ"
+msgstr "ວະລີຜ່ານເຫຼົ່ານັ້ນບໍ່ກົງກັນ. ລອງໃໝ່ອີກຄັ້ງ."
 
 #: plugins/security-privacy/LockSecurity.qml:380
 msgid "Unset"
-msgstr "ລົບລ້າງ"
+msgstr "ບໍ່ໄດ້ຕັ້ງຄ່າ"
 
 #: plugins/security-privacy/LockSecurity.qml:479
 #, fuzzy
@@ -1965,11 +1986,11 @@ msgstr "ປົດລ໋ອກໂລະສັບນໍາໃຊ້:"
 
 #: plugins/security-privacy/LockSecurity.qml:486
 msgid "Swipe (no security)"
-msgstr "ສະໄວ້ (ບໍ່ມີປ້ອງກັນ)"
+msgstr "ປັດ (ບໍ່ມີຄວາມປອດໄພ)"
 
 #: plugins/security-privacy/LockSecurity.qml:487
 msgid "Passcode..."
-msgstr ""
+msgstr "ລະຫັດຜ່ານ..."
 
 #: plugins/security-privacy/LockSecurity.qml:488
 #, fuzzy
@@ -1979,202 +2000,200 @@ msgstr "ຄໍາສັບລະຫັດ"
 
 #: plugins/security-privacy/LockSecurity.qml:537
 msgid "Biometrics:"
-msgstr ""
+msgstr "ຊີວະມິຕິ:"
 
 #: plugins/security-privacy/LockSecurity.qml:542
 #: plugins/security-privacy/PhoneLocking.qml:63
 msgid "Fingerprint"
-msgstr ""
+msgstr "ລາຍນິ້ວມື"
 
 #: plugins/security-privacy/LockSecurity.qml:545
 msgid "No fingerprints set"
-msgstr ""
+msgstr "ບໍ່ໄດ້ຕັ້ງຄ່າລາຍນິ້ວມື"
 
 #: plugins/security-privacy/LockSecurity.qml:562
 msgid "Fingerprint can only be used with passcode or password unlock method"
-msgstr ""
+msgstr "ລາຍນິ້ວມືສາມາດໃຊ້ໄດ້ກັບວິທີປົດລັອກດ້ວຍລະຫັດຜ່ານເທົ່ານັ້ນ"
 
 #: plugins/security-privacy/LockSecurity.qml:566
 msgid "Fingerprint ID"
-msgstr ""
+msgstr "ID ລາຍນິ້ວມື"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugins/security-privacy/PageComponent.qml:39
 #: plugin-strings.generated.js:274
 msgid "Security & Privacy"
-msgstr "ຄວາມປອດໄຟ ເເລະ ສ່ວນຕົວ"
+msgstr "ຄວາມປອດໄພ ແລະ ຄວາມເປັນສ່ວນຕົວ"
 
 #: plugins/security-privacy/PageComponent.qml:125
 #: plugins/wifi/OtherNetwork.qml:331
 msgid "Security"
-msgstr ""
+msgstr "ຄວາມປອດໄພ"
 
 #: plugins/security-privacy/PageComponent.qml:131
 #: plugins/security-privacy/PhoneLocking.qml:32
 msgid "Locking and unlocking"
-msgstr ""
+msgstr "ການລັອກ ແລະ ການປົດລັອກ"
 
 #: plugins/security-privacy/PageComponent.qml:141
 #: plugins/security-privacy/SimPin.qml:36
 #: plugins/security-privacy/SimPin.qml:397
 msgid "SIM PIN"
-msgstr "ຊີມ PIN"
+msgstr "SIM PIN"
 
 #: plugins/security-privacy/PageComponent.qml:144
 #: plugins/security-privacy/PageComponent.qml:158
 #: plugins/security-privacy/PageComponent.qml:211
 msgid "On"
-msgstr ""
+msgstr "ເປີດ"
 
 #: plugins/security-privacy/PageComponent.qml:148
 #: plugins/security-privacy/PageComponent.qml:158
 #: plugins/security-privacy/PageComponent.qml:211
 msgid "Off"
-msgstr ""
+msgstr "ປິດ"
 
 #: plugins/security-privacy/PageComponent.qml:165
 msgid "Privacy"
-msgstr ""
+msgstr "ຄວາມເປັນສ່ວນຕົວ"
 
 #: plugins/security-privacy/PageComponent.qml:169
 msgid "Stats on welcome screen"
-msgstr "ສະຖິຕິ"
+msgstr "ສະຖິຕິໃນໜ້າຈໍຕ້ອນຮັບ"
 
 #: plugins/security-privacy/PageComponent.qml:179
 msgid "Messages on welcome screen"
-msgstr ""
+msgstr "ຂໍ້ຄວາມໃນໜ້າຈໍຕ້ອນຮັບ"
 
 #: plugins/security-privacy/PhoneLocking.qml:61
 msgid "Passcode"
-msgstr ""
+msgstr "ລະຫັດຜ່ານ"
 
 #: plugins/security-privacy/PhoneLocking.qml:62
 msgid "Passphrase"
-msgstr "ຄໍາສັບລະຫັດ"
+msgstr "ວະລີຜ່ານ"
 
 #: plugins/security-privacy/PhoneLocking.qml:127
 msgid "Sleep locks immediately"
-msgstr ""
+msgstr "ລັອກທັນທີເມື່ອພັກໜ້າຈໍ"
 
 #: plugins/security-privacy/PhoneLocking.qml:133
 msgid "When locked:"
-msgstr ""
+msgstr "ເມື່ອລັອກຢູ່:"
 
 #: plugins/security-privacy/PhoneLocking.qml:139
 msgid "Allow Launcher"
-msgstr ""
+msgstr "ອະນຸຍາດຕົວເປີດແອັບ"
 
 #: plugins/security-privacy/PhoneLocking.qml:153
 msgid "Allow quick settings"
-msgstr ""
+msgstr "ອະນຸຍາດການຕັ້ງຄ່າດ່ວນ"
 
 #: plugins/security-privacy/PhoneLocking.qml:167
 msgid "Hide notifications content"
-msgstr ""
+msgstr "ເຊື່ອງເນື້ອຫາການແຈ້ງເຕືອນ"
 
 #: plugins/security-privacy/PhoneLocking.qml:182
 msgid "Turn on lock security to restrict access when the device is locked."
-msgstr ""
+msgstr "ເປີດຄວາມປອດໄພການລັອກ ເພື່ອຈຳກັດການເຂົ້າເຖິງເມື່ອອຸປະກອນຖືກລັອກ."
 
 #: plugins/security-privacy/PhoneLocking.qml:183
 msgid "Other apps and functions will prompt you to unlock."
-msgstr ""
+msgstr "ແອັບ ແລະ ຟັງຊັນອື່ນໆຈະເຕືອນໃຫ້ທ່ານປົດລັອກ."
 
 #: plugins/security-privacy/PincodePrompts.qml:12
 #: plugins/security-privacy/PincodePrompts.qml:17
 msgid "Digits passcode"
-msgstr ""
+msgstr "ລະຫັດຜ່ານຕົວເລກ"
 
 #: plugins/security-privacy/PincodePrompts.qml:29
 msgid "edit"
-msgstr ""
+msgstr "ແກ້ໄຂ"
 
 #: plugins/security-privacy/PincodePrompts.qml:55
 msgid "Keyboard prompt"
-msgstr ""
+msgstr "ຖາມດ້ວຍແປ້ນພິມ"
 
 #: plugins/security-privacy/PincodePrompts.qml:55
 msgid "Default keyboard input"
-msgstr ""
+msgstr "ການປ້ອນຂໍ້ມູນແປ້ນພິມເລີ່ມຕົ້ນ"
 
 #: plugins/security-privacy/PincodePrompts.qml:56
 msgid "Circle pattern"
-msgstr ""
+msgstr "ຮູບແບບວົງມົນ"
 
 #: plugins/security-privacy/PincodePrompts.qml:56
 msgid "Click or swipe on digits to unlock"
-msgstr ""
+msgstr "ຄລິກ ຫຼື ປັດໃສ່ຕົວເລກເພື່ອປົດລັອກ"
 
 #: plugins/security-privacy/PincodePrompts.qml:78
 msgid "Select pin code prompt:"
-msgstr ""
+msgstr "ເລືອກຮູບແບບການຖາມລະຫັດ PIN:"
 
 #: plugins/security-privacy/SimPin.qml:47
 msgid "Change SIM PIN"
-msgstr ""
+msgstr "ປ່ຽນລະຫັດ PIN ຂອງ SIM"
 
 #: plugins/security-privacy/SimPin.qml:52
 #: plugins/security-privacy/SimPin.qml:218
 #, qt-format
 msgid "Incorrect PIN. %1 attempt remaining."
 msgid_plural "Incorrect PIN. %1 attempts remaining."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "ລະຫັດ PIN ບໍ່ຖືກຕ້ອງ. ເຫຼືອອີກ %1 ຄັ້ງ."
 
 #: plugins/security-privacy/SimPin.qml:57
 #: plugins/security-privacy/SimPin.qml:119
 #: plugins/security-privacy/SimPin.qml:223
 #: plugins/security-privacy/SimPin.qml:296
 msgid "No more attempts allowed"
-msgstr ""
+msgstr "ບໍ່ອະນຸຍາດໃຫ້ລອງອີກແລ້ວ"
 
 #: plugins/security-privacy/SimPin.qml:92
 msgid "Current PIN:"
-msgstr ""
+msgstr "ລະຫັດ PIN ປັດຈຸບັນ:"
 
 #: plugins/security-privacy/SimPin.qml:114
 #: plugins/security-privacy/SimPin.qml:291
 #, qt-format
 msgid "%1 attempt allowed."
 msgid_plural "%1 attempts allowed."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "ອະນຸຍາດໃຫ້ລອງ %1 ຄັ້ງ."
 
 #: plugins/security-privacy/SimPin.qml:134
 msgid "Choose new PIN:"
-msgstr ""
+msgstr "ເລືອກລະຫັດ PIN ໃໝ່:"
 
 #: plugins/security-privacy/SimPin.qml:145
 msgid "Confirm new PIN:"
-msgstr ""
+msgstr "ຢືນຢັນລະຫັດ PIN ໃໝ່:"
 
 #: plugins/security-privacy/SimPin.qml:167
 msgid "PINs don't match. Try again."
-msgstr ""
+msgstr "ລະຫັດ PIN ບໍ່ກົງກັນ. ລອງໃໝ່ອີກຄັ້ງ."
 
 #: plugins/security-privacy/SimPin.qml:212
 msgid "Enter SIM PIN"
-msgstr ""
+msgstr "ໃສ່ລະຫັດ PIN ຂອງ SIM"
 
 #: plugins/security-privacy/SimPin.qml:213
 msgid "Enter Previous SIM PIN"
-msgstr ""
+msgstr "ໃສ່ລະຫັດ PIN ຂອງ SIM ກ່ອນໜ້ານີ້"
 
 #: plugins/security-privacy/SimPin.qml:333
 msgid "Unlock"
-msgstr ""
+msgstr "ປົດລັອກ"
 
 #: plugins/security-privacy/SimPin.qml:333
 msgid "Lock"
-msgstr ""
+msgstr "ລັອກ"
 
 #: plugins/security-privacy/SimPin.qml:412
 msgid "Unlocked"
-msgstr ""
+msgstr "ປົດລັອກແລ້ວ"
 
 #: plugins/security-privacy/SimPin.qml:415
 msgid "Change PIN…"
-msgstr ""
+msgstr "ປ່ຽນ PIN…"
 
 #: plugins/security-privacy/SimPin.qml:426
 #, fuzzy
@@ -2183,130 +2202,131 @@ msgstr "ລ໋ອກໃນເວລາບໍ່ໃຊ້ງານ"
 
 #: plugins/security-privacy/SimPin.qml:430
 msgid "Unlock…"
-msgstr ""
+msgstr "ປົດລັອກ…"
 
 #: plugins/security-privacy/SimPin.qml:444
 msgid ""
 "When a SIM PIN is set, it must be entered to access cellular services after "
 "restarting the device or swapping the SIM."
 msgstr ""
+"ເມື່ອຕັ້ງຄ່າ PIN ຂອງ SIM ແລ້ວ, ຕ້ອງໃສ່ລະຫັດເພື່ອເຂົ້າເຖິງບໍລິການມືຖື ຫຼັງຈາກປິດເປີດອຸປະກອນໃໝ່ ຫຼື ປ່ຽນ "
+"SIM."
 
 #: plugins/security-privacy/SimPin.qml:448
 msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
-msgstr ""
+msgstr "ການໃສ່ PIN ບໍ່ຖືກຕ້ອງຫຼາຍຄັ້ງ ອາດຈະລັອກ SIM ຖາວອນ."
 
 #: plugins/security-privacy/here-terms.qml:24
 msgid "Nokia HERE"
-msgstr ""
+msgstr "Nokia HERE"
 
 #: plugins/security-privacy/securityprivacy.cpp:419
 msgid "Incorrect passcode. Try again."
-msgstr ""
+msgstr "ລະຫັດຜ່ານບໍ່ຖືກຕ້ອງ. ລອງໃໝ່ອີກຄັ້ງ."
 
 #: plugins/security-privacy/securityprivacy.cpp:421
 msgid "Incorrect passphrase. Try again."
-msgstr ""
+msgstr "ວະລີຜ່ານບໍ່ຖືກຕ້ອງ. ລອງໃໝ່ອີກຄັ້ງ."
 
 #: plugins/security-privacy/securityprivacy.cpp:424
 msgid "Could not set security mode"
-msgstr ""
+msgstr "ບໍ່ສາມາດຕັ້ງຄ່າໂຫມດຄວາມປອດໄພໄດ້"
 
 #: plugins/security-privacy/securityprivacy.cpp:447
 msgid "Could not set security display hint"
-msgstr ""
+msgstr "ບໍ່ສາມາດຕັ້ງຄ່າຄຳໃບ້ສະແດງຄວາມປອດໄພໄດ້"
 
 #: plugins/security-privacy/securityprivacy.cpp:461
 msgid "Authentication token manipulation error"
-msgstr ""
+msgstr "ເກີດຂໍ້ຜິດພາດໃນການຈັດການໂທເຄັນການຢືນຢັນຕົວຕົນ"
 
 #: plugins/sound/PageComponent.qml:95
 msgid "Silent Mode"
-msgstr ""
+msgstr "ໂຫມດງຽບ"
 
 #: plugins/sound/PageComponent.qml:119
 msgid "Ringer volume:"
-msgstr ""
+msgstr "ລະດັບສຽງກະດິ່ງ:"
 
 #: plugins/sound/PageComponent.qml:161
 msgid "High volume can damage your hearing."
-msgstr ""
+msgstr "ສຽງດັງເກີນໄປສາມາດທຳລາຍການໄດ້ຍິນຂອງທ່ານ."
 
 #: plugins/sound/PageComponent.qml:169
 msgid "Phone calls:"
-msgstr ""
+msgstr "ການໂທ:"
 
 #: plugins/sound/PageComponent.qml:174 plugins/sound/PageComponent.qml:180
 msgid "Ringtone"
-msgstr ""
+msgstr "ສຽງເອີ້ນເຂົ້າ"
 
 #: plugins/sound/PageComponent.qml:204
 msgid "Vibrate on ring"
-msgstr ""
+msgstr "ສັ່ນເມື່ອມີສາຍເຂົ້າ"
 
 #: plugins/sound/PageComponent.qml:218 plugins/sound/PageComponent.qml:293
 msgid "Vibrate in Silent Mode"
-msgstr ""
+msgstr "ສັ່ນໃນໂຫມດງຽບ"
 
 #: plugins/sound/PageComponent.qml:231
 msgid "Dialpad tones"
-msgstr ""
+msgstr "ສຽງປຸ່ມກົດໂທລະສັບ"
 
 #: plugins/sound/PageComponent.qml:240
 msgid "Messages:"
-msgstr ""
+msgstr "ຂໍ້ຄວາມ:"
 
 #: plugins/sound/PageComponent.qml:247 plugins/sound/PageComponent.qml:254
 msgid "Message sound"
-msgstr ""
+msgstr "ສຽງຂໍ້ຄວາມ"
 
 #: plugins/sound/PageComponent.qml:279
 msgid "Vibrate with message sound"
-msgstr ""
+msgstr "ສັ່ນພ້ອມສຽງຂໍ້ຄວາມ"
 
 #: plugins/sound/PageComponent.qml:298
 msgid "Calendar reminder sound:"
-msgstr ""
+msgstr "ສຽງເຕືອນປະຕິທິນ:"
 
 #: plugins/sound/PageComponent.qml:305 plugins/sound/PageComponent.qml:312
 msgid "Calendar sound"
-msgstr ""
+msgstr "ສຽງປະຕິທິນ"
 
 #: plugins/sound/PageComponent.qml:326
 msgid "Other sounds:"
-msgstr ""
+msgstr "ສຽງອື່ນໆ:"
 
 #: plugins/sound/PageComponent.qml:349
 msgid "Lock sound"
-msgstr ""
+msgstr "ສຽງລັອກ"
 
 #: plugins/sound/PageComponent.qml:363
 msgid "Other vibrations"
-msgstr ""
+msgstr "ການສັ່ນອື່ນໆ"
 
 #: plugins/sound/SoundSelector.qml:105
 msgid "System sounds"
-msgstr ""
+msgstr "ສຽງລະບົບ"
 
 #: plugins/sound/SoundSelector.qml:105
 msgid "Custom sounds"
-msgstr ""
+msgstr "ສຽງກຳນົດເອງ"
 
 #: plugins/sound/SoundSelector.qml:189
 msgid "Use the \"+\" button to import new sound"
-msgstr ""
+msgstr "ໃຊ້ປຸ່ມ \"+\" ເພື່ອນຳເຂົ້າສຽງໃໝ່"
 
 #: plugins/sound/SoundSelector.qml:294
-#, fuzzy
 msgid "Choose from"
-msgstr "ເລືອກຜູ້ໃຫ້ບໍລິການ:"
+msgstr "ເລືອກຈາກ"
 
 #: plugins/time-date/ChooseTimeZone.qml:30
 msgid "Time zone"
-msgstr ""
+msgstr "ເຂດເວລາ"
 
 #: plugins/time-date/ChooseTimeZone.qml:50
 msgid "Set the time zone:"
-msgstr ""
+msgstr "ຕັ້ງຄ່າເຂດເວລາ:"
 
 #: plugins/time-date/ChooseTimeZone.qml:51
 #: plugins/time-date/PageComponent.qml:91
@@ -2316,69 +2336,69 @@ msgstr "ອັດຕະໂນມັດ"
 #: plugins/time-date/ChooseTimeZone.qml:51
 #: plugins/time-date/PageComponent.qml:91
 msgid "Manually"
-msgstr "ດ້ວຍມື"
+msgstr "ດ້ວຍຕົນເອງ"
 
 #: plugins/time-date/ChooseTimeZone.qml:137
 msgid "Enter your current location."
-msgstr ""
+msgstr "ໃສ່ສະຖານທີ່ປັດຈຸບັນຂອງທ່ານ."
 
 #: plugins/time-date/ChooseTimeZone.qml:138
 msgid "No matching place"
-msgstr ""
+msgstr "ບໍ່ພົບສະຖານທີ່ທີ່ກົງກັນ"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
 #: plugins/time-date/PageComponent.qml:32 plugin-strings.generated.js:316
 msgid "Time and Date"
-msgstr ""
+msgstr "ເວລາ ແລະ ວັນທີ"
 
 #: plugins/time-date/PageComponent.qml:70
 msgid "Time zone:"
-msgstr ""
+msgstr "ເຂດເວລາ:"
 
 #: plugins/time-date/PageComponent.qml:85
 msgid "Set the time and date:"
-msgstr ""
+msgstr "ຕັ້ງຄ່າເວລາ ແລະ ວັນທີ:"
 
 #: plugins/time-date/PageComponent.qml:143
 msgid "Show in indicator:"
-msgstr ""
+msgstr "ສະແດງໃນຕົວຊີ້ບອກ:"
 
 #: plugins/time-date/PageComponent.qml:149
 msgid "Calendar"
-msgstr ""
+msgstr "ປະຕິທິນ"
 
 #: plugins/time-date/PageComponent.qml:164
 msgid "Show week numbers"
-msgstr ""
+msgstr "ສະແດງເລກອາທິດ"
 
 #: plugins/time-date/PageComponent.qml:181
 msgid "Events"
-msgstr ""
+msgstr "ເຫດການ"
 
 #: plugins/time-date/PageComponent.qml:196
 msgid "Include alarms"
-msgstr ""
+msgstr "ລວມໂມງປຸກ"
 
 #: plugins/time-date/TimePicker.qml:26
 msgid "Set time & date"
-msgstr ""
+msgstr "ຕັ້ງຄ່າເວລາ & ວັນທີ"
 
 #: plugins/time-date/TimePicker.qml:47
 msgid "Time"
-msgstr ""
+msgstr "ເວລາ"
 
 #: plugins/time-date/TimePicker.qml:56
 msgid "Date"
-msgstr ""
+msgstr "ວັນທີ"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugins/usb/PageComponent.qml:10 plugin-strings.generated.js:326
 msgid "USB"
-msgstr ""
+msgstr "USB"
 
 #: plugins/usb/PageComponent.qml:30
 msgid "Use USB for:"
-msgstr ""
+msgstr "ໃຊ້ USB ສຳລັບ:"
 
 #: plugins/usb/PageComponent.qml:34
 #, fuzzy
@@ -2388,46 +2408,46 @@ msgstr "ປະຈຸບັນກໍາລັງສາກໄຟເເບດ"
 
 #: plugins/usb/PageComponent.qml:35
 msgid "File transfer"
-msgstr ""
+msgstr "ໂອນຍ້າຍໄຟລ໌"
 
 #: plugins/usb/PageComponent.qml:36
 msgid "USB tethering"
-msgstr ""
+msgstr "ແບ່ງປັນອິນເຕີເນັດຜ່ານ USB"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugins/vpn/PageComponent.qml:31 plugin-strings.generated.js:340
 msgid "VPN"
-msgstr ""
+msgstr "VPN"
 
 #: plugins/vpn/PageComponent.qml:76
 msgid ""
 "To add a VPN configuration, download its config file or configure it "
 "manually."
-msgstr ""
+msgstr "ເພື່ອເພີ່ມການຕັ້ງຄ່າ VPN, ໃຫ້ດາວໂຫລດໄຟລ໌ config ຫຼື ຕັ້ງຄ່າດ້ວຍຕົນເອງ."
 
 #: plugins/vpn/PageComponent.qml:82
 msgid "Add Manual Configuration…"
-msgstr ""
+msgstr "ເພີ່ມການຕັ້ງຄ່າດ້ວຍຕົນເອງ…"
 
 #: plugins/vpn/PageComponent.qml:117
 msgid "VPN reconnection required."
-msgstr ""
+msgstr "ຕ້ອງການເຊື່ອມຕໍ່ VPN ໃໝ່."
 
 #: plugins/vpn/PageComponent.qml:118
 msgid "You need to reconnect for changes to have an effect."
-msgstr ""
+msgstr "ທ່ານຕ້ອງເຊື່ອມຕໍ່ໃໝ່ເພື່ອໃຫ້ການປ່ຽນແປງມີຜົນ."
 
 #: plugins/wifi/CertDialog.qml:22
 msgid "Add certificate?"
-msgstr ""
+msgstr "ເພີ່ມໃບຮັບຮອງບໍ່?"
 
 #: plugins/wifi/CertDialog.qml:24
 msgid "Add key?"
-msgstr ""
+msgstr "ເພີ່ມຄີ (key) ບໍ່?"
 
 #: plugins/wifi/CertDialog.qml:26
 msgid "Add pac file?"
-msgstr ""
+msgstr "ເພີ່ມໄຟລ໌ pac ບໍ່?"
 
 #: plugins/wifi/CertDialog.qml:36
 #, fuzzy
@@ -2441,199 +2461,199 @@ msgstr "ທຸກໆຮູບເເບບທີ່ມີ:"
 
 #: plugins/wifi/CertDialog.qml:74
 msgid "Save"
-msgstr ""
+msgstr "ບັນທຶກ"
 
 #: plugins/wifi/Common.qml:38
 msgid "No reason given"
-msgstr ""
+msgstr "ບໍ່ໄດ້ລະບຸເຫດຜົນ"
 
 #: plugins/wifi/Common.qml:40
 msgid "Device is now managed"
-msgstr ""
+msgstr "ດຽວນີ້ອຸປະກອນຖືກຈັດການແລ້ວ"
 
 #: plugins/wifi/Common.qml:42
 msgid "Device is now unmanaged"
-msgstr ""
+msgstr "ດຽວນີ້ອຸປະກອນບໍ່ຖືກຈັດການແລ້ວ"
 
 #: plugins/wifi/Common.qml:44
 msgid "The device could not be readied for configuration"
-msgstr ""
+msgstr "ບໍ່ສາມາດກຽມອຸປະກອນສຳລັບການຕັ້ງຄ່າໄດ້"
 
 #: plugins/wifi/Common.qml:46
 msgid ""
 "IP configuration could not be reserved (no available address, timeout, etc.)"
-msgstr ""
+msgstr "ບໍ່ສາມາດຈອງການຕັ້ງຄ່າ IP ໄດ້ (ບໍ່ມີທີ່ຢູ່ຫວ່າງ, ໝົດເວລາ, ແລະອື່ນໆ)"
 
 #: plugins/wifi/Common.qml:48
 msgid "The IP configuration is no longer valid"
-msgstr ""
+msgstr "ການຕັ້ງຄ່າ IP ບໍ່ຖືກຕ້ອງອີກຕໍ່ໄປ"
 
 #: plugins/wifi/Common.qml:50
 msgid "Your authentication details were incorrect"
-msgstr ""
+msgstr "ລາຍລະອຽດການຢືນຢັນຕົວຕົນຂອງທ່ານບໍ່ຖືກຕ້ອງ"
 
 #: plugins/wifi/Common.qml:52
 msgid "802.1X supplicant disconnected"
-msgstr ""
+msgstr "ຜູ້ຮ້ອງຂໍ 802.1X ຖືກຕັດການເຊື່ອມຕໍ່"
 
 #: plugins/wifi/Common.qml:54
 msgid "802.1X supplicant configuration failed"
-msgstr ""
+msgstr "ການຕັ້ງຄ່າຜູ້ຮ້ອງຂໍ 802.1X ລົ້ມເຫຼວ"
 
 #: plugins/wifi/Common.qml:56
 msgid "802.1X supplicant failed"
-msgstr ""
+msgstr "ຜູ້ຮ້ອງຂໍ 802.1X ລົ້ມເຫຼວ"
 
 #: plugins/wifi/Common.qml:58
 msgid "802.1X supplicant took too long to authenticate"
-msgstr ""
+msgstr "ຜູ້ຮ້ອງຂໍ 802.1X ໃຊ້ເວລາໃນການຢືນຢັນຕົວຕົນດົນເກີນໄປ"
 
 #: plugins/wifi/Common.qml:60
 msgid "DHCP client failed to start"
-msgstr ""
+msgstr "ລູກຂ່າຍ DHCP ເລີ່ມຕົ້ນບໍ່ສຳເລັດ"
 
 #: plugins/wifi/Common.qml:62
 msgid "DHCP client error"
-msgstr ""
+msgstr "ເກີດຂໍ້ຜິດພາດກັບລູກຂ່າຍ DHCP"
 
 #: plugins/wifi/Common.qml:64
 msgid "DHCP client failed"
-msgstr ""
+msgstr "ລູກຂ່າຍ DHCP ລົ້ມເຫຼວ"
 
 #: plugins/wifi/Common.qml:66
 msgid "Shared connection service failed to start"
-msgstr ""
+msgstr "ບໍລິການການເຊື່ອມຕໍ່ທີ່ແບ່ງປັນ ເລີ່ມຕົ້ນບໍ່ສຳເລັດ"
 
 #: plugins/wifi/Common.qml:68
 msgid "Shared connection service failed"
-msgstr ""
+msgstr "ບໍລິການການເຊື່ອມຕໍ່ທີ່ແບ່ງປັນ ລົ້ມເຫຼວ"
 
 #: plugins/wifi/Common.qml:70
 msgid "Necessary firmware for the device may be missing"
-msgstr ""
+msgstr "ເຟີມແວທີ່ຈຳເປັນສຳລັບອຸປະກອນອາດຈະບໍ່ມີ"
 
 #: plugins/wifi/Common.qml:72
 msgid "The device was removed"
-msgstr ""
+msgstr "ອຸປະກອນຖືກຖອດອອກ"
 
 #: plugins/wifi/Common.qml:74
 msgid "NetworkManager went to sleep"
-msgstr ""
+msgstr "NetworkManager ເຂົ້າສູ່ໂຫມດພັກ"
 
 #: plugins/wifi/Common.qml:76
 msgid "The device's active connection disappeared"
-msgstr ""
+msgstr "ການເຊື່ອມຕໍ່ທີ່ເຄື່ອນໄຫວຂອງອຸປະກອນຫາຍໄປ"
 
 #: plugins/wifi/Common.qml:78
 msgid "Device disconnected by user or client"
-msgstr ""
+msgstr "ອຸປະກອນຖືກຕັດການເຊື່ອມຕໍ່ໂດຍຜູ້ໃຊ້ ຫຼື ລູກຂ່າຍ"
 
 #: plugins/wifi/Common.qml:80
 msgid "The device's existing connection was assumed"
-msgstr ""
+msgstr "ການເຊື່ອມຕໍ່ທີ່ມີຢູ່ຂອງອຸປະກອນຖືກສັນນິຖານໄວ້"
 
 #: plugins/wifi/Common.qml:82
 msgid "The supplicant is now available"
-msgstr ""
+msgstr "ຜູ້ຮ້ອງຂໍພ້ອມໃຊ້ງານແລ້ວ"
 
 #: plugins/wifi/Common.qml:84
 msgid "The modem could not be found"
-msgstr ""
+msgstr "ບໍ່ພົບໂມເດັມ"
 
 #: plugins/wifi/Common.qml:86
 msgid "The Bluetooth connection failed or timed out"
-msgstr ""
+msgstr "ການເຊື່ອມຕໍ່ Bluetooth ລົ້ມເຫຼວ ຫຼື ໝົດເວລາ"
 
 #: plugins/wifi/Common.qml:88
 msgid "A dependency of the connection failed"
-msgstr ""
+msgstr "ການເພິ່ງພາອາໄສຂອງການເຊື່ອມຕໍ່ລົ້ມເຫຼວ"
 
 #: plugins/wifi/Common.qml:90
 msgid "ModemManager is unavailable"
-msgstr ""
+msgstr "ModemManager ບໍ່ພ້ອມໃຊ້ງານ"
 
 #: plugins/wifi/Common.qml:92
 msgid "The Wi-Fi network could not be found"
-msgstr ""
+msgstr "ບໍ່ພົບເຄືອຂ່າຍ Wi-Fi"
 
 #: plugins/wifi/Common.qml:94
 msgid "A secondary connection of the base connection failed"
-msgstr ""
+msgstr "ການເຊື່ອມຕໍ່ສຳຮອງຂອງການເຊື່ອມຕໍ່ຫຼັກລົ້ມເຫຼວ"
 
 #: plugins/wifi/NetworkDetails.qml:38 plugins/wifi/NetworkDetailsBrief.qml:33
 msgid "Network details"
-msgstr ""
+msgstr "ລາຍລະອຽດເຄືອຂ່າຍ"
 
 #: plugins/wifi/NetworkDetails.qml:65
 msgid "Last connected"
-msgstr ""
+msgstr "ເຊື່ອມຕໍ່ລ່າສຸດ"
 
 #: plugins/wifi/NetworkDetails.qml:72 plugins/wifi/NetworkDetailsBrief.qml:61
 #: plugins/wifi/OtherNetwork.qml:811
 msgid "Password"
-msgstr ""
+msgstr "ລະຫັດຜ່ານ"
 
 #: plugins/wifi/NetworkDetails.qml:99 plugins/wifi/NetworkDetailsBrief.qml:108
 msgid "Forget this network"
-msgstr ""
+msgstr "ລືມເຄືອຂ່າຍນີ້"
 
 #: plugins/wifi/NetworkDetailsBrief.qml:89
 msgid "IP address"
-msgstr ""
+msgstr "ທີ່ຢູ່ IP"
 
 #: plugins/wifi/NetworkDetailsBrief.qml:95
 msgid "Netmask"
-msgstr ""
+msgstr "Netmask"
 
 #: plugins/wifi/NetworkDetailsBrief.qml:101
 msgid "Gateway"
-msgstr ""
+msgstr "Gateway"
 
 #: plugins/wifi/OtherNetwork.qml:116
 #, qt-format
 msgid "%1 will be filled with the SSID of the wifi network"
 msgid_plural "Connect to %1"
-msgstr[0] ""
+msgstr[0] "ເຊື່ອມຕໍ່ກັບ %1"
 
 #: plugins/wifi/OtherNetwork.qml:117
 msgid "Connect to Hidden Network"
-msgstr ""
+msgstr "ເຊື່ອມຕໍ່ກັບເຄືອຂ່າຍທີ່ເຊື່ອງໄວ້"
 
 #: plugins/wifi/OtherNetwork.qml:309
 msgid "Network name"
-msgstr ""
+msgstr "ຊື່ເຄືອຂ່າຍ"
 
 #: plugins/wifi/OtherNetwork.qml:322
 msgid "SSID"
-msgstr ""
+msgstr "SSID"
 
 #: plugins/wifi/OtherNetwork.qml:343
 msgid "WPA & WPA2 Personal"
-msgstr ""
+msgstr "WPA & WPA2 ສ່ວນຕົວ"
 
 #: plugins/wifi/OtherNetwork.qml:344
 msgid "WPA & WPA2 Enterprise"
-msgstr ""
+msgstr "WPA & WPA2 ອົງກອນ"
 
 #: plugins/wifi/OtherNetwork.qml:345
 msgid "WEP"
-msgstr ""
+msgstr "WEP"
 
 #: plugins/wifi/OtherNetwork.qml:346
 msgid "Dynamic WEP (802.1x)"
-msgstr ""
+msgstr "Dynamic WEP (802.1x)"
 
 #: plugins/wifi/OtherNetwork.qml:347
 msgid "LEAP"
-msgstr ""
+msgstr "LEAP"
 
 #: plugins/wifi/OtherNetwork.qml:348
 msgid "WPA3 Personal"
-msgstr ""
+msgstr "WPA3 ສ່ວນຕົວ"
 
 #: plugins/wifi/OtherNetwork.qml:357
 msgid "This network is insecure!"
-msgstr ""
+msgstr "ເຄືອຂ່າຍນີ້ບໍ່ປອດໄພ!"
 
 #: plugins/wifi/OtherNetwork.qml:363
 #, fuzzy
@@ -2642,11 +2662,11 @@ msgstr "ການປັບອັກສອນອັດຕະໂນມັດ"
 
 #: plugins/wifi/OtherNetwork.qml:388
 msgid "Inner authentication"
-msgstr ""
+msgstr "ການຢືນຢັນຕົວຕົນພາຍໃນ"
 
 #: plugins/wifi/OtherNetwork.qml:421
 msgid "CA certificate"
-msgstr ""
+msgstr "ໃບຮັບຮອງ CA"
 
 #. TRANSLATORS: %1 is the name of a certificate file.
 #. The ellipsis indicates that the file name has been
@@ -2654,14 +2674,14 @@ msgstr ""
 #: plugins/wifi/OtherNetwork.qml:475
 #, qt-format
 msgid "%1…"
-msgstr ""
+msgstr "%1…"
 
 #: plugins/wifi/OtherNetwork.qml:483 plugins/wifi/OtherNetwork.qml:600
 #: plugins/wifi/certhandler.cpp:106 plugins/wifi/certhandler.cpp:141
 #: plugins/wifi/certhandler.cpp:193 plugins/wifi/certhandler.cpp:225
 #: plugins/wifi/certhandler.cpp:290 plugins/wifi/certhandler.cpp:319
 msgid "Choose…"
-msgstr ""
+msgstr "ເລືອກ…"
 
 #. TRANSLATORS: The first position is the name of
 #. the organization that has issued the certificate.
@@ -2671,7 +2691,7 @@ msgstr ""
 #: plugins/wifi/OtherNetwork.qml:490
 #, qt-format
 msgid "%1…, Exp.: %2"
-msgstr ""
+msgstr "%1…, ໝົດອາຍຸ: %2"
 
 #. TRANSLATORS: The first position is the name of
 #. the organization that has issued the certificate.
@@ -2680,19 +2700,19 @@ msgstr ""
 #: plugins/wifi/OtherNetwork.qml:498
 #, qt-format
 msgid "%1, Exp.: %2"
-msgstr ""
+msgstr "%1, ໝົດອາຍຸ: %2"
 
 #: plugins/wifi/OtherNetwork.qml:519
 msgid "Using certificates is recommended as it increases security."
-msgstr ""
+msgstr "ແນະນຳໃຫ້ໃຊ້ໃບຮັບຮອງ ເນື່ອງຈາກມັນເພີ່ມຄວາມປອດໄພ."
 
 #: plugins/wifi/OtherNetwork.qml:537
 msgid "Client certificate"
-msgstr ""
+msgstr "ໃບຮັບຮອງ Client"
 
 #: plugins/wifi/OtherNetwork.qml:579
 msgid "User private key"
-msgstr ""
+msgstr "ຄີສ່ວນຕົວຂອງຜູ້ໃຊ້"
 
 #. TRANSLATORS: The first position is the type of
 #. private key, second the key algorithm, and third the
@@ -2700,43 +2720,43 @@ msgstr ""
 #: plugins/wifi/OtherNetwork.qml:604
 #, qt-format
 msgid "%1, %2, %3 bit"
-msgstr ""
+msgstr "%1, %2, %3 ບິດ"
 
 #: plugins/wifi/OtherNetwork.qml:647
 msgid "Pac file"
-msgstr ""
+msgstr "ໄຟລ໌ Pac"
 
 #: plugins/wifi/OtherNetwork.qml:697
 msgid "Pac provisioning"
-msgstr ""
+msgstr "ການຈັດຫາ Pac"
 
 #: plugins/wifi/OtherNetwork.qml:711
 msgid "Disabled"
-msgstr ""
+msgstr "ປິດການໃຊ້ງານ"
 
 #: plugins/wifi/OtherNetwork.qml:712
 msgid "Anonymous"
-msgstr ""
+msgstr "ບໍ່ລະບຸຕົວຕົນ"
 
 #: plugins/wifi/OtherNetwork.qml:713
 msgid "Authenticated"
-msgstr ""
+msgstr "ຢືນຢັນຕົວຕົນແລ້ວ"
 
 #: plugins/wifi/OtherNetwork.qml:714
 msgid "Both"
-msgstr ""
+msgstr "ທັງສອງ"
 
 #: plugins/wifi/OtherNetwork.qml:724
 msgid "PEAP version"
-msgstr ""
+msgstr "ລຸ້ນ PEAP"
 
 #: plugins/wifi/OtherNetwork.qml:738
 msgid "Version 0"
-msgstr ""
+msgstr "ລຸ້ນ 0"
 
 #: plugins/wifi/OtherNetwork.qml:739
 msgid "Version 1"
-msgstr ""
+msgstr "ລຸ້ນ 1"
 
 #: plugins/wifi/OtherNetwork.qml:740
 #, fuzzy
@@ -2745,64 +2765,64 @@ msgstr "ອັດຕະໂນມັດ"
 
 #: plugins/wifi/OtherNetwork.qml:750
 msgid "Anonymous identity"
-msgstr ""
+msgstr "ຕົວຕົນແບບບໍ່ລະບຸຊື່"
 
 #: plugins/wifi/OtherNetwork.qml:777
 msgid "Identity"
-msgstr ""
+msgstr "ຕົວຕົນ"
 
 #: plugins/wifi/OtherNetwork.qml:779
 msgid "Username"
-msgstr ""
+msgstr "ຊື່ຜູ້ໃຊ້"
 
 #: plugins/wifi/OtherNetwork.qml:809
 msgid "Private key password"
-msgstr ""
+msgstr "ລະຫັດຜ່ານຄີສ່ວນຕົວ"
 
 #: plugins/wifi/OtherNetwork.qml:883
 msgid "Remember password"
-msgstr ""
+msgstr "ຈື່ລະຫັດຜ່ານ"
 
 #: plugins/wifi/PageComponent.qml:135
 msgid "Connect to hidden network…"
-msgstr ""
+msgstr "ເຊື່ອມຕໍ່ກັບເຄືອຂ່າຍທີ່ເຊື່ອງໄວ້…"
 
 #: plugins/wifi/PageComponent.qml:145 plugins/wifi/PreviousNetworks.qml:27
 msgid "Previous networks"
-msgstr ""
+msgstr "ເຄືອຂ່າຍກ່ອນໜ້ານີ້"
 
 #: plugins/wifi/RemoveBackground.qml:28
 msgid "Clear"
-msgstr ""
+msgstr "ລ້າງ"
 
 #: plugins/wifi/certhandler.cpp:258
 msgid "Private key"
-msgstr ""
+msgstr "ຄີສ່ວນຕົວ"
 
 #: plugins/wifi/certhandler.cpp:259
 msgid "Public key"
-msgstr ""
+msgstr "ຄີສາທາລະນະ"
 
 #: plugins/wifi/certhandler.cpp:264
 msgid "Opaque"
-msgstr ""
+msgstr "ທຶບ"
 
 #: src/qml/MainWindow.qml:198
 msgid "Search"
-msgstr ""
+msgstr "ຄົ້ນຫາ"
 
 #: src/qml/MainWindow.qml:251
 msgid "Personal"
-msgstr ""
+msgstr "ສ່ວນຕົວ"
 
 #: src/qml/MainWindow.qml:256
 msgid "System"
-msgstr ""
+msgstr "ລະບົບ"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:4
 msgid "about"
-msgstr ""
+msgstr "ກ່ຽວກັບ"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:6
@@ -2821,7 +2841,7 @@ msgstr "ບໍລິການ %1"
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:10
 msgid "info"
-msgstr ""
+msgstr "ຂໍ້ມູນ"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:12
@@ -2833,12 +2853,12 @@ msgstr "ໂທລະສັບ"
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:14
 msgid "number"
-msgstr ""
+msgstr "ເບີ"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:16
 msgid "imei"
-msgstr ""
+msgstr "imei"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:18
@@ -2853,12 +2873,12 @@ msgstr "ຊີເລຍ"
 #: plugin-strings.generated.js:20 plugin-strings.generated.js:354
 #: plugin-strings.generated.js:376
 msgid "address"
-msgstr ""
+msgstr "ທີ່ຢູ່"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:22
 msgid "mac"
-msgstr ""
+msgstr "mac"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:24
@@ -2870,7 +2890,7 @@ msgstr "ໃບອະນຸຍາດຊອບແວລ໌"
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:26
 msgid "developer"
-msgstr ""
+msgstr "ນັກພັດທະນາ"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
@@ -2890,7 +2910,7 @@ msgstr "ສະຖານທີ່ເກັບຮັກສາ"
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:32
 msgid "disk"
-msgstr ""
+msgstr "ດິດ"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:34
@@ -2902,12 +2922,12 @@ msgstr "ເນື້ອທີ່ວ່າງ"
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:36
 msgid "version"
-msgstr ""
+msgstr "ເວີຊັນ"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:38
 msgid "revision"
-msgstr ""
+msgstr "ການແກ້ໄຂ"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the launcher plugin which is used while searching
@@ -2926,17 +2946,17 @@ msgstr "ພື້ນ"
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:46
 msgid "wallpaper"
-msgstr ""
+msgstr "ວໍເປເປີ"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:48
 msgid "art"
-msgstr ""
+msgstr "ສິນລະປະ"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:50
 msgid "photo"
-msgstr ""
+msgstr "ຮູບ"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:52
@@ -2948,17 +2968,17 @@ msgstr "ຮູບພາບ"
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:54
 msgid "image"
-msgstr ""
+msgstr "ຮູບພາບ"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:56
 msgid "theme"
-msgstr ""
+msgstr "ທີມ"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:58
 msgid "dark"
-msgstr ""
+msgstr "ມືດ"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
 #: plugin-strings.generated.js:62
@@ -2970,7 +2990,7 @@ msgstr "ເເບດ"
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
 #: plugin-strings.generated.js:64
 msgid "power"
-msgstr ""
+msgstr "ພະລັງງານ"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
 #: plugin-strings.generated.js:66
@@ -2982,7 +3002,7 @@ msgstr "ສາກໄຟເເບດເຕັມ"
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
 #: plugin-strings.generated.js:68
 msgid "idle"
-msgstr ""
+msgstr "ບໍ່ໄດ້ໃຊ້ງານ"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
@@ -2990,7 +3010,7 @@ msgstr ""
 #: plugin-strings.generated.js:70 plugin-strings.generated.js:230
 #: plugin-strings.generated.js:280
 msgid "lock"
-msgstr ""
+msgstr "ລັອກ"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
 #: plugin-strings.generated.js:72
@@ -3021,28 +3041,28 @@ msgstr "ເຄື່ອງຫູຟັງ"
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #: plugin-strings.generated.js:82
 msgid "pair"
-msgstr ""
+msgstr "ຈັບຄູ່"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #: plugin-strings.generated.js:86
 msgid "discover"
-msgstr ""
+msgstr "ຄົ້ນພົບ"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #: plugin-strings.generated.js:88
 msgid "car"
-msgstr ""
+msgstr "ລົດ"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #: plugin-strings.generated.js:90
 msgid "handsfree"
-msgstr ""
+msgstr "ແຮນຟຣີ"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
 #: plugin-strings.generated.js:92 plugin-strings.generated.js:362
 msgid "wireless"
-msgstr ""
+msgstr "ໄຮ້ສາຍ"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
@@ -3067,12 +3087,12 @@ msgstr "ຖອນອອກ"
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #: plugin-strings.generated.js:98
 msgid "stereo"
-msgstr ""
+msgstr "ສະເຕີລິໂອ"
 
 #. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
 #: plugin-strings.generated.js:102
 msgid "brightness"
-msgstr ""
+msgstr "ຄວາມສະຫວ່າງ"
 
 #. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
@@ -3086,7 +3106,7 @@ msgstr "ສະແດງພາສາ"
 #. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
 #: plugin-strings.generated.js:106 plugin-strings.generated.js:232
 msgid "screen"
-msgstr ""
+msgstr "ໜ້າຈໍ"
 
 #. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
@@ -3100,47 +3120,47 @@ msgstr "ອັດຕະໂນມັດ"
 #. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
 #: plugin-strings.generated.js:110
 msgid "adjust"
-msgstr ""
+msgstr "ປັບ"
 
 #. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
 #: plugin-strings.generated.js:114
 msgid "example"
-msgstr ""
+msgstr "ຕົວຢ່າງ"
 
 #. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
 #: plugin-strings.generated.js:116
 msgid "test"
-msgstr ""
+msgstr "ທົດສອບ"
 
 #. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
 #: plugin-strings.generated.js:118
 msgid "sample"
-msgstr ""
+msgstr "ຕົວຢ່າງ"
 
 #. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
 #: plugin-strings.generated.js:120
 msgid "Flight Mode"
-msgstr ""
+msgstr "ໂຫມດການບິນ"
 
 #. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
 #: plugin-strings.generated.js:122
 msgid "flight"
-msgstr ""
+msgstr "ການບິນ"
 
 #. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
 #: plugin-strings.generated.js:124
 msgid "plane"
-msgstr ""
+msgstr "ຍົນ"
 
 #. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
 #: plugin-strings.generated.js:126
 msgid "offline"
-msgstr ""
+msgstr "ອອບໄລນ໌"
 
 #. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
 #: plugin-strings.generated.js:128
 msgid "airplane"
-msgstr ""
+msgstr "ເຮືອບິນ"
 
 #. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
@@ -3163,13 +3183,13 @@ msgstr "ຮູບພາບ"
 #. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
 #: plugin-strings.generated.js:140
 msgid "hotspot"
-msgstr ""
+msgstr "ຮັອດສະປອດ"
 
 #. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:142 plugin-strings.generated.js:338
 msgid "tethering"
-msgstr ""
+msgstr "ການປ່ອຍສັນຍານ"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #: plugin-strings.generated.js:146
@@ -3196,12 +3216,12 @@ msgstr "ການກວດສອບສະກົດ"
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #: plugin-strings.generated.js:154
 msgid "correct"
-msgstr ""
+msgstr "ແກ້ໄຂ"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #: plugin-strings.generated.js:156
 msgid "suggestions"
-msgstr ""
+msgstr "ຄຳແນະນຳ"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #: plugin-strings.generated.js:158
@@ -3219,12 +3239,12 @@ msgstr "ການປັບອັກສອນອັດຕະໂນມັດ"
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #: plugin-strings.generated.js:162
 msgid "layout"
-msgstr ""
+msgstr "ເຄົ້າໂຄງ"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #: plugin-strings.generated.js:166
 msgid "words"
-msgstr ""
+msgstr "ຄຳສັບ"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #: plugin-strings.generated.js:168
@@ -3235,7 +3255,7 @@ msgstr "ສະຖານທີ່"
 #. TRANSLATORS: This is a keyword or name for the launcher plugin which is used while searching
 #: plugin-strings.generated.js:172
 msgid "launcher"
-msgstr ""
+msgstr "ຕົວເປີດແອັບ"
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
 #: plugin-strings.generated.js:178
@@ -3246,42 +3266,42 @@ msgstr "ມ້າວຊ໌"
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
 #: plugin-strings.generated.js:180
 msgid "touchpad"
-msgstr ""
+msgstr "ທັດແພັດ"
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
 #: plugin-strings.generated.js:182
 msgid "tap"
-msgstr ""
+msgstr "ແຕະ"
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
 #: plugin-strings.generated.js:184
 msgid "touch"
-msgstr ""
+msgstr "ສຳຜັດ"
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
 #: plugin-strings.generated.js:186
 msgid "click"
-msgstr ""
+msgstr "ຄລິກ"
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
 #: plugin-strings.generated.js:188
 msgid "input"
-msgstr ""
+msgstr "ການປ້ອນຂໍ້ມູນ"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugin-strings.generated.js:192
 msgid "nfc"
-msgstr ""
+msgstr "nfc"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugin-strings.generated.js:194
 msgid "near"
-msgstr ""
+msgstr "ໃກ້"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugin-strings.generated.js:196
 msgid "field"
-msgstr ""
+msgstr "ສະໜາມ"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugin-strings.generated.js:198
@@ -3299,52 +3319,52 @@ msgstr "ການປັບອັກສອນອັດຕະໂນມັດ"
 #. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
 #: plugin-strings.generated.js:206 plugin-strings.generated.js:234
 msgid "apps"
-msgstr ""
+msgstr "ແອັບ"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:208
 msgid "authorize"
-msgstr ""
+msgstr "ອະນຸຍາດ"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:210
 msgid "alerts"
-msgstr ""
+msgstr "ແຈ້ງເຕືອນ"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:212
 msgid "permissions"
-msgstr ""
+msgstr "ການອະນຸຍາດ"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:214
 msgid "badges"
-msgstr ""
+msgstr "ປ້າຍ"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:216
 msgid "facebook"
-msgstr ""
+msgstr "facebook"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:218
 msgid "twitter"
-msgstr ""
+msgstr "twitter"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:220
 msgid "flickr"
-msgstr ""
+msgstr "flickr"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:222
 msgid "gmail"
-msgstr ""
+msgstr "gmail"
 
 #. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
 #: plugin-strings.generated.js:224
 msgid "Rotation Lock"
-msgstr ""
+msgstr "ລັອກການຫມຸນ"
 
 #. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
 #: plugin-strings.generated.js:226
@@ -3380,77 +3400,77 @@ msgstr "ເຄື່ອງພິມ"
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:244
 msgid "pdf"
-msgstr ""
+msgstr "pdf"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:246
 msgid "ppd"
-msgstr ""
+msgstr "ppd"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:248
 msgid "collate"
-msgstr ""
+msgstr "ຈັດລຽງ"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:250
 msgid "copies"
-msgstr ""
+msgstr "ສຳເນົາ"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:252
 msgid "colormodel"
-msgstr ""
+msgstr "ຮູບແບບສີ"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:254
 msgid "greyscale"
-msgstr ""
+msgstr "ຂາວດຳ"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:256
 msgid "color"
-msgstr ""
+msgstr "ສີ"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:258
 msgid "laser"
-msgstr ""
+msgstr "ເລເຊີ"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:260
 msgid "ink"
-msgstr ""
+msgstr "ຫມຶກ"
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
 #: plugin-strings.generated.js:262
 msgid "Reset"
-msgstr ""
+msgstr "ຣີເຊັດ"
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
 #: plugin-strings.generated.js:264
 msgid "reset"
-msgstr ""
+msgstr "ຣີເຊັດ"
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
 #: plugin-strings.generated.js:266
 msgid "erase"
-msgstr ""
+msgstr "ລຶບ"
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
 #: plugin-strings.generated.js:268
 msgid "factory"
-msgstr ""
+msgstr "ໂຮງງານ"
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
 #: plugin-strings.generated.js:270
 msgid "clear"
-msgstr ""
+msgstr "ທ້ອງຟ້າແຈ້ງ"
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
 #: plugin-strings.generated.js:272
 msgid "restore"
-msgstr ""
+msgstr "ຄືນຄ່າ"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:276
@@ -3462,12 +3482,12 @@ msgstr "ຄວາມປອດໄຟລ໋ອກ"
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:278
 msgid "privacy"
-msgstr ""
+msgstr "ຄວາມເປັນສ່ວນຕົວ"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:282
 msgid "sim"
-msgstr ""
+msgstr "sim"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:284
@@ -3478,12 +3498,12 @@ msgstr "ເຄື່ອງພິມ"
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:286
 msgid "code"
-msgstr ""
+msgstr "ລະຫັດ"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:288
 msgid "password"
-msgstr ""
+msgstr "ລະຫັດຜ່ານ"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:290
@@ -3495,32 +3515,32 @@ msgstr "ຄໍາສັບລະຫັດ"
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:292
 msgid "swipe"
-msgstr ""
+msgstr "ປັດ"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:294
 msgid "allow"
-msgstr ""
+msgstr "ອະນຸຍາດ"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:296
 msgid "access"
-msgstr ""
+msgstr "ເຂົ້າເຖິງ"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
 #: plugin-strings.generated.js:300
 msgid "sound"
-msgstr ""
+msgstr "ສຽງ"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
 #: plugin-strings.generated.js:302
 msgid "silent"
-msgstr ""
+msgstr "ງຽບ"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
 #: plugin-strings.generated.js:304
 msgid "ringtone"
-msgstr ""
+msgstr "ສຽງເອີ້ນເຂົ້າ"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
 #: plugin-strings.generated.js:306
@@ -3531,52 +3551,52 @@ msgstr "ສະຖານທີ່"
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
 #: plugin-strings.generated.js:308
 msgid "dialpad"
-msgstr ""
+msgstr "ແປ້ນກົດ"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
 #: plugin-strings.generated.js:310
 msgid "message"
-msgstr ""
+msgstr "ຂໍ້ຄວາມ"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
 #: plugin-strings.generated.js:314
 msgid "volume"
-msgstr ""
+msgstr "ລະດັບສຽງ"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
 #: plugin-strings.generated.js:318
 msgid "time"
-msgstr ""
+msgstr "ເວລາ"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
 #: plugin-strings.generated.js:320
 msgid "date"
-msgstr ""
+msgstr "ວັນທີ"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
 #: plugin-strings.generated.js:322
 msgid "timezone"
-msgstr ""
+msgstr "ເຂດເວລາ"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:328
 msgid "usb"
-msgstr ""
+msgstr "usb"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:330
 msgid "adb"
-msgstr ""
+msgstr "adb"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:332
 msgid "mtp"
-msgstr ""
+msgstr "mtp"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:334
 msgid "rndis"
-msgstr ""
+msgstr "rndis"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:336
@@ -3588,18 +3608,18 @@ msgstr "ສາກໄຟເເບດເຕັມ"
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugin-strings.generated.js:348
 msgid "vpn"
-msgstr ""
+msgstr "vpn"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugin-strings.generated.js:350
 msgid "openvpn"
-msgstr ""
+msgstr "openvpn"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
 #: plugin-strings.generated.js:352 plugin-strings.generated.js:374
 msgid "ip"
-msgstr ""
+msgstr "ip"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugin-strings.generated.js:356
@@ -3610,17 +3630,17 @@ msgstr "ເຄື່ອງພິມ"
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
 #: plugin-strings.generated.js:364
 msgid "wifi"
-msgstr ""
+msgstr "wifi"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
 #: plugin-strings.generated.js:366
 msgid "WiFi"
-msgstr ""
+msgstr "WiFi"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
 #: plugin-strings.generated.js:372
 msgid "hidden"
-msgstr ""
+msgstr "ເຊື່ອງໄວ້"
 
 #~ msgid "Used by Ubuntu"
 #~ msgstr "ນໍາໃຊ້ໂດຍ ອູບັນຕູ"
