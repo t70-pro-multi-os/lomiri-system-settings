@@ -156,6 +156,32 @@ ItemPage {
                     }
                 }
             }
+
+            SettingsListItems.Standard {
+                id: screenshotEditor
+                text: i18n.tr("Screenshot editor")
+                Switch {
+                    id: screenshotEditorSwitch
+                    objectName: "screenshotEditor"
+                    property bool serverChecked: edgeDragGsetting.enableScreenshotEditor
+                    onServerCheckedChanged: checked = serverChecked
+                    Component.onCompleted: checked = serverChecked
+                    onTriggered: edgeDragGsetting.enableScreenshotEditor = checked
+                }
+                showDivider: false
+            }
+
+            Label {
+                anchors {
+                    left:parent.left
+                    right:parent.right
+                    leftMargin: units.gu(2)
+                    rightMargin: units.gu(2)
+                }
+                text: i18n.tr("Allow editing screenshots when pressing Vol+ & Vol-.")
+                wrapMode: Text.WordWrap
+                visible: doubleTapToWake.visible
+            }
         }
     }
 }
