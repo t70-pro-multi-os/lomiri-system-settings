@@ -30,7 +30,7 @@ ItemPage {
     flickable: gesturesFlickable
 
     GSettings {
-        id: edgeDragGsetting
+        id: shellGsetting
         schema.id: "com.lomiri.Shell"
     }
 
@@ -103,7 +103,7 @@ ItemPage {
                     }
 
                     Label {
-                        text: i18n.tr("Current value: %1").arg(edgeDragGsetting.edgeDragWidth)
+                        text: i18n.tr("Current value: %1").arg(shellGsetting.edgeDragWidth)
                     }
                     // slider row with min and max labels
                     Row {
@@ -123,7 +123,7 @@ ItemPage {
                             function formatValue(v) { return v }
                             minimumValue: 1
                             maximumValue: 5
-                            value: edgeDragGsetting.edgeDragWidth
+                            value: shellGsetting.edgeDragWidth
                             live: true
 
                             property real sliderValue: Math.round(dragSensitivity.value)
@@ -134,10 +134,10 @@ ItemPage {
                                 serverTarget: dragSensitivity
                                 serverProperty: "sliderValue"
 
-                                onSyncTriggered: edgeDragGsetting.edgeDragWidth = Math.round(value);
+                                onSyncTriggered: shellGsetting.edgeDragWidth = Math.round(value);
                             }
                             // apply the current value once the component has finished initial loading
-                            Component.onCompleted: value = edgeDragGsetting.edgeDragWidth
+                            Component.onCompleted: value = shellGsetting.edgeDragWidth
                         }
 
                         Label {
@@ -163,10 +163,10 @@ ItemPage {
                 Switch {
                     id: screenshotEditorSwitch
                     objectName: "screenshotEditor"
-                    property bool serverChecked: edgeDragGsetting.enableScreenshotEditor
+                    property bool serverChecked: shellGsetting.enableScreenshotEditor
                     onServerCheckedChanged: checked = serverChecked
                     Component.onCompleted: checked = serverChecked
-                    onTriggered: edgeDragGsetting.enableScreenshotEditor = checked
+                    onTriggered: shellGsetting.enableScreenshotEditor = checked
                 }
                 showDivider: false
             }
