@@ -18,6 +18,7 @@
  * with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
 
+import Biometryd 0.0
 import GSettings 1.0
 import QtQuick 2.4
 import SystemSettings 1.0
@@ -52,35 +53,59 @@ ItemPage {
         flickableDirection: Flickable.VerticalFlick
 
         Column {
-            anchors.left: parent.left
-            anchors.right: parent.right
+            width: parent.width
 
-            SettingsListItems.SingleValueProgression {
+            Column {
                 visible: !isSnap || showAllUI
-                property string swipe: i18n.ctr("Unlock with swipe", "None")
-                property string passcode: i18n.tr("Passcode")
-                property string passphrase: i18n.tr("Passphrase")
-                property string fingerprint: i18n.tr("Fingerprint")
+                anchors.left: parent.left
+                anchors.right: parent.right
 
-                objectName: "lockSecurity"
-                text: i18n.tr("Lock security")
-                value: {
-                    if (securityPrivacy.enableFingerprintIdentification)
-                        return fingerprint
-                    switch (securityPrivacy.securityType) {
-                        case LomiriSecurityPrivacyPanel.Swipe:
-                            return swipe
-                        case LomiriSecurityPrivacyPanel.Passcode:
-                            return passcode
-                        case LomiriSecurityPrivacyPanel.Passphrase:
-                            return passphrase
-                        case LomiriSecurityPrivacyPanel.Fingerprint:
-                            return fingerprint
+                SettingsItemTitle {
+                    id: securityTitle
+                    objectName: "lockSecurity"
+                    text: i18n.tr("Unlock the device using:")
+                }
+
+                SettingsListItems.SingleValueProgression {
+                    property string swipe: i18n.ctr("Unlock with swipe", "None")
+                    property string passcode: i18n.tr("Passcode")
+                    property string passphrase: i18n.tr("Passphrase")
+
+                    text: {
+                        switch (securityPrivacy.securityType) {
+                            case LomiriSecurityPrivacyPanel.Swipe:
+                                return swipe
+                            case LomiriSecurityPrivacyPanel.Passcode:
+                                return passcode
+                            case LomiriSecurityPrivacyPanel.Passphrase:
+                                return passphrase
+                        }
+                    }
+
+                    onClicked: pageStack.addPageToNextColumn(
+                        root, Qt.resolvedUrl("LockSecurity.qml"),
+                        {securityPrivacy: securityPrivacy})
+                }
+
+                SettingsListItems.SingleValueProgression {
+                    visible: Biometryd.available
+                    text: i18n.tr("Fingerprint")
+                    value: securityPrivacy.enableFingerprintIdentification ? i18n.tr("On") : i18n.tr("Off")
+                    layout.summary.maximumLineCount: 3
+                    enabled: securityPrivacy.securityType != LomiriSecurityPrivacyPanel.Swipe
+                    showDivider: enabled
+                    onClicked: {
+                        pageStack.addPageToNextColumn(
+                        root, Qt.resolvedUrl("BioMetrics.qml"),
+                        {securityPrivacy: securityPrivacy})
                     }
                 }
-                onClicked: pageStack.addPageToNextColumn(
-                    root, Qt.resolvedUrl("LockSecurity.qml"),
-                    {securityPrivacy: securityPrivacy})
+
+                SettingsListItems.SingleValue {
+                    id: fingerPrintHint
+                    visible: securityPrivacy.securityType === LomiriSecurityPrivacyPanel.Swipe
+                    layout.summary.text: i18n.tr("Fingerprint can only be used with passcode or password unlock method")
+                }
             }
 
             SettingsListItems.SingleValueProgression {
@@ -132,6 +157,16 @@ ItemPage {
                 id: lockedPermissions
                 text: i18n.tr("When locked:")
                 visible: !isSnap || showAllUI
+            }
+
+            SettingsListItems.Standard {
+                text: i18n.tr("Stats on welcome screen")
+                CheckBox {
+                    property bool serverChecked: securityPrivacy.statsWelcomeScreen
+                    onServerCheckedChanged: checked = serverChecked
+                    Component.onCompleted: checked = serverChecked
+                    onTriggered: securityPrivacy.statsWelcomeScreen = checked
+                }
             }
 
             SettingsListItems.Standard {

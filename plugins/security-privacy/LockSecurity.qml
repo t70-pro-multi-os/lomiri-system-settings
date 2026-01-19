@@ -18,7 +18,6 @@
  * You should have received a copy of the GNU General Public License along
  * with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
-import Biometryd 0.0
 import GSettings 1.0
 import QtQuick 2.4
 import QtQuick.Layouts 1.1
@@ -67,28 +66,7 @@ ItemPage {
         dialog.accepted.connect(function() {
             unlockMethod.setMethod(securityPrivacy.securityType)
             PopupUtils.close(dialog)
-            if (dialog.newMethod === LomiriSecurityPrivacyPanel.Passcode) {
-                openPinPromptsPage()
-            }
         });
-    }
-
-    function openPinPromptsPage() {
-        var incubator = pageStack.addPageToNextColumn(page, Qt.resolvedUrl("PincodePrompts.qml"))
-        if (incubator.status === Component.Ready) {
-            incubator.object.passCodeChangeRequested.connect(function() {
-                openDialog(LomiriSecurityPrivacyPanel.Passcode)
-            });
-        } else {
-            incubator.onStatusChanged = function(status) {
-                if (status === Component.Ready) {
-                    incubator.object.passCodeChangeRequested.connect(function() {
-                        openDialog(LomiriSecurityPrivacyPanel.Passcode)
-                    });
-                }
-            }
-        }
-
     }
 
     RegExpValidator {
@@ -437,24 +415,22 @@ ItemPage {
         }
     }
 
-    Component {
-        id: fingerprintPage
-        Fingerprints {
-        }
-    }
+     ListModel {
+        id: promptsModel
 
-    onActiveChanged: {
-        if (active) {
-            sizeObserver.start();
-        } else {
-            sizeObserver.stop();
+        function findIndex(pinCodePromptManager) {
+            for(var i = 0; i < count; i++) {
+                var element = get(i);
+                if (pinCodePromptManager === element.manager) {
+                    return i;
+                }
+            }
+            return 0;
         }
-    }
 
-    onEnrolledFingerprintsChanged: {
-        // in case user reset its fingerprints and we still have fingerprint unlock set
-        if (enrolledFingerprints === 0 && securityPrivacy.enableFingerprintIdentification) {
-            securityPrivacy.enableFingerprintIdentification = false
+        Component.onCompleted: {
+            append({name: i18n.tr("Keyboard prompt"), description: i18n.tr("Default keyboard input"), manager: "PinPrompt"})
+            append({name: i18n.tr("Circle pattern"), description: i18n.tr("Click or swipe on digits to unlock"), manager: "ClockPinPrompt"})
         }
     }
 
@@ -474,13 +450,16 @@ ItemPage {
             id: lockArea
             anchors.left: parent.left
             anchors.right: parent.right
+            spacing: units.gu(0.5)
 
             SettingsItemTitle {
                 text: i18n.tr("Unlock the device using:")
             }
 
-            ListItems.ItemSelector {
+            OptionSelector {
                 id: unlockMethod
+                anchors.horizontalCenter: lockArea.horizontalCenter
+                width: parent.width - units.gu(4)
                 expanded: true
                 model: [
                     { text: i18n.tr("Swipe (no security)"), method: LomiriSecurityPrivacyPanel.Swipe},
@@ -507,11 +486,7 @@ ItemPage {
                 selectedIndex: model.findIndex(element => element.method === securityPrivacy.securityType)
                 onDelegateClicked: {
                     const requestedMethod = model[index].method
-                    if (securityPrivacy.securityType === LomiriSecurityPrivacyPanel.Passcode && securityPrivacy.securityType === requestedMethod) {
-                        page.openPinPromptsPage()
-                    } else{
-                        openDialog(requestedMethod)
-                    }
+                    openDialog(requestedMethod)
                 }
             }
 
@@ -539,97 +514,43 @@ ItemPage {
             }
 
             Column {
-                visible: Biometryd.available
-                width: parent.width
+                id: content
+                anchors.left: parent.left
+                anchors.right: parent.right
+                spacing: units.gu(0.5)
+                visible: securityPrivacy.securityType == LomiriSecurityPrivacyPanel.Passcode
 
                 SettingsItemTitle {
-                    text: i18n.tr("Biometrics:")
+                    text: i18n.tr("Select pin code prompt:")
                 }
 
-                SettingsListItems.Standard {
-                    id: fingerPrintToggle
-                    text: i18n.tr("Fingerprint")
-                    layout.subtitle.text: {
-                        if (page.enrolledFingerprints === 0) {
-                            return i18n.tr("No fingerprints set")
+                OptionSelector {
+                    id: pincodePromptSelector
+                    expanded: true
+                    anchors.horizontalCenter: content.horizontalCenter
+                    width: parent.width - units.gu(4)
+
+                    model:  promptsModel
+                    delegate: OptionSelectorDelegate {
+                        height: units.gu(5)
+                        text: name
+                        subText: description
+                    }
+                    onDelegateClicked: {
+                        if (index === selectedIndex) {
+                            return; // nothing to do
                         }
-                        return ""
-                    }
 
-                    enabled: page.enrolledFingerprints > 0 && securityPrivacy.securityType !== LomiriSecurityPrivacyPanel.Swipe
-                    showDivider: false
-
-                    Switch {
-                        checked: securityPrivacy.enableFingerprintIdentification
-                        onClicked: securityPrivacy.enableFingerprintIdentification = !securityPrivacy.enableFingerprintIdentification
+                        securityPrivacy.pinCodePromptManager = promptsModel.get(index).manager
                     }
                 }
 
-                SettingsListItems.SingleValue {
-                    id: fingerPrintHint
-                    visible: securityPrivacy.securityType === LomiriSecurityPrivacyPanel.Swipe
-                    layout.summary.text: i18n.tr("Fingerprint can only be used with passcode or password unlock method")
-                }
-
-                SettingsListItems.SingleValueProgression {
-                    text: i18n.tr("Fingerprint ID")
-                    visible: securityPrivacy.securityType !== LomiriSecurityPrivacyPanel.Swipe
-
-                    onClicked: {
-                        pageStack.addPageToNextColumn(page, fingerprintPage, {
-                                                          passcodeSet: securityPrivacy.securityType !== LomiriSecurityPrivacyPanel.Swipe
-                                                      })
-                    }
+                Binding {
+                    target: pincodePromptSelector
+                    property: "selectedIndex"
+                    value: promptsModel.findIndex(securityPrivacy.pinCodePromptManager)
                 }
             }
         }
-    }
-
-    // This observer is used to decide whether or not to enabled Fingerprint ID
-    // to be selected by the user as a security method.
-    Observer {
-        id: sizeObserver
-        onFailed: {
-            page.enrolledFingerprints = 0;
-            _op = null;
-        }
-        onSucceeded: {
-            page.enrolledFingerprints = result;
-            _op = null;
-        }
-        onCanceled: {
-            console.log('onCanceled')
-            _op = null
-        }
-
-        function start () {
-            if (Biometryd.available) {
-                _op = Biometryd.defaultDevice.templateStore.size(user);
-                _op.start(sizeObserver);
-            }
-        }
-
-        function stop () {
-            if (Biometryd.available && _op) {
-                _op.cancel()
-            }
-        }
-
-        property var _op: null
-
-        Component.onDestruction: stop();
-    }
-
-    Connections {
-        target: Biometryd
-        function onAvailableChanged(available) {
-            if (available)
-                sizeObserver.start();
-        }
-    }
-
-    User {
-        id: user
-        uid: LomiriSettingsFingerprint.uid
     }
 }

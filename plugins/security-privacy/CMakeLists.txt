@@ -28,6 +28,7 @@ set(QML_SOURCES
     PageComponent.qml
     PhoneLocking.qml
     PincodePrompts.qml
+    BioMetrics.qml
     SimPin.qml
     sims.js
 )

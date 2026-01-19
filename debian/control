@@ -89,7 +89,7 @@ Depends:
  qml-module-lomiri-components-extras,
  qml-module-lomiri-connectivity (>= 0.7.1),
  qml-module-lomiri-content,
- qml-module-lomiri-settings-components,
+ qml-module-lomiri-settings-components (= 1.2.0~),
  qml-module-lomiri-settings-fingerprint,
  qml-module-lomiri-settings-menus,
  qml-module-lomiri-settings-vpn,
