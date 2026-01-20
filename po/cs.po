@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-10-22 15:35+0000\n"
-"PO-Revision-Date: 2025-11-24 14:51+0000\n"
+"PO-Revision-Date: 2026-01-22 12:47+0000\n"
 "Last-Translator: Jozef Mlich <jmlich83@gmail.com>\n"
-"Language-Team: Czech <https://hosted.weblate.org/projects/lomiri/"
-"lomiri-system-settings/cs/>\n"
+"Language-Team: Czech <https://hosted.weblate.org/projects/lomiri/lomiri-"
+"system-settings/cs/>\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=((n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2);\n"
-"X-Generator: Weblate 5.15-dev\n"
+"X-Generator: Weblate 5.16-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -728,10 +728,8 @@ msgid "Paired devices:"
 msgstr "Spárované zařízení:"
 
 #: plugins/bluetooth/PageComponent.qml:350
-#, fuzzy
-#| msgid "Paired devices:"
 msgid "Available devices:"
-msgstr "Spárované zařízení:"
+msgstr "Zařízení k dispozici:"
 
 #: plugins/bluetooth/PageComponent.qml:360
 msgid "Searching…"
@@ -839,10 +837,8 @@ msgid "Example"
 msgstr "Příklad"
 
 #: plugins/example/PageComponent.qml:37
-#, fuzzy
-#| msgid "Example"
 msgid "Example Text"
-msgstr "Příklad"
+msgstr "Příklad textu"
 
 #. TRANSLATORS: This is a keyword or name for the gestures plugin which is used while searching
 #: plugins/gestures/PageComponent.qml:29 plugin-strings.generated.js:132
@@ -1743,20 +1739,14 @@ msgid "Please enter your PIN or password to continue"
 msgstr "Zadejte svůj PIN nebo heslo, abyste mohli pokračovat"
 
 #: plugins/security-privacy/Encryption.qml:124
-#, fuzzy
-#| msgid "Show password"
 msgid "PIN or password"
-msgstr "Zobrazit heslo"
+msgstr "Zobrazit PIN nebo heslo"
 
 #: plugins/security-privacy/Encryption.qml:182
 msgid "About encryption on your device:"
 msgstr "O šifrování na vašem zařízení:"
 
 #: plugins/security-privacy/Encryption.qml:187
-#, fuzzy
-#| msgid ""
-#| "Encryption protects against access to phone data when the phone is "
-#| "connected to a PC or other device."
 msgid ""
 "• Encryption protects against access to phone data when the phone is "
 "connected to a PC or other device."
@@ -1781,16 +1771,12 @@ msgstr ""
 "přesun volné místo. "
 
 #: plugins/security-privacy/Encryption.qml:210
-#, fuzzy
-#| msgid "Encryption"
 msgid "Encrypt device"
-msgstr "Šifrování"
+msgstr "Šifrovat zařízení"
 
 #: plugins/security-privacy/Encryption.qml:223
-#, fuzzy
-#| msgid "Encryption"
 msgid "Encryption is enabled."
-msgstr "Šifrování"
+msgstr "Šifrování je povoleno"
 
 #: plugins/security-privacy/Location.qml:96
 msgid "Let the device detect your location:"
@@ -2265,10 +2251,8 @@ msgid "Calendar reminder sound:"
 msgstr "Zvuk připomenutí kalendáře:"
 
 #: plugins/sound/PageComponent.qml:305 plugins/sound/PageComponent.qml:312
-#, fuzzy
-#| msgid "Calendar"
 msgid "Calendar sound"
-msgstr "Kalendář"
+msgstr "Zvuk kalendáře"
 
 #: plugins/sound/PageComponent.qml:326
 msgid "Other sounds:"
@@ -2283,16 +2267,12 @@ msgid "Other vibrations"
 msgstr "Ostatní vibrace"
 
 #: plugins/sound/SoundSelector.qml:105
-#, fuzzy
-#| msgid "Other sounds:"
 msgid "System sounds"
-msgstr "Ostatní zvuky:"
+msgstr "Sytémové zvuky"
 
 #: plugins/sound/SoundSelector.qml:105
-#, fuzzy
-#| msgid "Custom message sound"
 msgid "Custom sounds"
-msgstr "Vlastní zvuk zprávy"
+msgstr "Vlastní zvuk"
 
 #: plugins/sound/SoundSelector.qml:189
 msgid "Use the \"+\" button to import new sound"
@@ -2379,26 +2359,20 @@ msgid "USB"
 msgstr "USB"
 
 #: plugins/usb/PageComponent.qml:30
-#, fuzzy
-#| msgid "Used for:"
 msgid "Use USB for:"
-msgstr "Použito pro:"
+msgstr "Použít USB pro:"
 
 #: plugins/usb/PageComponent.qml:34
-#, fuzzy
-#| msgid "Charging now"
 msgid "Charging only"
-msgstr "Nabíjí se"
+msgstr "Pouze nabíjení"
 
 #: plugins/usb/PageComponent.qml:35
 msgid "File transfer"
 msgstr "Přenos souborů"
 
 #: plugins/usb/PageComponent.qml:36
-#, fuzzy
-#| msgid "tethering"
 msgid "USB tethering"
-msgstr "sdílení připojení"
+msgstr "Sdílení připojení přes USB"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugins/vpn/PageComponent.qml:31 plugin-strings.generated.js:340
@@ -2602,9 +2576,9 @@ msgstr "Brána"
 #, qt-format
 msgid "%1 will be filled with the SSID of the wifi network"
 msgid_plural "Connect to %1"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Připojit k %1"
+msgstr[1] "Připojit k %1"
+msgstr[2] "Připojit k %1"
 
 #: plugins/wifi/OtherNetwork.qml:117
 msgid "Connect to Hidden Network"
@@ -2639,10 +2613,8 @@ msgid "LEAP"
 msgstr "LEAP"
 
 #: plugins/wifi/OtherNetwork.qml:348
-#, fuzzy
-#| msgid "Personal"
 msgid "WPA3 Personal"
-msgstr "Osobní"
+msgstr "WPA3 Personal"
 
 #: plugins/wifi/OtherNetwork.qml:357
 msgid "This network is insecure!"
