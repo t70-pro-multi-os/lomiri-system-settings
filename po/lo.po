@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-10-22 15:35+0000\n"
-"PO-Revision-Date: 2026-01-25 17:30+0000\n"
+"PO-Revision-Date: 2026-01-25 17:49+0000\n"
 "Last-Translator: BoneNI <bounkirdni@gmail.com>\n"
 "Language-Team: Lao <https://hosted.weblate.org/projects/lomiri/lomiri-system-"
 "settings/lo/>\n"
@@ -885,11 +885,11 @@ msgstr "ການເລີ່ມຕົ້ນຮອດສະປອດຈະເປ
 #: plugins/security-privacy/LockSecurity.qml:383
 #: plugins/security-privacy/SimPin.qml:186
 msgid "Change"
-msgstr "ປ່ຽນ"
+msgstr "ປ່ຽນແປງ"
 
 #: plugins/hotspot/HotspotSetup.qml:250
 msgid "Start"
-msgstr "ເລີ່ມ"
+msgstr "ເລີ່ມຕົ້ນ"
 
 #. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
 #: plugins/hotspot/PageComponent.qml:33 plugins/hotspot/PageComponent.qml:85
