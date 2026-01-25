@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-10-22 15:35+0000\n"
-"PO-Revision-Date: 2026-01-25 06:43+0000\n"
+"PO-Revision-Date: 2026-01-25 15:39+0000\n"
 "Last-Translator: BoneNI <bounkirdni@gmail.com>\n"
 "Language-Team: Lao <https://hosted.weblate.org/projects/lomiri/lomiri-system-"
 "settings/lo/>\n"
@@ -1746,7 +1746,7 @@ msgstr "ຂໍ້ຜິດພາດທີ່ບໍ່ຮູ້ຈັກ"
 
 #: plugins/security-privacy/Encryption.qml:82
 msgid "Error"
-msgstr "ຂໍ້ຜິດພາດ"
+msgstr "ຜິດພາດ"
 
 #: plugins/security-privacy/Encryption.qml:98
 msgid "Encryption"
@@ -2258,7 +2258,7 @@ msgstr "ການໂທ:"
 
 #: plugins/sound/PageComponent.qml:174 plugins/sound/PageComponent.qml:180
 msgid "Ringtone"
-msgstr "ສຽງເອີ້ນເຂົ້າ"
+msgstr "ສຽງຮຽກເຂົ້າ"
 
 #: plugins/sound/PageComponent.qml:204
 msgid "Vibrate on ring"
