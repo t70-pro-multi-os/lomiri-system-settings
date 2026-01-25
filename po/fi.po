@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-10-22 15:35+0000\n"
-"PO-Revision-Date: 2025-11-17 13:51+0000\n"
-"Last-Translator: Priit Jõerüüt <jrthwlate@users.noreply.hosted.weblate.org>\n"
-"Language-Team: Finnish <https://hosted.weblate.org/projects/lomiri/"
-"lomiri-system-settings/fi/>\n"
+"PO-Revision-Date: 2026-01-25 16:48+0000\n"
+"Last-Translator: Jiri Grönroos <jiri.gronroos@iki.fi>\n"
+"Language-Team: Finnish <https://hosted.weblate.org/projects/lomiri/lomiri-"
+"system-settings/fi/>\n"
 "Language: fi\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15-dev\n"
+"X-Generator: Weblate 5.16-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -723,10 +723,8 @@ msgid "Paired devices:"
 msgstr "Paritetut laitteet:"
 
 #: plugins/bluetooth/PageComponent.qml:350
-#, fuzzy
-#| msgid "Paired devices:"
 msgid "Available devices:"
-msgstr "Paritetut laitteet:"
+msgstr "Saatavilla olevat laitteet:"
 
 #: plugins/bluetooth/PageComponent.qml:360
 msgid "Searching…"
@@ -834,10 +832,8 @@ msgid "Example"
 msgstr "Esimerkki"
 
 #: plugins/example/PageComponent.qml:37
-#, fuzzy
-#| msgid "Example"
 msgid "Example Text"
-msgstr "Esimerkki"
+msgstr "Esimerkkiteksti"
 
 #. TRANSLATORS: This is a keyword or name for the gestures plugin which is used while searching
 #: plugins/gestures/PageComponent.qml:29 plugin-strings.generated.js:132
@@ -850,11 +846,11 @@ msgstr "Napauta herättääksesi"
 
 #: plugins/gestures/PageComponent.qml:78
 msgid "Double-tap anywhere on the screen to wake device."
-msgstr ""
+msgstr "Kaksoisnapauta mitä tahansa näytön aluetta herättääksesi laitteen."
 
 #: plugins/gestures/PageComponent.qml:92
 msgid "Edge drag areas width:"
-msgstr ""
+msgstr "Reunan vetoalueiden leveys:"
 
 #: plugins/gestures/PageComponent.qml:106
 #, qt-format
@@ -1113,7 +1109,7 @@ msgstr "Työpöytä ja käynnistin"
 
 #: plugins/launcher/PageComponent.qml:67
 msgid "On desktop mode:"
-msgstr ""
+msgstr "Työpöytätilassa:"
 
 #: plugins/launcher/PageComponent.qml:75
 msgid "Enable workspaces"
@@ -1271,11 +1267,11 @@ msgstr "Äärimmäiset uhat terveydelle ja omaisuudelle"
 
 #: plugins/notifications/CellBroadcast.qml:200
 msgid "Severe threats"
-msgstr ""
+msgstr "Vakavat uhat"
 
 #: plugins/notifications/CellBroadcast.qml:201
 msgid "Severe threats to life and property"
-msgstr ""
+msgstr "Vakavat uhat terveydelle ja omaisuudelle"
 
 #: plugins/notifications/CellBroadcast.qml:214
 msgid "AMBER Alerts"
@@ -1295,13 +1291,11 @@ msgstr ""
 
 #: plugins/notifications/CellBroadcast.qml:242
 msgid "Tests"
-msgstr ""
+msgstr "Testit"
 
 #: plugins/notifications/CellBroadcast.qml:243
-#, fuzzy
-#| msgid "alerts"
 msgid "Tests alerts"
-msgstr "hälytykset"
+msgstr "Testihälytykset"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugins/notifications/ClickAppNotifications.qml:62
@@ -1676,32 +1670,38 @@ msgstr "Verkkotilit…"
 #: plugins/security-privacy/Encryption.qml:33
 #: plugins/security-privacy/PageComponent.qml:157
 msgid "Encryption (Experimental)"
-msgstr ""
+msgstr "Salaus (kokeellinen)"
 
 #: plugins/security-privacy/Encryption.qml:57
 msgid "Setup failed, please try again later."
-msgstr ""
+msgstr "Määritys epäonnistui, yritä myöhemmin uudelleen."
 
 #: plugins/security-privacy/Encryption.qml:59
 msgid ""
 "Storage is low. Please make available space by removing unnecessary files "
 "and try again."
 msgstr ""
+"Tallennustila on vähissä. Vapauta tallennustilaa poistamalla tarpeettomia "
+"tiedostoja ja yritä uudelleen."
 
 #: plugins/security-privacy/Encryption.qml:61
 msgid "Encryption failed. Please try again later."
-msgstr ""
+msgstr "Salaus epäonnistui. Yritä myöhemmin uudelleen."
 
 #: plugins/security-privacy/Encryption.qml:63
 msgid ""
 "Migration failed. Please make available space by removing old files and try "
 "again."
 msgstr ""
+"Migraatio epäonnistui. Vapauta tallennustilaa poistamalla vanhoja tiedostoja "
+"ja yritä uudelleen."
 
 #: plugins/security-privacy/Encryption.qml:65
 msgid ""
 "Disabling autologin failed. Please report this incident to the developers."
 msgstr ""
+"Automaattisen kirjautumisen poistaminen käytöstä epäonnistui. Ilmoita tästä "
+"tapahtumasta kehittäjille."
 
 #: plugins/security-privacy/Encryption.qml:67
 msgid ""
@@ -1719,7 +1719,7 @@ msgstr "Tuntematon virhe"
 
 #: plugins/security-privacy/Encryption.qml:82
 msgid "Error"
-msgstr ""
+msgstr "Virhe"
 
 #: plugins/security-privacy/Encryption.qml:98
 msgid "Encryption"
@@ -1727,33 +1727,27 @@ msgstr "Salaus"
 
 #: plugins/security-privacy/Encryption.qml:99
 msgid "Encrypting device, please don't close this window."
-msgstr ""
+msgstr "Salataan laitetta, älä sulje tätä ikkunaa."
 
 #: plugins/security-privacy/Encryption.qml:100
 msgid "Please enter your PIN or password to continue"
-msgstr ""
+msgstr "Kirjoita PIN-koodisi tai salasanasi jatkaaksesi"
 
 #: plugins/security-privacy/Encryption.qml:124
-#, fuzzy
-#| msgid "Show password"
 msgid "PIN or password"
-msgstr "Näytä salasana"
+msgstr "PIN-koodi tai salasana"
 
 #: plugins/security-privacy/Encryption.qml:182
 msgid "About encryption on your device:"
-msgstr ""
+msgstr "Tietoja laitteen salauksesta:"
 
 #: plugins/security-privacy/Encryption.qml:187
-#, fuzzy
-#| msgid ""
-#| "Encryption protects against access to phone data when the phone is "
-#| "connected to a PC or other device."
 msgid ""
 "• Encryption protects against access to phone data when the phone is "
 "connected to a PC or other device."
 msgstr ""
-"Salaus turvaa puhelimen tietoja, kun puhelin yhdistetään tietokoneeseen tai "
-"muuhun laitteeseen."
+"• Salaus turvaa pääsyä puhelimen tietoihin, kun puhelin yhdistetään "
+"tietokoneeseen tai muuhun laitteeseen."
 
 #: plugins/security-privacy/Encryption.qml:194
 msgid ""
@@ -1768,16 +1762,12 @@ msgid ""
 msgstr ""
 
 #: plugins/security-privacy/Encryption.qml:210
-#, fuzzy
-#| msgid "Encryption"
 msgid "Encrypt device"
-msgstr "Salaus"
+msgstr "Salaa laite"
 
 #: plugins/security-privacy/Encryption.qml:223
-#, fuzzy
-#| msgid "Encryption"
 msgid "Encryption is enabled."
-msgstr "Salaus"
+msgstr "Salaus on käytössä."
 
 #: plugins/security-privacy/Location.qml:96
 msgid "Let the device detect your location:"
@@ -2250,13 +2240,11 @@ msgstr "Värinä ja viestiääni"
 
 #: plugins/sound/PageComponent.qml:298
 msgid "Calendar reminder sound:"
-msgstr ""
+msgstr "Kalenterin muistutuksen ääni:"
 
 #: plugins/sound/PageComponent.qml:305 plugins/sound/PageComponent.qml:312
-#, fuzzy
-#| msgid "Calendar"
 msgid "Calendar sound"
-msgstr "Kalenteri"
+msgstr "Kalenterin ääni"
 
 #: plugins/sound/PageComponent.qml:326
 msgid "Other sounds:"
@@ -2275,14 +2263,12 @@ msgid "System sounds"
 msgstr "Järjestelmääänet"
 
 #: plugins/sound/SoundSelector.qml:105
-#, fuzzy
-#| msgid "Custom message sound"
 msgid "Custom sounds"
-msgstr "Mukautettu viestin ääni"
+msgstr "Mukautetut äänet"
 
 #: plugins/sound/SoundSelector.qml:189
 msgid "Use the \"+\" button to import new sound"
-msgstr ""
+msgstr "Napauta \"+\"-painiketta tuodaksesi uuden äänen"
 
 #: plugins/sound/SoundSelector.qml:294
 msgid "Choose from"
@@ -2365,26 +2351,20 @@ msgid "USB"
 msgstr "USB"
 
 #: plugins/usb/PageComponent.qml:30
-#, fuzzy
-#| msgid "Used for:"
 msgid "Use USB for:"
-msgstr "Käyttökohde:"
+msgstr "USB:n käyttökohde:"
 
 #: plugins/usb/PageComponent.qml:34
-#, fuzzy
-#| msgid "Charging now"
 msgid "Charging only"
-msgstr "Ladataan nyt"
+msgstr "Vain lataus"
 
 #: plugins/usb/PageComponent.qml:35
 msgid "File transfer"
-msgstr ""
+msgstr "Tiedostonsiirto"
 
 #: plugins/usb/PageComponent.qml:36
-#, fuzzy
-#| msgid "tethering"
 msgid "USB tethering"
-msgstr "yhteydenjako"
+msgstr "Verkkoyhteyden jako USB:llä"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugins/vpn/PageComponent.qml:31 plugin-strings.generated.js:340
@@ -2580,7 +2560,7 @@ msgstr ""
 
 #: plugins/wifi/NetworkDetailsBrief.qml:101
 msgid "Gateway"
-msgstr ""
+msgstr "Yhdyskäytävä"
 
 #: plugins/wifi/OtherNetwork.qml:116
 #, qt-format
@@ -2622,10 +2602,8 @@ msgid "LEAP"
 msgstr "LEAP"
 
 #: plugins/wifi/OtherNetwork.qml:348
-#, fuzzy
-#| msgid "Personal"
 msgid "WPA3 Personal"
-msgstr "Henkilökohtaiset"
+msgstr "WPA3 Personal"
 
 #: plugins/wifi/OtherNetwork.qml:357
 msgid "This network is insecure!"
