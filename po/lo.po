@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-10-22 15:35+0000\n"
-"PO-Revision-Date: 2026-01-25 16:48+0000\n"
+"PO-Revision-Date: 2026-01-25 17:18+0000\n"
 "Last-Translator: BoneNI <bounkirdni@gmail.com>\n"
 "Language-Team: Lao <https://hosted.weblate.org/projects/lomiri/lomiri-system-"
 "settings/lo/>\n"
@@ -743,7 +743,7 @@ msgstr "ຄວາມແຈ້ງ ແລະ ໜ້າຈໍ"
 #: plugins/brightness/plugin/brightness-plugin.cpp:65
 #: plugin-strings.generated.js:100
 msgid "Brightness"
-msgstr "ຄວາມແຈ້ງ"
+msgstr "ຄວາມສະຫວ່າງ"
 
 #: plugins/brightness/PageComponent.qml:88
 msgid "Display brightness:"
@@ -2855,7 +2855,7 @@ msgstr "ສິນລະປະ"
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:50
 msgid "photo"
-msgstr "ຮູບ"
+msgstr "ຮູບພາບ"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:52
