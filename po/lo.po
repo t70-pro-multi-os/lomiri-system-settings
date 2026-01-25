@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-10-22 15:35+0000\n"
-"PO-Revision-Date: 2026-01-25 17:18+0000\n"
+"PO-Revision-Date: 2026-01-25 17:30+0000\n"
 "Last-Translator: BoneNI <bounkirdni@gmail.com>\n"
 "Language-Team: Lao <https://hosted.weblate.org/projects/lomiri/lomiri-system-"
 "settings/lo/>\n"
@@ -885,7 +885,7 @@ msgstr "ການເລີ່ມຕົ້ນຮອດສະປອດຈະເປ
 #: plugins/security-privacy/LockSecurity.qml:383
 #: plugins/security-privacy/SimPin.qml:186
 msgid "Change"
-msgstr "ປ່ຽນແປງ"
+msgstr "ປ່ຽນ"
 
 #: plugins/hotspot/HotspotSetup.qml:250
 msgid "Start"
@@ -2650,7 +2650,7 @@ msgstr "ການຈັດຫາ Pac"
 
 #: plugins/wifi/OtherNetwork.qml:711
 msgid "Disabled"
-msgstr "ປິດການໃຊ້ງານ"
+msgstr "ປິດໃຊ້ງານ"
 
 #: plugins/wifi/OtherNetwork.qml:712
 msgid "Anonymous"
