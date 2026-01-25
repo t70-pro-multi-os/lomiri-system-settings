@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-10-22 15:35+0000\n"
-"PO-Revision-Date: 2026-01-25 17:49+0000\n"
+"PO-Revision-Date: 2026-01-25 18:03+0000\n"
 "Last-Translator: BoneNI <bounkirdni@gmail.com>\n"
 "Language-Team: Lao <https://hosted.weblate.org/projects/lomiri/lomiri-system-"
 "settings/lo/>\n"
@@ -1467,7 +1467,7 @@ msgstr "ເຄື່ອງພິມທີ່ຄົ້ນພົບ"
 
 #: plugins/printing/PageComponent.qml:136
 msgid "Delete"
-msgstr "ລືບ"
+msgstr "ລຶບ"
 
 #: plugins/printing/PageComponent.qml:149
 #: plugins/printing/printer-sub-pages/Policies.qml:50
@@ -1699,7 +1699,7 @@ msgstr "ຂໍ້ຜິດພາດທີ່ບໍ່ຮູ້ຈັກ"
 
 #: plugins/security-privacy/Encryption.qml:82
 msgid "Error"
-msgstr "ຜິດພາດ"
+msgstr "ຂໍ້ຜິດພາດ"
 
 #: plugins/security-privacy/Encryption.qml:98
 msgid "Encryption"
