@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-10-22 15:35+0000\n"
-"PO-Revision-Date: 2026-01-30 10:33+0000\n"
+"PO-Revision-Date: 2026-01-31 18:04+0000\n"
 "Last-Translator: mahmucan nahmudo <erenbalik76@protonmail.com>\n"
 "Language-Team: Turkish <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings/tr/>\n"
@@ -1122,7 +1122,7 @@ msgstr "Masaüstü ve Başlatıcı"
 
 #: plugins/launcher/PageComponent.qml:67
 msgid "On desktop mode:"
-msgstr ""
+msgstr "Masaüstü modunda:"
 
 #: plugins/launcher/PageComponent.qml:75
 msgid "Enable workspaces"
@@ -2581,8 +2581,8 @@ msgstr "Geçit"
 #, qt-format
 msgid "%1 will be filled with the SSID of the wifi network"
 msgid_plural "Connect to %1"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1, Wi-Fi ağının SSID'si ile doldurulacak"
+msgstr[1] "%1 ağına bağlan"
 
 #: plugins/wifi/OtherNetwork.qml:117
 msgid "Connect to Hidden Network"
