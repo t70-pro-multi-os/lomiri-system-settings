@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-10-22 15:35+0000\n"
-"PO-Revision-Date: 2026-01-03 19:01+0000\n"
+"PO-Revision-Date: 2026-02-10 04:08+0000\n"
 "Last-Translator: Priit Jõerüüt <jrthwlate@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Estonian <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings/et/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.1\n"
+"X-Generator: Weblate 5.16-dev\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
 msgid "System Settings"
@@ -1986,15 +1986,15 @@ msgstr "Väljas"
 
 #: plugins/security-privacy/PageComponent.qml:165
 msgid "Privacy"
-msgstr ""
+msgstr "Privaatsus"
 
 #: plugins/security-privacy/PageComponent.qml:169
 msgid "Stats on welcome screen"
-msgstr ""
+msgstr "Statistika avavaates"
 
 #: plugins/security-privacy/PageComponent.qml:179
 msgid "Messages on welcome screen"
-msgstr ""
+msgstr "Sõnumid avavaates"
 
 #: plugins/security-privacy/PhoneLocking.qml:61
 msgid "Passcode"
@@ -2152,7 +2152,7 @@ msgstr ""
 
 #: plugins/security-privacy/here-terms.qml:24
 msgid "Nokia HERE"
-msgstr ""
+msgstr "Here Technologies"
 
 #: plugins/security-privacy/securityprivacy.cpp:419
 msgid "Incorrect passcode. Try again."
@@ -2164,7 +2164,7 @@ msgstr "Vigane salafraas. Palun proovi uuesti."
 
 #: plugins/security-privacy/securityprivacy.cpp:424
 msgid "Could not set security mode"
-msgstr ""
+msgstr "Turvarežiimi määratlemine ei õnnestunud"
 
 #: plugins/security-privacy/securityprivacy.cpp:447
 msgid "Could not set security display hint"
