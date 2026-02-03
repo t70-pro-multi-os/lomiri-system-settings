@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-10-22 15:35+0000\n"
-"PO-Revision-Date: 2026-01-25 16:48+0000\n"
-"Last-Translator: Jiri Grönroos <jiri.gronroos@iki.fi>\n"
+"PO-Revision-Date: 2026-02-10 04:08+0000\n"
+"Last-Translator: Midrielen <jimitoivo.jaakkola@outlook.com>\n"
 "Language-Team: Finnish <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings/fi/>\n"
 "Language: fi\n"
@@ -423,7 +423,7 @@ msgstr "Viimeisin täysi lataus"
 
 #: plugins/battery/PageComponent.qml:274
 msgid "Fully charged"
-msgstr "Ladattu kokonaan"
+msgstr "Täysin ladattu"
 
 #: plugins/battery/PageComponent.qml:301
 msgid "Show battery percentage in indicator"
@@ -862,6 +862,8 @@ msgid ""
 "With a higher value, the swipe area at the edges to trigger an action is "
 "wider. The default value is 2."
 msgstr ""
+"Korkeammalla arvolla reunojen pyyhkäisyalue toiminnon käynnistämiseksi on "
+"leveämpi. Oletusarvo on 2."
 
 #: plugins/hotspot/HotspotSetup.qml:61
 msgid "Change Hotspot Setup"
@@ -952,7 +954,7 @@ msgstr "Takaisin"
 
 #: plugins/language/DisplayLanguage.qml:66
 msgid "Confirm"
-msgstr "Hyväksy"
+msgstr "Vahvista"
 
 #: plugins/language/KeyboardLayouts.qml:29
 #: plugins/language/PageComponent.qml:170
@@ -1064,7 +1066,7 @@ msgstr "Lisää pisteen, kun painat välilyöntiä kahdesti."
 
 #: plugins/language/PageComponent.qml:298
 msgid "Key magnifier"
-msgstr ""
+msgstr "Näppäinten suurennos"
 
 #: plugins/language/PageComponent.qml:309 plugins/sound/PageComponent.qml:330
 msgid "Keyboard sound"
@@ -1233,21 +1235,19 @@ msgstr "NFC"
 #: plugins/notifications/CellBroadcast.qml:47
 #: plugins/notifications/PageComponent.qml:80
 msgid "Emergency Broadcast"
-msgstr ""
+msgstr "Hätätiedote"
 
 #: plugins/notifications/CellBroadcast.qml:125
-#, fuzzy
-#| msgid "The supplicant is now available"
 msgid "Cell Broadcast is not available"
-msgstr "Anoja on nyt saatavilla"
+msgstr "Hälytystiedotteet eivät ole saatavilla"
 
 #: plugins/notifications/CellBroadcast.qml:157
 msgid "Cell Broadcast Enabled"
-msgstr ""
+msgstr "Hälytystiedotteet sallittu"
 
 #: plugins/notifications/CellBroadcast.qml:157
 msgid "Cell Broadcast Disabled"
-msgstr ""
+msgstr "Hälytystiedotteet estetty"
 
 #: plugins/notifications/CellBroadcast.qml:167
 msgid "Alerts:"
@@ -1279,15 +1279,15 @@ msgstr "AMBER-hälytykset"
 
 #: plugins/notifications/CellBroadcast.qml:215
 msgid "Child abduction emergency bulletins"
-msgstr ""
+msgstr "Hätätiedotteet lasten sieppauksista"
 
 #: plugins/notifications/CellBroadcast.qml:228
 msgid "Public safety messages"
-msgstr ""
+msgstr "Julkisen turvallisuuden ilmoitukset"
 
 #: plugins/notifications/CellBroadcast.qml:229
 msgid "Recommended actions to save life and property"
-msgstr ""
+msgstr "Suositeltuja toimenpiteitä hengen ja omaisuuden pelastamiseksi"
 
 #: plugins/notifications/CellBroadcast.qml:242
 msgid "Tests"
@@ -1319,7 +1319,7 @@ msgstr "Värinät"
 
 #: plugins/notifications/ClickAppNotifications.qml:137
 msgid "Notification Bubbles"
-msgstr "Kuplat"
+msgstr "Ilmoituskuplat"
 
 #: plugins/notifications/ClickAppNotifications.qml:160
 #: plugins/notifications/PageComponent.qml:224
@@ -1708,10 +1708,12 @@ msgid ""
 "Cleanup failed. This might indicate that migration has succeeded. Please "
 "reboot the device."
 msgstr ""
+"Siivous epäonnistui. Tämä saattaa viitata siihen, että muutos on onnistunut. "
+"Ole hyvä ja käynnistä laite uudelleen."
 
 #: plugins/security-privacy/Encryption.qml:69
 msgid "Ending phase failed. Please reboot the device manually."
-msgstr ""
+msgstr "Loppuvaihe epäonnistui. Käynnistä laite manuaalisesti uudelleen."
 
 #: plugins/security-privacy/Encryption.qml:72 plugins/wifi/Common.qml:36
 msgid "Unknown error"
@@ -1754,12 +1756,16 @@ msgid ""
 "• This device generation doesn't support encryption and container "
 "technologies with user data access at the same time. "
 msgstr ""
+"• Tämä laitesukupolvi ei tue salauksen ja säiliöteknologioiden samanaikaista "
+"käyttöä yhdessä käyttäjätietojen kanssa. "
 
 #: plugins/security-privacy/Encryption.qml:202
 msgid ""
 "• Data will be migrated to encrypted storage. The device needs some free "
 "space for this migration. "
 msgstr ""
+"• Tiedot siirretään salattuun tallennustilaan. Laite tarvitsee siirtoa "
+"varten vapaata tilaa. "
 
 #: plugins/security-privacy/Encryption.qml:210
 msgid "Encrypt device"
@@ -1960,7 +1966,7 @@ msgstr "Sormenjälkiä ei ole asetettu"
 
 #: plugins/security-privacy/LockSecurity.qml:562
 msgid "Fingerprint can only be used with passcode or password unlock method"
-msgstr ""
+msgstr "Sormenjälkeä voi käyttää vain salasanan kanssa"
 
 #: plugins/security-privacy/LockSecurity.qml:566
 msgid "Fingerprint ID"
@@ -1975,7 +1981,7 @@ msgstr "Turvallisuus ja yksityisyys"
 #: plugins/security-privacy/PageComponent.qml:125
 #: plugins/wifi/OtherNetwork.qml:331
 msgid "Security"
-msgstr "Tietoturva"
+msgstr "Turvallisuus"
 
 #: plugins/security-privacy/PageComponent.qml:131
 #: plugins/security-privacy/PhoneLocking.qml:32
@@ -2060,23 +2066,23 @@ msgstr "muokkaa"
 
 #: plugins/security-privacy/PincodePrompts.qml:55
 msgid "Keyboard prompt"
-msgstr ""
+msgstr "Näppäimistökehote"
 
 #: plugins/security-privacy/PincodePrompts.qml:55
 msgid "Default keyboard input"
-msgstr ""
+msgstr "Näppäimistön oletustyyppi"
 
 #: plugins/security-privacy/PincodePrompts.qml:56
 msgid "Circle pattern"
-msgstr ""
+msgstr "Ympyrämalli"
 
 #: plugins/security-privacy/PincodePrompts.qml:56
 msgid "Click or swipe on digits to unlock"
-msgstr ""
+msgstr "Paina tai pyyhkäise numeroita avataksesi lukituksen"
 
 #: plugins/security-privacy/PincodePrompts.qml:78
 msgid "Select pin code prompt:"
-msgstr ""
+msgstr "Valitse PIN-koodin kehote:"
 
 #: plugins/security-privacy/SimPin.qml:47
 msgid "Change SIM PIN"
@@ -2197,8 +2203,6 @@ msgid "Silent Mode"
 msgstr "Äänetön tila"
 
 #: plugins/sound/PageComponent.qml:119
-#, fuzzy
-#| msgid "Ringer:"
 msgid "Ringer volume:"
 msgstr "Soittoäänen voimakkuus:"
 
@@ -2556,7 +2560,7 @@ msgstr "IP-osoite"
 
 #: plugins/wifi/NetworkDetailsBrief.qml:95
 msgid "Netmask"
-msgstr ""
+msgstr "Verkkomaski"
 
 #: plugins/wifi/NetworkDetailsBrief.qml:101
 msgid "Gateway"
@@ -2566,8 +2570,8 @@ msgstr "Yhdyskäytävä"
 #, qt-format
 msgid "%1 will be filled with the SSID of the wifi network"
 msgid_plural "Connect to %1"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 täytetään wifi-verkon SSID:llä"
+msgstr[1] "Yhdistä verkkoon %1"
 
 #: plugins/wifi/OtherNetwork.qml:117
 msgid "Connect to Hidden Network"
@@ -2685,7 +2689,7 @@ msgstr "Pac-provisiointi"
 
 #: plugins/wifi/OtherNetwork.qml:711
 msgid "Disabled"
-msgstr "Pois käytöstä"
+msgstr "Poistettu käytöstä"
 
 #: plugins/wifi/OtherNetwork.qml:712
 msgid "Anonymous"
@@ -3196,19 +3200,17 @@ msgstr "nfc"
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugin-strings.generated.js:194
 msgid "near"
-msgstr ""
+msgstr "lähellä"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugin-strings.generated.js:196
 msgid "field"
-msgstr ""
+msgstr "alue"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugin-strings.generated.js:198
-#, fuzzy
-#| msgid "Authentication"
 msgid "communication"
-msgstr "Tunnistautuminen"
+msgstr "Tiedonvälitys"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:204
@@ -3339,7 +3341,7 @@ msgstr "muste"
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
 #: plugin-strings.generated.js:262
 msgid "Reset"
-msgstr "Resetoi"
+msgstr "Nollaus"
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
 #: plugin-strings.generated.js:264
@@ -3488,8 +3490,6 @@ msgstr "rndis"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:336
-#, fuzzy
-#| msgid "charge"
 msgid "charging"
 msgstr "lataus"
 
