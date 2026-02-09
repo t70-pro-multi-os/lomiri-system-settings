@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-10-22 15:35+0000\n"
-"PO-Revision-Date: 2017-10-28 07:56+0000\n"
-"Last-Translator: Aayush Gupta <Aayushgupta219@gmail.com>\n"
-"Language-Team: Hindi <https://translate.ubports.com/projects/ubports/system-"
-"settings/hi/>\n"
+"PO-Revision-Date: 2026-02-10 04:08+0000\n"
+"Last-Translator: Satyaakam Goswami <satyaakam@gmail.com>\n"
+"Language-Team: Hindi <https://hosted.weblate.org/projects/lomiri/lomiri-"
+"system-settings/hi/>\n"
 "Language: hi\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2.15\n"
+"X-Generator: Weblate 5.16-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -595,7 +595,7 @@ msgstr ""
 
 #: plugins/bluetooth/DevicePage.qml:48 plugins/bluetooth/DevicePage.qml:49
 msgid "Phone"
-msgstr "फोन"
+msgstr "फ़ोन"
 
 #: plugins/bluetooth/DevicePage.qml:50
 msgid "Modem"
@@ -2292,7 +2292,7 @@ msgstr ""
 
 #: plugins/time-date/PageComponent.qml:149
 msgid "Calendar"
-msgstr ""
+msgstr "कैलेंडर"
 
 #: plugins/time-date/PageComponent.qml:164
 msgid "Show week numbers"
