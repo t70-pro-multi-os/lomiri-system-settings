@@ -166,16 +166,6 @@ ItemPage {
             }
 
             SettingsListItems.Standard {
-                text: i18n.tr("Stats on welcome screen")
-                Switch {
-                    property bool serverChecked: securityPrivacy.statsWelcomeScreen
-                    onServerCheckedChanged: checked = serverChecked
-                    Component.onCompleted: checked = serverChecked
-                    onTriggered: securityPrivacy.statsWelcomeScreen = checked
-                }
-            }
-
-            SettingsListItems.Standard {
                 text: i18n.tr("Messages on welcome screen")
                 Switch {
                     property bool serverChecked: securityPrivacy.messagesWelcomeScreen
