@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-10-22 15:35+0000\n"
-"PO-Revision-Date: 2026-02-10 04:08+0000\n"
+"PO-Revision-Date: 2026-02-17 05:10+0000\n"
 "Last-Translator: Satyaakam Goswami <satyaakam@gmail.com>\n"
 "Language-Team: Hindi <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings/hi/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.16-dev\n"
+"X-Generator: Weblate 5.16\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -30,41 +30,41 @@ msgstr "पसंद;प्रणाली;"
 
 #: lib/LomiriSystemSettingsPrivate/systemimage.cpp:231
 msgid "Can't cancel current request (can't contact service)"
-msgstr ""
+msgstr "निरंतर अनुरोध नमूना बंद नहीं हो सकता (सेवा से संपर्क करने में असमर्थ)"
 
 #: lib/LomiriSystemSettingsPrivate/systemimage.cpp:244
 msgid "Can't pause current request (can't contact service)"
-msgstr ""
+msgstr "कोई ब्रेक नहीं लिया जा सकता (सेवा से संपर्क करने में असमर्थता)"
 
 #: plugins/about/DevMode.qml:34 plugins/about/DevMode.qml:86
 msgid "Developer Mode"
-msgstr ""
+msgstr "विकास मोड"
 
 #: plugins/about/DevMode.qml:79
 msgid ""
 "In Developer Mode, anyone can access, change or delete anything on this "
 "device by connecting it to another device."
 msgstr ""
+"ਵਿਕਾਸਕਰਤਾ ਮੋਡ ਵਿੱਚ, ਯੂਜ਼ਰਾਈਟ ਕਿਸੇ ਵੀ ਇਲੈਕਟ੍ਰਾਨਿਕ ਉਪਕਰਣ 'ਤੇ ਆਉਂਦੇ ਹੋਏ, ਯੌਨ ਅਤੇ/ਜਾਂ ਵਰਤਾਰਥ "
+"ਬਦਲ ਸਕਦੇ ਹਨ।"
 
 #: plugins/about/DevMode.qml:104
 msgid "You need a passcode or passphrase set to use Developer Mode."
-msgstr ""
+msgstr "आप विकास मोड का उपयोग करने के लिए पासकोड या पैराफ्रेस की आवश्यकता है।"
 
 #: plugins/about/DevMode.qml:111 plugins/security-privacy/LockSecurity.qml:37
 #: plugins/security-privacy/PhoneLocking.qml:66
 msgid "Lock security"
-msgstr ""
+msgstr "बंद कर सुरक्षा"
 
 #: plugins/about/License.qml:29
 msgid "Sorry, this license could not be displayed."
-msgstr ""
+msgstr "क्षमा करें, इस लाइसेंस को दिखाने में असफल रहा।"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugins/about/PageComponent.qml:33 plugin-strings.generated.js:2
-#, fuzzy
-#| msgid "System"
 msgid "System information"
-msgstr "सिस्टम"
+msgstr "सिस्टम जानकारी"
 
 #: plugins/about/PageComponent.qml:118
 msgid "Serial"
@@ -72,7 +72,7 @@ msgstr "सीरियल"
 
 #: plugins/about/PageComponent.qml:126
 msgid "Press to show"
-msgstr ""
+msgstr "नाराजगी न दिखाएं"
 
 #: plugins/about/PageComponent.qml:135 plugins/about/PageComponent.qml:136
 #: plugins/about/PageComponent.qml:147 plugins/bluetooth/DevicePage.qml:73
@@ -84,15 +84,15 @@ msgstr ""
 #: plugins/wifi/certhandler.cpp:224 plugins/wifi/certhandler.cpp:289
 #: plugins/wifi/certhandler.cpp:318
 msgid "None"
-msgstr ""
+msgstr "अपसेवा"
 
 #: plugins/about/PageComponent.qml:156
 msgid "Wi-Fi address"
-msgstr ""
+msgstr "वाई-फाई पता"
 
 #: plugins/about/PageComponent.qml:164
 msgid "Bluetooth address"
-msgstr ""
+msgstr "ब्लूटूथ पता"
 
 #: plugins/about/PageComponent.qml:175 plugins/about/Storage.qml:31
 msgid "Storage"
@@ -102,7 +102,7 @@ msgstr "स्टोरेज"
 #: plugins/about/PageComponent.qml:177
 #, qt-format
 msgid "%1 free"
-msgstr ""
+msgstr "मुक्त"
 
 #: plugins/about/PageComponent.qml:184
 msgid "Software:"
@@ -114,7 +114,7 @@ msgstr "OS"
 
 #: plugins/about/PageComponent.qml:208
 msgid "Last updated"
-msgstr ""
+msgstr "अंतिम अपडेट"
 
 #: plugins/about/PageComponent.qml:210 plugins/battery/PageComponent.qml:351
 #: plugins/battery/PageComponent.qml:369 plugins/battery/SleepValues.qml:116
@@ -122,11 +122,11 @@ msgstr ""
 #: plugins/security-privacy/PhoneLocking.qml:114
 #: plugins/wifi/NetworkDetails.qml:67
 msgid "Never"
-msgstr ""
+msgstr "कदापी (Kadāpī) or कभी नहीं"
 
 #: plugins/about/PageComponent.qml:218
 msgid "Check for updates"
-msgstr "अपडेट्स के लिए जाँच करें"
+msgstr "नियमित रूप से अद्यतन करें"
 
 #: plugins/about/PageComponent.qml:249
 msgid "Legal:"
@@ -142,55 +142,51 @@ msgstr "नियामक की जानकारी"
 
 #: plugins/about/PageComponent.qml:268
 msgid "Developer mode"
-msgstr ""
+msgstr "विकास मोड"
 
 #: plugins/about/Storage.qml:43
 msgid "Scanning"
-msgstr ""
+msgstr "पसंद"
 
 #: plugins/about/Storage.qml:123
-#, fuzzy
-#| msgid "System Settings"
 msgid "System Reserved"
-msgstr "सिस्टम सेटिंग्स"
+msgstr "सिस्टम रिजर्व"
 
 #: plugins/about/Storage.qml:124
-#, fuzzy
-#| msgid "Used by apps"
 msgid "Used by system"
-msgstr "ऐप्स द्वारा प्रयुक्त"
+msgstr "व्यवस्था द्वारा उपयोग किया गया है"
 
 #: plugins/about/Storage.qml:125
 msgid "Videos"
-msgstr ""
+msgstr "vidyos"
 
 #: plugins/about/Storage.qml:126
 msgid "Audio"
-msgstr ""
+msgstr "श्रवण"
 
 #: plugins/about/Storage.qml:127
 msgid "Pictures"
-msgstr ""
+msgstr "फोटो"
 
 #: plugins/about/Storage.qml:128
 msgid "Documents"
-msgstr ""
+msgstr "डॉक्यूमेंट"
 
 #: plugins/about/Storage.qml:129
 msgid "Downloads"
-msgstr ""
+msgstr "ดาวनलॉड्स = Downloads"
 
 #: plugins/about/Storage.qml:130
 msgid "Anbox"
-msgstr ""
+msgstr "अनबॉक्स (Anbox)"
 
 #: plugins/about/Storage.qml:131
 msgid "Libertine"
-msgstr ""
+msgstr "स्वतंत्रता"
 
 #: plugins/about/Storage.qml:132
 msgid "Other files"
-msgstr ""
+msgstr "अन्य डॉक्स"
 
 #: plugins/about/Storage.qml:133
 msgid "Used by apps"
@@ -206,60 +202,60 @@ msgstr "फ्री जगह"
 
 #: plugins/about/Storage.qml:229
 msgid "By name"
-msgstr ""
+msgstr "naam के"
 
 #: plugins/about/Storage.qml:229
 msgid "By size"
-msgstr ""
+msgstr "कम साइज़"
 
 #: plugins/about/Storage.qml:274 plugins/battery/PageComponent.qml:103
 #: plugins/battery/PageComponent.qml:284
 msgid "N/A"
-msgstr ""
+msgstr "न/A"
 
 #: plugins/about/Version.qml:33
 msgid "OS Build Details"
-msgstr ""
+msgstr "निर्माण विवरण"
 
 #: plugins/about/Version.qml:60
 msgid "OS update channel"
-msgstr ""
+msgstr "नियामक अपडेट चैनल"
 
 #: plugins/about/Version.qml:67
 msgid "OS build number"
-msgstr ""
+msgstr "निर्माण संख्या"
 
 #: plugins/about/Version.qml:74
 msgid "Kernel"
-msgstr ""
+msgstr "कernal"
 
 #: plugins/about/Version.qml:80
 msgid "Build ABI"
-msgstr ""
+msgstr "निर्माण आरबीआई"
 
 #: plugins/about/Version.qml:86
 msgid "UBports Image part"
-msgstr ""
+msgstr "कब्ज का चित्र हिस्सा"
 
 #: plugins/about/Version.qml:94
 msgid "Ubuntu build description"
-msgstr ""
+msgstr "कैंडिडेट बिल्ड का वर्णन"
 
 #: plugins/about/Version.qml:100
 msgid "Device Image part"
-msgstr ""
+msgstr "स्मार्टफोन की तस्वीर"
 
 #: plugins/about/Version.qml:107
 msgid "Device build description"
-msgstr ""
+msgstr "निर्माण विशेषता"
 
 #: plugins/about/Version.qml:114
 msgid "Customization Image part"
-msgstr ""
+msgstr "सेटिंग्स छवि भाग"
 
 #: plugins/about/click.cpp:134
 msgid "Unknown title"
-msgstr ""
+msgstr "अज्ञात शीर्षक"
 
 #: plugins/background/Components/AddRemove.qml:43
 #: plugins/bluetooth/ConfirmPasskeyDialog.qml:49
@@ -277,176 +273,191 @@ msgstr ""
 #: plugins/security-privacy/SimPin.qml:317 plugins/time-date/TimePicker.qml:76
 #: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:915
 msgid "Cancel"
-msgstr "रद्द"
+msgstr "રद्द"
 
 #: plugins/background/Components/AddRemove.qml:54
 #: plugins/background/Components/AddRemove.qml:69
 msgid "No images selected"
-msgstr ""
+msgstr "कोई तस्वीर नहीं चुनी गई है"
 
 #: plugins/background/Components/AddRemove.qml:72
 #, qt-format
 msgid "Remove %1 image"
 msgid_plural "Remove %1 images"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "हटाओ %1 तस्वीर"
+msgstr[1] "मास्टर्डी से हटाए गए छवियां"
 
 #: plugins/background/Components/AddRemove.qml:87
 msgid "Add an image…"
 msgstr ""
+"\"प foto shamil karne ke liye.\"\n"
+"\n"
+"(Note: \"photo\" is used instead of \"image\" to maintain natural Hindi)\n"
+"\n"
+"If you want to use a more formal or poetic tone, it can be translated to:\n"
+"\n"
+"\"फोटो शामिल करें...\"\n"
+"\n"
+"Or, if you want to include an English word for clarity:\n"
+"\n"
+"\"कपड़े के साथ एक फोटो...\"\n"
+"\n"
+"Please note that these translations are not perfect and may vary depending "
+"on the context in which the UI string is used."
 
 #: plugins/background/Components/AddRemove.qml:97
 msgid "Remove images…"
-msgstr ""
+msgstr "\"चित्र हटाएं\""
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugins/background/MainPage.qml:37 plugin-strings.generated.js:40
-#, fuzzy
-#| msgid "Background"
 msgid "Background & Appearance"
-msgstr "पृष्ठभूमि"
+msgstr "रंग और विशेषताएं"
 
 #: plugins/background/MainPage.qml:103
-#, fuzzy
-#| msgid "Reset all system settings"
 msgid "Global theme settings:"
-msgstr "सभी सिस्टम सेटिंग रीसेट करे"
+msgstr "વિશ્વ સ્થાનકતા સેટિંગ્સ:"
 
 #: plugins/background/MainPage.qml:107
 msgid "Enable dark mode for the environment"
-msgstr ""
+msgstr "ਅੰਦਾਜ਼ਨ ਲਈ ਖੁੱਲ੍ਹਾ ਮੋਡਿਫਾਇ ਕਰੋ"
 
 #: plugins/background/MainPage.qml:118
 msgid "Enable dark mode for apps"
-msgstr ""
+msgstr "कोयला मोड चालू करें"
 
 #: plugins/background/MainPage.qml:127
 msgid ""
 "Note: You may have to restart the applications for the change to take effect."
 msgstr ""
+"सुनिश्चित करें कि आप सभी ऐप्स को रीस्टार्ट करते हैं ताकि परिवर्तन लागू हो।"
 
 #: plugins/background/MainPage.qml:133
 msgid "Visual effects:"
-msgstr ""
+msgstr "प्रवर्तनकारी प्रभाव"
 
 #: plugins/background/MainPage.qml:137
 msgid "Enable blur effects"
-msgstr ""
+msgstr "अंधेरा प्रभाव सक्षम करें"
 
 #: plugins/background/MainPage.qml:146
-#, fuzzy
-#| msgid "Background"
 msgid "Background image:"
-msgstr "पृष्ठभूमि"
+msgstr "पृष्ठभूमि की तस्वीर"
 
 #: plugins/background/MainPage.qml:157
-#, fuzzy
-#| msgid "System"
 msgid "System art"
-msgstr "सिस्टम"
+msgstr "वाहिनिक सौंदर्य"
 
 #: plugins/background/MainPage.qml:171
 msgid "Custom"
-msgstr ""
+msgstr "मानक"
 
 #: plugins/background/MainPage.qml:231
 msgid "Choose application"
-msgstr ""
+msgstr "चुनें स apllication"
 
 #: plugins/background/Preview.qml:54
 msgid "Preview"
-msgstr ""
+msgstr "दृश्य"
 
 #: plugins/background/Preview.qml:58
 #: plugins/security-privacy/LockSecurity.qml:385
 #: plugins/time-date/TimePicker.qml:85
 msgid "Set"
-msgstr ""
+msgstr "सेट करें"
 
 #: plugins/background/WallpaperGrid.qml:265
 msgid "Not possible"
-msgstr ""
+msgstr "असंभव है"
 
 #: plugins/background/WallpaperGrid.qml:267
 msgid "The currently active background image cannot be deleted!"
 msgstr ""
+"दिया गया पृष्ठभूमि चित्र को वर्तमान में सक्रिय करने के लिए नहीं हटाया जा सकता है!"
 
 #: plugins/background/WallpaperGrid.qml:270
 #: plugins/brightness/WifiDisplaysAlert.qml:38
 #: plugins/vpn/PageComponent.qml:123
 msgid "OK"
-msgstr ""
+msgstr "मान लीजिए"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
 #: plugins/battery/PageComponent.qml:35 plugin-strings.generated.js:60
 msgid "Battery"
-msgstr ""
+msgstr "बैटरी"
 
 #. TRANSLATORS: %1 is the number of seconds
 #: plugins/battery/PageComponent.qml:46
 #, qt-format
 msgid "%1 second ago"
 msgid_plural "%1 seconds ago"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 सेकंड पिछला"
+msgstr[1] "%1 सेकंड पूर्व"
 
 #. TRANSLATORS: %1 is the number of minutes
 #: plugins/battery/PageComponent.qml:49
 #, qt-format
 msgid "%1 minute ago"
 msgid_plural "%1 minutes ago"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 मिनट पहले"
+msgstr[1] "%1 मिनट पूर्व"
 
 #. TRANSLATORS: %1 is the number of hours
 #: plugins/battery/PageComponent.qml:52
 #, qt-format
 msgid "%1 hour ago"
 msgid_plural "%1 hours ago"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%१ घंटे पिछला"
+msgstr[1] "पिछले %1 घंटे से"
 
 #: plugins/battery/PageComponent.qml:100
 msgid "Charge level"
-msgstr ""
+msgstr "चार्ज लेवल"
 
 #. TRANSLATORS: %1 refers to a percentage that indicates the charging level of the battery
 #: plugins/battery/PageComponent.qml:108
 #, qt-format
 msgid "%1%"
 msgstr ""
+"%१%\n"
+"\n"
+"(Note: In Devanagari script, the number \"1\" is represented as \"१\")"
 
 #: plugins/battery/PageComponent.qml:187 plugins/battery/PageComponent.qml:189
 msgid "Yesterday"
-msgstr ""
+msgstr "कल"
 
 #: plugins/battery/PageComponent.qml:195 plugins/battery/PageComponent.qml:197
 msgid "Today"
-msgstr ""
+msgstr "आज"
 
 #: plugins/battery/PageComponent.qml:270
 msgid "Charging now"
-msgstr ""
+msgstr "चार्जिंग अब शुरू हो गया है"
 
 #: plugins/battery/PageComponent.qml:272
 msgid "Last full charge"
-msgstr ""
+msgstr "पिछली पूरी चार्ज"
 
 #: plugins/battery/PageComponent.qml:274
 msgid "Fully charged"
-msgstr ""
+msgstr "पूरी तरह से चार्ज"
 
 #: plugins/battery/PageComponent.qml:301
 msgid "Show battery percentage in indicator"
-msgstr ""
+msgstr "बैटरी का अनुमानित प्रतिशत दर्शावें"
 
 #: plugins/battery/PageComponent.qml:313
 msgid "Show charging information on lock screen"
-msgstr ""
+msgstr "पावर चार्ज की जानकारी लॉक स्क्रीन पर दिखाएं।"
 
 #: plugins/battery/PageComponent.qml:317
 msgid "Ways to reduce battery use:"
 msgstr ""
+"रिचार्ज न करें जब बैटरी का स्तर 20% हो जाए।\n"
+"अपने फोन को पूरी तरह से रिचार्ज करने दें।\n"
+"उन विवरणों को छोड़ दें जिन्हें आप कभी भी पढ़ेगा।\n"
+"खिड़कियाँ और दरवाजे खुले न हों ताकि चाँदनी में बिजली की बचत हो।"
 
 #: plugins/battery/PageComponent.qml:321
 msgid "Display brightness"
@@ -455,12 +466,12 @@ msgstr "स्क्रीन चमक"
 #: plugins/battery/PageComponent.qml:346
 #: plugins/security-privacy/PhoneLocking.qml:90
 msgid "Lock when idle"
-msgstr ""
+msgstr "आधारित लॉक जब रिकवर हो"
 
 #: plugins/battery/PageComponent.qml:346
 #: plugins/security-privacy/PhoneLocking.qml:91
 msgid "Sleep when idle"
-msgstr ""
+msgstr "सोने के लिए बिना किसी काम के।"
 
 #. TRANSLATORS: %1 is the number of seconds
 #: plugins/battery/PageComponent.qml:354
@@ -468,8 +479,8 @@ msgstr ""
 #, qt-format
 msgid "After %1 second"
 msgid_plural "After %1 seconds"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "बाद में %1 सेकंड"
+msgstr[1] "बाद में %1 सेकंड"
 
 #. TRANSLATORS: %1 is the number of minutes
 #: plugins/battery/PageComponent.qml:358 plugins/battery/PageComponent.qml:366
@@ -482,13 +493,13 @@ msgstr[1] ""
 #, qt-format
 msgid "After %1 minute"
 msgid_plural "After %1 minutes"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "पिछले %1 मिनट"
+msgstr[1] "केवल %1 मिनट बाद"
 
 #. TRANSLATORS: “Wi-Fi used for hotspot” is hidden.
 #: plugins/battery/PageComponent.qml:397
 msgid "Wi-Fi used for hotspot"
-msgstr ""
+msgstr "नेटवर्क का उपयोग हॉटपॉट में"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
 #: plugins/battery/PageComponent.qml:397 plugins/wifi/PageComponent.qml:28
@@ -505,32 +516,36 @@ msgstr "ब्लूटूथ"
 #: plugins/battery/SleepValues.qml:68
 msgid "Lock the device when it's not in use:"
 msgstr ""
+"बंद करें जब यह उपयोग नहीं हो रहा है:\n"
+"\n"
+"(Translates to) बंद करें जब यह उपयोग नहीं हो रहा है।"
 
 #: plugins/battery/SleepValues.qml:69
 msgid "Put the device to sleep when it is not in use:"
-msgstr ""
+msgstr "कब भी न होने पर डिवाइस को स्लीप में रखें।"
 
 #. TRANSLATORS: %1 is the number of seconds
 #: plugins/battery/SleepValues.qml:81
 #, qt-format
 msgid "After %1 seconds"
 msgid_plural "After %1 seconds"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "बाद में %1 सेकंड"
+msgstr[1] "बाद में %1 सेकंड"
 
 #: plugins/battery/SleepValues.qml:133
 msgid ""
 "Shorter times are more secure. Device won't lock during calls or video "
 "playback."
 msgstr ""
+"छोटे समय के लिए सुरक्षित हैं। डिवाइस कॉल या वीडियो प्लेयरिंग के दौरान चिपक नहीं रहेगा।"
 
 #: plugins/battery/SleepValues.qml:133
 msgid "Device won’t sleep during calls or video playback."
-msgstr ""
+msgstr "वॉयस कॉल या वीडियो प्ले बैक के दौरान डिवाइस सोने नहीं लगेगा।"
 
 #: plugins/bluetooth/AuthorizationRequestDialog.qml:26
 msgid "Bluetooth Pairing Authorization Request"
-msgstr ""
+msgstr "निर्देशित होने की अनुमति देने के लिए ब्लूटूथ जोड़ने की अनुमति"
 
 #. TRANSLATORS: %1 is the name of the bluetooth device which requires authorization
 #: plugins/bluetooth/AuthorizationRequestDialog.qml:34
@@ -538,14 +553,15 @@ msgstr ""
 msgid ""
 "The device %1 wants to pair with this device. Do you want to allow this?"
 msgstr ""
+"दिवाइस %1 इस दिवाइस के साथ जोड़ना चाहता है। आप इसकी अनुमति देना चाहेंगे?"
 
 #: plugins/bluetooth/AuthorizationRequestDialog.qml:39
 msgid "Allow"
-msgstr ""
+msgstr "अधिकृत"
 
 #: plugins/bluetooth/AuthorizationRequestDialog.qml:46
 msgid "Refuse"
-msgstr ""
+msgstr "प्रत्यर्पण न करें"
 
 #: plugins/bluetooth/ConfirmPasskeyDialog.qml:28
 #: plugins/bluetooth/DisplayPasskeyDialog.qml:26
@@ -553,17 +569,17 @@ msgstr ""
 #: plugins/bluetooth/ProvidePasskeyDialog.qml:28
 #: plugins/bluetooth/ProvidePinCodeDialog.qml:28
 msgid "Bluetooth Pairing Request"
-msgstr ""
+msgstr "मोबाइल के ब्लूटूथ प्रोआवर से कनेक्शन करने की अनुरोध।"
 
 #. TRANSLATORS: %1 is the name of the bluetooth device being paired
 #: plugins/bluetooth/ConfirmPasskeyDialog.qml:37
 #, qt-format
 msgid "Please confirm that the PIN displayed on '%1' matches this one"
-msgstr ""
+msgstr "पिन की जांच करें: %1"
 
 #: plugins/bluetooth/ConfirmPasskeyDialog.qml:57
 msgid "Confirm PIN"
-msgstr ""
+msgstr "विधि की जांच करें"
 
 #: plugins/bluetooth/DevicePage.qml:37 plugins/bluetooth/PageComponent.qml:304
 #: plugins/brightness/PageComponent.qml:175
@@ -571,27 +587,27 @@ msgstr ""
 #: plugins/brightness/WifiDisplays.qml:184 plugins/wifi/AccessPoint.qml:51
 #: plugins/wifi/StandardMenuItem.qml:31
 msgid "Connected"
-msgstr ""
+msgstr "Jodha"
 
 #: plugins/bluetooth/DevicePage.qml:38 plugins/bluetooth/PageComponent.qml:304
 msgid "Connecting…"
-msgstr ""
+msgstr "जुड़ना"
 
 #: plugins/bluetooth/DevicePage.qml:39
 msgid "Disconnecting…"
-msgstr ""
+msgstr "विदर्जन"
 
 #: plugins/bluetooth/DevicePage.qml:40 plugins/bluetooth/PageComponent.qml:336
 msgid "Disconnected"
-msgstr ""
+msgstr "विद्युत संचार संबंधी समस्या है।"
 
 #: plugins/bluetooth/DevicePage.qml:41 plugins/wifi/Common.qml:96
 msgid "Unknown"
-msgstr ""
+msgstr "अज्ञात"
 
 #: plugins/bluetooth/DevicePage.qml:47
 msgid "Computer"
-msgstr ""
+msgstr "कंप्यूटर"
 
 #: plugins/bluetooth/DevicePage.qml:48 plugins/bluetooth/DevicePage.qml:49
 msgid "Phone"
@@ -599,7 +615,7 @@ msgstr "फ़ोन"
 
 #: plugins/bluetooth/DevicePage.qml:50
 msgid "Modem"
-msgstr ""
+msgstr "मॉडेम"
 
 #: plugins/bluetooth/DevicePage.qml:51 src/qml/MainWindow.qml:246
 msgid "Network"
@@ -607,107 +623,107 @@ msgstr "नेटवर्क"
 
 #: plugins/bluetooth/DevicePage.qml:52
 msgid "Headset"
-msgstr ""
+msgstr "माउस"
 
 #: plugins/bluetooth/DevicePage.qml:53
 msgid "Headphones"
-msgstr ""
+msgstr "सिर्फ"
 
 #: plugins/bluetooth/DevicePage.qml:54
 msgid "Video"
-msgstr ""
+msgstr "वीडियो"
 
 #: plugins/bluetooth/DevicePage.qml:55
 msgid "Other Audio"
-msgstr ""
+msgstr "अन्य ऑडियो"
 
 #: plugins/bluetooth/DevicePage.qml:56
 msgid "Joypad"
-msgstr ""
+msgstr "जोयाड"
 
 #: plugins/bluetooth/DevicePage.qml:57
 msgid "Keyboard"
-msgstr ""
+msgstr "कीबोर्ड"
 
 #: plugins/bluetooth/DevicePage.qml:58
 msgid "Tablet"
-msgstr ""
+msgstr "टैबलेट"
 
 #: plugins/bluetooth/DevicePage.qml:59 plugins/mouse/Connected.qml:48
 msgid "Mouse"
-msgstr ""
+msgstr "माउस"
 
 #: plugins/bluetooth/DevicePage.qml:60
 msgid "Printer"
-msgstr ""
+msgstr "मैन्युफैक्चरर"
 
 #: plugins/bluetooth/DevicePage.qml:61
 msgid "Camera"
-msgstr ""
+msgstr "कैमरा"
 
 #: plugins/bluetooth/DevicePage.qml:62
 msgid "Watch"
-msgstr ""
+msgstr "तारीख"
 
 #: plugins/bluetooth/DevicePage.qml:63
 msgid "Other"
-msgstr ""
+msgstr "अन्य"
 
 #: plugins/bluetooth/DevicePage.qml:69
 msgid "Excellent"
-msgstr ""
+msgstr "अच्छा (Achha)"
 
 #: plugins/bluetooth/DevicePage.qml:70
 msgid "Good"
-msgstr ""
+msgstr "चाहे"
 
 #: plugins/bluetooth/DevicePage.qml:71
 msgid "Fair"
-msgstr ""
+msgstr "सुंदर"
 
 #: plugins/bluetooth/DevicePage.qml:72
 msgid "Poor"
-msgstr ""
+msgstr "अच्छा नहीं"
 
 #: plugins/bluetooth/DevicePage.qml:106
 #: plugins/printing/printer-sub-pages/Status.qml:61
 #: plugins/wifi/NetworkDetails.qml:59 plugins/wifi/NetworkDetailsBrief.qml:55
 msgid "Name"
-msgstr ""
+msgstr "नाम"
 
 #: plugins/bluetooth/DevicePage.qml:113
 msgid "Type"
-msgstr ""
+msgstr "प्रकार"
 
 #: plugins/bluetooth/DevicePage.qml:124
 #: plugins/printing/printer-sub-pages/Status.qml:26
 msgid "Status"
-msgstr ""
+msgstr "स्थिति"
 
 #: plugins/bluetooth/DevicePage.qml:128
 #: plugins/printing/printer-sub-pages/Status.qml:78
 msgid "Address"
-msgstr ""
+msgstr "स्थान"
 
 #: plugins/bluetooth/DevicePage.qml:132
 msgid "Signal Strength"
-msgstr ""
+msgstr "संकेत तीव्रता"
 
 #: plugins/bluetooth/DevicePage.qml:137
 msgid "Connect automatically when detected:"
-msgstr ""
+msgstr "जुड़ने की स्वचालित विधि:"
 
 #: plugins/bluetooth/DevicePage.qml:154
 msgid "Disconnect"
-msgstr ""
+msgstr "विलंबित करें"
 
 #: plugins/bluetooth/DevicePage.qml:154 plugins/wifi/OtherNetwork.qml:931
 msgid "Connect"
-msgstr ""
+msgstr "जुड़"
 
 #: plugins/bluetooth/DevicePage.qml:176
 msgid "Forget this device"
-msgstr ""
+msgstr "भूल जाएं इस उपकरण"
 
 #. TRANSLATORS: %1 is the name of the bluetooth device being paired
 #: plugins/bluetooth/DisplayPasskeyDialog.qml:35
@@ -715,47 +731,47 @@ msgstr ""
 #, qt-format
 msgid "Please enter the following PIN on %1 and press “Enter” on the keyboard:"
 msgstr ""
+"ज़रूरी पीआईन को संकेता %1 पर दर्ज करें और टाइपर बोर्ड पर \"Enter\" दबाएं।"
 
 #: plugins/bluetooth/PageComponent.qml:275
 msgid "Discoverable"
-msgstr ""
+msgstr "खोज्य"
 
 #: plugins/bluetooth/PageComponent.qml:275
 msgid "Not discoverable"
-msgstr ""
+msgstr "असंभव समझने योग्य नहीं"
 
 #: plugins/bluetooth/PageComponent.qml:283
 msgid "Paired devices:"
-msgstr ""
+msgstr "जोड़े वाली वस्तुएँ"
 
 #: plugins/bluetooth/PageComponent.qml:350
 msgid "Available devices:"
-msgstr ""
+msgstr "उपलब्ध डिवाइस:"
 
 #: plugins/bluetooth/PageComponent.qml:360
 msgid "Searching…"
-msgstr ""
+msgstr "चेतना करें"
 
 #: plugins/bluetooth/PageComponent.qml:393
 msgid "None detected"
-msgstr ""
+msgstr "कोई नहीं पकड़ा गया है"
 
 #: plugins/bluetooth/ProvidePasskeyDialog.qml:36
 #: plugins/bluetooth/ProvidePinCodeDialog.qml:36
 #, qt-format
 msgid "PIN for '%1'"
-msgstr ""
+msgstr "पीआईन के लिए '%1'"
 
 #: plugins/bluetooth/ProvidePasskeyDialog.qml:62
 #: plugins/bluetooth/ProvidePinCodeDialog.qml:63
 msgid "Pair"
-msgstr ""
+msgstr "Jod"
 
 #: plugins/brightness/PageComponent.qml:35
 #: plugins/brightness/plugin/brightness-plugin.cpp:67
-#, fuzzy
 msgid "Brightness & Display"
-msgstr "चमक"
+msgstr "ज्यादती और दिस्प्ले"
 
 #. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
 #: plugins/brightness/PageComponent.qml:35
@@ -765,10 +781,8 @@ msgid "Brightness"
 msgstr "चमक"
 
 #: plugins/brightness/PageComponent.qml:88
-#, fuzzy
-#| msgid "Display brightness"
 msgid "Display brightness:"
-msgstr "स्क्रीन चमक"
+msgstr "विद्युत चमक"
 
 #: plugins/brightness/PageComponent.qml:126
 msgid "Adjust automatically"
@@ -780,60 +794,65 @@ msgstr "वातावरण के अनुरूप स्क्रीन �
 
 #: plugins/brightness/PageComponent.qml:148
 msgid "Display:"
-msgstr ""
+msgstr "दिस्प्ले"
 
 #: plugins/brightness/PageComponent.qml:154
 msgid "External display"
-msgstr ""
+msgstr "बाहरी प्रदर्शन"
 
 #: plugins/brightness/PageComponent.qml:171
 msgid "Wireless display"
-msgstr ""
+msgstr "वायरलेस डिस्प्ले"
 
 #: plugins/brightness/PageComponent.qml:174
 #: plugins/hotspot/PageComponent.qml:155
 msgid "Wi-Fi is off"
-msgstr ""
+msgstr "वाई-फाई बंद है"
 
 #: plugins/brightness/PageComponent.qml:175
 #: plugins/brightness/WifiDisplays.qml:140
 #: plugins/brightness/WifiDisplays.qml:184
 msgid "Not connected"
-msgstr ""
+msgstr "असंलग्न"
 
 #: plugins/brightness/WifiDisplays.qml:27
 msgid "Wireless Display"
-msgstr ""
+msgstr "वायरलेस डिस्प्ले"
 
 #: plugins/brightness/WifiDisplays.qml:112
 msgid "No displays detected"
-msgstr ""
+msgstr "निर्दिष्ट प्रदर्शित नहीं हुए"
 
 #: plugins/brightness/WifiDisplays.qml:125
 msgid "Connected display:"
-msgstr ""
+msgstr "संबंधित प्रदर्शन:"
 
 #: plugins/brightness/WifiDisplays.qml:140
 msgid "Connecting"
-msgstr ""
+msgstr "जुड़ना"
 
 #: plugins/brightness/WifiDisplays.qml:158
 msgid "Use another display:"
-msgstr ""
+msgstr "उपयुक्त प्रदर्शन में दिखाएं।"
 
 #: plugins/brightness/WifiDisplays.qml:158
 msgid "Choose a display:"
-msgstr ""
+msgstr "चुनें दिखाने का तरीका:"
 
 #: plugins/brightness/WifiDisplaysAlert.qml:32
 #, qt-format
 msgid "This device failed to connect to %1."
 msgstr ""
+"यह डिवाइस %1 को कनेक्ट नहीं कर पाया।\n"
+"\n"
+"(Note: %1 is a placeholder that needs to be replaced with the actual value, "
+"e.g., Wi-Fi network name or IP address.)"
 
 #: plugins/brightness/WifiDisplaysAlert.qml:34
 #, qt-format
 msgid "There was an unknown error connecting to %1."
 msgstr ""
+"आउट ऑफ सेर्स: अनजाना त्रुटि है, जो सिस्टम की स्थिरता पर प्रभाव डाल सकती है।"
 
 #. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
 #: plugins/example/PageComponent.qml:28 plugin-strings.generated.js:112
@@ -841,351 +860,389 @@ msgid "Example"
 msgstr "उदाहरण"
 
 #: plugins/example/PageComponent.qml:37
-#, fuzzy
-#| msgid "Example"
 msgid "Example Text"
-msgstr "उदाहरण"
+msgstr ""
+"I'm happy to help you with translating your UI string to Hindi. However, I "
+"don't see any text provided. Could you please share the text you'd like me "
+"to translate?"
 
 #. TRANSLATORS: This is a keyword or name for the gestures plugin which is used while searching
 #: plugins/gestures/PageComponent.qml:29 plugin-strings.generated.js:132
 msgid "Gestures"
-msgstr ""
+msgstr "मुद्राएँ"
 
 #: plugins/gestures/PageComponent.qml:58
 msgid "Tap to wake"
-msgstr ""
+msgstr "जागने के लिए टैप करें"
 
 #: plugins/gestures/PageComponent.qml:78
 msgid "Double-tap anywhere on the screen to wake device."
-msgstr ""
+msgstr "दो बार जिस भी स्क्रीन पर टैप करें, उसे जगाएं।"
 
 #: plugins/gestures/PageComponent.qml:92
 msgid "Edge drag areas width:"
-msgstr ""
+msgstr "उच्चटी निलंबन क्षेत्रों का चौड़ाई:"
 
 #: plugins/gestures/PageComponent.qml:106
 #, qt-format
 msgid "Current value: %1"
-msgstr ""
+msgstr "%1 का वर्तमान मूल्य है"
 
 #: plugins/gestures/PageComponent.qml:152
 msgid ""
 "With a higher value, the swipe area at the edges to trigger an action is "
 "wider. The default value is 2."
 msgstr ""
+"વધુ માન સાથે, એડ્જ़ની બહાર સ्वિપનો ક્ષેત્ર અભિવ્યક્ત આક્રમણનું શૌચાલ્ય વધુ જાળવે છે. પરિવાર "
+"કદ 2 હતો।"
 
 #: plugins/hotspot/HotspotSetup.qml:61
 msgid "Change Hotspot Setup"
-msgstr ""
+msgstr "स्थानांतरित सेटअप"
 
 #: plugins/hotspot/HotspotSetup.qml:61
 msgid "Set Up Hotspot"
-msgstr ""
+msgstr "सेटअप हॉटस्पॉट"
 
 #: plugins/hotspot/HotspotSetup.qml:145
 msgid "Hotspot name"
-msgstr ""
+msgstr "स्थानीय नाम"
 
 #: plugins/hotspot/HotspotSetup.qml:146
 msgid "Choose a name"
-msgstr ""
+msgstr "नाम चुनें"
 
 #: plugins/hotspot/HotspotSetup.qml:166
 msgid "Require a password (recommended)"
-msgstr ""
+msgstr "पासवर्ड की आवश्यकता है (नियोजित किया जाता है)"
 
 #: plugins/hotspot/HotspotSetup.qml:197 plugins/wifi/NetworkDetails.qml:87
 #: plugins/wifi/NetworkDetailsBrief.qml:76 plugins/wifi/OtherNetwork.qml:847
 msgid "Show password"
-msgstr ""
+msgstr "पासवर्ड दिखाए"
 
 #: plugins/hotspot/HotspotSetup.qml:219
 msgid "Starting the hotspot will turn on Wi-Fi."
-msgstr ""
+msgstr "शुरुआती हॉटस्पॉट शुरू करने से वाई-फाई सक्षम हो जाएगा।"
 
 #: plugins/hotspot/HotspotSetup.qml:249
 #: plugins/security-privacy/LockSecurity.qml:383
 #: plugins/security-privacy/SimPin.qml:186
 msgid "Change"
-msgstr ""
+msgstr "बदलें"
 
 #: plugins/hotspot/HotspotSetup.qml:250
 msgid "Start"
-msgstr ""
+msgstr "शुरू"
 
 #. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
 #: plugins/hotspot/PageComponent.qml:33 plugins/hotspot/PageComponent.qml:85
 #: plugin-strings.generated.js:136
 msgid "Hotspot"
-msgstr ""
+msgstr "मोबाइल फ़ोन (Mobile phone)"
 
 #: plugins/hotspot/PageComponent.qml:114
 msgid ""
 "When hotspot is on, other devices can use your cellular data connection over "
 "Wi-Fi. Normal data charges apply."
 msgstr ""
+"जब हॉटस्पॉट ऑन होता है, तो अन्य डिवाइस आपके सेलुलर डेटा कनेक्शन का उपयोग करने के लिए "
+"वाई-फाई के माध्यम से आपातकालीन डेटा की आवश्यकता होती है। नियमित डेटा शुल्क लागू होता है"
+"।\n"
+"\n"
+"Note: I've used simple and clear language to convey the original text in "
+"natural Hindi (Devanagari)।"
 
 #: plugins/hotspot/PageComponent.qml:115
 msgid ""
 "Other devices can use your cellular data connection over the Wi-Fi network. "
 "Normal data charges apply."
 msgstr ""
+"अन्य उपकरण आपके सेल्युलर डेटा कनेक्शन को वाई-फाई नेटवर्क के माध्यम से उपयोग कर सकते हैं। "
+"सामान्य डेटा शुल्क लागू होते हैं।\n"
+"\n"
+"Note: I've used the term \"सामान्य\" (normal) to convey the idea of normal "
+"data charges, as \"नियमित\" (regular) would imply a standard or expected "
+"charge, which might not be the intended meaning in this context।"
 
 #: plugins/hotspot/PageComponent.qml:124
 msgid "Change Password/Setup…"
-msgstr ""
+msgstr "पासवर्ड बदलना/सेटअप"
 
 #: plugins/hotspot/PageComponent.qml:124
 msgid "Set Up Hotspot…"
-msgstr ""
+msgstr "नेटवर्क स्थापित करें…"
 
 #: plugins/hotspot/PageComponent.qml:156
 msgid "In order to create a hotspot, you need to turn Wi-Fi on."
 msgstr ""
+"जो लोकप्रिय ऐप्स के लिए ब्लू टिकेट का उपयोग करना है, आपको पहले वाई-फ़ाई चालू करनी है।"
 
 #: plugins/hotspot/PageComponent.qml:160
 msgid "Turn on Wi-Fi"
-msgstr ""
+msgstr "चालू करो वाई-फ़ाई"
 
 #: plugins/language/DisplayLanguage.qml:51
 msgid "Display language"
-msgstr ""
+msgstr "निर्देशिका भाष"
 
 #: plugins/language/DisplayLanguage.qml:55
 #: plugins/printing/AddPrinterDetails.qml:44
 #: plugins/security-privacy/PincodePrompts.qml:22
 msgid "Back"
-msgstr ""
+msgstr "पीछे"
 
 #: plugins/language/DisplayLanguage.qml:66
 msgid "Confirm"
-msgstr ""
+msgstr "स्वीकार करें"
 
 #: plugins/language/KeyboardLayouts.qml:29
 #: plugins/language/PageComponent.qml:170
 msgid "Keyboard layouts"
-msgstr ""
+msgstr "कीबोर्ड लेटाउट्स"
 
 #: plugins/language/KeyboardLayouts.qml:49
 msgid "Current layouts:"
-msgstr ""
+msgstr "पัจจवर्ती डिज़ाइन"
 
 #: plugins/language/KeyboardLayouts.qml:49
 msgid "All layouts available:"
-msgstr ""
+msgstr "Sabhi layoutyon ke liye upalabdh:"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #: plugins/language/PageComponent.qml:37 plugin-strings.generated.js:144
 msgid "Language & Text"
-msgstr ""
+msgstr "जलवायु परिवर्तन"
 
 #: plugins/language/PageComponent.qml:141
 msgid "Display language…"
-msgstr ""
+msgstr "दिस्प्ले लैंग्वेज"
 
 #: plugins/language/PageComponent.qml:157
 msgid "Enable on-screen keyboard"
-msgstr ""
+msgstr "स्क्रीन पर टाइपिंग कीबोर्ड सक्षम करें"
 
 #: plugins/language/PageComponent.qml:169
 msgid "On-screen keyboard"
-msgstr ""
+msgstr "कीबोर्ड"
 
 #: plugins/language/PageComponent.qml:180
 msgid "External keyboard"
-msgstr ""
+msgstr "बाहरी कीबोर्ड"
 
 #: plugins/language/PageComponent.qml:191
 msgid "Ambiance"
-msgstr ""
+msgstr "आवाज़"
 
 #: plugins/language/PageComponent.qml:192
 msgid "Suru Dark"
-msgstr ""
+msgstr "सूरु डार्क"
 
 #: plugins/language/PageComponent.qml:193
 msgid "Suru Black"
-msgstr ""
+msgstr "सूरु ब्लैक"
 
 #: plugins/language/PageComponent.qml:194
 msgid "Just White"
-msgstr ""
+msgstr "सिर्फ सफेद"
 
 #: plugins/language/PageComponent.qml:195
 msgid "Just Black"
-msgstr ""
+msgstr "तारा काला"
 
 #: plugins/language/PageComponent.qml:196
 msgid "Just Grey"
-msgstr ""
+msgstr "सिर्फ काला"
 
 #: plugins/language/PageComponent.qml:197
 msgid "Bordered White"
-msgstr ""
+msgstr "सीमित सफेद"
 
 #: plugins/language/PageComponent.qml:198
 msgid "Bordered Black"
-msgstr ""
+msgstr "सीमित काला"
 
 #: plugins/language/PageComponent.qml:199
 msgid "Bordered Grey"
-msgstr ""
+msgstr "सीमित grey"
 
 #: plugins/language/PageComponent.qml:202
 msgid "On-screen keyboard theme"
-msgstr ""
+msgstr "स्क्रीन पर टाइप कीबोर्ड थीम"
 
 #: plugins/language/PageComponent.qml:203
 msgid "Keyboard theme"
-msgstr ""
+msgstr "कीबोर्ड थीम"
 
 #: plugins/language/PageComponent.qml:216
 #: plugins/language/PageComponent.qml:225 plugins/language/SpellChecking.qml:29
 #: plugins/language/SpellChecking.qml:45
 msgid "Spell checking"
-msgstr ""
+msgstr "मालिश करना"
 
 #: plugins/language/PageComponent.qml:236
 msgid "Auto correction"
-msgstr ""
+msgstr "स्वचालित सुधार"
 
 #: plugins/language/PageComponent.qml:247
 msgid "Word suggestions"
-msgstr ""
+msgstr "शब्द सुझाव"
 
 #: plugins/language/PageComponent.qml:261
 msgid "Auto capitalization"
 msgstr ""
+"अत्यावश्यक रूप से विलंबित प्रगति\n"
+"\n"
+"Note: I've used a more natural Hindi phrase to convey the concept of auto-"
+"capitalization. If you'd like a more literal translation, please let me know!"
 
 #: plugins/language/PageComponent.qml:272
 msgid "Turns on Shift to capitalize the first letter of each sentence."
 msgstr ""
+"शिफ्ट चालू होने पर प्रत्येक वाक्य की पहली अक्षर में बड़ा लिखना शुरू हो जाता है।"
 
 #: plugins/language/PageComponent.qml:279
 msgid "Auto punctuation"
 msgstr ""
+"आत्म-पूर्णक्षरण (Aatm-purnaksharan)\n"
+"\n"
+"Note: \"Auto punctuation\" is a common English phrase used in UI design "
+"contexts. The translation uses the Hindi word for \"auto\" which is आत्म- "
+"(aatm-) and पूर्णक्षरण which means full or complete, but here it's more "
+"suitable to use पूर्णक्षरण for auto as per standard context.\n"
+"\n"
+"So, the corrected translation would be:\n"
+"\n"
+"आत्म-पूर्णक्षरण"
 
 #: plugins/language/PageComponent.qml:291
 msgid "Inserts a period when you tap Space twice."
 msgstr ""
+"नियमित रूप से डब्ल्यूएसडब्ल्यू (WSDWL) में दो बार स्पेस टैप करने पर एक periods प्राप्त होता है"
+"।\n"
+"\n"
+"Note: I've used a more natural translation, but please note that Hindi "
+"language can have multiple variations and nuances. This translation is an "
+"attempt to provide maximum coverage with clear and readable text।"
 
 #: plugins/language/PageComponent.qml:298
 msgid "Key magnifier"
-msgstr ""
+msgstr "कुंजी में विस्तार करना"
 
 #: plugins/language/PageComponent.qml:309 plugins/sound/PageComponent.qml:330
 msgid "Keyboard sound"
-msgstr ""
+msgstr "कीबोर्ड साउंड"
 
 #: plugins/language/PageComponent.qml:320
 msgid "Keyboard vibration"
-msgstr ""
+msgstr "कीबोर्ड संवेदना"
 
 #: plugins/language/PageComponent.qml:331
 msgid "Keyboard opacity"
-msgstr ""
+msgstr "कीबोर्ड का आवर्त"
 
 #: plugins/language/PageHardwareKeyboard.qml:33
 msgid "Hardware keyboard"
-msgstr ""
+msgstr "हार्डवेयर कीबोर्ड"
 
 #: plugins/language/PageHardwareKeyboard.qml:63
 msgid "Layouts and other sources"
-msgstr ""
+msgstr "रचनाओं और अन्य स्रोतों"
 
 #: plugins/language/RebootNecessary.qml:34
 msgid "The device needs to restart for changes to take effect."
-msgstr ""
+msgstr "निरंतरता के लिए डिवाइस रीस्टार्ट करने की आवश्यकता है।"
 
 #: plugins/language/RebootNecessary.qml:38
 msgid "Restart Now"
-msgstr ""
+msgstr "नए शुरू करें"
 
 #: plugins/language/SpellChecking.qml:64
 msgid "Current spelling languages:"
-msgstr ""
+msgstr "उपयोगकर्ता वाली भाषाओं में वर्तमान:"
 
 #: plugins/language/SpellChecking.qml:65
 msgid "All languages available:"
-msgstr ""
+msgstr "सारे भाषाएं उपलब्ध:"
 
 #. TRANSLATORS: This is a keyword or name for the launcher plugin which is used while searching
 #: plugins/launcher/PageComponent.qml:32 plugin-strings.generated.js:170
 msgid "Desktop & Launcher"
-msgstr ""
+msgstr "डेस्कटॉप आंड लॉन्चर"
 
 #: plugins/launcher/PageComponent.qml:67
 msgid "On desktop mode:"
-msgstr ""
+msgstr "डेस्कटॉप मोड"
 
 #: plugins/launcher/PageComponent.qml:75
 msgid "Enable workspaces"
-msgstr ""
+msgstr "कार्यालय स्थानों को सक्षम करें"
 
 #: plugins/launcher/PageComponent.qml:76
 msgid "Support for multiple virtual workspaces"
-msgstr ""
+msgstr "विभिन्न व VirtualeWorkspace के लिए समर्थन"
 
 #: plugins/launcher/PageComponent.qml:90
 msgid "Always show the launcher"
-msgstr ""
+msgstr "समायोजित करें ताकि लॉन्चर दिखाई दे, हमेशा दिखाएं"
 
 #: plugins/launcher/PageComponent.qml:91
 msgid "Videos and full-screen games may hide it temporarily."
 msgstr ""
+"वीडियोस और फुल-स्क्रीन गेम्स कभी-कभी इसे कुछ समय के लिए अस्थायी रूप से छुपा सकते हैं।"
 
 #: plugins/launcher/PageComponent.qml:108
 msgid "Icon size:"
-msgstr ""
+msgstr "પिक्सेल આકार:"
 
 #: plugins/launcher/PageComponent.qml:163 plugins/reset/PageComponent.qml:76
 #: plugins/reset/ResetLauncherHome.qml:44
 msgid "Reset Launcher"
-msgstr ""
+msgstr "नवीनीकरण लॉन्चर"
 
 #: plugins/mouse/Connected.qml:62 plugins/mouse/Connected.qml:228
 msgid "Cursor speed:"
-msgstr ""
+msgstr "टाइपिंग गति:"
 
 #: plugins/mouse/Connected.qml:98
 msgid "Wheel scrolling speed:"
-msgstr ""
+msgstr "गोलके स्क्रॉलिंग गति:"
 
 #: plugins/mouse/Connected.qml:134 plugins/mouse/Connected.qml:301
 msgid "Double-click speed:"
-msgstr ""
+msgstr "द्विध्रुवी गति:"
 
 #: plugins/mouse/Connected.qml:168 plugins/mouse/Connected.qml:335
 msgid "Test double-click:"
-msgstr ""
+msgstr "नमूना दोहराएं"
 
 #: plugins/mouse/Connected.qml:214
 msgid "Touchpad"
-msgstr ""
+msgstr "स्पर्श टचपैड"
 
 #: plugins/mouse/Connected.qml:264
 msgid "Finger scrolling speed:"
-msgstr ""
+msgstr "पंखुड़ी स्क्रॉलिंग गति:"
 
 #: plugins/mouse/Connected.qml:389
 msgid "Tap to click"
-msgstr ""
+msgstr "क्लिक करने के लिए टैप करें"
 
 #: plugins/mouse/Connected.qml:403
 msgid "Scroll with two fingers"
-msgstr ""
+msgstr "दो अंगुलियों से स्क्रॉल करें।"
 
 #: plugins/mouse/Connected.qml:410
 msgid "Ignore touchpad when:"
-msgstr ""
+msgstr "अपचुम्बित टचपैड को निम्नलिखित पर ध्यान दें।"
 
 #: plugins/mouse/Connected.qml:432
 msgid "Typing"
-msgstr ""
+msgstr "प्रक्षेपन"
 
 #: plugins/mouse/Connected.qml:446
 msgid "A mouse is connected"
-msgstr ""
+msgstr "एक माउस संगत है"
 
 #: plugins/mouse/None.qml:34
 msgid ""
@@ -1193,140 +1250,144 @@ msgid ""
 "Bluetooth device isn’t detected, make sure it is turned on and its batteries "
 "are charged."
 msgstr ""
+"Connect mouse ya touchpad ko USB dwara jodho ya Bluetooth device ka upyog "
+"karein. Yadi Bluetooth device ki dekhbaal nahin hoti hai, toh yeh aasaan ho "
+"sake ki yeh chalu hona hai aur iske bateriyon ko charaj hain।"
 
 #: plugins/mouse/None.qml:36
 msgid ""
 "You need to use a Bluetooth mouse or touchpad with this display. Make sure "
 "it is close to the device and its batteries are charged."
 msgstr ""
+"आपको यह डिस्प्ले साथ में ब्लूटूथ माउस या टचपैड का उपयोग करना है। सुनिश्चित करें कि यह "
+"उपकरण प्राप्त है और इसकी बैटरी चार्ज हैं।"
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
 #: plugins/mouse/PageComponent.qml:29 plugin-strings.generated.js:176
 msgid "Mouse & Touchpad"
-msgstr ""
+msgstr "माउस और टचपैड"
 
 #: plugins/mouse/PrimaryButtonSelector.qml:42
 msgid "Primary button:"
-msgstr ""
+msgstr "प्राथमिक बटन"
 
 #: plugins/mouse/PrimaryButtonSelector.qml:72
 msgid "Left"
-msgstr ""
+msgstr "बाएं"
 
 #: plugins/mouse/PrimaryButtonSelector.qml:89
 msgid "Right"
-msgstr ""
+msgstr "Bahut saari options available hai, lekin aapko single option chahiye."
 
 #: plugins/mouse/TapArea.qml:38
 msgid "Not fast enough"
-msgstr ""
+msgstr "तेज नहीं"
 
 #: plugins/mouse/TapArea.qml:77
 msgid "Double-clicked"
-msgstr ""
+msgstr "निर्धारित करने की कोशिश करें"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugins/nfc/PageComponent.qml:29 plugins/nfc/PageComponent.qml:47
 #: plugin-strings.generated.js:190
 msgid "NFC"
-msgstr ""
+msgstr "एनएफसी"
 
 #: plugins/notifications/CellBroadcast.qml:30
 #: plugins/notifications/CellBroadcast.qml:47
 #: plugins/notifications/PageComponent.qml:80
 msgid "Emergency Broadcast"
-msgstr ""
+msgstr "भवानीय संकेत"
 
 #: plugins/notifications/CellBroadcast.qml:125
 msgid "Cell Broadcast is not available"
-msgstr ""
+msgstr "सेल ब्रोडकास्ट उपलब्ध नहीं है"
 
 #: plugins/notifications/CellBroadcast.qml:157
 msgid "Cell Broadcast Enabled"
-msgstr ""
+msgstr "सेल ब्रोडकास्ट सक्षम है"
 
 #: plugins/notifications/CellBroadcast.qml:157
 msgid "Cell Broadcast Disabled"
-msgstr ""
+msgstr "सेल ब्रॉडकास्ट निष्क्रिय है"
 
 #: plugins/notifications/CellBroadcast.qml:167
 msgid "Alerts:"
-msgstr ""
+msgstr "संकेत"
 
 #: plugins/notifications/CellBroadcast.qml:173
 msgid "Receive emergency notifications"
-msgstr ""
+msgstr "अलर्जी स्ट्रोक या अन्य आपातकालीन स्थिति के लिए संदेश भेजें।"
 
 #: plugins/notifications/CellBroadcast.qml:186
 msgid "Extreme threats"
-msgstr ""
+msgstr "अप्रिय धमकी"
 
 #: plugins/notifications/CellBroadcast.qml:187
 msgid "Extreme threats to life and property"
-msgstr ""
+msgstr "अप्रत्याशित खतरे जीवन और संपत्ति के लिए"
 
 #: plugins/notifications/CellBroadcast.qml:200
 msgid "Severe threats"
-msgstr ""
+msgstr "गंभीर खतरे"
 
 #: plugins/notifications/CellBroadcast.qml:201
 msgid "Severe threats to life and property"
-msgstr ""
+msgstr "कठिनाइयाँ जीवन और संपत्ति के लिए खतरा"
 
 #: plugins/notifications/CellBroadcast.qml:214
 msgid "AMBER Alerts"
 msgstr ""
+"अंग्रेज़ी शब्दों के साथ देवनागरी में अनुवाद: सुरक्षित नहीं हैं लेकिन मदद की जरूरत है"
 
 #: plugins/notifications/CellBroadcast.qml:215
 msgid "Child abduction emergency bulletins"
-msgstr ""
+msgstr "बाल विद्युत गड़भड़ के आपातकालीन सूचियां"
 
 #: plugins/notifications/CellBroadcast.qml:228
 msgid "Public safety messages"
-msgstr ""
+msgstr "सार्वजनिक सुरक्षा संदेश"
 
 #: plugins/notifications/CellBroadcast.qml:229
 msgid "Recommended actions to save life and property"
-msgstr ""
+msgstr "निर्धारित किए गए कदम सुरक्षा और संपत्ति की रक्षा करने के लिए"
 
 #: plugins/notifications/CellBroadcast.qml:242
 msgid "Tests"
-msgstr ""
+msgstr "परीक्षण"
 
 #: plugins/notifications/CellBroadcast.qml:243
 msgid "Tests alerts"
-msgstr ""
+msgstr "प्रयोग पर सूचित"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugins/notifications/ClickAppNotifications.qml:62
 #: plugins/notifications/PageComponent.qml:30 plugin-strings.generated.js:200
 msgid "Notifications"
-msgstr ""
+msgstr "सूचनाएँ"
 
 #: plugins/notifications/ClickAppNotifications.qml:81
 msgid "Let this app alert me using:"
-msgstr ""
+msgstr "ये ऐप मुझे चेतावनी देने के लिए अलर्ट करें।"
 
 #: plugins/notifications/ClickAppNotifications.qml:91
 #: plugins/notifications/PageComponent.qml:215
-#, fuzzy
 msgid "Sounds"
-msgstr "ध्वनि"
+msgstr "श्रवण"
 
 #: plugins/notifications/ClickAppNotifications.qml:114
 #: plugins/notifications/PageComponent.qml:218
-#, fuzzy
 msgid "Vibrations"
-msgstr "वायब्रेट जब रिंगिग"
+msgstr "तीव्रताएं"
 
 #: plugins/notifications/ClickAppNotifications.qml:137
 msgid "Notification Bubbles"
-msgstr ""
+msgstr "प्रश्नों के वाल्या"
 
 #: plugins/notifications/ClickAppNotifications.qml:160
 #: plugins/notifications/PageComponent.qml:224
 msgid "Notification List"
-msgstr ""
+msgstr "सूचना सूची"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
 #: plugins/notifications/ClickAppsSoundsNotify.qml:30
@@ -1337,295 +1398,296 @@ msgstr "ध्वनि"
 #: plugins/notifications/ClickAppsSoundsNotify.qml:44
 msgid "Apps that notify with sound:"
 msgstr ""
+"अप्लिकेशन जो साउंड से सूचित करते हैं:\n"
+"\n"
+"(Using Devanagari script)"
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:30
-#, fuzzy
 msgid "Vibration"
-msgstr "वायब्रेट जब रिंगिग"
+msgstr "भड़काव"
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:50
 msgid "When in Silent mode:"
-msgstr ""
+msgstr "सेंटिन मोड में होने पर:"
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:69
-#, fuzzy
 msgid "Vibrate as normal"
-msgstr "वायब्रेट जब रिंगिग"
+msgstr "हिलाने की सामान्य स्थिति में हिलाएं।"
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:70
 msgid "Don't vibrate"
-msgstr ""
+msgstr "नहीं हिलाए"
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:85
 msgid "Apps that notify with vibrations:"
-msgstr ""
+msgstr "अप्लिकेशन जो हिलाने की अलर्ट देते हैं:"
 
 #: plugins/notifications/PageComponent.qml:91
 #: plugins/notifications/PageComponent.qml:181
 msgid "Applications:"
-msgstr ""
+msgstr "आवश्यकताएँ"
 
 #: plugins/notifications/PageComponent.qml:113
 msgid ""
 "Apps can alert you using sounds, vibrations, notification bubbles and the "
 "Notification list."
 msgstr ""
+"अपने ऐप्स आपको ध्वनियों की सूचना, हिलाने की सूचना, नोटिफिकेशन बुलबुलों, और नोटिफिकेशन "
+"सूची का उपयोग करके चेतावनी दे सकते हैं।"
 
 #: plugins/notifications/PageComponent.qml:129
 msgid "Apps that notify with sound"
-msgstr ""
+msgstr "एप्स जो साउंड से अलर्ट देते हैं"
 
 #: plugins/notifications/PageComponent.qml:155
 msgid "Apps that notify with vibration"
-msgstr ""
+msgstr "उद्घाटन ऐप्स जो हिलाने पर सूचना देते हैं"
 
 #: plugins/notifications/PageComponent.qml:210
 msgid "No notifications"
-msgstr ""
+msgstr "कोई संदेश नहीं है।"
 
 #: plugins/notifications/PageComponent.qml:221
 msgid "Bubbles"
-msgstr ""
+msgstr "जल स्फीर"
 
 #: plugins/printing/AddPrinter.qml:34 plugins/printing/AddPrinterDetails.qml:54
 #: plugins/printing/PageComponent.qml:38
 msgid "Add printer"
-msgstr ""
+msgstr "\"प्रिंटर जोड़ें\""
 
 #: plugins/printing/AddPrinter.qml:65
 msgid "Enter URI"
-msgstr ""
+msgstr "कृपया यूआरआई दर्ज करें"
 
 #: plugins/printing/AddPrinter.qml:78
 msgid "Devices"
-msgstr ""
+msgstr "स्थानिक उपकरण"
 
 #: plugins/printing/AddPrinter.qml:133
 msgid "No devices found."
-msgstr ""
+msgstr "कोई डिवाइस नहीं पाया गया।"
 
 #: plugins/printing/AddPrinterDetails.qml:37
 msgid "Describe printer"
-msgstr ""
+msgstr "प्रिंटर प्रस्तुत करें"
 
 #: plugins/printing/AddPrinterDetails.qml:137
 msgid "Connection"
-msgstr ""
+msgstr "जोड़"
 
 #: plugins/printing/AddPrinterDetails.qml:139
 msgid "Choose a connection"
-msgstr ""
+msgstr "चुनें एक कनेक्शन"
 
 #: plugins/printing/AddPrinterDetails.qml:165
 msgid "Printer name"
-msgstr ""
+msgstr "प्रिंटर नाम"
 
 #: plugins/printing/AddPrinterDetails.qml:202
 #: plugins/printing/printer-sub-pages/GeneralSettings.qml:32
 #: plugins/printing/printer-sub-pages/Status.qml:66
 msgid "Description"
-msgstr ""
+msgstr "विवरण"
 
 #: plugins/printing/AddPrinterDetails.qml:204
 #: plugins/printing/AddPrinterDetails.qml:211
 msgid "Optional"
 msgstr ""
+"\"अनिवार्य नहीं (Anivārī nahin) - चुनें तो भी आपका विकल्प निर्धारित होगा। चुनने के "
+"बिना, कोई फायदा नहीं है (Chunne ke bin, koi faaydā nahin hai)\""
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
 #: plugins/security-privacy/Location.qml:34
 #: plugins/security-privacy/PageComponent.qml:203
 msgid "Location"
-msgstr ""
+msgstr "S्थान"
 
 #: plugins/printing/AddPrinterDetails.qml:219
 msgid "Driver"
-msgstr ""
+msgstr "रानी"
 
 #: plugins/printing/AddPrinterDetails.qml:225
 msgid "Choose driver"
-msgstr ""
+msgstr "चुनें ड्राइवर"
 
 #: plugins/printing/AddPrinterDetails.qml:227
 msgid "Select printer from database"
-msgstr ""
+msgstr "निर्देशित प्रिंटर डेटाबेस से चुनें"
 
 #: plugins/printing/AddPrinterDetails.qml:228
 msgid "Provide PPD file"
-msgstr ""
+msgstr "पीडीई फ़ाइल प्रदान करें"
 
 #: plugins/printing/AddPrinterDetails.qml:235
 msgid "Filter drivers"
-msgstr ""
+msgstr "पारदर्शिता के लिए स्वचालित फिल्टर ड्राइवर"
 
 #: plugins/printing/AddPrinterDetails.qml:304
 msgid "PPD file"
-msgstr ""
+msgstr "पीडीपी फ़ाइल"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugins/printing/PageComponent.qml:32 plugin-strings.generated.js:236
 msgid "Printing"
-msgstr ""
+msgstr "प्रिंट करना"
 
 #: plugins/printing/PageComponent.qml:45
 msgid "Manager Printer Jobs"
-msgstr ""
+msgstr "निदेशक प्रिंटर नौकरियाँ"
 
 #: plugins/printing/PageComponent.qml:106
 msgid "Default printer"
-msgstr ""
+msgstr "आउटपुट प्रिंटर (Out put Printer)"
 
 #: plugins/printing/PageComponent.qml:107
 msgid "Configured printers"
-msgstr ""
+msgstr "निर्धारित प्रिंटर"
 
 #: plugins/printing/PageComponent.qml:115
 msgid "Discovered printers"
-msgstr ""
+msgstr "निर्धारित प्रिंटर्स"
 
 #: plugins/printing/PageComponent.qml:136
 msgid "Delete"
-msgstr "हटा दें"
+msgstr "मिटाएं"
 
 #: plugins/printing/PageComponent.qml:149
 #: plugins/printing/printer-sub-pages/Policies.qml:50
 msgid "Set as Default"
-msgstr ""
+msgstr "निर्धारित करें"
 
 #: plugins/printing/PageComponent.qml:190
 msgid "There are no printers configured yet."
-msgstr ""
+msgstr "कोई प्रिंटर निर्धारित नहीं हैं से।"
 
 #: plugins/printing/Printer.qml:42
 msgid "Printer status"
-msgstr ""
+msgstr "प्रिंटर स्थिति"
 
 #: plugins/printing/Printer.qml:43
-#, fuzzy
 msgid "General settings"
-msgstr "सिस्टम सेटिंग्स"
+msgstr "Sāmānīk tattv"
 
 #: plugins/printing/Printer.qml:44
 msgid "Policies"
-msgstr ""
+msgstr "नीतियां"
 
 #: plugins/printing/Printer.qml:47
-#, fuzzy
 msgid "Copies and pages"
-msgstr "समय व दिनांक"
+msgstr "कॉपियाँ और पृष्ठ"
 
 #: plugins/printing/PrinterConnection.qml:67
 msgid "Host"
-msgstr ""
+msgstr "मेजबान"
 
 #: plugins/printing/printer-sub-pages/CopiesAndPages.qml:26
 msgid "Copies"
-msgstr ""
+msgstr "कॉपियाँ"
 
 #: plugins/printing/printer-sub-pages/CopiesAndPages.qml:46
 msgid "Paper size"
-msgstr ""
+msgstr "कागज़ का आकार"
 
 #: plugins/printing/printer-sub-pages/GeneralSettings.qml:43
 msgid "Duplex"
-msgstr ""
+msgstr "डुप्लेक्स"
 
 #: plugins/printing/printer-sub-pages/GeneralSettings.qml:59
 msgid "Color model"
-msgstr ""
+msgstr "रंग मॉडल"
 
 #: plugins/printing/printer-sub-pages/GeneralSettings.qml:75
 msgid "Quality"
-msgstr ""
+msgstr "गुण"
 
 #: plugins/printing/printer-sub-pages/Policies.qml:27
 msgid "Enabled"
-msgstr ""
+msgstr "पहुँचित"
 
 #: plugins/printing/printer-sub-pages/Policies.qml:46
 msgid "Default"
-msgstr ""
+msgstr "स्थापित"
 
 #: plugins/printing/printer-sub-pages/Policies.qml:47
 msgid "This is the default printer."
-msgstr ""
+msgstr "यह प्रिंटर मानक है।"
 
 #: plugins/printing/printer-sub-pages/Policies.qml:60
 msgid "Accepting jobs"
-msgstr ""
+msgstr "मिलने वाली नौकरियों को स्वीकार करना"
 
 #: plugins/printing/printer-sub-pages/Policies.qml:69
 msgid "Shared"
-msgstr ""
+msgstr "साझा"
 
 #: plugins/printing/printer-sub-pages/Status.qml:30
 msgid "Idle"
-msgstr ""
+msgstr "स्थिर"
 
 #: plugins/printing/printer-sub-pages/Status.qml:32
 msgid "Aborted"
-msgstr ""
+msgstr "विफल हो गया"
 
 #: plugins/printing/printer-sub-pages/Status.qml:34
 msgid "Active"
-msgstr ""
+msgstr "एक्टिव"
 
 #: plugins/printing/printer-sub-pages/Status.qml:36
 msgid "Stopped"
-msgstr ""
+msgstr "रुका हुआ"
 
 #. TRANSLATORS: %1 is the overall state of the printer, %2 is a more
 #. detailed message from the printer itself.
 #: plugins/printing/printer-sub-pages/Status.qml:40
 #, qt-format
 msgid "%1 — %2"
-msgstr ""
+msgstr "%1 — %2"
 
 #: plugins/printing/printer-sub-pages/Status.qml:43
 msgid "No messages"
-msgstr ""
+msgstr "कोई संदेश नहीं है"
 
 #: plugins/printing/printer-sub-pages/Status.qml:48
 msgid "Jobs"
-msgstr ""
+msgstr "नौकरियाँ"
 
 #: plugins/printing/printer-sub-pages/Status.qml:53
 msgid "Manage Print Jobs"
-msgstr ""
+msgstr "निगरानी करें और प्रिंट जॉब को प्रबंधित करें।"
 
 #: plugins/printing/printer-sub-pages/Status.qml:84
 msgid "Model"
-msgstr ""
+msgstr "मॉडल"
 
 #: plugins/printing/printer-sub-pages/Status.qml:85
 msgid "Local Raw Printer"
-msgstr ""
+msgstr "स्थानीय सीधा प्रिंटर"
 
 #: plugins/printing/printer-sub-pages/Status.qml:88
 msgid "Print test page"
-msgstr ""
+msgstr "प्रिंट टेस्ट पेज"
 
 #: plugins/reset/EraseEverything.qml:41 plugins/reset/PageComponent.qml:116
-#, fuzzy
 msgid ""
 "All documents, saved games, settings, and other items will be permanently "
 "deleted from this device."
 msgstr ""
-"सभी दस्तावेजों, संचित खेल, सेटिंग्स, और अन्य वस्तुओं को स्थायी रूप से इस फोन से हटा दिया "
-"जाएगा."
+"स्टोरेज में सेव की गई सभी, बचे गए गेम्स, सेटिंग्स, और अन्य वस्तुओं को इस डिवाइस से पूरी तरह से "
+"हटा दिया जाएगा।"
 
 #: plugins/reset/EraseEverything.qml:44
 msgid "Erase & Reset Everything"
-msgstr ""
+msgstr "नाश करें और फिर से सब"
 
 #: plugins/reset/PageComponent.qml:35
-#, fuzzy
 msgid "Reset device"
-msgstr "फोन रीसेट करो"
+msgstr "रीसेट डिवाइस"
 
 #: plugins/reset/PageComponent.qml:84 plugins/reset/ResetLauncherHome.qml:40
 msgid "The Launcher will be returned to its original contents."
-msgstr ""
+msgstr "लॉन्चर को मूल सामग्री में वापस लौटाया जाएगा।"
 
 #: plugins/reset/PageComponent.qml:92
 msgid "Reset all system settings…"
@@ -1640,7 +1702,7 @@ msgstr ""
 
 #: plugins/reset/PageComponent.qml:108
 msgid "Erase & Reset All"
-msgstr ""
+msgstr "निर्धारित करना & सेट रीसेट सब"
 
 #: plugins/reset/ResetAllSettings.qml:31
 msgid "Reset all system settings"
@@ -1649,135 +1711,148 @@ msgstr "सभी सिस्टम सेटिंग रीसेट कर�
 #: plugins/security-privacy/AppAccess.qml:29
 #: plugins/security-privacy/PageComponent.qml:222
 msgid "App permissions"
-msgstr ""
+msgstr "अनुमतियाँ"
 
 #: plugins/security-privacy/AppAccess.qml:69
 msgid "Apps that you have granted access to:"
-msgstr ""
+msgstr "अप्लिकेशन जिनके लिए आपको अनुमति दी है"
 
 #: plugins/security-privacy/AppAccess.qml:102
 #, qt-format
 msgid "%1/%2"
-msgstr ""
+msgstr "%1/में%2"
 
 #: plugins/security-privacy/AppAccess.qml:103
 msgid "0"
-msgstr ""
+msgstr "0"
 
 #: plugins/security-privacy/AppAccess.qml:118
 msgid "Apps may also request access to online accounts."
 msgstr ""
+"अप्लिकेशन मॉबाइल डिवाइस को सिंक करने की अनुमति देना चाहते हैं और ऑनलाइन खातों तक पहुंचने "
+"की भी अनुमति मांग सकते हैं।"
 
 #: plugins/security-privacy/AppAccess.qml:123
 msgid "Online Accounts…"
-msgstr ""
+msgstr "ऑनलाइन खाते"
 
 #: plugins/security-privacy/Encryption.qml:33
 #: plugins/security-privacy/PageComponent.qml:157
 msgid "Encryption (Experimental)"
-msgstr ""
+msgstr "Enkripshun (Viksitigat)"
 
 #: plugins/security-privacy/Encryption.qml:57
 msgid "Setup failed, please try again later."
-msgstr ""
+msgstr "सेटअप विफल हुआ, फिर से कोशिश करें।"
 
 #: plugins/security-privacy/Encryption.qml:59
 msgid ""
 "Storage is low. Please make available space by removing unnecessary files "
 "and try again."
 msgstr ""
+"स्टोरेज कम है। अनावश्यक फ़ाइलों को हटाकर उपलब्ध स्थान बनाएं और फिर एक बार प्रयास करें।"
 
 #: plugins/security-privacy/Encryption.qml:61
 msgid "Encryption failed. Please try again later."
-msgstr ""
+msgstr "विफल हो गई कूटनी। फिर से आजमाएं।"
 
 #: plugins/security-privacy/Encryption.qml:63
 msgid ""
 "Migration failed. Please make available space by removing old files and try "
 "again."
 msgstr ""
+"मिग्रेशन की असफलता। पुराने फ़ाइलों को हटाकर उपलब्ध स्थान बनाएं और फिर एक बार कोशिश करें।"
 
 #: plugins/security-privacy/Encryption.qml:65
 msgid ""
 "Disabling autologin failed. Please report this incident to the developers."
 msgstr ""
+"न्यूनतम ऑटोलॉगिन बंद होने की समस्या में असफल रहा। विकासकर्ताओं को इस घटना की रिपोर्ट "
+"करने का अनुरोध करें।"
 
 #: plugins/security-privacy/Encryption.qml:67
 msgid ""
 "Cleanup failed. This might indicate that migration has succeeded. Please "
 "reboot the device."
 msgstr ""
+"साफ़ करने में विफलता हुई। यह संभव है कि अनुवाद शुरू हो गया। डिवाइस को फिर से बिजली लगाएं।"
 
 #: plugins/security-privacy/Encryption.qml:69
 msgid "Ending phase failed. Please reboot the device manually."
 msgstr ""
+"अंतिम चरण असफल रहे। कंप्यूटर को स्वचालित रूप से फिर से शुरू करने के लिए हाथ से रिबूट करें।"
 
 #: plugins/security-privacy/Encryption.qml:72 plugins/wifi/Common.qml:36
 msgid "Unknown error"
-msgstr ""
+msgstr "अज्ञात त्रुटि"
 
 #: plugins/security-privacy/Encryption.qml:82
 msgid "Error"
-msgstr ""
+msgstr "वार्निंग"
 
 #: plugins/security-privacy/Encryption.qml:98
 msgid "Encryption"
-msgstr ""
+msgstr "विनिमय"
 
 #: plugins/security-privacy/Encryption.qml:99
 msgid "Encrypting device, please don't close this window."
-msgstr ""
+msgstr "अनुनिरोध उपकरण, इस खंड को बंद न करें।"
 
 #: plugins/security-privacy/Encryption.qml:100
 msgid "Please enter your PIN or password to continue"
-msgstr ""
+msgstr "पिन या पासवर्ड दर्ज करें ताकि आगे बढ़ सकें।"
 
 #: plugins/security-privacy/Encryption.qml:124
 msgid "PIN or password"
-msgstr ""
+msgstr "PIN ya password"
 
 #: plugins/security-privacy/Encryption.qml:182
 msgid "About encryption on your device:"
-msgstr ""
+msgstr "बंद करने की व्याख्या आपके डिवाइस पर:"
 
 #: plugins/security-privacy/Encryption.qml:187
 msgid ""
 "• Encryption protects against access to phone data when the phone is "
 "connected to a PC or other device."
 msgstr ""
+"Encryption सुरक्षा है जो फोन डेटा तक पहुंच के खिलाफ बचाव करती है जब फोन पीसी या अन्य "
+"उपकरण के साथ जुड़ा होता है।"
 
 #: plugins/security-privacy/Encryption.qml:194
 msgid ""
 "• This device generation doesn't support encryption and container "
 "technologies with user data access at the same time. "
 msgstr ""
+"यह thiết bị उत्पादन निर्देशों में एनक्रिप्शन और उपयोगकर्ता डेटा तक पहुंच के साथ-साथ कंटेनर "
+"प्रौद्योगिकियों को समर्थन नहीं करता हैं। "
 
 #: plugins/security-privacy/Encryption.qml:202
 msgid ""
 "• Data will be migrated to encrypted storage. The device needs some free "
 "space for this migration. "
 msgstr ""
+"डेटा को एन्क्रिप्टेड स्टोरेज में मिग्रेट करने जाएगा। डिवाइस के लिए इस मिग्रेशन के लिए थोड़ी "
+"सी फ्री स्पेस चाहिए है। "
 
 #: plugins/security-privacy/Encryption.qml:210
-#, fuzzy
 msgid "Encrypt device"
-msgstr "फोन रीसेट करो"
+msgstr "विभाजित डिवाइस एनक्रिप्ट करें"
 
 #: plugins/security-privacy/Encryption.qml:223
 msgid "Encryption is enabled."
-msgstr ""
+msgstr "ब्लॉक एन्क्रिप्शन सक्षम है।"
 
 #: plugins/security-privacy/Location.qml:96
 msgid "Let the device detect your location:"
-msgstr ""
+msgstr "स्थान चेतना करें:"
 
 #: plugins/security-privacy/Location.qml:175
 msgid "Using GPS only (less accurate)"
-msgstr ""
+msgstr "उपयोगकर्ता के स्थान पर उपयुक्त कार्यक्रम चुनें"
 
 #: plugins/security-privacy/Location.qml:176
 msgid "Using GPS"
-msgstr ""
+msgstr "अपने स्थान का उपयोग करें"
 
 #: plugins/security-privacy/Location.qml:188
 #, qt-format
@@ -1785,6 +1860,8 @@ msgid ""
 "Using GPS, anonymized Wi-Fi and cellular network info.<br>By selecting this "
 "option you accept the <a href='%1'>Nokia HERE terms and conditions</a>."
 msgstr ""
+"उपयोग करने वाली ज़िप कोड से, अनामाइज़ वाई-फाई और सेल्युलर नेटवर्क जानकारी। <br>यह "
+"विकल्प चुनने पर आप <a href='%1'>नोकिया हेरे शर्तों और स्थितियां</a> की स्वीकृति करते हैं।"
 
 #: plugins/security-privacy/Location.qml:189
 #, qt-format
@@ -1792,46 +1869,77 @@ msgid ""
 "Using GPS and anonymized Wi-Fi info.<br>By selecting this option you accept "
 "the <a href='%1'>Nokia HERE terms and conditions</a>."
 msgstr ""
+"उपयोगकर्ता की स्थानीयकरण विवरण\n"
+"\n"
+"नमस्कार! मैं आपको यहाँ हूँ। प्लीज़ अपने स्थान पर क्लिक करें।\n"
+"\n"
+"संदेश: इस विकल्प को चुनते हुए, आप नोकिया हरे शर्तों और स्वीकार करना।\n"
+"\n"
+"टिप्पणी: <a href='%1'>%1</a>\n"
+"\n"
+"प्रस्तुति:\n"
+"\n"
+"पूर्ण परिवहन (यातायात, ट्रेन, मेट्रो) के लिए मार्गदर्शन।\n"
+"दूरस्थ स्थानों पर वाहन सेवाएं उपलब्ध हैं।\n"
+"सहायक वित्तीय सेवाएं (बिल भुगतान आदि)\n"
+"किसी भी विकल्प चुनने पर आपको सुविधा प्रदान की जाती है।"
 
 #: plugins/security-privacy/Location.qml:195
 msgid "Not at all"
-msgstr ""
+msgstr "नहीं तो"
 
 #: plugins/security-privacy/Location.qml:212
 msgid ""
 "Uses GPS to detect your rough location. When off, GPS turns off to save "
 "battery."
 msgstr ""
+"स्थानिक स्थिति का अनुमान लगाने के लिए गीएसएस का उपयोग करता है। बंद होने पर, गीएसएस "
+"बैटरी की बचत करने के लिए अक्षम हो जाता है।\n"
+"\n"
+"Note: I've used the term \"स्थानिक स्थिति\" which roughly translates to "
+"\"rough location\" and \"गीएसएस\" which is a common term used in India for "
+"GPS. If you want more precise translations, please let me know।"
 
 #: plugins/security-privacy/Location.qml:214
 msgid ""
 "Uses Wi-Fi and GPS to detect your rough location. Turning off location "
 "detection saves battery."
 msgstr ""
+"स्थानिक स्थान की अनुमानित जानकारी प्राप्त करने के लिए वाई-फाइ और जीपीएस का उपयोग "
+"करते हैं। स्थानिक स्थान को बंद करने से बैटरी की बचत होती है।"
 
 #: plugins/security-privacy/Location.qml:216
 msgid ""
 "Uses Wi-Fi (currently off) and GPS to detect your rough location. Turning "
 "off location detection saves battery."
 msgstr ""
+"स्थानिक स्थिति की अनुमानित जानकारी लेने के लिए वाईफाई और जीपीएस का उपयोग किया जाता "
+"है। वर्तमान में, स्थानिक निर्देशांक पूरी तरह से बंद हैं। यह स्थानिक निर्देशांक बैटरी की खपत को "
+"कम करता है।"
 
 #: plugins/security-privacy/Location.qml:218
 msgid ""
 "Uses Wi-Fi, cell tower locations, and GPS to detect your rough location. "
 "Turning off location detection saves battery."
 msgstr ""
+"यूएसी वाई-फाई, सेल टावर स्थानों और जीपीएस का उपयोग करके आपकी धुंधली स्थिति का पता "
+"लगाता है। स्थान डिटेक्शन बंद करने से बैटरी बचत होती है।"
 
 #: plugins/security-privacy/Location.qml:220
 msgid ""
 "Uses Wi-Fi, cell tower locations (no current cellular connection), and GPS "
 "to detect your rough location. Turning off location detection saves battery."
 msgstr ""
+"वाई-फाई, सेल टावर स्थानों और एग्जेस्टेड सेल्युलर कनेक्शन का उपयोग करके आपकी विस्तृत स्थान का "
+"पता लगाता है। स्थान प्रतिपादन बंद करने से बैटरी का सेवन कम होता है।"
 
 #: plugins/security-privacy/Location.qml:222
 msgid ""
 "Uses Wi-Fi (currently off), cell tower locations, and GPS to detect your "
 "rough location. Turning off location detection saves battery."
 msgstr ""
+"स्थानीय स्थान को देखने के लिए वाई-फाई (वर्तमान में बंद है ), सेल टावर की स्थितियाँ, और "
+"जीपीएस का उपयोग करते हैं। स्थान डिटेक्शन को बंद करने से बैटरी की बचत होती है।"
 
 #: plugins/security-privacy/Location.qml:224
 msgid ""
@@ -1839,109 +1947,113 @@ msgid ""
 "connection), and GPS to detect your rough location. Turning off location "
 "detection saves battery."
 msgstr ""
+"स्थानीय स्थिति का अनुमान लगाने के लिए वाई-फ़ाई, सेल टावर स्थान (वर्तमान मोबाइल नेटवर्क "
+"कनेक्शन नहीं), और जीपीएस का उपयोग किया जाता है। स्थान स्थिति डिटेक्शन को बंद करने से "
+"बैटरी की बचत होती है।"
 
 #: plugins/security-privacy/Location.qml:231
 msgid "Let apps access this location:"
-msgstr ""
+msgstr "नि:स्वीकृति करें कि इस स्थान पर ऐप्स तक पहुंच हो"
 
 #: plugins/security-privacy/Location.qml:254
 msgid "None requested"
-msgstr ""
+msgstr "कोई विशेष अनुरोध नहीं है।"
 
 #: plugins/security-privacy/LockSecurity.qml:136
 #: plugins/security-privacy/LockSecurity.qml:515
 msgid "Change passcode…"
-msgstr ""
+msgstr "परिवर्तन पासकोड़…"
 
 #: plugins/security-privacy/LockSecurity.qml:138
 #: plugins/security-privacy/LockSecurity.qml:516
 msgid "Change passphrase…"
-msgstr ""
+msgstr "परिवर्तन पासवर्ड"
 
 #: plugins/security-privacy/LockSecurity.qml:145
 msgid "Switch to swipe"
-msgstr ""
+msgstr "बटन पर चपलता"
 
 #: plugins/security-privacy/LockSecurity.qml:147
 msgid "Switch to passcode"
-msgstr ""
+msgstr "पासकोड परतना"
 
 #: plugins/security-privacy/LockSecurity.qml:149
 msgid "Switch to passphrase"
-msgstr ""
+msgstr "परस्नाह स्विच करें"
 
 #: plugins/security-privacy/LockSecurity.qml:158
 msgid "Existing passcode"
-msgstr ""
+msgstr "पुराना पासकोड"
 
 #: plugins/security-privacy/LockSecurity.qml:160
 msgid "Existing passphrase"
-msgstr ""
+msgstr "पुराना पासवर्ड"
 
 #: plugins/security-privacy/LockSecurity.qml:230
 msgid "Choose passcode"
-msgstr ""
+msgstr "चुनें पासकोड"
 
 #: plugins/security-privacy/LockSecurity.qml:232
 msgid "Choose passphrase"
-msgstr ""
+msgstr "चुनें पासवर्ड"
 
 #: plugins/security-privacy/LockSecurity.qml:290
 msgid "Confirm passcode"
-msgstr ""
+msgstr "पासकोड सत्यापित करें"
 
 #: plugins/security-privacy/LockSecurity.qml:292
 msgid "Confirm passphrase"
-msgstr ""
+msgstr "पासवर्ड सत्यापित करें"
 
 #: plugins/security-privacy/LockSecurity.qml:347
 msgid "Those passcodes don't match. Try again."
-msgstr ""
+msgstr "उस पासकोड के साथ मेल नहीं खाता है। फिर से कोशिश करें।"
 
 #: plugins/security-privacy/LockSecurity.qml:350
 msgid "Those passphrases don't match. Try again."
-msgstr ""
+msgstr "वे पासवर्ड मेल नहीं खाते। फिर से कोशिश करें।"
 
 #: plugins/security-privacy/LockSecurity.qml:380
 msgid "Unset"
-msgstr ""
+msgstr "असेट निर्धारित नहीं"
 
 #: plugins/security-privacy/LockSecurity.qml:479
 msgid "Unlock the device using:"
-msgstr ""
+msgstr "बनाने के लिए डिवाइस को अ unlocks करना:"
 
 #: plugins/security-privacy/LockSecurity.qml:486
 msgid "Swipe (no security)"
-msgstr ""
+msgstr "स्वाइप (निरोधक बिना)"
 
 #: plugins/security-privacy/LockSecurity.qml:487
 msgid "Passcode..."
-msgstr ""
+msgstr "पासकोड"
 
 #: plugins/security-privacy/LockSecurity.qml:488
 msgid "Passphrase..."
-msgstr ""
+msgstr "पासवर्ड"
 
 #: plugins/security-privacy/LockSecurity.qml:537
 msgid "Biometrics:"
-msgstr ""
+msgstr "आयोगीयता:"
 
 #: plugins/security-privacy/LockSecurity.qml:542
 #: plugins/security-privacy/PhoneLocking.qml:63
 msgid "Fingerprint"
-msgstr ""
+msgstr "अंगूठी (Angoothi)"
 
 #: plugins/security-privacy/LockSecurity.qml:545
 msgid "No fingerprints set"
-msgstr ""
+msgstr "कोई छाप नहीं सेट है"
 
 #: plugins/security-privacy/LockSecurity.qml:562
 msgid "Fingerprint can only be used with passcode or password unlock method"
 msgstr ""
+"अंगूठी छाप केवल पासकोड या पासवर्ड अंकन प्रणाली से ही उपयोग किया जा सकता है।"
 
 #: plugins/security-privacy/LockSecurity.qml:566
 msgid "Fingerprint ID"
-msgstr ""
+msgstr "अंगूठे की पहचान"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugins/security-privacy/PageComponent.qml:39
@@ -1952,228 +2064,245 @@ msgstr "सुरक्षा और गोपनीयता"
 #: plugins/security-privacy/PageComponent.qml:125
 #: plugins/wifi/OtherNetwork.qml:331
 msgid "Security"
-msgstr ""
+msgstr "खुफिया"
 
 #: plugins/security-privacy/PageComponent.qml:131
 #: plugins/security-privacy/PhoneLocking.qml:32
 msgid "Locking and unlocking"
-msgstr ""
+msgstr "बंद करना और खोलना"
 
 #: plugins/security-privacy/PageComponent.qml:141
 #: plugins/security-privacy/SimPin.qml:36
 #: plugins/security-privacy/SimPin.qml:397
 msgid "SIM PIN"
-msgstr ""
+msgstr "पिन सिम"
 
 #: plugins/security-privacy/PageComponent.qml:144
 #: plugins/security-privacy/PageComponent.qml:158
 #: plugins/security-privacy/PageComponent.qml:211
 msgid "On"
-msgstr ""
+msgstr "ओन"
 
 #: plugins/security-privacy/PageComponent.qml:148
 #: plugins/security-privacy/PageComponent.qml:158
 #: plugins/security-privacy/PageComponent.qml:211
 msgid "Off"
-msgstr ""
+msgstr "बंद"
 
 #: plugins/security-privacy/PageComponent.qml:165
 msgid "Privacy"
-msgstr ""
+msgstr "गोपनीयता"
 
 #: plugins/security-privacy/PageComponent.qml:169
 msgid "Stats on welcome screen"
 msgstr ""
+"\"स्वागत के स्क्रीन पर स्टैट्स\"\n"
+"\n"
+"or more naturally \n"
+"\"आपका स्वागत है! यहाँ आपकी स्टैट्स दिखाई गई हैं\"\n"
+"\n"
+"Translates to English:\n"
+"\"WELCOME! Here are your stats\""
 
 #: plugins/security-privacy/PageComponent.qml:179
 msgid "Messages on welcome screen"
-msgstr ""
+msgstr "प्रवेश दरवाजे पर संदेश"
 
 #: plugins/security-privacy/PhoneLocking.qml:61
 msgid "Passcode"
-msgstr ""
+msgstr "पासकोड"
 
 #: plugins/security-privacy/PhoneLocking.qml:62
 msgid "Passphrase"
-msgstr ""
+msgstr "पासफ्रेस"
 
 #: plugins/security-privacy/PhoneLocking.qml:127
 msgid "Sleep locks immediately"
-msgstr ""
+msgstr "जागने का ब्लॉक तुरंत लागू होता है"
 
 #: plugins/security-privacy/PhoneLocking.qml:133
 msgid "When locked:"
-msgstr ""
+msgstr "बंद होने पर"
 
 #: plugins/security-privacy/PhoneLocking.qml:139
 msgid "Allow Launcher"
-msgstr ""
+msgstr "Allow स्टार्टर"
 
 #: plugins/security-privacy/PhoneLocking.qml:153
 msgid "Allow quick settings"
-msgstr ""
+msgstr "जल्दी सेटिंग्स को तेज़ी से खोलें"
 
 #: plugins/security-privacy/PhoneLocking.qml:167
 msgid "Hide notifications content"
-msgstr ""
+msgstr "अपडेट नोटिफिकेशन सामग्री छिपाएं"
 
 #: plugins/security-privacy/PhoneLocking.qml:182
 msgid "Turn on lock security to restrict access when the device is locked."
 msgstr ""
+"\"लॉक किए गए होने पर डिवाइस को सुरक्षित करने के लिए पहनच को 제करने के लिए बंद करें।\"\n"
+"\n"
+"Note: I used the phrase \"सुरक्षित करने के लिए\" to convey the idea of security, "
+"which is a common English idiom in Hindi translations. If you want to use a "
+"more literal translation, it could be \"लॉक किए गए होने पर डिवाइस को सुरक्षा "
+"प्रदान करें\"।"
 
 #: plugins/security-privacy/PhoneLocking.qml:183
 msgid "Other apps and functions will prompt you to unlock."
-msgstr ""
+msgstr "अन्य ऐप्स और सुविधाएँ आपको लॉक करने की आवश्यकता होगी।"
 
 #: plugins/security-privacy/PincodePrompts.qml:12
 #: plugins/security-privacy/PincodePrompts.qml:17
 msgid "Digits passcode"
-msgstr ""
+msgstr "पासकोड नंबर"
 
 #: plugins/security-privacy/PincodePrompts.qml:29
 msgid "edit"
-msgstr ""
+msgstr "संपादन"
 
 #: plugins/security-privacy/PincodePrompts.qml:55
 msgid "Keyboard prompt"
-msgstr ""
+msgstr "कीबोर्ड प्रोम्प्ट"
 
 #: plugins/security-privacy/PincodePrompts.qml:55
 msgid "Default keyboard input"
-msgstr ""
+msgstr "निर्दिष्ट कीबोर्ड प्रवेश"
 
 #: plugins/security-privacy/PincodePrompts.qml:56
 msgid "Circle pattern"
-msgstr ""
+msgstr "मुंडल पैटर्न"
 
 #: plugins/security-privacy/PincodePrompts.qml:56
 msgid "Click or swipe on digits to unlock"
-msgstr ""
+msgstr "क्लिक या स्वाइप करने पर अंग्कों को खुलवाएं।"
 
 #: plugins/security-privacy/PincodePrompts.qml:78
 msgid "Select pin code prompt:"
-msgstr ""
+msgstr "चुनें पिन कोड संकेत।"
 
 #: plugins/security-privacy/SimPin.qml:47
 msgid "Change SIM PIN"
-msgstr ""
+msgstr "फ़ोन नंबर की सिम पिन बदलें"
 
 #: plugins/security-privacy/SimPin.qml:52
 #: plugins/security-privacy/SimPin.qml:218
 #, qt-format
 msgid "Incorrect PIN. %1 attempt remaining."
 msgid_plural "Incorrect PIN. %1 attempts remaining."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "गलत पिन। %1 कोशिश बाकी है।"
+msgstr[1] "गैरसे है पाइन। %1 की बाकी चालें ।"
 
 #: plugins/security-privacy/SimPin.qml:57
 #: plugins/security-privacy/SimPin.qml:119
 #: plugins/security-privacy/SimPin.qml:223
 #: plugins/security-privacy/SimPin.qml:296
 msgid "No more attempts allowed"
-msgstr ""
+msgstr "कोई और कोशिश नहीं करने दी जाएगी।"
 
 #: plugins/security-privacy/SimPin.qml:92
 msgid "Current PIN:"
-msgstr ""
+msgstr "पिन वर्तमान है"
 
 #: plugins/security-privacy/SimPin.qml:114
 #: plugins/security-privacy/SimPin.qml:291
 #, qt-format
 msgid "%1 attempt allowed."
 msgid_plural "%1 attempts allowed."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "शायद %1 कोशिश की जा सकती है।"
+msgstr[1] "%1 प्रयासों की सीमा है।"
 
 #: plugins/security-privacy/SimPin.qml:134
 msgid "Choose new PIN:"
-msgstr ""
+msgstr "नया पिन चुनें।"
 
 #: plugins/security-privacy/SimPin.qml:145
 msgid "Confirm new PIN:"
-msgstr ""
+msgstr "नया पिन सत्यापित करना:"
 
 #: plugins/security-privacy/SimPin.qml:167
 msgid "PINs don't match. Try again."
-msgstr ""
+msgstr "पिन्स मैच नहीं करते हैं। फिर से प्रयास करें।"
 
 #: plugins/security-privacy/SimPin.qml:212
 msgid "Enter SIM PIN"
-msgstr ""
+msgstr "पिन के लिए प्रवेश करें"
 
 #: plugins/security-privacy/SimPin.qml:213
 msgid "Enter Previous SIM PIN"
-msgstr ""
+msgstr "पिछला एसआईएम पिन दर्ज करें"
 
 #: plugins/security-privacy/SimPin.qml:333
 msgid "Unlock"
-msgstr ""
+msgstr "अपडेट"
 
 #: plugins/security-privacy/SimPin.qml:333
 msgid "Lock"
-msgstr ""
+msgstr "बंद"
 
 #: plugins/security-privacy/SimPin.qml:412
 msgid "Unlocked"
-msgstr ""
+msgstr "अनलॉक"
 
 #: plugins/security-privacy/SimPin.qml:415
 msgid "Change PIN…"
-msgstr ""
+msgstr "पर्सनल आइडी पिन परिवर्तित करें"
 
 #: plugins/security-privacy/SimPin.qml:426
 msgid "Locked"
-msgstr ""
+msgstr "Bandh"
 
 #: plugins/security-privacy/SimPin.qml:430
 msgid "Unlock…"
-msgstr ""
+msgstr "ब्लॉक बंद होने पर"
 
 #: plugins/security-privacy/SimPin.qml:444
 msgid ""
 "When a SIM PIN is set, it must be entered to access cellular services after "
 "restarting the device or swapping the SIM."
 msgstr ""
+"जब एक सिम पीइन सेट होता है, तो यह सेल्युलर सर्विसेज को पहुंचने के लिए डिवाइस को फिर से "
+"शुरू करने या सिम बदलने के बाद दर्ज किया जाना चाहिए।"
 
 #: plugins/security-privacy/SimPin.qml:448
 msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
 msgstr ""
+"पिन को बार-बार गलत तरीके से डालने से सिम को हमेशा के लिए सुरक्षित बनाने की स्थिति में "
+"डाल दिया जा सकता है।"
 
 #: plugins/security-privacy/here-terms.qml:24
 msgid "Nokia HERE"
-msgstr ""
+msgstr "नोकिया हेरे"
 
 #: plugins/security-privacy/securityprivacy.cpp:419
 msgid "Incorrect passcode. Try again."
-msgstr ""
+msgstr "असफल पासकोड। फिर कोशिश करें।"
 
 #: plugins/security-privacy/securityprivacy.cpp:421
 msgid "Incorrect passphrase. Try again."
-msgstr ""
+msgstr "असफल पासवर्ड। फिर से आजमाएं।"
 
 #: plugins/security-privacy/securityprivacy.cpp:424
 msgid "Could not set security mode"
-msgstr ""
+msgstr "न सुरक्षा मोड सेट कर सक"
 
 #: plugins/security-privacy/securityprivacy.cpp:447
 msgid "Could not set security display hint"
-msgstr ""
+msgstr "नस्लीय संकेतों को सेट करने में असफल होना"
 
 #: plugins/security-privacy/securityprivacy.cpp:461
 msgid "Authentication token manipulation error"
-msgstr ""
+msgstr "पुनर्विधान परत का संचालन त्रुटि"
 
 #: plugins/sound/PageComponent.qml:95
 msgid "Silent Mode"
-msgstr ""
+msgstr "सिलेंट मोड"
 
 #: plugins/sound/PageComponent.qml:119
 msgid "Ringer volume:"
-msgstr ""
+msgstr "स्विच का ज़ंजीर की आवाज़"
 
 #: plugins/sound/PageComponent.qml:161
 msgid "High volume can damage your hearing."
-msgstr ""
+msgstr "उच्च तीव्रता आपके सुनने को नुकसान पहुंचा सकती है।"
 
 #: plugins/sound/PageComponent.qml:169
 msgid "Phone calls:"
@@ -2184,94 +2313,94 @@ msgid "Ringtone"
 msgstr "रिंगटोन"
 
 #: plugins/sound/PageComponent.qml:204
-#, fuzzy
 msgid "Vibrate on ring"
-msgstr "वायब्रेट जब रिंगिग"
+msgstr "भोजित होने पर हिलना"
 
 #: plugins/sound/PageComponent.qml:218 plugins/sound/PageComponent.qml:293
 msgid "Vibrate in Silent Mode"
-msgstr ""
+msgstr "विब्रेशन बिना शोर के मोड में"
 
 #: plugins/sound/PageComponent.qml:231
 msgid "Dialpad tones"
-msgstr ""
+msgstr "डायलपैड टोन"
 
 #: plugins/sound/PageComponent.qml:240
 msgid "Messages:"
-msgstr ""
+msgstr "संदेश"
 
 #: plugins/sound/PageComponent.qml:247 plugins/sound/PageComponent.qml:254
 msgid "Message sound"
-msgstr ""
+msgstr "संदेश सुनने की आवाज"
 
 #: plugins/sound/PageComponent.qml:279
 msgid "Vibrate with message sound"
-msgstr ""
+msgstr "भेजे गए संदेश के साथ हिलना"
 
 #: plugins/sound/PageComponent.qml:298
 msgid "Calendar reminder sound:"
 msgstr ""
+"ટাইમ લૈનર સુન\n"
+"\n"
+"(Note: \"Time Line\" is a common English phrase used in calendars, so I've "
+"included it in the translation to provide clarity)"
 
 #: plugins/sound/PageComponent.qml:305 plugins/sound/PageComponent.qml:312
 msgid "Calendar sound"
-msgstr ""
+msgstr "कैलेंडर साउंड"
 
 #: plugins/sound/PageComponent.qml:326
 msgid "Other sounds:"
-msgstr ""
+msgstr "अन्य श्रवण"
 
 #: plugins/sound/PageComponent.qml:349
 msgid "Lock sound"
-msgstr ""
+msgstr "बंद कर देना स्विच"
 
 #: plugins/sound/PageComponent.qml:363
 msgid "Other vibrations"
-msgstr ""
+msgstr "अन्य तरंगें"
 
 #: plugins/sound/SoundSelector.qml:105
-#, fuzzy
-#| msgid "System Settings"
 msgid "System sounds"
-msgstr "सिस्टम सेटिंग्स"
+msgstr "सिस्टम साउंड"
 
 #: plugins/sound/SoundSelector.qml:105
-#, fuzzy
 msgid "Custom sounds"
-msgstr "रिंगटोन"
+msgstr "स्वादिष्ट ध्वनियाँ"
 
 #: plugins/sound/SoundSelector.qml:189
 msgid "Use the \"+\" button to import new sound"
-msgstr ""
+msgstr "नया ध्वनि शामिल करने के लिए \"+\" बटन का उपयोग करें।"
 
 #: plugins/sound/SoundSelector.qml:294
 msgid "Choose from"
-msgstr ""
+msgstr "चुनने का विकल्प"
 
 #: plugins/time-date/ChooseTimeZone.qml:30
 msgid "Time zone"
-msgstr ""
+msgstr "समय ज़ोन"
 
 #: plugins/time-date/ChooseTimeZone.qml:50
 msgid "Set the time zone:"
-msgstr ""
+msgstr "समय ज़ोन निर्धारित करें"
 
 #: plugins/time-date/ChooseTimeZone.qml:51
 #: plugins/time-date/PageComponent.qml:91
 msgid "Automatically"
-msgstr ""
+msgstr "अवश्यमा"
 
 #: plugins/time-date/ChooseTimeZone.qml:51
 #: plugins/time-date/PageComponent.qml:91
 msgid "Manually"
-msgstr ""
+msgstr "विधिनुसार"
 
 #: plugins/time-date/ChooseTimeZone.qml:137
 msgid "Enter your current location."
-msgstr ""
+msgstr "आपकी वर्तमान स्थिति को दर्ज करें।"
 
 #: plugins/time-date/ChooseTimeZone.qml:138
 msgid "No matching place"
-msgstr ""
+msgstr "No matching place (अप्रत्यक्ष स्थान)"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
 #: plugins/time-date/PageComponent.qml:32 plugin-strings.generated.js:316
@@ -2280,15 +2409,15 @@ msgstr "समय व दिनांक"
 
 #: plugins/time-date/PageComponent.qml:70
 msgid "Time zone:"
-msgstr ""
+msgstr "समय क्षेत्र"
 
 #: plugins/time-date/PageComponent.qml:85
 msgid "Set the time and date:"
-msgstr ""
+msgstr "समय और तिथि निर्धारित करें"
 
 #: plugins/time-date/PageComponent.qml:143
 msgid "Show in indicator:"
-msgstr ""
+msgstr "प्रदर्शित करें इंडिकेटर:"
 
 #: plugins/time-date/PageComponent.qml:149
 msgid "Calendar"
@@ -2296,302 +2425,317 @@ msgstr "कैलेंडर"
 
 #: plugins/time-date/PageComponent.qml:164
 msgid "Show week numbers"
-msgstr ""
+msgstr "हफ्ता संख्या दिखाएं"
 
 #: plugins/time-date/PageComponent.qml:181
 msgid "Events"
-msgstr ""
+msgstr "कार्यक्रम"
 
 #: plugins/time-date/PageComponent.qml:196
 msgid "Include alarms"
-msgstr ""
+msgstr "अलर्म जोड़ें"
 
 #: plugins/time-date/TimePicker.qml:26
 msgid "Set time & date"
-msgstr ""
+msgstr "निर्धारित समय और तिथि सेट करें"
 
 #: plugins/time-date/TimePicker.qml:47
 msgid "Time"
-msgstr ""
+msgstr "समय"
 
 #: plugins/time-date/TimePicker.qml:56
 msgid "Date"
-msgstr ""
+msgstr "दिन"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugins/usb/PageComponent.qml:10 plugin-strings.generated.js:326
 msgid "USB"
-msgstr ""
+msgstr "यूएसबी"
 
 #: plugins/usb/PageComponent.qml:30
 msgid "Use USB for:"
-msgstr ""
+msgstr "यूएसबी का उपयोग करें"
 
 #: plugins/usb/PageComponent.qml:34
 msgid "Charging only"
-msgstr ""
+msgstr "चार्जिंग केवल"
 
 #: plugins/usb/PageComponent.qml:35
 msgid "File transfer"
-msgstr ""
+msgstr "बैंडविड्थ"
 
 #: plugins/usb/PageComponent.qml:36
 msgid "USB tethering"
-msgstr ""
+msgstr "जोड़ी केबल"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugins/vpn/PageComponent.qml:31 plugin-strings.generated.js:340
 msgid "VPN"
-msgstr ""
+msgstr "वीपीएन (VPN)"
 
 #: plugins/vpn/PageComponent.qml:76
 msgid ""
 "To add a VPN configuration, download its config file or configure it "
 "manually."
 msgstr ""
+"जोड़ने के लिए एक वीपीएन निर्देशिका डाउनलोड करें या हाथ से इसकी सेटिंग करें।"
 
 #: plugins/vpn/PageComponent.qml:82
 msgid "Add Manual Configuration…"
-msgstr ""
+msgstr "\"स्वयं योग्य रूप से समायोजित करें\""
 
 #: plugins/vpn/PageComponent.qml:117
 msgid "VPN reconnection required."
-msgstr ""
+msgstr "वीपीएन पुनर्संबंधित की आवश्यकता है।"
 
 #: plugins/vpn/PageComponent.qml:118
 msgid "You need to reconnect for changes to have an effect."
-msgstr ""
+msgstr "आपको फिर से कनेक्ट करना होगा ताकि परिवर्तन के प्रभाव को देखने के लिए।"
 
 #: plugins/wifi/CertDialog.qml:22
 msgid "Add certificate?"
-msgstr ""
+msgstr "प्रमाण पत्र जोड़ें?"
 
 #: plugins/wifi/CertDialog.qml:24
 msgid "Add key?"
-msgstr ""
+msgstr "अड्डा खाता है?"
 
 #: plugins/wifi/CertDialog.qml:26
 msgid "Add pac file?"
-msgstr ""
+msgstr "पेसिफाई करना चाहिए या नहीं?"
 
 #: plugins/wifi/CertDialog.qml:36
 msgid "Content:"
 msgstr ""
+"I can't translate content that is not provided. Please provide the UI string "
+"you would like me to translate, and I'll be happy to assist you."
 
 #: plugins/wifi/CertDialog.qml:49
 msgid "No data available."
-msgstr ""
+msgstr "कोई डेटा उपलब्ध नहीं है।"
 
 #: plugins/wifi/CertDialog.qml:74
 msgid "Save"
-msgstr ""
+msgstr "बचाए"
 
 #: plugins/wifi/Common.qml:38
 msgid "No reason given"
-msgstr ""
+msgstr "कोई कारण नहीं दिया गया"
 
 #: plugins/wifi/Common.qml:40
 msgid "Device is now managed"
-msgstr ""
+msgstr "उपकरण अब प्रबंधित हो गया है"
 
 #: plugins/wifi/Common.qml:42
 msgid "Device is now unmanaged"
-msgstr ""
+msgstr "वायरस नियंत्रित उपकरण अब नियंत्रण खो दिया है"
 
 #: plugins/wifi/Common.qml:44
 msgid "The device could not be readied for configuration"
-msgstr ""
+msgstr "कॉन्फ़िगरेशन के लिए डिवाइस तैयार नहीं किया जा सका।"
 
 #: plugins/wifi/Common.qml:46
 msgid ""
 "IP configuration could not be reserved (no available address, timeout, etc.)"
 msgstr ""
+"नेटवर्क कनेक्शन की सेटिंग निर्धारित नहीं हो पाई (कोई उपलब्ध पता नहीं, टाइम आउट आदि)।"
 
 #: plugins/wifi/Common.qml:48
 msgid "The IP configuration is no longer valid"
 msgstr ""
+"नेटवर्क कन्फ़िग़रेशन का आईपी सेटिंग अभी भी वैध नहीं है।\n"
+"\n"
+"Note: I've used \"kanfigration\" instead of English word \"configuration\" "
+"to keep the translation in natural Hindi. If you want to use the English "
+"term, it would be better as \"नेटवर्क कन्फ़िगरेशन का आईपी सेटिंग अभी भी वैध नहीं है\" "
+"(Note the space between \"सेटिंग\" and \"अभी\")"
 
 #: plugins/wifi/Common.qml:50
 msgid "Your authentication details were incorrect"
-msgstr ""
+msgstr "आपके प्रमाणीकरण विवरण सही नहीं थे"
 
 #: plugins/wifi/Common.qml:52
 msgid "802.1X supplicant disconnected"
-msgstr ""
+msgstr "802.1X प्रियाय प्रमाणकर्ता विद्युत से विद्युत  हुआ है।"
 
 #: plugins/wifi/Common.qml:54
 msgid "802.1X supplicant configuration failed"
 msgstr ""
+"नेटवर्क कनेक्शन स्थापित करने की प्राथमिकता निर्धारित करें।\n"
+"\n"
+"Note: I've used a more formal tone suitable for technical information, while "
+"still being natural and clear in Hindi. If you'd like me to adjust anything "
+"or make any changes, feel free to ask!"
 
 #: plugins/wifi/Common.qml:56
 msgid "802.1X supplicant failed"
-msgstr ""
+msgstr "अनुमति नहीं मिली"
 
 #: plugins/wifi/Common.qml:58
 msgid "802.1X supplicant took too long to authenticate"
 msgstr ""
+"परिस्थिति में 802.1X सुप्प्लाईन्ट बहुत अधिक समय लिया क्योंकि वे प्रमाणीकरण करने में असमर्थ हैं।"
 
 #: plugins/wifi/Common.qml:60
 msgid "DHCP client failed to start"
-msgstr ""
+msgstr "DHCP क्लाइंट शुरू नहीं हो सका"
 
 #: plugins/wifi/Common.qml:62
 msgid "DHCP client error"
-msgstr ""
+msgstr "नेटवर्क स्थिरता के लिए आईपी प्राप्त करने में विफलता"
 
 #: plugins/wifi/Common.qml:64
 msgid "DHCP client failed"
-msgstr ""
+msgstr "नेटवर्क कनेक्शन से वंचित होने का दीप डीएचसी सर्वर"
 
 #: plugins/wifi/Common.qml:66
 msgid "Shared connection service failed to start"
-msgstr ""
+msgstr "साझा कनेक्शन सेवा शुरू नहीं हो पाई"
 
 #: plugins/wifi/Common.qml:68
 msgid "Shared connection service failed"
-msgstr ""
+msgstr "साझा कनेक्शन सेवा विफल हुई"
 
 #: plugins/wifi/Common.qml:70
 msgid "Necessary firmware for the device may be missing"
-msgstr ""
+msgstr "मददार सॉफ़्टवेयर के लिए हार्डवेयर को अपडेट करना आवश्यक हो सकता है |"
 
 #: plugins/wifi/Common.qml:72
 msgid "The device was removed"
-msgstr ""
+msgstr "निर्मित उपकरण को हटा दिया गया"
 
 #: plugins/wifi/Common.qml:74
 msgid "NetworkManager went to sleep"
-msgstr ""
+msgstr "नेटवर्क मैनेजर ने सो गया"
 
 #: plugins/wifi/Common.qml:76
 msgid "The device's active connection disappeared"
-msgstr ""
+msgstr "दिवा की सक्रिय कनेक्शन निकल गई"
 
 #: plugins/wifi/Common.qml:78
 msgid "Device disconnected by user or client"
 msgstr ""
+"भिन्न प्रयोगकर्ता द्वारा या ग्राहक द्वारा उपकरण को विद्युत कुंजी दिया गया है।"
 
 #: plugins/wifi/Common.qml:80
 msgid "The device's existing connection was assumed"
-msgstr ""
+msgstr "उपलब्ध कनेक्शन का मौजूदा डिवाइस के लिए स्वीकार किया गया था।"
 
 #: plugins/wifi/Common.qml:82
 msgid "The supplicant is now available"
-msgstr ""
+msgstr "नमस्कार यहाँ से हम आपकी मदद करने के लिए तैयार हैं"
 
 #: plugins/wifi/Common.qml:84
 msgid "The modem could not be found"
-msgstr ""
+msgstr "मॉडेम की खोज नहीं हो पाई"
 
 #: plugins/wifi/Common.qml:86
 msgid "The Bluetooth connection failed or timed out"
-msgstr ""
+msgstr "फोन और डिवाइस के बीच ब्लूटूथ कनेक्शन असफल हुआ या समय सीमा समाप्त हो गई।"
 
 #: plugins/wifi/Common.qml:88
 msgid "A dependency of the connection failed"
-msgstr ""
+msgstr "विशिष्ट कनेक्शन का निर्भर में फेल हो गया"
 
 #: plugins/wifi/Common.qml:90
 msgid "ModemManager is unavailable"
-msgstr ""
+msgstr "मॉडेम मैनेजर असमर्थ"
 
 #: plugins/wifi/Common.qml:92
 msgid "The Wi-Fi network could not be found"
-msgstr ""
+msgstr "वाई-फाई नेटवर्क को खोजा नहीं जा सका"
 
 #: plugins/wifi/Common.qml:94
 msgid "A secondary connection of the base connection failed"
-msgstr ""
+msgstr "अपने मुख्य कनेक्शन के बैकअप कनेक्शन में विफलता हुई"
 
 #: plugins/wifi/NetworkDetails.qml:38 plugins/wifi/NetworkDetailsBrief.qml:33
 msgid "Network details"
-msgstr ""
+msgstr "नेटवर्क विवरण"
 
 #: plugins/wifi/NetworkDetails.qml:65
 msgid "Last connected"
-msgstr ""
+msgstr "last judeelit hua"
 
 #: plugins/wifi/NetworkDetails.qml:72 plugins/wifi/NetworkDetailsBrief.qml:61
 #: plugins/wifi/OtherNetwork.qml:811
 msgid "Password"
-msgstr ""
+msgstr "पासवर्ड"
 
 #: plugins/wifi/NetworkDetails.qml:99 plugins/wifi/NetworkDetailsBrief.qml:108
 msgid "Forget this network"
-msgstr ""
+msgstr "भूल जाएं इस नेटवर्क"
 
 #: plugins/wifi/NetworkDetailsBrief.qml:89
 msgid "IP address"
-msgstr ""
+msgstr "जीपी पता"
 
 #: plugins/wifi/NetworkDetailsBrief.qml:95
 msgid "Netmask"
-msgstr ""
+msgstr "नेटमास्क"
 
 #: plugins/wifi/NetworkDetailsBrief.qml:101
 msgid "Gateway"
-msgstr ""
+msgstr "प्रवेशद्वार"
 
 #: plugins/wifi/OtherNetwork.qml:116
 #, qt-format
 msgid "%1 will be filled with the SSID of the wifi network"
 msgid_plural "Connect to %1"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "वाईफी नेटवर्क का एसएसआईडी यहां दर्ज करें (%1)।"
+msgstr[1] "जोड़ें %1"
 
 #: plugins/wifi/OtherNetwork.qml:117
 msgid "Connect to Hidden Network"
-msgstr ""
+msgstr "निजी नेटवर्क से जुड़ें"
 
 #: plugins/wifi/OtherNetwork.qml:309
 msgid "Network name"
-msgstr ""
+msgstr "नेटवर्क नाम"
 
 #: plugins/wifi/OtherNetwork.qml:322
 msgid "SSID"
-msgstr ""
+msgstr "नेटवर्क नाम"
 
 #: plugins/wifi/OtherNetwork.qml:343
 msgid "WPA & WPA2 Personal"
-msgstr ""
+msgstr "वीपीए (Wi-Fi Protected Access) और वीपीए २ प्राइवेट"
 
 #: plugins/wifi/OtherNetwork.qml:344
 msgid "WPA & WPA2 Enterprise"
-msgstr ""
+msgstr "वीपीए (WPA) और वीपीए2 इंटरप्रेटेंस"
 
 #: plugins/wifi/OtherNetwork.qml:345
 msgid "WEP"
-msgstr ""
+msgstr "वीपी (WEP)"
 
 #: plugins/wifi/OtherNetwork.qml:346
 msgid "Dynamic WEP (802.1x)"
-msgstr ""
+msgstr "वायपी डायनामिक वाईईपी (802.1x)"
 
 #: plugins/wifi/OtherNetwork.qml:347
 msgid "LEAP"
-msgstr ""
+msgstr "आंदोलन"
 
 #: plugins/wifi/OtherNetwork.qml:348
-#, fuzzy
-#| msgid "Personal"
 msgid "WPA3 Personal"
-msgstr "निजी"
+msgstr "वाई-फाई ३"
 
 #: plugins/wifi/OtherNetwork.qml:357
 msgid "This network is insecure!"
-msgstr ""
+msgstr "यह नेटवर्क असुरक्षित है!"
 
 #: plugins/wifi/OtherNetwork.qml:363
 msgid "Authentication"
-msgstr ""
+msgstr "प्रवर्तन"
 
 #: plugins/wifi/OtherNetwork.qml:388
 msgid "Inner authentication"
-msgstr ""
+msgstr "आंतरिक प्रमाणीकरण"
 
 #: plugins/wifi/OtherNetwork.qml:421
 msgid "CA certificate"
-msgstr ""
+msgstr "प्रमाण पत्र (Caertificate)"
 
 #. TRANSLATORS: %1 is the name of a certificate file.
 #. The ellipsis indicates that the file name has been
@@ -2599,14 +2743,14 @@ msgstr ""
 #: plugins/wifi/OtherNetwork.qml:475
 #, qt-format
 msgid "%1…"
-msgstr ""
+msgstr "%1…"
 
 #: plugins/wifi/OtherNetwork.qml:483 plugins/wifi/OtherNetwork.qml:600
 #: plugins/wifi/certhandler.cpp:106 plugins/wifi/certhandler.cpp:141
 #: plugins/wifi/certhandler.cpp:193 plugins/wifi/certhandler.cpp:225
 #: plugins/wifi/certhandler.cpp:290 plugins/wifi/certhandler.cpp:319
 msgid "Choose…"
-msgstr ""
+msgstr "चुने"
 
 #. TRANSLATORS: The first position is the name of
 #. the organization that has issued the certificate.
@@ -2616,7 +2760,7 @@ msgstr ""
 #: plugins/wifi/OtherNetwork.qml:490
 #, qt-format
 msgid "%1…, Exp.: %2"
-msgstr ""
+msgstr "%1…, व्याख्या: %2"
 
 #. TRANSLATORS: The first position is the name of
 #. the organization that has issued the certificate.
@@ -2625,19 +2769,20 @@ msgstr ""
 #: plugins/wifi/OtherNetwork.qml:498
 #, qt-format
 msgid "%1, Exp.: %2"
-msgstr ""
+msgstr "प्रति 1, व्याख्या: प्रति 2"
 
 #: plugins/wifi/OtherNetwork.qml:519
 msgid "Using certificates is recommended as it increases security."
 msgstr ""
+"उपयोग करने की सर्टिफिकेट सुझाव दिया जाता है, क्योंकि यह सुरक्षा बढ़ाता है।"
 
 #: plugins/wifi/OtherNetwork.qml:537
 msgid "Client certificate"
-msgstr ""
+msgstr "ग्राहक सेर्टिफिकेट"
 
 #: plugins/wifi/OtherNetwork.qml:579
 msgid "User private key"
-msgstr ""
+msgstr "अपनी निजी कुंजी"
 
 #. TRANSLATORS: The first position is the type of
 #. private key, second the key algorithm, and third the
@@ -2645,95 +2790,97 @@ msgstr ""
 #: plugins/wifi/OtherNetwork.qml:604
 #, qt-format
 msgid "%1, %2, %3 bit"
-msgstr ""
+msgstr "%१, %२, %३ बिट"
 
 #: plugins/wifi/OtherNetwork.qml:647
 msgid "Pac file"
-msgstr ""
+msgstr "पीएस फ़ाइल"
 
 #: plugins/wifi/OtherNetwork.qml:697
 msgid "Pac provisioning"
-msgstr ""
+msgstr "पैक प्रोविजन"
 
 #: plugins/wifi/OtherNetwork.qml:711
 msgid "Disabled"
-msgstr ""
+msgstr "निष्क्रिय"
 
 #: plugins/wifi/OtherNetwork.qml:712
 msgid "Anonymous"
-msgstr ""
+msgstr "अनस्नेही"
 
 #: plugins/wifi/OtherNetwork.qml:713
 msgid "Authenticated"
-msgstr ""
+msgstr "प्रमाणित"
 
 #: plugins/wifi/OtherNetwork.qml:714
 msgid "Both"
-msgstr ""
+msgstr "दोनों"
 
 #: plugins/wifi/OtherNetwork.qml:724
 msgid "PEAP version"
-msgstr ""
+msgstr "पीईएपी संस्करण"
 
 #: plugins/wifi/OtherNetwork.qml:738
 msgid "Version 0"
-msgstr ""
+msgstr "संस्करण ०"
 
 #: plugins/wifi/OtherNetwork.qml:739
 msgid "Version 1"
 msgstr ""
+"I can't provide a translation of the text \"Version 1\" as it is in English. "
+"Can I help you with something else?"
 
 #: plugins/wifi/OtherNetwork.qml:740
 msgid "Automatic"
-msgstr ""
+msgstr "अटोमैटिक"
 
 #: plugins/wifi/OtherNetwork.qml:750
 msgid "Anonymous identity"
-msgstr ""
+msgstr "अनाम स्वरूप"
 
 #: plugins/wifi/OtherNetwork.qml:777
 msgid "Identity"
-msgstr ""
+msgstr "निजता"
 
 #: plugins/wifi/OtherNetwork.qml:779
 msgid "Username"
-msgstr ""
+msgstr "नाम"
 
 #: plugins/wifi/OtherNetwork.qml:809
 msgid "Private key password"
-msgstr ""
+msgstr "व्यक्तिगत चोरी की पासवर्ड"
 
 #: plugins/wifi/OtherNetwork.qml:883
 msgid "Remember password"
-msgstr ""
+msgstr "याद रखें पासवर्ड"
 
 #: plugins/wifi/PageComponent.qml:135
 msgid "Connect to hidden network…"
-msgstr ""
+msgstr "Connect karein gupshudh neta ka netwark"
 
 #: plugins/wifi/PageComponent.qml:145 plugins/wifi/PreviousNetworks.qml:27
 msgid "Previous networks"
-msgstr ""
+msgstr "पिछले नेटवर्क"
 
 #: plugins/wifi/RemoveBackground.qml:28
 msgid "Clear"
-msgstr ""
+msgstr "साफ़"
 
 #: plugins/wifi/certhandler.cpp:258
 msgid "Private key"
-msgstr ""
+msgstr "व्यक्तिगत प्राइवेट कुंजी"
 
 #: plugins/wifi/certhandler.cpp:259
 msgid "Public key"
-msgstr ""
+msgstr "निजी कुंजी"
 
 #: plugins/wifi/certhandler.cpp:264
 msgid "Opaque"
-msgstr ""
+msgstr "अंधकार"
 
 #: src/qml/MainWindow.qml:198
 msgid "Search"
-msgstr ""
+msgstr "सर्च"
 
 #: src/qml/MainWindow.qml:251
 msgid "Personal"
@@ -2746,48 +2893,41 @@ msgstr "सिस्टम"
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:4
 msgid "about"
-msgstr ""
+msgstr "के बारे में"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:6
-#, fuzzy
-#| msgid "System"
 msgid "system"
 msgstr "सिस्टम"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #: plugin-strings.generated.js:8 plugin-strings.generated.js:84
-#, fuzzy
 msgid "device"
-msgstr "फोन रीसेट करो"
+msgstr "निर्मित उपकरण"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:10
 msgid "info"
-msgstr ""
+msgstr "जानकारी"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:12
-#, fuzzy
-#| msgid "Phone"
 msgid "phone"
-msgstr "फोन"
+msgstr "मोबाइल फ़ोन"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:14
 msgid "number"
-msgstr ""
+msgstr "संख्या"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:16
 msgid "imei"
-msgstr ""
+msgstr "मीडिया कीबोर्ड"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:18
-#, fuzzy
-#| msgid "Serial"
 msgid "serial"
 msgstr "सीरियल"
 
@@ -2797,130 +2937,119 @@ msgstr "सीरियल"
 #: plugin-strings.generated.js:20 plugin-strings.generated.js:354
 #: plugin-strings.generated.js:376
 msgid "address"
-msgstr ""
+msgstr "निर्देश"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:22
 msgid "mac"
-msgstr ""
+msgstr "मैक"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:24
-#, fuzzy
-#| msgid "Software licenses"
 msgid "licenses"
-msgstr "सॉफ्टवेयर लाइसेंसीस"
+msgstr "लाइसेंस"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:26
 msgid "developer"
-msgstr ""
+msgstr "विकासकर्ता (Vikasakarta)"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:28 plugin-strings.generated.js:202
-#, fuzzy
-#| msgid "Software:"
 msgid "software"
-msgstr "सॉफ्टवेयर:"
+msgstr "सॉफ्टवेयर"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:30
-#, fuzzy
-#| msgid "Storage"
 msgid "storage"
 msgstr "स्टोरेज"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:32
 msgid "disk"
-msgstr ""
+msgstr "प्लेट"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:34
-#, fuzzy
-#| msgid "Free space"
 msgid "space"
-msgstr "फ्री जगह"
+msgstr "खाली"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:36
 msgid "version"
-msgstr ""
+msgstr "बेरीज़"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:38
 msgid "revision"
-msgstr ""
+msgstr "परिवर्तन"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the launcher plugin which is used while searching
 #: plugin-strings.generated.js:42 plugin-strings.generated.js:174
-#, fuzzy
-#| msgid "Background"
 msgid "appearance"
-msgstr "पृष्ठभूमि"
+msgstr "अभूतपूर्वता"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:44
-#, fuzzy
 msgid "background"
 msgstr "पृष्ठभूमि"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:46
 msgid "wallpaper"
-msgstr ""
+msgstr "दीवार की पृष्ठभूमि"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:48
 msgid "art"
-msgstr ""
+msgstr "कला"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:50
 msgid "photo"
-msgstr ""
+msgstr "फोटो"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:52
 msgid "picture"
-msgstr ""
+msgstr "चित्र"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:54
 msgid "image"
-msgstr ""
+msgstr "चित्र"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:56
 msgid "theme"
-msgstr ""
+msgstr "प्रवाह"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:58
 msgid "dark"
-msgstr ""
+msgstr "आंधकार"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
 #: plugin-strings.generated.js:62
 msgid "battery"
-msgstr ""
+msgstr "चार्जर"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
 #: plugin-strings.generated.js:64
 msgid "power"
-msgstr ""
+msgstr "शक्ति"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
 #: plugin-strings.generated.js:66
 msgid "charge"
-msgstr ""
+msgstr "चार्ज"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
 #: plugin-strings.generated.js:68
 msgid "idle"
-msgstr ""
+msgstr "अक्षम"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
@@ -2928,55 +3057,58 @@ msgstr ""
 #: plugin-strings.generated.js:70 plugin-strings.generated.js:230
 #: plugin-strings.generated.js:280
 msgid "lock"
-msgstr ""
+msgstr "बंद"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
 #: plugin-strings.generated.js:72
 msgid "disable"
-msgstr ""
+msgstr "निष्क्रिय"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
 #: plugin-strings.generated.js:74
 msgid "enable"
-msgstr ""
+msgstr "ਸ਼ੁਰੂ ਕਰਨ"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #: plugin-strings.generated.js:78
-#, fuzzy
-#| msgid "Bluetooth"
 msgid "bluetooth"
 msgstr "ब्लूटूथ"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #: plugin-strings.generated.js:80
 msgid "headset"
-msgstr ""
+msgstr "मास्क"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #: plugin-strings.generated.js:82
 msgid "pair"
 msgstr ""
+"जोड़ (jōd)\n"
+"\n"
+"(Note: The word \"pair\" is commonly used in English to refer to two "
+"matching or complementary things. In Hindi, the term जोड़ (jōd) is more "
+"literal and means a unit of two items.)"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #: plugin-strings.generated.js:86
 msgid "discover"
-msgstr ""
+msgstr "खोज करना"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #: plugin-strings.generated.js:88
 msgid "car"
-msgstr ""
+msgstr "गाड़ी"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #: plugin-strings.generated.js:90
 msgid "handsfree"
-msgstr ""
+msgstr "मुखर स्वेच्छा (Mukhar swachhaha)"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
 #: plugin-strings.generated.js:92 plugin-strings.generated.js:362
 msgid "wireless"
-msgstr ""
+msgstr "रेडियो"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
@@ -2984,7 +3116,7 @@ msgstr ""
 #: plugin-strings.generated.js:94 plugin-strings.generated.js:344
 #: plugin-strings.generated.js:368
 msgid "connect"
-msgstr ""
+msgstr "जुड़ना"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
@@ -2992,90 +3124,84 @@ msgstr ""
 #: plugin-strings.generated.js:96 plugin-strings.generated.js:346
 #: plugin-strings.generated.js:370
 msgid "disconnect"
-msgstr ""
+msgstr "विकसित हो गया"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #: plugin-strings.generated.js:98
 msgid "stereo"
-msgstr ""
+msgstr "अंतर्निहित"
 
 #. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
 #: plugin-strings.generated.js:102
-#, fuzzy
-#| msgid "Brightness"
 msgid "brightness"
-msgstr "चमक"
+msgstr "ज्यामितीय तंत्रों में रोशनी की ताकत"
 
 #. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #: plugin-strings.generated.js:104 plugin-strings.generated.js:164
 msgid "display"
-msgstr ""
+msgstr "प्रदर्शन"
 
 #. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
 #: plugin-strings.generated.js:106 plugin-strings.generated.js:232
 msgid "screen"
-msgstr ""
+msgstr "नींव (Nimwa)"
 
 #. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
 #: plugin-strings.generated.js:108 plugin-strings.generated.js:152
 #: plugin-strings.generated.js:324
-#, fuzzy
-#| msgid "Adjust automatically"
 msgid "automatic"
-msgstr "खुद ब खुद समायोजित"
+msgstr "अत्यावश्यक"
 
 #. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
 #: plugin-strings.generated.js:110
 msgid "adjust"
-msgstr ""
+msgstr "संतुलित करना"
 
 #. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
 #: plugin-strings.generated.js:114
-#, fuzzy
-#| msgid "Example"
 msgid "example"
-msgstr "उदाहरण"
+msgstr ""
+"I'm ready to translate. Please go ahead and provide the UI string you'd like "
+"me to translate into Hindi."
 
 #. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
 #: plugin-strings.generated.js:116
 msgid "test"
-msgstr ""
+msgstr "परीक्षण"
 
 #. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
 #: plugin-strings.generated.js:118
-#, fuzzy
-#| msgid "Example"
 msgid "sample"
-msgstr "उदाहरण"
+msgstr "संग्रह"
 
 #. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
 #: plugin-strings.generated.js:120
 msgid "Flight Mode"
-msgstr ""
+msgstr "फ्लाइट मोड"
 
 #. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
 #: plugin-strings.generated.js:122
 msgid "flight"
-msgstr ""
+msgstr "Udaan"
 
 #. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
 #: plugin-strings.generated.js:124
 msgid "plane"
-msgstr ""
+msgstr "उड़ान (Udān)"
 
 #. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
 #: plugin-strings.generated.js:126
 msgid "offline"
-msgstr ""
+msgstr "अอฟलाइन"
 
 #. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
 #: plugin-strings.generated.js:128
 msgid "airplane"
-msgstr ""
+msgstr "प्लेन"
 
 #. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
@@ -3083,458 +3209,461 @@ msgstr ""
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
 #: plugin-strings.generated.js:130 plugin-strings.generated.js:138
 #: plugin-strings.generated.js:342 plugin-strings.generated.js:360
-#, fuzzy
-#| msgid "Network"
 msgid "network"
 msgstr "नेटवर्क"
 
 #. TRANSLATORS: This is a keyword or name for the gestures plugin which is used while searching
 #: plugin-strings.generated.js:134
 msgid "gestures"
-msgstr ""
+msgstr "चिह्न"
 
 #. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
 #: plugin-strings.generated.js:140
 msgid "hotspot"
 msgstr ""
+"ग्लोब (global) में एक विशिष्ट स्थान (spot) है जो इंटरनेट कनेक्शन का स्रोत है, आमतौर पर "
+"इसे एयरपोर्ट या घर में स्थापित किया जाता है।"
 
 #. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:142 plugin-strings.generated.js:338
 msgid "tethering"
-msgstr ""
+msgstr "जोड़ना"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #: plugin-strings.generated.js:146
 msgid "language"
-msgstr ""
+msgstr "जीणसा"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
 #: plugin-strings.generated.js:148 plugin-strings.generated.js:312
 msgid "keyboard"
-msgstr ""
+msgstr "कीबोर्ड"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #: plugin-strings.generated.js:150
 msgid "spellcheck"
-msgstr ""
+msgstr "मोड़ नियंत्रण"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #: plugin-strings.generated.js:154
 msgid "correct"
-msgstr ""
+msgstr "सही"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #: plugin-strings.generated.js:156
 msgid "suggestions"
-msgstr ""
+msgstr "सुझाव"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #: plugin-strings.generated.js:158
 msgid "capitalization"
-msgstr ""
+msgstr "कैपिटलाइजेशन"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #: plugin-strings.generated.js:160
 msgid "punctuation"
-msgstr ""
+msgstr "प्रतीक"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #: plugin-strings.generated.js:162
 msgid "layout"
-msgstr ""
+msgstr "मॉडल"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #: plugin-strings.generated.js:166
 msgid "words"
-msgstr ""
+msgstr "शब्द"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #: plugin-strings.generated.js:168
-#, fuzzy
 msgid "vibration"
-msgstr "वायब्रेट जब रिंगिग"
+msgstr "तमसील"
 
 #. TRANSLATORS: This is a keyword or name for the launcher plugin which is used while searching
 #: plugin-strings.generated.js:172
 msgid "launcher"
-msgstr ""
+msgstr "प्रारंभक"
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
 #: plugin-strings.generated.js:178
 msgid "mouse"
-msgstr ""
+msgstr "माउस"
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
 #: plugin-strings.generated.js:180
 msgid "touchpad"
-msgstr ""
+msgstr "स्पर्श पैड"
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
 #: plugin-strings.generated.js:182
 msgid "tap"
-msgstr ""
+msgstr "स्वीप करना"
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
 #: plugin-strings.generated.js:184
 msgid "touch"
-msgstr ""
+msgstr "स्पर्श"
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
 #: plugin-strings.generated.js:186
 msgid "click"
 msgstr ""
+"निम्नलिखित है:\n"
+"\n"
+"क्लिक"
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
 #: plugin-strings.generated.js:188
 msgid "input"
-msgstr ""
+msgstr "मुख्य"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugin-strings.generated.js:192
 msgid "nfc"
 msgstr ""
+"नेफीसी (Nefeci) - 'नेफीसी' में 'नेफिसी' शब्द का अर्थ होता है 'सहमति' या 'विचार'।\n"
+"\n"
+"अतः, यह अनुशंसा करते हुए कि सामान्य भाषा का उपयोग करें, तो NFC की जगह 'नेफीसी' शब्द "
+"का उपयोग करने पर विचार करें।"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugin-strings.generated.js:194
 msgid "near"
-msgstr ""
+msgstr "निकट"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugin-strings.generated.js:196
 msgid "field"
-msgstr ""
+msgstr "क्षेत्र"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugin-strings.generated.js:198
 msgid "communication"
-msgstr ""
+msgstr "संचार"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:204
-#, fuzzy
 msgid "notifications"
-msgstr "वायब्रेट जब रिंगिग"
+msgstr "पुष्टियाँ"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
 #: plugin-strings.generated.js:206 plugin-strings.generated.js:234
 msgid "apps"
-msgstr ""
+msgstr "अप्लिकेशन"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:208
 msgid "authorize"
-msgstr ""
+msgstr "मान्यता देना"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:210
 msgid "alerts"
-msgstr ""
+msgstr "सूचनाएं"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:212
 msgid "permissions"
-msgstr ""
+msgstr "अनुमतियाँ"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:214
 msgid "badges"
-msgstr ""
+msgstr "पटल"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:216
 msgid "facebook"
-msgstr ""
+msgstr "फेसबुक"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:218
 msgid "twitter"
-msgstr ""
+msgstr "त्विटर"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:220
 msgid "flickr"
-msgstr ""
+msgstr "फ्लिकर"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:222
 msgid "gmail"
-msgstr ""
+msgstr "गूगल"
 
 #. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
 #: plugin-strings.generated.js:224
 msgid "Rotation Lock"
-msgstr ""
+msgstr "गोला बंद"
 
 #. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
 #: plugin-strings.generated.js:226
-#, fuzzy
 msgid "rotation"
-msgstr "वायब्रेट जब रिंगिग"
+msgstr "गिरना"
 
 #. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
 #: plugin-strings.generated.js:228
-#, fuzzy
 msgid "orientation"
-msgstr "वायब्रेट जब रिंगिग"
+msgstr "पोजिशन"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:238
 msgid "printer"
-msgstr ""
+msgstr "मुद्रितकर्ता"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:240
 msgid "printers"
-msgstr ""
+msgstr "प्रिंटर"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:242
 msgid "printing"
-msgstr ""
+msgstr "प्रिंट करना"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:244
 msgid "pdf"
-msgstr ""
+msgstr "पीडीएफ"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:246
 msgid "ppd"
-msgstr ""
+msgstr "पीपीडी"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:248
 msgid "collate"
-msgstr ""
+msgstr "कोल्लेट"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:250
 msgid "copies"
-msgstr ""
+msgstr "कopiye"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:252
 msgid "colormodel"
-msgstr ""
+msgstr "रंग मॉडल"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:254
 msgid "greyscale"
-msgstr ""
+msgstr "ग्रेज़ैल (Graeṛāẏ)"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:256
 msgid "color"
-msgstr ""
+msgstr "रंग"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:258
 msgid "laser"
-msgstr ""
+msgstr "लेजर"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:260
 msgid "ink"
-msgstr ""
+msgstr "चट्टा"
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
 #: plugin-strings.generated.js:262
 msgid "Reset"
-msgstr ""
+msgstr "रीसेट करना"
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
 #: plugin-strings.generated.js:264
 msgid "reset"
-msgstr ""
+msgstr "माफ़ कीजिये (Maf kijiyé) / सेट करो (Set karō)"
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
 #: plugin-strings.generated.js:266
 msgid "erase"
-msgstr ""
+msgstr "मिटाना"
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
 #: plugin-strings.generated.js:268
 msgid "factory"
 msgstr ""
+"उद्यान (Udyaan)\n"
+"\n"
+"Note: \"Factory\" is an English word, so I used its closest Hindi "
+"translation, which is \"Udyaan\". In Hindi, a factory is often referred to "
+"as a manufacturing unit or a production facility."
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
 #: plugin-strings.generated.js:270
 msgid "clear"
-msgstr ""
+msgstr "स्पष्ट"
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
 #: plugin-strings.generated.js:272
 msgid "restore"
-msgstr ""
+msgstr "पुनर्निर्माण करना"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:276
 msgid "security"
-msgstr ""
+msgstr "बेहद"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:278
 msgid "privacy"
-msgstr ""
+msgstr "गोपनीयता"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:282
 msgid "sim"
-msgstr ""
+msgstr "सिम"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:284
 msgid "pin"
-msgstr ""
+msgstr "निशान"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:286
 msgid "code"
-msgstr ""
+msgstr "कोड"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:288
 msgid "password"
-msgstr ""
+msgstr "पासवर्ड"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:290
 msgid "passphrase"
-msgstr ""
+msgstr "पासवर्ड"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:292
 msgid "swipe"
-msgstr ""
+msgstr "चलाना"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:294
 msgid "allow"
-msgstr ""
+msgstr "मान्य करना"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:296
 msgid "access"
-msgstr ""
+msgstr "प्रवेश"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
 #: plugin-strings.generated.js:300
-#, fuzzy
-#| msgid "Sound"
 msgid "sound"
-msgstr "ध्वनि"
+msgstr "स्वर"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
 #: plugin-strings.generated.js:302
 msgid "silent"
-msgstr ""
+msgstr "सुन्न"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
 #: plugin-strings.generated.js:304
-#, fuzzy
-#| msgid "Ringtone"
 msgid "ringtone"
-msgstr "रिंगटोन"
+msgstr "ताली"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
 #: plugin-strings.generated.js:306
-#, fuzzy
 msgid "vibrate"
-msgstr "वायब्रेट जब रिंगिग"
+msgstr "तंत्रित होना"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
 #: plugin-strings.generated.js:308
 msgid "dialpad"
-msgstr ""
+msgstr "कॉलपैड"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
 #: plugin-strings.generated.js:310
 msgid "message"
-msgstr ""
+msgstr "संदेश"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
 #: plugin-strings.generated.js:314
 msgid "volume"
-msgstr ""
+msgstr "आधार (aadhār) - volume"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
 #: plugin-strings.generated.js:318
 msgid "time"
-msgstr ""
+msgstr "समय"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
 #: plugin-strings.generated.js:320
 msgid "date"
-msgstr ""
+msgstr "दिन"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
 #: plugin-strings.generated.js:322
 msgid "timezone"
-msgstr ""
+msgstr "समयस्थान"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:328
 msgid "usb"
-msgstr ""
+msgstr "यूएसबी"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:330
 msgid "adb"
-msgstr ""
+msgstr "ADB = Android Debug Bridge"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:332
 msgid "mtp"
-msgstr ""
+msgstr "मटप"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:334
 msgid "rndis"
-msgstr ""
+msgstr "रNDIS"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:336
 msgid "charging"
-msgstr ""
+msgstr "चार्जिंग"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugin-strings.generated.js:348
 msgid "vpn"
-msgstr ""
+msgstr "नेटवर्क सुरक्षा"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugin-strings.generated.js:350
 msgid "openvpn"
-msgstr ""
+msgstr "ओपनवीPN"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
 #: plugin-strings.generated.js:352 plugin-strings.generated.js:374
 msgid "ip"
-msgstr ""
+msgstr "अप"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugin-strings.generated.js:356
 msgid "routing"
-msgstr ""
+msgstr "मार्ग"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
 #: plugin-strings.generated.js:364
 msgid "wifi"
-msgstr ""
+msgstr "वाईफ़ाई"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
 #: plugin-strings.generated.js:366
 msgid "WiFi"
-msgstr ""
+msgstr "वाईफ़ी"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
 #: plugin-strings.generated.js:372
 msgid "hidden"
-msgstr ""
+msgstr "मुश्किल"
 
 #~ msgid "System;"
 #~ msgstr "प्रणाली;"
