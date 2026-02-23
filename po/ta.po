@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-10-22 15:35+0000\n"
-"PO-Revision-Date: 2026-01-03 19:01+0000\n"
-"Last-Translator: Purushotham N <purshoth2005@gmail.com>\n"
+"PO-Revision-Date: 2026-03-01 03:09+0000\n"
+"Last-Translator: தமிழ்நேரம் <tamilneram247@gmail.com>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings/ta/>\n"
 "Language: ta\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.1\n"
+"X-Generator: Weblate 5.16.1-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -724,10 +724,8 @@ msgid "Paired devices:"
 msgstr "இணை சாதனங்கள்:"
 
 #: plugins/bluetooth/PageComponent.qml:350
-#, fuzzy
-#| msgid "Paired devices:"
 msgid "Available devices:"
-msgstr "இணை சாதனங்கள்:"
+msgstr "கிடைக்கும் சாதனங்கள்:"
 
 #: plugins/bluetooth/PageComponent.qml:360
 msgid "Searching…"
@@ -835,10 +833,8 @@ msgid "Example"
 msgstr "எடுத்துக்காட்டு"
 
 #: plugins/example/PageComponent.qml:37
-#, fuzzy
-#| msgid "Example"
 msgid "Example Text"
-msgstr "எடுத்துக்காட்டு"
+msgstr "எடுத்துக்காட்டு உரை"
 
 #. TRANSLATORS: This is a keyword or name for the gestures plugin which is used while searching
 #: plugins/gestures/PageComponent.qml:29 plugin-strings.generated.js:132
@@ -1116,7 +1112,7 @@ msgstr "டெச்க்டாப் & லாஞ்சர்"
 
 #: plugins/launcher/PageComponent.qml:67
 msgid "On desktop mode:"
-msgstr ""
+msgstr "டெச்க்டாப் பயன்முறையில்:"
 
 #: plugins/launcher/PageComponent.qml:75
 msgid "Enable workspaces"
@@ -1400,9 +1396,8 @@ msgid "Enter URI"
 msgstr "யூரியை உள்ளிடவும்"
 
 #: plugins/printing/AddPrinter.qml:78
-#, fuzzy
 msgid "Devices"
-msgstr "%1 சேவைகள்"
+msgstr "சாதனங்கள்"
 
 #: plugins/printing/AddPrinter.qml:133
 msgid "No devices found."
@@ -1433,7 +1428,7 @@ msgstr "விரிவுரை"
 #: plugins/printing/AddPrinterDetails.qml:204
 #: plugins/printing/AddPrinterDetails.qml:211
 msgid "Optional"
-msgstr ""
+msgstr "விரும்பினால்"
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
@@ -1676,42 +1671,46 @@ msgstr "நிகழ்நிலை கணக்குகள்…"
 #: plugins/security-privacy/Encryption.qml:33
 #: plugins/security-privacy/PageComponent.qml:157
 msgid "Encryption (Experimental)"
-msgstr ""
+msgstr "குறியாக்கம் (பரிசோதனை)"
 
 #: plugins/security-privacy/Encryption.qml:57
 msgid "Setup failed, please try again later."
-msgstr ""
+msgstr "அமைவு தோல்வியடைந்தது, பிறகு முயற்சிக்கவும்."
 
 #: plugins/security-privacy/Encryption.qml:59
 msgid ""
 "Storage is low. Please make available space by removing unnecessary files "
 "and try again."
-msgstr ""
+msgstr "சேமிப்பு குறைவு. தேவையற்ற கோப்புகளை அகற்றி, மீண்டும் முயலவும்."
 
 #: plugins/security-privacy/Encryption.qml:61
 msgid "Encryption failed. Please try again later."
-msgstr ""
+msgstr "குறியாக்கம் தோல்வியடைந்தது. பிறகு முயற்சிக்கவும்."
 
 #: plugins/security-privacy/Encryption.qml:63
 msgid ""
 "Migration failed. Please make available space by removing old files and try "
 "again."
-msgstr ""
+msgstr "இடம்பெயர்வு தோல்வியடைந்தது. பழைய கோப்புகளை அகற்றி, மீண்டும் முயலவும்."
 
 #: plugins/security-privacy/Encryption.qml:65
 msgid ""
 "Disabling autologin failed. Please report this incident to the developers."
 msgstr ""
+"தன்னியக்க உள்நுழைவை முடக்குவது தோல்வியடைந்தது. இந்த சம்பவத்தை டெவலப்பர்களிடம் "
+"தெரிவிக்கவும்."
 
 #: plugins/security-privacy/Encryption.qml:67
 msgid ""
 "Cleanup failed. This might indicate that migration has succeeded. Please "
 "reboot the device."
 msgstr ""
+"தூய்மை செய்ய முடியவில்லை. இது இடம்பெயர்வு வெற்றியடைந்ததைக் குறிக்கலாம். சாதனத்தை மீண்டும் "
+"துவக்கவும்."
 
 #: plugins/security-privacy/Encryption.qml:69
 msgid "Ending phase failed. Please reboot the device manually."
-msgstr ""
+msgstr "முடிவு கட்டம் தோல்வியடைந்தது. சாதனத்தை கைமுறையாக மீண்டும் துவக்கவும்."
 
 #: plugins/security-privacy/Encryption.qml:72 plugins/wifi/Common.qml:36
 msgid "Unknown error"
@@ -1719,7 +1718,7 @@ msgstr "தெறியாத பிழை"
 
 #: plugins/security-privacy/Encryption.qml:82
 msgid "Error"
-msgstr ""
+msgstr "பிழை"
 
 #: plugins/security-privacy/Encryption.qml:98
 msgid "Encryption"
@@ -1727,32 +1726,26 @@ msgstr "குறியாக்கம்"
 
 #: plugins/security-privacy/Encryption.qml:99
 msgid "Encrypting device, please don't close this window."
-msgstr ""
+msgstr "என்க்ரிப்ட் செய்யும் சாதனம், இந்தச் சாளரத்தை மூட வேண்டாம்."
 
 #: plugins/security-privacy/Encryption.qml:100
 msgid "Please enter your PIN or password to continue"
-msgstr ""
+msgstr "தொடர உங்கள் பின் அல்லது கடவுச்சொல்லை உள்ளிடவும்"
 
 #: plugins/security-privacy/Encryption.qml:124
-#, fuzzy
-#| msgid "Show password"
 msgid "PIN or password"
-msgstr "கடவுச்சொல்லைக் காண்பி"
+msgstr "பின் அல்லது கடவுச்சொல்"
 
 #: plugins/security-privacy/Encryption.qml:182
 msgid "About encryption on your device:"
-msgstr ""
+msgstr "உங்கள் சாதனத்தில் என்க்ரிப்சன் பற்றி:"
 
 #: plugins/security-privacy/Encryption.qml:187
-#, fuzzy
-#| msgid ""
-#| "Encryption protects against access to phone data when the phone is "
-#| "connected to a PC or other device."
 msgid ""
 "• Encryption protects against access to phone data when the phone is "
 "connected to a PC or other device."
 msgstr ""
-"தொலைபேசி ஒரு பிசி அல்லது பிற சாதனத்துடன் இணைக்கப்படும்போது தொலைபேசி தரவை "
+"• PC அல்லது பிற சாதனத்துடன் ஃபோன் இணைக்கப்பட்டிருக்கும் போது, ஃபோன் தரவை "
 "அணுகுவதிலிருந்து குறியாக்கம் பாதுகாக்கிறது."
 
 #: plugins/security-privacy/Encryption.qml:194
@@ -1760,24 +1753,24 @@ msgid ""
 "• This device generation doesn't support encryption and container "
 "technologies with user data access at the same time. "
 msgstr ""
+"• ஒரே நேரத்தில் பயனர் தரவு அணுகலுடன் என்க்ரிப்சன் மற்றும் கண்டெய்னர் தொழில்நுட்பங்களை இந்தச் "
+"சாதன உருவாக்கம் ஆதரிக்காது. "
 
 #: plugins/security-privacy/Encryption.qml:202
 msgid ""
 "• Data will be migrated to encrypted storage. The device needs some free "
 "space for this migration. "
 msgstr ""
+"• என்க்ரிப்ட் செய்யப்பட்ட சேமிப்பகத்திற்கு தரவு நகர்த்தப்படும். இந்த இடமாற்றத்திற்கு சாதனத்திற்கு "
+"சிறிது இடம் தேவை. "
 
 #: plugins/security-privacy/Encryption.qml:210
-#, fuzzy
-#| msgid "Encryption"
 msgid "Encrypt device"
-msgstr "குறியாக்கம்"
+msgstr "சாதனத்தை குறியாக்கம் செய்யவும்"
 
 #: plugins/security-privacy/Encryption.qml:223
-#, fuzzy
-#| msgid "Encryption"
 msgid "Encryption is enabled."
-msgstr "குறியாக்கம்"
+msgstr "குறியாக்கம் இயக்கப்பட்டது."
 
 #: plugins/security-privacy/Location.qml:96
 msgid "Let the device detect your location:"
@@ -1914,7 +1907,7 @@ msgstr "ஏற்கனவேயுள்ள கடவுச்சொல்"
 
 #: plugins/security-privacy/LockSecurity.qml:230
 msgid "Choose passcode"
-msgstr ""
+msgstr "கடவுக்குறியீட்டைத் தேர்ந்தெடுக்கவும்"
 
 #: plugins/security-privacy/LockSecurity.qml:232
 msgid "Choose passphrase"
@@ -1922,7 +1915,7 @@ msgstr "கடவுச்சொல்லை தேர்வுச்செ�
 
 #: plugins/security-privacy/LockSecurity.qml:290
 msgid "Confirm passcode"
-msgstr ""
+msgstr "கடவுக்குறியீட்டை உறுதிப்படுத்தவும்"
 
 #: plugins/security-privacy/LockSecurity.qml:292
 msgid "Confirm passphrase"
@@ -1987,7 +1980,7 @@ msgstr "பாதுகாப்பு & தனியுரிமை"
 #: plugins/security-privacy/PageComponent.qml:125
 #: plugins/wifi/OtherNetwork.qml:331
 msgid "Security"
-msgstr ""
+msgstr "பாதுகாப்பு"
 
 #: plugins/security-privacy/PageComponent.qml:131
 #: plugins/security-privacy/PhoneLocking.qml:32
@@ -2026,7 +2019,7 @@ msgstr "வரவேற்ப்பு திரை செய்திகள்"
 
 #: plugins/security-privacy/PhoneLocking.qml:61
 msgid "Passcode"
-msgstr ""
+msgstr "கடவுக்குறியீடு"
 
 #: plugins/security-privacy/PhoneLocking.qml:62
 msgid "Passphrase"
@@ -2067,7 +2060,7 @@ msgstr "பாச்ச்கோடு இலக்கங்கள்"
 
 #: plugins/security-privacy/PincodePrompts.qml:29
 msgid "edit"
-msgstr ""
+msgstr "தொகு"
 
 #: plugins/security-privacy/PincodePrompts.qml:55
 msgid "Keyboard prompt"
@@ -2246,13 +2239,11 @@ msgstr "செய்தி ஒலியுடன் அதிர்வு"
 
 #: plugins/sound/PageComponent.qml:298
 msgid "Calendar reminder sound:"
-msgstr ""
+msgstr "காலெண்டர் நினைவூட்டல் ஒலி:"
 
 #: plugins/sound/PageComponent.qml:305 plugins/sound/PageComponent.qml:312
-#, fuzzy
-#| msgid "Calendar"
 msgid "Calendar sound"
-msgstr "நாட்காட்டி"
+msgstr "காலண்டர் ஒலி"
 
 #: plugins/sound/PageComponent.qml:326
 msgid "Other sounds:"
@@ -2267,25 +2258,20 @@ msgid "Other vibrations"
 msgstr "பிற அதிர்வுகள்"
 
 #: plugins/sound/SoundSelector.qml:105
-#, fuzzy
-#| msgid "Other sounds:"
 msgid "System sounds"
-msgstr "மற்ற சத்தங்கள்:"
+msgstr "கணினி ஒலிகள்"
 
 #: plugins/sound/SoundSelector.qml:105
-#, fuzzy
-#| msgid "Custom message sound"
 msgid "Custom sounds"
-msgstr "தனிப்பயன் செய்தி ஒலி"
+msgstr "விருப்ப ஒலிகள்"
 
 #: plugins/sound/SoundSelector.qml:189
 msgid "Use the \"+\" button to import new sound"
-msgstr ""
+msgstr "புதிய ஒலியை இறக்குமதி செய்ய \"+\" பொத்தானைப் பயன்படுத்தவும்"
 
 #: plugins/sound/SoundSelector.qml:294
-#, fuzzy
 msgid "Choose from"
-msgstr "கேரியர் தேர்வு:"
+msgstr "இருந்து தேர்வு செய்யவும்"
 
 #: plugins/time-date/ChooseTimeZone.qml:30
 msgid "Time zone"
@@ -2364,26 +2350,20 @@ msgid "USB"
 msgstr "யூ.எச்.பி"
 
 #: plugins/usb/PageComponent.qml:30
-#, fuzzy
-#| msgid "Used for:"
 msgid "Use USB for:"
-msgstr "இதற்காக பயன்படுத்தவும்:"
+msgstr "USB ஐப் பயன்படுத்தவும்:"
 
 #: plugins/usb/PageComponent.qml:34
-#, fuzzy
-#| msgid "Charging now"
 msgid "Charging only"
-msgstr "இப்போது மின்னேற்றுகிறது"
+msgstr "சார்ச் மட்டும்"
 
 #: plugins/usb/PageComponent.qml:35
 msgid "File transfer"
-msgstr ""
+msgstr "கோப்பு பரிமாற்றம்"
 
 #: plugins/usb/PageComponent.qml:36
-#, fuzzy
-#| msgid "tethering"
 msgid "USB tethering"
-msgstr "டெதரிங்"
+msgstr "USB டெதரிங்"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugins/vpn/PageComponent.qml:31 plugin-strings.generated.js:340
@@ -2502,55 +2482,55 @@ msgstr "பகிரிணைப்புச் சேவை தோழ்வ�
 
 #: plugins/wifi/Common.qml:70
 msgid "Necessary firmware for the device may be missing"
-msgstr ""
+msgstr "சாதனத்திற்கு தேவையான ஃபார்ம்வேர் காணாமல் போகலாம்"
 
 #: plugins/wifi/Common.qml:72
 msgid "The device was removed"
-msgstr ""
+msgstr "சாதனம் அகற்றப்பட்டது"
 
 #: plugins/wifi/Common.qml:74
 msgid "NetworkManager went to sleep"
-msgstr ""
+msgstr "பிணையம் மேலாளர் தூங்கச் சென்றார்"
 
 #: plugins/wifi/Common.qml:76
 msgid "The device's active connection disappeared"
-msgstr ""
+msgstr "சாதனத்தின் செயலில் உள்ள இணைப்பு காணாமல் போனது"
 
 #: plugins/wifi/Common.qml:78
 msgid "Device disconnected by user or client"
-msgstr ""
+msgstr "பயனர் அல்லது வாங்கி மூலம் சாதனம் துண்டிக்கப்பட்டது"
 
 #: plugins/wifi/Common.qml:80
 msgid "The device's existing connection was assumed"
-msgstr ""
+msgstr "சாதனத்தின் தற்போதைய இணைப்பு கருதப்பட்டது"
 
 #: plugins/wifi/Common.qml:82
 msgid "The supplicant is now available"
-msgstr ""
+msgstr "விண்ணப்பதாரர் இப்போது இருக்கிறார்"
 
 #: plugins/wifi/Common.qml:84
 msgid "The modem could not be found"
-msgstr ""
+msgstr "மோடத்தைக் கண்டுபிடிக்க முடியவில்லை"
 
 #: plugins/wifi/Common.qml:86
 msgid "The Bluetooth connection failed or timed out"
-msgstr ""
+msgstr "ஊடலை இணைப்பு தோல்வியடைந்தது அல்லது நேரம் முடிந்தது"
 
 #: plugins/wifi/Common.qml:88
 msgid "A dependency of the connection failed"
-msgstr ""
+msgstr "இணைப்பின் சார்பு தோல்வியடைந்தது"
 
 #: plugins/wifi/Common.qml:90
 msgid "ModemManager is unavailable"
-msgstr ""
+msgstr "ModemManager கிடைக்கவில்லை"
 
 #: plugins/wifi/Common.qml:92
 msgid "The Wi-Fi network could not be found"
-msgstr ""
+msgstr "வைஃபை நெட்வொர்க்கைக் கண்டறிய முடியவில்லை"
 
 #: plugins/wifi/Common.qml:94
 msgid "A secondary connection of the base connection failed"
-msgstr ""
+msgstr "அடிப்படை இணைப்பின் இரண்டாம் நிலை இணைப்பு தோல்வியடைந்தது"
 
 #: plugins/wifi/NetworkDetails.qml:38 plugins/wifi/NetworkDetailsBrief.qml:33
 msgid "Network details"
@@ -2575,18 +2555,18 @@ msgstr "ஐபி முகவரி"
 
 #: plugins/wifi/NetworkDetailsBrief.qml:95
 msgid "Netmask"
-msgstr ""
+msgstr "நெட்மாச்க்"
 
 #: plugins/wifi/NetworkDetailsBrief.qml:101
 msgid "Gateway"
-msgstr ""
+msgstr "நுழைவாயில்"
 
 #: plugins/wifi/OtherNetwork.qml:116
 #, qt-format
 msgid "%1 will be filled with the SSID of the wifi network"
 msgid_plural "Connect to %1"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "வைஃபை நெட்வொர்க்கின் எச்எச்ஐடி உடன் %1 நிரப்பப்படும்"
+msgstr[1] "%1 உடன் இணை"
 
 #: plugins/wifi/OtherNetwork.qml:117
 msgid "Connect to Hidden Network"
@@ -2621,10 +2601,8 @@ msgid "LEAP"
 msgstr "பாய்ச்சல்"
 
 #: plugins/wifi/OtherNetwork.qml:348
-#, fuzzy
-#| msgid "Personal"
 msgid "WPA3 Personal"
-msgstr "தனிப்பட்ட"
+msgstr "WPA3 தனிப்பட்டது"
 
 #: plugins/wifi/OtherNetwork.qml:357
 msgid "This network is insecure!"
@@ -2733,9 +2711,8 @@ msgid "Version 1"
 msgstr "பதிப்பு 1"
 
 #: plugins/wifi/OtherNetwork.qml:740
-#, fuzzy
 msgid "Automatic"
-msgstr "தன்னிச்சையாக"
+msgstr "தானியங்கி"
 
 #: plugins/wifi/OtherNetwork.qml:750
 msgid "Anonymous identity"
@@ -2747,7 +2724,7 @@ msgstr "முற்றொருமை"
 
 #: plugins/wifi/OtherNetwork.qml:779
 msgid "Username"
-msgstr ""
+msgstr "பயனர் பெயர்"
 
 #: plugins/wifi/OtherNetwork.qml:809
 msgid "Private key password"
@@ -2812,7 +2789,7 @@ msgstr "சாதனம்"
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:10
 msgid "info"
-msgstr ""
+msgstr "தகவல்"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:12
@@ -2827,7 +2804,7 @@ msgstr "எண்"
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:16
 msgid "imei"
-msgstr "IMEI"
+msgstr "imei"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:18
@@ -3213,7 +3190,7 @@ msgstr "உள்ளீடு"
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugin-strings.generated.js:192
 msgid "nfc"
-msgstr "NFC"
+msgstr "என்எப்சி"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugin-strings.generated.js:194
@@ -3413,8 +3390,6 @@ msgstr "குறியீடு"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:288
-#, fuzzy
-#| msgid "Password"
 msgid "password"
 msgstr "கடவுச்சொல்"
 
