@@ -1,5 +1,5 @@
-pkg_search_module(GD3 REQUIRED gnome-desktop-3.0)
-include_directories(${GD3_INCLUDE_DIRS} ${GLIB_INCLUDE_DIRS} ${ACCOUNTSSERVICE_INCLUDE_DIRS} ${ICU_INCLUDE_DIRS})
+pkg_search_module(GD4 REQUIRED gnome-desktop-4)
+include_directories(${GD4_INCLUDE_DIRS} ${GLIB_INCLUDE_DIRS} ${ACCOUNTSSERVICE_INCLUDE_DIRS} ${ICU_INCLUDE_DIRS})
 add_definitions(-DQT_NO_KEYWORDS)
 
 set(QML_SOURCES
@@ -19,7 +19,7 @@ add_library(LomiriLanguagePlugin MODULE
  keyboard-layout.h language-plugin.h plugin.h subset-model.h onscreenkeyboard-plugin.h hardwarekeyboard-plugin.h
  sessionservice.h sessionservice.cpp
  ${QML_SOURCES})
-target_link_libraries(LomiriLanguagePlugin Qt5::Qml Qt5::Quick Qt5::DBus LomiriSystemSettingsPrivate ${GD3_LDFLAGS} ${GLIB_LDFLAGS} ${GIO_LDFLAGS} ${ACCOUNTSSERVICE_LDFLAGS} ${ICU_LDFLAGS})
+target_link_libraries(LomiriLanguagePlugin Qt5::Qml Qt5::Quick Qt5::DBus LomiriSystemSettingsPrivate ${GD4_LDFLAGS} ${GLIB_LDFLAGS} ${GIO_LDFLAGS} ${ACCOUNTSSERVICE_LDFLAGS} ${ICU_LDFLAGS})
 
 # Would love to get this from lomiri-keyboard directly, but that's QMake .pri,
 # so let packaging specify the path.
