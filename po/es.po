@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-10-22 15:35+0000\n"
-"PO-Revision-Date: 2025-03-25 22:27+0000\n"
-"Last-Translator: Freefall8405 <mweblate@menendezportela.com>\n"
+"PO-Revision-Date: 2026-03-09 13:09+0000\n"
+"Last-Translator: Jarlaxle Baenre <drow@gmx.es>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings/es/>\n"
 "Language: es\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.11-dev\n"
+"X-Generator: Weblate 5.17-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -369,7 +369,7 @@ msgstr "No se puede eliminar la imagen de fondo actualmente activa."
 #: plugins/brightness/WifiDisplaysAlert.qml:38
 #: plugins/vpn/PageComponent.qml:123
 msgid "OK"
-msgstr "Aceptar"
+msgstr "De acuerdo"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
 #: plugins/battery/PageComponent.qml:35 plugin-strings.generated.js:60
@@ -1724,7 +1724,7 @@ msgstr "Error desconocido"
 
 #: plugins/security-privacy/Encryption.qml:82
 msgid "Error"
-msgstr ""
+msgstr "Error"
 
 #: plugins/security-privacy/Encryption.qml:98
 msgid "Encryption"
@@ -2346,7 +2346,7 @@ msgstr "Calendario"
 
 #: plugins/time-date/PageComponent.qml:164
 msgid "Show week numbers"
-msgstr "Mostrar los números de la semana"
+msgstr "Mostrar n.º de semanas"
 
 #: plugins/time-date/PageComponent.qml:181
 msgid "Events"
