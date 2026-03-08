@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-10-22 15:35+0000\n"
-"PO-Revision-Date: 2025-07-06 03:56+0000\n"
-"Last-Translator: Eryk Michalak <gnu.ewm@protonmail.com>\n"
+"PO-Revision-Date: 2026-03-09 13:09+0000\n"
+"Last-Translator: Łukasz Pawłowski <lukasz.pawlowski@sailingbyte.com>\n"
 "Language-Team: Polish <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings/pl/>\n"
 "Language: pl\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
 "|| n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 5.13-dev\n"
+"X-Generator: Weblate 5.17-dev\n"
 "X-Launchpad-Export-Date: 2015-07-21 05:34+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -677,7 +677,7 @@ msgstr "Słaby"
 #: plugins/printing/printer-sub-pages/Status.qml:61
 #: plugins/wifi/NetworkDetails.qml:59 plugins/wifi/NetworkDetailsBrief.qml:55
 msgid "Name"
-msgstr "Etykieta"
+msgstr "Nazwa"
 
 #: plugins/bluetooth/DevicePage.qml:113
 msgid "Type"
@@ -733,10 +733,8 @@ msgid "Paired devices:"
 msgstr "Sparowane urządzenia:"
 
 #: plugins/bluetooth/PageComponent.qml:350
-#, fuzzy
-#| msgid "Paired devices:"
 msgid "Available devices:"
-msgstr "Sparowane urządzenia:"
+msgstr "Dostępne urządzenia:"
 
 #: plugins/bluetooth/PageComponent.qml:360
 msgid "Searching…"
@@ -844,10 +842,8 @@ msgid "Example"
 msgstr "Przykład"
 
 #: plugins/example/PageComponent.qml:37
-#, fuzzy
-#| msgid "Example"
 msgid "Example Text"
-msgstr "Przykład"
+msgstr "Przykładowy Tekst"
 
 #. TRANSLATORS: This is a keyword or name for the gestures plugin which is used while searching
 #: plugins/gestures/PageComponent.qml:29 plugin-strings.generated.js:132
@@ -1130,7 +1126,7 @@ msgstr "Pulpit i launcher"
 
 #: plugins/launcher/PageComponent.qml:67
 msgid "On desktop mode:"
-msgstr ""
+msgstr "W trybie pulpitu:"
 
 #: plugins/launcher/PageComponent.qml:75
 msgid "Enable workspaces"
@@ -1689,42 +1685,50 @@ msgstr "Konta online…"
 #: plugins/security-privacy/Encryption.qml:33
 #: plugins/security-privacy/PageComponent.qml:157
 msgid "Encryption (Experimental)"
-msgstr ""
+msgstr "Szyfrowanie (Funkcja Eksperymentalna)"
 
 #: plugins/security-privacy/Encryption.qml:57
 msgid "Setup failed, please try again later."
-msgstr ""
+msgstr "Ustawienie nie powiodło się, proszę spróbuj ponownie później."
 
 #: plugins/security-privacy/Encryption.qml:59
 msgid ""
 "Storage is low. Please make available space by removing unnecessary files "
 "and try again."
 msgstr ""
+"Brakuje miejsca. Zwolnij miejsce, usuwając niepotrzebne pliki i spróbuj "
+"ponownie."
 
 #: plugins/security-privacy/Encryption.qml:61
 msgid "Encryption failed. Please try again later."
-msgstr ""
+msgstr "Szyfrowanie nie powiodło się. Spróbuj ponownie później."
 
 #: plugins/security-privacy/Encryption.qml:63
 msgid ""
 "Migration failed. Please make available space by removing old files and try "
 "again."
 msgstr ""
+"Migracja nie powiodła się. Zwolnij miejsce usuwając stare pliki i spróbuj "
+"ponownie."
 
 #: plugins/security-privacy/Encryption.qml:65
 msgid ""
 "Disabling autologin failed. Please report this incident to the developers."
 msgstr ""
+"Wyłączenie automatycznego logowania nie powiodło się. Zaraportuj ten problem "
+"deweloperom."
 
 #: plugins/security-privacy/Encryption.qml:67
 msgid ""
 "Cleanup failed. This might indicate that migration has succeeded. Please "
 "reboot the device."
 msgstr ""
+"Czyszczenie nie powiodło się. To może oznaczać, że migracja się powiodła. "
+"Zrestartuj urządzenie."
 
 #: plugins/security-privacy/Encryption.qml:69
 msgid "Ending phase failed. Please reboot the device manually."
-msgstr ""
+msgstr "Końcowa faza nie powiodła się. Zrestartuj urządzenie ręcznie."
 
 #: plugins/security-privacy/Encryption.qml:72 plugins/wifi/Common.qml:36
 msgid "Unknown error"
@@ -1732,7 +1736,7 @@ msgstr "Nieznany błąd"
 
 #: plugins/security-privacy/Encryption.qml:82
 msgid "Error"
-msgstr ""
+msgstr "Błąd"
 
 #: plugins/security-privacy/Encryption.qml:98
 msgid "Encryption"
@@ -1740,57 +1744,51 @@ msgstr "Szyfrowanie"
 
 #: plugins/security-privacy/Encryption.qml:99
 msgid "Encrypting device, please don't close this window."
-msgstr ""
+msgstr "Szyfrowanie urządzenia, proszę nie zamykaj tego okna."
 
 #: plugins/security-privacy/Encryption.qml:100
 msgid "Please enter your PIN or password to continue"
-msgstr ""
+msgstr "Podaj proszę swój PIN lub hasło aby kontynuować"
 
 #: plugins/security-privacy/Encryption.qml:124
-#, fuzzy
-#| msgid "Show password"
 msgid "PIN or password"
-msgstr "Pokaż hasło"
+msgstr "PIN lub hasło"
 
 #: plugins/security-privacy/Encryption.qml:182
 msgid "About encryption on your device:"
-msgstr ""
+msgstr "O szyfrowaniu na twoim urządzeniu:"
 
 #: plugins/security-privacy/Encryption.qml:187
-#, fuzzy
-#| msgid ""
-#| "Encryption protects against access to phone data when the phone is "
-#| "connected to a PC or other device."
 msgid ""
 "• Encryption protects against access to phone data when the phone is "
 "connected to a PC or other device."
 msgstr ""
-"Szyfrowanie chroni przed dostępem do danych telefonu, gdy jest on podłączony "
-"do komputera lub innego urządzenia."
+"• Szyfrowanie chroni przed dostępem do danych telefonu, gdy jest on "
+"podłączony do komputera lub innego urządzenia."
 
 #: plugins/security-privacy/Encryption.qml:194
 msgid ""
 "• This device generation doesn't support encryption and container "
 "technologies with user data access at the same time. "
 msgstr ""
+"• Ta generacja urządzeń nie wspiera szyfrowania i technologii konteneryzacji "
+"z jednoczesnym dostępem do danych użytkownika. "
 
 #: plugins/security-privacy/Encryption.qml:202
 msgid ""
 "• Data will be migrated to encrypted storage. The device needs some free "
 "space for this migration. "
 msgstr ""
+"• Dane zostaną przeniesione do szyfrowanej pamięci masowej. Urządzenie "
+"potrzebuje trochę wolnego miejsca na migrację. "
 
 #: plugins/security-privacy/Encryption.qml:210
-#, fuzzy
-#| msgid "Encryption"
 msgid "Encrypt device"
-msgstr "Szyfrowanie"
+msgstr "Szyfrowanie urządzenia"
 
 #: plugins/security-privacy/Encryption.qml:223
-#, fuzzy
-#| msgid "Encryption"
 msgid "Encryption is enabled."
-msgstr "Szyfrowanie"
+msgstr "Szyfrowanie jest włączone."
 
 #: plugins/security-privacy/Location.qml:96
 msgid "Let the device detect your location:"
@@ -2101,7 +2099,7 @@ msgstr "Kliknij lub przesuń palcem po cyfrach, aby odblokować"
 
 #: plugins/security-privacy/PincodePrompts.qml:78
 msgid "Select pin code prompt:"
-msgstr ""
+msgstr "Wybierz monit kodu PIN:"
 
 #: plugins/security-privacy/SimPin.qml:47
 msgid "Change SIM PIN"
@@ -2263,13 +2261,11 @@ msgstr "Wibracja i dźwięk wiadomości"
 
 #: plugins/sound/PageComponent.qml:298
 msgid "Calendar reminder sound:"
-msgstr ""
+msgstr "Dźwięk przypomnień kalendarza:"
 
 #: plugins/sound/PageComponent.qml:305 plugins/sound/PageComponent.qml:312
-#, fuzzy
-#| msgid "Calendar"
 msgid "Calendar sound"
-msgstr "Kalendarz"
+msgstr "Dźwięk kalendarza"
 
 #: plugins/sound/PageComponent.qml:326
 msgid "Other sounds:"
@@ -2284,20 +2280,16 @@ msgid "Other vibrations"
 msgstr "Inne wibracje"
 
 #: plugins/sound/SoundSelector.qml:105
-#, fuzzy
-#| msgid "Other sounds:"
 msgid "System sounds"
-msgstr "Inne dźwięki:"
+msgstr "Dźwięki systemowe"
 
 #: plugins/sound/SoundSelector.qml:105
-#, fuzzy
-#| msgid "Custom message sound"
 msgid "Custom sounds"
-msgstr "Niestandardowy dźwięk wiadomości"
+msgstr "Dźwięki niestandardowe"
 
 #: plugins/sound/SoundSelector.qml:189
 msgid "Use the \"+\" button to import new sound"
-msgstr ""
+msgstr "Użyj przycisku \"+\", aby zaimportować nowy dźwięk"
 
 #: plugins/sound/SoundSelector.qml:294
 msgid "Choose from"
@@ -2360,7 +2352,7 @@ msgstr "Wydarzenia"
 
 #: plugins/time-date/PageComponent.qml:196
 msgid "Include alarms"
-msgstr ""
+msgstr "Uwzględnij alarmy"
 
 #: plugins/time-date/TimePicker.qml:26
 msgid "Set time & date"
@@ -2380,26 +2372,20 @@ msgid "USB"
 msgstr "USB"
 
 #: plugins/usb/PageComponent.qml:30
-#, fuzzy
-#| msgid "Used for:"
 msgid "Use USB for:"
-msgstr "Użyte do:"
+msgstr "Użyj USB do:"
 
 #: plugins/usb/PageComponent.qml:34
-#, fuzzy
-#| msgid "Charging now"
 msgid "Charging only"
-msgstr "Ładowanie"
+msgstr "Tylko ładowanie"
 
 #: plugins/usb/PageComponent.qml:35
 msgid "File transfer"
-msgstr ""
+msgstr "Transfer pliku"
 
 #: plugins/usb/PageComponent.qml:36
-#, fuzzy
-#| msgid "tethering"
 msgid "USB tethering"
-msgstr "tethering"
+msgstr "Tethering USB"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugins/vpn/PageComponent.qml:31 plugin-strings.generated.js:340
@@ -2592,19 +2578,19 @@ msgstr "Adres IP"
 
 #: plugins/wifi/NetworkDetailsBrief.qml:95
 msgid "Netmask"
-msgstr ""
+msgstr "Maska sieci"
 
 #: plugins/wifi/NetworkDetailsBrief.qml:101
 msgid "Gateway"
-msgstr ""
+msgstr "Brama sieci"
 
 #: plugins/wifi/OtherNetwork.qml:116
 #, qt-format
 msgid "%1 will be filled with the SSID of the wifi network"
 msgid_plural "Connect to %1"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Połącz z %1"
+msgstr[1] "Połącz z %1"
+msgstr[2] "Połącz z %1"
 
 #: plugins/wifi/OtherNetwork.qml:117
 msgid "Connect to Hidden Network"
@@ -2639,10 +2625,8 @@ msgid "LEAP"
 msgstr "LEAP"
 
 #: plugins/wifi/OtherNetwork.qml:348
-#, fuzzy
-#| msgid "Personal"
 msgid "WPA3 Personal"
-msgstr "Prywatne"
+msgstr "WPA3 Osobiste"
 
 #: plugins/wifi/OtherNetwork.qml:357
 msgid "This network is insecure!"
