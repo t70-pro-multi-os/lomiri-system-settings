@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-10-22 15:35+0000\n"
-"PO-Revision-Date: 2026-03-11 04:18+0000\n"
+"PO-Revision-Date: 2026-03-11 21:29+0000\n"
 "Last-Translator: Satyaakam Goswami <satyaakam@gmail.com>\n"
 "Language-Team: Hindi <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings/hi/>\n"
@@ -22,7 +22,7 @@ msgstr ""
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
 msgid "System Settings"
-msgstr "सिस्टम सेटिंग्स"
+msgstr "सिस्टम सेटिंग"
 
 #: lomiri-system-settings.desktop.in:5
 msgid "Preferences;Settings;"
@@ -432,15 +432,11 @@ msgstr "बैटरी का अनुमानित प्रतिशत �
 
 #: plugins/battery/PageComponent.qml:313
 msgid "Show charging information on lock screen"
-msgstr "पावर चार्ज की जानकारी लॉक स्क्रीन पर दिखाएं।"
+msgstr "लॉक स्क्रीन पर चार्जिंग जानकारी दिखाएं"
 
 #: plugins/battery/PageComponent.qml:317
 msgid "Ways to reduce battery use:"
-msgstr ""
-"रिचार्ज न करें जब बैटरी का स्तर 20% हो जाए।\n"
-"अपने फोन को पूरी तरह से रिचार्ज करने दें।\n"
-"उन विवरणों को छोड़ दें जिन्हें आप कभी भी पढ़ेगा।\n"
-"खिड़कियाँ और दरवाजे खुले न हों ताकि चाँदनी में बिजली की बचत हो।"
+msgstr "बैटरी के उपयोग को कम करने के तरीके:"
 
 #: plugins/battery/PageComponent.qml:321
 msgid "Display brightness"
@@ -454,7 +450,7 @@ msgstr "आधारित लॉक जब रिकवर हो"
 #: plugins/battery/PageComponent.qml:346
 #: plugins/security-privacy/PhoneLocking.qml:91
 msgid "Sleep when idle"
-msgstr "सोने के लिए बिना किसी काम के।"
+msgstr "निष्क्रिय रहने पर सो जाओ"
 
 #. TRANSLATORS: %1 is the number of seconds
 #: plugins/battery/PageComponent.qml:354
@@ -498,14 +494,11 @@ msgstr "ब्लूटूथ"
 
 #: plugins/battery/SleepValues.qml:68
 msgid "Lock the device when it's not in use:"
-msgstr ""
-"बंद करें जब यह उपयोग नहीं हो रहा है:\n"
-"\n"
-"(Translates to) बंद करें जब यह उपयोग नहीं हो रहा है।"
+msgstr "जब यह उपयोग में नहीं है तो डिवाइस को लॉक करें:"
 
 #: plugins/battery/SleepValues.qml:69
 msgid "Put the device to sleep when it is not in use:"
-msgstr "कब भी न होने पर डिवाइस को स्लीप में रखें।"
+msgstr "जब यह उपयोग में नहीं है तो डिवाइस को नींद में रखें:"
 
 #. TRANSLATORS: %1 is the number of seconds
 #: plugins/battery/SleepValues.qml:81
@@ -552,7 +545,7 @@ msgstr "प्रत्यर्पण न करें"
 #: plugins/bluetooth/ProvidePasskeyDialog.qml:28
 #: plugins/bluetooth/ProvidePinCodeDialog.qml:28
 msgid "Bluetooth Pairing Request"
-msgstr "मोबाइल के ब्लूटूथ प्रोआवर से कनेक्शन करने की अनुरोध।"
+msgstr "ब्लूटूथ जोड़ी अनुरोध"
 
 #. TRANSLATORS: %1 is the name of the bluetooth device being paired
 #: plugins/bluetooth/ConfirmPasskeyDialog.qml:37
@@ -582,7 +575,7 @@ msgstr "विदर्जन"
 
 #: plugins/bluetooth/DevicePage.qml:40 plugins/bluetooth/PageComponent.qml:336
 msgid "Disconnected"
-msgstr "विद्युत संचार संबंधी समस्या है।"
+msgstr "डिस्कनेक्ट"
 
 #: plugins/bluetooth/DevicePage.qml:41 plugins/wifi/Common.qml:96
 msgid "Unknown"
@@ -921,24 +914,16 @@ msgid ""
 "When hotspot is on, other devices can use your cellular data connection over "
 "Wi-Fi. Normal data charges apply."
 msgstr ""
-"जब हॉटस्पॉट ऑन होता है, तो अन्य डिवाइस आपके सेलुलर डेटा कनेक्शन का उपयोग करने के लिए "
-"वाई-फाई के माध्यम से आपातकालीन डेटा की आवश्यकता होती है। नियमित डेटा शुल्क लागू होता है"
-"।\n"
-"\n"
-"Note: I've used simple and clear language to convey the original text in "
-"natural Hindi (Devanagari)।"
+"जब हॉटस्पॉट चालू होता है, तो अन्य उपकरण वाई-फाई पर आपके सेलुलर डेटा कनेक्शन का उपयोग "
+"कर सकते हैं। सामान्य डेटा शुल्क लागू होते हैं।।"
 
 #: plugins/hotspot/PageComponent.qml:115
 msgid ""
 "Other devices can use your cellular data connection over the Wi-Fi network. "
 "Normal data charges apply."
 msgstr ""
-"अन्य उपकरण आपके सेल्युलर डेटा कनेक्शन को वाई-फाई नेटवर्क के माध्यम से उपयोग कर सकते हैं। "
-"सामान्य डेटा शुल्क लागू होते हैं।\n"
-"\n"
-"Note: I've used the term \"सामान्य\" (normal) to convey the idea of normal "
-"data charges, as \"नियमित\" (regular) would imply a standard or expected "
-"charge, which might not be the intended meaning in this context।"
+"अन्य उपकरण वाई-फाई नेटवर्क पर अपने सेलुलर डेटा कनेक्शन का उपयोग कर सकते हैं। सामान्य डेटा "
+"शुल्क लागू होता है।।"
 
 #: plugins/hotspot/PageComponent.qml:124
 msgid "Change Password/Setup…"
@@ -1074,27 +1059,11 @@ msgstr ""
 
 #: plugins/language/PageComponent.qml:279
 msgid "Auto punctuation"
-msgstr ""
-"आत्म-पूर्णक्षरण (Aatm-purnaksharan)\n"
-"\n"
-"Note: \"Auto punctuation\" is a common English phrase used in UI design "
-"contexts. The translation uses the Hindi word for \"auto\" which is आत्म- "
-"(aatm-) and पूर्णक्षरण which means full or complete, but here it's more "
-"suitable to use पूर्णक्षरण for auto as per standard context.\n"
-"\n"
-"So, the corrected translation would be:\n"
-"\n"
-"आत्म-पूर्णक्षरण"
+msgstr "ऑटो punctuation"
 
 #: plugins/language/PageComponent.qml:291
 msgid "Inserts a period when you tap Space twice."
-msgstr ""
-"नियमित रूप से डब्ल्यूएसडब्ल्यू (WSDWL) में दो बार स्पेस टैप करने पर एक periods प्राप्त होता है"
-"।\n"
-"\n"
-"Note: I've used a more natural translation, but please note that Hindi "
-"language can have multiple variations and nuances. This translation is an "
-"attempt to provide maximum coverage with clear and readable text।"
+msgstr "स्पेस बटन को दो बार दबाने पर एक बिंदु जुड़ जाता है।"
 
 #: plugins/language/PageComponent.qml:298
 msgid "Key magnifier"
@@ -1368,10 +1337,7 @@ msgstr "ध्वनि"
 
 #: plugins/notifications/ClickAppsSoundsNotify.qml:44
 msgid "Apps that notify with sound:"
-msgstr ""
-"अप्लिकेशन जो साउंड से सूचित करते हैं:\n"
-"\n"
-"(Using Devanagari script)"
+msgstr "ऐप्स जो ध्वनि के साथ सूचित करते हैं:"
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:30
 msgid "Vibration"
@@ -1840,7 +1806,7 @@ msgid ""
 "Using GPS and anonymized Wi-Fi info.<br>By selecting this option you accept "
 "the <a href='%1'>Nokia HERE terms and conditions</a>."
 msgstr ""
-"जीपीएस और अनामित वाई-फाई जानकारी.<br> का उपयोग करके<a href='%1'>  नोकिया यहाँ "
+"जीपीएस और अनामित वाई-फाई जानकारी.<br> का उपयोग करके<a href='%1'> नोकिया यहाँ "
 "नियम और शर्तें</a>"
 
 #: plugins/security-privacy/Location.qml:195
@@ -1852,12 +1818,8 @@ msgid ""
 "Uses GPS to detect your rough location. When off, GPS turns off to save "
 "battery."
 msgstr ""
-"स्थानिक स्थिति का अनुमान लगाने के लिए गीएसएस का उपयोग करता है। बंद होने पर, गीएसएस "
-"बैटरी की बचत करने के लिए अक्षम हो जाता है।\n"
-"\n"
-"Note: I've used the term \"स्थानिक स्थिति\" which roughly translates to "
-"\"rough location\" and \"गीएसएस\" which is a common term used in India for "
-"GPS. If you want more precise translations, please let me know।"
+"अपने किसी न किसी स्थान का पता लगाने के लिए GPS का उपयोग करता है। जब बंद हो जाता है, "
+"तो जीपीएस बैटरी को बचाने के लिए बंद हो जाता है।।"
 
 #: plugins/security-privacy/Location.qml:214
 msgid ""
@@ -2054,14 +2016,7 @@ msgstr "गोपनीयता"
 
 #: plugins/security-privacy/PageComponent.qml:169
 msgid "Stats on welcome screen"
-msgstr ""
-"\"स्वागत के स्क्रीन पर स्टैट्स\"\n"
-"\n"
-"or more naturally \n"
-"\"आपका स्वागत है! यहाँ आपकी स्टैट्स दिखाई गई हैं\"\n"
-"\n"
-"Translates to English:\n"
-"\"WELCOME! Here are your stats\""
+msgstr "स्वागत स्क्रीन पर आँकड़े"
 
 #: plugins/security-privacy/PageComponent.qml:179
 msgid "Messages on welcome screen"
@@ -2098,12 +2053,7 @@ msgstr "अपडेट नोटिफिकेशन सामग्री छ
 #: plugins/security-privacy/PhoneLocking.qml:182
 msgid "Turn on lock security to restrict access when the device is locked."
 msgstr ""
-"\"लॉक किए गए होने पर डिवाइस को सुरक्षित करने के लिए पहनच को 제करने के लिए बंद करें।\"\n"
-"\n"
-"Note: I used the phrase \"सुरक्षित करने के लिए\" to convey the idea of security, "
-"which is a common English idiom in Hindi translations. If you want to use a "
-"more literal translation, it could be \"लॉक किए गए होने पर डिवाइस को सुरक्षा "
-"प्रदान करें\"।"
+"जब डिवाइस बंद हो जाता है तो एक्सेस को प्रतिबंधित करने के लिए लॉक सुरक्षा को चालू करें।।"
 
 #: plugins/security-privacy/PhoneLocking.qml:183
 msgid "Other apps and functions will prompt you to unlock."
@@ -2297,11 +2247,7 @@ msgstr "भेजे गए संदेश के साथ हिलना"
 
 #: plugins/sound/PageComponent.qml:298
 msgid "Calendar reminder sound:"
-msgstr ""
-"ટাইમ લૈનર સુન\n"
-"\n"
-"(Note: \"Time Line\" is a common English phrase used in calendars, so I've "
-"included it in the translation to provide clarity)"
+msgstr "कैलेंडर अनुस्मारक ध्वनि:"
 
 #: plugins/sound/PageComponent.qml:305 plugins/sound/PageComponent.qml:312
 msgid "Calendar sound"
@@ -2501,13 +2447,7 @@ msgstr ""
 
 #: plugins/wifi/Common.qml:48
 msgid "The IP configuration is no longer valid"
-msgstr ""
-"नेटवर्क कन्फ़िग़रेशन का आईपी सेटिंग अभी भी वैध नहीं है।\n"
-"\n"
-"Note: I've used \"kanfigration\" instead of English word \"configuration\" "
-"to keep the translation in natural Hindi. If you want to use the English "
-"term, it would be better as \"नेटवर्क कन्फ़िगरेशन का आईपी सेटिंग अभी भी वैध नहीं है\" "
-"(Note the space between \"सेटिंग\" and \"अभी\")"
+msgstr "IP विन्यास अब वैध नहीं है"
 
 #: plugins/wifi/Common.qml:50
 msgid "Your authentication details were incorrect"
@@ -3034,12 +2974,7 @@ msgstr "मास्क"
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #: plugin-strings.generated.js:82
 msgid "pair"
-msgstr ""
-"जोड़ (jōd)\n"
-"\n"
-"(Note: The word \"pair\" is commonly used in English to refer to two "
-"matching or complementary things. In Hindi, the term जोड़ (jōd) is more "
-"literal and means a unit of two items.)"
+msgstr "जोड़"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #: plugin-strings.generated.js:86
@@ -3261,10 +3196,7 @@ msgstr "स्पर्श"
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
 #: plugin-strings.generated.js:186
 msgid "click"
-msgstr ""
-"निम्नलिखित है:\n"
-"\n"
-"क्लिक"
+msgstr "क्लिक"
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
 #: plugin-strings.generated.js:188
@@ -3274,11 +3206,7 @@ msgstr "मुख्य"
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugin-strings.generated.js:192
 msgid "nfc"
-msgstr ""
-"नेफीसी (Nefeci) - 'नेफीसी' में 'नेफिसी' शब्द का अर्थ होता है 'सहमति' या 'विचार'।\n"
-"\n"
-"अतः, यह अनुशंसा करते हुए कि सामान्य भाषा का उपयोग करें, तो NFC की जगह 'नेफीसी' शब्द "
-"का उपयोग करने पर विचार करें।"
+msgstr "नेफीसी"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugin-strings.generated.js:194
@@ -3439,12 +3367,7 @@ msgstr "मिटाना"
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
 #: plugin-strings.generated.js:268
 msgid "factory"
-msgstr ""
-"उद्यान (Udyaan)\n"
-"\n"
-"Note: \"Factory\" is an English word, so I used its closest Hindi "
-"translation, which is \"Udyaan\". In Hindi, a factory is often referred to "
-"as a manufacturing unit or a production facility."
+msgstr "कारखाना"
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
 #: plugin-strings.generated.js:270
