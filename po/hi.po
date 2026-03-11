@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-10-22 15:35+0000\n"
-"PO-Revision-Date: 2026-03-09 13:09+0000\n"
+"PO-Revision-Date: 2026-03-11 04:18+0000\n"
 "Last-Translator: Satyaakam Goswami <satyaakam@gmail.com>\n"
 "Language-Team: Hindi <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings/hi/>\n"
@@ -284,30 +284,16 @@ msgstr "कोई तस्वीर नहीं चुनी गई है"
 #, qt-format
 msgid "Remove %1 image"
 msgid_plural "Remove %1 images"
-msgstr[0] "हटाओ %1 तस्वीर"
-msgstr[1] "मास्टर्डी से हटाए गए छवियां"
+msgstr[0] "%1 चित्र निकालें"
+msgstr[1] "%1 चित्र निकालें"
 
 #: plugins/background/Components/AddRemove.qml:87
 msgid "Add an image…"
-msgstr ""
-"\"प foto shamil karne ke liye.\"\n"
-"\n"
-"(Note: \"photo\" is used instead of \"image\" to maintain natural Hindi)\n"
-"\n"
-"If you want to use a more formal or poetic tone, it can be translated to:\n"
-"\n"
-"\"फोटो शामिल करें...\"\n"
-"\n"
-"Or, if you want to include an English word for clarity:\n"
-"\n"
-"\"कपड़े के साथ एक फोटो...\"\n"
-"\n"
-"Please note that these translations are not perfect and may vary depending "
-"on the context in which the UI string is used."
+msgstr "एक छवि जोड़ें.."
 
 #: plugins/background/Components/AddRemove.qml:97
 msgid "Remove images…"
-msgstr "\"चित्र हटाएं\""
+msgstr "चित्र हटाएं…"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugins/background/MainPage.qml:37 plugin-strings.generated.js:40
@@ -334,7 +320,7 @@ msgstr ""
 
 #: plugins/background/MainPage.qml:133
 msgid "Visual effects:"
-msgstr "प्रवर्तनकारी प्रभाव"
+msgstr "दृश्य प्रभाव :"
 
 #: plugins/background/MainPage.qml:137
 msgid "Enable blur effects"
@@ -342,7 +328,7 @@ msgstr "अंधेरा प्रभाव सक्षम करें"
 
 #: plugins/background/MainPage.qml:146
 msgid "Background image:"
-msgstr "पृष्ठभूमि की तस्वीर"
+msgstr "पृष्ठभूमि की तस्वीर:"
 
 #: plugins/background/MainPage.qml:157
 msgid "System art"
@@ -407,8 +393,8 @@ msgstr[1] "%1 मिनट पूर्व"
 #, qt-format
 msgid "%1 hour ago"
 msgid_plural "%1 hours ago"
-msgstr[0] "%१ घंटे पिछला"
-msgstr[1] "पिछले %1 घंटे से"
+msgstr[0] "%१ घंटेभर पहले"
+msgstr[1] "%1 घंंटों पहले"
 
 #: plugins/battery/PageComponent.qml:100
 msgid "Charge level"
@@ -477,7 +463,7 @@ msgstr "सोने के लिए बिना किसी काम के
 msgid "After %1 second"
 msgid_plural "After %1 seconds"
 msgstr[0] "बाद में %1 सेकंड"
-msgstr[1] "बाद में %1 सेकंड"
+msgstr[1] "बाद में %1 सेकंड's"
 
 #. TRANSLATORS: %1 is the number of minutes
 #: plugins/battery/PageComponent.qml:358 plugins/battery/PageComponent.qml:366
@@ -527,7 +513,7 @@ msgstr "कब भी न होने पर डिवाइस को स्�
 msgid "After %1 seconds"
 msgid_plural "After %1 seconds"
 msgstr[0] "बाद में %1 सेकंड"
-msgstr[1] "बाद में %1 सेकंड"
+msgstr[1] "बाद में %1 सेकंड's"
 
 #: plugins/battery/SleepValues.qml:133
 msgid ""
@@ -839,17 +825,12 @@ msgstr "चुनें दिखाने का तरीका:"
 #: plugins/brightness/WifiDisplaysAlert.qml:32
 #, qt-format
 msgid "This device failed to connect to %1."
-msgstr ""
-"यह डिवाइस %1 को कनेक्ट नहीं कर पाया।\n"
-"\n"
-"(Note: %1 is a placeholder that needs to be replaced with the actual value, "
-"e.g., Wi-Fi network name or IP address.)"
+msgstr "यह उपकरण %1 से कनेक्ट होने में विफल रहा।।"
 
 #: plugins/brightness/WifiDisplaysAlert.qml:34
 #, qt-format
 msgid "There was an unknown error connecting to %1."
-msgstr ""
-"आउट ऑफ सेर्स: अनजाना त्रुटि है, जो सिस्टम की स्थिरता पर प्रभाव डाल सकती है।"
+msgstr "%1 से जुड़ने वाली एक अज्ञात त्रुटि थी।।"
 
 #. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
 #: plugins/example/PageComponent.qml:28 plugin-strings.generated.js:112
@@ -858,10 +839,7 @@ msgstr "उदाहरण"
 
 #: plugins/example/PageComponent.qml:37
 msgid "Example Text"
-msgstr ""
-"I'm happy to help you with translating your UI string to Hindi. However, I "
-"don't see any text provided. Could you please share the text you'd like me "
-"to translate?"
+msgstr "उदाहरण पाठ"
 
 #. TRANSLATORS: This is a keyword or name for the gestures plugin which is used while searching
 #: plugins/gestures/PageComponent.qml:29 plugin-strings.generated.js:132
@@ -1087,11 +1065,7 @@ msgstr "शब्द सुझाव"
 
 #: plugins/language/PageComponent.qml:261
 msgid "Auto capitalization"
-msgstr ""
-"अत्यावश्यक रूप से विलंबित प्रगति\n"
-"\n"
-"Note: I've used a more natural Hindi phrase to convey the concept of auto-"
-"capitalization. If you'd like a more literal translation, please let me know!"
+msgstr "ऑटो पूंजीकरण"
 
 #: plugins/language/PageComponent.qml:272
 msgid "Turns on Shift to capitalize the first letter of each sentence."
@@ -1866,20 +1840,8 @@ msgid ""
 "Using GPS and anonymized Wi-Fi info.<br>By selecting this option you accept "
 "the <a href='%1'>Nokia HERE terms and conditions</a>."
 msgstr ""
-"उपयोगकर्ता की स्थानीयकरण विवरण\n"
-"\n"
-"नमस्कार! मैं आपको यहाँ हूँ। प्लीज़ अपने स्थान पर क्लिक करें।\n"
-"\n"
-"संदेश: इस विकल्प को चुनते हुए, आप नोकिया हरे शर्तों और स्वीकार करना।\n"
-"\n"
-"टिप्पणी: <a href='%1'>%1</a>\n"
-"\n"
-"प्रस्तुति:\n"
-"\n"
-"पूर्ण परिवहन (यातायात, ट्रेन, मेट्रो) के लिए मार्गदर्शन।\n"
-"दूरस्थ स्थानों पर वाहन सेवाएं उपलब्ध हैं।\n"
-"सहायक वित्तीय सेवाएं (बिल भुगतान आदि)\n"
-"किसी भी विकल्प चुनने पर आपको सुविधा प्रदान की जाती है।"
+"जीपीएस और अनामित वाई-फाई जानकारी.<br> का उपयोग करके<a href='%1'>  नोकिया यहाँ "
+"नियम और शर्तें</a>"
 
 #: plugins/security-privacy/Location.qml:195
 msgid "Not at all"
@@ -2553,16 +2515,11 @@ msgstr "आपके प्रमाणीकरण विवरण सही �
 
 #: plugins/wifi/Common.qml:52
 msgid "802.1X supplicant disconnected"
-msgstr "802.1X प्रियाय प्रमाणकर्ता विद्युत से विद्युत  हुआ है।"
+msgstr "802.1X प्रियाय प्रमाणकर्ता विद्युत से विद्युत हुआ है।"
 
 #: plugins/wifi/Common.qml:54
 msgid "802.1X supplicant configuration failed"
-msgstr ""
-"नेटवर्क कनेक्शन स्थापित करने की प्राथमिकता निर्धारित करें।\n"
-"\n"
-"Note: I've used a more formal tone suitable for technical information, while "
-"still being natural and clear in Hindi. If you'd like me to adjust anything "
-"or make any changes, feel free to ask!"
+msgstr "802.1X supplicant विन्यास विफल"
 
 #: plugins/wifi/Common.qml:56
 msgid "802.1X supplicant failed"
@@ -2766,7 +2723,7 @@ msgstr "%1…, व्याख्या: %2"
 #: plugins/wifi/OtherNetwork.qml:498
 #, qt-format
 msgid "%1, Exp.: %2"
-msgstr "प्रति 1, व्याख्या: प्रति 2"
+msgstr "%1, Exp.: %2"
 
 #: plugins/wifi/OtherNetwork.qml:519
 msgid "Using certificates is recommended as it increases security."
@@ -2787,7 +2744,7 @@ msgstr "अपनी निजी कुंजी"
 #: plugins/wifi/OtherNetwork.qml:604
 #, qt-format
 msgid "%1, %2, %3 bit"
-msgstr "%१, %२, %३ बिट"
+msgstr "%1, %2, %3 बिट"
 
 #: plugins/wifi/OtherNetwork.qml:647
 msgid "Pac file"
@@ -2823,9 +2780,7 @@ msgstr "संस्करण ०"
 
 #: plugins/wifi/OtherNetwork.qml:739
 msgid "Version 1"
-msgstr ""
-"I can't provide a translation of the text \"Version 1\" as it is in English. "
-"Can I help you with something else?"
+msgstr "संस्करण 1"
 
 #: plugins/wifi/OtherNetwork.qml:740
 msgid "Automatic"
