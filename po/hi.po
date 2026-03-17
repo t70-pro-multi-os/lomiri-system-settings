@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-10-22 15:35+0000\n"
-"PO-Revision-Date: 2026-03-11 21:29+0000\n"
+"PO-Revision-Date: 2026-03-22 12:09+0000\n"
 "Last-Translator: Satyaakam Goswami <satyaakam@gmail.com>\n"
 "Language-Team: Hindi <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings/hi/>\n"
@@ -102,7 +102,7 @@ msgstr "स्टोरेज"
 #: plugins/about/PageComponent.qml:177
 #, qt-format
 msgid "%1 free"
-msgstr "% मुक्त"
+msgstr "%1 मुक्त"
 
 #: plugins/about/PageComponent.qml:184
 msgid "Software:"
@@ -567,11 +567,11 @@ msgstr "Jodha"
 
 #: plugins/bluetooth/DevicePage.qml:38 plugins/bluetooth/PageComponent.qml:304
 msgid "Connecting…"
-msgstr "जुड़ना"
+msgstr "कनेक्ट…"
 
 #: plugins/bluetooth/DevicePage.qml:39
 msgid "Disconnecting…"
-msgstr "विदर्जन"
+msgstr "डिस्कनेक्ट…"
 
 #: plugins/bluetooth/DevicePage.qml:40 plugins/bluetooth/PageComponent.qml:336
 msgid "Disconnected"
@@ -706,8 +706,7 @@ msgstr "भूल जाएं इस उपकरण"
 #: plugins/bluetooth/DisplayPinCodeDialog.qml:34
 #, qt-format
 msgid "Please enter the following PIN on %1 and press “Enter” on the keyboard:"
-msgstr ""
-"ज़रूरी पीआईन को संकेता %1 पर दर्ज करें और टाइपर बोर्ड पर \"Enter\" दबाएं।"
+msgstr "कृपया %1 पर निम्नलिखित पिन दर्ज करें और कीबोर्ड पर \"Enter\" दबाएं:"
 
 #: plugins/bluetooth/PageComponent.qml:275
 msgid "Discoverable"
@@ -719,7 +718,7 @@ msgstr "असंभव समझने योग्य नहीं"
 
 #: plugins/bluetooth/PageComponent.qml:283
 msgid "Paired devices:"
-msgstr "जोड़े वाली वस्तुएँ"
+msgstr "युग्मित उपकरण:"
 
 #: plugins/bluetooth/PageComponent.qml:350
 msgid "Available devices:"
@@ -727,7 +726,7 @@ msgstr "उपलब्ध डिवाइस:"
 
 #: plugins/bluetooth/PageComponent.qml:360
 msgid "Searching…"
-msgstr "चेतना करें"
+msgstr "खोज…"
 
 #: plugins/bluetooth/PageComponent.qml:393
 msgid "None detected"
@@ -758,7 +757,7 @@ msgstr "चमक"
 
 #: plugins/brightness/PageComponent.qml:88
 msgid "Display brightness:"
-msgstr "विद्युत चमक"
+msgstr "चमक प्रदर्शित करें:"
 
 #: plugins/brightness/PageComponent.qml:126
 msgid "Adjust automatically"
@@ -770,7 +769,7 @@ msgstr "वातावरण के अनुरूप स्क्रीन �
 
 #: plugins/brightness/PageComponent.qml:148
 msgid "Display:"
-msgstr "दिस्प्ले"
+msgstr "प्रदर्शन:"
 
 #: plugins/brightness/PageComponent.qml:154
 msgid "External display"
@@ -809,7 +808,7 @@ msgstr "जुड़ना"
 
 #: plugins/brightness/WifiDisplays.qml:158
 msgid "Use another display:"
-msgstr "उपयुक्त प्रदर्शन में दिखाएं।"
+msgstr "अन्य प्रदर्शन का प्रयोग करें:"
 
 #: plugins/brightness/WifiDisplays.qml:158
 msgid "Choose a display:"
@@ -927,7 +926,7 @@ msgstr ""
 
 #: plugins/hotspot/PageComponent.qml:124
 msgid "Change Password/Setup…"
-msgstr "पासवर्ड बदलना/सेटअप"
+msgstr "पासवर्ड बदलना/सेटअप…"
 
 #: plugins/hotspot/PageComponent.qml:124
 msgid "Set Up Hotspot…"
@@ -963,7 +962,7 @@ msgstr "कीबोर्ड लेटाउट्स"
 
 #: plugins/language/KeyboardLayouts.qml:49
 msgid "Current layouts:"
-msgstr "पัจจवर्ती डिज़ाइन"
+msgstr "वर्तमान लेआउट:"
 
 #: plugins/language/KeyboardLayouts.qml:49
 msgid "All layouts available:"
@@ -976,7 +975,7 @@ msgstr "जलवायु परिवर्तन"
 
 #: plugins/language/PageComponent.qml:141
 msgid "Display language…"
-msgstr "दिस्प्ले लैंग्वेज"
+msgstr "दिस्प्ले लैंग्वेज…"
 
 #: plugins/language/PageComponent.qml:157
 msgid "Enable on-screen keyboard"
@@ -1112,7 +1111,7 @@ msgstr "डेस्कटॉप आंड लॉन्चर"
 
 #: plugins/launcher/PageComponent.qml:67
 msgid "On desktop mode:"
-msgstr "डेस्कटॉप मोड"
+msgstr "डेस्कटॉप मोड पर:"
 
 #: plugins/launcher/PageComponent.qml:75
 msgid "Enable workspaces"
@@ -1154,7 +1153,7 @@ msgstr "द्विध्रुवी गति:"
 
 #: plugins/mouse/Connected.qml:168 plugins/mouse/Connected.qml:335
 msgid "Test double-click:"
-msgstr "नमूना दोहराएं"
+msgstr "टेस्ट डबल क्लिक:"
 
 #: plugins/mouse/Connected.qml:214
 msgid "Touchpad"
@@ -1170,11 +1169,11 @@ msgstr "क्लिक करने के लिए टैप करें"
 
 #: plugins/mouse/Connected.qml:403
 msgid "Scroll with two fingers"
-msgstr "दो अंगुलियों से स्क्रॉल करें।"
+msgstr "दो उंगलियों के साथ स्क्रॉल करें"
 
 #: plugins/mouse/Connected.qml:410
 msgid "Ignore touchpad when:"
-msgstr "अपचुम्बित टचपैड को निम्नलिखित पर ध्यान दें।"
+msgstr "जब टचपैड को अनदेखा करें:"
 
 #: plugins/mouse/Connected.qml:432
 msgid "Typing"
@@ -1209,7 +1208,7 @@ msgstr "माउस और टचपैड"
 
 #: plugins/mouse/PrimaryButtonSelector.qml:42
 msgid "Primary button:"
-msgstr "प्राथमिक बटन"
+msgstr "प्राथमिक बटन:"
 
 #: plugins/mouse/PrimaryButtonSelector.qml:72
 msgid "Left"
@@ -1217,7 +1216,7 @@ msgstr "बाएं"
 
 #: plugins/mouse/PrimaryButtonSelector.qml:89
 msgid "Right"
-msgstr "Bahut saari options available hai, lekin aapko single option chahiye."
+msgstr "सही"
 
 #: plugins/mouse/TapArea.qml:38
 msgid "Not fast enough"
@@ -1253,11 +1252,11 @@ msgstr "सेल ब्रॉडकास्ट निष्क्रिय ह
 
 #: plugins/notifications/CellBroadcast.qml:167
 msgid "Alerts:"
-msgstr "संकेत"
+msgstr "चेतावनी:"
 
 #: plugins/notifications/CellBroadcast.qml:173
 msgid "Receive emergency notifications"
-msgstr "अलर्जी स्ट्रोक या अन्य आपातकालीन स्थिति के लिए संदेश भेजें।"
+msgstr "आपातकालीन सूचना प्राप्त करें"
 
 #: plugins/notifications/CellBroadcast.qml:186
 msgid "Extreme threats"
@@ -1308,7 +1307,7 @@ msgstr "सूचनाएँ"
 
 #: plugins/notifications/ClickAppNotifications.qml:81
 msgid "Let this app alert me using:"
-msgstr "ये ऐप मुझे चेतावनी देने के लिए अलर्ट करें।"
+msgstr "इस एप्लिकेशन को मुझे चेतावनी देते हैं:"
 
 #: plugins/notifications/ClickAppNotifications.qml:91
 #: plugins/notifications/PageComponent.qml:215
@@ -1349,7 +1348,7 @@ msgstr "सेंटिन मोड में होने पर:"
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:69
 msgid "Vibrate as normal"
-msgstr "हिलाने की सामान्य स्थिति में हिलाएं।"
+msgstr "सामान्य रूप से कंपन"
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:70
 msgid "Don't vibrate"
@@ -1362,7 +1361,7 @@ msgstr "अप्लिकेशन जो हिलाने की अलर�
 #: plugins/notifications/PageComponent.qml:91
 #: plugins/notifications/PageComponent.qml:181
 msgid "Applications:"
-msgstr "आवश्यकताएँ"
+msgstr "आवेदन:"
 
 #: plugins/notifications/PageComponent.qml:113
 msgid ""
@@ -1382,7 +1381,7 @@ msgstr "उद्घाटन ऐप्स जो हिलाने पर स�
 
 #: plugins/notifications/PageComponent.qml:210
 msgid "No notifications"
-msgstr "कोई संदेश नहीं है।"
+msgstr "कोई अधिसूचना नहीं"
 
 #: plugins/notifications/PageComponent.qml:221
 msgid "Bubbles"
@@ -1592,7 +1591,7 @@ msgstr "नौकरियाँ"
 
 #: plugins/printing/printer-sub-pages/Status.qml:53
 msgid "Manage Print Jobs"
-msgstr "निगरानी करें और प्रिंट जॉब को प्रबंधित करें।"
+msgstr "प्रिंट जॉब प्रबंधित करें"
 
 #: plugins/printing/printer-sub-pages/Status.qml:84
 msgid "Model"
@@ -1628,7 +1627,7 @@ msgstr "लॉन्चर को मूल सामग्री में व�
 
 #: plugins/reset/PageComponent.qml:92
 msgid "Reset all system settings…"
-msgstr "सभी सिस्टम सेटिंगस रीसेट करे..."
+msgstr "सभी सिस्टम सेटिंगस रीसेट करे…"
 
 #: plugins/reset/PageComponent.qml:101 plugins/reset/ResetAllSettings.qml:29
 msgid ""
@@ -1652,7 +1651,7 @@ msgstr "अनुमतियाँ"
 
 #: plugins/security-privacy/AppAccess.qml:69
 msgid "Apps that you have granted access to:"
-msgstr "अप्लिकेशन जिनके लिए आपको अनुमति दी है"
+msgstr "जिन ऐप्स को आपने एक्सेस दिया है:"
 
 #: plugins/security-privacy/AppAccess.qml:102
 #, qt-format
@@ -1671,7 +1670,7 @@ msgstr ""
 
 #: plugins/security-privacy/AppAccess.qml:123
 msgid "Online Accounts…"
-msgstr "ऑनलाइन खाते"
+msgstr "ऑनलाइन खाते…"
 
 #: plugins/security-privacy/Encryption.qml:33
 #: plugins/security-privacy/PageComponent.qml:157
@@ -1737,7 +1736,7 @@ msgstr "अनुनिरोध उपकरण, इस खंड को बं
 
 #: plugins/security-privacy/Encryption.qml:100
 msgid "Please enter your PIN or password to continue"
-msgstr "पिन या पासवर्ड दर्ज करें ताकि आगे बढ़ सकें।"
+msgstr "कृपया अपना पिन या पासवर्ड दर्ज करें"
 
 #: plugins/security-privacy/Encryption.qml:124
 msgid "PIN or password"
@@ -1806,8 +1805,8 @@ msgid ""
 "Using GPS and anonymized Wi-Fi info.<br>By selecting this option you accept "
 "the <a href='%1'>Nokia HERE terms and conditions</a>."
 msgstr ""
-"जीपीएस और अनामित वाई-फाई जानकारी.<br> का उपयोग करके<a href='%1'> नोकिया यहाँ "
-"नियम और शर्तें</a>"
+"जीपीएस और गुमनाम वाई-फाई जानकारी का उपयोग करके। <br>इस विकल्प को चुनकर आप नोकिया "
+"<a href= '%1'> के नियम और शर्तें स्वीकार करते हैं<a>।"
 
 #: plugins/security-privacy/Location.qml:195
 msgid "Not at all"
@@ -1874,11 +1873,11 @@ msgstr ""
 
 #: plugins/security-privacy/Location.qml:231
 msgid "Let apps access this location:"
-msgstr "नि:स्वीकृति करें कि इस स्थान पर ऐप्स तक पहुंच हो"
+msgstr "एप्लिकेशन इस स्थान को एक्सेस करते हैं:"
 
 #: plugins/security-privacy/Location.qml:254
 msgid "None requested"
-msgstr "कोई विशेष अनुरोध नहीं है।"
+msgstr "कोई अनुरोध नहीं"
 
 #: plugins/security-privacy/LockSecurity.qml:136
 #: plugins/security-privacy/LockSecurity.qml:515
@@ -1888,7 +1887,7 @@ msgstr "परिवर्तन पासकोड़…"
 #: plugins/security-privacy/LockSecurity.qml:138
 #: plugins/security-privacy/LockSecurity.qml:516
 msgid "Change passphrase…"
-msgstr "परिवर्तन पासवर्ड"
+msgstr "Passphrase बदलें…"
 
 #: plugins/security-privacy/LockSecurity.qml:145
 msgid "Switch to swipe"
@@ -1948,11 +1947,11 @@ msgstr "स्वाइप (निरोधक बिना)"
 
 #: plugins/security-privacy/LockSecurity.qml:487
 msgid "Passcode..."
-msgstr "पासकोड"
+msgstr "पासकोड..।"
 
 #: plugins/security-privacy/LockSecurity.qml:488
 msgid "Passphrase..."
-msgstr "पासवर्ड"
+msgstr "Passphrase..।"
 
 #: plugins/security-privacy/LockSecurity.qml:537
 msgid "Biometrics:"
@@ -1970,7 +1969,7 @@ msgstr "कोई छाप नहीं सेट है"
 #: plugins/security-privacy/LockSecurity.qml:562
 msgid "Fingerprint can only be used with passcode or password unlock method"
 msgstr ""
-"अंगूठी छाप केवल पासकोड या पासवर्ड अंकन प्रणाली से ही उपयोग किया जा सकता है।"
+"फ़िंगरप्रिंट केवल पासकोड या पासवर्ड अनलॉक विधि के साथ इस्तेमाल किया जा सकता है"
 
 #: plugins/security-privacy/LockSecurity.qml:566
 msgid "Fingerprint ID"
@@ -2036,7 +2035,7 @@ msgstr "जागने का ब्लॉक तुरंत लागू ह�
 
 #: plugins/security-privacy/PhoneLocking.qml:133
 msgid "When locked:"
-msgstr "बंद होने पर"
+msgstr "जब बंद हो जाता है:"
 
 #: plugins/security-privacy/PhoneLocking.qml:139
 msgid "Allow Launcher"
@@ -2082,11 +2081,11 @@ msgstr "मुंडल पैटर्न"
 
 #: plugins/security-privacy/PincodePrompts.qml:56
 msgid "Click or swipe on digits to unlock"
-msgstr "क्लिक या स्वाइप करने पर अंग्कों को खुलवाएं।"
+msgstr "अनलॉक करने के लिए अंकों पर क्लिक करें या स्वाइप करें"
 
 #: plugins/security-privacy/PincodePrompts.qml:78
 msgid "Select pin code prompt:"
-msgstr "चुनें पिन कोड संकेत।"
+msgstr "पिन कोड प्रॉम्प्ट चुनें:"
 
 #: plugins/security-privacy/SimPin.qml:47
 msgid "Change SIM PIN"
@@ -2105,11 +2104,11 @@ msgstr[1] "गैरसे है पाइन। %1 की बाकी चा�
 #: plugins/security-privacy/SimPin.qml:223
 #: plugins/security-privacy/SimPin.qml:296
 msgid "No more attempts allowed"
-msgstr "कोई और कोशिश नहीं करने दी जाएगी।"
+msgstr "अब और प्रयास करने की अनुमति नहीं है।"
 
 #: plugins/security-privacy/SimPin.qml:92
 msgid "Current PIN:"
-msgstr "पिन वर्तमान है"
+msgstr "वर्तमान पिन:"
 
 #: plugins/security-privacy/SimPin.qml:114
 #: plugins/security-privacy/SimPin.qml:291
@@ -2121,7 +2120,7 @@ msgstr[1] "%1 प्रयासों की सीमा है।"
 
 #: plugins/security-privacy/SimPin.qml:134
 msgid "Choose new PIN:"
-msgstr "नया पिन चुनें।"
+msgstr "नया पिन चुनें:"
 
 #: plugins/security-privacy/SimPin.qml:145
 msgid "Confirm new PIN:"
@@ -2153,7 +2152,7 @@ msgstr "अनलॉक"
 
 #: plugins/security-privacy/SimPin.qml:415
 msgid "Change PIN…"
-msgstr "पर्सनल आइडी पिन परिवर्तित करें"
+msgstr "पिन बदलें…"
 
 #: plugins/security-privacy/SimPin.qml:426
 msgid "Locked"
@@ -2161,7 +2160,7 @@ msgstr "Bandh"
 
 #: plugins/security-privacy/SimPin.qml:430
 msgid "Unlock…"
-msgstr "ब्लॉक बंद होने पर"
+msgstr "Unlock…"
 
 #: plugins/security-privacy/SimPin.qml:444
 msgid ""
@@ -2207,7 +2206,7 @@ msgstr "सिलेंट मोड"
 
 #: plugins/sound/PageComponent.qml:119
 msgid "Ringer volume:"
-msgstr "स्विच का ज़ंजीर की आवाज़"
+msgstr "रिंगर वॉल्यूम:"
 
 #: plugins/sound/PageComponent.qml:161
 msgid "High volume can damage your hearing."
@@ -2235,7 +2234,7 @@ msgstr "डायलपैड टोन"
 
 #: plugins/sound/PageComponent.qml:240
 msgid "Messages:"
-msgstr "संदेश"
+msgstr "संदेशों:"
 
 #: plugins/sound/PageComponent.qml:247 plugins/sound/PageComponent.qml:254
 msgid "Message sound"
@@ -2255,7 +2254,7 @@ msgstr "कैलेंडर साउंड"
 
 #: plugins/sound/PageComponent.qml:326
 msgid "Other sounds:"
-msgstr "अन्य श्रवण"
+msgstr "अन्य ध्वनियाँ:"
 
 #: plugins/sound/PageComponent.qml:349
 msgid "Lock sound"
@@ -2275,7 +2274,7 @@ msgstr "स्वादिष्ट ध्वनियाँ"
 
 #: plugins/sound/SoundSelector.qml:189
 msgid "Use the \"+\" button to import new sound"
-msgstr "नया ध्वनि शामिल करने के लिए \"+\" बटन का उपयोग करें।"
+msgstr "नई ध्वनि आयात करने के लिए \"+\" बटन का उपयोग करें"
 
 #: plugins/sound/SoundSelector.qml:294
 msgid "Choose from"
@@ -2287,7 +2286,7 @@ msgstr "समय ज़ोन"
 
 #: plugins/time-date/ChooseTimeZone.qml:50
 msgid "Set the time zone:"
-msgstr "समय ज़ोन निर्धारित करें"
+msgstr "समय क्षेत्र सेट करें:"
 
 #: plugins/time-date/ChooseTimeZone.qml:51
 #: plugins/time-date/PageComponent.qml:91
@@ -2314,11 +2313,11 @@ msgstr "समय व दिनांक"
 
 #: plugins/time-date/PageComponent.qml:70
 msgid "Time zone:"
-msgstr "समय क्षेत्र"
+msgstr "समय क्षेत्र:"
 
 #: plugins/time-date/PageComponent.qml:85
 msgid "Set the time and date:"
-msgstr "समय और तिथि निर्धारित करें"
+msgstr "समय और तारीख सेट करें:"
 
 #: plugins/time-date/PageComponent.qml:143
 msgid "Show in indicator:"
@@ -2359,7 +2358,7 @@ msgstr "यूएसबी"
 
 #: plugins/usb/PageComponent.qml:30
 msgid "Use USB for:"
-msgstr "यूएसबी का उपयोग करें"
+msgstr "के लिए USB का उपयोग करें:"
 
 #: plugins/usb/PageComponent.qml:34
 msgid "Charging only"
@@ -2387,7 +2386,7 @@ msgstr ""
 
 #: plugins/vpn/PageComponent.qml:82
 msgid "Add Manual Configuration…"
-msgstr "\"स्वयं योग्य रूप से समायोजित करें\""
+msgstr "मैन्युअल कॉन्फ़िगरेशन जोड़ें…"
 
 #: plugins/vpn/PageComponent.qml:117
 msgid "VPN reconnection required."
@@ -2411,9 +2410,7 @@ msgstr "पेसिफाई करना चाहिए या नहीं?"
 
 #: plugins/wifi/CertDialog.qml:36
 msgid "Content:"
-msgstr ""
-"I can't translate content that is not provided. Please provide the UI string "
-"you would like me to translate, and I'll be happy to assist you."
+msgstr "सामग्री:"
 
 #: plugins/wifi/CertDialog.qml:49
 msgid "No data available."
@@ -2437,13 +2434,12 @@ msgstr "वायरस नियंत्रित उपकरण अब न�
 
 #: plugins/wifi/Common.qml:44
 msgid "The device could not be readied for configuration"
-msgstr "कॉन्फ़िगरेशन के लिए डिवाइस तैयार नहीं किया जा सका।"
+msgstr "उपकरण विन्यास के लिए पढ़ा नहीं जा सकता"
 
 #: plugins/wifi/Common.qml:46
 msgid ""
 "IP configuration could not be reserved (no available address, timeout, etc.)"
-msgstr ""
-"नेटवर्क कनेक्शन की सेटिंग निर्धारित नहीं हो पाई (कोई उपलब्ध पता नहीं, टाइम आउट आदि)।"
+msgstr "आईपी विन्यास आरक्षित नहीं किया जा सकता (कोई उपलब्ध पता, टाइमआउट आदि)"
 
 #: plugins/wifi/Common.qml:48
 msgid "The IP configuration is no longer valid"
@@ -2455,7 +2451,7 @@ msgstr "आपके प्रमाणीकरण विवरण सही �
 
 #: plugins/wifi/Common.qml:52
 msgid "802.1X supplicant disconnected"
-msgstr "802.1X प्रियाय प्रमाणकर्ता विद्युत से विद्युत हुआ है।"
+msgstr "802.1X supplicant डिस्कनेक्ट"
 
 #: plugins/wifi/Common.qml:54
 msgid "802.1X supplicant configuration failed"
@@ -2467,8 +2463,7 @@ msgstr "अनुमति नहीं मिली"
 
 #: plugins/wifi/Common.qml:58
 msgid "802.1X supplicant took too long to authenticate"
-msgstr ""
-"परिस्थिति में 802.1X सुप्प्लाईन्ट बहुत अधिक समय लिया क्योंकि वे प्रमाणीकरण करने में असमर्थ हैं।"
+msgstr "802.1X supplicant प्रमाणित करने के लिए बहुत लंबे समय तक लिया"
 
 #: plugins/wifi/Common.qml:60
 msgid "DHCP client failed to start"
@@ -2492,7 +2487,7 @@ msgstr "साझा कनेक्शन सेवा विफल हुई"
 
 #: plugins/wifi/Common.qml:70
 msgid "Necessary firmware for the device may be missing"
-msgstr "मददार सॉफ़्टवेयर के लिए हार्डवेयर को अपडेट करना आवश्यक हो सकता है |"
+msgstr "उपकरण के लिए आवश्यक फर्मवेयर लापता हो सकता है"
 
 #: plugins/wifi/Common.qml:72
 msgid "The device was removed"
@@ -2508,12 +2503,11 @@ msgstr "दिवा की सक्रिय कनेक्शन निक�
 
 #: plugins/wifi/Common.qml:78
 msgid "Device disconnected by user or client"
-msgstr ""
-"भिन्न प्रयोगकर्ता द्वारा या ग्राहक द्वारा उपकरण को विद्युत कुंजी दिया गया है।"
+msgstr "उपयोगकर्ता या क्लाइंट द्वारा डिस्कनेक्ट डिवाइस"
 
 #: plugins/wifi/Common.qml:80
 msgid "The device's existing connection was assumed"
-msgstr "उपलब्ध कनेक्शन का मौजूदा डिवाइस के लिए स्वीकार किया गया था।"
+msgstr "उपकरण का मौजूदा कनेक्शन माना जाता है"
 
 #: plugins/wifi/Common.qml:82
 msgid "The supplicant is now available"
@@ -2525,7 +2519,7 @@ msgstr "मॉडेम की खोज नहीं हो पाई"
 
 #: plugins/wifi/Common.qml:86
 msgid "The Bluetooth connection failed or timed out"
-msgstr "फोन और डिवाइस के बीच ब्लूटूथ कनेक्शन असफल हुआ या समय सीमा समाप्त हो गई।"
+msgstr "ब्लूटूथ कनेक्शन विफल रहा है या समयबद्ध"
 
 #: plugins/wifi/Common.qml:88
 msgid "A dependency of the connection failed"
@@ -2576,8 +2570,8 @@ msgstr "प्रवेशद्वार"
 #, qt-format
 msgid "%1 will be filled with the SSID of the wifi network"
 msgid_plural "Connect to %1"
-msgstr[0] "वाईफी नेटवर्क का एसएसआईडी यहां दर्ज करें (%1)।"
-msgstr[1] "जोड़ें %1"
+msgstr[0] "%1 में वाईफाई नेटवर्क का SSID भरा जाएगा"
+msgstr[1] "%1 से कनेक्ट करें"
 
 #: plugins/wifi/OtherNetwork.qml:117
 msgid "Connect to Hidden Network"
@@ -2644,7 +2638,7 @@ msgstr "%1…"
 #: plugins/wifi/certhandler.cpp:193 plugins/wifi/certhandler.cpp:225
 #: plugins/wifi/certhandler.cpp:290 plugins/wifi/certhandler.cpp:319
 msgid "Choose…"
-msgstr "चुने"
+msgstr "चुने…"
 
 #. TRANSLATORS: The first position is the name of
 #. the organization that has issued the certificate.
@@ -2748,7 +2742,7 @@ msgstr "याद रखें पासवर्ड"
 
 #: plugins/wifi/PageComponent.qml:135
 msgid "Connect to hidden network…"
-msgstr "Connect karein gupshudh neta ka netwark"
+msgstr "छिपे हुए नेटवर्क से कनेक्ट …"
 
 #: plugins/wifi/PageComponent.qml:145 plugins/wifi/PreviousNetworks.qml:27
 msgid "Previous networks"
@@ -3051,9 +3045,7 @@ msgstr "संतुलित करना"
 #. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
 #: plugin-strings.generated.js:114
 msgid "example"
-msgstr ""
-"I'm ready to translate. Please go ahead and provide the UI string you'd like "
-"me to translate into Hindi."
+msgstr "उदाहरण"
 
 #. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
 #: plugin-strings.generated.js:116
@@ -3107,9 +3099,7 @@ msgstr "चिह्न"
 #. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
 #: plugin-strings.generated.js:140
 msgid "hotspot"
-msgstr ""
-"ग्लोब (global) में एक विशिष्ट स्थान (spot) है जो इंटरनेट कनेक्शन का स्रोत है, आमतौर पर "
-"इसे एयरपोर्ट या घर में स्थापित किया जाता है।"
+msgstr "हॉटस्पॉट"
 
 #. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
@@ -3487,7 +3477,7 @@ msgstr "यूएसबी"
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:330
 msgid "adb"
-msgstr "ADB = Android Debug Bridge"
+msgstr "adb"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:332
@@ -3497,7 +3487,7 @@ msgstr "मटप"
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:334
 msgid "rndis"
-msgstr "रNDIS"
+msgstr "rndis"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:336
@@ -3512,7 +3502,7 @@ msgstr "नेटवर्क सुरक्षा"
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugin-strings.generated.js:350
 msgid "openvpn"
-msgstr "ओपनवीPN"
+msgstr "openvpn"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
