@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-10-22 15:35+0000\n"
-"PO-Revision-Date: 2025-09-09 12:01+0000\n"
+"PO-Revision-Date: 2026-03-22 12:09+0000\n"
 "Last-Translator: ButterflyOfFire <boffire@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Kabyle <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings/kab/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.14-dev\n"
+"X-Generator: Weblate 5.17-dev\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
 msgid "System Settings"
@@ -103,11 +103,11 @@ msgstr ""
 
 #: plugins/about/PageComponent.qml:184
 msgid "Software:"
-msgstr ""
+msgstr "Aseɣẓan:"
 
 #: plugins/about/PageComponent.qml:196
 msgid "OS"
-msgstr ""
+msgstr "Anagraw n wammud"
 
 #: plugins/about/PageComponent.qml:208
 msgid "Last updated"
@@ -119,7 +119,7 @@ msgstr ""
 #: plugins/security-privacy/PhoneLocking.qml:114
 #: plugins/wifi/NetworkDetails.qml:67
 msgid "Never"
-msgstr ""
+msgstr "Werǧin"
 
 #: plugins/about/PageComponent.qml:218
 msgid "Check for updates"
@@ -155,31 +155,31 @@ msgstr ""
 
 #: plugins/about/Storage.qml:125
 msgid "Videos"
-msgstr ""
+msgstr "Tividyutin"
 
 #: plugins/about/Storage.qml:126
 msgid "Audio"
-msgstr ""
+msgstr "Imesli"
 
 #: plugins/about/Storage.qml:127
 msgid "Pictures"
-msgstr ""
+msgstr "Tiwlafin"
 
 #: plugins/about/Storage.qml:128
 msgid "Documents"
-msgstr ""
+msgstr "Isemliyen"
 
 #: plugins/about/Storage.qml:129
 msgid "Downloads"
-msgstr ""
+msgstr "Isidar"
 
 #: plugins/about/Storage.qml:130
 msgid "Anbox"
-msgstr ""
+msgstr "Anbox"
 
 #: plugins/about/Storage.qml:131
 msgid "Libertine"
-msgstr ""
+msgstr "Libertine"
 
 #: plugins/about/Storage.qml:132
 msgid "Other files"
@@ -332,7 +332,7 @@ msgstr ""
 
 #: plugins/background/MainPage.qml:171
 msgid "Custom"
-msgstr ""
+msgstr "Udmawan"
 
 #: plugins/background/MainPage.qml:231
 msgid "Choose application"
@@ -365,7 +365,7 @@ msgstr "Ih"
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
 #: plugins/battery/PageComponent.qml:35 plugin-strings.generated.js:60
 msgid "Battery"
-msgstr ""
+msgstr "Aẓru"
 
 #. TRANSLATORS: %1 is the number of seconds
 #: plugins/battery/PageComponent.qml:46
@@ -399,7 +399,7 @@ msgstr ""
 #: plugins/battery/PageComponent.qml:108
 #, qt-format
 msgid "%1%"
-msgstr ""
+msgstr "%1%"
 
 #: plugins/battery/PageComponent.qml:187 plugins/battery/PageComponent.qml:189
 msgid "Yesterday"
@@ -479,13 +479,13 @@ msgstr ""
 #: plugins/battery/PageComponent.qml:397 plugins/wifi/PageComponent.qml:28
 #: plugin-strings.generated.js:358
 msgid "Wi-Fi"
-msgstr ""
+msgstr "Wi-Fi"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #: plugins/battery/PageComponent.qml:433 plugins/bluetooth/PageComponent.qml:35
 #: plugins/bluetooth/PageComponent.qml:258 plugin-strings.generated.js:76
 msgid "Bluetooth"
-msgstr ""
+msgstr "Bluetooth"
 
 #: plugins/battery/SleepValues.qml:68
 msgid "Lock the device when it's not in use:"
@@ -556,11 +556,11 @@ msgstr ""
 #: plugins/brightness/WifiDisplays.qml:184 plugins/wifi/AccessPoint.qml:51
 #: plugins/wifi/StandardMenuItem.qml:31
 msgid "Connected"
-msgstr ""
+msgstr "D uqqin"
 
 #: plugins/bluetooth/DevicePage.qml:38 plugins/bluetooth/PageComponent.qml:304
 msgid "Connecting…"
-msgstr ""
+msgstr "Tuqqna…"
 
 #: plugins/bluetooth/DevicePage.qml:39
 msgid "Disconnecting…"
@@ -576,7 +576,7 @@ msgstr "Arussin"
 
 #: plugins/bluetooth/DevicePage.qml:47
 msgid "Computer"
-msgstr ""
+msgstr "Aselkim"
 
 #: plugins/bluetooth/DevicePage.qml:48 plugins/bluetooth/DevicePage.qml:49
 msgid "Phone"
@@ -584,7 +584,7 @@ msgstr "Tiliɣri"
 
 #: plugins/bluetooth/DevicePage.qml:50
 msgid "Modem"
-msgstr ""
+msgstr "Anajkas"
 
 #: plugins/bluetooth/DevicePage.qml:51 src/qml/MainWindow.qml:246
 msgid "Network"
@@ -612,7 +612,7 @@ msgstr ""
 
 #: plugins/bluetooth/DevicePage.qml:57
 msgid "Keyboard"
-msgstr ""
+msgstr "Anasiw"
 
 #: plugins/bluetooth/DevicePage.qml:58
 msgid "Tablet"
@@ -3049,7 +3049,7 @@ msgstr "tutlayt"
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
 #: plugin-strings.generated.js:148 plugin-strings.generated.js:312
 msgid "keyboard"
-msgstr ""
+msgstr "anasiw"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #: plugin-strings.generated.js:150
@@ -3325,7 +3325,7 @@ msgstr ""
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:286
 msgid "code"
-msgstr ""
+msgstr "tangalt"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:288
