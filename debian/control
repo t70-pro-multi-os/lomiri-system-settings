@@ -16,7 +16,7 @@ Build-Depends:
  libaccountsservice-dev,
  libandroid-properties-dev [amd64 arm64 armhf i386] | hello,
  libapt-pkg-dev,
- libclick-0.4-dev,
+ libclick-dev,
  libdeviceinfo-dev,
  libevdev-dev,
  libgeonames-dev,
