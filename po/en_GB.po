@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-10-22 15:35+0000\n"
-"PO-Revision-Date: 2026-03-09 13:09+0000\n"
+"PO-Revision-Date: 2026-04-17 21:00+0000\n"
 "Last-Translator: Andi Chandler <andi@gowling.com>\n"
 "Language-Team: English (United Kingdom) <https://hosted.weblate.org/projects/"
 "lomiri/lomiri-system-settings/en_GB/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.17-dev\n"
+"X-Generator: Weblate 5.17.1-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:42+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -310,10 +310,8 @@ msgid "Background & Appearance"
 msgstr "Background"
 
 #: plugins/background/MainPage.qml:103
-#, fuzzy
-#| msgid "Reset all system settings"
 msgid "Global theme settings:"
-msgstr "Reset all system settings"
+msgstr "Global theme settings:"
 
 #: plugins/background/MainPage.qml:107
 #, fuzzy
@@ -343,10 +341,8 @@ msgid "Enable blur effects"
 msgstr ""
 
 #: plugins/background/MainPage.qml:146
-#, fuzzy
-#| msgid "background"
 msgid "Background image:"
-msgstr "background"
+msgstr "Background image:"
 
 #: plugins/background/MainPage.qml:157
 #, fuzzy
@@ -783,10 +779,8 @@ msgid "Brightness"
 msgstr "Brightness"
 
 #: plugins/brightness/PageComponent.qml:88
-#, fuzzy
-#| msgid "Display brightness"
 msgid "Display brightness:"
-msgstr "Display brightness"
+msgstr "Display brightness:"
 
 #: plugins/brightness/PageComponent.qml:126
 msgid "Adjust automatically"
@@ -797,10 +791,8 @@ msgid "Brightens and dims the display to suit the surroundings."
 msgstr "Brightens and dims the display to suit the surroundings."
 
 #: plugins/brightness/PageComponent.qml:148
-#, fuzzy
-#| msgid "display"
 msgid "Display:"
-msgstr "display"
+msgstr "Display:"
 
 #: plugins/brightness/PageComponent.qml:154
 msgid "External display"
@@ -888,10 +880,9 @@ msgid "Edge drag areas width:"
 msgstr ""
 
 #: plugins/gestures/PageComponent.qml:106
-#, fuzzy, qt-format
-#| msgid "Current layouts:"
+#, qt-format
 msgid "Current value: %1"
-msgstr "Current layouts:"
+msgstr "Current value: %1"
 
 #: plugins/gestures/PageComponent.qml:152
 msgid ""
@@ -916,10 +907,8 @@ msgid "Choose a name"
 msgstr "Choose a name"
 
 #: plugins/hotspot/HotspotSetup.qml:166
-#, fuzzy
-#| msgid "Require a password (recommended):"
 msgid "Require a password (recommended)"
-msgstr "Require a password (recommended):"
+msgstr "Require a password (recommended)"
 
 #: plugins/hotspot/HotspotSetup.qml:197 plugins/wifi/NetworkDetails.qml:87
 #: plugins/wifi/NetworkDetailsBrief.qml:76 plugins/wifi/OtherNetwork.qml:847
@@ -1292,10 +1281,8 @@ msgid "Cell Broadcast Disabled"
 msgstr ""
 
 #: plugins/notifications/CellBroadcast.qml:167
-#, fuzzy
-#| msgid "alerts"
 msgid "Alerts:"
-msgstr "alerts"
+msgstr "Alerts:"
 
 #: plugins/notifications/CellBroadcast.qml:173
 msgid "Receive emergency notifications"
@@ -1814,10 +1801,8 @@ msgid "Encrypt device"
 msgstr "Encryption"
 
 #: plugins/security-privacy/Encryption.qml:223
-#, fuzzy
-#| msgid "Encryption"
 msgid "Encryption is enabled."
-msgstr "Encryption"
+msgstr "Encryption is enabled."
 
 #: plugins/security-privacy/Location.qml:96
 msgid "Let the device detect your location:"
@@ -2013,16 +1998,12 @@ msgid "Swipe (no security)"
 msgstr "Swipe (no security)"
 
 #: plugins/security-privacy/LockSecurity.qml:487
-#, fuzzy
-#| msgid "Passcode"
 msgid "Passcode..."
-msgstr "Passcode"
+msgstr "Passcode..."
 
 #: plugins/security-privacy/LockSecurity.qml:488
-#, fuzzy
-#| msgid "Passphrase"
 msgid "Passphrase..."
-msgstr "Passphrase"
+msgstr "Passphrase..."
 
 #: plugins/security-privacy/LockSecurity.qml:537
 msgid "Biometrics:"
@@ -2348,10 +2329,8 @@ msgid "Other vibrations"
 msgstr "Other vibrations"
 
 #: plugins/sound/SoundSelector.qml:105
-#, fuzzy
-#| msgid "Other sounds:"
 msgid "System sounds"
-msgstr "Other sounds:"
+msgstr "System sounds"
 
 #: plugins/sound/SoundSelector.qml:105
 #, fuzzy
@@ -2707,10 +2686,8 @@ msgid "WPA3 Personal"
 msgstr "Personal"
 
 #: plugins/wifi/OtherNetwork.qml:357
-#, fuzzy
-#| msgid "This network is insecure."
 msgid "This network is insecure!"
-msgstr "This network is insecure."
+msgstr "This network is insecure!"
 
 #: plugins/wifi/OtherNetwork.qml:363
 msgid "Authentication"
@@ -2910,7 +2887,7 @@ msgstr "number"
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:16
 msgid "imei"
-msgstr "IMEI"
+msgstr "imei"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:18
@@ -3495,7 +3472,7 @@ msgstr "SIM"
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:284
 msgid "pin"
-msgstr "PIN"
+msgstr "pin"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:286
@@ -3620,7 +3597,7 @@ msgstr "openvpn"
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
 #: plugin-strings.generated.js:352 plugin-strings.generated.js:374
 msgid "ip"
-msgstr "IP"
+msgstr "ip"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugin-strings.generated.js:356
