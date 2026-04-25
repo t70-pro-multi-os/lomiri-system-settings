@@ -112,6 +112,13 @@ public:
         if (QFile(usrDesktopFilename).exists())
             return usrDesktopFilename;
 
+        /* and location for Snaps */
+        QString snapDesktopFilename(
+            QString("/var/lib/snapd/desktop/applications/%1.desktop").arg(id)
+        );
+        if (QFile(snapDesktopFilename).exists())
+            return snapDesktopFilename;
+
         qWarning() << "No desktop file found for app id: " << id;
         return QString();
     }
