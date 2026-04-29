@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-10-22 15:35+0000\n"
-"PO-Revision-Date: 2026-03-01 03:09+0000\n"
-"Last-Translator: Steve <steve.kueffer.ch@gmail.com>\n"
+"PO-Revision-Date: 2026-05-04 10:09+0000\n"
+"Last-Translator: libermax <libremax@protonmail.com>\n"
 "Language-Team: French <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings/fr/>\n"
 "Language: fr\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.16.1-dev\n"
+"X-Generator: Weblate 5.17.1\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -26,7 +26,7 @@ msgstr "Paramètres du système"
 
 #: lomiri-system-settings.desktop.in:5
 msgid "Preferences;Settings;"
-msgstr "Préférences;Réglages;"
+msgstr "Préférences ; Paramètres ;"
 
 #: lib/LomiriSystemSettingsPrivate/systemimage.cpp:231
 msgid "Can't cancel current request (can't contact service)"
@@ -54,8 +54,8 @@ msgstr ""
 #: plugins/about/DevMode.qml:104
 msgid "You need a passcode or passphrase set to use Developer Mode."
 msgstr ""
-"Vous devez avoir défini un code ou un mot de passe pour utiliser le Mode "
-"Développeur."
+"Vous devez définir un code d'accès ou une phrase secrète pour utiliser le "
+"mode développeur."
 
 #: plugins/about/DevMode.qml:111 plugins/security-privacy/LockSecurity.qml:37
 #: plugins/security-privacy/PhoneLocking.qml:66
@@ -111,7 +111,7 @@ msgstr "%1 libre"
 
 #: plugins/about/PageComponent.qml:184
 msgid "Software:"
-msgstr "Logiciel:"
+msgstr "Logiciel :"
 
 #: plugins/about/PageComponent.qml:196
 msgid "OS"
@@ -135,7 +135,7 @@ msgstr "Vérifier les mises à jour"
 
 #: plugins/about/PageComponent.qml:249
 msgid "Legal:"
-msgstr "Licence:"
+msgstr "Mentions légales :"
 
 #: plugins/about/PageComponent.qml:254 plugins/about/Software.qml:11
 msgid "Software licenses"
@@ -199,7 +199,7 @@ msgstr "Utilisé par les applications"
 
 #: plugins/about/Storage.qml:191
 msgid "Total storage"
-msgstr "Espace total"
+msgstr "Capacité totale de stockage"
 
 #: plugins/about/Storage.qml:215
 msgid "Free space"
@@ -224,7 +224,7 @@ msgstr "Détails de la version du système d'exploitation"
 
 #: plugins/about/Version.qml:60
 msgid "OS update channel"
-msgstr "Canal de mise à jour de l'OS"
+msgstr "Canal de mise à jour du système d'exploitation"
 
 #: plugins/about/Version.qml:67
 msgid "OS build number"
@@ -236,7 +236,7 @@ msgstr "Noyau"
 
 #: plugins/about/Version.qml:80
 msgid "Build ABI"
-msgstr "Construire ABI"
+msgstr "Version d'ABI"
 
 #: plugins/about/Version.qml:86
 msgid "UBports Image part"
@@ -307,7 +307,7 @@ msgstr "Apparence & Arrière-plan"
 
 #: plugins/background/MainPage.qml:103
 msgid "Global theme settings:"
-msgstr "Réglages globaux du thème:"
+msgstr "Paramètres généraux du thème :"
 
 #: plugins/background/MainPage.qml:107
 msgid "Enable dark mode for the environment"
@@ -321,12 +321,12 @@ msgstr "Activer le mode sombre pour les applications"
 msgid ""
 "Note: You may have to restart the applications for the change to take effect."
 msgstr ""
-"Remarque: il se peut que vous deviez redémarrer les applications pour que "
+"Remarque : il se peut que vous deviez redémarrer les applications pour que "
 "les modifications soient prises en compte."
 
 #: plugins/background/MainPage.qml:133
 msgid "Visual effects:"
-msgstr "Effets spéciaux:"
+msgstr "Effets visuels :"
 
 #: plugins/background/MainPage.qml:137
 msgid "Enable blur effects"
@@ -334,7 +334,7 @@ msgstr "Activer l'effet de flou"
 
 #: plugins/background/MainPage.qml:146
 msgid "Background image:"
-msgstr "Image d'arrière-plan:"
+msgstr "Image d'arrière-plan :"
 
 #: plugins/background/MainPage.qml:157
 msgid "System art"
@@ -346,7 +346,7 @@ msgstr "Personnalisé"
 
 #: plugins/background/MainPage.qml:231
 msgid "Choose application"
-msgstr "Choisissez une application"
+msgstr "Choisisser une application"
 
 #: plugins/background/Preview.qml:54
 msgid "Preview"
@@ -365,7 +365,7 @@ msgstr "Impossible"
 #: plugins/background/WallpaperGrid.qml:267
 msgid "The currently active background image cannot be deleted!"
 msgstr ""
-"L'image d'arrière-plan actuellement utilisée ne peut pas être supprimée!"
+"L'image d'arrière-plan actuellement utilisée ne peut pas être supprimée !"
 
 #: plugins/background/WallpaperGrid.qml:270
 #: plugins/brightness/WifiDisplaysAlert.qml:38
@@ -434,7 +434,7 @@ msgstr "Complètement chargée"
 
 #: plugins/battery/PageComponent.qml:301
 msgid "Show battery percentage in indicator"
-msgstr "Affichage du pourcentage de la batterie dans l'indicateur"
+msgstr "Afficher le pourcentage de la batterie dans l'indicateur"
 
 #: plugins/battery/PageComponent.qml:313
 msgid "Show charging information on lock screen"
@@ -697,7 +697,7 @@ msgstr "Force du signal"
 
 #: plugins/bluetooth/DevicePage.qml:137
 msgid "Connect automatically when detected:"
-msgstr "Connecter automatiquement si detecté :"
+msgstr "Connecter automatiquement dès que détecté :"
 
 #: plugins/bluetooth/DevicePage.qml:154
 msgid "Disconnect"
@@ -705,7 +705,7 @@ msgstr "Déconnecter"
 
 #: plugins/bluetooth/DevicePage.qml:154 plugins/wifi/OtherNetwork.qml:931
 msgid "Connect"
-msgstr "Se connecter"
+msgstr "Connecter"
 
 #: plugins/bluetooth/DevicePage.qml:176
 msgid "Forget this device"
@@ -722,11 +722,11 @@ msgstr ""
 
 #: plugins/bluetooth/PageComponent.qml:275
 msgid "Discoverable"
-msgstr "Découvrable"
+msgstr "Détectable"
 
 #: plugins/bluetooth/PageComponent.qml:275
 msgid "Not discoverable"
-msgstr "Non découvrable"
+msgstr "Non détectable"
 
 #: plugins/bluetooth/PageComponent.qml:283
 msgid "Paired devices:"
@@ -824,7 +824,7 @@ msgstr "Utiliser un autre écran :"
 
 #: plugins/brightness/WifiDisplays.qml:158
 msgid "Choose a display:"
-msgstr "Choisissez un écran :"
+msgstr "Choisir un écran :"
 
 #: plugins/brightness/WifiDisplaysAlert.qml:32
 #, qt-format
@@ -860,7 +860,7 @@ msgstr "Appuyez deux fois n'importe où sur l'écran pour réveiller l'appareil.
 
 #: plugins/gestures/PageComponent.qml:92
 msgid "Edge drag areas width:"
-msgstr "Largeur des zones de glissements :"
+msgstr "Largeur des zones de glissement sur les bords :"
 
 #: plugins/gestures/PageComponent.qml:106
 #, qt-format
@@ -889,7 +889,7 @@ msgstr "Nom du point d'accès"
 
 #: plugins/hotspot/HotspotSetup.qml:146
 msgid "Choose a name"
-msgstr "Choisissez un nom"
+msgstr "Choisir un nom"
 
 #: plugins/hotspot/HotspotSetup.qml:166
 msgid "Require a password (recommended)"
@@ -902,7 +902,7 @@ msgstr "Afficher le mot de passe"
 
 #: plugins/hotspot/HotspotSetup.qml:219
 msgid "Starting the hotspot will turn on Wi-Fi."
-msgstr "Le démarrage du point d'accès allumera le Wi-Fi."
+msgstr "Le démarrage du point d'accès activera le Wi-Fi."
 
 #: plugins/hotspot/HotspotSetup.qml:249
 #: plugins/security-privacy/LockSecurity.qml:383
@@ -926,7 +926,7 @@ msgid ""
 "Wi-Fi. Normal data charges apply."
 msgstr ""
 "Lorsque le point d'accès est activé, les autres appareils peuvent utiliser "
-"votre connexion de données cellulaire grâce au Wi-Fi. Les frais de données "
+"votre connexion de données cellulaire via le Wi-Fi. Les frais de données "
 "normaux s'appliquent."
 
 #: plugins/hotspot/PageComponent.qml:115
@@ -935,7 +935,7 @@ msgid ""
 "Normal data charges apply."
 msgstr ""
 "Les autres appareils peuvent utiliser votre connexion de données cellulaire "
-"grâce au Wi-Fi. Les frais de données normaux s'appliquent."
+"via le Wi-Fi. Les frais de données normaux s'appliquent."
 
 #: plugins/hotspot/PageComponent.qml:124
 msgid "Change Password/Setup…"
@@ -947,11 +947,11 @@ msgstr "Paramétrer le point d'accès…"
 
 #: plugins/hotspot/PageComponent.qml:156
 msgid "In order to create a hotspot, you need to turn Wi-Fi on."
-msgstr "Afin de créer un point d'accès, vous devez allumer le Wi-Fi."
+msgstr "Afin de créer un point d'accès, vous devez activer le Wi-Fi."
 
 #: plugins/hotspot/PageComponent.qml:160
 msgid "Turn on Wi-Fi"
-msgstr "Allumer le Wi-Fi"
+msgstr "Activer le Wi-Fi"
 
 #: plugins/language/DisplayLanguage.qml:51
 msgid "Display language"
@@ -970,15 +970,15 @@ msgstr "Confirmer"
 #: plugins/language/KeyboardLayouts.qml:29
 #: plugins/language/PageComponent.qml:170
 msgid "Keyboard layouts"
-msgstr "Agencements du clavier"
+msgstr "Dispositions de clavier"
 
 #: plugins/language/KeyboardLayouts.qml:49
 msgid "Current layouts:"
-msgstr "Agencements actuels :"
+msgstr "Dispositions actuelles :"
 
 #: plugins/language/KeyboardLayouts.qml:49
 msgid "All layouts available:"
-msgstr "Tous les agencements disponibles :"
+msgstr "Tous les dispositions disponibles :"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #: plugins/language/PageComponent.qml:37 plugin-strings.generated.js:144
@@ -1015,15 +1015,15 @@ msgstr "Suru Black"
 
 #: plugins/language/PageComponent.qml:194
 msgid "Just White"
-msgstr "Juste Blanc"
+msgstr "Tout Blanc"
 
 #: plugins/language/PageComponent.qml:195
 msgid "Just Black"
-msgstr "Juste Noir"
+msgstr "Tout Noir"
 
 #: plugins/language/PageComponent.qml:196
 msgid "Just Grey"
-msgstr "Juste Gris"
+msgstr "Tout Gris"
 
 #: plugins/language/PageComponent.qml:197
 msgid "Bordered White"
@@ -1061,7 +1061,7 @@ msgstr "Suggestion de mots"
 
 #: plugins/language/PageComponent.qml:261
 msgid "Auto capitalization"
-msgstr "Majuscules automatiques"
+msgstr "Majuscule automatique"
 
 #: plugins/language/PageComponent.qml:272
 msgid "Turns on Shift to capitalize the first letter of each sentence."
@@ -1099,7 +1099,7 @@ msgstr "Clavier physique"
 
 #: plugins/language/PageHardwareKeyboard.qml:63
 msgid "Layouts and other sources"
-msgstr "Agencements et autres sources"
+msgstr "Dispositions et autres sources"
 
 #: plugins/language/RebootNecessary.qml:34
 msgid "The device needs to restart for changes to take effect."
@@ -1111,7 +1111,8 @@ msgstr "Redémarrer maintenant"
 
 #: plugins/language/SpellChecking.qml:64
 msgid "Current spelling languages:"
-msgstr "Langues d'orthographe actuelles :"
+msgstr ""
+"Langues actuellement prises en charge pour la correction orthographique :"
 
 #: plugins/language/SpellChecking.qml:65
 msgid "All languages available:"
@@ -1190,7 +1191,7 @@ msgstr "Ignorer le pavé tactile quand :"
 
 #: plugins/mouse/Connected.qml:432
 msgid "Typing"
-msgstr "Une saisie est effectuée"
+msgstr "Saisie"
 
 #: plugins/mouse/Connected.qml:446
 msgid "A mouse is connected"
@@ -1202,7 +1203,7 @@ msgid ""
 "Bluetooth device isn’t detected, make sure it is turned on and its batteries "
 "are charged."
 msgstr ""
-"Branchez une souris ou un pavé tactile via un port USB ou utilisez un "
+"Brancher une souris ou un pavé tactile via un port USB ou utiliser un "
 "appareil Bluetooth. Si un appareil Bluetooth n'est pas détecté, assurez-vous "
 "qu'il est allumé et que sa batterie est chargée."
 
@@ -1274,7 +1275,7 @@ msgstr "Recevoir les notifications d'urgence"
 
 #: plugins/notifications/CellBroadcast.qml:186
 msgid "Extreme threats"
-msgstr "Menaces graves"
+msgstr "Menaces extrêmes"
 
 #: plugins/notifications/CellBroadcast.qml:187
 msgid "Extreme threats to life and property"
@@ -1282,7 +1283,7 @@ msgstr "Menaces extrêmes pour la vie et les biens"
 
 #: plugins/notifications/CellBroadcast.qml:200
 msgid "Severe threats"
-msgstr "Menaces sévères"
+msgstr "Menaces graves"
 
 #: plugins/notifications/CellBroadcast.qml:201
 msgid "Severe threats to life and property"
@@ -1310,7 +1311,7 @@ msgstr "Tests"
 
 #: plugins/notifications/CellBroadcast.qml:243
 msgid "Tests alerts"
-msgstr "Alertes tests"
+msgstr "Alertes de test"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugins/notifications/ClickAppNotifications.qml:62
@@ -1349,7 +1350,7 @@ msgstr "Son"
 
 #: plugins/notifications/ClickAppsSoundsNotify.qml:44
 msgid "Apps that notify with sound:"
-msgstr "Applications qui signalent les notifications par un son :"
+msgstr "Applications qui émettent une notification sonore :"
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:30
 msgid "Vibration"
@@ -1390,7 +1391,7 @@ msgstr "Applications utilisant une notification sonore"
 
 #: plugins/notifications/PageComponent.qml:155
 msgid "Apps that notify with vibration"
-msgstr "Applications signalant une notification par une vibration"
+msgstr "Applications utilisant une notification par vibration"
 
 #: plugins/notifications/PageComponent.qml:210
 msgid "No notifications"
@@ -1407,7 +1408,7 @@ msgstr "Ajouter une imprimante"
 
 #: plugins/printing/AddPrinter.qml:65
 msgid "Enter URI"
-msgstr "Saisissez l'URI"
+msgstr "Saisir l'URI"
 
 #: plugins/printing/AddPrinter.qml:78
 msgid "Devices"
@@ -1419,7 +1420,7 @@ msgstr "Aucun périphérique trouvé."
 
 #: plugins/printing/AddPrinterDetails.qml:37
 msgid "Describe printer"
-msgstr "Décrivez l'imprimante"
+msgstr "Décrire l'imprimante"
 
 #: plugins/printing/AddPrinterDetails.qml:137
 msgid "Connection"
@@ -1427,7 +1428,7 @@ msgstr "Connexion"
 
 #: plugins/printing/AddPrinterDetails.qml:139
 msgid "Choose a connection"
-msgstr "Choisissez une connexion"
+msgstr "Choisir une connexion"
 
 #: plugins/printing/AddPrinterDetails.qml:165
 msgid "Printer name"
@@ -1594,7 +1595,7 @@ msgstr "%1 — %2"
 
 #: plugins/printing/printer-sub-pages/Status.qml:43
 msgid "No messages"
-msgstr "Pas de messages"
+msgstr "Pas de message"
 
 #: plugins/printing/printer-sub-pages/Status.qml:48
 msgid "Jobs"
@@ -1610,7 +1611,7 @@ msgstr "Modèle"
 
 #: plugins/printing/printer-sub-pages/Status.qml:85
 msgid "Local Raw Printer"
-msgstr "Imprimante locale brute"
+msgstr "Imprimante locale en mode RAW"
 
 #: plugins/printing/printer-sub-pages/Status.qml:88
 msgid "Print test page"
@@ -1749,11 +1750,11 @@ msgstr "Chiffrement en cours, veuillez ne pas fermer cette fenêtre."
 
 #: plugins/security-privacy/Encryption.qml:100
 msgid "Please enter your PIN or password to continue"
-msgstr "Veuillez saisir votre code NIP ou votre mot de passe pour continuer"
+msgstr "Veuillez saisir votre code PIN ou votre mot de passe pour continuer"
 
 #: plugins/security-privacy/Encryption.qml:124
 msgid "PIN or password"
-msgstr "NIP ou mot de passe"
+msgstr "Code PIN ou mot de passe"
 
 #: plugins/security-privacy/Encryption.qml:182
 msgid "About encryption on your device:"
@@ -1903,7 +1904,7 @@ msgstr "Aucune demandée"
 #: plugins/security-privacy/LockSecurity.qml:136
 #: plugins/security-privacy/LockSecurity.qml:515
 msgid "Change passcode…"
-msgstr "Modifier le code…"
+msgstr "Modifier le code d'accès…"
 
 #: plugins/security-privacy/LockSecurity.qml:138
 #: plugins/security-privacy/LockSecurity.qml:516
@@ -1916,7 +1917,7 @@ msgstr "Passer en verrouillage par glissement"
 
 #: plugins/security-privacy/LockSecurity.qml:147
 msgid "Switch to passcode"
-msgstr "Basculer sur le code"
+msgstr "Basculer sur le code d'accès"
 
 #: plugins/security-privacy/LockSecurity.qml:149
 msgid "Switch to passphrase"
@@ -1924,7 +1925,7 @@ msgstr "Verrouiller par mot de passe"
 
 #: plugins/security-privacy/LockSecurity.qml:158
 msgid "Existing passcode"
-msgstr "Code existant"
+msgstr "Code d'accès actuel"
 
 #: plugins/security-privacy/LockSecurity.qml:160
 msgid "Existing passphrase"
@@ -1932,27 +1933,27 @@ msgstr "Mot de passe actuel"
 
 #: plugins/security-privacy/LockSecurity.qml:230
 msgid "Choose passcode"
-msgstr "Choisir un code"
+msgstr "Choisir un code d'accès"
 
 #: plugins/security-privacy/LockSecurity.qml:232
 msgid "Choose passphrase"
-msgstr "Choisissez votre mot de passe"
+msgstr "Choisir un mot de passe"
 
 #: plugins/security-privacy/LockSecurity.qml:290
 msgid "Confirm passcode"
-msgstr "Confirmer le code"
+msgstr "Confirmer le code d'accès"
 
 #: plugins/security-privacy/LockSecurity.qml:292
 msgid "Confirm passphrase"
-msgstr "Confirmez votre mot de passe"
+msgstr "Confirmer votre mot de passe"
 
 #: plugins/security-privacy/LockSecurity.qml:347
 msgid "Those passcodes don't match. Try again."
-msgstr "Ces codes ne correspondent pas. Réessayez."
+msgstr "Ces codes d'accès ne correspondent pas. Essayer de nouveau."
 
 #: plugins/security-privacy/LockSecurity.qml:350
 msgid "Those passphrases don't match. Try again."
-msgstr "Ces phrases secrètes ne correspondent pas. Veuillez réessayer."
+msgstr "Ces mots de passe ne correspondent pas. Essayer de nouveau."
 
 #: plugins/security-privacy/LockSecurity.qml:380
 msgid "Unset"
@@ -1972,7 +1973,7 @@ msgstr "Code d'accès..."
 
 #: plugins/security-privacy/LockSecurity.qml:488
 msgid "Passphrase..."
-msgstr "Phrase secrète..."
+msgstr "Un mot de passe..."
 
 #: plugins/security-privacy/LockSecurity.qml:537
 msgid "Biometrics:"
@@ -2045,11 +2046,11 @@ msgstr "Messages sur l'écran d'accueil"
 
 #: plugins/security-privacy/PhoneLocking.qml:61
 msgid "Passcode"
-msgstr "Code"
+msgstr "Code d'accès"
 
 #: plugins/security-privacy/PhoneLocking.qml:62
 msgid "Passphrase"
-msgstr "Phrase secrète"
+msgstr "Mot de passe"
 
 #: plugins/security-privacy/PhoneLocking.qml:127
 msgid "Sleep locks immediately"
@@ -2088,7 +2089,7 @@ msgstr "Code d'accès à chiffres"
 
 #: plugins/security-privacy/PincodePrompts.qml:29
 msgid "edit"
-msgstr "Éditer"
+msgstr "modifier"
 
 #: plugins/security-privacy/PincodePrompts.qml:55
 msgid "Keyboard prompt"
@@ -2104,15 +2105,15 @@ msgstr "Motif circulaire"
 
 #: plugins/security-privacy/PincodePrompts.qml:56
 msgid "Click or swipe on digits to unlock"
-msgstr "Cliquez ou glissez sur les chiffres pour déverrouiller"
+msgstr "Cliquer ou glisser sur les chiffres pour déverrouiller"
 
 #: plugins/security-privacy/PincodePrompts.qml:78
 msgid "Select pin code prompt:"
-msgstr "Sélectionnez l'invite de code pin:"
+msgstr "Sélectionner l'invite de code pin :"
 
 #: plugins/security-privacy/SimPin.qml:47
 msgid "Change SIM PIN"
-msgstr "Modifier le code PIN"
+msgstr "Modifier le code PIN de la carte SIM"
 
 #: plugins/security-privacy/SimPin.qml:52
 #: plugins/security-privacy/SimPin.qml:218
@@ -2151,15 +2152,15 @@ msgstr "Confirmez le nouveau code PIN :"
 
 #: plugins/security-privacy/SimPin.qml:167
 msgid "PINs don't match. Try again."
-msgstr "Les codes PIN ne correspondent pas. Réessayez."
+msgstr "Les codes PIN ne correspondent pas. Essayer de nouveau."
 
 #: plugins/security-privacy/SimPin.qml:212
 msgid "Enter SIM PIN"
-msgstr "Saisissez le code PIN de la carte SIM"
+msgstr "Saisir le code PIN de la carte SIM"
 
 #: plugins/security-privacy/SimPin.qml:213
 msgid "Enter Previous SIM PIN"
-msgstr "Saisissez le code PIN précédent de la carte SIM"
+msgstr "Saisir le code PIN précédent de la carte SIM"
 
 #: plugins/security-privacy/SimPin.qml:333
 msgid "Unlock"
@@ -2175,7 +2176,7 @@ msgstr "Déverrouillé"
 
 #: plugins/security-privacy/SimPin.qml:415
 msgid "Change PIN…"
-msgstr "Changement de code PIN…"
+msgstr "Changer de code PIN…"
 
 #: plugins/security-privacy/SimPin.qml:426
 msgid "Locked"
@@ -2202,15 +2203,15 @@ msgstr ""
 
 #: plugins/security-privacy/here-terms.qml:24
 msgid "Nokia HERE"
-msgstr "Nokia ICI"
+msgstr "Nokia HERE"
 
 #: plugins/security-privacy/securityprivacy.cpp:419
 msgid "Incorrect passcode. Try again."
-msgstr "Code incorrect. Réessayez."
+msgstr "Code d'accès incorrect. Essayer de nouveau."
 
 #: plugins/security-privacy/securityprivacy.cpp:421
 msgid "Incorrect passphrase. Try again."
-msgstr "Mot de passe incorrect. Réessayez."
+msgstr "Mot de passe incorrect. Essayer de nouveau."
 
 #: plugins/security-privacy/securityprivacy.cpp:424
 msgid "Could not set security mode"
@@ -2262,15 +2263,15 @@ msgstr "Messages :"
 
 #: plugins/sound/PageComponent.qml:247 plugins/sound/PageComponent.qml:254
 msgid "Message sound"
-msgstr "Alerte sonore"
+msgstr "Son de notification de message"
 
 #: plugins/sound/PageComponent.qml:279
 msgid "Vibrate with message sound"
-msgstr "Vibrer avec une alerte sonore"
+msgstr "Vibrer en plus de la notification sonore de message"
 
 #: plugins/sound/PageComponent.qml:298
 msgid "Calendar reminder sound:"
-msgstr "Sonnerie de rappel du calendrier :"
+msgstr "Son de rappel du calendrier :"
 
 #: plugins/sound/PageComponent.qml:305 plugins/sound/PageComponent.qml:312
 msgid "Calendar sound"
@@ -2324,7 +2325,7 @@ msgstr "Manuellement"
 
 #: plugins/time-date/ChooseTimeZone.qml:137
 msgid "Enter your current location."
-msgstr "Entrez votre position actuelle."
+msgstr "Entrer votre position actuelle."
 
 #: plugins/time-date/ChooseTimeZone.qml:138
 msgid "No matching place"
@@ -2345,7 +2346,7 @@ msgstr "Définir la date et l'heure :"
 
 #: plugins/time-date/PageComponent.qml:143
 msgid "Show in indicator:"
-msgstr "Affichage dans l'indicateur:"
+msgstr "Afficher dans l'indicateur :"
 
 #: plugins/time-date/PageComponent.qml:149
 msgid "Calendar"
@@ -2382,7 +2383,7 @@ msgstr "USB"
 
 #: plugins/usb/PageComponent.qml:30
 msgid "Use USB for:"
-msgstr "Utiliser USB pour :"
+msgstr "Utiliser l'USB pour :"
 
 #: plugins/usb/PageComponent.qml:34
 msgid "Charging only"
@@ -2474,11 +2475,11 @@ msgstr "La configuration IP n'est plus valide"
 
 #: plugins/wifi/Common.qml:50
 msgid "Your authentication details were incorrect"
-msgstr "Vos détails d'authentification étaient incorrects"
+msgstr "Vos données d'authentification étaient incorrects"
 
 #: plugins/wifi/Common.qml:52
 msgid "802.1X supplicant disconnected"
-msgstr "Le demandeur 802.1X est déconnecté"
+msgstr "Le demandeur (supplicant) 802.1X est déconnecté"
 
 #: plugins/wifi/Common.qml:54
 msgid "802.1X supplicant configuration failed"
@@ -2818,7 +2819,7 @@ msgstr "système"
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #: plugin-strings.generated.js:8 plugin-strings.generated.js:84
 msgid "device"
-msgstr "périphérique"
+msgstr "appareil"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:10
@@ -2996,12 +2997,12 @@ msgstr "écouteurs"
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #: plugin-strings.generated.js:82
 msgid "pair"
-msgstr "paire"
+msgstr "apparier"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #: plugin-strings.generated.js:86
 msgid "discover"
-msgstr "découverte"
+msgstr "découvrir"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #: plugin-strings.generated.js:88
@@ -3174,7 +3175,7 @@ msgstr "ponctuation"
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #: plugin-strings.generated.js:162
 msgid "layout"
-msgstr "agencement"
+msgstr "disposition"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #: plugin-strings.generated.js:166
@@ -3214,7 +3215,7 @@ msgstr "toucher"
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
 #: plugin-strings.generated.js:186
 msgid "click"
-msgstr "click"
+msgstr "clicquer"
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
 #: plugin-strings.generated.js:188
@@ -3335,7 +3336,7 @@ msgstr "ppd"
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:248
 msgid "collate"
-msgstr "compiler"
+msgstr "assembler"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:250
