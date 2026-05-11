@@ -154,7 +154,13 @@ ItemPage {
             SettingsListItems.SingleValueProgression {
                 id: encryptionItem
                 objectName: "encryptionItem"
-                text: i18n.tr("Encryption (Experimental)")
+                text: {
+                    // Keep fscrypt v1 in experimental state until commonly encountered issues
+                    // are worked out, specifically the inability to log in after some boot attempts.
+                    if (securityPrivacy.usesV1EncryptionPolicies())
+                        return i18n.tr("Encryption (Experimental)");
+                    return i18n.tr("Encryption");
+                }
                 value: securityPrivacy.encryptionIsSetUp() ? i18n.tr("On") : i18n.tr("Off")
                 onClicked: pageStack.addPageToNextColumn(root, Qt.resolvedUrl("Encryption.qml"))
                 visible: securityPrivacy.supportsFileSystemEncryption()

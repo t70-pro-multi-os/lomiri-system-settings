@@ -30,7 +30,7 @@ import Lomiri.SystemSettings.SecurityPrivacy 1.0
 
 ItemPage {
     id: encryptionPage
-    title: i18n.tr("Encryption (Experimental)")
+    title: usesV1Policies ? i18n.tr("Encryption (Experimental)") : i18n.tr("Encryption")
     flickable: scrollWidget
 
     LomiriSecurityPrivacyPanel {
