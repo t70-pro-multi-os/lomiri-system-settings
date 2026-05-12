@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-10-22 15:35+0000\n"
-"PO-Revision-Date: 2025-03-04 21:04+0000\n"
-"Last-Translator: Viral <zahannsr@outlook.com>\n"
+"PO-Revision-Date: 2026-05-18 15:11+0000\n"
+"Last-Translator: \"Roker2 (Dmitry Minko)\" <dimaminko2000@gmail.com>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings/ru/>\n"
 "Language: ru\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 5.10.3-dev\n"
+"X-Generator: Weblate 2026.6.dev0\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -162,7 +162,7 @@ msgstr "Используется системой"
 
 #: plugins/about/Storage.qml:125
 msgid "Videos"
-msgstr "Видеозаписи"
+msgstr "Видео"
 
 #: plugins/about/Storage.qml:126
 msgid "Audio"
