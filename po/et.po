@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-27 11:43+0000\n"
-"PO-Revision-Date: 2026-05-18 15:11+0000\n"
+"PO-Revision-Date: 2026-05-28 09:51+0000\n"
 "Last-Translator: Priit Jõerüüt <jrthwlate@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Estonian <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings/et/>\n"
@@ -867,11 +867,11 @@ msgstr ""
 
 #: plugins/gestures/PageComponent.qml:162
 msgid "Screenshot editor"
-msgstr ""
+msgstr "Ekraanitõmmiste muutmine"
 
 #: plugins/gestures/PageComponent.qml:181
 msgid "Allow editing screenshots when pressing Vol+ & Vol-."
-msgstr ""
+msgstr "Luba muuta ekraanitõmmiseid Vol+ ja Vol- nuppudega."
 
 #: plugins/hotspot/HotspotSetup.qml:61
 msgid "Change Hotspot Setup"
@@ -2177,11 +2177,11 @@ msgstr "Turvarežiimi määratlemine ei õnnestunud"
 
 #: plugins/security-privacy/securityprivacy.cpp:395
 msgid "Could not set security display hint"
-msgstr ""
+msgstr "Turvavihje seadistamine ei õnnestunud"
 
 #: plugins/security-privacy/securityprivacy.cpp:409
 msgid "Authentication token manipulation error"
-msgstr ""
+msgstr "Autentimise tunnusloa käsitlemise viga"
 
 #: plugins/sound/PageComponent.qml:95
 msgid "Silent Mode"
@@ -2727,10 +2727,8 @@ msgid "Remember password"
 msgstr "Jäta salasõna meelde"
 
 #: plugins/wifi/PageComponent.qml:75
-#, fuzzy
-#| msgid "General settings"
 msgid "Advanced settings"
-msgstr "Üldised seadistused"
+msgstr "Seadistused oskuskasutajale"
 
 #: plugins/wifi/PageComponent.qml:157
 msgid "Connect to hidden network…"
