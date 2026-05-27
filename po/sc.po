@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-10-22 15:35+0000\n"
+"POT-Creation-Date: 2026-05-27 11:43+0000\n"
 "PO-Revision-Date: 2020-10-26 22:41+0000\n"
 "Last-Translator: Adria <adriamartinmor@gmail.com>\n"
 "Language-Team: Sardinian <https://translate.ubports.com/projects/ubports/"
@@ -59,8 +59,7 @@ msgstr ""
 "Tocat a istabilire unu còdighe de atzessu o una crae pro impreare sa "
 "modalidade de isvilupu."
 
-#: plugins/about/DevMode.qml:111 plugins/security-privacy/LockSecurity.qml:37
-#: plugins/security-privacy/PhoneLocking.qml:66
+#: plugins/about/DevMode.qml:111 plugins/security-privacy/LockSecurity.qml:36
 msgid "Lock security"
 msgstr "Blocu de seguresa"
 
@@ -127,8 +126,8 @@ msgstr "Ùrtima atualizatzione"
 
 #: plugins/about/PageComponent.qml:210 plugins/battery/PageComponent.qml:351
 #: plugins/battery/PageComponent.qml:369 plugins/battery/SleepValues.qml:116
-#: plugins/security-privacy/PhoneLocking.qml:96
-#: plugins/security-privacy/PhoneLocking.qml:114
+#: plugins/security-privacy/PhoneLocking.qml:121
+#: plugins/security-privacy/PhoneLocking.qml:139
 #: plugins/wifi/NetworkDetails.qml:67
 msgid "Never"
 msgstr "Mai"
@@ -281,7 +280,7 @@ msgstr "Tìtulu disconnottu"
 #: plugins/language/RebootNecessary.qml:48 plugins/printing/AddPrinter.qml:41
 #: plugins/reset/EraseEverything.qml:55 plugins/reset/ResetAllSettings.qml:39
 #: plugins/reset/ResetLauncherHome.qml:56
-#: plugins/security-privacy/LockSecurity.qml:364
+#: plugins/security-privacy/LockSecurity.qml:342
 #: plugins/security-privacy/SimPin.qml:178
 #: plugins/security-privacy/SimPin.qml:317 plugins/time-date/TimePicker.qml:76
 #: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:915
@@ -377,7 +376,7 @@ msgid "Preview"
 msgstr "Pre-visualizatzione"
 
 #: plugins/background/Preview.qml:58
-#: plugins/security-privacy/LockSecurity.qml:385
+#: plugins/security-privacy/LockSecurity.qml:363
 #: plugins/time-date/TimePicker.qml:85
 msgid "Set"
 msgstr "Cunfigura"
@@ -472,18 +471,18 @@ msgid "Display brightness"
 msgstr "Lugore de s'ischermu"
 
 #: plugins/battery/PageComponent.qml:346
-#: plugins/security-privacy/PhoneLocking.qml:90
+#: plugins/security-privacy/PhoneLocking.qml:115
 msgid "Lock when idle"
 msgstr "Bloca cando est inativu"
 
 #: plugins/battery/PageComponent.qml:346
-#: plugins/security-privacy/PhoneLocking.qml:91
+#: plugins/security-privacy/PhoneLocking.qml:116
 msgid "Sleep when idle"
 msgstr "Suspende cando est inativu"
 
 #. TRANSLATORS: %1 is the number of seconds
 #: plugins/battery/PageComponent.qml:354
-#: plugins/security-privacy/PhoneLocking.qml:99
+#: plugins/security-privacy/PhoneLocking.qml:124
 #, qt-format
 msgid "After %1 second"
 msgid_plural "After %1 seconds"
@@ -496,8 +495,8 @@ msgstr[1] "A pustis de %1 segundos"
 #: plugins/battery/SleepValues.qml:93 plugins/battery/SleepValues.qml:97
 #: plugins/battery/SleepValues.qml:101 plugins/battery/SleepValues.qml:105
 #: plugins/battery/SleepValues.qml:109 plugins/battery/SleepValues.qml:113
-#: plugins/security-privacy/PhoneLocking.qml:103
-#: plugins/security-privacy/PhoneLocking.qml:111
+#: plugins/security-privacy/PhoneLocking.qml:128
+#: plugins/security-privacy/PhoneLocking.qml:136
 #, qt-format
 msgid "After %1 minute"
 msgid_plural "After %1 minutes"
@@ -909,6 +908,14 @@ msgid ""
 "wider. The default value is 2."
 msgstr ""
 
+#: plugins/gestures/PageComponent.qml:162
+msgid "Screenshot editor"
+msgstr ""
+
+#: plugins/gestures/PageComponent.qml:181
+msgid "Allow editing screenshots when pressing Vol+ & Vol-."
+msgstr ""
+
 #: plugins/hotspot/HotspotSetup.qml:61
 msgid "Change Hotspot Setup"
 msgstr "Muda sa cunfiguratzione de su puntu de atzessu Wi-Fi"
@@ -941,7 +948,7 @@ msgid "Starting the hotspot will turn on Wi-Fi."
 msgstr "S'ativatzione de su puntu de atzessu at a allumare su Wi-Fi."
 
 #: plugins/hotspot/HotspotSetup.qml:249
-#: plugins/security-privacy/LockSecurity.qml:383
+#: plugins/security-privacy/LockSecurity.qml:361
 #: plugins/security-privacy/SimPin.qml:186
 msgid "Change"
 msgstr "Muda"
@@ -1449,7 +1456,7 @@ msgid "Bubbles"
 msgstr "Bussicas"
 
 #: plugins/printing/AddPrinter.qml:34 plugins/printing/AddPrinterDetails.qml:54
-#: plugins/printing/PageComponent.qml:38
+#: plugins/printing/PageComponent.qml:39
 msgid "Add printer"
 msgstr "Agiunghe imprentadora"
 
@@ -1495,7 +1502,7 @@ msgstr "Optzionale"
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
 #: plugins/security-privacy/Location.qml:34
-#: plugins/security-privacy/PageComponent.qml:203
+#: plugins/security-privacy/PageComponent.qml:199
 msgid "Location"
 msgstr "Positzione"
 
@@ -1524,36 +1531,36 @@ msgid "PPD file"
 msgstr "Archìviu PPD"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
-#: plugins/printing/PageComponent.qml:32 plugin-strings.generated.js:236
+#: plugins/printing/PageComponent.qml:33 plugin-strings.generated.js:236
 msgid "Printing"
 msgstr "Imprentende"
 
-#: plugins/printing/PageComponent.qml:45
+#: plugins/printing/PageComponent.qml:46
 msgid "Manager Printer Jobs"
 msgstr "Gestore de is tareas de s'imprentadora"
 
-#: plugins/printing/PageComponent.qml:106
+#: plugins/printing/PageComponent.qml:139
 msgid "Default printer"
 msgstr "Imprentadora predefinida"
 
-#: plugins/printing/PageComponent.qml:107
+#: plugins/printing/PageComponent.qml:140
 msgid "Configured printers"
 msgstr "Imprentadoras cunfiguradas"
 
-#: plugins/printing/PageComponent.qml:115
+#: plugins/printing/PageComponent.qml:148
 msgid "Discovered printers"
 msgstr "Imprentadoras agatadas"
 
-#: plugins/printing/PageComponent.qml:136
+#: plugins/printing/PageComponent.qml:169
 msgid "Delete"
 msgstr "Cantzella"
 
-#: plugins/printing/PageComponent.qml:149
+#: plugins/printing/PageComponent.qml:182
 #: plugins/printing/printer-sub-pages/Policies.qml:50
 msgid "Set as Default"
 msgstr "Cunfigura comente predefinida"
 
-#: plugins/printing/PageComponent.qml:190
+#: plugins/printing/PageComponent.qml:223
 msgid "There are no printers configured yet."
 msgstr "Non bi sunt ancora imprentadoras cunfiguradas."
 
@@ -1705,7 +1712,7 @@ msgid "Reset all system settings"
 msgstr "Reseta totus is cunfiguratziones de sistema"
 
 #: plugins/security-privacy/AppAccess.qml:29
-#: plugins/security-privacy/PageComponent.qml:222
+#: plugins/security-privacy/PageComponent.qml:218
 msgid "App permissions"
 msgstr "Permissos de s'aplicatzione"
 
@@ -1731,9 +1738,15 @@ msgid "Online Accounts…"
 msgstr "Contos in lìnea…"
 
 #: plugins/security-privacy/Encryption.qml:33
-#: plugins/security-privacy/PageComponent.qml:157
+#: plugins/security-privacy/PageComponent.qml:161
 msgid "Encryption (Experimental)"
 msgstr ""
+
+#: plugins/security-privacy/Encryption.qml:33
+#: plugins/security-privacy/Encryption.qml:98
+#: plugins/security-privacy/PageComponent.qml:162
+msgid "Encryption"
+msgstr "Critografia"
 
 #: plugins/security-privacy/Encryption.qml:57
 msgid "Setup failed, please try again later."
@@ -1778,10 +1791,6 @@ msgstr "Faddina disconnota"
 msgid "Error"
 msgstr ""
 
-#: plugins/security-privacy/Encryption.qml:98
-msgid "Encryption"
-msgstr "Critografia"
-
 #: plugins/security-privacy/Encryption.qml:99
 msgid "Encrypting device, please don't close this window."
 msgstr ""
@@ -1814,23 +1823,29 @@ msgstr ""
 
 #: plugins/security-privacy/Encryption.qml:194
 msgid ""
+"• Encryption requires a PIN or passphrase to be set. Please set a PIN or "
+"passphrase before continuing."
+msgstr ""
+
+#: plugins/security-privacy/Encryption.qml:201
+msgid ""
 "• This device generation doesn't support encryption and container "
 "technologies with user data access at the same time. "
 msgstr ""
 
-#: plugins/security-privacy/Encryption.qml:202
+#: plugins/security-privacy/Encryption.qml:209
 msgid ""
 "• Data will be migrated to encrypted storage. The device needs some free "
 "space for this migration. "
 msgstr ""
 
-#: plugins/security-privacy/Encryption.qml:210
+#: plugins/security-privacy/Encryption.qml:217
 #, fuzzy
 #| msgid "Encryption"
 msgid "Encrypt device"
 msgstr "Critografia"
 
-#: plugins/security-privacy/Encryption.qml:223
+#: plugins/security-privacy/Encryption.qml:231
 #, fuzzy
 #| msgid "Encryption"
 msgid "Encryption is enabled."
@@ -1968,106 +1983,109 @@ msgstr "Permite a is aplicatziones de atzedere a custa positzione:"
 msgid "None requested"
 msgstr "Niunu rechèdidu"
 
-#: plugins/security-privacy/LockSecurity.qml:136
-#: plugins/security-privacy/LockSecurity.qml:515
+#: plugins/security-privacy/LockSecurity.qml:114
+#: plugins/security-privacy/LockSecurity.qml:499
 msgid "Change passcode…"
 msgstr "Muda su còdighe de atzessu…"
 
-#: plugins/security-privacy/LockSecurity.qml:138
-#: plugins/security-privacy/LockSecurity.qml:516
+#: plugins/security-privacy/LockSecurity.qml:116
+#: plugins/security-privacy/LockSecurity.qml:500
 msgid "Change passphrase…"
 msgstr "Muda sa crae…"
 
-#: plugins/security-privacy/LockSecurity.qml:145
+#: plugins/security-privacy/LockSecurity.qml:123
 msgid "Switch to swipe"
 msgstr "Cola a iscurrimentu cun su didu"
 
-#: plugins/security-privacy/LockSecurity.qml:147
+#: plugins/security-privacy/LockSecurity.qml:125
 msgid "Switch to passcode"
 msgstr "Cola a còdighe de atzessu"
 
-#: plugins/security-privacy/LockSecurity.qml:149
+#: plugins/security-privacy/LockSecurity.qml:127
 msgid "Switch to passphrase"
 msgstr "Cola a crae"
 
-#: plugins/security-privacy/LockSecurity.qml:158
+#: plugins/security-privacy/LockSecurity.qml:136
 msgid "Existing passcode"
 msgstr "Còdighe de atzessu atuale"
 
-#: plugins/security-privacy/LockSecurity.qml:160
+#: plugins/security-privacy/LockSecurity.qml:138
 msgid "Existing passphrase"
 msgstr "Crae atuale"
 
-#: plugins/security-privacy/LockSecurity.qml:230
+#: plugins/security-privacy/LockSecurity.qml:208
 msgid "Choose passcode"
 msgstr "Sèbera su còdighe de atzessu"
 
-#: plugins/security-privacy/LockSecurity.qml:232
+#: plugins/security-privacy/LockSecurity.qml:210
 msgid "Choose passphrase"
 msgstr "Sèbera sa crae"
 
-#: plugins/security-privacy/LockSecurity.qml:290
+#: plugins/security-privacy/LockSecurity.qml:268
 msgid "Confirm passcode"
 msgstr "Cunfirma su còdighe de atzessu"
 
-#: plugins/security-privacy/LockSecurity.qml:292
+#: plugins/security-privacy/LockSecurity.qml:270
 msgid "Confirm passphrase"
 msgstr "Cunfirma sa crae"
 
-#: plugins/security-privacy/LockSecurity.qml:347
+#: plugins/security-privacy/LockSecurity.qml:325
 msgid "Those passcodes don't match. Try again."
 msgstr "Is còdighes de atzessu non cointzident. Torra·bi a proare."
 
-#: plugins/security-privacy/LockSecurity.qml:350
+#: plugins/security-privacy/LockSecurity.qml:328
 msgid "Those passphrases don't match. Try again."
 msgstr "Is craes non cointzident. Torra·bi a proare."
 
-#: plugins/security-privacy/LockSecurity.qml:380
+#: plugins/security-privacy/LockSecurity.qml:358
 msgid "Unset"
 msgstr "Iscunfigura"
 
-#: plugins/security-privacy/LockSecurity.qml:479
+#: plugins/security-privacy/LockSecurity.qml:432
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Keyboard prompt"
+msgstr ""
+
+#: plugins/security-privacy/LockSecurity.qml:432
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Default keyboard input"
+msgstr ""
+
+#: plugins/security-privacy/LockSecurity.qml:433
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Circle pattern"
+msgstr ""
+
+#: plugins/security-privacy/LockSecurity.qml:433
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Click or swipe on digits to unlock"
+msgstr ""
+
+#: plugins/security-privacy/LockSecurity.qml:456
+#: plugins/security-privacy/PhoneLocking.qml:66
 msgid "Unlock the device using:"
 msgstr "Isbloca su dispositivu cun:"
 
-#: plugins/security-privacy/LockSecurity.qml:486
+#: plugins/security-privacy/LockSecurity.qml:465
 msgid "Swipe (no security)"
 msgstr "Iscurrimentu de su didu (peruna seguresa)"
 
-#: plugins/security-privacy/LockSecurity.qml:487
+#: plugins/security-privacy/LockSecurity.qml:466
 #, fuzzy
 #| msgid "Passcode"
 msgid "Passcode..."
 msgstr "Còdighe de atzessu"
 
-#: plugins/security-privacy/LockSecurity.qml:488
+#: plugins/security-privacy/LockSecurity.qml:467
 #, fuzzy
 #| msgid "Passphrase"
 msgid "Passphrase..."
 msgstr "Crae"
 
-#: plugins/security-privacy/LockSecurity.qml:537
-msgid "Biometrics:"
+#: plugins/security-privacy/LockSecurity.qml:524
+#: plugins/security-privacy/PincodePrompts.qml:78
+msgid "Select pin code prompt:"
 msgstr ""
-
-#: plugins/security-privacy/LockSecurity.qml:542
-#: plugins/security-privacy/PhoneLocking.qml:63
-msgid "Fingerprint"
-msgstr "Istampa"
-
-#: plugins/security-privacy/LockSecurity.qml:545
-#, fuzzy
-#| msgid "Fingerprint"
-msgid "No fingerprints set"
-msgstr "Istampa"
-
-#: plugins/security-privacy/LockSecurity.qml:562
-msgid "Fingerprint can only be used with passcode or password unlock method"
-msgstr ""
-
-#: plugins/security-privacy/LockSecurity.qml:566
-msgid "Fingerprint ID"
-msgstr "Identificatzione cun imprenta"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugins/security-privacy/PageComponent.qml:39
@@ -2081,7 +2099,7 @@ msgid "Security"
 msgstr "Seguresa"
 
 #: plugins/security-privacy/PageComponent.qml:131
-#: plugins/security-privacy/PhoneLocking.qml:32
+#: plugins/security-privacy/PhoneLocking.qml:33
 msgid "Locking and unlocking"
 msgstr "Blocu e isblocu"
 
@@ -2092,70 +2110,80 @@ msgid "SIM PIN"
 msgstr "PIN de sa SIM"
 
 #: plugins/security-privacy/PageComponent.qml:144
-#: plugins/security-privacy/PageComponent.qml:158
-#: plugins/security-privacy/PageComponent.qml:211
+#: plugins/security-privacy/PageComponent.qml:164
+#: plugins/security-privacy/PageComponent.qml:207
+#: plugins/security-privacy/PhoneLocking.qml:93
 msgid "On"
 msgstr "Ativu"
 
 #: plugins/security-privacy/PageComponent.qml:148
-#: plugins/security-privacy/PageComponent.qml:158
-#: plugins/security-privacy/PageComponent.qml:211
+#: plugins/security-privacy/PageComponent.qml:164
+#: plugins/security-privacy/PageComponent.qml:207
+#: plugins/security-privacy/PhoneLocking.qml:93
 msgid "Off"
 msgstr "Inativu"
 
-#: plugins/security-privacy/PageComponent.qml:165
+#: plugins/security-privacy/PageComponent.qml:171
 msgid "Privacy"
 msgstr "Riservadesa"
 
-#: plugins/security-privacy/PageComponent.qml:169
-msgid "Stats on welcome screen"
-msgstr "Istatìsticas in s'ischermu de benebènnidu"
-
-#: plugins/security-privacy/PageComponent.qml:179
+#: plugins/security-privacy/PageComponent.qml:175
 msgid "Messages on welcome screen"
 msgstr "Messàgios in s'ischermu de benebènnidu"
 
-#: plugins/security-privacy/PhoneLocking.qml:61
+#: plugins/security-privacy/PhoneLocking.qml:71
 msgid "Passcode"
 msgstr "Còdighe de atzessu"
 
-#: plugins/security-privacy/PhoneLocking.qml:62
+#: plugins/security-privacy/PhoneLocking.qml:72
 msgid "Passphrase"
 msgstr "Crae"
 
-#: plugins/security-privacy/PhoneLocking.qml:127
+#: plugins/security-privacy/PhoneLocking.qml:92
+msgid "Fingerprint"
+msgstr "Istampa"
+
+#: plugins/security-privacy/PhoneLocking.qml:107
+msgid "Fingerprint can only be used with passcode or password unlock method"
+msgstr ""
+
+#: plugins/security-privacy/PhoneLocking.qml:152
 msgid "Sleep locks immediately"
 msgstr "Blocu in automàticu cando si ponet a asseliare"
 
-#: plugins/security-privacy/PhoneLocking.qml:133
+#: plugins/security-privacy/PhoneLocking.qml:158
 #, fuzzy
 #| msgid "When locked, allow:"
 msgid "When locked:"
 msgstr "Cando est blocadu, permite:"
 
-#: plugins/security-privacy/PhoneLocking.qml:139
+#: plugins/security-privacy/PhoneLocking.qml:163
+msgid "Stats on welcome screen"
+msgstr "Istatìsticas in s'ischermu de benebènnidu"
+
+#: plugins/security-privacy/PhoneLocking.qml:174
 #, fuzzy
 #| msgid "Launcher"
 msgid "Allow Launcher"
 msgstr "Launcher"
 
-#: plugins/security-privacy/PhoneLocking.qml:153
+#: plugins/security-privacy/PhoneLocking.qml:188
 #, fuzzy
 #| msgid "Notifications and quick settings"
 msgid "Allow quick settings"
 msgstr "Notìficas e cunfiguratzione lestra"
 
-#: plugins/security-privacy/PhoneLocking.qml:167
+#: plugins/security-privacy/PhoneLocking.qml:202
 msgid "Hide notifications content"
 msgstr ""
 
-#: plugins/security-privacy/PhoneLocking.qml:182
+#: plugins/security-privacy/PhoneLocking.qml:217
 msgid "Turn on lock security to restrict access when the device is locked."
 msgstr ""
 "Ativa su blocu de seguresa pro limitare s'atzessu cando su dispositivu est "
 "blocadu."
 
-#: plugins/security-privacy/PhoneLocking.qml:183
+#: plugins/security-privacy/PhoneLocking.qml:218
 msgid "Other apps and functions will prompt you to unlock."
 msgstr "Àteras aplicatziones e funtziones ant a rechèdere s'isblocu."
 
@@ -2168,26 +2196,6 @@ msgstr "Còdighe de atzessu de 4 nùmeros"
 
 #: plugins/security-privacy/PincodePrompts.qml:29
 msgid "edit"
-msgstr ""
-
-#: plugins/security-privacy/PincodePrompts.qml:55
-msgid "Keyboard prompt"
-msgstr ""
-
-#: plugins/security-privacy/PincodePrompts.qml:55
-msgid "Default keyboard input"
-msgstr ""
-
-#: plugins/security-privacy/PincodePrompts.qml:56
-msgid "Circle pattern"
-msgstr ""
-
-#: plugins/security-privacy/PincodePrompts.qml:56
-msgid "Click or swipe on digits to unlock"
-msgstr ""
-
-#: plugins/security-privacy/PincodePrompts.qml:78
-msgid "Select pin code prompt:"
 msgstr ""
 
 #: plugins/security-privacy/SimPin.qml:47
@@ -2284,23 +2292,23 @@ msgstr ""
 msgid "Nokia HERE"
 msgstr "Nokia HERE"
 
-#: plugins/security-privacy/securityprivacy.cpp:419
+#: plugins/security-privacy/securityprivacy.cpp:367
 msgid "Incorrect passcode. Try again."
 msgstr "Su còdighe de atzessu es isballiadu, torra a proare."
 
-#: plugins/security-privacy/securityprivacy.cpp:421
+#: plugins/security-privacy/securityprivacy.cpp:369
 msgid "Incorrect passphrase. Try again."
 msgstr "Sa crae est isballiada. Torra a proare."
 
-#: plugins/security-privacy/securityprivacy.cpp:424
+#: plugins/security-privacy/securityprivacy.cpp:372
 msgid "Could not set security mode"
 msgstr "Impossìbile cunfigurare sa modalidade de seguresa"
 
-#: plugins/security-privacy/securityprivacy.cpp:447
+#: plugins/security-privacy/securityprivacy.cpp:395
 msgid "Could not set security display hint"
 msgstr "Impossìbile cunfigurare sa visualizatzione de su cussìgiu de seguresa"
 
-#: plugins/security-privacy/securityprivacy.cpp:461
+#: plugins/security-privacy/securityprivacy.cpp:409
 msgid "Authentication token manipulation error"
 msgstr "Faddina de manipulatzione de su token de autenticatzione"
 
@@ -2869,11 +2877,17 @@ msgstr "Crae privada"
 msgid "Remember password"
 msgstr "Ammenta sa crae"
 
-#: plugins/wifi/PageComponent.qml:135
+#: plugins/wifi/PageComponent.qml:75
+#, fuzzy
+#| msgid "General settings"
+msgid "Advanced settings"
+msgstr "Cunfiguratziones generales"
+
+#: plugins/wifi/PageComponent.qml:157
 msgid "Connect to hidden network…"
 msgstr "Connete·ti a una rete cuada…"
 
-#: plugins/wifi/PageComponent.qml:145 plugins/wifi/PreviousNetworks.qml:27
+#: plugins/wifi/PageComponent.qml:167 plugins/wifi/PreviousNetworks.qml:27
 msgid "Previous networks"
 msgstr "Retes pretzedentes"
 
@@ -3672,6 +3686,14 @@ msgstr "WiFi"
 #: plugin-strings.generated.js:372
 msgid "hidden"
 msgstr "cuadu"
+
+#, fuzzy
+#~| msgid "Fingerprint"
+#~ msgid "No fingerprints set"
+#~ msgstr "Istampa"
+
+#~ msgid "Fingerprint ID"
+#~ msgstr "Identificatzione cun imprenta"
 
 #~ msgid "Connect another device:"
 #~ msgstr "Connete un'àteru dispositivu:"

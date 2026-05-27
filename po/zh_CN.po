@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-10-22 15:35+0000\n"
+"POT-Creation-Date: 2026-05-27 11:43+0000\n"
 "PO-Revision-Date: 2025-11-10 12:51+0000\n"
 "Last-Translator: Wenwen Luo <wenwenluo130@gmail.com>\n"
 "Language-Team: Chinese (Simplified Han script) <https://hosted.weblate.org/"
@@ -52,8 +52,7 @@ msgstr ""
 msgid "You need a passcode or passphrase set to use Developer Mode."
 msgstr "您需要设置密码或者口令密语来开启开发模式。"
 
-#: plugins/about/DevMode.qml:111 plugins/security-privacy/LockSecurity.qml:37
-#: plugins/security-privacy/PhoneLocking.qml:66
+#: plugins/about/DevMode.qml:111 plugins/security-privacy/LockSecurity.qml:36
 msgid "Lock security"
 msgstr "锁屏安全设定"
 
@@ -120,8 +119,8 @@ msgstr "最后更新"
 
 #: plugins/about/PageComponent.qml:210 plugins/battery/PageComponent.qml:351
 #: plugins/battery/PageComponent.qml:369 plugins/battery/SleepValues.qml:116
-#: plugins/security-privacy/PhoneLocking.qml:96
-#: plugins/security-privacy/PhoneLocking.qml:114
+#: plugins/security-privacy/PhoneLocking.qml:121
+#: plugins/security-privacy/PhoneLocking.qml:139
 #: plugins/wifi/NetworkDetails.qml:67
 msgid "Never"
 msgstr "永不"
@@ -270,7 +269,7 @@ msgstr "未知标题"
 #: plugins/language/RebootNecessary.qml:48 plugins/printing/AddPrinter.qml:41
 #: plugins/reset/EraseEverything.qml:55 plugins/reset/ResetAllSettings.qml:39
 #: plugins/reset/ResetLauncherHome.qml:56
-#: plugins/security-privacy/LockSecurity.qml:364
+#: plugins/security-privacy/LockSecurity.qml:342
 #: plugins/security-privacy/SimPin.qml:178
 #: plugins/security-privacy/SimPin.qml:317 plugins/time-date/TimePicker.qml:76
 #: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:915
@@ -351,7 +350,7 @@ msgid "Preview"
 msgstr "预览"
 
 #: plugins/background/Preview.qml:58
-#: plugins/security-privacy/LockSecurity.qml:385
+#: plugins/security-privacy/LockSecurity.qml:363
 #: plugins/time-date/TimePicker.qml:85
 msgid "Set"
 msgstr "设定"
@@ -443,18 +442,18 @@ msgid "Display brightness"
 msgstr "亮度"
 
 #: plugins/battery/PageComponent.qml:346
-#: plugins/security-privacy/PhoneLocking.qml:90
+#: plugins/security-privacy/PhoneLocking.qml:115
 msgid "Lock when idle"
 msgstr "闲置时锁屏"
 
 #: plugins/battery/PageComponent.qml:346
-#: plugins/security-privacy/PhoneLocking.qml:91
+#: plugins/security-privacy/PhoneLocking.qml:116
 msgid "Sleep when idle"
 msgstr "闲置时休眠"
 
 #. TRANSLATORS: %1 is the number of seconds
 #: plugins/battery/PageComponent.qml:354
-#: plugins/security-privacy/PhoneLocking.qml:99
+#: plugins/security-privacy/PhoneLocking.qml:124
 #, qt-format
 msgid "After %1 second"
 msgid_plural "After %1 seconds"
@@ -466,8 +465,8 @@ msgstr[0] "在 %1 秒后"
 #: plugins/battery/SleepValues.qml:93 plugins/battery/SleepValues.qml:97
 #: plugins/battery/SleepValues.qml:101 plugins/battery/SleepValues.qml:105
 #: plugins/battery/SleepValues.qml:109 plugins/battery/SleepValues.qml:113
-#: plugins/security-privacy/PhoneLocking.qml:103
-#: plugins/security-privacy/PhoneLocking.qml:111
+#: plugins/security-privacy/PhoneLocking.qml:128
+#: plugins/security-privacy/PhoneLocking.qml:136
 #, qt-format
 msgid "After %1 minute"
 msgid_plural "After %1 minutes"
@@ -860,6 +859,14 @@ msgid ""
 "wider. The default value is 2."
 msgstr "数值越高，边缘滑动触发操作的范围越宽。默认值为 2。"
 
+#: plugins/gestures/PageComponent.qml:162
+msgid "Screenshot editor"
+msgstr ""
+
+#: plugins/gestures/PageComponent.qml:181
+msgid "Allow editing screenshots when pressing Vol+ & Vol-."
+msgstr ""
+
 #: plugins/hotspot/HotspotSetup.qml:61
 msgid "Change Hotspot Setup"
 msgstr "更改热点设置"
@@ -890,7 +897,7 @@ msgid "Starting the hotspot will turn on Wi-Fi."
 msgstr "启动热点将打开 Wifi。"
 
 #: plugins/hotspot/HotspotSetup.qml:249
-#: plugins/security-privacy/LockSecurity.qml:383
+#: plugins/security-privacy/LockSecurity.qml:361
 #: plugins/security-privacy/SimPin.qml:186
 msgid "Change"
 msgstr "关联"
@@ -1376,7 +1383,7 @@ msgid "Bubbles"
 msgstr "气泡声"
 
 #: plugins/printing/AddPrinter.qml:34 plugins/printing/AddPrinterDetails.qml:54
-#: plugins/printing/PageComponent.qml:38
+#: plugins/printing/PageComponent.qml:39
 msgid "Add printer"
 msgstr "添加打印机"
 
@@ -1422,7 +1429,7 @@ msgstr "可选"
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
 #: plugins/security-privacy/Location.qml:34
-#: plugins/security-privacy/PageComponent.qml:203
+#: plugins/security-privacy/PageComponent.qml:199
 msgid "Location"
 msgstr "位置"
 
@@ -1451,36 +1458,36 @@ msgid "PPD file"
 msgstr "PPD 文件"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
-#: plugins/printing/PageComponent.qml:32 plugin-strings.generated.js:236
+#: plugins/printing/PageComponent.qml:33 plugin-strings.generated.js:236
 msgid "Printing"
 msgstr "正在打印"
 
-#: plugins/printing/PageComponent.qml:45
+#: plugins/printing/PageComponent.qml:46
 msgid "Manager Printer Jobs"
 msgstr "管理打印机作业"
 
-#: plugins/printing/PageComponent.qml:106
+#: plugins/printing/PageComponent.qml:139
 msgid "Default printer"
 msgstr "默认打印机"
 
-#: plugins/printing/PageComponent.qml:107
+#: plugins/printing/PageComponent.qml:140
 msgid "Configured printers"
 msgstr "已配置的打印机"
 
-#: plugins/printing/PageComponent.qml:115
+#: plugins/printing/PageComponent.qml:148
 msgid "Discovered printers"
 msgstr "已发现的打印机"
 
-#: plugins/printing/PageComponent.qml:136
+#: plugins/printing/PageComponent.qml:169
 msgid "Delete"
 msgstr "删除"
 
-#: plugins/printing/PageComponent.qml:149
+#: plugins/printing/PageComponent.qml:182
 #: plugins/printing/printer-sub-pages/Policies.qml:50
 msgid "Set as Default"
 msgstr "保存为默认"
 
-#: plugins/printing/PageComponent.qml:190
+#: plugins/printing/PageComponent.qml:223
 msgid "There are no printers configured yet."
 msgstr "没有配置的打印机。"
 
@@ -1628,7 +1635,7 @@ msgid "Reset all system settings"
 msgstr "重置全部系统设置"
 
 #: plugins/security-privacy/AppAccess.qml:29
-#: plugins/security-privacy/PageComponent.qml:222
+#: plugins/security-privacy/PageComponent.qml:218
 msgid "App permissions"
 msgstr "应用权限"
 
@@ -1654,9 +1661,15 @@ msgid "Online Accounts…"
 msgstr "在线账户…"
 
 #: plugins/security-privacy/Encryption.qml:33
-#: plugins/security-privacy/PageComponent.qml:157
+#: plugins/security-privacy/PageComponent.qml:161
 msgid "Encryption (Experimental)"
 msgstr ""
+
+#: plugins/security-privacy/Encryption.qml:33
+#: plugins/security-privacy/Encryption.qml:98
+#: plugins/security-privacy/PageComponent.qml:162
+msgid "Encryption"
+msgstr "加密"
 
 #: plugins/security-privacy/Encryption.qml:57
 msgid "Setup failed, please try again later."
@@ -1701,10 +1714,6 @@ msgstr "未知错误"
 msgid "Error"
 msgstr "出错"
 
-#: plugins/security-privacy/Encryption.qml:98
-msgid "Encryption"
-msgstr "加密"
-
 #: plugins/security-privacy/Encryption.qml:99
 msgid "Encrypting device, please don't close this window."
 msgstr ""
@@ -1735,23 +1744,29 @@ msgstr "加密措施可在手机连接到电脑或其他设备时，防止未经
 
 #: plugins/security-privacy/Encryption.qml:194
 msgid ""
+"• Encryption requires a PIN or passphrase to be set. Please set a PIN or "
+"passphrase before continuing."
+msgstr ""
+
+#: plugins/security-privacy/Encryption.qml:201
+msgid ""
 "• This device generation doesn't support encryption and container "
 "technologies with user data access at the same time. "
 msgstr ""
 
-#: plugins/security-privacy/Encryption.qml:202
+#: plugins/security-privacy/Encryption.qml:209
 msgid ""
 "• Data will be migrated to encrypted storage. The device needs some free "
 "space for this migration. "
 msgstr ""
 
-#: plugins/security-privacy/Encryption.qml:210
+#: plugins/security-privacy/Encryption.qml:217
 #, fuzzy
 #| msgid "Encryption"
 msgid "Encrypt device"
 msgstr "加密"
 
-#: plugins/security-privacy/Encryption.qml:223
+#: plugins/security-privacy/Encryption.qml:231
 #, fuzzy
 #| msgid "Encryption"
 msgid "Encryption is enabled."
@@ -1853,100 +1868,105 @@ msgstr "允许应用程序访问位置："
 msgid "None requested"
 msgstr "无要求"
 
-#: plugins/security-privacy/LockSecurity.qml:136
-#: plugins/security-privacy/LockSecurity.qml:515
+#: plugins/security-privacy/LockSecurity.qml:114
+#: plugins/security-privacy/LockSecurity.qml:499
 msgid "Change passcode…"
 msgstr "修改密码…"
 
-#: plugins/security-privacy/LockSecurity.qml:138
-#: plugins/security-privacy/LockSecurity.qml:516
+#: plugins/security-privacy/LockSecurity.qml:116
+#: plugins/security-privacy/LockSecurity.qml:500
 msgid "Change passphrase…"
 msgstr "更改口令密语…"
 
-#: plugins/security-privacy/LockSecurity.qml:145
+#: plugins/security-privacy/LockSecurity.qml:123
 msgid "Switch to swipe"
 msgstr "切换至滑动"
 
-#: plugins/security-privacy/LockSecurity.qml:147
+#: plugins/security-privacy/LockSecurity.qml:125
 msgid "Switch to passcode"
 msgstr "切换到密码"
 
-#: plugins/security-privacy/LockSecurity.qml:149
+#: plugins/security-privacy/LockSecurity.qml:127
 msgid "Switch to passphrase"
 msgstr "切换至口令密语"
 
-#: plugins/security-privacy/LockSecurity.qml:158
+#: plugins/security-privacy/LockSecurity.qml:136
 msgid "Existing passcode"
 msgstr "已存在的密码"
 
-#: plugins/security-privacy/LockSecurity.qml:160
+#: plugins/security-privacy/LockSecurity.qml:138
 msgid "Existing passphrase"
 msgstr "当前口令密语"
 
-#: plugins/security-privacy/LockSecurity.qml:230
+#: plugins/security-privacy/LockSecurity.qml:208
 msgid "Choose passcode"
 msgstr "选择新密码"
 
-#: plugins/security-privacy/LockSecurity.qml:232
+#: plugins/security-privacy/LockSecurity.qml:210
 msgid "Choose passphrase"
 msgstr "选择口令密语"
 
-#: plugins/security-privacy/LockSecurity.qml:290
+#: plugins/security-privacy/LockSecurity.qml:268
 msgid "Confirm passcode"
 msgstr "确认新密码"
 
-#: plugins/security-privacy/LockSecurity.qml:292
+#: plugins/security-privacy/LockSecurity.qml:270
 msgid "Confirm passphrase"
 msgstr "确认口令密语"
 
-#: plugins/security-privacy/LockSecurity.qml:347
+#: plugins/security-privacy/LockSecurity.qml:325
 msgid "Those passcodes don't match. Try again."
 msgstr "密码不一致，请重试。"
 
-#: plugins/security-privacy/LockSecurity.qml:350
+#: plugins/security-privacy/LockSecurity.qml:328
 msgid "Those passphrases don't match. Try again."
 msgstr "口令密语不一致，请重新输入。"
 
-#: plugins/security-privacy/LockSecurity.qml:380
+#: plugins/security-privacy/LockSecurity.qml:358
 msgid "Unset"
 msgstr "清除设置"
 
-#: plugins/security-privacy/LockSecurity.qml:479
+#: plugins/security-privacy/LockSecurity.qml:432
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Keyboard prompt"
+msgstr "键盘提示"
+
+#: plugins/security-privacy/LockSecurity.qml:432
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Default keyboard input"
+msgstr "默认键盘输入"
+
+#: plugins/security-privacy/LockSecurity.qml:433
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Circle pattern"
+msgstr "圆圈图案"
+
+#: plugins/security-privacy/LockSecurity.qml:433
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Click or swipe on digits to unlock"
+msgstr "点击或滑动数字以解锁"
+
+#: plugins/security-privacy/LockSecurity.qml:456
+#: plugins/security-privacy/PhoneLocking.qml:66
 msgid "Unlock the device using:"
 msgstr "解锁设备通过:"
 
-#: plugins/security-privacy/LockSecurity.qml:486
+#: plugins/security-privacy/LockSecurity.qml:465
 msgid "Swipe (no security)"
 msgstr "滑动（无安全保护）"
 
-#: plugins/security-privacy/LockSecurity.qml:487
+#: plugins/security-privacy/LockSecurity.qml:466
 msgid "Passcode..."
 msgstr "密码…"
 
-#: plugins/security-privacy/LockSecurity.qml:488
+#: plugins/security-privacy/LockSecurity.qml:467
 msgid "Passphrase..."
 msgstr "口令…"
 
-#: plugins/security-privacy/LockSecurity.qml:537
-msgid "Biometrics:"
-msgstr "生物识别："
-
-#: plugins/security-privacy/LockSecurity.qml:542
-#: plugins/security-privacy/PhoneLocking.qml:63
-msgid "Fingerprint"
-msgstr "指纹"
-
-#: plugins/security-privacy/LockSecurity.qml:545
-msgid "No fingerprints set"
-msgstr "未设置指纹"
-
-#: plugins/security-privacy/LockSecurity.qml:562
-msgid "Fingerprint can only be used with passcode or password unlock method"
-msgstr "只可在密码或口令密语解锁方法中使用指纹"
-
-#: plugins/security-privacy/LockSecurity.qml:566
-msgid "Fingerprint ID"
-msgstr "指纹 ID"
+#: plugins/security-privacy/LockSecurity.qml:524
+#: plugins/security-privacy/PincodePrompts.qml:78
+msgid "Select pin code prompt:"
+msgstr "选择数字密码提示："
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugins/security-privacy/PageComponent.qml:39
@@ -1960,7 +1980,7 @@ msgid "Security"
 msgstr "安全"
 
 #: plugins/security-privacy/PageComponent.qml:131
-#: plugins/security-privacy/PhoneLocking.qml:32
+#: plugins/security-privacy/PhoneLocking.qml:33
 msgid "Locking and unlocking"
 msgstr "锁定和解锁"
 
@@ -1971,62 +1991,72 @@ msgid "SIM PIN"
 msgstr "SIM 卡 PIN 码"
 
 #: plugins/security-privacy/PageComponent.qml:144
-#: plugins/security-privacy/PageComponent.qml:158
-#: plugins/security-privacy/PageComponent.qml:211
+#: plugins/security-privacy/PageComponent.qml:164
+#: plugins/security-privacy/PageComponent.qml:207
+#: plugins/security-privacy/PhoneLocking.qml:93
 msgid "On"
 msgstr "开启"
 
 #: plugins/security-privacy/PageComponent.qml:148
-#: plugins/security-privacy/PageComponent.qml:158
-#: plugins/security-privacy/PageComponent.qml:211
+#: plugins/security-privacy/PageComponent.qml:164
+#: plugins/security-privacy/PageComponent.qml:207
+#: plugins/security-privacy/PhoneLocking.qml:93
 msgid "Off"
 msgstr "关闭"
 
-#: plugins/security-privacy/PageComponent.qml:165
+#: plugins/security-privacy/PageComponent.qml:171
 msgid "Privacy"
 msgstr "隐私设置"
 
-#: plugins/security-privacy/PageComponent.qml:169
-msgid "Stats on welcome screen"
-msgstr "欢迎界面上显示统计数据"
-
-#: plugins/security-privacy/PageComponent.qml:179
+#: plugins/security-privacy/PageComponent.qml:175
 msgid "Messages on welcome screen"
 msgstr "欢迎界面上显示消息"
 
-#: plugins/security-privacy/PhoneLocking.qml:61
+#: plugins/security-privacy/PhoneLocking.qml:71
 msgid "Passcode"
 msgstr "密码"
 
-#: plugins/security-privacy/PhoneLocking.qml:62
+#: plugins/security-privacy/PhoneLocking.qml:72
 msgid "Passphrase"
 msgstr "口令"
 
-#: plugins/security-privacy/PhoneLocking.qml:127
+#: plugins/security-privacy/PhoneLocking.qml:92
+msgid "Fingerprint"
+msgstr "指纹"
+
+#: plugins/security-privacy/PhoneLocking.qml:107
+msgid "Fingerprint can only be used with passcode or password unlock method"
+msgstr "只可在密码或口令密语解锁方法中使用指纹"
+
+#: plugins/security-privacy/PhoneLocking.qml:152
 msgid "Sleep locks immediately"
 msgstr "休眠立即锁定"
 
-#: plugins/security-privacy/PhoneLocking.qml:133
+#: plugins/security-privacy/PhoneLocking.qml:158
 msgid "When locked:"
 msgstr "当锁定时："
 
-#: plugins/security-privacy/PhoneLocking.qml:139
+#: plugins/security-privacy/PhoneLocking.qml:163
+msgid "Stats on welcome screen"
+msgstr "欢迎界面上显示统计数据"
+
+#: plugins/security-privacy/PhoneLocking.qml:174
 msgid "Allow Launcher"
 msgstr "允许启动器"
 
-#: plugins/security-privacy/PhoneLocking.qml:153
+#: plugins/security-privacy/PhoneLocking.qml:188
 msgid "Allow quick settings"
 msgstr "允许快速设置"
 
-#: plugins/security-privacy/PhoneLocking.qml:167
+#: plugins/security-privacy/PhoneLocking.qml:202
 msgid "Hide notifications content"
 msgstr "隐藏通知内容"
 
-#: plugins/security-privacy/PhoneLocking.qml:182
+#: plugins/security-privacy/PhoneLocking.qml:217
 msgid "Turn on lock security to restrict access when the device is locked."
 msgstr "手机屏幕关闭时，开启锁屏限制。"
 
-#: plugins/security-privacy/PhoneLocking.qml:183
+#: plugins/security-privacy/PhoneLocking.qml:218
 msgid "Other apps and functions will prompt you to unlock."
 msgstr "其他应用程序和功能会提示你进行解锁。"
 
@@ -2038,26 +2068,6 @@ msgstr "数字密码"
 #: plugins/security-privacy/PincodePrompts.qml:29
 msgid "edit"
 msgstr "编辑"
-
-#: plugins/security-privacy/PincodePrompts.qml:55
-msgid "Keyboard prompt"
-msgstr "键盘提示"
-
-#: plugins/security-privacy/PincodePrompts.qml:55
-msgid "Default keyboard input"
-msgstr "默认键盘输入"
-
-#: plugins/security-privacy/PincodePrompts.qml:56
-msgid "Circle pattern"
-msgstr "圆圈图案"
-
-#: plugins/security-privacy/PincodePrompts.qml:56
-msgid "Click or swipe on digits to unlock"
-msgstr "点击或滑动数字以解锁"
-
-#: plugins/security-privacy/PincodePrompts.qml:78
-msgid "Select pin code prompt:"
-msgstr "选择数字密码提示："
 
 #: plugins/security-privacy/SimPin.qml:47
 msgid "Change SIM PIN"
@@ -2148,23 +2158,23 @@ msgstr "多次输入错误的PIN码可能使SIM卡永久锁定。"
 msgid "Nokia HERE"
 msgstr "诺基亚 HERE"
 
-#: plugins/security-privacy/securityprivacy.cpp:419
+#: plugins/security-privacy/securityprivacy.cpp:367
 msgid "Incorrect passcode. Try again."
 msgstr "不正确的密码。再试一次。"
 
-#: plugins/security-privacy/securityprivacy.cpp:421
+#: plugins/security-privacy/securityprivacy.cpp:369
 msgid "Incorrect passphrase. Try again."
 msgstr "不正确的口令密语。再试一次。"
 
-#: plugins/security-privacy/securityprivacy.cpp:424
+#: plugins/security-privacy/securityprivacy.cpp:372
 msgid "Could not set security mode"
 msgstr "无法设置安全模式"
 
-#: plugins/security-privacy/securityprivacy.cpp:447
+#: plugins/security-privacy/securityprivacy.cpp:395
 msgid "Could not set security display hint"
 msgstr "无法设置安全提示"
 
-#: plugins/security-privacy/securityprivacy.cpp:461
+#: plugins/security-privacy/securityprivacy.cpp:409
 msgid "Authentication token manipulation error"
 msgstr "认证令牌操作错误"
 
@@ -2721,11 +2731,17 @@ msgstr "私钥密码"
 msgid "Remember password"
 msgstr "记住密码"
 
-#: plugins/wifi/PageComponent.qml:135
+#: plugins/wifi/PageComponent.qml:75
+#, fuzzy
+#| msgid "General settings"
+msgid "Advanced settings"
+msgstr "一般设置"
+
+#: plugins/wifi/PageComponent.qml:157
 msgid "Connect to hidden network…"
 msgstr "连接到隐藏网络…"
 
-#: plugins/wifi/PageComponent.qml:145 plugins/wifi/PreviousNetworks.qml:27
+#: plugins/wifi/PageComponent.qml:167 plugins/wifi/PreviousNetworks.qml:27
 msgid "Previous networks"
 msgstr "曾连接网络"
 
@@ -3524,6 +3540,15 @@ msgstr "WiFi"
 #: plugin-strings.generated.js:372
 msgid "hidden"
 msgstr "隐藏"
+
+#~ msgid "Biometrics:"
+#~ msgstr "生物识别："
+
+#~ msgid "No fingerprints set"
+#~ msgstr "未设置指纹"
+
+#~ msgid "Fingerprint ID"
+#~ msgstr "指纹 ID"
 
 #~ msgid "Connect another device:"
 #~ msgstr "连接另一个设备："

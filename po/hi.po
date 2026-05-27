@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-10-22 15:35+0000\n"
+"POT-Creation-Date: 2026-05-27 11:43+0000\n"
 "PO-Revision-Date: 2026-03-22 12:09+0000\n"
 "Last-Translator: Satyaakam Goswami <satyaakam@gmail.com>\n"
 "Language-Team: Hindi <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -52,8 +52,7 @@ msgstr ""
 msgid "You need a passcode or passphrase set to use Developer Mode."
 msgstr "आप विकास मोड का उपयोग करने के लिए पासकोड या पैराफ्रेस की आवश्यकता है।"
 
-#: plugins/about/DevMode.qml:111 plugins/security-privacy/LockSecurity.qml:37
-#: plugins/security-privacy/PhoneLocking.qml:66
+#: plugins/about/DevMode.qml:111 plugins/security-privacy/LockSecurity.qml:36
 msgid "Lock security"
 msgstr "बंद कर सुरक्षा"
 
@@ -118,8 +117,8 @@ msgstr "अंतिम अपडेट"
 
 #: plugins/about/PageComponent.qml:210 plugins/battery/PageComponent.qml:351
 #: plugins/battery/PageComponent.qml:369 plugins/battery/SleepValues.qml:116
-#: plugins/security-privacy/PhoneLocking.qml:96
-#: plugins/security-privacy/PhoneLocking.qml:114
+#: plugins/security-privacy/PhoneLocking.qml:121
+#: plugins/security-privacy/PhoneLocking.qml:139
 #: plugins/wifi/NetworkDetails.qml:67
 msgid "Never"
 msgstr "कदापी (Kadāpī) or कभी नहीं"
@@ -268,7 +267,7 @@ msgstr "अज्ञात शीर्षक"
 #: plugins/language/RebootNecessary.qml:48 plugins/printing/AddPrinter.qml:41
 #: plugins/reset/EraseEverything.qml:55 plugins/reset/ResetAllSettings.qml:39
 #: plugins/reset/ResetLauncherHome.qml:56
-#: plugins/security-privacy/LockSecurity.qml:364
+#: plugins/security-privacy/LockSecurity.qml:342
 #: plugins/security-privacy/SimPin.qml:178
 #: plugins/security-privacy/SimPin.qml:317 plugins/time-date/TimePicker.qml:76
 #: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:915
@@ -315,8 +314,7 @@ msgstr "कोयला मोड चालू करें"
 #: plugins/background/MainPage.qml:127
 msgid ""
 "Note: You may have to restart the applications for the change to take effect."
-msgstr ""
-"सुनिश्चित करें कि आप सभी ऐप्स को रीस्टार्ट करते हैं ताकि परिवर्तन लागू हो।"
+msgstr "सुनिश्चित करें कि आप सभी ऐप्स को रीस्टार्ट करते हैं ताकि परिवर्तन लागू हो।"
 
 #: plugins/background/MainPage.qml:133
 msgid "Visual effects:"
@@ -347,7 +345,7 @@ msgid "Preview"
 msgstr "दृश्य"
 
 #: plugins/background/Preview.qml:58
-#: plugins/security-privacy/LockSecurity.qml:385
+#: plugins/security-privacy/LockSecurity.qml:363
 #: plugins/time-date/TimePicker.qml:85
 msgid "Set"
 msgstr "सेट करें"
@@ -358,8 +356,7 @@ msgstr "असंभव है"
 
 #: plugins/background/WallpaperGrid.qml:267
 msgid "The currently active background image cannot be deleted!"
-msgstr ""
-"दिया गया पृष्ठभूमि चित्र को वर्तमान में सक्रिय करने के लिए नहीं हटाया जा सकता है!"
+msgstr "दिया गया पृष्ठभूमि चित्र को वर्तमान में सक्रिय करने के लिए नहीं हटाया जा सकता है!"
 
 #: plugins/background/WallpaperGrid.qml:270
 #: plugins/brightness/WifiDisplaysAlert.qml:38
@@ -443,18 +440,18 @@ msgid "Display brightness"
 msgstr "स्क्रीन चमक"
 
 #: plugins/battery/PageComponent.qml:346
-#: plugins/security-privacy/PhoneLocking.qml:90
+#: plugins/security-privacy/PhoneLocking.qml:115
 msgid "Lock when idle"
 msgstr "आधारित लॉक जब रिकवर हो"
 
 #: plugins/battery/PageComponent.qml:346
-#: plugins/security-privacy/PhoneLocking.qml:91
+#: plugins/security-privacy/PhoneLocking.qml:116
 msgid "Sleep when idle"
 msgstr "निष्क्रिय रहने पर सो जाओ"
 
 #. TRANSLATORS: %1 is the number of seconds
 #: plugins/battery/PageComponent.qml:354
-#: plugins/security-privacy/PhoneLocking.qml:99
+#: plugins/security-privacy/PhoneLocking.qml:124
 #, qt-format
 msgid "After %1 second"
 msgid_plural "After %1 seconds"
@@ -467,8 +464,8 @@ msgstr[1] "बाद में %1 सेकंड's"
 #: plugins/battery/SleepValues.qml:93 plugins/battery/SleepValues.qml:97
 #: plugins/battery/SleepValues.qml:101 plugins/battery/SleepValues.qml:105
 #: plugins/battery/SleepValues.qml:109 plugins/battery/SleepValues.qml:113
-#: plugins/security-privacy/PhoneLocking.qml:103
-#: plugins/security-privacy/PhoneLocking.qml:111
+#: plugins/security-privacy/PhoneLocking.qml:128
+#: plugins/security-privacy/PhoneLocking.qml:136
 #, qt-format
 msgid "After %1 minute"
 msgid_plural "After %1 minutes"
@@ -528,8 +525,7 @@ msgstr "निर्देशित होने की अनुमति द�
 #, qt-format
 msgid ""
 "The device %1 wants to pair with this device. Do you want to allow this?"
-msgstr ""
-"दिवाइस %1 इस दिवाइस के साथ जोड़ना चाहता है। आप इसकी अनुमति देना चाहेंगे?"
+msgstr "दिवाइस %1 इस दिवाइस के साथ जोड़ना चाहता है। आप इसकी अनुमति देना चाहेंगे?"
 
 #: plugins/bluetooth/AuthorizationRequestDialog.qml:39
 msgid "Allow"
@@ -863,6 +859,14 @@ msgstr ""
 "વધુ માન સાથે, એડ્જ़ની બહાર સ्वિપનો ક્ષેત્ર અભિવ્યક્ત આક્રમણનું શૌચાલ્ય વધુ જાળવે છે. પરિવાર "
 "કદ 2 હતો।"
 
+#: plugins/gestures/PageComponent.qml:162
+msgid "Screenshot editor"
+msgstr ""
+
+#: plugins/gestures/PageComponent.qml:181
+msgid "Allow editing screenshots when pressing Vol+ & Vol-."
+msgstr ""
+
 #: plugins/hotspot/HotspotSetup.qml:61
 msgid "Change Hotspot Setup"
 msgstr "स्थानांतरित सेटअप"
@@ -893,7 +897,7 @@ msgid "Starting the hotspot will turn on Wi-Fi."
 msgstr "शुरुआती हॉटस्पॉट शुरू करने से वाई-फाई सक्षम हो जाएगा।"
 
 #: plugins/hotspot/HotspotSetup.qml:249
-#: plugins/security-privacy/LockSecurity.qml:383
+#: plugins/security-privacy/LockSecurity.qml:361
 #: plugins/security-privacy/SimPin.qml:186
 msgid "Change"
 msgstr "बदलें"
@@ -1053,8 +1057,7 @@ msgstr "ऑटो पूंजीकरण"
 
 #: plugins/language/PageComponent.qml:272
 msgid "Turns on Shift to capitalize the first letter of each sentence."
-msgstr ""
-"शिफ्ट चालू होने पर प्रत्येक वाक्य की पहली अक्षर में बड़ा लिखना शुरू हो जाता है।"
+msgstr "शिफ्ट चालू होने पर प्रत्येक वाक्य की पहली अक्षर में बड़ा लिखना शुरू हो जाता है।"
 
 #: plugins/language/PageComponent.qml:279
 msgid "Auto punctuation"
@@ -1127,8 +1130,7 @@ msgstr "समायोजित करें ताकि लॉन्चर �
 
 #: plugins/launcher/PageComponent.qml:91
 msgid "Videos and full-screen games may hide it temporarily."
-msgstr ""
-"वीडियोस और फुल-स्क्रीन गेम्स कभी-कभी इसे कुछ समय के लिए अस्थायी रूप से छुपा सकते हैं।"
+msgstr "वीडियोस और फुल-स्क्रीन गेम्स कभी-कभी इसे कुछ समय के लिए अस्थायी रूप से छुपा सकते हैं।"
 
 #: plugins/launcher/PageComponent.qml:108
 msgid "Icon size:"
@@ -1276,8 +1278,7 @@ msgstr "कठिनाइयाँ जीवन और संपत्ति �
 
 #: plugins/notifications/CellBroadcast.qml:214
 msgid "AMBER Alerts"
-msgstr ""
-"अंग्रेज़ी शब्दों के साथ देवनागरी में अनुवाद: सुरक्षित नहीं हैं लेकिन मदद की जरूरत है"
+msgstr "अंग्रेज़ी शब्दों के साथ देवनागरी में अनुवाद: सुरक्षित नहीं हैं लेकिन मदद की जरूरत है"
 
 #: plugins/notifications/CellBroadcast.qml:215
 msgid "Child abduction emergency bulletins"
@@ -1388,7 +1389,7 @@ msgid "Bubbles"
 msgstr "जल स्फीर"
 
 #: plugins/printing/AddPrinter.qml:34 plugins/printing/AddPrinterDetails.qml:54
-#: plugins/printing/PageComponent.qml:38
+#: plugins/printing/PageComponent.qml:39
 msgid "Add printer"
 msgstr "\"प्रिंटर जोड़ें\""
 
@@ -1436,7 +1437,7 @@ msgstr ""
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
 #: plugins/security-privacy/Location.qml:34
-#: plugins/security-privacy/PageComponent.qml:203
+#: plugins/security-privacy/PageComponent.qml:199
 msgid "Location"
 msgstr "S्थान"
 
@@ -1465,36 +1466,36 @@ msgid "PPD file"
 msgstr "पीडीपी फ़ाइल"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
-#: plugins/printing/PageComponent.qml:32 plugin-strings.generated.js:236
+#: plugins/printing/PageComponent.qml:33 plugin-strings.generated.js:236
 msgid "Printing"
 msgstr "प्रिंट करना"
 
-#: plugins/printing/PageComponent.qml:45
+#: plugins/printing/PageComponent.qml:46
 msgid "Manager Printer Jobs"
 msgstr "निदेशक प्रिंटर नौकरियाँ"
 
-#: plugins/printing/PageComponent.qml:106
+#: plugins/printing/PageComponent.qml:139
 msgid "Default printer"
 msgstr "आउटपुट प्रिंटर (Out put Printer)"
 
-#: plugins/printing/PageComponent.qml:107
+#: plugins/printing/PageComponent.qml:140
 msgid "Configured printers"
 msgstr "निर्धारित प्रिंटर"
 
-#: plugins/printing/PageComponent.qml:115
+#: plugins/printing/PageComponent.qml:148
 msgid "Discovered printers"
 msgstr "निर्धारित प्रिंटर्स"
 
-#: plugins/printing/PageComponent.qml:136
+#: plugins/printing/PageComponent.qml:169
 msgid "Delete"
 msgstr "मिटाएं"
 
-#: plugins/printing/PageComponent.qml:149
+#: plugins/printing/PageComponent.qml:182
 #: plugins/printing/printer-sub-pages/Policies.qml:50
 msgid "Set as Default"
 msgstr "निर्धारित करें"
 
-#: plugins/printing/PageComponent.qml:190
+#: plugins/printing/PageComponent.qml:223
 msgid "There are no printers configured yet."
 msgstr "कोई प्रिंटर निर्धारित नहीं हैं से।"
 
@@ -1645,7 +1646,7 @@ msgid "Reset all system settings"
 msgstr "सभी सिस्टम सेटिंग रीसेट करे"
 
 #: plugins/security-privacy/AppAccess.qml:29
-#: plugins/security-privacy/PageComponent.qml:222
+#: plugins/security-privacy/PageComponent.qml:218
 msgid "App permissions"
 msgstr "अनुमतियाँ"
 
@@ -1673,9 +1674,15 @@ msgid "Online Accounts…"
 msgstr "ऑनलाइन खाते…"
 
 #: plugins/security-privacy/Encryption.qml:33
-#: plugins/security-privacy/PageComponent.qml:157
+#: plugins/security-privacy/PageComponent.qml:161
 msgid "Encryption (Experimental)"
 msgstr "Enkripshun (Viksitigat)"
+
+#: plugins/security-privacy/Encryption.qml:33
+#: plugins/security-privacy/Encryption.qml:98
+#: plugins/security-privacy/PageComponent.qml:162
+msgid "Encryption"
+msgstr "विनिमय"
 
 #: plugins/security-privacy/Encryption.qml:57
 msgid "Setup failed, please try again later."
@@ -1726,10 +1733,6 @@ msgstr "अज्ञात त्रुटि"
 msgid "Error"
 msgstr "वार्निंग"
 
-#: plugins/security-privacy/Encryption.qml:98
-msgid "Encryption"
-msgstr "विनिमय"
-
 #: plugins/security-privacy/Encryption.qml:99
 msgid "Encrypting device, please don't close this window."
 msgstr "अनुनिरोध उपकरण, इस खंड को बंद न करें।"
@@ -1756,13 +1759,19 @@ msgstr ""
 
 #: plugins/security-privacy/Encryption.qml:194
 msgid ""
+"• Encryption requires a PIN or passphrase to be set. Please set a PIN or "
+"passphrase before continuing."
+msgstr ""
+
+#: plugins/security-privacy/Encryption.qml:201
+msgid ""
 "• This device generation doesn't support encryption and container "
 "technologies with user data access at the same time. "
 msgstr ""
 "यह thiết bị उत्पादन निर्देशों में एनक्रिप्शन और उपयोगकर्ता डेटा तक पहुंच के साथ-साथ कंटेनर "
 "प्रौद्योगिकियों को समर्थन नहीं करता हैं। "
 
-#: plugins/security-privacy/Encryption.qml:202
+#: plugins/security-privacy/Encryption.qml:209
 msgid ""
 "• Data will be migrated to encrypted storage. The device needs some free "
 "space for this migration. "
@@ -1770,11 +1779,11 @@ msgstr ""
 "डेटा को एन्क्रिप्टेड स्टोरेज में मिग्रेट करने जाएगा। डिवाइस के लिए इस मिग्रेशन के लिए थोड़ी "
 "सी फ्री स्पेस चाहिए है। "
 
-#: plugins/security-privacy/Encryption.qml:210
+#: plugins/security-privacy/Encryption.qml:217
 msgid "Encrypt device"
 msgstr "विभाजित डिवाइस एनक्रिप्ट करें"
 
-#: plugins/security-privacy/Encryption.qml:223
+#: plugins/security-privacy/Encryption.qml:231
 msgid "Encryption is enabled."
 msgstr "ब्लॉक एन्क्रिप्शन सक्षम है।"
 
@@ -1879,101 +1888,105 @@ msgstr "एप्लिकेशन इस स्थान को एक्स�
 msgid "None requested"
 msgstr "कोई अनुरोध नहीं"
 
-#: plugins/security-privacy/LockSecurity.qml:136
-#: plugins/security-privacy/LockSecurity.qml:515
+#: plugins/security-privacy/LockSecurity.qml:114
+#: plugins/security-privacy/LockSecurity.qml:499
 msgid "Change passcode…"
 msgstr "परिवर्तन पासकोड़…"
 
-#: plugins/security-privacy/LockSecurity.qml:138
-#: plugins/security-privacy/LockSecurity.qml:516
+#: plugins/security-privacy/LockSecurity.qml:116
+#: plugins/security-privacy/LockSecurity.qml:500
 msgid "Change passphrase…"
 msgstr "Passphrase बदलें…"
 
-#: plugins/security-privacy/LockSecurity.qml:145
+#: plugins/security-privacy/LockSecurity.qml:123
 msgid "Switch to swipe"
 msgstr "बटन पर चपलता"
 
-#: plugins/security-privacy/LockSecurity.qml:147
+#: plugins/security-privacy/LockSecurity.qml:125
 msgid "Switch to passcode"
 msgstr "पासकोड परतना"
 
-#: plugins/security-privacy/LockSecurity.qml:149
+#: plugins/security-privacy/LockSecurity.qml:127
 msgid "Switch to passphrase"
 msgstr "परस्नाह स्विच करें"
 
-#: plugins/security-privacy/LockSecurity.qml:158
+#: plugins/security-privacy/LockSecurity.qml:136
 msgid "Existing passcode"
 msgstr "पुराना पासकोड"
 
-#: plugins/security-privacy/LockSecurity.qml:160
+#: plugins/security-privacy/LockSecurity.qml:138
 msgid "Existing passphrase"
 msgstr "पुराना पासवर्ड"
 
-#: plugins/security-privacy/LockSecurity.qml:230
+#: plugins/security-privacy/LockSecurity.qml:208
 msgid "Choose passcode"
 msgstr "चुनें पासकोड"
 
-#: plugins/security-privacy/LockSecurity.qml:232
+#: plugins/security-privacy/LockSecurity.qml:210
 msgid "Choose passphrase"
 msgstr "चुनें पासवर्ड"
 
-#: plugins/security-privacy/LockSecurity.qml:290
+#: plugins/security-privacy/LockSecurity.qml:268
 msgid "Confirm passcode"
 msgstr "पासकोड सत्यापित करें"
 
-#: plugins/security-privacy/LockSecurity.qml:292
+#: plugins/security-privacy/LockSecurity.qml:270
 msgid "Confirm passphrase"
 msgstr "पासवर्ड सत्यापित करें"
 
-#: plugins/security-privacy/LockSecurity.qml:347
+#: plugins/security-privacy/LockSecurity.qml:325
 msgid "Those passcodes don't match. Try again."
 msgstr "उस पासकोड के साथ मेल नहीं खाता है। फिर से कोशिश करें।"
 
-#: plugins/security-privacy/LockSecurity.qml:350
+#: plugins/security-privacy/LockSecurity.qml:328
 msgid "Those passphrases don't match. Try again."
 msgstr "वे पासवर्ड मेल नहीं खाते। फिर से कोशिश करें।"
 
-#: plugins/security-privacy/LockSecurity.qml:380
+#: plugins/security-privacy/LockSecurity.qml:358
 msgid "Unset"
 msgstr "असेट निर्धारित नहीं"
 
-#: plugins/security-privacy/LockSecurity.qml:479
+#: plugins/security-privacy/LockSecurity.qml:432
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Keyboard prompt"
+msgstr "कीबोर्ड प्रोम्प्ट"
+
+#: plugins/security-privacy/LockSecurity.qml:432
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Default keyboard input"
+msgstr "निर्दिष्ट कीबोर्ड प्रवेश"
+
+#: plugins/security-privacy/LockSecurity.qml:433
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Circle pattern"
+msgstr "मुंडल पैटर्न"
+
+#: plugins/security-privacy/LockSecurity.qml:433
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Click or swipe on digits to unlock"
+msgstr "अनलॉक करने के लिए अंकों पर क्लिक करें या स्वाइप करें"
+
+#: plugins/security-privacy/LockSecurity.qml:456
+#: plugins/security-privacy/PhoneLocking.qml:66
 msgid "Unlock the device using:"
 msgstr "बनाने के लिए डिवाइस को अ unlocks करना:"
 
-#: plugins/security-privacy/LockSecurity.qml:486
+#: plugins/security-privacy/LockSecurity.qml:465
 msgid "Swipe (no security)"
 msgstr "स्वाइप (निरोधक बिना)"
 
-#: plugins/security-privacy/LockSecurity.qml:487
+#: plugins/security-privacy/LockSecurity.qml:466
 msgid "Passcode..."
 msgstr "पासकोड..।"
 
-#: plugins/security-privacy/LockSecurity.qml:488
+#: plugins/security-privacy/LockSecurity.qml:467
 msgid "Passphrase..."
 msgstr "Passphrase..।"
 
-#: plugins/security-privacy/LockSecurity.qml:537
-msgid "Biometrics:"
-msgstr "आयोगीयता:"
-
-#: plugins/security-privacy/LockSecurity.qml:542
-#: plugins/security-privacy/PhoneLocking.qml:63
-msgid "Fingerprint"
-msgstr "अंगूठी (Angoothi)"
-
-#: plugins/security-privacy/LockSecurity.qml:545
-msgid "No fingerprints set"
-msgstr "कोई छाप नहीं सेट है"
-
-#: plugins/security-privacy/LockSecurity.qml:562
-msgid "Fingerprint can only be used with passcode or password unlock method"
-msgstr ""
-"फ़िंगरप्रिंट केवल पासकोड या पासवर्ड अनलॉक विधि के साथ इस्तेमाल किया जा सकता है"
-
-#: plugins/security-privacy/LockSecurity.qml:566
-msgid "Fingerprint ID"
-msgstr "अंगूठे की पहचान"
+#: plugins/security-privacy/LockSecurity.qml:524
+#: plugins/security-privacy/PincodePrompts.qml:78
+msgid "Select pin code prompt:"
+msgstr "पिन कोड प्रॉम्प्ट चुनें:"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugins/security-privacy/PageComponent.qml:39
@@ -1987,7 +2000,7 @@ msgid "Security"
 msgstr "खुफिया"
 
 #: plugins/security-privacy/PageComponent.qml:131
-#: plugins/security-privacy/PhoneLocking.qml:32
+#: plugins/security-privacy/PhoneLocking.qml:33
 msgid "Locking and unlocking"
 msgstr "बंद करना और खोलना"
 
@@ -1998,63 +2011,73 @@ msgid "SIM PIN"
 msgstr "पिन सिम"
 
 #: plugins/security-privacy/PageComponent.qml:144
-#: plugins/security-privacy/PageComponent.qml:158
-#: plugins/security-privacy/PageComponent.qml:211
+#: plugins/security-privacy/PageComponent.qml:164
+#: plugins/security-privacy/PageComponent.qml:207
+#: plugins/security-privacy/PhoneLocking.qml:93
 msgid "On"
 msgstr "ओन"
 
 #: plugins/security-privacy/PageComponent.qml:148
-#: plugins/security-privacy/PageComponent.qml:158
-#: plugins/security-privacy/PageComponent.qml:211
+#: plugins/security-privacy/PageComponent.qml:164
+#: plugins/security-privacy/PageComponent.qml:207
+#: plugins/security-privacy/PhoneLocking.qml:93
 msgid "Off"
 msgstr "बंद"
 
-#: plugins/security-privacy/PageComponent.qml:165
+#: plugins/security-privacy/PageComponent.qml:171
 msgid "Privacy"
 msgstr "गोपनीयता"
 
-#: plugins/security-privacy/PageComponent.qml:169
-msgid "Stats on welcome screen"
-msgstr "स्वागत स्क्रीन पर आँकड़े"
-
-#: plugins/security-privacy/PageComponent.qml:179
+#: plugins/security-privacy/PageComponent.qml:175
 msgid "Messages on welcome screen"
 msgstr "प्रवेश दरवाजे पर संदेश"
 
-#: plugins/security-privacy/PhoneLocking.qml:61
+#: plugins/security-privacy/PhoneLocking.qml:71
 msgid "Passcode"
 msgstr "पासकोड"
 
-#: plugins/security-privacy/PhoneLocking.qml:62
+#: plugins/security-privacy/PhoneLocking.qml:72
 msgid "Passphrase"
 msgstr "पासफ्रेस"
 
-#: plugins/security-privacy/PhoneLocking.qml:127
+#: plugins/security-privacy/PhoneLocking.qml:92
+msgid "Fingerprint"
+msgstr "अंगूठी (Angoothi)"
+
+#: plugins/security-privacy/PhoneLocking.qml:107
+msgid "Fingerprint can only be used with passcode or password unlock method"
+msgstr "फ़िंगरप्रिंट केवल पासकोड या पासवर्ड अनलॉक विधि के साथ इस्तेमाल किया जा सकता है"
+
+#: plugins/security-privacy/PhoneLocking.qml:152
 msgid "Sleep locks immediately"
 msgstr "जागने का ब्लॉक तुरंत लागू होता है"
 
-#: plugins/security-privacy/PhoneLocking.qml:133
+#: plugins/security-privacy/PhoneLocking.qml:158
 msgid "When locked:"
 msgstr "जब बंद हो जाता है:"
 
-#: plugins/security-privacy/PhoneLocking.qml:139
+#: plugins/security-privacy/PhoneLocking.qml:163
+msgid "Stats on welcome screen"
+msgstr "स्वागत स्क्रीन पर आँकड़े"
+
+#: plugins/security-privacy/PhoneLocking.qml:174
 msgid "Allow Launcher"
 msgstr "Allow स्टार्टर"
 
-#: plugins/security-privacy/PhoneLocking.qml:153
+#: plugins/security-privacy/PhoneLocking.qml:188
 msgid "Allow quick settings"
 msgstr "जल्दी सेटिंग्स को तेज़ी से खोलें"
 
-#: plugins/security-privacy/PhoneLocking.qml:167
+#: plugins/security-privacy/PhoneLocking.qml:202
 msgid "Hide notifications content"
 msgstr "अपडेट नोटिफिकेशन सामग्री छिपाएं"
 
-#: plugins/security-privacy/PhoneLocking.qml:182
+#: plugins/security-privacy/PhoneLocking.qml:217
 msgid "Turn on lock security to restrict access when the device is locked."
 msgstr ""
 "जब डिवाइस बंद हो जाता है तो एक्सेस को प्रतिबंधित करने के लिए लॉक सुरक्षा को चालू करें।।"
 
-#: plugins/security-privacy/PhoneLocking.qml:183
+#: plugins/security-privacy/PhoneLocking.qml:218
 msgid "Other apps and functions will prompt you to unlock."
 msgstr "अन्य ऐप्स और सुविधाएँ आपको लॉक करने की आवश्यकता होगी।"
 
@@ -2066,26 +2089,6 @@ msgstr "पासकोड नंबर"
 #: plugins/security-privacy/PincodePrompts.qml:29
 msgid "edit"
 msgstr "संपादन"
-
-#: plugins/security-privacy/PincodePrompts.qml:55
-msgid "Keyboard prompt"
-msgstr "कीबोर्ड प्रोम्प्ट"
-
-#: plugins/security-privacy/PincodePrompts.qml:55
-msgid "Default keyboard input"
-msgstr "निर्दिष्ट कीबोर्ड प्रवेश"
-
-#: plugins/security-privacy/PincodePrompts.qml:56
-msgid "Circle pattern"
-msgstr "मुंडल पैटर्न"
-
-#: plugins/security-privacy/PincodePrompts.qml:56
-msgid "Click or swipe on digits to unlock"
-msgstr "अनलॉक करने के लिए अंकों पर क्लिक करें या स्वाइप करें"
-
-#: plugins/security-privacy/PincodePrompts.qml:78
-msgid "Select pin code prompt:"
-msgstr "पिन कोड प्रॉम्प्ट चुनें:"
 
 #: plugins/security-privacy/SimPin.qml:47
 msgid "Change SIM PIN"
@@ -2180,23 +2183,23 @@ msgstr ""
 msgid "Nokia HERE"
 msgstr "नोकिया हेरे"
 
-#: plugins/security-privacy/securityprivacy.cpp:419
+#: plugins/security-privacy/securityprivacy.cpp:367
 msgid "Incorrect passcode. Try again."
 msgstr "असफल पासकोड। फिर कोशिश करें।"
 
-#: plugins/security-privacy/securityprivacy.cpp:421
+#: plugins/security-privacy/securityprivacy.cpp:369
 msgid "Incorrect passphrase. Try again."
 msgstr "असफल पासवर्ड। फिर से आजमाएं।"
 
-#: plugins/security-privacy/securityprivacy.cpp:424
+#: plugins/security-privacy/securityprivacy.cpp:372
 msgid "Could not set security mode"
 msgstr "न सुरक्षा मोड सेट कर सक"
 
-#: plugins/security-privacy/securityprivacy.cpp:447
+#: plugins/security-privacy/securityprivacy.cpp:395
 msgid "Could not set security display hint"
 msgstr "नस्लीय संकेतों को सेट करने में असफल होना"
 
-#: plugins/security-privacy/securityprivacy.cpp:461
+#: plugins/security-privacy/securityprivacy.cpp:409
 msgid "Authentication token manipulation error"
 msgstr "पुनर्विधान परत का संचालन त्रुटि"
 
@@ -2381,8 +2384,7 @@ msgstr "वीपीएन (VPN)"
 msgid ""
 "To add a VPN configuration, download its config file or configure it "
 "manually."
-msgstr ""
-"जोड़ने के लिए एक वीपीएन निर्देशिका डाउनलोड करें या हाथ से इसकी सेटिंग करें।"
+msgstr "जोड़ने के लिए एक वीपीएन निर्देशिका डाउनलोड करें या हाथ से इसकी सेटिंग करें।"
 
 #: plugins/vpn/PageComponent.qml:82
 msgid "Add Manual Configuration…"
@@ -2661,8 +2663,7 @@ msgstr "%1, Exp.: %2"
 
 #: plugins/wifi/OtherNetwork.qml:519
 msgid "Using certificates is recommended as it increases security."
-msgstr ""
-"उपयोग करने की सर्टिफिकेट सुझाव दिया जाता है, क्योंकि यह सुरक्षा बढ़ाता है।"
+msgstr "उपयोग करने की सर्टिफिकेट सुझाव दिया जाता है, क्योंकि यह सुरक्षा बढ़ाता है।"
 
 #: plugins/wifi/OtherNetwork.qml:537
 msgid "Client certificate"
@@ -2740,11 +2741,17 @@ msgstr "व्यक्तिगत चोरी की पासवर्ड"
 msgid "Remember password"
 msgstr "याद रखें पासवर्ड"
 
-#: plugins/wifi/PageComponent.qml:135
+#: plugins/wifi/PageComponent.qml:75
+#, fuzzy
+#| msgid "General settings"
+msgid "Advanced settings"
+msgstr "Sāmānīk tattv"
+
+#: plugins/wifi/PageComponent.qml:157
 msgid "Connect to hidden network…"
 msgstr "छिपे हुए नेटवर्क से कनेक्ट …"
 
-#: plugins/wifi/PageComponent.qml:145 plugins/wifi/PreviousNetworks.qml:27
+#: plugins/wifi/PageComponent.qml:167 plugins/wifi/PreviousNetworks.qml:27
 msgid "Previous networks"
 msgstr "पिछले नेटवर्क"
 
@@ -3529,6 +3536,15 @@ msgstr "वाईफ़ी"
 #: plugin-strings.generated.js:372
 msgid "hidden"
 msgstr "मुश्किल"
+
+#~ msgid "Biometrics:"
+#~ msgstr "आयोगीयता:"
+
+#~ msgid "No fingerprints set"
+#~ msgstr "कोई छाप नहीं सेट है"
+
+#~ msgid "Fingerprint ID"
+#~ msgstr "अंगूठे की पहचान"
 
 #~ msgid "System;"
 #~ msgstr "प्रणाली;"

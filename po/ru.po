@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-10-22 15:35+0000\n"
+"POT-Creation-Date: 2026-05-27 11:43+0000\n"
 "PO-Revision-Date: 2026-05-18 15:11+0000\n"
 "Last-Translator: \"Roker2 (Dmitry Minko)\" <dimaminko2000@gmail.com>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -55,8 +55,7 @@ msgstr ""
 "Вам необходимо установить код-пароль или фразу-пароль для того чтобы "
 "использовать режим Разработчика."
 
-#: plugins/about/DevMode.qml:111 plugins/security-privacy/LockSecurity.qml:37
-#: plugins/security-privacy/PhoneLocking.qml:66
+#: plugins/about/DevMode.qml:111 plugins/security-privacy/LockSecurity.qml:36
 msgid "Lock security"
 msgstr "Защита блокировки"
 
@@ -122,8 +121,8 @@ msgstr "Последнее обновление"
 
 #: plugins/about/PageComponent.qml:210 plugins/battery/PageComponent.qml:351
 #: plugins/battery/PageComponent.qml:369 plugins/battery/SleepValues.qml:116
-#: plugins/security-privacy/PhoneLocking.qml:96
-#: plugins/security-privacy/PhoneLocking.qml:114
+#: plugins/security-privacy/PhoneLocking.qml:121
+#: plugins/security-privacy/PhoneLocking.qml:139
 #: plugins/wifi/NetworkDetails.qml:67
 msgid "Never"
 msgstr "Никогда"
@@ -272,7 +271,7 @@ msgstr "Неизвестное название"
 #: plugins/language/RebootNecessary.qml:48 plugins/printing/AddPrinter.qml:41
 #: plugins/reset/EraseEverything.qml:55 plugins/reset/ResetAllSettings.qml:39
 #: plugins/reset/ResetLauncherHome.qml:56
-#: plugins/security-privacy/LockSecurity.qml:364
+#: plugins/security-privacy/LockSecurity.qml:342
 #: plugins/security-privacy/SimPin.qml:178
 #: plugins/security-privacy/SimPin.qml:317 plugins/time-date/TimePicker.qml:76
 #: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:915
@@ -353,7 +352,7 @@ msgid "Preview"
 msgstr "Просмотреть"
 
 #: plugins/background/Preview.qml:58
-#: plugins/security-privacy/LockSecurity.qml:385
+#: plugins/security-privacy/LockSecurity.qml:363
 #: plugins/time-date/TimePicker.qml:85
 msgid "Set"
 msgstr "Выбрать"
@@ -451,18 +450,18 @@ msgid "Display brightness"
 msgstr "Яркость экрана"
 
 #: plugins/battery/PageComponent.qml:346
-#: plugins/security-privacy/PhoneLocking.qml:90
+#: plugins/security-privacy/PhoneLocking.qml:115
 msgid "Lock when idle"
 msgstr "Блокировать в режиме ожидания"
 
 #: plugins/battery/PageComponent.qml:346
-#: plugins/security-privacy/PhoneLocking.qml:91
+#: plugins/security-privacy/PhoneLocking.qml:116
 msgid "Sleep when idle"
 msgstr "Засыпать в режиме ожидания"
 
 #. TRANSLATORS: %1 is the number of seconds
 #: plugins/battery/PageComponent.qml:354
-#: plugins/security-privacy/PhoneLocking.qml:99
+#: plugins/security-privacy/PhoneLocking.qml:124
 #, qt-format
 msgid "After %1 second"
 msgid_plural "After %1 seconds"
@@ -476,8 +475,8 @@ msgstr[2] "Через %1 секунд"
 #: plugins/battery/SleepValues.qml:93 plugins/battery/SleepValues.qml:97
 #: plugins/battery/SleepValues.qml:101 plugins/battery/SleepValues.qml:105
 #: plugins/battery/SleepValues.qml:109 plugins/battery/SleepValues.qml:113
-#: plugins/security-privacy/PhoneLocking.qml:103
-#: plugins/security-privacy/PhoneLocking.qml:111
+#: plugins/security-privacy/PhoneLocking.qml:128
+#: plugins/security-privacy/PhoneLocking.qml:136
 #, qt-format
 msgid "After %1 minute"
 msgid_plural "After %1 minutes"
@@ -883,6 +882,14 @@ msgstr ""
 "Чем больше значение, тем шире область полосы прокрутки для запуска действия. "
 "По умолчанию 2."
 
+#: plugins/gestures/PageComponent.qml:162
+msgid "Screenshot editor"
+msgstr ""
+
+#: plugins/gestures/PageComponent.qml:181
+msgid "Allow editing screenshots when pressing Vol+ & Vol-."
+msgstr ""
+
 #: plugins/hotspot/HotspotSetup.qml:61
 msgid "Change Hotspot Setup"
 msgstr "Изменение настроек точки доступа"
@@ -913,7 +920,7 @@ msgid "Starting the hotspot will turn on Wi-Fi."
 msgstr "Включение точки доступа также включит и Wi-Fi."
 
 #: plugins/hotspot/HotspotSetup.qml:249
-#: plugins/security-privacy/LockSecurity.qml:383
+#: plugins/security-privacy/LockSecurity.qml:361
 #: plugins/security-privacy/SimPin.qml:186
 msgid "Change"
 msgstr "Изменить"
@@ -1409,7 +1416,7 @@ msgid "Bubbles"
 msgstr "Всплывающие уведомления"
 
 #: plugins/printing/AddPrinter.qml:34 plugins/printing/AddPrinterDetails.qml:54
-#: plugins/printing/PageComponent.qml:38
+#: plugins/printing/PageComponent.qml:39
 msgid "Add printer"
 msgstr "Добавить принтер"
 
@@ -1455,7 +1462,7 @@ msgstr "Дополнительно"
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
 #: plugins/security-privacy/Location.qml:34
-#: plugins/security-privacy/PageComponent.qml:203
+#: plugins/security-privacy/PageComponent.qml:199
 msgid "Location"
 msgstr "Местоположение"
 
@@ -1484,36 +1491,36 @@ msgid "PPD file"
 msgstr "Файл PPD"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
-#: plugins/printing/PageComponent.qml:32 plugin-strings.generated.js:236
+#: plugins/printing/PageComponent.qml:33 plugin-strings.generated.js:236
 msgid "Printing"
 msgstr "Печать"
 
-#: plugins/printing/PageComponent.qml:45
+#: plugins/printing/PageComponent.qml:46
 msgid "Manager Printer Jobs"
 msgstr "Управление принтером"
 
-#: plugins/printing/PageComponent.qml:106
+#: plugins/printing/PageComponent.qml:139
 msgid "Default printer"
 msgstr "Принтер по умолчанию"
 
-#: plugins/printing/PageComponent.qml:107
+#: plugins/printing/PageComponent.qml:140
 msgid "Configured printers"
 msgstr "Настроенные принтеры"
 
-#: plugins/printing/PageComponent.qml:115
+#: plugins/printing/PageComponent.qml:148
 msgid "Discovered printers"
 msgstr "Найденные принтеры"
 
-#: plugins/printing/PageComponent.qml:136
+#: plugins/printing/PageComponent.qml:169
 msgid "Delete"
 msgstr "Удалить"
 
-#: plugins/printing/PageComponent.qml:149
+#: plugins/printing/PageComponent.qml:182
 #: plugins/printing/printer-sub-pages/Policies.qml:50
 msgid "Set as Default"
 msgstr "Установить по умолчанию"
 
-#: plugins/printing/PageComponent.qml:190
+#: plugins/printing/PageComponent.qml:223
 msgid "There are no printers configured yet."
 msgstr "Нет настроенных принтеров."
 
@@ -1665,7 +1672,7 @@ msgid "Reset all system settings"
 msgstr "Сбросить все системные настройки"
 
 #: plugins/security-privacy/AppAccess.qml:29
-#: plugins/security-privacy/PageComponent.qml:222
+#: plugins/security-privacy/PageComponent.qml:218
 msgid "App permissions"
 msgstr "Разрешения приложений"
 
@@ -1691,9 +1698,15 @@ msgid "Online Accounts…"
 msgstr "Сетевые учётные записи…"
 
 #: plugins/security-privacy/Encryption.qml:33
-#: plugins/security-privacy/PageComponent.qml:157
+#: plugins/security-privacy/PageComponent.qml:161
 msgid "Encryption (Experimental)"
 msgstr ""
+
+#: plugins/security-privacy/Encryption.qml:33
+#: plugins/security-privacy/Encryption.qml:98
+#: plugins/security-privacy/PageComponent.qml:162
+msgid "Encryption"
+msgstr "Шифрование"
 
 #: plugins/security-privacy/Encryption.qml:57
 msgid "Setup failed, please try again later."
@@ -1738,10 +1751,6 @@ msgstr "Неизвестная ошибка"
 msgid "Error"
 msgstr ""
 
-#: plugins/security-privacy/Encryption.qml:98
-msgid "Encryption"
-msgstr "Шифрование"
-
 #: plugins/security-privacy/Encryption.qml:99
 msgid "Encrypting device, please don't close this window."
 msgstr ""
@@ -1774,23 +1783,29 @@ msgstr ""
 
 #: plugins/security-privacy/Encryption.qml:194
 msgid ""
+"• Encryption requires a PIN or passphrase to be set. Please set a PIN or "
+"passphrase before continuing."
+msgstr ""
+
+#: plugins/security-privacy/Encryption.qml:201
+msgid ""
 "• This device generation doesn't support encryption and container "
 "technologies with user data access at the same time. "
 msgstr ""
 
-#: plugins/security-privacy/Encryption.qml:202
+#: plugins/security-privacy/Encryption.qml:209
 msgid ""
 "• Data will be migrated to encrypted storage. The device needs some free "
 "space for this migration. "
 msgstr ""
 
-#: plugins/security-privacy/Encryption.qml:210
+#: plugins/security-privacy/Encryption.qml:217
 #, fuzzy
 #| msgid "Encryption"
 msgid "Encrypt device"
 msgstr "Шифрование"
 
-#: plugins/security-privacy/Encryption.qml:223
+#: plugins/security-privacy/Encryption.qml:231
 #, fuzzy
 #| msgid "Encryption"
 msgid "Encryption is enabled."
@@ -1900,102 +1915,105 @@ msgstr "Разрешить приложениям доступ к местопо
 msgid "None requested"
 msgstr "Не обнаружено"
 
-#: plugins/security-privacy/LockSecurity.qml:136
-#: plugins/security-privacy/LockSecurity.qml:515
+#: plugins/security-privacy/LockSecurity.qml:114
+#: plugins/security-privacy/LockSecurity.qml:499
 msgid "Change passcode…"
 msgstr "Изменение секретного кода…"
 
-#: plugins/security-privacy/LockSecurity.qml:138
-#: plugins/security-privacy/LockSecurity.qml:516
+#: plugins/security-privacy/LockSecurity.qml:116
+#: plugins/security-privacy/LockSecurity.qml:500
 msgid "Change passphrase…"
 msgstr "Изменить кодовую фразу…"
 
-#: plugins/security-privacy/LockSecurity.qml:145
+#: plugins/security-privacy/LockSecurity.qml:123
 msgid "Switch to swipe"
 msgstr "Использовать сдвиг"
 
-#: plugins/security-privacy/LockSecurity.qml:147
+#: plugins/security-privacy/LockSecurity.qml:125
 msgid "Switch to passcode"
 msgstr "Перейти на код"
 
-#: plugins/security-privacy/LockSecurity.qml:149
+#: plugins/security-privacy/LockSecurity.qml:127
 msgid "Switch to passphrase"
 msgstr "Переключить на кодовую фразу"
 
-#: plugins/security-privacy/LockSecurity.qml:158
+#: plugins/security-privacy/LockSecurity.qml:136
 msgid "Existing passcode"
 msgstr "Существующий код"
 
-#: plugins/security-privacy/LockSecurity.qml:160
+#: plugins/security-privacy/LockSecurity.qml:138
 msgid "Existing passphrase"
 msgstr "Текущая кодовая фраза"
 
-#: plugins/security-privacy/LockSecurity.qml:230
+#: plugins/security-privacy/LockSecurity.qml:208
 msgid "Choose passcode"
 msgstr "Выбрать код"
 
-#: plugins/security-privacy/LockSecurity.qml:232
+#: plugins/security-privacy/LockSecurity.qml:210
 msgid "Choose passphrase"
 msgstr "Введите кодовую фразу"
 
-#: plugins/security-privacy/LockSecurity.qml:290
+#: plugins/security-privacy/LockSecurity.qml:268
 msgid "Confirm passcode"
 msgstr "Подтвердить код"
 
-#: plugins/security-privacy/LockSecurity.qml:292
+#: plugins/security-privacy/LockSecurity.qml:270
 msgid "Confirm passphrase"
 msgstr "Подтвердите кодовую фразу"
 
-#: plugins/security-privacy/LockSecurity.qml:347
+#: plugins/security-privacy/LockSecurity.qml:325
 msgid "Those passcodes don't match. Try again."
 msgstr "Коды не совпадают. Попробуйте снова."
 
-#: plugins/security-privacy/LockSecurity.qml:350
+#: plugins/security-privacy/LockSecurity.qml:328
 msgid "Those passphrases don't match. Try again."
 msgstr "Кодовые фразы не совпадают. Попробуйте еще раз."
 
-#: plugins/security-privacy/LockSecurity.qml:380
+#: plugins/security-privacy/LockSecurity.qml:358
 msgid "Unset"
 msgstr "Отключить"
 
-#: plugins/security-privacy/LockSecurity.qml:479
+#: plugins/security-privacy/LockSecurity.qml:432
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Keyboard prompt"
+msgstr "Ввод с клавиатуры"
+
+#: plugins/security-privacy/LockSecurity.qml:432
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Default keyboard input"
+msgstr "Ввод с клавиатуры по умолчанию"
+
+#: plugins/security-privacy/LockSecurity.qml:433
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Circle pattern"
+msgstr ""
+
+#: plugins/security-privacy/LockSecurity.qml:433
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Click or swipe on digits to unlock"
+msgstr "Нажмите или проведите пальцем по цифрам, чтобы разблокировать"
+
+#: plugins/security-privacy/LockSecurity.qml:456
+#: plugins/security-privacy/PhoneLocking.qml:66
 msgid "Unlock the device using:"
 msgstr "Разблокировать устройство с помощью:"
 
-#: plugins/security-privacy/LockSecurity.qml:486
+#: plugins/security-privacy/LockSecurity.qml:465
 msgid "Swipe (no security)"
 msgstr "Сдвиг (не обеспечивает безопасность)"
 
-#: plugins/security-privacy/LockSecurity.qml:487
+#: plugins/security-privacy/LockSecurity.qml:466
 msgid "Passcode..."
 msgstr "Секретный код..."
 
-#: plugins/security-privacy/LockSecurity.qml:488
+#: plugins/security-privacy/LockSecurity.qml:467
 msgid "Passphrase..."
 msgstr "Пароль-фраза..."
 
-#: plugins/security-privacy/LockSecurity.qml:537
-msgid "Biometrics:"
-msgstr "Биометрия:"
-
-#: plugins/security-privacy/LockSecurity.qml:542
-#: plugins/security-privacy/PhoneLocking.qml:63
-msgid "Fingerprint"
-msgstr "Отпечаток пальца"
-
-#: plugins/security-privacy/LockSecurity.qml:545
-msgid "No fingerprints set"
-msgstr "Отпечатков пальца не установлено"
-
-#: plugins/security-privacy/LockSecurity.qml:562
-msgid "Fingerprint can only be used with passcode or password unlock method"
-msgstr ""
-"Отпечаток пальца может быть использован только с парольным или кодовым "
-"способом разблокировки"
-
-#: plugins/security-privacy/LockSecurity.qml:566
-msgid "Fingerprint ID"
-msgstr "Идентификатор отпечатка пальца"
+#: plugins/security-privacy/LockSecurity.qml:524
+#: plugins/security-privacy/PincodePrompts.qml:78
+msgid "Select pin code prompt:"
+msgstr "Выберите метод ввода пин-кода:"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugins/security-privacy/PageComponent.qml:39
@@ -2009,7 +2027,7 @@ msgid "Security"
 msgstr "Безопасность"
 
 #: plugins/security-privacy/PageComponent.qml:131
-#: plugins/security-privacy/PhoneLocking.qml:32
+#: plugins/security-privacy/PhoneLocking.qml:33
 msgid "Locking and unlocking"
 msgstr "Блокирование и разблокирование"
 
@@ -2020,65 +2038,77 @@ msgid "SIM PIN"
 msgstr "ПИН-код SIM-карты"
 
 #: plugins/security-privacy/PageComponent.qml:144
-#: plugins/security-privacy/PageComponent.qml:158
-#: plugins/security-privacy/PageComponent.qml:211
+#: plugins/security-privacy/PageComponent.qml:164
+#: plugins/security-privacy/PageComponent.qml:207
+#: plugins/security-privacy/PhoneLocking.qml:93
 msgid "On"
 msgstr "Включено"
 
 #: plugins/security-privacy/PageComponent.qml:148
-#: plugins/security-privacy/PageComponent.qml:158
-#: plugins/security-privacy/PageComponent.qml:211
+#: plugins/security-privacy/PageComponent.qml:164
+#: plugins/security-privacy/PageComponent.qml:207
+#: plugins/security-privacy/PhoneLocking.qml:93
 msgid "Off"
 msgstr "Выключить"
 
-#: plugins/security-privacy/PageComponent.qml:165
+#: plugins/security-privacy/PageComponent.qml:171
 msgid "Privacy"
 msgstr "Конфиденциальность"
 
-#: plugins/security-privacy/PageComponent.qml:169
-msgid "Stats on welcome screen"
-msgstr "Статистика на домашнем экране"
-
-#: plugins/security-privacy/PageComponent.qml:179
+#: plugins/security-privacy/PageComponent.qml:175
 msgid "Messages on welcome screen"
 msgstr "Сообщения на экране приветствия"
 
-#: plugins/security-privacy/PhoneLocking.qml:61
+#: plugins/security-privacy/PhoneLocking.qml:71
 msgid "Passcode"
 msgstr "Секретный код"
 
-#: plugins/security-privacy/PhoneLocking.qml:62
+#: plugins/security-privacy/PhoneLocking.qml:72
 msgid "Passphrase"
 msgstr "Пароль-фраза"
 
-#: plugins/security-privacy/PhoneLocking.qml:127
+#: plugins/security-privacy/PhoneLocking.qml:92
+msgid "Fingerprint"
+msgstr "Отпечаток пальца"
+
+#: plugins/security-privacy/PhoneLocking.qml:107
+msgid "Fingerprint can only be used with passcode or password unlock method"
+msgstr ""
+"Отпечаток пальца может быть использован только с парольным или кодовым "
+"способом разблокировки"
+
+#: plugins/security-privacy/PhoneLocking.qml:152
 msgid "Sleep locks immediately"
 msgstr "Блокировка при выключении экрана"
 
-#: plugins/security-privacy/PhoneLocking.qml:133
+#: plugins/security-privacy/PhoneLocking.qml:158
 msgid "When locked:"
 msgstr "Когда заблокировано:"
 
-#: plugins/security-privacy/PhoneLocking.qml:139
+#: plugins/security-privacy/PhoneLocking.qml:163
+msgid "Stats on welcome screen"
+msgstr "Статистика на домашнем экране"
+
+#: plugins/security-privacy/PhoneLocking.qml:174
 msgid "Allow Launcher"
 msgstr "Разрешить открытие панели запуска"
 
-#: plugins/security-privacy/PhoneLocking.qml:153
+#: plugins/security-privacy/PhoneLocking.qml:188
 msgid "Allow quick settings"
 msgstr "Разрешить быстрые настройки"
 
-#: plugins/security-privacy/PhoneLocking.qml:167
+#: plugins/security-privacy/PhoneLocking.qml:202
 #, fuzzy
 msgid "Hide notifications content"
 msgstr "Скрыть содержимое уведомлений"
 
-#: plugins/security-privacy/PhoneLocking.qml:182
+#: plugins/security-privacy/PhoneLocking.qml:217
 msgid "Turn on lock security to restrict access when the device is locked."
 msgstr ""
 "Включите блокировку с паролем для ограничения доступа, когда устройство "
 "заблокировано."
 
-#: plugins/security-privacy/PhoneLocking.qml:183
+#: plugins/security-privacy/PhoneLocking.qml:218
 msgid "Other apps and functions will prompt you to unlock."
 msgstr "Другие приложения предложат вам разблокировать устройство."
 
@@ -2090,26 +2120,6 @@ msgstr "Цифровой код"
 #: plugins/security-privacy/PincodePrompts.qml:29
 msgid "edit"
 msgstr "редактировать"
-
-#: plugins/security-privacy/PincodePrompts.qml:55
-msgid "Keyboard prompt"
-msgstr "Ввод с клавиатуры"
-
-#: plugins/security-privacy/PincodePrompts.qml:55
-msgid "Default keyboard input"
-msgstr "Ввод с клавиатуры по умолчанию"
-
-#: plugins/security-privacy/PincodePrompts.qml:56
-msgid "Circle pattern"
-msgstr ""
-
-#: plugins/security-privacy/PincodePrompts.qml:56
-msgid "Click or swipe on digits to unlock"
-msgstr "Нажмите или проведите пальцем по цифрам, чтобы разблокировать"
-
-#: plugins/security-privacy/PincodePrompts.qml:78
-msgid "Select pin code prompt:"
-msgstr "Выберите метод ввода пин-кода:"
 
 #: plugins/security-privacy/SimPin.qml:47
 msgid "Change SIM PIN"
@@ -2206,23 +2216,23 @@ msgstr ""
 msgid "Nokia HERE"
 msgstr "Nokia HERE"
 
-#: plugins/security-privacy/securityprivacy.cpp:419
+#: plugins/security-privacy/securityprivacy.cpp:367
 msgid "Incorrect passcode. Try again."
 msgstr "Неправильный код. Попробуйте ещё раз."
 
-#: plugins/security-privacy/securityprivacy.cpp:421
+#: plugins/security-privacy/securityprivacy.cpp:369
 msgid "Incorrect passphrase. Try again."
 msgstr "Неправильная кодовая фраза. Попробуйте ещё раз."
 
-#: plugins/security-privacy/securityprivacy.cpp:424
+#: plugins/security-privacy/securityprivacy.cpp:372
 msgid "Could not set security mode"
 msgstr "Не удалось установить режим безопасности"
 
-#: plugins/security-privacy/securityprivacy.cpp:447
+#: plugins/security-privacy/securityprivacy.cpp:395
 msgid "Could not set security display hint"
 msgstr "Не удалось настроить экранную подсказку"
 
-#: plugins/security-privacy/securityprivacy.cpp:461
+#: plugins/security-privacy/securityprivacy.cpp:409
 msgid "Authentication token manipulation error"
 msgstr "Ошибка при операциях с маркером проверки подлинности"
 
@@ -2789,11 +2799,17 @@ msgstr "Пароль персонального ключа"
 msgid "Remember password"
 msgstr "Запомнить пароль"
 
-#: plugins/wifi/PageComponent.qml:135
+#: plugins/wifi/PageComponent.qml:75
+#, fuzzy
+#| msgid "General settings"
+msgid "Advanced settings"
+msgstr "Основные настройки"
+
+#: plugins/wifi/PageComponent.qml:157
 msgid "Connect to hidden network…"
 msgstr "Подключиться к скрытой сети…"
 
-#: plugins/wifi/PageComponent.qml:145 plugins/wifi/PreviousNetworks.qml:27
+#: plugins/wifi/PageComponent.qml:167 plugins/wifi/PreviousNetworks.qml:27
 msgid "Previous networks"
 msgstr "Предыдущие сети"
 
@@ -3588,6 +3604,15 @@ msgstr "WiFi"
 #: plugin-strings.generated.js:372
 msgid "hidden"
 msgstr "скрытые"
+
+#~ msgid "Biometrics:"
+#~ msgstr "Биометрия:"
+
+#~ msgid "No fingerprints set"
+#~ msgstr "Отпечатков пальца не установлено"
+
+#~ msgid "Fingerprint ID"
+#~ msgstr "Идентификатор отпечатка пальца"
 
 #~ msgid "Connect another device:"
 #~ msgstr "Подключить другое устройство:"

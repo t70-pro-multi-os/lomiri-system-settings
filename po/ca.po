@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-10-22 15:35+0000\n"
+"POT-Creation-Date: 2026-05-27 11:43+0000\n"
 "PO-Revision-Date: 2026-05-18 15:11+0000\n"
 "Last-Translator: Walter Garcia-Fontes <walter.garcia@upf.edu>\n"
 "Language-Team: Catalan <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -58,8 +58,7 @@ msgstr ""
 "Us caldrà establir un codi d'accés o contrasenya per utilitzar el mode de "
 "desenvolupament."
 
-#: plugins/about/DevMode.qml:111 plugins/security-privacy/LockSecurity.qml:37
-#: plugins/security-privacy/PhoneLocking.qml:66
+#: plugins/about/DevMode.qml:111 plugins/security-privacy/LockSecurity.qml:36
 msgid "Lock security"
 msgstr "Seguretat del bloqueig"
 
@@ -124,8 +123,8 @@ msgstr "Darrera actualització"
 
 #: plugins/about/PageComponent.qml:210 plugins/battery/PageComponent.qml:351
 #: plugins/battery/PageComponent.qml:369 plugins/battery/SleepValues.qml:116
-#: plugins/security-privacy/PhoneLocking.qml:96
-#: plugins/security-privacy/PhoneLocking.qml:114
+#: plugins/security-privacy/PhoneLocking.qml:121
+#: plugins/security-privacy/PhoneLocking.qml:139
 #: plugins/wifi/NetworkDetails.qml:67
 msgid "Never"
 msgstr "Mai"
@@ -274,7 +273,7 @@ msgstr "Títol desconegut"
 #: plugins/language/RebootNecessary.qml:48 plugins/printing/AddPrinter.qml:41
 #: plugins/reset/EraseEverything.qml:55 plugins/reset/ResetAllSettings.qml:39
 #: plugins/reset/ResetLauncherHome.qml:56
-#: plugins/security-privacy/LockSecurity.qml:364
+#: plugins/security-privacy/LockSecurity.qml:342
 #: plugins/security-privacy/SimPin.qml:178
 #: plugins/security-privacy/SimPin.qml:317 plugins/time-date/TimePicker.qml:76
 #: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:915
@@ -352,7 +351,7 @@ msgid "Preview"
 msgstr "Visualització prèvia"
 
 #: plugins/background/Preview.qml:58
-#: plugins/security-privacy/LockSecurity.qml:385
+#: plugins/security-privacy/LockSecurity.qml:363
 #: plugins/time-date/TimePicker.qml:85
 msgid "Set"
 msgstr "Estableix"
@@ -447,18 +446,18 @@ msgid "Display brightness"
 msgstr "Brillantor de la pantalla"
 
 #: plugins/battery/PageComponent.qml:346
-#: plugins/security-privacy/PhoneLocking.qml:90
+#: plugins/security-privacy/PhoneLocking.qml:115
 msgid "Lock when idle"
 msgstr "Blocatge per inactivitat"
 
 #: plugins/battery/PageComponent.qml:346
-#: plugins/security-privacy/PhoneLocking.qml:91
+#: plugins/security-privacy/PhoneLocking.qml:116
 msgid "Sleep when idle"
 msgstr "Atura temporalment en inactivitat"
 
 #. TRANSLATORS: %1 is the number of seconds
 #: plugins/battery/PageComponent.qml:354
-#: plugins/security-privacy/PhoneLocking.qml:99
+#: plugins/security-privacy/PhoneLocking.qml:124
 #, qt-format
 msgid "After %1 second"
 msgid_plural "After %1 seconds"
@@ -471,8 +470,8 @@ msgstr[1] "Després de %1 segons"
 #: plugins/battery/SleepValues.qml:93 plugins/battery/SleepValues.qml:97
 #: plugins/battery/SleepValues.qml:101 plugins/battery/SleepValues.qml:105
 #: plugins/battery/SleepValues.qml:109 plugins/battery/SleepValues.qml:113
-#: plugins/security-privacy/PhoneLocking.qml:103
-#: plugins/security-privacy/PhoneLocking.qml:111
+#: plugins/security-privacy/PhoneLocking.qml:128
+#: plugins/security-privacy/PhoneLocking.qml:136
 #, qt-format
 msgid "After %1 minute"
 msgid_plural "After %1 minutes"
@@ -872,6 +871,14 @@ msgstr ""
 "Amb un valor més alt, l'àrea de lliscament a les vores per activar una acció "
 "és més àmplia. El valor per defecte és 2."
 
+#: plugins/gestures/PageComponent.qml:162
+msgid "Screenshot editor"
+msgstr ""
+
+#: plugins/gestures/PageComponent.qml:181
+msgid "Allow editing screenshots when pressing Vol+ & Vol-."
+msgstr ""
+
 #: plugins/hotspot/HotspotSetup.qml:61
 msgid "Change Hotspot Setup"
 msgstr "Canvia els paràmetres del punt d'accés Wi-Fi"
@@ -902,7 +909,7 @@ msgid "Starting the hotspot will turn on Wi-Fi."
 msgstr "En iniciar el punt d'accés s'activarà la xarxa sense fil."
 
 #: plugins/hotspot/HotspotSetup.qml:249
-#: plugins/security-privacy/LockSecurity.qml:383
+#: plugins/security-privacy/LockSecurity.qml:361
 #: plugins/security-privacy/SimPin.qml:186
 msgid "Change"
 msgstr "Canvia"
@@ -1398,7 +1405,7 @@ msgid "Bubbles"
 msgstr "Bombolles"
 
 #: plugins/printing/AddPrinter.qml:34 plugins/printing/AddPrinterDetails.qml:54
-#: plugins/printing/PageComponent.qml:38
+#: plugins/printing/PageComponent.qml:39
 msgid "Add printer"
 msgstr "Afegeix una impressora"
 
@@ -1444,7 +1451,7 @@ msgstr "Opcional"
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
 #: plugins/security-privacy/Location.qml:34
-#: plugins/security-privacy/PageComponent.qml:203
+#: plugins/security-privacy/PageComponent.qml:199
 msgid "Location"
 msgstr "Posició"
 
@@ -1473,36 +1480,36 @@ msgid "PPD file"
 msgstr "Fitxer PPD"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
-#: plugins/printing/PageComponent.qml:32 plugin-strings.generated.js:236
+#: plugins/printing/PageComponent.qml:33 plugin-strings.generated.js:236
 msgid "Printing"
 msgstr "Imprimint"
 
-#: plugins/printing/PageComponent.qml:45
+#: plugins/printing/PageComponent.qml:46
 msgid "Manager Printer Jobs"
 msgstr "Tasques d'impressió del gestor"
 
-#: plugins/printing/PageComponent.qml:106
+#: plugins/printing/PageComponent.qml:139
 msgid "Default printer"
 msgstr "Impressora predeterminada"
 
-#: plugins/printing/PageComponent.qml:107
+#: plugins/printing/PageComponent.qml:140
 msgid "Configured printers"
 msgstr "Impressores configurades"
 
-#: plugins/printing/PageComponent.qml:115
+#: plugins/printing/PageComponent.qml:148
 msgid "Discovered printers"
 msgstr "Impressores descobertes"
 
-#: plugins/printing/PageComponent.qml:136
+#: plugins/printing/PageComponent.qml:169
 msgid "Delete"
 msgstr "Elimina"
 
-#: plugins/printing/PageComponent.qml:149
+#: plugins/printing/PageComponent.qml:182
 #: plugins/printing/printer-sub-pages/Policies.qml:50
 msgid "Set as Default"
 msgstr "Estableix com a predeterminada"
 
-#: plugins/printing/PageComponent.qml:190
+#: plugins/printing/PageComponent.qml:223
 msgid "There are no printers configured yet."
 msgstr "No hi ha cap impressora configurada encara."
 
@@ -1654,7 +1661,7 @@ msgid "Reset all system settings"
 msgstr "Reinicialitza tots els paràmetres del sistema"
 
 #: plugins/security-privacy/AppAccess.qml:29
-#: plugins/security-privacy/PageComponent.qml:222
+#: plugins/security-privacy/PageComponent.qml:218
 msgid "App permissions"
 msgstr "Permisos de les aplicacions"
 
@@ -1680,9 +1687,15 @@ msgid "Online Accounts…"
 msgstr "Comptes en línia…"
 
 #: plugins/security-privacy/Encryption.qml:33
-#: plugins/security-privacy/PageComponent.qml:157
+#: plugins/security-privacy/PageComponent.qml:161
 msgid "Encryption (Experimental)"
 msgstr "Xifratge (experimental)"
+
+#: plugins/security-privacy/Encryption.qml:33
+#: plugins/security-privacy/Encryption.qml:98
+#: plugins/security-privacy/PageComponent.qml:162
+msgid "Encryption"
+msgstr "Xifratge"
 
 #: plugins/security-privacy/Encryption.qml:57
 msgid "Setup failed, please try again later."
@@ -1735,10 +1748,6 @@ msgstr "Error desconegut"
 msgid "Error"
 msgstr "Error"
 
-#: plugins/security-privacy/Encryption.qml:98
-msgid "Encryption"
-msgstr "Xifratge"
-
 #: plugins/security-privacy/Encryption.qml:99
 msgid "Encrypting device, please don't close this window."
 msgstr ""
@@ -1766,13 +1775,19 @@ msgstr ""
 
 #: plugins/security-privacy/Encryption.qml:194
 msgid ""
+"• Encryption requires a PIN or passphrase to be set. Please set a PIN or "
+"passphrase before continuing."
+msgstr ""
+
+#: plugins/security-privacy/Encryption.qml:201
+msgid ""
 "• This device generation doesn't support encryption and container "
 "technologies with user data access at the same time. "
 msgstr ""
 ". Aquesta generació de dispositius no admet tecnologies de xifrat i "
 "contenidor amb accés a dades d'usuari al mateix temps. "
 
-#: plugins/security-privacy/Encryption.qml:202
+#: plugins/security-privacy/Encryption.qml:209
 msgid ""
 "• Data will be migrated to encrypted storage. The device needs some free "
 "space for this migration. "
@@ -1780,11 +1795,11 @@ msgstr ""
 ". Les dades seran migrades a emmagatzematge xifrat. El dispositiu necessita "
 "una mica d'espai lliure per a aquesta migració. "
 
-#: plugins/security-privacy/Encryption.qml:210
+#: plugins/security-privacy/Encryption.qml:217
 msgid "Encrypt device"
 msgstr "Xifratge"
 
-#: plugins/security-privacy/Encryption.qml:223
+#: plugins/security-privacy/Encryption.qml:231
 msgid "Encryption is enabled."
 msgstr "L'encriptació està activada."
 
@@ -1895,102 +1910,105 @@ msgstr "Permet a les aplicacions accedir a aquesta ubicació:"
 msgid "None requested"
 msgstr "Cap sol·licitat"
 
-#: plugins/security-privacy/LockSecurity.qml:136
-#: plugins/security-privacy/LockSecurity.qml:515
+#: plugins/security-privacy/LockSecurity.qml:114
+#: plugins/security-privacy/LockSecurity.qml:499
 msgid "Change passcode…"
 msgstr "Canvia el codi d'accés…"
 
-#: plugins/security-privacy/LockSecurity.qml:138
-#: plugins/security-privacy/LockSecurity.qml:516
+#: plugins/security-privacy/LockSecurity.qml:116
+#: plugins/security-privacy/LockSecurity.qml:500
 msgid "Change passphrase…"
 msgstr "Canvia la contrasenya…"
 
-#: plugins/security-privacy/LockSecurity.qml:145
+#: plugins/security-privacy/LockSecurity.qml:123
 msgid "Switch to swipe"
 msgstr "Canvia a lliscament amb el dit"
 
-#: plugins/security-privacy/LockSecurity.qml:147
+#: plugins/security-privacy/LockSecurity.qml:125
 msgid "Switch to passcode"
 msgstr "Canvia a codi d'accés"
 
-#: plugins/security-privacy/LockSecurity.qml:149
+#: plugins/security-privacy/LockSecurity.qml:127
 msgid "Switch to passphrase"
 msgstr "Canvia a contrasenya"
 
-#: plugins/security-privacy/LockSecurity.qml:158
+#: plugins/security-privacy/LockSecurity.qml:136
 msgid "Existing passcode"
 msgstr "Codi d'accés actual"
 
-#: plugins/security-privacy/LockSecurity.qml:160
+#: plugins/security-privacy/LockSecurity.qml:138
 msgid "Existing passphrase"
 msgstr "Contrasenya existent"
 
-#: plugins/security-privacy/LockSecurity.qml:230
+#: plugins/security-privacy/LockSecurity.qml:208
 msgid "Choose passcode"
 msgstr "Trieu el codi d'accés"
 
-#: plugins/security-privacy/LockSecurity.qml:232
+#: plugins/security-privacy/LockSecurity.qml:210
 msgid "Choose passphrase"
 msgstr "Escolliu una contrasenya"
 
-#: plugins/security-privacy/LockSecurity.qml:290
+#: plugins/security-privacy/LockSecurity.qml:268
 msgid "Confirm passcode"
 msgstr "Confirmeu el codi d'accés"
 
-#: plugins/security-privacy/LockSecurity.qml:292
+#: plugins/security-privacy/LockSecurity.qml:270
 msgid "Confirm passphrase"
 msgstr "Confirmeu la contrasenya"
 
-#: plugins/security-privacy/LockSecurity.qml:347
+#: plugins/security-privacy/LockSecurity.qml:325
 msgid "Those passcodes don't match. Try again."
 msgstr "Els codis d'accés no coincideixen. Torneu-ho a intentar."
 
-#: plugins/security-privacy/LockSecurity.qml:350
+#: plugins/security-privacy/LockSecurity.qml:328
 msgid "Those passphrases don't match. Try again."
 msgstr "Les contrasenyes no coincideixen. Torneu-ho a intentar."
 
-#: plugins/security-privacy/LockSecurity.qml:380
+#: plugins/security-privacy/LockSecurity.qml:358
 msgid "Unset"
 msgstr "Desconfigura-ho"
 
-#: plugins/security-privacy/LockSecurity.qml:479
+#: plugins/security-privacy/LockSecurity.qml:432
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Keyboard prompt"
+msgstr "Sol·licitud del teclat"
+
+#: plugins/security-privacy/LockSecurity.qml:432
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Default keyboard input"
+msgstr "Entrada predeterminada del teclat"
+
+#: plugins/security-privacy/LockSecurity.qml:433
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Circle pattern"
+msgstr "Patró de cercle"
+
+#: plugins/security-privacy/LockSecurity.qml:433
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Click or swipe on digits to unlock"
+msgstr "Feu clic o llisca sobre els dígits per desbloquejar"
+
+#: plugins/security-privacy/LockSecurity.qml:456
+#: plugins/security-privacy/PhoneLocking.qml:66
 msgid "Unlock the device using:"
 msgstr "Desbloqueja el telèfon amb:"
 
-#: plugins/security-privacy/LockSecurity.qml:486
+#: plugins/security-privacy/LockSecurity.qml:465
 msgid "Swipe (no security)"
 msgstr "Lliscament del dit (sense seguretat)"
 
-#: plugins/security-privacy/LockSecurity.qml:487
+#: plugins/security-privacy/LockSecurity.qml:466
 msgid "Passcode..."
 msgstr "Codi..."
 
-#: plugins/security-privacy/LockSecurity.qml:488
+#: plugins/security-privacy/LockSecurity.qml:467
 msgid "Passphrase..."
 msgstr "Contrasenya..."
 
-#: plugins/security-privacy/LockSecurity.qml:537
-msgid "Biometrics:"
-msgstr "Biometria:"
-
-#: plugins/security-privacy/LockSecurity.qml:542
-#: plugins/security-privacy/PhoneLocking.qml:63
-msgid "Fingerprint"
-msgstr "Empremta digital"
-
-#: plugins/security-privacy/LockSecurity.qml:545
-msgid "No fingerprints set"
-msgstr "Empremta digital"
-
-#: plugins/security-privacy/LockSecurity.qml:562
-msgid "Fingerprint can only be used with passcode or password unlock method"
-msgstr ""
-"L'empremta digital només es pot utilitzar amb codi d'accés o mètode de "
-"desbloqueig de contrasenya"
-
-#: plugins/security-privacy/LockSecurity.qml:566
-msgid "Fingerprint ID"
-msgstr "ID de l'empremta"
+#: plugins/security-privacy/LockSecurity.qml:524
+#: plugins/security-privacy/PincodePrompts.qml:78
+msgid "Select pin code prompt:"
+msgstr "Selecciona la sol·licitud del codi PIN:"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugins/security-privacy/PageComponent.qml:39
@@ -2004,7 +2022,7 @@ msgid "Security"
 msgstr "Seguretat"
 
 #: plugins/security-privacy/PageComponent.qml:131
-#: plugins/security-privacy/PhoneLocking.qml:32
+#: plugins/security-privacy/PhoneLocking.qml:33
 msgid "Locking and unlocking"
 msgstr "Bloqueig i desbloqueig"
 
@@ -2015,64 +2033,76 @@ msgid "SIM PIN"
 msgstr "PIN de la targeta SIM"
 
 #: plugins/security-privacy/PageComponent.qml:144
-#: plugins/security-privacy/PageComponent.qml:158
-#: plugins/security-privacy/PageComponent.qml:211
+#: plugins/security-privacy/PageComponent.qml:164
+#: plugins/security-privacy/PageComponent.qml:207
+#: plugins/security-privacy/PhoneLocking.qml:93
 msgid "On"
 msgstr "Activat"
 
 #: plugins/security-privacy/PageComponent.qml:148
-#: plugins/security-privacy/PageComponent.qml:158
-#: plugins/security-privacy/PageComponent.qml:211
+#: plugins/security-privacy/PageComponent.qml:164
+#: plugins/security-privacy/PageComponent.qml:207
+#: plugins/security-privacy/PhoneLocking.qml:93
 msgid "Off"
 msgstr "Inactiu"
 
-#: plugins/security-privacy/PageComponent.qml:165
+#: plugins/security-privacy/PageComponent.qml:171
 msgid "Privacy"
 msgstr "Privadesa"
 
-#: plugins/security-privacy/PageComponent.qml:169
-msgid "Stats on welcome screen"
-msgstr "Estadístiques a la pantalla de benvinguda"
-
-#: plugins/security-privacy/PageComponent.qml:179
+#: plugins/security-privacy/PageComponent.qml:175
 msgid "Messages on welcome screen"
 msgstr "Missatges a la pantalla de benvinguda"
 
-#: plugins/security-privacy/PhoneLocking.qml:61
+#: plugins/security-privacy/PhoneLocking.qml:71
 msgid "Passcode"
 msgstr "Codi d'accés"
 
-#: plugins/security-privacy/PhoneLocking.qml:62
+#: plugins/security-privacy/PhoneLocking.qml:72
 msgid "Passphrase"
 msgstr "Contrasenya"
 
-#: plugins/security-privacy/PhoneLocking.qml:127
+#: plugins/security-privacy/PhoneLocking.qml:92
+msgid "Fingerprint"
+msgstr "Empremta digital"
+
+#: plugins/security-privacy/PhoneLocking.qml:107
+msgid "Fingerprint can only be used with passcode or password unlock method"
+msgstr ""
+"L'empremta digital només es pot utilitzar amb codi d'accés o mètode de "
+"desbloqueig de contrasenya"
+
+#: plugins/security-privacy/PhoneLocking.qml:152
 msgid "Sleep locks immediately"
 msgstr "En aturar-se temporalment es bloquejarà immediatament"
 
-#: plugins/security-privacy/PhoneLocking.qml:133
+#: plugins/security-privacy/PhoneLocking.qml:158
 msgid "When locked:"
 msgstr "En l'estat de bloqueig, permet:"
 
-#: plugins/security-privacy/PhoneLocking.qml:139
+#: plugins/security-privacy/PhoneLocking.qml:163
+msgid "Stats on welcome screen"
+msgstr "Estadístiques a la pantalla de benvinguda"
+
+#: plugins/security-privacy/PhoneLocking.qml:174
 msgid "Allow Launcher"
 msgstr "Llançador"
 
-#: plugins/security-privacy/PhoneLocking.qml:153
+#: plugins/security-privacy/PhoneLocking.qml:188
 msgid "Allow quick settings"
 msgstr "Notificacions i paràmetres ràpids"
 
-#: plugins/security-privacy/PhoneLocking.qml:167
+#: plugins/security-privacy/PhoneLocking.qml:202
 msgid "Hide notifications content"
 msgstr "Amaga el contingut de les notificacions"
 
-#: plugins/security-privacy/PhoneLocking.qml:182
+#: plugins/security-privacy/PhoneLocking.qml:217
 msgid "Turn on lock security to restrict access when the device is locked."
 msgstr ""
 "Activeu la seguretat del bloqueig per restringir l'accés al dispositiu quan "
 "estigui bloquejat."
 
-#: plugins/security-privacy/PhoneLocking.qml:183
+#: plugins/security-privacy/PhoneLocking.qml:218
 msgid "Other apps and functions will prompt you to unlock."
 msgstr "Altres aplicacions i funcions sol·licitaran el desbloqueig."
 
@@ -2084,26 +2114,6 @@ msgstr "Codi d'accés de 4 dígits"
 #: plugins/security-privacy/PincodePrompts.qml:29
 msgid "edit"
 msgstr "edita"
-
-#: plugins/security-privacy/PincodePrompts.qml:55
-msgid "Keyboard prompt"
-msgstr "Sol·licitud del teclat"
-
-#: plugins/security-privacy/PincodePrompts.qml:55
-msgid "Default keyboard input"
-msgstr "Entrada predeterminada del teclat"
-
-#: plugins/security-privacy/PincodePrompts.qml:56
-msgid "Circle pattern"
-msgstr "Patró de cercle"
-
-#: plugins/security-privacy/PincodePrompts.qml:56
-msgid "Click or swipe on digits to unlock"
-msgstr "Feu clic o llisca sobre els dígits per desbloquejar"
-
-#: plugins/security-privacy/PincodePrompts.qml:78
-msgid "Select pin code prompt:"
-msgstr "Selecciona la sol·licitud del codi PIN:"
 
 #: plugins/security-privacy/SimPin.qml:47
 msgid "Change SIM PIN"
@@ -2199,23 +2209,23 @@ msgstr ""
 msgid "Nokia HERE"
 msgstr "Nokia HERE"
 
-#: plugins/security-privacy/securityprivacy.cpp:419
+#: plugins/security-privacy/securityprivacy.cpp:367
 msgid "Incorrect passcode. Try again."
 msgstr "El codi d'accés és incorrecte, torneu-ho a intentar."
 
-#: plugins/security-privacy/securityprivacy.cpp:421
+#: plugins/security-privacy/securityprivacy.cpp:369
 msgid "Incorrect passphrase. Try again."
 msgstr "La contrasenya és incorrecta. Torneu-ho a provar."
 
-#: plugins/security-privacy/securityprivacy.cpp:424
+#: plugins/security-privacy/securityprivacy.cpp:372
 msgid "Could not set security mode"
 msgstr "No s'ha pogut establir el mode de seguretat"
 
-#: plugins/security-privacy/securityprivacy.cpp:447
+#: plugins/security-privacy/securityprivacy.cpp:395
 msgid "Could not set security display hint"
 msgstr "No s'ha pogut establir el consell en pantalla de la seguretat"
 
-#: plugins/security-privacy/securityprivacy.cpp:461
+#: plugins/security-privacy/securityprivacy.cpp:409
 msgid "Authentication token manipulation error"
 msgstr "Error de manipulació del testimoni d'autenticació"
 
@@ -2762,11 +2772,17 @@ msgstr "Contrasenya de la clau privada"
 msgid "Remember password"
 msgstr "Recorda la contrasenya"
 
-#: plugins/wifi/PageComponent.qml:135
+#: plugins/wifi/PageComponent.qml:75
+#, fuzzy
+#| msgid "General settings"
+msgid "Advanced settings"
+msgstr "Paràmetres generals"
+
+#: plugins/wifi/PageComponent.qml:157
 msgid "Connect to hidden network…"
 msgstr "Connecteu-vos a una xarxa oculta…"
 
-#: plugins/wifi/PageComponent.qml:145 plugins/wifi/PreviousNetworks.qml:27
+#: plugins/wifi/PageComponent.qml:167 plugins/wifi/PreviousNetworks.qml:27
 msgid "Previous networks"
 msgstr "Xarxes anteriors"
 
@@ -3551,6 +3567,15 @@ msgstr "WiFi"
 #: plugin-strings.generated.js:372
 msgid "hidden"
 msgstr "ocult"
+
+#~ msgid "Biometrics:"
+#~ msgstr "Biometria:"
+
+#~ msgid "No fingerprints set"
+#~ msgstr "Empremta digital"
+
+#~ msgid "Fingerprint ID"
+#~ msgstr "ID de l'empremta"
 
 #~ msgid "Connect another device:"
 #~ msgstr "Connecta un altre dispositiu:"

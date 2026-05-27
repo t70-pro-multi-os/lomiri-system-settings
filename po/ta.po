@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-10-22 15:35+0000\n"
+"POT-Creation-Date: 2026-05-27 11:43+0000\n"
 "PO-Revision-Date: 2026-04-17 21:00+0000\n"
 "Last-Translator: Alagirisamy Rengaraj <radhaalagirisamy@gmail.com>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -54,8 +54,7 @@ msgstr ""
 "'மேம்பாட்டாளர்' முறையை பயன்படுத்த, நீங்கள் கடவுக்குறியீட்டையோ அல்லது கடவுச்சொல்லையோ "
 "அமைக்க வேண்டும்."
 
-#: plugins/about/DevMode.qml:111 plugins/security-privacy/LockSecurity.qml:37
-#: plugins/security-privacy/PhoneLocking.qml:66
+#: plugins/about/DevMode.qml:111 plugins/security-privacy/LockSecurity.qml:36
 msgid "Lock security"
 msgstr "பூட்டுப் பாதுகாப்பு"
 
@@ -120,8 +119,8 @@ msgstr "கடைசியாக புதுப்பிக்கப்பட�
 
 #: plugins/about/PageComponent.qml:210 plugins/battery/PageComponent.qml:351
 #: plugins/battery/PageComponent.qml:369 plugins/battery/SleepValues.qml:116
-#: plugins/security-privacy/PhoneLocking.qml:96
-#: plugins/security-privacy/PhoneLocking.qml:114
+#: plugins/security-privacy/PhoneLocking.qml:121
+#: plugins/security-privacy/PhoneLocking.qml:139
 #: plugins/wifi/NetworkDetails.qml:67
 msgid "Never"
 msgstr "எப்போதுமில்லை"
@@ -270,7 +269,7 @@ msgstr "தெரியாத தலைப்பு"
 #: plugins/language/RebootNecessary.qml:48 plugins/printing/AddPrinter.qml:41
 #: plugins/reset/EraseEverything.qml:55 plugins/reset/ResetAllSettings.qml:39
 #: plugins/reset/ResetLauncherHome.qml:56
-#: plugins/security-privacy/LockSecurity.qml:364
+#: plugins/security-privacy/LockSecurity.qml:342
 #: plugins/security-privacy/SimPin.qml:178
 #: plugins/security-privacy/SimPin.qml:317 plugins/time-date/TimePicker.qml:76
 #: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:915
@@ -350,7 +349,7 @@ msgid "Preview"
 msgstr "முன்பார்வை"
 
 #: plugins/background/Preview.qml:58
-#: plugins/security-privacy/LockSecurity.qml:385
+#: plugins/security-privacy/LockSecurity.qml:363
 #: plugins/time-date/TimePicker.qml:85
 msgid "Set"
 msgstr "அமைக்க"
@@ -445,18 +444,18 @@ msgid "Display brightness"
 msgstr "ஒளியளவு"
 
 #: plugins/battery/PageComponent.qml:346
-#: plugins/security-privacy/PhoneLocking.qml:90
+#: plugins/security-privacy/PhoneLocking.qml:115
 msgid "Lock when idle"
 msgstr "வேலையற்ற நிலையில் பூட்டுக"
 
 #: plugins/battery/PageComponent.qml:346
-#: plugins/security-privacy/PhoneLocking.qml:91
+#: plugins/security-privacy/PhoneLocking.qml:116
 msgid "Sleep when idle"
 msgstr "வேலையற்ற நிலையில் உறங்குக"
 
 #. TRANSLATORS: %1 is the number of seconds
 #: plugins/battery/PageComponent.qml:354
-#: plugins/security-privacy/PhoneLocking.qml:99
+#: plugins/security-privacy/PhoneLocking.qml:124
 #, qt-format
 msgid "After %1 second"
 msgid_plural "After %1 seconds"
@@ -469,8 +468,8 @@ msgstr[1] "%1 நிமிடங்களுக்கு பிறகு"
 #: plugins/battery/SleepValues.qml:93 plugins/battery/SleepValues.qml:97
 #: plugins/battery/SleepValues.qml:101 plugins/battery/SleepValues.qml:105
 #: plugins/battery/SleepValues.qml:109 plugins/battery/SleepValues.qml:113
-#: plugins/security-privacy/PhoneLocking.qml:103
-#: plugins/security-privacy/PhoneLocking.qml:111
+#: plugins/security-privacy/PhoneLocking.qml:128
+#: plugins/security-privacy/PhoneLocking.qml:136
 #, qt-format
 msgid "After %1 minute"
 msgid_plural "After %1 minutes"
@@ -866,6 +865,14 @@ msgstr ""
 "அதிக மதிப்புடன், ஒரு செயலைத் தூண்டுவதற்கு விளிம்புகளில் ச்வைப் பகுதி அகலமானது. "
 "இயல்புநிலை மதிப்பு 2."
 
+#: plugins/gestures/PageComponent.qml:162
+msgid "Screenshot editor"
+msgstr ""
+
+#: plugins/gestures/PageComponent.qml:181
+msgid "Allow editing screenshots when pressing Vol+ & Vol-."
+msgstr ""
+
 #: plugins/hotspot/HotspotSetup.qml:61
 msgid "Change Hotspot Setup"
 msgstr "ஆட்ச்பாட் அமைப்பை மாற்றவும்"
@@ -896,7 +903,7 @@ msgid "Starting the hotspot will turn on Wi-Fi."
 msgstr "ஆட்ச்பாட் தொடங்குவது வைஃபை இயக்கும்."
 
 #: plugins/hotspot/HotspotSetup.qml:249
-#: plugins/security-privacy/LockSecurity.qml:383
+#: plugins/security-privacy/LockSecurity.qml:361
 #: plugins/security-privacy/SimPin.qml:186
 msgid "Change"
 msgstr "மாற்றுக"
@@ -1387,7 +1394,7 @@ msgid "Bubbles"
 msgstr "குமிழ்கள்"
 
 #: plugins/printing/AddPrinter.qml:34 plugins/printing/AddPrinterDetails.qml:54
-#: plugins/printing/PageComponent.qml:38
+#: plugins/printing/PageComponent.qml:39
 msgid "Add printer"
 msgstr "அச்சுப்பொறியைச் சேர்க்கவும்"
 
@@ -1433,7 +1440,7 @@ msgstr "விரும்பினால்"
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
 #: plugins/security-privacy/Location.qml:34
-#: plugins/security-privacy/PageComponent.qml:203
+#: plugins/security-privacy/PageComponent.qml:199
 msgid "Location"
 msgstr "இடம்"
 
@@ -1462,36 +1469,36 @@ msgid "PPD file"
 msgstr "பிபிடி கோப்பு"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
-#: plugins/printing/PageComponent.qml:32 plugin-strings.generated.js:236
+#: plugins/printing/PageComponent.qml:33 plugin-strings.generated.js:236
 msgid "Printing"
 msgstr "அச்சிடுகிறது"
 
-#: plugins/printing/PageComponent.qml:45
+#: plugins/printing/PageComponent.qml:46
 msgid "Manager Printer Jobs"
 msgstr "மேலாளர் அச்சுப்பொறி வேலைகள்"
 
-#: plugins/printing/PageComponent.qml:106
+#: plugins/printing/PageComponent.qml:139
 msgid "Default printer"
 msgstr "இயல்புநிலை அச்சுப்பொறி"
 
-#: plugins/printing/PageComponent.qml:107
+#: plugins/printing/PageComponent.qml:140
 msgid "Configured printers"
 msgstr "கட்டமைக்கப்பட்ட அச்சுப்பொறிகள்"
 
-#: plugins/printing/PageComponent.qml:115
+#: plugins/printing/PageComponent.qml:148
 msgid "Discovered printers"
 msgstr "கண்டுபிடிக்கப்பட்ட அச்சுப்பொறிகள்"
 
-#: plugins/printing/PageComponent.qml:136
+#: plugins/printing/PageComponent.qml:169
 msgid "Delete"
 msgstr "அகற்று"
 
-#: plugins/printing/PageComponent.qml:149
+#: plugins/printing/PageComponent.qml:182
 #: plugins/printing/printer-sub-pages/Policies.qml:50
 msgid "Set as Default"
 msgstr "இயல்புநிலையாக அமைக்கவும்"
 
-#: plugins/printing/PageComponent.qml:190
+#: plugins/printing/PageComponent.qml:223
 msgid "There are no printers configured yet."
 msgstr "இதுவரை எந்த அச்சுப்பொறிகளும் கட்டமைக்கப்படவில்லை."
 
@@ -1643,7 +1650,7 @@ msgid "Reset all system settings"
 msgstr "அனைத்து கணினி அமைப்புகளையும் மீட்டமை"
 
 #: plugins/security-privacy/AppAccess.qml:29
-#: plugins/security-privacy/PageComponent.qml:222
+#: plugins/security-privacy/PageComponent.qml:218
 msgid "App permissions"
 msgstr "பயன்பாட்டு அனுமதிகள்"
 
@@ -1669,9 +1676,15 @@ msgid "Online Accounts…"
 msgstr "நிகழ்நிலை கணக்குகள்…"
 
 #: plugins/security-privacy/Encryption.qml:33
-#: plugins/security-privacy/PageComponent.qml:157
+#: plugins/security-privacy/PageComponent.qml:161
 msgid "Encryption (Experimental)"
 msgstr "குறியாக்கம் (பரிசோதனை)"
+
+#: plugins/security-privacy/Encryption.qml:33
+#: plugins/security-privacy/Encryption.qml:98
+#: plugins/security-privacy/PageComponent.qml:162
+msgid "Encryption"
+msgstr "குறியாக்கம்"
 
 #: plugins/security-privacy/Encryption.qml:57
 msgid "Setup failed, please try again later."
@@ -1720,10 +1733,6 @@ msgstr "தெறியாத பிழை"
 msgid "Error"
 msgstr "பிழை"
 
-#: plugins/security-privacy/Encryption.qml:98
-msgid "Encryption"
-msgstr "குறியாக்கம்"
-
 #: plugins/security-privacy/Encryption.qml:99
 msgid "Encrypting device, please don't close this window."
 msgstr "என்க்ரிப்ட் செய்யும் சாதனம், இந்தச் சாளரத்தை மூட வேண்டாம்."
@@ -1750,25 +1759,31 @@ msgstr ""
 
 #: plugins/security-privacy/Encryption.qml:194
 msgid ""
+"• Encryption requires a PIN or passphrase to be set. Please set a PIN or "
+"passphrase before continuing."
+msgstr ""
+
+#: plugins/security-privacy/Encryption.qml:201
+msgid ""
 "• This device generation doesn't support encryption and container "
 "technologies with user data access at the same time. "
 msgstr ""
 "• ஒரே நேரத்தில் பயனர் தரவு அணுகலுடன் என்க்ரிப்சன் மற்றும் கண்டெய்னர் தொழில்நுட்பங்களை இந்தச் "
 "சாதன உருவாக்கம் ஆதரிக்காது. "
 
-#: plugins/security-privacy/Encryption.qml:202
+#: plugins/security-privacy/Encryption.qml:209
 msgid ""
 "• Data will be migrated to encrypted storage. The device needs some free "
 "space for this migration. "
 msgstr ""
-"• என்க்ரிப்ட் செய்யப்பட்ட சேமிப்பகத்திற்கு தரவு நகர்த்தப்படும். இந்த இடமாற்றத்திற்கு சாதனத்திற்கு "
-"சிறிது இடம் தேவை. "
+"• என்க்ரிப்ட் செய்யப்பட்ட சேமிப்பகத்திற்கு தரவு நகர்த்தப்படும். இந்த இடமாற்றத்திற்கு "
+"சாதனத்திற்கு சிறிது இடம் தேவை. "
 
-#: plugins/security-privacy/Encryption.qml:210
+#: plugins/security-privacy/Encryption.qml:217
 msgid "Encrypt device"
 msgstr "சாதனத்தை குறியாக்கம் செய்யவும்"
 
-#: plugins/security-privacy/Encryption.qml:223
+#: plugins/security-privacy/Encryption.qml:231
 msgid "Encryption is enabled."
 msgstr "குறியாக்கம் இயக்கப்பட்டது."
 
@@ -1829,8 +1844,8 @@ msgid ""
 "Uses Wi-Fi (currently off) and GPS to detect your rough location. Turning "
 "off location detection saves battery."
 msgstr ""
-"உங்கள் கடினமான இருப்பிடத்தைக் கண்டறிய வைஃபை (தற்போது முடக்கப்பட்டுள்ளது) மற்றும் சி.பி."
-"எச். இருப்பிடக் கண்டறிதலை அணைப்பது பேட்டரியை சேமிக்கிறது."
+"உங்கள் கடினமான இருப்பிடத்தைக் கண்டறிய வைஃபை (தற்போது முடக்கப்பட்டுள்ளது) மற்றும் "
+"சி.பி.எச். இருப்பிடக் கண்டறிதலை அணைப்பது பேட்டரியை சேமிக்கிறது."
 
 #: plugins/security-privacy/Location.qml:218
 msgid ""
@@ -1875,101 +1890,105 @@ msgstr "பயன்பாடுகள் இந்த இடத்தை அண
 msgid "None requested"
 msgstr "எதுவும் கோரப்படவில்லை"
 
-#: plugins/security-privacy/LockSecurity.qml:136
-#: plugins/security-privacy/LockSecurity.qml:515
+#: plugins/security-privacy/LockSecurity.qml:114
+#: plugins/security-privacy/LockSecurity.qml:499
 msgid "Change passcode…"
 msgstr "கடவுக்குறியீட்டை மாற்றவும்…"
 
-#: plugins/security-privacy/LockSecurity.qml:138
-#: plugins/security-privacy/LockSecurity.qml:516
+#: plugins/security-privacy/LockSecurity.qml:116
+#: plugins/security-privacy/LockSecurity.qml:500
 msgid "Change passphrase…"
 msgstr "கடவுச்சொல்லை மாற்று…"
 
-#: plugins/security-privacy/LockSecurity.qml:145
+#: plugins/security-privacy/LockSecurity.qml:123
 msgid "Switch to swipe"
 msgstr "தேய்த்தலுக்கு மாறு"
 
-#: plugins/security-privacy/LockSecurity.qml:147
+#: plugins/security-privacy/LockSecurity.qml:125
 msgid "Switch to passcode"
 msgstr "கடவுக்குறியீட்டிற்கு மாறவும்"
 
-#: plugins/security-privacy/LockSecurity.qml:149
+#: plugins/security-privacy/LockSecurity.qml:127
 msgid "Switch to passphrase"
 msgstr "கடவுச்சொல்லுக்கு மாறு"
 
-#: plugins/security-privacy/LockSecurity.qml:158
+#: plugins/security-privacy/LockSecurity.qml:136
 msgid "Existing passcode"
 msgstr "தற்போதுள்ள கடவுக்குறியீடு"
 
-#: plugins/security-privacy/LockSecurity.qml:160
+#: plugins/security-privacy/LockSecurity.qml:138
 msgid "Existing passphrase"
 msgstr "ஏற்கனவேயுள்ள கடவுச்சொல்"
 
-#: plugins/security-privacy/LockSecurity.qml:230
+#: plugins/security-privacy/LockSecurity.qml:208
 msgid "Choose passcode"
 msgstr "கடவுக்குறியீட்டைத் தேர்ந்தெடுக்கவும்"
 
-#: plugins/security-privacy/LockSecurity.qml:232
+#: plugins/security-privacy/LockSecurity.qml:210
 msgid "Choose passphrase"
 msgstr "கடவுச்சொல்லை தேர்வுச்செய்"
 
-#: plugins/security-privacy/LockSecurity.qml:290
+#: plugins/security-privacy/LockSecurity.qml:268
 msgid "Confirm passcode"
 msgstr "கடவுக்குறியீட்டை உறுதிப்படுத்தவும்"
 
-#: plugins/security-privacy/LockSecurity.qml:292
+#: plugins/security-privacy/LockSecurity.qml:270
 msgid "Confirm passphrase"
 msgstr "கடவுச்சொல்லை உறுதிப்படுத்து"
 
-#: plugins/security-privacy/LockSecurity.qml:347
+#: plugins/security-privacy/LockSecurity.qml:325
 msgid "Those passcodes don't match. Try again."
 msgstr "அந்த கடவுக்குறியீடுகள் பொருந்தவில்லை. மீண்டும் முயற்சிக்கவும்."
 
-#: plugins/security-privacy/LockSecurity.qml:350
+#: plugins/security-privacy/LockSecurity.qml:328
 msgid "Those passphrases don't match. Try again."
 msgstr "அந்த கடவுச்சொற்கள் பொருந்தவில்லை. மீண்டும் முயற்சி."
 
-#: plugins/security-privacy/LockSecurity.qml:380
+#: plugins/security-privacy/LockSecurity.qml:358
 msgid "Unset"
 msgstr "அமைக்காத"
 
-#: plugins/security-privacy/LockSecurity.qml:479
+#: plugins/security-privacy/LockSecurity.qml:432
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Keyboard prompt"
+msgstr "விசைப்பலகை வரியில்"
+
+#: plugins/security-privacy/LockSecurity.qml:432
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Default keyboard input"
+msgstr "இயல்புநிலை விசைப்பலகை உள்ளீடு"
+
+#: plugins/security-privacy/LockSecurity.qml:433
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Circle pattern"
+msgstr "வட்ட முறை"
+
+#: plugins/security-privacy/LockSecurity.qml:433
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Click or swipe on digits to unlock"
+msgstr "திறக்க இலக்கங்களைக் சொடுக்கு செய்யவும் அல்லது ச்வைப் செய்யவும்"
+
+#: plugins/security-privacy/LockSecurity.qml:456
+#: plugins/security-privacy/PhoneLocking.qml:66
 msgid "Unlock the device using:"
 msgstr "பயன்படுத்தி சாதனத்தைத் திறக்கவும்:"
 
-#: plugins/security-privacy/LockSecurity.qml:486
+#: plugins/security-privacy/LockSecurity.qml:465
 msgid "Swipe (no security)"
 msgstr "தேய் (பாதுகாப்பற்றது)"
 
-#: plugins/security-privacy/LockSecurity.qml:487
+#: plugins/security-privacy/LockSecurity.qml:466
 msgid "Passcode..."
 msgstr "கடவுக்குறியீடு ..."
 
-#: plugins/security-privacy/LockSecurity.qml:488
+#: plugins/security-privacy/LockSecurity.qml:467
 msgid "Passphrase..."
 msgstr "கடவுச்சொல் ..."
 
-#: plugins/security-privacy/LockSecurity.qml:537
-msgid "Biometrics:"
-msgstr "பயோமெட்ரிக்ச்:"
-
-#: plugins/security-privacy/LockSecurity.qml:542
-#: plugins/security-privacy/PhoneLocking.qml:63
-msgid "Fingerprint"
-msgstr "கைரேகை"
-
-#: plugins/security-privacy/LockSecurity.qml:545
-msgid "No fingerprints set"
-msgstr "கைரேகைகள் எதுவும் அமைக்கப்படவில்லை"
-
-#: plugins/security-privacy/LockSecurity.qml:562
-msgid "Fingerprint can only be used with passcode or password unlock method"
-msgstr ""
-"கைரேகையை கடவுக்குறியீடு அல்லது கடவுச்சொல் திறத்தல் முறை மூலம் மட்டுமே பயன்படுத்த முடியும்"
-
-#: plugins/security-privacy/LockSecurity.qml:566
-msgid "Fingerprint ID"
-msgstr "கைரேகை அடையாளம்"
+#: plugins/security-privacy/LockSecurity.qml:524
+#: plugins/security-privacy/PincodePrompts.qml:78
+msgid "Select pin code prompt:"
+msgstr "முள் குறியீடு வரியில் தேர்ந்தெடுக்கவும்:"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugins/security-privacy/PageComponent.qml:39
@@ -1983,7 +2002,7 @@ msgid "Security"
 msgstr "பாதுகாப்பு"
 
 #: plugins/security-privacy/PageComponent.qml:131
-#: plugins/security-privacy/PhoneLocking.qml:32
+#: plugins/security-privacy/PhoneLocking.qml:33
 msgid "Locking and unlocking"
 msgstr "பூட்டுதல் மற்றும் திறத்தல்"
 
@@ -1994,62 +2013,73 @@ msgid "SIM PIN"
 msgstr "சிம் PIN"
 
 #: plugins/security-privacy/PageComponent.qml:144
-#: plugins/security-privacy/PageComponent.qml:158
-#: plugins/security-privacy/PageComponent.qml:211
+#: plugins/security-privacy/PageComponent.qml:164
+#: plugins/security-privacy/PageComponent.qml:207
+#: plugins/security-privacy/PhoneLocking.qml:93
 msgid "On"
 msgstr "இயக்கு"
 
 #: plugins/security-privacy/PageComponent.qml:148
-#: plugins/security-privacy/PageComponent.qml:158
-#: plugins/security-privacy/PageComponent.qml:211
+#: plugins/security-privacy/PageComponent.qml:164
+#: plugins/security-privacy/PageComponent.qml:207
+#: plugins/security-privacy/PhoneLocking.qml:93
 msgid "Off"
 msgstr "அணை"
 
-#: plugins/security-privacy/PageComponent.qml:165
+#: plugins/security-privacy/PageComponent.qml:171
 msgid "Privacy"
 msgstr "தனியுரிமை"
 
-#: plugins/security-privacy/PageComponent.qml:169
-msgid "Stats on welcome screen"
-msgstr "முகப்பு திரையின் நிலைமை"
-
-#: plugins/security-privacy/PageComponent.qml:179
+#: plugins/security-privacy/PageComponent.qml:175
 msgid "Messages on welcome screen"
 msgstr "வரவேற்ப்பு திரை செய்திகள்"
 
-#: plugins/security-privacy/PhoneLocking.qml:61
+#: plugins/security-privacy/PhoneLocking.qml:71
 msgid "Passcode"
 msgstr "கடவுக்குறியீடு"
 
-#: plugins/security-privacy/PhoneLocking.qml:62
+#: plugins/security-privacy/PhoneLocking.qml:72
 msgid "Passphrase"
 msgstr "கடவுச்சொல்"
 
-#: plugins/security-privacy/PhoneLocking.qml:127
+#: plugins/security-privacy/PhoneLocking.qml:92
+msgid "Fingerprint"
+msgstr "கைரேகை"
+
+#: plugins/security-privacy/PhoneLocking.qml:107
+msgid "Fingerprint can only be used with passcode or password unlock method"
+msgstr ""
+"கைரேகையை கடவுக்குறியீடு அல்லது கடவுச்சொல் திறத்தல் முறை மூலம் மட்டுமே பயன்படுத்த முடியும்"
+
+#: plugins/security-privacy/PhoneLocking.qml:152
 msgid "Sleep locks immediately"
 msgstr "முடக்கம் உடனடியாக பூட்டிவிடுகிறது"
 
-#: plugins/security-privacy/PhoneLocking.qml:133
+#: plugins/security-privacy/PhoneLocking.qml:158
 msgid "When locked:"
 msgstr "பூட்டப்படும் போது:"
 
-#: plugins/security-privacy/PhoneLocking.qml:139
+#: plugins/security-privacy/PhoneLocking.qml:163
+msgid "Stats on welcome screen"
+msgstr "முகப்பு திரையின் நிலைமை"
+
+#: plugins/security-privacy/PhoneLocking.qml:174
 msgid "Allow Launcher"
 msgstr "லாஞ்சரை அனுமதிக்கவும்"
 
-#: plugins/security-privacy/PhoneLocking.qml:153
+#: plugins/security-privacy/PhoneLocking.qml:188
 msgid "Allow quick settings"
 msgstr "விரைவான அமைப்புகளை அனுமதிக்கவும்"
 
-#: plugins/security-privacy/PhoneLocking.qml:167
+#: plugins/security-privacy/PhoneLocking.qml:202
 msgid "Hide notifications content"
 msgstr "அறிவிப்புகள் உள்ளடக்கத்தை மறைக்கவும்"
 
-#: plugins/security-privacy/PhoneLocking.qml:182
+#: plugins/security-privacy/PhoneLocking.qml:217
 msgid "Turn on lock security to restrict access when the device is locked."
 msgstr "சாதனம் பூட்டப்படும்போது அணுகலைக் கட்டுப்படுத்த பூட்டு பாதுகாப்பை இயக்கவும்."
 
-#: plugins/security-privacy/PhoneLocking.qml:183
+#: plugins/security-privacy/PhoneLocking.qml:218
 msgid "Other apps and functions will prompt you to unlock."
 msgstr "பிற பயன்பாடுகள் மற்றும் செயல்பாடுகள் திறக்க உங்களைத் தூண்டும்."
 
@@ -2061,26 +2091,6 @@ msgstr "பாச்ச்கோடு இலக்கங்கள்"
 #: plugins/security-privacy/PincodePrompts.qml:29
 msgid "edit"
 msgstr "தொகு"
-
-#: plugins/security-privacy/PincodePrompts.qml:55
-msgid "Keyboard prompt"
-msgstr "விசைப்பலகை வரியில்"
-
-#: plugins/security-privacy/PincodePrompts.qml:55
-msgid "Default keyboard input"
-msgstr "இயல்புநிலை விசைப்பலகை உள்ளீடு"
-
-#: plugins/security-privacy/PincodePrompts.qml:56
-msgid "Circle pattern"
-msgstr "வட்ட முறை"
-
-#: plugins/security-privacy/PincodePrompts.qml:56
-msgid "Click or swipe on digits to unlock"
-msgstr "திறக்க இலக்கங்களைக் சொடுக்கு செய்யவும் அல்லது ச்வைப் செய்யவும்"
-
-#: plugins/security-privacy/PincodePrompts.qml:78
-msgid "Select pin code prompt:"
-msgstr "முள் குறியீடு வரியில் தேர்ந்தெடுக்கவும்:"
 
 #: plugins/security-privacy/SimPin.qml:47
 msgid "Change SIM PIN"
@@ -2173,23 +2183,23 @@ msgstr "தவறான முள் மறுநிகழ்வு நுழை
 msgid "Nokia HERE"
 msgstr "நோக்கியா இங்கே"
 
-#: plugins/security-privacy/securityprivacy.cpp:419
+#: plugins/security-privacy/securityprivacy.cpp:367
 msgid "Incorrect passcode. Try again."
 msgstr "தவறான கடவுக்குறியீடு. மீண்டும் முயற்சிக்கவும்."
 
-#: plugins/security-privacy/securityprivacy.cpp:421
+#: plugins/security-privacy/securityprivacy.cpp:369
 msgid "Incorrect passphrase. Try again."
 msgstr "தவறான கடவுச்சொல். மீண்டும் முயற்சிக்கவும்."
 
-#: plugins/security-privacy/securityprivacy.cpp:424
+#: plugins/security-privacy/securityprivacy.cpp:372
 msgid "Could not set security mode"
 msgstr "பாதுகாப்பு பயன்முறையை அமைக்க முடியவில்லை"
 
-#: plugins/security-privacy/securityprivacy.cpp:447
+#: plugins/security-privacy/securityprivacy.cpp:395
 msgid "Could not set security display hint"
 msgstr "பாதுகாப்பு காட்சி குறிப்பை அமைக்க முடியவில்லை"
 
-#: plugins/security-privacy/securityprivacy.cpp:461
+#: plugins/security-privacy/securityprivacy.cpp:409
 msgid "Authentication token manipulation error"
 msgstr "அங்கீகார கிள்ளாக்கு கையாளுதல் பிழை"
 
@@ -2734,11 +2744,17 @@ msgstr "தனிப்பட்ட விசை கடவுச்சொல்"
 msgid "Remember password"
 msgstr "கடவுச்சொல்லை நினைவில் கொள்ளுங்கள்"
 
-#: plugins/wifi/PageComponent.qml:135
+#: plugins/wifi/PageComponent.qml:75
+#, fuzzy
+#| msgid "General settings"
+msgid "Advanced settings"
+msgstr "பொது அமைப்புகள்"
+
+#: plugins/wifi/PageComponent.qml:157
 msgid "Connect to hidden network…"
 msgstr "மறைக்கப்பட்ட பிணையத்துடன் இணைக்கவும்…"
 
-#: plugins/wifi/PageComponent.qml:145 plugins/wifi/PreviousNetworks.qml:27
+#: plugins/wifi/PageComponent.qml:167 plugins/wifi/PreviousNetworks.qml:27
 msgid "Previous networks"
 msgstr "முந்தைய நெட்வொர்க்குகள்"
 
@@ -3523,6 +3539,15 @@ msgstr "வைஃபை"
 #: plugin-strings.generated.js:372
 msgid "hidden"
 msgstr "மறைக்கப்பட்ட"
+
+#~ msgid "Biometrics:"
+#~ msgstr "பயோமெட்ரிக்ச்:"
+
+#~ msgid "No fingerprints set"
+#~ msgstr "கைரேகைகள் எதுவும் அமைக்கப்படவில்லை"
+
+#~ msgid "Fingerprint ID"
+#~ msgstr "கைரேகை அடையாளம்"
 
 #~ msgid "Connect another device:"
 #~ msgstr "மற்றொரு சாதனத்தை இணைக்க:"

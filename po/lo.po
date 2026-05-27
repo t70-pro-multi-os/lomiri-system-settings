@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-10-22 15:35+0000\n"
+"POT-Creation-Date: 2026-05-27 11:43+0000\n"
 "PO-Revision-Date: 2026-01-25 18:03+0000\n"
 "Last-Translator: BoneNI <bounkirdni@gmail.com>\n"
 "Language-Team: Lao <https://hosted.weblate.org/projects/lomiri/lomiri-system-"
@@ -45,15 +45,14 @@ msgid ""
 "In Developer Mode, anyone can access, change or delete anything on this "
 "device by connecting it to another device."
 msgstr ""
-"ໃນໂໝດນັກພັດທະນາ, ທຸກຄົນສາມາດເຂົ້າເຖິງ, ປ່ຽນແປງ ຫຼື ລຶບທຸກຢ່າງໃນອຸປະກອນນີ້ໄດ້ ໂດຍການເຊື່ອມຕໍ່ກັບອຸປະກ"
-"ອນອື່ນ."
+"ໃນໂໝດນັກພັດທະນາ, ທຸກຄົນສາມາດເຂົ້າເຖິງ, ປ່ຽນແປງ ຫຼື ລຶບທຸກຢ່າງໃນອຸປະກອນນີ້ໄດ້ "
+"ໂດຍການເຊື່ອມຕໍ່ກັບອຸປະກອນອື່ນ."
 
 #: plugins/about/DevMode.qml:104
 msgid "You need a passcode or passphrase set to use Developer Mode."
 msgstr "ເຈົ້າຕ້ອງຕັ້ງລະຫັດຜ່ານ ຫຼື ວະລີຜ່ານ ເພື່ອໃຊ້ໂໝດນັກພັດທະນາ."
 
-#: plugins/about/DevMode.qml:111 plugins/security-privacy/LockSecurity.qml:37
-#: plugins/security-privacy/PhoneLocking.qml:66
+#: plugins/about/DevMode.qml:111 plugins/security-privacy/LockSecurity.qml:36
 msgid "Lock security"
 msgstr "ຄວາມປອດໄພການລັອກ"
 
@@ -118,8 +117,8 @@ msgstr "ອັບເດດລ່າສຸດ"
 
 #: plugins/about/PageComponent.qml:210 plugins/battery/PageComponent.qml:351
 #: plugins/battery/PageComponent.qml:369 plugins/battery/SleepValues.qml:116
-#: plugins/security-privacy/PhoneLocking.qml:96
-#: plugins/security-privacy/PhoneLocking.qml:114
+#: plugins/security-privacy/PhoneLocking.qml:121
+#: plugins/security-privacy/PhoneLocking.qml:139
 #: plugins/wifi/NetworkDetails.qml:67
 msgid "Never"
 msgstr "ບໍ່ເຄີຍ"
@@ -268,7 +267,7 @@ msgstr "ຫົວຂໍ້ທີ່ບໍ່ຮູ້ຈັກ"
 #: plugins/language/RebootNecessary.qml:48 plugins/printing/AddPrinter.qml:41
 #: plugins/reset/EraseEverything.qml:55 plugins/reset/ResetAllSettings.qml:39
 #: plugins/reset/ResetLauncherHome.qml:56
-#: plugins/security-privacy/LockSecurity.qml:364
+#: plugins/security-privacy/LockSecurity.qml:342
 #: plugins/security-privacy/SimPin.qml:178
 #: plugins/security-privacy/SimPin.qml:317 plugins/time-date/TimePicker.qml:76
 #: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:915
@@ -345,7 +344,7 @@ msgid "Preview"
 msgstr "ສະແດງຕົວຢ່າງ"
 
 #: plugins/background/Preview.qml:58
-#: plugins/security-privacy/LockSecurity.qml:385
+#: plugins/security-privacy/LockSecurity.qml:363
 #: plugins/time-date/TimePicker.qml:85
 msgid "Set"
 msgstr "ຕັ້ງຄ່າ"
@@ -437,18 +436,18 @@ msgid "Display brightness"
 msgstr "ຄວາມແຈ້ງໜ້າຈໍ"
 
 #: plugins/battery/PageComponent.qml:346
-#: plugins/security-privacy/PhoneLocking.qml:90
+#: plugins/security-privacy/PhoneLocking.qml:115
 msgid "Lock when idle"
 msgstr "ລັອກເມື່ອບໍ່ໄດ້ໃຊ້ງານ"
 
 #: plugins/battery/PageComponent.qml:346
-#: plugins/security-privacy/PhoneLocking.qml:91
+#: plugins/security-privacy/PhoneLocking.qml:116
 msgid "Sleep when idle"
 msgstr "ພັກໜ້າຈໍເມື່ອບໍ່ໄດ້ໃຊ້ງານ"
 
 #. TRANSLATORS: %1 is the number of seconds
 #: plugins/battery/PageComponent.qml:354
-#: plugins/security-privacy/PhoneLocking.qml:99
+#: plugins/security-privacy/PhoneLocking.qml:124
 #, qt-format
 msgid "After %1 second"
 msgid_plural "After %1 seconds"
@@ -460,8 +459,8 @@ msgstr[0] "ຫຼັງຈາກ %1 ວິນາທີ"
 #: plugins/battery/SleepValues.qml:93 plugins/battery/SleepValues.qml:97
 #: plugins/battery/SleepValues.qml:101 plugins/battery/SleepValues.qml:105
 #: plugins/battery/SleepValues.qml:109 plugins/battery/SleepValues.qml:113
-#: plugins/security-privacy/PhoneLocking.qml:103
-#: plugins/security-privacy/PhoneLocking.qml:111
+#: plugins/security-privacy/PhoneLocking.qml:128
+#: plugins/security-privacy/PhoneLocking.qml:136
 #, qt-format
 msgid "After %1 minute"
 msgid_plural "After %1 minutes"
@@ -503,8 +502,7 @@ msgstr[0] "ຫຼັງຈາກ %1 ວິນາທີ"
 msgid ""
 "Shorter times are more secure. Device won't lock during calls or video "
 "playback."
-msgstr ""
-"ເວລາສັ້ນລົງມີຄວາມປອດໄພກວ່າ. ອຸປະກອນຈະບໍ່ລັອກໃນລະຫວ່າງການໂທ ຫຼື ຫຼິ້ນວິດີໂອ."
+msgstr "ເວລາສັ້ນລົງມີຄວາມປອດໄພກວ່າ. ອຸປະກອນຈະບໍ່ລັອກໃນລະຫວ່າງການໂທ ຫຼື ຫຼິ້ນວິດີໂອ."
 
 #: plugins/battery/SleepValues.qml:133
 msgid "Device won’t sleep during calls or video playback."
@@ -849,8 +847,15 @@ msgstr "ຄ່າປັດຈຸບັນ: %1"
 msgid ""
 "With a higher value, the swipe area at the edges to trigger an action is "
 "wider. The default value is 2."
+msgstr "ດ້ວຍຄ່າທີ່ສູງກວ່າ, ພື້ນທີ່ປັດຢູ່ຂອບເພື່ອສັ່ງການຈະກວ້າງຂຶ້ນ. ຄ່າເລີ່ມຕົ້ນແມ່ນ 2."
+
+#: plugins/gestures/PageComponent.qml:162
+msgid "Screenshot editor"
 msgstr ""
-"ດ້ວຍຄ່າທີ່ສູງກວ່າ, ພື້ນທີ່ປັດຢູ່ຂອບເພື່ອສັ່ງການຈະກວ້າງຂຶ້ນ. ຄ່າເລີ່ມຕົ້ນແມ່ນ 2."
+
+#: plugins/gestures/PageComponent.qml:181
+msgid "Allow editing screenshots when pressing Vol+ & Vol-."
+msgstr ""
 
 #: plugins/hotspot/HotspotSetup.qml:61
 msgid "Change Hotspot Setup"
@@ -882,7 +887,7 @@ msgid "Starting the hotspot will turn on Wi-Fi."
 msgstr "ການເລີ່ມຕົ້ນຮອດສະປອດຈະເປີດ Wi-Fi."
 
 #: plugins/hotspot/HotspotSetup.qml:249
-#: plugins/security-privacy/LockSecurity.qml:383
+#: plugins/security-privacy/LockSecurity.qml:361
 #: plugins/security-privacy/SimPin.qml:186
 msgid "Change"
 msgstr "ປ່ຽນແປງ"
@@ -902,8 +907,8 @@ msgid ""
 "When hotspot is on, other devices can use your cellular data connection over "
 "Wi-Fi. Normal data charges apply."
 msgstr ""
-"ເມື່ອຮອດສະປອດເປີດຢູ່, ອຸປະກອນອື່ນສາມາດໃຊ້ການເຊື່ອມຕໍ່ຂໍ້ມູນມືຖືຂອງທ່ານຜ່ານ Wi-Fi ໄດ້. ຄ່າບໍລິການຂໍ້ມູນປົກ"
-"ກະຕິຈະຖືກນຳໃຊ້."
+"ເມື່ອຮອດສະປອດເປີດຢູ່, ອຸປະກອນອື່ນສາມາດໃຊ້ການເຊື່ອມຕໍ່ຂໍ້ມູນມືຖືຂອງທ່ານຜ່ານ Wi-Fi ໄດ້. "
+"ຄ່າບໍລິການຂໍ້ມູນປົກກະຕິຈະຖືກນຳໃຊ້."
 
 #: plugins/hotspot/PageComponent.qml:115
 msgid ""
@@ -1174,16 +1179,16 @@ msgid ""
 "Bluetooth device isn’t detected, make sure it is turned on and its batteries "
 "are charged."
 msgstr ""
-"ເຊື່ອມຕໍ່ເມົາສ໌ ຫຼື ທັດແພັດ ຜ່ານ USB ຫຼື ໃຊ້ອຸປະກອນ Bluetooth. ຖ້າກວດບໍ່ພົບອຸປະກອນ Bluetooth, ໃຫ້ແ"
-"ນ່ໃຈວ່າມັນເປີດຢູ່ ແລະ ແບັດເຕີຣີຖືກສາກແລ້ວ."
+"ເຊື່ອມຕໍ່ເມົາສ໌ ຫຼື ທັດແພັດ ຜ່ານ USB ຫຼື ໃຊ້ອຸປະກອນ Bluetooth. ຖ້າກວດບໍ່ພົບອຸປະກອນ Bluetooth, "
+"ໃຫ້ແນ່ໃຈວ່າມັນເປີດຢູ່ ແລະ ແບັດເຕີຣີຖືກສາກແລ້ວ."
 
 #: plugins/mouse/None.qml:36
 msgid ""
 "You need to use a Bluetooth mouse or touchpad with this display. Make sure "
 "it is close to the device and its batteries are charged."
 msgstr ""
-"ເຈົ້າຕ້ອງໃຊ້ເມົາສ໌ ຫຼື ທັດແພັດ Bluetooth ກັບໜ້າຈໍນີ້. ໃຫ້ແນ່ໃຈວ່າມັນຢູ່ໃກ້ກັບອຸປະກອນ ແລະ ແບັດເຕີຣີຖືກສາກແ"
-"ລ້ວ."
+"ເຈົ້າຕ້ອງໃຊ້ເມົາສ໌ ຫຼື ທັດແພັດ Bluetooth ກັບໜ້າຈໍນີ້. ໃຫ້ແນ່ໃຈວ່າມັນຢູ່ໃກ້ກັບອຸປະກອນ ແລະ "
+"ແບັດເຕີຣີຖືກສາກແລ້ວ."
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
 #: plugins/mouse/PageComponent.qml:29 plugin-strings.generated.js:176
@@ -1350,8 +1355,7 @@ msgstr "ແອັບພລິເຄຊັນ:"
 msgid ""
 "Apps can alert you using sounds, vibrations, notification bubbles and the "
 "Notification list."
-msgstr ""
-"ແອັບສາມາດແຈ້ງເຕືອນເຈົ້າໄດ້ໂດຍໃຊ້ສຽງ, ການສັ່ນ, ຟອງການແຈ້ງເຕືອນ ແລະ ລາຍການແຈ້ງເຕືອນ."
+msgstr "ແອັບສາມາດແຈ້ງເຕືອນເຈົ້າໄດ້ໂດຍໃຊ້ສຽງ, ການສັ່ນ, ຟອງການແຈ້ງເຕືອນ ແລະ ລາຍການແຈ້ງເຕືອນ."
 
 #: plugins/notifications/PageComponent.qml:129
 msgid "Apps that notify with sound"
@@ -1370,7 +1374,7 @@ msgid "Bubbles"
 msgstr "ຟອງ"
 
 #: plugins/printing/AddPrinter.qml:34 plugins/printing/AddPrinterDetails.qml:54
-#: plugins/printing/PageComponent.qml:38
+#: plugins/printing/PageComponent.qml:39
 msgid "Add printer"
 msgstr "ເພີ່ມເຄື່ອງພິມ"
 
@@ -1416,7 +1420,7 @@ msgstr "ທາງເລືອກ"
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
 #: plugins/security-privacy/Location.qml:34
-#: plugins/security-privacy/PageComponent.qml:203
+#: plugins/security-privacy/PageComponent.qml:199
 msgid "Location"
 msgstr "ສະຖານທີ່"
 
@@ -1445,36 +1449,36 @@ msgid "PPD file"
 msgstr "ໄຟລ໌ PPD"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
-#: plugins/printing/PageComponent.qml:32 plugin-strings.generated.js:236
+#: plugins/printing/PageComponent.qml:33 plugin-strings.generated.js:236
 msgid "Printing"
 msgstr "ການພິມ"
 
-#: plugins/printing/PageComponent.qml:45
+#: plugins/printing/PageComponent.qml:46
 msgid "Manager Printer Jobs"
 msgstr "ຈັດການວຽກເຄື່ອງພິມ"
 
-#: plugins/printing/PageComponent.qml:106
+#: plugins/printing/PageComponent.qml:139
 msgid "Default printer"
 msgstr "ເຄື່ອງພິມເລີ່ມຕົ້ນ"
 
-#: plugins/printing/PageComponent.qml:107
+#: plugins/printing/PageComponent.qml:140
 msgid "Configured printers"
 msgstr "ເຄື່ອງພິມທີ່ຕັ້ງຄ່າແລ້ວ"
 
-#: plugins/printing/PageComponent.qml:115
+#: plugins/printing/PageComponent.qml:148
 msgid "Discovered printers"
 msgstr "ເຄື່ອງພິມທີ່ຄົ້ນພົບ"
 
-#: plugins/printing/PageComponent.qml:136
+#: plugins/printing/PageComponent.qml:169
 msgid "Delete"
 msgstr "ລຶບ"
 
-#: plugins/printing/PageComponent.qml:149
+#: plugins/printing/PageComponent.qml:182
 #: plugins/printing/printer-sub-pages/Policies.qml:50
 msgid "Set as Default"
 msgstr "ຕັ້ງເປັນຄ່າເລີ່ມຕົ້ນ"
 
-#: plugins/printing/PageComponent.qml:190
+#: plugins/printing/PageComponent.qml:223
 msgid "There are no printers configured yet."
 msgstr "ຍັງບໍ່ມີເຄື່ອງພິມທີ່ຕັ້ງຄ່າເທື່ອ."
 
@@ -1612,8 +1616,7 @@ msgstr "ຣີເຊັດການຕັ້ງຄ່າລະບົບທັງ
 msgid ""
 "The contents and layout of the launcher, and the filters in the home screen "
 "will be returned to their original settings."
-msgstr ""
-"ເນື້ອຫາ ແລະ ຮູບແບບຂອງຕົວເປີດ, ແລະ ຕົວອງໃນໜ້າຈໍຫຼັກ ຈະຖືກຄືນຄ່າເປັນການຕັ້ງຄ່າເດີມ."
+msgstr "ເນື້ອຫາ ແລະ ຮູບແບບຂອງຕົວເປີດ, ແລະ ຕົວອງໃນໜ້າຈໍຫຼັກ ຈະຖືກຄືນຄ່າເປັນການຕັ້ງຄ່າເດີມ."
 
 #: plugins/reset/PageComponent.qml:108
 msgid "Erase & Reset All"
@@ -1624,7 +1627,7 @@ msgid "Reset all system settings"
 msgstr "ຣີເຊັດການຕັ້ງຄ່າລະບົບທັງໝົດ"
 
 #: plugins/security-privacy/AppAccess.qml:29
-#: plugins/security-privacy/PageComponent.qml:222
+#: plugins/security-privacy/PageComponent.qml:218
 msgid "App permissions"
 msgstr "ການອະນຸຍາດແອັບ"
 
@@ -1650,9 +1653,15 @@ msgid "Online Accounts…"
 msgstr "ບັນຊີອອນໄລນ໌…"
 
 #: plugins/security-privacy/Encryption.qml:33
-#: plugins/security-privacy/PageComponent.qml:157
+#: plugins/security-privacy/PageComponent.qml:161
 msgid "Encryption (Experimental)"
 msgstr "ການເຂົ້າລະຫັດ (ທົດລອງ)"
+
+#: plugins/security-privacy/Encryption.qml:33
+#: plugins/security-privacy/Encryption.qml:98
+#: plugins/security-privacy/PageComponent.qml:162
+msgid "Encryption"
+msgstr "ການເຂົ້າລະຫັດ"
 
 #: plugins/security-privacy/Encryption.qml:57
 msgid "Setup failed, please try again later."
@@ -1662,8 +1671,7 @@ msgstr "ການຕັ້ງຄ່າລົ້ມເຫຼວ, ກະລຸນ�
 msgid ""
 "Storage is low. Please make available space by removing unnecessary files "
 "and try again."
-msgstr ""
-"ພື້ນທີ່ຈັດເກັບຕ່ຳ. ກະລຸນາເຮັດໃຫ້ມີພື້ນທີ່ວ່າງໂດຍການລຶບໄຟລ໌ທີ່ບໍ່ຈຳເປັນ ແລ້ວລອງໃໝ່."
+msgstr "ພື້ນທີ່ຈັດເກັບຕ່ຳ. ກະລຸນາເຮັດໃຫ້ມີພື້ນທີ່ວ່າງໂດຍການລຶບໄຟລ໌ທີ່ບໍ່ຈຳເປັນ ແລ້ວລອງໃໝ່."
 
 #: plugins/security-privacy/Encryption.qml:61
 msgid "Encryption failed. Please try again later."
@@ -1673,21 +1681,18 @@ msgstr "ການເຂົ້າລະຫັດລົ້ມເຫຼວ. ກະ�
 msgid ""
 "Migration failed. Please make available space by removing old files and try "
 "again."
-msgstr ""
-"ການຍ້າຍຂໍ້ມູນລົ້ມເຫຼວ. ກະລຸນາເຮັດໃຫ້ມີພື້ນທີ່ວ່າງໂດຍການລຶບໄຟລ໌ເກົ່າ ແລ້ວລອງໃໝ່."
+msgstr "ການຍ້າຍຂໍ້ມູນລົ້ມເຫຼວ. ກະລຸນາເຮັດໃຫ້ມີພື້ນທີ່ວ່າງໂດຍການລຶບໄຟລ໌ເກົ່າ ແລ້ວລອງໃໝ່."
 
 #: plugins/security-privacy/Encryption.qml:65
 msgid ""
 "Disabling autologin failed. Please report this incident to the developers."
-msgstr ""
-"ການປິດການເຂົ້າລະບົບອັດຕະໂນມັດລົ້ມເຫຼວ. ກະລຸນາລາຍງານເຫດການນີ້ໃຫ້ນັກພັດທະນາ."
+msgstr "ການປິດການເຂົ້າລະບົບອັດຕະໂນມັດລົ້ມເຫຼວ. ກະລຸນາລາຍງານເຫດການນີ້ໃຫ້ນັກພັດທະນາ."
 
 #: plugins/security-privacy/Encryption.qml:67
 msgid ""
 "Cleanup failed. This might indicate that migration has succeeded. Please "
 "reboot the device."
-msgstr ""
-"ການທຳຄວາມສະອາດລົ້ມເຫຼວ. ນີ້ອາດຈະສະແດງວ່າການຍ້າຍຂໍ້ມູນສຳເລັດແລ້ວ. ກະລຸນາຣີບູດອຸປະກອນ."
+msgstr "ການທຳຄວາມສະອາດລົ້ມເຫຼວ. ນີ້ອາດຈະສະແດງວ່າການຍ້າຍຂໍ້ມູນສຳເລັດແລ້ວ. ກະລຸນາຣີບູດອຸປະກອນ."
 
 #: plugins/security-privacy/Encryption.qml:69
 msgid "Ending phase failed. Please reboot the device manually."
@@ -1700,10 +1705,6 @@ msgstr "ຂໍ້ຜິດພາດທີ່ບໍ່ຮູ້ຈັກ"
 #: plugins/security-privacy/Encryption.qml:82
 msgid "Error"
 msgstr "ຂໍ້ຜິດພາດ"
-
-#: plugins/security-privacy/Encryption.qml:98
-msgid "Encryption"
-msgstr "ການເຂົ້າລະຫັດ"
 
 #: plugins/security-privacy/Encryption.qml:99
 msgid "Encrypting device, please don't close this window."
@@ -1730,24 +1731,29 @@ msgstr ""
 
 #: plugins/security-privacy/Encryption.qml:194
 msgid ""
+"• Encryption requires a PIN or passphrase to be set. Please set a PIN or "
+"passphrase before continuing."
+msgstr ""
+
+#: plugins/security-privacy/Encryption.qml:201
+msgid ""
 "• This device generation doesn't support encryption and container "
 "technologies with user data access at the same time. "
 msgstr ""
-"• ອຸປະກອນລຸ້ນນີ້ບໍ່ຮອງຮັບເທັກໂນໂລຊີການເຂົ້າລະຫັດລັບ ແລະ ຄອນເທນເນີ ພ້ອມກັບການເຂົ້າເຖິງຂໍ້ມູນຜູ້ໃຊ້ໃນເວລາ"
-"ດຽວກັນ. "
+"• ອຸປະກອນລຸ້ນນີ້ບໍ່ຮອງຮັບເທັກໂນໂລຊີການເຂົ້າລະຫັດລັບ ແລະ ຄອນເທນເນີ "
+"ພ້ອມກັບການເຂົ້າເຖິງຂໍ້ມູນຜູ້ໃຊ້ໃນເວລາດຽວກັນ. "
 
-#: plugins/security-privacy/Encryption.qml:202
+#: plugins/security-privacy/Encryption.qml:209
 msgid ""
 "• Data will be migrated to encrypted storage. The device needs some free "
 "space for this migration. "
-msgstr ""
-"• ຂໍ້ມູນຈະຖືກຍ້າຍໄປບ່ອນຈັດເກັບຂໍ້ມູນທີ່ເຂົ້າລະຫັດລັບ. ອຸປະກອນຕ້ອງການພື້ນທີ່ຫວ່າງສຳລັບການຍ້າຍນີ້. "
+msgstr "• ຂໍ້ມູນຈະຖືກຍ້າຍໄປບ່ອນຈັດເກັບຂໍ້ມູນທີ່ເຂົ້າລະຫັດລັບ. ອຸປະກອນຕ້ອງການພື້ນທີ່ຫວ່າງສຳລັບການຍ້າຍນີ້. "
 
-#: plugins/security-privacy/Encryption.qml:210
+#: plugins/security-privacy/Encryption.qml:217
 msgid "Encrypt device"
 msgstr "ເຂົ້າລະຫັດອຸປະກອນ"
 
-#: plugins/security-privacy/Encryption.qml:223
+#: plugins/security-privacy/Encryption.qml:231
 msgid "Encryption is enabled."
 msgstr "ການເຂົ້າລະຫັດລັບຖືກເປີດໃຊ້ງານແລ້ວ."
 
@@ -1778,8 +1784,8 @@ msgid ""
 "Using GPS and anonymized Wi-Fi info.<br>By selecting this option you accept "
 "the <a href='%1'>Nokia HERE terms and conditions</a>."
 msgstr ""
-"ໃຊ້ GPS ແລະ ຂໍ້ມູນ Wi-Fi ແບບບໍ່ລະບຸຕົວຕົນ.<br>ໂດຍການເລືອກຕົວເລືອກນີ້ ທ່ານຍອມຮັບ <a href='%1'>"
-"ຂໍ້ກຳນົດ ແລະ ເງື່ອນໄຂຂອງ Nokia HERE</a>."
+"ໃຊ້ GPS ແລະ ຂໍ້ມູນ Wi-Fi ແບບບໍ່ລະບຸຕົວຕົນ.<br>ໂດຍການເລືອກຕົວເລືອກນີ້ ທ່ານຍອມຮັບ <a "
+"href='%1'>ຂໍ້ກຳນົດ ແລະ ເງື່ອນໄຂຂອງ Nokia HERE</a>."
 
 #: plugins/security-privacy/Location.qml:195
 msgid "Not at all"
@@ -1789,47 +1795,45 @@ msgstr "ບໍ່ໃຊ້ເລີຍ"
 msgid ""
 "Uses GPS to detect your rough location. When off, GPS turns off to save "
 "battery."
-msgstr ""
-"ໃຊ້ GPS ເພື່ອກວດຫາສະຖານທີ່ຄ່າວໆຂອງທ່ານ. ເມື່ອປິດ, GPS ຈະປິດເພື່ອປະຢັດແບັດເຕີຣີ."
+msgstr "ໃຊ້ GPS ເພື່ອກວດຫາສະຖານທີ່ຄ່າວໆຂອງທ່ານ. ເມື່ອປິດ, GPS ຈະປິດເພື່ອປະຢັດແບັດເຕີຣີ."
 
 #: plugins/security-privacy/Location.qml:214
 msgid ""
 "Uses Wi-Fi and GPS to detect your rough location. Turning off location "
 "detection saves battery."
-msgstr ""
-"ນໍາໃຊ້ Wi-Fi ແລະ GPS ເພື່ອກວດຫາສະຖານທີ່ຂອງທ່ານ. ປິດເຄື່ອງກວດຫາເພື່ອຊ່ວຍປະຢັດແບັດເຕີຣີ."
+msgstr "ນໍາໃຊ້ Wi-Fi ແລະ GPS ເພື່ອກວດຫາສະຖານທີ່ຂອງທ່ານ. ປິດເຄື່ອງກວດຫາເພື່ອຊ່ວຍປະຢັດແບັດເຕີຣີ."
 
 #: plugins/security-privacy/Location.qml:216
 msgid ""
 "Uses Wi-Fi (currently off) and GPS to detect your rough location. Turning "
 "off location detection saves battery."
 msgstr ""
-"ນໍາໃຊ້ Wi-Fi (ປັດຈຸບັນປິດຢູ່) ແລະ GPS ເພື່ອກວດຫາສະຖານທີ່ຂອງທ່ານ. ປິດເຄື່ອງກວດຫາເພື່ອຊ່ວຍປະຢັດແບັດເ"
-"ຕີຣີ."
+"ນໍາໃຊ້ Wi-Fi (ປັດຈຸບັນປິດຢູ່) ແລະ GPS ເພື່ອກວດຫາສະຖານທີ່ຂອງທ່ານ. "
+"ປິດເຄື່ອງກວດຫາເພື່ອຊ່ວຍປະຢັດແບັດເຕີຣີ."
 
 #: plugins/security-privacy/Location.qml:218
 msgid ""
 "Uses Wi-Fi, cell tower locations, and GPS to detect your rough location. "
 "Turning off location detection saves battery."
 msgstr ""
-"ນໍາໃຊ້ Wi-Fi, ຕຳແໜ່ງເສົາສັນຍານ ແລະ GPS ເພື່ອກວດຫາສະຖານທີ່ຂອງທ່ານ. ປິດເຄື່ອງກວດຫາເພື່ອຊ່ວຍປະຢັດ"
-"ແບັດເຕີຣີ."
+"ນໍາໃຊ້ Wi-Fi, ຕຳແໜ່ງເສົາສັນຍານ ແລະ GPS ເພື່ອກວດຫາສະຖານທີ່ຂອງທ່ານ. "
+"ປິດເຄື່ອງກວດຫາເພື່ອຊ່ວຍປະຢັດແບັດເຕີຣີ."
 
 #: plugins/security-privacy/Location.qml:220
 msgid ""
 "Uses Wi-Fi, cell tower locations (no current cellular connection), and GPS "
 "to detect your rough location. Turning off location detection saves battery."
 msgstr ""
-"ນໍາໃຊ້ Wi-Fi, ຕຳແໜ່ງເສົາສັນຍານ (ປັດຈຸບັນບໍ່ໄດ້ເຊື່ອມຕໍ່ກັບສັນຍານ) ແລະ GPS ເພື່ອກວດຫາສະຖານທີ່ຂອງທ່າ"
-"ນ. ປິດເຄື່ອງກວດຫາເພື່ອຊ່ວຍປະຢັດແບັດເຕີຣີ."
+"ນໍາໃຊ້ Wi-Fi, ຕຳແໜ່ງເສົາສັນຍານ (ປັດຈຸບັນບໍ່ໄດ້ເຊື່ອມຕໍ່ກັບສັນຍານ) ແລະ GPS "
+"ເພື່ອກວດຫາສະຖານທີ່ຂອງທ່ານ. ປິດເຄື່ອງກວດຫາເພື່ອຊ່ວຍປະຢັດແບັດເຕີຣີ."
 
 #: plugins/security-privacy/Location.qml:222
 msgid ""
 "Uses Wi-Fi (currently off), cell tower locations, and GPS to detect your "
 "rough location. Turning off location detection saves battery."
 msgstr ""
-"ນໍາໃຊ້ Wi-Fi (ປັດຈຸບັນປິດຢູ່), ຕຳແໜ່ງເສົາສັນຍານ ແລະ GPS ເພື່ອກວດຫາສະຖານທີ່ຂອງທ່ານ. ປິດເຄື່ອງກວດຫ"
-"າເພື່ອຊ່ວຍປະຢັດແບັດເຕີຣີ."
+"ນໍາໃຊ້ Wi-Fi (ປັດຈຸບັນປິດຢູ່), ຕຳແໜ່ງເສົາສັນຍານ ແລະ GPS ເພື່ອກວດຫາສະຖານທີ່ຂອງທ່ານ. "
+"ປິດເຄື່ອງກວດຫາເພື່ອຊ່ວຍປະຢັດແບັດເຕີຣີ."
 
 #: plugins/security-privacy/Location.qml:224
 msgid ""
@@ -1837,8 +1841,8 @@ msgid ""
 "connection), and GPS to detect your rough location. Turning off location "
 "detection saves battery."
 msgstr ""
-"ນໍາໃຊ້ Wi-Fi (ປັດຈຸບັນປິດຢູ່), ຕຳແໜ່ງເສົາສັນຍານ (ປັດຈຸບັນບໍ່ໄດ້ເຊື່ອມຕໍ່ກັບສັນຍານ) ແລະ GPS ເພື່ອກວດຫາສ"
-"ະຖານທີ່ຂອງທ່ານ. ປິດເຄື່ອງກວດຫາເພື່ອຊ່ວຍປະຢັດແບັດເຕີຣີ."
+"ນໍາໃຊ້ Wi-Fi (ປັດຈຸບັນປິດຢູ່), ຕຳແໜ່ງເສົາສັນຍານ (ປັດຈຸບັນບໍ່ໄດ້ເຊື່ອມຕໍ່ກັບສັນຍານ) ແລະ GPS "
+"ເພື່ອກວດຫາສະຖານທີ່ຂອງທ່ານ. ປິດເຄື່ອງກວດຫາເພື່ອຊ່ວຍປະຢັດແບັດເຕີຣີ."
 
 #: plugins/security-privacy/Location.qml:231
 msgid "Let apps access this location:"
@@ -1848,100 +1852,105 @@ msgstr "ອະນຸຍາດໃຫ້ແອັບເຂົ້າເຖິງສ
 msgid "None requested"
 msgstr "ບໍ່ມີການຮ້ອງຂໍ"
 
-#: plugins/security-privacy/LockSecurity.qml:136
-#: plugins/security-privacy/LockSecurity.qml:515
+#: plugins/security-privacy/LockSecurity.qml:114
+#: plugins/security-privacy/LockSecurity.qml:499
 msgid "Change passcode…"
 msgstr "ປ່ຽນລະຫັດຜ່ານ…"
 
-#: plugins/security-privacy/LockSecurity.qml:138
-#: plugins/security-privacy/LockSecurity.qml:516
+#: plugins/security-privacy/LockSecurity.qml:116
+#: plugins/security-privacy/LockSecurity.qml:500
 msgid "Change passphrase…"
 msgstr "ປ່ຽນວະລີຜ່ານ…"
 
-#: plugins/security-privacy/LockSecurity.qml:145
+#: plugins/security-privacy/LockSecurity.qml:123
 msgid "Switch to swipe"
 msgstr "ປ່ຽນເປັນແບບປັດ"
 
-#: plugins/security-privacy/LockSecurity.qml:147
+#: plugins/security-privacy/LockSecurity.qml:125
 msgid "Switch to passcode"
 msgstr "ປ່ຽນເປັນແບບໃຊ້ລະຫັດຜ່ານ"
 
-#: plugins/security-privacy/LockSecurity.qml:149
+#: plugins/security-privacy/LockSecurity.qml:127
 msgid "Switch to passphrase"
 msgstr "ປ່ຽນເປັນແບບວະລີຜ່ານ"
 
-#: plugins/security-privacy/LockSecurity.qml:158
+#: plugins/security-privacy/LockSecurity.qml:136
 msgid "Existing passcode"
 msgstr "ລະຫັດຜ່ານທີ່ມີຢູ່"
 
-#: plugins/security-privacy/LockSecurity.qml:160
+#: plugins/security-privacy/LockSecurity.qml:138
 msgid "Existing passphrase"
 msgstr "ວະລີຜ່ານທີ່ມີຢູ່"
 
-#: plugins/security-privacy/LockSecurity.qml:230
+#: plugins/security-privacy/LockSecurity.qml:208
 msgid "Choose passcode"
 msgstr "ເລືອກລະຫັດຜ່ານ"
 
-#: plugins/security-privacy/LockSecurity.qml:232
+#: plugins/security-privacy/LockSecurity.qml:210
 msgid "Choose passphrase"
 msgstr "ເລືອກວະລີຜ່ານ"
 
-#: plugins/security-privacy/LockSecurity.qml:290
+#: plugins/security-privacy/LockSecurity.qml:268
 msgid "Confirm passcode"
 msgstr "ຢືນຢັນລະຫັດຜ່ານ"
 
-#: plugins/security-privacy/LockSecurity.qml:292
+#: plugins/security-privacy/LockSecurity.qml:270
 msgid "Confirm passphrase"
 msgstr "ຢືນຢັນວະລີຜ່ານ"
 
-#: plugins/security-privacy/LockSecurity.qml:347
+#: plugins/security-privacy/LockSecurity.qml:325
 msgid "Those passcodes don't match. Try again."
 msgstr "ລະຫັດຜ່ານເຫຼົ່ານັ້ນບໍ່ກົງກັນ. ລອງໃໝ່ອີກຄັ້ງ."
 
-#: plugins/security-privacy/LockSecurity.qml:350
+#: plugins/security-privacy/LockSecurity.qml:328
 msgid "Those passphrases don't match. Try again."
 msgstr "ວະລີຜ່ານເຫຼົ່ານັ້ນບໍ່ກົງກັນ. ລອງໃໝ່ອີກຄັ້ງ."
 
-#: plugins/security-privacy/LockSecurity.qml:380
+#: plugins/security-privacy/LockSecurity.qml:358
 msgid "Unset"
 msgstr "ບໍ່ໄດ້ຕັ້ງຄ່າ"
 
-#: plugins/security-privacy/LockSecurity.qml:479
+#: plugins/security-privacy/LockSecurity.qml:432
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Keyboard prompt"
+msgstr "ຖາມດ້ວຍແປ້ນພິມ"
+
+#: plugins/security-privacy/LockSecurity.qml:432
+#: plugins/security-privacy/PincodePrompts.qml:55
+msgid "Default keyboard input"
+msgstr "ການປ້ອນຂໍ້ມູນແປ້ນພິມເລີ່ມຕົ້ນ"
+
+#: plugins/security-privacy/LockSecurity.qml:433
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Circle pattern"
+msgstr "ຮູບແບບວົງມົນ"
+
+#: plugins/security-privacy/LockSecurity.qml:433
+#: plugins/security-privacy/PincodePrompts.qml:56
+msgid "Click or swipe on digits to unlock"
+msgstr "ຄລິກ ຫຼື ປັດໃສ່ຕົວເລກເພື່ອປົດລັອກ"
+
+#: plugins/security-privacy/LockSecurity.qml:456
+#: plugins/security-privacy/PhoneLocking.qml:66
 msgid "Unlock the device using:"
 msgstr "ປົດລັອກອຸປະກອນໂດຍໃຊ້:"
 
-#: plugins/security-privacy/LockSecurity.qml:486
+#: plugins/security-privacy/LockSecurity.qml:465
 msgid "Swipe (no security)"
 msgstr "ປັດ (ບໍ່ມີຄວາມປອດໄພ)"
 
-#: plugins/security-privacy/LockSecurity.qml:487
+#: plugins/security-privacy/LockSecurity.qml:466
 msgid "Passcode..."
 msgstr "ລະຫັດຜ່ານ..."
 
-#: plugins/security-privacy/LockSecurity.qml:488
+#: plugins/security-privacy/LockSecurity.qml:467
 msgid "Passphrase..."
 msgstr "ວະລີຜ່ານ..."
 
-#: plugins/security-privacy/LockSecurity.qml:537
-msgid "Biometrics:"
-msgstr "ຊີວະມິຕິ:"
-
-#: plugins/security-privacy/LockSecurity.qml:542
-#: plugins/security-privacy/PhoneLocking.qml:63
-msgid "Fingerprint"
-msgstr "ລາຍນິ້ວມື"
-
-#: plugins/security-privacy/LockSecurity.qml:545
-msgid "No fingerprints set"
-msgstr "ບໍ່ໄດ້ຕັ້ງຄ່າລາຍນິ້ວມື"
-
-#: plugins/security-privacy/LockSecurity.qml:562
-msgid "Fingerprint can only be used with passcode or password unlock method"
-msgstr "ລາຍນິ້ວມືສາມາດໃຊ້ໄດ້ກັບວິທີປົດລັອກດ້ວຍລະຫັດຜ່ານເທົ່ານັ້ນ"
-
-#: plugins/security-privacy/LockSecurity.qml:566
-msgid "Fingerprint ID"
-msgstr "ID ລາຍນິ້ວມື"
+#: plugins/security-privacy/LockSecurity.qml:524
+#: plugins/security-privacy/PincodePrompts.qml:78
+msgid "Select pin code prompt:"
+msgstr "ເລືອກຮູບແບບການຖາມລະຫັດ PIN:"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugins/security-privacy/PageComponent.qml:39
@@ -1955,7 +1964,7 @@ msgid "Security"
 msgstr "ຄວາມປອດໄພ"
 
 #: plugins/security-privacy/PageComponent.qml:131
-#: plugins/security-privacy/PhoneLocking.qml:32
+#: plugins/security-privacy/PhoneLocking.qml:33
 msgid "Locking and unlocking"
 msgstr "ການລັອກ ແລະ ການປົດລັອກ"
 
@@ -1966,62 +1975,72 @@ msgid "SIM PIN"
 msgstr "SIM PIN"
 
 #: plugins/security-privacy/PageComponent.qml:144
-#: plugins/security-privacy/PageComponent.qml:158
-#: plugins/security-privacy/PageComponent.qml:211
+#: plugins/security-privacy/PageComponent.qml:164
+#: plugins/security-privacy/PageComponent.qml:207
+#: plugins/security-privacy/PhoneLocking.qml:93
 msgid "On"
 msgstr "ເປີດ"
 
 #: plugins/security-privacy/PageComponent.qml:148
-#: plugins/security-privacy/PageComponent.qml:158
-#: plugins/security-privacy/PageComponent.qml:211
+#: plugins/security-privacy/PageComponent.qml:164
+#: plugins/security-privacy/PageComponent.qml:207
+#: plugins/security-privacy/PhoneLocking.qml:93
 msgid "Off"
 msgstr "ປິດ"
 
-#: plugins/security-privacy/PageComponent.qml:165
+#: plugins/security-privacy/PageComponent.qml:171
 msgid "Privacy"
 msgstr "ຄວາມເປັນສ່ວນຕົວ"
 
-#: plugins/security-privacy/PageComponent.qml:169
-msgid "Stats on welcome screen"
-msgstr "ສະຖິຕິໃນໜ້າຈໍຕ້ອນຮັບ"
-
-#: plugins/security-privacy/PageComponent.qml:179
+#: plugins/security-privacy/PageComponent.qml:175
 msgid "Messages on welcome screen"
 msgstr "ຂໍ້ຄວາມໃນໜ້າຈໍຕ້ອນຮັບ"
 
-#: plugins/security-privacy/PhoneLocking.qml:61
+#: plugins/security-privacy/PhoneLocking.qml:71
 msgid "Passcode"
 msgstr "ລະຫັດຜ່ານ"
 
-#: plugins/security-privacy/PhoneLocking.qml:62
+#: plugins/security-privacy/PhoneLocking.qml:72
 msgid "Passphrase"
 msgstr "ວະລີຜ່ານ"
 
-#: plugins/security-privacy/PhoneLocking.qml:127
+#: plugins/security-privacy/PhoneLocking.qml:92
+msgid "Fingerprint"
+msgstr "ລາຍນິ້ວມື"
+
+#: plugins/security-privacy/PhoneLocking.qml:107
+msgid "Fingerprint can only be used with passcode or password unlock method"
+msgstr "ລາຍນິ້ວມືສາມາດໃຊ້ໄດ້ກັບວິທີປົດລັອກດ້ວຍລະຫັດຜ່ານເທົ່ານັ້ນ"
+
+#: plugins/security-privacy/PhoneLocking.qml:152
 msgid "Sleep locks immediately"
 msgstr "ລັອກທັນທີເມື່ອພັກໜ້າຈໍ"
 
-#: plugins/security-privacy/PhoneLocking.qml:133
+#: plugins/security-privacy/PhoneLocking.qml:158
 msgid "When locked:"
 msgstr "ເມື່ອລັອກຢູ່:"
 
-#: plugins/security-privacy/PhoneLocking.qml:139
+#: plugins/security-privacy/PhoneLocking.qml:163
+msgid "Stats on welcome screen"
+msgstr "ສະຖິຕິໃນໜ້າຈໍຕ້ອນຮັບ"
+
+#: plugins/security-privacy/PhoneLocking.qml:174
 msgid "Allow Launcher"
 msgstr "ອະນຸຍາດຕົວເປີດແອັບ"
 
-#: plugins/security-privacy/PhoneLocking.qml:153
+#: plugins/security-privacy/PhoneLocking.qml:188
 msgid "Allow quick settings"
 msgstr "ອະນຸຍາດການຕັ້ງຄ່າດ່ວນ"
 
-#: plugins/security-privacy/PhoneLocking.qml:167
+#: plugins/security-privacy/PhoneLocking.qml:202
 msgid "Hide notifications content"
 msgstr "ເຊື່ອງເນື້ອຫາການແຈ້ງເຕືອນ"
 
-#: plugins/security-privacy/PhoneLocking.qml:182
+#: plugins/security-privacy/PhoneLocking.qml:217
 msgid "Turn on lock security to restrict access when the device is locked."
 msgstr "ເປີດຄວາມປອດໄພການລັອກ ເພື່ອຈຳກັດການເຂົ້າເຖິງເມື່ອອຸປະກອນຖືກລັອກ."
 
-#: plugins/security-privacy/PhoneLocking.qml:183
+#: plugins/security-privacy/PhoneLocking.qml:218
 msgid "Other apps and functions will prompt you to unlock."
 msgstr "ແອັບ ແລະ ຟັງຊັນອື່ນໆຈະເຕືອນໃຫ້ທ່ານປົດລັອກ."
 
@@ -2033,26 +2052,6 @@ msgstr "ລະຫັດຜ່ານຕົວເລກ"
 #: plugins/security-privacy/PincodePrompts.qml:29
 msgid "edit"
 msgstr "ແກ້ໄຂ"
-
-#: plugins/security-privacy/PincodePrompts.qml:55
-msgid "Keyboard prompt"
-msgstr "ຖາມດ້ວຍແປ້ນພິມ"
-
-#: plugins/security-privacy/PincodePrompts.qml:55
-msgid "Default keyboard input"
-msgstr "ການປ້ອນຂໍ້ມູນແປ້ນພິມເລີ່ມຕົ້ນ"
-
-#: plugins/security-privacy/PincodePrompts.qml:56
-msgid "Circle pattern"
-msgstr "ຮູບແບບວົງມົນ"
-
-#: plugins/security-privacy/PincodePrompts.qml:56
-msgid "Click or swipe on digits to unlock"
-msgstr "ຄລິກ ຫຼື ປັດໃສ່ຕົວເລກເພື່ອປົດລັອກ"
-
-#: plugins/security-privacy/PincodePrompts.qml:78
-msgid "Select pin code prompt:"
-msgstr "ເລືອກຮູບແບບການຖາມລະຫັດ PIN:"
 
 #: plugins/security-privacy/SimPin.qml:47
 msgid "Change SIM PIN"
@@ -2143,23 +2142,23 @@ msgstr "ການໃສ່ PIN ບໍ່ຖືກຕ້ອງຫຼາຍຄັ�
 msgid "Nokia HERE"
 msgstr "Nokia HERE"
 
-#: plugins/security-privacy/securityprivacy.cpp:419
+#: plugins/security-privacy/securityprivacy.cpp:367
 msgid "Incorrect passcode. Try again."
 msgstr "ລະຫັດຜ່ານບໍ່ຖືກຕ້ອງ. ລອງໃໝ່ອີກຄັ້ງ."
 
-#: plugins/security-privacy/securityprivacy.cpp:421
+#: plugins/security-privacy/securityprivacy.cpp:369
 msgid "Incorrect passphrase. Try again."
 msgstr "ວະລີຜ່ານບໍ່ຖືກຕ້ອງ. ລອງໃໝ່ອີກຄັ້ງ."
 
-#: plugins/security-privacy/securityprivacy.cpp:424
+#: plugins/security-privacy/securityprivacy.cpp:372
 msgid "Could not set security mode"
 msgstr "ບໍ່ສາມາດຕັ້ງຄ່າໂຫມດຄວາມປອດໄພໄດ້"
 
-#: plugins/security-privacy/securityprivacy.cpp:447
+#: plugins/security-privacy/securityprivacy.cpp:395
 msgid "Could not set security display hint"
 msgstr "ບໍ່ສາມາດຕັ້ງຄ່າຄຳໃບ້ສະແດງຄວາມປອດໄພໄດ້"
 
-#: plugins/security-privacy/securityprivacy.cpp:461
+#: plugins/security-privacy/securityprivacy.cpp:409
 msgid "Authentication token manipulation error"
 msgstr "ເກີດຂໍ້ຜິດພາດໃນການຈັດການໂທເຄັນການຢືນຢັນຕົວຕົນ"
 
@@ -2700,11 +2699,17 @@ msgstr "ລະຫັດຜ່ານຄີສ່ວນຕົວ"
 msgid "Remember password"
 msgstr "ຈື່ລະຫັດຜ່ານ"
 
-#: plugins/wifi/PageComponent.qml:135
+#: plugins/wifi/PageComponent.qml:75
+#, fuzzy
+#| msgid "General settings"
+msgid "Advanced settings"
+msgstr "ການຕັ້ງຄ່າທົ່ວໄປ"
+
+#: plugins/wifi/PageComponent.qml:157
 msgid "Connect to hidden network…"
 msgstr "ເຊື່ອມຕໍ່ກັບເຄືອຂ່າຍທີ່ເຊື່ອງໄວ້…"
 
-#: plugins/wifi/PageComponent.qml:145 plugins/wifi/PreviousNetworks.qml:27
+#: plugins/wifi/PageComponent.qml:167 plugins/wifi/PreviousNetworks.qml:27
 msgid "Previous networks"
 msgstr "ເຄືອຂ່າຍກ່ອນໜ້ານີ້"
 
@@ -3489,6 +3494,15 @@ msgstr "WiFi"
 #: plugin-strings.generated.js:372
 msgid "hidden"
 msgstr "ເຊື່ອງໄວ້"
+
+#~ msgid "Biometrics:"
+#~ msgstr "ຊີວະມິຕິ:"
+
+#~ msgid "No fingerprints set"
+#~ msgstr "ບໍ່ໄດ້ຕັ້ງຄ່າລາຍນິ້ວມື"
+
+#~ msgid "Fingerprint ID"
+#~ msgstr "ID ລາຍນິ້ວມື"
 
 #~ msgid "Used by Ubuntu"
 #~ msgstr "ນໍາໃຊ້ໂດຍ ອູບັນຕູ"
