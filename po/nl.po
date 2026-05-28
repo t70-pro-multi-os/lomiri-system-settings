@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-27 11:43+0000\n"
-"PO-Revision-Date: 2025-11-02 15:54+0000\n"
+"PO-Revision-Date: 2026-05-28 09:51+0000\n"
 "Last-Translator: Heimen Stoffels <vistausss@fastmail.com>\n"
 "Language-Team: Dutch <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings/nl/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.14.1-dev\n"
+"X-Generator: Weblate 2026.6.dev0\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -867,11 +867,11 @@ msgstr ""
 
 #: plugins/gestures/PageComponent.qml:162
 msgid "Screenshot editor"
-msgstr ""
+msgstr "Schermfoto's bewerken"
 
 #: plugins/gestures/PageComponent.qml:181
 msgid "Allow editing screenshots when pressing Vol+ & Vol-."
-msgstr ""
+msgstr "Bewerk schermfoto's door volume omhoog en omlaag in te drukken."
 
 #: plugins/hotspot/HotspotSetup.qml:61
 msgid "Change Hotspot Setup"
@@ -1770,6 +1770,8 @@ msgid ""
 "• Encryption requires a PIN or passphrase to be set. Please set a PIN or "
 "passphrase before continuing."
 msgstr ""
+"• Let op: voor versleuteling is een pincode of toegangszin vereist. Stel "
+"deze in alvorens verder te gaan."
 
 #: plugins/security-privacy/Encryption.qml:201
 msgid ""
@@ -2760,10 +2762,8 @@ msgid "Remember password"
 msgstr "Wachtwoord onthouden"
 
 #: plugins/wifi/PageComponent.qml:75
-#, fuzzy
-#| msgid "General settings"
 msgid "Advanced settings"
-msgstr "Algemene instellingen"
+msgstr "Geavanceerde instellingen"
 
 #: plugins/wifi/PageComponent.qml:157
 msgid "Connect to hidden network…"
