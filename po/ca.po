@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-27 11:43+0000\n"
-"PO-Revision-Date: 2026-05-18 15:11+0000\n"
+"PO-Revision-Date: 2026-05-29 20:43+0000\n"
 "Last-Translator: Walter Garcia-Fontes <walter.garcia@upf.edu>\n"
 "Language-Team: Catalan <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings/ca/>\n"
@@ -873,11 +873,11 @@ msgstr ""
 
 #: plugins/gestures/PageComponent.qml:162
 msgid "Screenshot editor"
-msgstr ""
+msgstr "Editor de captures de pantalla"
 
 #: plugins/gestures/PageComponent.qml:181
 msgid "Allow editing screenshots when pressing Vol+ & Vol-."
-msgstr ""
+msgstr "Permet l'edició de captures de pantalla prement Vol+ i Vol-."
 
 #: plugins/hotspot/HotspotSetup.qml:61
 msgid "Change Hotspot Setup"
@@ -1778,6 +1778,8 @@ msgid ""
 "• Encryption requires a PIN or passphrase to be set. Please set a PIN or "
 "passphrase before continuing."
 msgstr ""
+"• El xifratge requereix que s'estableixi un PIN o una contrasenya. Si us "
+"plau, establiu un PIN o una contrasenya abans de continuar."
 
 #: plugins/security-privacy/Encryption.qml:201
 msgid ""
@@ -2773,10 +2775,8 @@ msgid "Remember password"
 msgstr "Recorda la contrasenya"
 
 #: plugins/wifi/PageComponent.qml:75
-#, fuzzy
-#| msgid "General settings"
 msgid "Advanced settings"
-msgstr "Paràmetres generals"
+msgstr "Paràmetres avançats"
 
 #: plugins/wifi/PageComponent.qml:157
 msgid "Connect to hidden network…"
