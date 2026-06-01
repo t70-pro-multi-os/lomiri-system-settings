@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-27 11:43+0000\n"
-"PO-Revision-Date: 2025-11-10 12:51+0000\n"
+"PO-Revision-Date: 2026-06-08 07:01+0000\n"
 "Last-Translator: Ida Brenna <ida@larald.no>\n"
 "Language-Team: Norwegian Bokmål <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings/nb_NO/>\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15-dev\n"
+"X-Generator: Weblate 2026.6\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -864,11 +864,11 @@ msgstr ""
 
 #: plugins/gestures/PageComponent.qml:162
 msgid "Screenshot editor"
-msgstr ""
+msgstr "Skjermbilderedigerer"
 
 #: plugins/gestures/PageComponent.qml:181
 msgid "Allow editing screenshots when pressing Vol+ & Vol-."
-msgstr ""
+msgstr "Tillat å redigere skjermbilder ved å trykke på vol+ og vol-."
 
 #: plugins/hotspot/HotspotSetup.qml:61
 msgid "Change Hotspot Setup"
@@ -1601,7 +1601,7 @@ msgstr "Modell"
 
 #: plugins/printing/printer-sub-pages/Status.qml:85
 msgid "Local Raw Printer"
-msgstr "Lokal RAW skriver"
+msgstr "Lokal RAW-skriver"
 
 #: plugins/printing/printer-sub-pages/Status.qml:88
 msgid "Print test page"
@@ -1764,6 +1764,8 @@ msgid ""
 "• Encryption requires a PIN or passphrase to be set. Please set a PIN or "
 "passphrase before continuing."
 msgstr ""
+"• Kryptering krever at en PIN-kode eller et passord er valgt. Vennligst lag "
+"en PIN-kode eller et passord før du fortsetter."
 
 #: plugins/security-privacy/Encryption.qml:201
 msgid ""
@@ -1978,7 +1980,7 @@ msgstr "Sveip (ingen sikkerhet)"
 
 #: plugins/security-privacy/LockSecurity.qml:466
 msgid "Passcode..."
-msgstr "PIN..."
+msgstr "Kode..."
 
 #: plugins/security-privacy/LockSecurity.qml:467
 msgid "Passphrase..."
@@ -2047,7 +2049,7 @@ msgstr "Fingeravtrykk"
 
 #: plugins/security-privacy/PhoneLocking.qml:107
 msgid "Fingerprint can only be used with passcode or password unlock method"
-msgstr "Fingeravtrykk kan kun brukes når opplåsing med PIN eller passord er på"
+msgstr "Fingeravtrykk kan kun brukes når opplåsing med kode eller passord er på"
 
 #: plugins/security-privacy/PhoneLocking.qml:152
 msgid "Sleep locks immediately"
@@ -2084,7 +2086,7 @@ msgstr "Andre programmer og funksjoner ber deg om å låse opp."
 #: plugins/security-privacy/PincodePrompts.qml:12
 #: plugins/security-privacy/PincodePrompts.qml:17
 msgid "Digits passcode"
-msgstr "PIN"
+msgstr "PIN-kode"
 
 #: plugins/security-privacy/PincodePrompts.qml:29
 msgid "edit"
@@ -2745,10 +2747,8 @@ msgid "Remember password"
 msgstr "Husk passord"
 
 #: plugins/wifi/PageComponent.qml:75
-#, fuzzy
-#| msgid "General settings"
 msgid "Advanced settings"
-msgstr "Generelle innstillinger"
+msgstr "Avanserte innstillinger"
 
 #: plugins/wifi/PageComponent.qml:157
 msgid "Connect to hidden network…"
@@ -3512,7 +3512,7 @@ msgstr "vpn"
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugin-strings.generated.js:350
 msgid "openvpn"
-msgstr "openVPN"
+msgstr "openvpn"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
