@@ -56,6 +56,7 @@ int main(int argc, char **argv)
     }
 
     initTr(I18N_DOMAIN, nullptr);
+    app.setApplicationDisplayName(LomiriSystemSettings::_("System Settings"));
     /* HACK: force the theme until lp #1098578 is fixed */
     QIcon::setThemeName("suru");
 
