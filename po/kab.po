@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-27 11:43+0000\n"
-"PO-Revision-Date: 2026-03-22 12:09+0000\n"
+"PO-Revision-Date: 2026-06-08 07:01+0000\n"
 "Last-Translator: ButterflyOfFire <boffire@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Kabyle <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings/kab/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.17-dev\n"
+"X-Generator: Weblate 2026.6\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
 msgid "System Settings"
@@ -64,7 +64,7 @@ msgstr "Taɣut ɣef unagraw"
 
 #: plugins/about/PageComponent.qml:118
 msgid "Serial"
-msgstr ""
+msgstr "Amazrar"
 
 #: plugins/about/PageComponent.qml:126
 msgid "Press to show"
@@ -753,7 +753,7 @@ msgstr ""
 
 #: plugins/brightness/PageComponent.qml:126
 msgid "Adjust automatically"
-msgstr ""
+msgstr "Sgaddi s wudem awurman"
 
 #: plugins/brightness/PageComponent.qml:141
 msgid "Brightens and dims the display to suit the surroundings."
@@ -2764,7 +2764,7 @@ msgstr ""
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:18
 msgid "serial"
-msgstr ""
+msgstr "amazrar"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
@@ -2989,7 +2989,7 @@ msgstr ""
 #. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
 #: plugin-strings.generated.js:110
 msgid "adjust"
-msgstr ""
+msgstr "sgaddi"
 
 #. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
 #: plugin-strings.generated.js:114
