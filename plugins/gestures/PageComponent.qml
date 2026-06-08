@@ -180,7 +180,6 @@ ItemPage {
                 }
                 text: i18n.tr("Allow editing screenshots when pressing Vol+ & Vol-.")
                 wrapMode: Text.WordWrap
-                visible: doubleTapToWake.visible
             }
         }
     }
