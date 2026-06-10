@@ -119,6 +119,19 @@ public:
         if (QFile(snapDesktopFilename).exists())
             return snapDesktopFilename;
 
+        /* Now, if a Snap's AppArmor label was stored as trusted then mangle the
+         * lookup id and try again. Note that we might consider changing
+         * lomiri-app-launch to return app IDs for Snaps that match their AA labels
+         * the same way as with Clicks, but this requires a bigger discussion. */
+        if (id.startsWith("snap.")) {
+            const auto tmpId = id.mid(5).replace('.', '_');
+            QString adaptedSnapDesktopFilename(
+                QString("/var/lib/snapd/desktop/applications/%1.desktop").arg(tmpId)
+            );
+            if (QFile(adaptedSnapDesktopFilename).exists())
+                return adaptedSnapDesktopFilename;
+        }
+
         qWarning() << "No desktop file found for app id: " << id;
         return QString();
     }
