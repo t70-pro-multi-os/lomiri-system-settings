@@ -445,7 +445,11 @@ ItemPage {
                             serverTarget: btSwitch
                             serverProperty: "serverChecked"
 
-                            onSyncTriggered: bluetoothActionGroup.enabled.activate()
+                            // Bluetooth's `enable` action is associated to `org.ayatana.indicator.switch`,
+                            // which means it takes an argument.
+                            onSyncTriggered: function(arg) {
+                                bluetoothActionGroup.enabled.activate(arg)
+                            }
                         }
                     }
                 }
