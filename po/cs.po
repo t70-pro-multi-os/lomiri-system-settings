@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-27 11:43+0000\n"
-"PO-Revision-Date: 2026-06-13 15:49+0000\n"
+"PO-Revision-Date: 2026-06-22 19:01+0000\n"
 "Last-Translator: Adam Havelka <adam@uxes.cz>\n"
 "Language-Team: Czech <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings/cs/>\n"
@@ -1908,7 +1908,7 @@ msgstr "Změnit přístupové heslo…"
 
 #: plugins/security-privacy/LockSecurity.qml:123
 msgid "Switch to swipe"
-msgstr "Přepnout na ovládání posunem"
+msgstr "Odemykání bez hesla"
 
 #: plugins/security-privacy/LockSecurity.qml:125
 msgid "Switch to passcode"
@@ -1920,7 +1920,7 @@ msgstr "Přepnout na přístupové heslo"
 
 #: plugins/security-privacy/LockSecurity.qml:136
 msgid "Existing passcode"
-msgstr "Existující číselné heslo"
+msgstr "Stávající přístupový kód"
 
 #: plugins/security-privacy/LockSecurity.qml:138
 msgid "Existing passphrase"
@@ -1952,7 +1952,7 @@ msgstr "Zadání přístupových kódů se neshodují. Zkuste to znovu."
 
 #: plugins/security-privacy/LockSecurity.qml:358
 msgid "Unset"
-msgstr "Nenastaveno"
+msgstr "Odebrat"
 
 #: plugins/security-privacy/LockSecurity.qml:432
 #: plugins/security-privacy/PincodePrompts.qml:55
