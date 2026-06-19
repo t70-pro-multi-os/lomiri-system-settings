@@ -1,6 +1,1063 @@
+2026-06-19 Mike Gabriel
+
+        * Release 1.4.0 (HEAD -> main, tag: 1.4.0)
+
+2026-06-13 Adam Havelka
+
+        * Translated using Weblate (Czech) (e6b254ae)
+
+2026-06-11 Ratchanan Srirattanamet
+
+        * Merge branch 'fix_battery_bluetooth_switch' into 'main' (ef2c0c3c)
+
+2026-05-12 gpatel-fr
+
+        * This fixes the bluetooth switch in the battery page not having any
+          effect Looking at the dbus trace makes clear that the
+          bluetooth main switch (that works) sends a parameter to
+          the 'bluetooth-enable' while the bluetooth switch in the
+          battery pages sends an empty page on dbus. Looking at
+          ayatana-indicator-bluetooth/src/bluez.vala source shows
+          that try_set_enabled takes a parameter so it quite
+          certainly never worked. Thanks for backporting this fix to
+          the stable branch. (282d3c96)
+
+2026-06-11 Ratchanan Srirattanamet
+
+        * Merge branch 'personal/fredldotme/snap-desktop-resolve-2' into
+          'main' (9b22fd3c)
+
+2026-06-10 Alfred Neumayer
+
+        * plugins/security-privacy: Allow for listing apps with unmangled
+          Snap AppArmor label as ID (9fc37a47)
+
+2026-06-09 Mike Gabriel
+
+        * Merge branch 'personal/peat-psuwit/screenshot-description' into
+          'main' (b581b003)
+
+2026-06-08 Ratchanan Srirattanamet
+
+        * plugins/gestures: fix screenshot editor's description not showing
+          (07957e19)
+
+2026-06-01 Ida Brenna
+
+        * Translated using Weblate (Norwegian Bokmål) (461f8efb)
+
+2026-06-07 ButterflyOfFire
+
+        * Translated using Weblate (Kabyle) (5305db37)
+
+2026-06-04 Jiri Grönroos
+
+        * Translated using Weblate (Finnish) (1c387a1a)
+
+2026-06-03 Mike Gabriel
+
+        * Merge branch 'rclobus/i18n_titlebar' into 'main' (d3692d48)
+
+2026-06-02 Roland Clobus
+
+        * i18n: Set the titlebar with the translated name (6f502b60)
+
+2026-05-28 Walter Garcia-Fontes
+
+        * Translated using Weblate (Catalan) (0583175c)
+
+2026-05-29 Daniel Frost
+
+        * Translated using Weblate (German) (0ba483e9)
+
+2026-05-27 libermax
+
+        * Translated using Weblate (French) (509494d2)
+
+2026-05-27 Adam Havelka
+
+        * Translated using Weblate (Czech) (56eb488f)
+
+2026-05-27 Priit Jõerüüt
+
+        * Translated using Weblate (Estonian) (e8bc3757)
+
+2026-05-28 Heimen Stoffels
+
+        * Translated using Weblate (Dutch) (b186df10)
+
+2026-05-27 Hosted Weblate
+
+        * Update translation files (9f5db970)
+
+2026-05-25 libermax
+
+        * Translated using Weblate (French) (8d859fcb)
+
+2026-05-26 Hosted Weblate user 151872
+
+        * Translated using Weblate (Japanese) (fdb75ecf)
+
+2026-05-27 Ratchanan Srirattanamet
+
+        * po:/ update .pot file (922be35a)
+
+2026-05-11 Walter Garcia-Fontes
+
+        * Translated using Weblate (Catalan) (a89f1dda)
+
+2026-05-16 ssantos
+
+        * Translated using Weblate (Portuguese) (4d354eac)
+
+2026-05-12 Roker2 (Dmitry Minko)
+
+        * Translated using Weblate (Russian) (bcbd9b88)
+
+2026-05-11 Priit Jõerüüt
+
+        * Translated using Weblate (Estonian) (81da3877)
+
+2026-05-11 Walter Garcia-Fontes
+
+        * Translated using Weblate (Catalan) (b522162b)
+
+2026-05-05 Alyaksandr Koshal
+
+        * Translated using Weblate (Belarusian) (a9395792)
+
+2026-05-11 Mike Gabriel
+
+        * Merge branch 'personal/fredldotme/fscrypt-experimental-status' into
+          'main' (c97c4f99)
+
+2026-05-11 Alfred Neumayer
+
+        * plugins/security-privacy: Take fscrypt v2 out of experimental state
+          (ef175e8b)
+
+2026-04-29 libermax
+
+        * Translated using Weblate (French) (cdf9dc92)
+
+2026-04-19 Kevin
+
+        * Translated using Weblate (Spanish) (6005adf3)
+
+2026-04-25 Mike Gabriel
+
+        * Merge branch 'personal/fredldotme/snap-permissions-desktop-files'
+          into 'main' (4246d1dd)
+
+2026-04-25 Alfred Neumayer
+
+        * plugins/security-privacy: Resolve Snap .desktop files (619ee20a)
+
+2026-04-15 Andi Chandler
+
+        * Translated using Weblate (English (United Kingdom)) (e322acdc)
+
+2026-04-15 Alagirisamy Rengaraj
+
+        * Translated using Weblate (Tamil) (0edff4b6)
+
+2026-03-24 ern1243423423
+
+        * Translated using Weblate (Turkish) (0ee9e5df)
+
+2026-03-30 Ratchanan Srirattanamet
+
+        * Merge branch 'personal/sunweaver/libclick-dev' into 'main'
+          (9a4f287c)
+
+2026-03-29 Mike Gabriel
+
+        * d/control: In B-D, switch from libclick-0.4-dev to libclick-dev.
+          (f582ce25)
+
+2026-03-19 Serhii Horichenko
+
+        * Translated using Weblate (Ukrainian) (edf02eaf)
+
+2026-03-17 Satyaakam Goswami
+
+        * Translated using Weblate (Hindi) (fc7f7d2c)
+
+2026-03-20 ButterflyOfFire
+
+        * Translated using Weblate (Kabyle) (a0903883)
+
+2026-03-11 Satyaakam Goswami
+
+        * Translated using Weblate (Hindi) (1fc74517)
+        * Translated using Weblate (Hindi) (f98dbe6c)
+
+2026-03-02 Jarlaxle Baenre
+
+        * Translated using Weblate (Spanish) (1087bf3b)
+
+2026-03-08 Satyaakam Goswami
+
+        * Translated using Weblate (Hindi) (a8ad295f)
+
+2026-03-08 Łukasz Pawłowski
+
+        * Translated using Weblate (Polish) (4c3214b0)
+
+2026-03-06 Łukasz Pawłowski
+
+        * Translated using Weblate (Kashubian) (e6cfbd79)
+
+2026-03-04 Andi Chandler
+
+        * Translated using Weblate (English (United Kingdom)) (0aec8cd1)
+
+2026-02-25 Walter Garcia-Fontes
+
+        * Translated using Weblate (Catalan) (9777ab66)
+
+2026-02-27 Adam Havelka
+
+        * Translated using Weblate (Czech) (e9a32380)
+
+2026-02-26 jEzEk
+
+        * Translated using Weblate (Slovak) (e6051840)
+
+2026-02-23 தமிழ்நேரம்
+
+        * Translated using Weblate (Tamil) (3e4a35ad)
+
+2026-02-24 Lorenzo Torracchi
+
+        * Translated using Weblate (Italian) (d3efc4c3)
+
+2026-02-25 Vladyslav Marchenko
+
+        * Translated using Weblate (Ukrainian) (1e30e987)
+
+2026-02-22 Satyaakam Goswami
+
+        * Translated using Weblate (Hindi) (ab494593)
+
+2026-02-26 Steve
+
+        * Translated using Weblate (French (Switzerland)) (43df32aa)
+
+2026-02-27 Steve
+
+        * Translated using Weblate (French) (6fce1446)
+
+2026-02-24 Mike Gabriel
+
+        * Merge branch 'gnome-desktop4' into 'main' (e366b02a)
+
+2026-02-24 Jeremy Bícha
+
+        * debian: Update Build-Depends: libgnome-desktop-3-dev ->
+          libgnome-desktop-4-dev (64d4ed5d)
+        * plugins/language: Switch from gnome-desktop3 to gnome-desktop4
+          (b15fa147)
+
+2026-02-20 phmqXPD
+
+        * Translated using Weblate (Vietnamese) (c8d52bcf)
+
+2026-02-14 Satyaakam Goswami
+
+        * Translated using Weblate (Hindi) (d08607cd)
+
+2026-02-13 Mike Gabriel
+
+        * Merge branch 'personal/lduboeuf/locking_rework' into 'main'
+          (7f6dc5c7)
+
+2026-02-12 Lionel Duboeuf
+
+        * d/control: Assure QML modules from lomiri-settings-components are
+          v1.2.0 or newer. (2096561b)
+
+2026-01-19 Lionel Duboeuf
+
+        * Locking and Unlocking Page rework (31d369fa)
+
+2026-02-03 Midrielen
+
+        * Translated using Weblate (Finnish) (9f2d93b1)
+
+2026-02-09 Satyaakam Goswami
+
+        * Translated using Weblate (Hindi) (9b10dc7d)
+
+2026-02-03 Priit Jõerüüt
+
+        * Translated using Weblate (Estonian) (c19f7f5f)
+
+2026-01-31 Daniel Wiik
+
+        * Translated using Weblate (Swedish) (6407b3a5)
+
+2026-01-30 mahmucan nahmudo
+
+        * Translated using Weblate (Turkish) (931eb218)
+
+2026-01-29 mahmucan nahmudo
+
+        * Translated using Weblate (Turkish) (0091bc8a)
+
+2026-01-25 BoneNI
+
+        * Translated using Weblate (Lao) (7b3af72e)
+        * Translated using Weblate (Lao) (484d9592)
+        * Translated using Weblate (Lao) (2e1a583c)
+        * Translated using Weblate (Lao) (3f15b4af)
+
+2026-01-25 Jiri Grönroos
+
+        * Translated using Weblate (Finnish) (3d176e18)
+
+2026-01-25 BoneNI
+
+        * Translated using Weblate (Lao) (ca2c4711)
+        * Translated using Weblate (Lao) (cbdda25b)
+
+2026-01-24 BoneNI
+
+        * Translated using Weblate (Lao) (8398021c)
+
+2026-01-20 Jozef Mlich
+
+        * Translated using Weblate (Czech) (85db08ae)
+
+2026-01-14 Mike Gabriel
+
+        * Merge branch 'personal/fredldotme/screenshot-setting' into 'main'
+          (f38b5e69)
+
+2026-01-14 Alfred Neumayer
+
+        * debian: Depend on lomiri-schemas 0.1.10 (059535e8)
+        * plugins/gestures: Generalize GSetting id (f00f2c38)
+        * plugins/gestures: Add Screenshot Editor setting (35476a3a)
+
+2026-01-10 BoneNI
+
+        * Translated using Weblate (Lao) (58b754cc)
+
+2026-01-07 Joan CiberSheep
+
+        * Translated using Weblate (Catalan) (fc14a6bc)
+
+2025-12-31 Purushotham N
+
+        * Translated using Weblate (Tamil) (a552ac49)
+
+2025-12-27 Priit Jõerüüt
+
+        * Translated using Weblate (Estonian) (b3daf2b6)
+
+2025-12-27 phmqXPD
+
+        * Translated using Weblate (Vietnamese) (41f015fd)
+
+2025-12-19 Temuri Doghonadze
+
+        * Translated using Weblate (Georgian) (7790e87e)
+
+2025-12-21 Vini Moraes
+
+        * Translated using Weblate (Portuguese (Brazil)) (3e64ba2c)
+
+2025-12-20 Joana R
+
+        * Translated using Weblate (Basque) (72764e59)
+
+2025-12-23 Priit Jõerüüt
+
+        * Translated using Weblate (Estonian) (d0abc58d)
+
+2025-12-17 Mike Gabriel
+
+        * Merge branch 'fix/gsettings-qt-include' into 'main' (a1c2f3ac)
+
+2025-12-09 Cosima Neidahl
+
+        * plugins/notifications/click_applications_model.h: Fix gsettings-qt
+          include (a1a172c8)
+        * plugins/notifications/general_notification_settings.h: Fix
+          gsettings-qt include (7eee9e33)
+
+2025-12-09 phmqXPD
+
+        * Translated using Weblate (Vietnamese) (2e34c8b0)
+
+2025-12-09 Priit Jõerüüt
+
+        * Translated using Weblate (Estonian) (0dd77833)
+
+2025-12-03 Alfred Neumayer
+
+        * Merge branch 'personal/fredldotme/printing-cups-setup' into 'main'
+          (4652fb4f)
+
+2025-12-01 Alfred Neumayer
+
+        * plugins/printing: Don't set QQmlEngine as PrintingHelper's parent
+          (da94a47b)
+        * plugins/printing: Change dialog & button texts in CupsSetupDialog
+          (b1be8226)
+
+2025-11-10 Alfred Neumayer
+
+        * plugins/printing: Replace deprecated SnapdClient.list() with
+          .getSnaps() (5a366fe7)
+
+2025-11-08 Alfred Neumayer
+
+        * debian: Change Depends to qml-module-snapd2 (5967be5e)
+        * plugins/printing: Fix CupsSetupDialog.qml's license header
+          (34a4fd30)
+        * plugins/printing: Set singleton's object ownership to CppOwnership
+          (8fadae3b)
+
+2025-11-04 Alfred Neumayer
+
+        * debian: Depend on qml-module-snapd (739cdb51)
+        * plugins/printing: Import Snapd2 QML module (6a868462)
+        * plugins/printing: Comment out reconnect to cupsd (fb7fd2cd)
+        * plugins/printing: CUPS setup dialog for Ubuntu Touch (4afc98f2)
+
+2025-12-03 Alfred Neumayer
+
+        * Merge branch 'personal/fredldotme/avahi-flipswitch' into 'main'
+          (4b69a347)
+
+2025-11-26 Alfred Neumayer
+
+        * plugins/wifi: Remove avahiEnabledChanged() signal (eaf410ef)
+        * plugins/wifi: Switch back to en-/disabling Avahi units (2b6f185d)
+        * plugins/wifi: Move Avahi setting to an "Advanced settings" page
+          (9c1533b7)
+        * debian: Drop pkexec from Depends (ed69d42b)
+        * plugins/wifi: Implement Avahi service management using DBus
+          (7413ca34)
+
+2025-11-20 Alfred Neumayer
+
+        * plugins/wifi: Move Avahi switch to the bottom of the page
+          (6178a09d)
+        * debian: Depend on pkexec (f3541f01)
+        * plugins/wifi: Add Switch to enable or disable Avahi on Ubuntu Touch
+          (8778a680)
+
+2025-11-30 phmqXPD
+
+        * Translated using Weblate (Vietnamese) (2d6a012d)
+
+2025-11-20 Daniel Frost
+
+        * Translated using Weblate (German) (54e10292)
+
+2025-11-17 Wenwen Luo
+
+        * Translated using Weblate (Chinese (Simplified) (zh_LATN@pinyin))
+          (f9f99cce)
+
+2025-11-24 Priit Jõerüüt
+
+        * Translated using Weblate (Estonian) (e365374a)
+
+2025-11-24 Jozef Mlich
+
+        * Translated using Weblate (Czech) (1ee94520)
+
+2025-11-13 Wenwen Luo
+
+        * Translated using Weblate (Chinese (Simplified) (zh_LATN@pinyin))
+          (c3af1ac5)
+
+2025-11-13 Priit Jõerüüt
+
+        * Translated using Weblate (Estonian) (ac9eaf77)
+        * Translated using Weblate (Finnish) (4cd9cc17)
+
+2025-11-06 Wenwen Luo
+
+        * Translated using Weblate (Chinese (Simplified) (zh_LATN@pinyin))
+          (5bcc90df)
+
+2025-11-04 Wenwen Luo
+
+        * Translated using Weblate (Chinese (Simplified Han script))
+          (b2a32edf)
+
+2025-11-05 Ida Brenna
+
+        * Translated using Weblate (Norwegian Bokmål) (e94a166c)
+
+2025-11-06 Ratchanan Srirattanamet
+
+        * Merge branch 'personal/fredldotme/polkit-agent-coexist' into 'main'
+          (f11c7dce)
+
+2025-10-29 Alfred Neumayer
+
+        * plugins/security-privacy: Allow co-existence with
+          lomiri-polkit-agent (46bb6150)
+          Fixes:
+          https://gitlab.com/ubports/development/core/lomiri-system-settings-security-privacy/-/issues/8
+
+2025-11-05 Ratchanan Srirattanamet
+
+        * Merge branch 'personal/fredldotme/encrypt-f2fs' into 'main'
+          (ca8d079c)
+
+2025-11-05 Alfred Neumayer
+
+        * plugins/security-privacy: Only run tune2fs on ext4 filesystems
+          (f1d24ea0)
+
+2025-11-04 Mike Gabriel
+
+        * Merge branch 'personal/fredldotme/encryption-pass-required' into
+          'main' (ff1e7bf0)
+
+2025-11-03 Alfred Neumayer
+
+        * plugins/security-privacy: Hint that a PIN or passphrase is required
+          for encryption (3ae8bcc2)
+
+2025-11-02 Heimen Stoffels
+
+        * Translated using Weblate (Dutch) (936bbff7)
+
+2025-11-01 libermax
+
+        * Translated using Weblate (French) (ab2e7613)
+
+2025-10-28 Priit Jõerüüt
+
+        * Translated using Weblate (Estonian) (8456af25)
+
+2025-10-30 Хмеляускас Александр (JasonWalt Bab@)
+
+        * Translated using Weblate (Tajik) (04b49f52)
+
+2025-10-30 Serhii Horichenko
+
+        * Translated using Weblate (Ukrainian) (eaf514b1)
+
+2025-10-31 Milo Ivir
+
+        * Translated using Weblate (Croatian) (38ee4b61)
+
+2025-10-30 Omer I.S.
+
+        * Translated using Weblate (Hebrew) (587b080c)
+
+2025-10-27 Hosted Weblate
+
+        * Update translation files (8f1d3156)
+
+2025-10-27 Mike Gabriel
+
+        * Merge branch 'personal/peat-psuwit/bluetooth-available-to-connect'
+          into 'main' (20d7fc9e)
+
+2025-10-22 Ratchanan Srirattanamet
+
+        * po/: update .pot file (1f8e6df3)
+        * plugins/bluetooth: "Connect {a,another} device" -> "Available
+          devices" (51347407)
+
+2025-10-15 Priit Jõerüüt
+
+        * Translated using Weblate (Estonian) (b7447b53)
+
+2025-10-17 Joana R
+
+        * Translated using Weblate (Basque) (b12b92c2)
+
+2025-10-22 Mike Gabriel
+
+        * Merge branch 'personal/peat-psuwit/connected-untrusted' into 'main'
+          (4bd47082)
+
+2025-10-22 Ratchanan Srirattanamet
+
+        * plugins/bluetooth: add subtitle text for autoconnect devices
+          (d74145dc)
+        * plugins/bluetooth: move "autoconnect" list right under "connected"
+          (c3501ae3)
+        * Revert "Plugin: Bluetooth: Remove autoconnect and move into
+          connected" (237ef9db)
+
+2025-10-12 Ratchanan Srirattanamet
+
+        * Merge branch 'personal/fredldotme/scroll-inertia' into 'main'
+          (ea78dc23)
+
+2025-10-11 Alfred Neumayer
+
+        * plugins & src: Scale maximumFlickVelocity & flickDeceleration by
+          grid unit (70d7564b)
+
+2025-10-02 Serhii Horichenko
+
+        * Translated using Weblate (Ukrainian) (20f82f68)
+
+2025-10-06 Joana R
+
+        * Translated using Weblate (Basque) (f6597a73)
+
+2025-09-21 Libre Fox
+
+        * Translated using Weblate (Ukrainian) (1284d5cd)
+
+2025-09-18 Priit Jõerüüt
+
+        * Translated using Weblate (Estonian) (5f60a541)
+
+2025-09-21 Libre Fox
+
+        * Translated using Weblate (Ukrainian) (f7cea423)
+
+2025-09-18 Milo Ivir
+
+        * Translated using Weblate (Croatian) (7fe46d11)
+
+2025-09-13 Milo Ivir
+
+        * Translated using Weblate (Croatian) (6dfdc52b)
+
+2025-09-03 ButterflyOfFire
+
+        * Translated using Weblate (Kabyle) (65ce3ef3)
+
+2025-09-03 Milo Ivir
+
+        * Translated using Weblate (Croatian) (def62dfe)
+
+2025-08-31 Niko
+
+        * Translated using Weblate (Serbian) (392d3cda)
+
+2025-08-26 Mike Gabriel
+
+        * Merge branch 'personal/peat-psuwit/configurable-logo' into 'main'
+          (88d4af5b)
+
+2025-06-26 Ratchanan Srirattanamet
+
+        * d/{rules,control}: for UT, use distro logo from ubuntutouch-artwork
+          (889cb2d2)
+          Fixes:
+          https://gitlab.com/ubports/development/ubuntu-touch/-/issues/2233
+
+        * plugins/about: implement a distro-agnostic way of showing distro
+          logo (508db474)
+
+2025-08-24 Priit Jõerüüt
+
+        * Translated using Weblate (Estonian) (25b3b039)
+
+2025-08-19 Kristoffer Grundström
+
+        * Translated using Weblate (Swedish) (dd07edd0)
+
+2025-08-24 Ida Brenna
+
+        * Translated using Weblate (Norwegian Bokmål) (2e7f9873)
+
+2025-08-22 Nausi Llon
+
+        * Translated using Weblate (French) (8b0a9b37)
+
+2025-08-18 Valery Levanchuk
+
+        * Translated using Weblate (Belarusian) (4da1d7fa)
+
+2025-08-23 Mike Gabriel
+
+        * Merge branch 'main' into 'main' (62d4543c)
+
+2025-08-22 ChromiumOS-Guy
+
+        * Fixed example plugin (3a7685dc)
+
+2025-08-22 Alfred Neumayer
+
+        * Merge branch
+          'personal/peat-psuwit/finalize-qml-connection-conversion'
+          into 'main' (4490d86b)
+
+2025-08-21 Ratchanan Srirattanamet
+
+        * plugins/: complete transition to new QML Connections syntax
+          (352bc985)
+          Fixes:
+          https://gitlab.com/ubports/development/ubuntu-touch/-/issues/2238
+
+2025-08-17 Priit Jõerüüt
+
+        * Translated using Weblate (Estonian) (28b27655)
+
+2025-08-10 Steve
+
+        * Translated using Weblate (French (Switzerland)) (4fbc00ac)
+
+2025-08-11 Bảo Nam (Namm)
+
+        * Translated using Weblate (Vietnamese) (99ec800a)
+
+2025-08-11 phmqXPD
+
+        * Translated using Weblate (Vietnamese) (e9999b13)
+
+2025-08-11 Bảo Nam (Namm)
+
+        * Translated using Weblate (Vietnamese) (873eef31)
+
+2025-08-10 Steve
+
+        * Translated using Weblate (French) (3612eb30)
+
+2025-08-14 Ettore Atalan
+
+        * Translated using Weblate (German) (2e189be5)
+
+2025-08-11 Adam Havelka
+
+        * Translated using Weblate (Czech) (b2403c19)
+
+2025-08-07 Priit Jõerüüt
+
+        * Translated using Weblate (Estonian) (7a790fec)
+
+2025-08-07 Alagirisamy Rengaraj
+
+        * Translated using Weblate (Tamil) (b76a8314)
+
+2025-08-01 Heimen Stoffels
+
+        * Translated using Weblate (Dutch) (369a0e80)
+
+2025-08-05 Ida Brenna
+
+        * Translated using Weblate (Norwegian Bokmål) (e358e57e)
+
+2025-08-05 Ratchanan Srirattanamet
+
+        * Merge branch 'personal/fredldotme/aethercast-ipc-timeouts' into
+          'main' (53f13871)
+
+2025-08-05 Alfred Neumayer
+
+        * plugins/brightness: Set Aethercast IPC timeouts to 1 second
+          (e5ab53e0)
+
+2025-08-01 Ettore Atalan
+
+        * Translated using Weblate (German) (ebb2cc82)
+
+2025-07-31 Hosted Weblate
+
+        * Update translation files (677b18d1)
+
+2025-07-25 ButterflyOfFire
+
+        * Translated using Weblate (Kabyle) (c3e5ce6a)
+
+2025-07-31 Mike Gabriel
+
+        * Merge branch 'personal/peat-psuwit/update-pot-202507' into 'main'
+          (f351f09b)
+
+2025-07-30 Ratchanan Srirattanamet
+
+        * po/: update .pot file (b3d8abc6)
+        * po/: update POTFILES.in to include newly-added files (f8964e33)
+        * Merge branch 'personal/fredldotme/aethercast-wifi-hints' into
+          'main' (c967b8d1)
+
+2025-07-30 Alfred Neumayer
+
+        * plugins/brightness: Only enable Aethercast with WIFI on + warn with
+          WIFI off (4d62d603)
+
+2025-07-30 Ratchanan Srirattanamet
+
+        * Merge branch 'personal/fredldotme/encryption' into 'main'
+          (85aee5cf)
+
+2025-07-28 Alfred Neumayer
+
+        * plugins/security-privacy: Change one error message for encryption
+          (e34cbfe2)
+        * plugins/security-privacy: Wiggle text box on wrong password
+          (4046801d)
+        * plugins/security-privacy: Mark Encryption as an experimental
+          feature (6136bf97)
+        * plugins/security-privacy: Disable autologin right after
+          questionaire run (da6743f6)
+        * plugins/security-privacy: Find userdata partition using findmnt for
+          tune2fs (971da315)
+
+2025-07-16 Alfred Neumayer
+
+        * plugins/security-privacy: Remove SettingsItemTitle and rename
+          "Start" button (55d354e3)
+        * plugins/security-privacy: Run fscrypt with FSCRYPT_ROOT_MNT set
+          (aa5a710e)
+
+2025-07-09 Alfred Neumayer
+
+        * plugins/security-privacy: Cleanup (e3f6a415)
+        * plugins/security-privacy: Remove redundant "visible:" property
+          (1879c71a)
+        * plugins/security-privacy: Clean up thread once finished (e837b369)
+        * plugins/security-privacy: Keep display on only during operation
+          (852b0e67)
+        * Apply 1 suggestion(s) to 1 file(s) (9bd48f5c)
+        * Apply 1 suggestion(s) to 1 file(s) (6b625ef9)
+
+2025-06-30 Alfred Neumayer
+
+        * plugins/security-privacy: Clean up debug output (bd68ed10)
+        * plugins/security-privacy: Multiple changes (bd83252c)
+
+2025-06-27 Alfred Neumayer
+
+        * plugins/security-privacy: Correct copyright (ea449fba)
+        * plugins/security-privacy: Complete questionnaire for fscrypt
+          (bb097ab2)
+        * plugins/security-privacy: Spacing between list elements & bottom
+          margin (eddb7787)
+        * plugins/security-privacy: Error reporting in case of failure
+          (0c3d5eba)
+        * plugins/security-privacy: Error reasons for failure to encrypt home
+          directory (fb7bfec1)
+
+2025-06-26 Alfred Neumayer
+
+        * plugins/security-privacy: Use deviceinfo to figure out encryption
+          support (790aa701)
+        * plugins/security-privacy: Remove old, unencrypted home before
+          reboot (efdcbda5)
+        * plugins/security-privacy: Split encryption into its own page
+          (84dfae93)
+
+2025-06-11 Alfred Neumayer
+
+        * plugins/security-privacy: Remove previous encryption attempts
+          (8ab3b09b)
+        * plugins/security-privacy: Validate user PIN/password before
+          encryption (a60103c3)
+        * plugins/security-privacy: Initial support for filesystem-based
+          encryption (27e2742a)
+        * plugins/security-privacy: Add CommandRunner & Questionare classes
+          (cd3cf6aa)
+
+2025-07-18 phmqXPD
+
+        * Translated using Weblate (Vietnamese) (dcc932db)
+
+2025-07-22 Alfred Neumayer
+
+        * Merge branch 'handle_opening_new_wifi' into 'main' (5bf6cb2c)
+
+2025-07-18 Adam Havelka
+
+        * parameter T is named securityType (c76ccd03)
+
+2025-06-09 Adam Havelka
+
+        * handle connecting to wifi network (0bf271a2)
+
+2025-07-18 phmqXPD
+
+        * Translated using Weblate (Vietnamese) (8cf966d8)
+
+2025-07-11 Alioc
+
+        * Translated using Weblate (Chinese (Simplified Han script))
+          (2f423443)
+
+2025-07-16 phmqXPD
+
+        * Translated using Weblate (Vietnamese) (66fdfd3a)
+        * Translated using Weblate (Vietnamese) (ced242a3)
+
+2025-06-29 phmqXPD
+
+        * Translated using Weblate (Vietnamese) (d10dc96f)
+        * Translated using Weblate (Vietnamese) (c7401694)
+        * Translated using Weblate (Vietnamese) (7a3ed48d)
+        * Translated using Weblate (Vietnamese) (0166e336)
+        * Translated using Weblate (Vietnamese) (1725c3da)
+        * Translated using Weblate (Vietnamese) (94db80ea)
+        * Translated using Weblate (Vietnamese) (c87ad239)
+        * Translated using Weblate (Vietnamese) (5975a20b)
+        * Translated using Weblate (Vietnamese) (6330fc4d)
+        * Translated using Weblate (Vietnamese) (f02f9dee)
+        * Translated using Weblate (Vietnamese) (1ddfdf94)
+        * Translated using Weblate (Vietnamese) (5beaa104)
+        * Translated using Weblate (Vietnamese) (ec410c1f)
+        * Translated using Weblate (Vietnamese) (2584bd38)
+        * Translated using Weblate (Vietnamese) (f05461da)
+        * Translated using Weblate (Vietnamese) (1d9af762)
+
+2025-06-30 Eryk Michalak
+
+        * Translated using Weblate (Polish) (2d65bce9)
+        * Translated using Weblate (Polish) (bc5efc2e)
+
+2025-06-27 Priit Jõerüüt
+
+        * Translated using Weblate (Estonian) (02ac06d7)
+
+2025-06-28 phmqXPD
+
+        * Translated using Weblate (Vietnamese) (b7ca25f1)
+        * Translated using Weblate (Vietnamese) (b408d781)
+
+2025-06-27 தமிழ்நேரம்
+
+        * Translated using Weblate (Tamil) (cd360e10)
+
+2025-06-27 Capsia Tech
+
+        * Translated using Weblate (Slovenian) (895b2b42)
+
+2025-06-27 Mike Gabriel
+
+        * Merge branch 'personal/lduboeuf/calendar_sound' into 'main'
+          (7e2a9cb7)
+
+2025-06-27 Lionel Duboeuf
+
+        * Add calendar reminder sound setting (ba54288e)
+
+2025-06-23 Ratchanan Srirattanamet
+
+        * Merge branch 'personal/lduboeuf/sound_rework_main' into 'main'
+          (fcc7fe75)
+
+2025-06-23 Lionel Duboeuf
+
+        * Rework sound selection component. (02e86f9e)
+
+2025-06-17 Serhii Horichenko
+
+        * Translated using Weblate (Ukrainian) (1238368d)
+
+2025-06-15 Eryk Michalak
+
+        * Translated using Weblate (Polish) (6d0d8c67)
+
+2025-06-19 Øjvind Fritjof Arnfred
+
+        * Translated using Weblate (Danish) (0634f3ac)
+
+2025-06-18 Ratchanan Srirattanamet
+
+        * Merge branch 'readme_with_some_dev_info' into 'main' (4e66b2a7)
+
+2024-11-23 Adam Havelka
+
+        * readme.md: add simple how to develop and locally test on device
+          (07002535)
+
+2025-06-15 Ratchanan Srirattanamet
+
+        * Merge branch 'pr/register-dbus-types' into 'main' (f16f9c33)
+
+2025-06-13 Robert Tari
+
+        * plugins/language/hardwarekeyboard-plugin.cpp: Register missing
+          D-Bus types (458a69fb)
+
+2025-06-15 Mike Gabriel
+
+        * Merge branch 'pr/osk-layouts-shortcut' into 'main' (e84056bb)
+
+2025-06-15 Robert Tari
+
+        * Add a shortcut to OSK layout settings (bcdf4a63)
+
+2025-06-14 Mike Gabriel
+
+        * Merge branch 'main_clean' into 'main' (09bbf9d7)
+
+2025-02-03 Adam Havelka
+
+        * optimizing svg icons, deleting unused image files (f6e1a769)
+
+2025-06-10 Mike Gabriel
+
+        * Merge branch 'typo_in_add_network' into 'main' (265ba4ed)
+
+2025-06-09 Adam Havelka
+
+        * fix typo causing crashing translation (6a1ceb08)
+
+2025-06-03 Priit Jõerüüt
+
+        * Translated using Weblate (Estonian) (b2e95091)
+
+2025-05-26 Priit Jõerüüt
+
+        * Translated using Weblate (Estonian) (4be73934)
+
+2025-05-22 Priit Jõerüüt
+
+        * Translated using Weblate (Estonian) (20e3ba04)
+
+2025-05-20 Priit Jõerüüt
+
+        * Translated using Weblate (Estonian) (6ce46d16)
+
+2025-05-19 Priit Jõerüüt
+
+        * Translated using Weblate (Estonian) (745ee8c0)
+
+2025-05-19 Ida Brenna
+
+        * Translated using Weblate (Norwegian Bokmål) (8ea4a573)
+
+2025-05-18 Ida Brenna
+
+        * Translated using Weblate (Norwegian Bokmål) (c475f095)
+        * Translated using Weblate (Norwegian Bokmål) (cc438c3a)
+
+2025-05-11 Priit Jõerüüt
+
+        * Translated using Weblate (Estonian) (e0ea88f4)
+
+2025-05-11 Steve
+
+        * Translated using Weblate (French) (39bf6ffe)
+
+2025-05-12 Jozef Mlich
+
+        * Translated using Weblate (Czech) (d12dbfed)
+
+2025-05-08 Priit Jõerüüt
+
+        * Translated using Weblate (Estonian) (2c7a2f44)
+
 2025-05-05 Mike Gabriel
 
-        * Release 1.3.2 (HEAD -> main, tag: 1.3.2)
+        * Merge branch 'personal/peat-psuwit/rootfs-build-number' into 'main'
+          (a67be8ed)
+
+2025-05-04 Ratchanan Srirattanamet
+
+        * plugins/about: fix showing rootfs image build number (118bf2ad)
+
+2025-05-05 Mike Gabriel
+
+        * Release 1.3.2 (cce1e38b) (tag: 1.3.2)
 
 2025-05-04 Priit Jõerüüt
 
