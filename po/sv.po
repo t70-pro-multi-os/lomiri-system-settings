@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-27 11:43+0000\n"
-"PO-Revision-Date: 2026-02-01 06:03+0000\n"
-"Last-Translator: Daniel Wiik <d.wiik@outlook.com>\n"
+"PO-Revision-Date: 2026-06-22 19:01+0000\n"
+"Last-Translator: bittin1ddc447d824349b2 <bittin@reimu.nl>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings/sv/>\n"
 "Language: sv\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.16-dev\n"
+"X-Generator: Weblate 2026.7.dev0\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -867,11 +867,11 @@ msgstr ""
 
 #: plugins/gestures/PageComponent.qml:162
 msgid "Screenshot editor"
-msgstr ""
+msgstr "Skärmdumpsredigerare"
 
 #: plugins/gestures/PageComponent.qml:181
 msgid "Allow editing screenshots when pressing Vol+ & Vol-."
-msgstr ""
+msgstr "Tillåt redigering av skärmdumpar när du trycker på Vol+ och Vol-."
 
 #: plugins/hotspot/HotspotSetup.qml:61
 msgid "Change Hotspot Setup"
@@ -1766,6 +1766,8 @@ msgid ""
 "• Encryption requires a PIN or passphrase to be set. Please set a PIN or "
 "passphrase before continuing."
 msgstr ""
+"• Kryptering kräver att en PIN-kod eller en lösenordsfras anges. Ange en PIN-"
+"kod eller ett lösenordsfras innan du fortsätter."
 
 #: plugins/security-privacy/Encryption.qml:201
 msgid ""
@@ -2750,10 +2752,8 @@ msgid "Remember password"
 msgstr "Kom ihåg lösenord"
 
 #: plugins/wifi/PageComponent.qml:75
-#, fuzzy
-#| msgid "General settings"
 msgid "Advanced settings"
-msgstr "Generella inställningar"
+msgstr "Avancerade inställningar"
 
 #: plugins/wifi/PageComponent.qml:157
 msgid "Connect to hidden network…"
