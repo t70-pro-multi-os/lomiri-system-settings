@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-27 11:43+0000\n"
-"PO-Revision-Date: 2026-06-08 07:01+0000\n"
+"PO-Revision-Date: 2026-06-22 19:01+0000\n"
 "Last-Translator: Ida Brenna <ida@larald.no>\n"
 "Language-Team: Norwegian Bokmål <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings/nb_NO/>\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.6\n"
+"X-Generator: Weblate 2026.7.dev0\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 
 #: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
@@ -2696,7 +2696,7 @@ msgstr "PAC-tilbudsanordning"
 
 #: plugins/wifi/OtherNetwork.qml:711
 msgid "Disabled"
-msgstr "Avskrudd"
+msgstr "Deaktivert"
 
 #: plugins/wifi/OtherNetwork.qml:712
 msgid "Anonymous"
