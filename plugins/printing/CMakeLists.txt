@@ -34,7 +34,7 @@ target_include_directories(LomiriPrintingPanel
 target_link_libraries(LomiriPrintingPanel
   Qt5::Qml
   Qt5::Quick
-  ${GLIB_LD_FLAGS}
+  ${GLIB_LDFLAGS}
 )
 
 set(PLUG_DIR ${PLUGIN_PRIVATE_MODULE_DIR}/Lomiri/SystemSettings/Printing)
