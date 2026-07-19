@@ -21,7 +21,6 @@ import QtTest 1.0
 import SystemSettings 1.0
 import SystemSettings.ListItems 1.0 as SettingsListItems
 import Lomiri.Components 1.3
-import Lomiri.Settings.Test 0.1
 
 Item {
     id: testRoot
@@ -44,7 +43,7 @@ Item {
         }
     }
 
-    LSTTestCase {
+    TestCase {
         name: "DefaultPluginMainWindowTest"
         when: windowShown
 
@@ -53,7 +52,7 @@ Item {
         }
     }
 
-    LSTTestCase {
+    TestCase {
         name: "MainWindowTests"
         when: windowShown
 
@@ -87,7 +86,7 @@ Item {
         }
     }
 
-    LSTTestCase {
+    TestCase {
         name: "MainWindowAPLTests"
         when: windowShown
 
@@ -145,18 +144,17 @@ Item {
         }
 
         function waitForPage(page) {
-            tryCompareFunction(function () {
+            tryVerify(function () {
                 return !!findChild(testRoot, page);
-            }, true);
+            });
             return findChild(testRoot, page);
         }
 
         function waitForPageToGoAway(page) {
-            tryCompareFunction(function () {
+            tryVerify(function () {
                 var p = findChild(testRoot, page);
-                var visible = p && p.visible;
-                return !!(p && visible);
-            }, false);
+                return !(p && p.visible);
+            });
         }
 
         property var instance
@@ -238,7 +236,7 @@ Item {
                 pluginManager: manager
             });
             waitForRendering(instance);
-            apl = findInvisibleChild(instance, "apl");
+            apl = findChild(instance, "apl");
 
             // Base case
             compare(instance.currentPlugin, "");

@@ -20,7 +20,6 @@
 import QtQuick 2.12
 import QtTest 1.0
 import Lomiri.Components 1.3
-import Lomiri.Settings.Test 0.1
 
 import Source 1.0
 
@@ -36,7 +35,7 @@ Item {
         doubleTapSpeed: 200
     }
 
-    LSTTestCase {
+    TestCase {
         name: "MouseTapAreaTest"
         id: test1
         when: windowShown
@@ -51,7 +50,7 @@ Item {
             compare(area.message, i18n.tr("Double-clicked"));
         }
         function test_double_click_fail() {
-            var timer = findInvisibleChild(testRoot, "clickTimer");
+            var timer = findChild(testRoot, "clickTimer");
             mouseClick(area);
             tryCompare(timer, "running", false);
             mouseClick(area);
