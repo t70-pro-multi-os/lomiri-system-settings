@@ -57,7 +57,7 @@ Item {
         function test_no_desktop_mode_label_necessary() {
             /* I.e. There's no large screen available */
             var label = findChild(instance, "largeScreenLabel");
-            LauncherPanelPlugin.setScreenGeometry(0, 0, 0, largeScreen, 100);
+            LauncherPanelPlugin.setScreenGeometry(0, 0, 0, 100, 100);
             LauncherPanelPlugin.setScreens(1);
             verify(!label.visible);
         }
