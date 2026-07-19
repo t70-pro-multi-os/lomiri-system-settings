@@ -62,6 +62,11 @@ bool GSettingsControllerQml::autohideLauncher() const
     return m_autohideLauncher;
 }
 
+bool GSettingsControllerQml::enableWorkspace() const
+{
+    return m_enableWorkspace;
+}
+
 void GSettingsControllerQml::setLauncherWidth(uint val)
 {
     if (val != m_launcherWidth) {
@@ -75,6 +80,14 @@ void GSettingsControllerQml::setAutohideLauncher(bool val)
     if (val != m_autohideLauncher) {
         m_autohideLauncher = val;
         Q_EMIT autohideLauncherChanged();
+    }
+}
+
+void GSettingsControllerQml::setEnableWorkspace(bool val)
+{
+    if (val != m_enableWorkspace) {
+        m_enableWorkspace = val;
+        Q_EMIT enableWorkspaceChanged();
     }
 }
 
@@ -132,10 +145,13 @@ void GSettingsQml::componentComplete()
             this, &GSettingsQml::autohideLauncherChanged);
     connect(GSettingsControllerQml::instance(), &GSettingsControllerQml::launcherWidthChanged,
             this, &GSettingsQml::launcherWidthChanged);
+    connect(GSettingsControllerQml::instance(), &GSettingsControllerQml::enableWorkspaceChanged,
+            this, &GSettingsQml::enableWorkspaceChanged);
 
     Q_EMIT autoBrightnessChanged();
     Q_EMIT autohideLauncherChanged();
     Q_EMIT launcherWidthChanged();
+    Q_EMIT enableWorkspaceChanged();
 }
 
 GSettingsSchemaQml * GSettingsQml::schema() const {
@@ -177,6 +193,15 @@ QVariant GSettingsQml::autohideLauncher() const
     }
 }
 
+QVariant GSettingsQml::enableWorkspace() const
+{
+    if (m_valid && m_schema->id() == "com.lomiri.Shell") {
+        return GSettingsControllerQml::instance()->enableWorkspace();
+    } else {
+        return QVariant();
+    }
+}
+
 
 void GSettingsQml::setLauncherWidth(const QVariant &val)
 {
@@ -189,5 +214,12 @@ void GSettingsQml::setAutohideLauncher(const QVariant &val)
 {
     if (m_valid && m_schema->id() == "com.lomiri.Shell") {
         GSettingsControllerQml::instance()->setAutohideLauncher(val.toBool());
+    }
+}
+
+void GSettingsQml::setEnableWorkspace(const QVariant &val)
+{
+    if (m_valid && m_schema->id() == "com.lomiri.Shell") {
+        GSettingsControllerQml::instance()->setEnableWorkspace(val.toBool());
     }
 }
