@@ -36,3 +36,6 @@ add_subdirectory(Lomiri)
 add_subdirectory(QMenuModel)
 add_subdirectory(SystemSettings)
 add_subdirectory(QOfono)
+
+add_subdirectory(plugins)
+add_subdirectory(system-image-dbus)
