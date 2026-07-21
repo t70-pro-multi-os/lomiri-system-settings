@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-27 11:43+0000\n"
+"POT-Creation-Date: 2026-07-21 15:27+0000\n"
 "PO-Revision-Date: 2015-07-14 12:20+0000\n"
 "Last-Translator: Owen Llywelyn <owen.llywelyn@gmail.com>\n"
 "Language-Team: Welsh <cy@li.org>\n"
@@ -20,11 +20,12 @@ msgstr ""
 "X-Launchpad-Export-Date: 2015-07-16 05:42+0000\n"
 "X-Generator: Launchpad (build 17628)\n"
 
-#: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
+#: lomiri-system-settings.desktop.in:2 src/main.cpp:59
+#: src/qml/MainWindow.qml:165
 msgid "System Settings"
 msgstr "Gosodiadau System"
 
-#: lomiri-system-settings.desktop.in:5
+#: lomiri-system-settings.desktop.in:4
 msgid "Preferences;Settings;"
 msgstr "Dewisiadau;Gosodiadau;"
 
@@ -672,6 +673,7 @@ msgid "Printer"
 msgstr "Argraffydd"
 
 #: plugins/bluetooth/DevicePage.qml:61
+#: plugins/security-privacy/AppAccess.qml:75
 msgid "Camera"
 msgstr "Camera"
 
@@ -1538,6 +1540,7 @@ msgstr ""
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
+#: plugins/security-privacy/AppAccess.qml:81
 #: plugins/security-privacy/Location.qml:34
 #: plugins/security-privacy/PageComponent.qml:199
 msgid "Location"
@@ -1771,6 +1774,25 @@ msgstr "caniatâd"
 #, fuzzy
 msgid "Apps that you have granted access to:"
 msgstr "Aps sydd wedi eu caniatâu ac wedi ceisio mynediad at:"
+
+#: plugins/security-privacy/AppAccess.qml:76
+msgid "Apps that have requested access to your camera"
+msgstr "Aps sydd wedi ceisio mynediad i'ch camera"
+
+#: plugins/security-privacy/AppAccess.qml:82
+#, fuzzy
+msgid "Apps that have requested access to your location"
+msgstr "Aps sydd wedi ceisio mynediad i'ch meic"
+
+#: plugins/security-privacy/AppAccess.qml:87
+#, fuzzy
+msgid "Microphone"
+msgstr "ffôn"
+
+#: plugins/security-privacy/AppAccess.qml:88
+#, fuzzy
+msgid "Apps that have requested access to your microphone"
+msgstr "Aps sydd wedi ceisio mynediad i'ch meic"
 
 #: plugins/security-privacy/AppAccess.qml:102
 #, qt-format
@@ -2178,6 +2200,11 @@ msgstr "Preifatwydd"
 #: plugins/security-privacy/PageComponent.qml:175
 msgid "Messages on welcome screen"
 msgstr "Negeseuon ar y sgrîn groeso"
+
+#: plugins/security-privacy/PhoneLocking.qml:70
+msgctxt "Unlock with swipe"
+msgid "None"
+msgstr "Dim"
 
 #: plugins/security-privacy/PhoneLocking.qml:71
 msgid "Passcode"
@@ -3769,25 +3796,6 @@ msgstr "cudd"
 #, fuzzy
 #~ msgid "About"
 #~ msgstr "ynghylch"
-
-#~ msgid "Apps that have requested access to your camera"
-#~ msgstr "Aps sydd wedi ceisio mynediad i'ch camera"
-
-#, fuzzy
-#~ msgid "Apps that have requested access to your location"
-#~ msgstr "Aps sydd wedi ceisio mynediad i'ch meic"
-
-#, fuzzy
-#~ msgid "Microphone"
-#~ msgstr "ffôn"
-
-#, fuzzy
-#~ msgid "Apps that have requested access to your microphone"
-#~ msgstr "Aps sydd wedi ceisio mynediad i'ch meic"
-
-#~ msgctxt "Unlock with swipe"
-#~ msgid "None"
-#~ msgstr "Dim"
 
 #~ msgid "Message received"
 #~ msgstr "Derbyn neges"

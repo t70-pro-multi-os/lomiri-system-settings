@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-27 11:43+0000\n"
+"POT-Creation-Date: 2026-07-21 15:27+0000\n"
 "PO-Revision-Date: 2026-05-27 11:44+0000\n"
 "Last-Translator: Hosted Weblate user 151872 <653989kou@gmail.com>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -20,11 +20,12 @@ msgstr ""
 "X-Generator: Weblate 2026.6.dev0\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
-#: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
+#: lomiri-system-settings.desktop.in:2 src/main.cpp:59
+#: src/qml/MainWindow.qml:165
 msgid "System Settings"
 msgstr "システム設定"
 
-#: lomiri-system-settings.desktop.in:5
+#: lomiri-system-settings.desktop.in:4
 msgid "Preferences;Settings;"
 msgstr "設定;"
 
@@ -627,6 +628,7 @@ msgid "Printer"
 msgstr "プリンター"
 
 #: plugins/bluetooth/DevicePage.qml:61
+#: plugins/security-privacy/AppAccess.qml:75
 msgid "Camera"
 msgstr "カメラ"
 
@@ -1433,6 +1435,7 @@ msgstr "オプション"
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
+#: plugins/security-privacy/AppAccess.qml:81
 #: plugins/security-privacy/Location.qml:34
 #: plugins/security-privacy/PageComponent.qml:199
 msgid "Location"
@@ -1652,6 +1655,22 @@ msgstr "アプリの使用許可"
 #: plugins/security-privacy/AppAccess.qml:69
 msgid "Apps that you have granted access to:"
 msgstr "アクセスを許可したアプリ:"
+
+#: plugins/security-privacy/AppAccess.qml:76
+msgid "Apps that have requested access to your camera"
+msgstr "カメラへのアクセスを求めているアプリ"
+
+#: plugins/security-privacy/AppAccess.qml:82
+msgid "Apps that have requested access to your location"
+msgstr "位置情報へのアクセスを求めているアプリ"
+
+#: plugins/security-privacy/AppAccess.qml:87
+msgid "Microphone"
+msgstr "マイク"
+
+#: plugins/security-privacy/AppAccess.qml:88
+msgid "Apps that have requested access to your microphone"
+msgstr "マイクへのアクセスを求めているアプリ"
 
 #: plugins/security-privacy/AppAccess.qml:102
 #, qt-format
@@ -2029,6 +2048,11 @@ msgstr "プライバシー"
 #: plugins/security-privacy/PageComponent.qml:175
 msgid "Messages on welcome screen"
 msgstr "ようこそ画面のメッセージ"
+
+#: plugins/security-privacy/PhoneLocking.qml:70
+msgctxt "Unlock with swipe"
+msgid "None"
+msgstr "なし"
 
 #: plugins/security-privacy/PhoneLocking.qml:71
 msgid "Passcode"
@@ -3571,22 +3595,6 @@ msgstr "非表示"
 
 #~ msgid "About"
 #~ msgstr "アプリについて"
-
-#~ msgid "Apps that have requested access to your camera"
-#~ msgstr "カメラへのアクセスを求めているアプリ"
-
-#~ msgid "Apps that have requested access to your location"
-#~ msgstr "位置情報へのアクセスを求めているアプリ"
-
-#~ msgid "Microphone"
-#~ msgstr "マイク"
-
-#~ msgid "Apps that have requested access to your microphone"
-#~ msgstr "マイクへのアクセスを求めているアプリ"
-
-#~ msgctxt "Unlock with swipe"
-#~ msgid "None"
-#~ msgstr "なし"
 
 #~ msgid "Message received"
 #~ msgstr "メッセージ受信音"

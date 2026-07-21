@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-27 11:43+0000\n"
+"POT-Creation-Date: 2026-07-21 15:27+0000\n"
 "PO-Revision-Date: 2026-06-08 07:01+0000\n"
 "Last-Translator: Jiri Grönroos <jiri.gronroos@iki.fi>\n"
 "Language-Team: Finnish <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -20,11 +20,12 @@ msgstr ""
 "X-Generator: Weblate 2026.6\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
-#: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
+#: lomiri-system-settings.desktop.in:2 src/main.cpp:59
+#: src/qml/MainWindow.qml:165
 msgid "System Settings"
 msgstr "Järjestelmän asetukset"
 
-#: lomiri-system-settings.desktop.in:5
+#: lomiri-system-settings.desktop.in:4
 msgid "Preferences;Settings;"
 msgstr "Preferences;Settings;Ominaisuudet;Asetukset;Valinnat;"
 
@@ -633,6 +634,7 @@ msgid "Printer"
 msgstr "Tulostin"
 
 #: plugins/bluetooth/DevicePage.qml:61
+#: plugins/security-privacy/AppAccess.qml:75
 msgid "Camera"
 msgstr "Kamera"
 
@@ -1438,6 +1440,7 @@ msgstr "Valinnainen"
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
+#: plugins/security-privacy/AppAccess.qml:81
 #: plugins/security-privacy/Location.qml:34
 #: plugins/security-privacy/PageComponent.qml:199
 msgid "Location"
@@ -1656,6 +1659,22 @@ msgstr "Sovellusoikeudet"
 #: plugins/security-privacy/AppAccess.qml:69
 msgid "Apps that you have granted access to:"
 msgstr "Sovellukset, joille olet antanut käyttöoikeuden:"
+
+#: plugins/security-privacy/AppAccess.qml:76
+msgid "Apps that have requested access to your camera"
+msgstr "Sovellukset jotka ovat pyytäneet pääsyä kameraan"
+
+#: plugins/security-privacy/AppAccess.qml:82
+msgid "Apps that have requested access to your location"
+msgstr "Sovellukset, jotka ovat pyytäneet pääsyä sijaintitietoosi"
+
+#: plugins/security-privacy/AppAccess.qml:87
+msgid "Microphone"
+msgstr "Mikrofoni"
+
+#: plugins/security-privacy/AppAccess.qml:88
+msgid "Apps that have requested access to your microphone"
+msgstr "Sovellukset jotka ovat pyytäneet lupaa käyttää mikrofonia"
 
 #: plugins/security-privacy/AppAccess.qml:102
 #, qt-format
@@ -2035,6 +2054,11 @@ msgstr "Yksityisyys"
 #: plugins/security-privacy/PageComponent.qml:175
 msgid "Messages on welcome screen"
 msgstr "Viestit tervetulonäkymässä"
+
+#: plugins/security-privacy/PhoneLocking.qml:70
+msgctxt "Unlock with swipe"
+msgid "None"
+msgstr "Ei mitään"
 
 #: plugins/security-privacy/PhoneLocking.qml:71
 msgid "Passcode"
@@ -3566,22 +3590,6 @@ msgstr "piilotettu"
 
 #~ msgid "About"
 #~ msgstr "Yleistä"
-
-#~ msgid "Apps that have requested access to your camera"
-#~ msgstr "Sovellukset jotka ovat pyytäneet pääsyä kameraan"
-
-#~ msgid "Apps that have requested access to your location"
-#~ msgstr "Sovellukset, jotka ovat pyytäneet pääsyä sijaintitietoosi"
-
-#~ msgid "Microphone"
-#~ msgstr "Mikrofoni"
-
-#~ msgid "Apps that have requested access to your microphone"
-#~ msgstr "Sovellukset jotka ovat pyytäneet lupaa käyttää mikrofonia"
-
-#~ msgctxt "Unlock with swipe"
-#~ msgid "None"
-#~ msgstr "Ei mitään"
 
 #~ msgid "Message received"
 #~ msgstr "Viesti vastaanotettu"

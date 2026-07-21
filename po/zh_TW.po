@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-27 11:43+0000\n"
+"POT-Creation-Date: 2026-07-21 15:27+0000\n"
 "PO-Revision-Date: 2021-02-21 01:01+0000\n"
 "Last-Translator: louies0623 <louies0623@gmail.com>\n"
 "Language-Team: Chinese (Traditional) <https://translate.ubports.com/projects/"
@@ -20,11 +20,12 @@ msgstr ""
 "X-Generator: Weblate 3.11.3\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:42+0000\n"
 
-#: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
+#: lomiri-system-settings.desktop.in:2 src/main.cpp:59
+#: src/qml/MainWindow.qml:165
 msgid "System Settings"
 msgstr "系統設定"
 
-#: lomiri-system-settings.desktop.in:5
+#: lomiri-system-settings.desktop.in:4
 msgid "Preferences;Settings;"
 msgstr "偏好設定;設定;"
 
@@ -644,6 +645,7 @@ msgid "Printer"
 msgstr "印表機"
 
 #: plugins/bluetooth/DevicePage.qml:61
+#: plugins/security-privacy/AppAccess.qml:75
 msgid "Camera"
 msgstr "相機"
 
@@ -1464,6 +1466,7 @@ msgstr "可選"
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
+#: plugins/security-privacy/AppAccess.qml:81
 #: plugins/security-privacy/Location.qml:34
 #: plugins/security-privacy/PageComponent.qml:199
 msgid "Location"
@@ -1678,6 +1681,22 @@ msgstr "應用程式權限"
 #: plugins/security-privacy/AppAccess.qml:69
 msgid "Apps that you have granted access to:"
 msgstr "您已授予存取權限的應用程式:"
+
+#: plugins/security-privacy/AppAccess.qml:76
+msgid "Apps that have requested access to your camera"
+msgstr "要求使用攝影機的程式"
+
+#: plugins/security-privacy/AppAccess.qml:82
+msgid "Apps that have requested access to your location"
+msgstr "要求使用您所在位置的程式"
+
+#: plugins/security-privacy/AppAccess.qml:87
+msgid "Microphone"
+msgstr "麥克風"
+
+#: plugins/security-privacy/AppAccess.qml:88
+msgid "Apps that have requested access to your microphone"
+msgstr "要求使用麥克風的應用程式"
 
 #: plugins/security-privacy/AppAccess.qml:102
 #, qt-format
@@ -2076,6 +2095,11 @@ msgstr "隱私"
 #: plugins/security-privacy/PageComponent.qml:175
 msgid "Messages on welcome screen"
 msgstr "在歡迎畫面上的訊息"
+
+#: plugins/security-privacy/PhoneLocking.qml:70
+msgctxt "Unlock with swipe"
+msgid "None"
+msgstr "沒有"
 
 #: plugins/security-privacy/PhoneLocking.qml:71
 msgid "Passcode"
@@ -3640,22 +3664,6 @@ msgstr "隱藏"
 
 #~ msgid "About"
 #~ msgstr "關於"
-
-#~ msgid "Apps that have requested access to your camera"
-#~ msgstr "要求使用攝影機的程式"
-
-#~ msgid "Apps that have requested access to your location"
-#~ msgstr "要求使用您所在位置的程式"
-
-#~ msgid "Microphone"
-#~ msgstr "麥克風"
-
-#~ msgid "Apps that have requested access to your microphone"
-#~ msgstr "要求使用麥克風的應用程式"
-
-#~ msgctxt "Unlock with swipe"
-#~ msgid "None"
-#~ msgstr "沒有"
 
 #~ msgid "Message received"
 #~ msgstr "收到訊息時"

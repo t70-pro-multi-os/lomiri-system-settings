@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-27 11:43+0000\n"
+"POT-Creation-Date: 2026-07-21 15:27+0000\n"
 "PO-Revision-Date: 2024-10-12 15:31+0000\n"
 "Last-Translator: ikozyris <ioannis.kozyris@outlook.com>\n"
 "Language-Team: Greek <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -20,11 +20,12 @@ msgstr ""
 "X-Generator: Weblate 5.8-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
-#: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
+#: lomiri-system-settings.desktop.in:2 src/main.cpp:59
+#: src/qml/MainWindow.qml:165
 msgid "System Settings"
 msgstr "Ρυθμίσεις συστήματος"
 
-#: lomiri-system-settings.desktop.in:5
+#: lomiri-system-settings.desktop.in:4
 msgid "Preferences;Settings;"
 msgstr "Προτιμήσεις;Ρυθμίσεις;"
 
@@ -666,6 +667,7 @@ msgid "Printer"
 msgstr "Εκτυπωτής"
 
 #: plugins/bluetooth/DevicePage.qml:61
+#: plugins/security-privacy/AppAccess.qml:75
 msgid "Camera"
 msgstr "Κάμερα"
 
@@ -1503,6 +1505,7 @@ msgstr "Προαιρετικό"
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
+#: plugins/security-privacy/AppAccess.qml:81
 #: plugins/security-privacy/Location.qml:34
 #: plugins/security-privacy/PageComponent.qml:199
 msgid "Location"
@@ -1721,6 +1724,22 @@ msgstr "Δικαιώματα εφαρμογής"
 #: plugins/security-privacy/AppAccess.qml:69
 msgid "Apps that you have granted access to:"
 msgstr "Εφαρμογές που έχετε παραχωρήσει πρόσβαση σε:"
+
+#: plugins/security-privacy/AppAccess.qml:76
+msgid "Apps that have requested access to your camera"
+msgstr "Εφαρμογές που έχουν ζητήσει πρόσβαση στην κάμερά σας"
+
+#: plugins/security-privacy/AppAccess.qml:82
+msgid "Apps that have requested access to your location"
+msgstr "Εφαρμογές που έχουν αιτηθεί πρόσβαση στην τοποθεσία σας"
+
+#: plugins/security-privacy/AppAccess.qml:87
+msgid "Microphone"
+msgstr "Μικρόφωνο"
+
+#: plugins/security-privacy/AppAccess.qml:88
+msgid "Apps that have requested access to your microphone"
+msgstr "Εφαρμογές που έχουν αιτηθεί πρόσβαση στο μικρόφωνό σας"
 
 #: plugins/security-privacy/AppAccess.qml:102
 #, qt-format
@@ -2131,6 +2150,11 @@ msgstr "Ιδιωτικότητα"
 #: plugins/security-privacy/PageComponent.qml:175
 msgid "Messages on welcome screen"
 msgstr "Μηνύματα στην οθόνη καλωσορίσματος"
+
+#: plugins/security-privacy/PhoneLocking.qml:70
+msgctxt "Unlock with swipe"
+msgid "None"
+msgstr "Κανένα"
 
 #: plugins/security-privacy/PhoneLocking.qml:71
 msgid "Passcode"
@@ -3707,22 +3731,6 @@ msgstr "κρυφό"
 
 #~ msgid "About"
 #~ msgstr "Περί"
-
-#~ msgid "Apps that have requested access to your camera"
-#~ msgstr "Εφαρμογές που έχουν ζητήσει πρόσβαση στην κάμερά σας"
-
-#~ msgid "Apps that have requested access to your location"
-#~ msgstr "Εφαρμογές που έχουν αιτηθεί πρόσβαση στην τοποθεσία σας"
-
-#~ msgid "Microphone"
-#~ msgstr "Μικρόφωνο"
-
-#~ msgid "Apps that have requested access to your microphone"
-#~ msgstr "Εφαρμογές που έχουν αιτηθεί πρόσβαση στο μικρόφωνό σας"
-
-#~ msgctxt "Unlock with swipe"
-#~ msgid "None"
-#~ msgstr "Κανένα"
 
 #~ msgid "Message received"
 #~ msgstr "Ελήφθη μήνυμα"

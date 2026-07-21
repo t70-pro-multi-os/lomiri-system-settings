@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-27 11:43+0000\n"
+"POT-Creation-Date: 2026-07-21 15:27+0000\n"
 "PO-Revision-Date: 2026-05-28 09:51+0000\n"
 "Last-Translator: Priit Jõerüüt <jrthwlate@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Estonian <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -19,11 +19,12 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.dev0\n"
 
-#: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
+#: lomiri-system-settings.desktop.in:2 src/main.cpp:59
+#: src/qml/MainWindow.qml:165
 msgid "System Settings"
 msgstr "Süsteemi seadistused"
 
-#: lomiri-system-settings.desktop.in:5
+#: lomiri-system-settings.desktop.in:4
 msgid "Preferences;Settings;"
 msgstr "Preferences;Settings;süsteem;seadistused;seaded;sätted;eelistused;valikud;"
 
@@ -633,6 +634,7 @@ msgid "Printer"
 msgstr "Printer"
 
 #: plugins/bluetooth/DevicePage.qml:61
+#: plugins/security-privacy/AppAccess.qml:75
 msgid "Camera"
 msgstr "Kaamera"
 
@@ -1440,6 +1442,7 @@ msgstr "Valikuline"
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
+#: plugins/security-privacy/AppAccess.qml:81
 #: plugins/security-privacy/Location.qml:34
 #: plugins/security-privacy/PageComponent.qml:199
 msgid "Location"
@@ -1657,6 +1660,30 @@ msgstr "Rakenduse õigused"
 
 #: plugins/security-privacy/AppAccess.qml:69
 msgid "Apps that you have granted access to:"
+msgstr "Rakendused, millele sa oled loa andnud:"
+
+#: plugins/security-privacy/AppAccess.qml:76
+#, fuzzy
+#| msgid "Apps that you have granted access to:"
+msgid "Apps that have requested access to your camera"
+msgstr "Rakendused, millele sa oled loa andnud:"
+
+#: plugins/security-privacy/AppAccess.qml:82
+#, fuzzy
+#| msgid "Apps that you have granted access to:"
+msgid "Apps that have requested access to your location"
+msgstr "Rakendused, millele sa oled loa andnud:"
+
+#: plugins/security-privacy/AppAccess.qml:87
+#, fuzzy
+#| msgid "phone"
+msgid "Microphone"
+msgstr "telefon"
+
+#: plugins/security-privacy/AppAccess.qml:88
+#, fuzzy
+#| msgid "Apps that you have granted access to:"
+msgid "Apps that have requested access to your microphone"
 msgstr "Rakendused, millele sa oled loa andnud:"
 
 #: plugins/security-privacy/AppAccess.qml:102
@@ -2010,6 +2037,13 @@ msgstr "Privaatsus"
 #: plugins/security-privacy/PageComponent.qml:175
 msgid "Messages on welcome screen"
 msgstr "Sõnumid avavaates"
+
+#: plugins/security-privacy/PhoneLocking.qml:70
+#, fuzzy
+#| msgid "None"
+msgctxt "Unlock with swipe"
+msgid "None"
+msgstr "Puudub"
 
 #: plugins/security-privacy/PhoneLocking.qml:71
 msgid "Passcode"

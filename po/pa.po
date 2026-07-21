@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-27 11:43+0000\n"
+"POT-Creation-Date: 2026-07-21 15:27+0000\n"
 "PO-Revision-Date: 2015-03-11 04:49+0000\n"
 "Last-Translator: Gursharnjit_Singh <ubuntuser13@gmail.com>\n"
 "Language-Team: pa-l10n  Owner:Amanpreet Alam\n"
@@ -19,11 +19,12 @@ msgstr ""
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 "X-Generator: Launchpad (build 17628)\n"
 
-#: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
+#: lomiri-system-settings.desktop.in:2 src/main.cpp:59
+#: src/qml/MainWindow.qml:165
 msgid "System Settings"
 msgstr "ਸਿਸਟਮ ਸੈਟਿੰਗ"
 
-#: lomiri-system-settings.desktop.in:5
+#: lomiri-system-settings.desktop.in:4
 msgid "Preferences;Settings;"
 msgstr "ਮੇਰੀ ਪਸੰਦ;ਸੈਟਿੰਗ;"
 
@@ -655,6 +656,7 @@ msgid "Printer"
 msgstr "ਪ੍ਰਿੰਟਰ"
 
 #: plugins/bluetooth/DevicePage.qml:61
+#: plugins/security-privacy/AppAccess.qml:75
 msgid "Camera"
 msgstr "ਕੈਮਰਾ"
 
@@ -1519,6 +1521,7 @@ msgstr ""
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
+#: plugins/security-privacy/AppAccess.qml:81
 #: plugins/security-privacy/Location.qml:34
 #: plugins/security-privacy/PageComponent.qml:199
 msgid "Location"
@@ -1750,6 +1753,25 @@ msgstr "ਅਧਿਕਾਰ"
 #, fuzzy
 msgid "Apps that you have granted access to:"
 msgstr "ਐਪ ਜਿਹਨਾਂ ਨੂੰ ਤੁਸੀਂ ਪ੍ਰਵਾਨਿਤ ਕੀਤਾ ਅਤੇ ਲਈ ਪਹੁੰਚ ਦੀ ਬੇਨਤੀ ਕੀਤੀ:"
+
+#: plugins/security-privacy/AppAccess.qml:76
+msgid "Apps that have requested access to your camera"
+msgstr "ਐਪ ਜਿਹਨਾਂ ਨੇ ਤੁਹਾਡੇ ਕੈਮਰੇ ਲਈ ਪਹੁੰਚ ਦੀ ਬੇਨਤੀ ਕੀਤੀ"
+
+#: plugins/security-privacy/AppAccess.qml:82
+#, fuzzy
+msgid "Apps that have requested access to your location"
+msgstr "ਐਪ ਜਿਹਨਾਂ ਨੇ ਤੁਹਾਡੇ ਮਾਈਕ ਲਈ ਪਹੁੰਚ ਦੀ ਬੇਨਤੀ ਕੀਤੀ"
+
+#: plugins/security-privacy/AppAccess.qml:87
+#, fuzzy
+msgid "Microphone"
+msgstr "ਫ਼ੋਨ"
+
+#: plugins/security-privacy/AppAccess.qml:88
+#, fuzzy
+msgid "Apps that have requested access to your microphone"
+msgstr "ਐਪ ਜਿਹਨਾਂ ਨੇ ਤੁਹਾਡੇ ਮਾਈਕ ਲਈ ਪਹੁੰਚ ਦੀ ਬੇਨਤੀ ਕੀਤੀ"
 
 #: plugins/security-privacy/AppAccess.qml:102
 #, qt-format
@@ -2154,6 +2176,11 @@ msgstr "ਪਰਦੇਦਾਰੀ"
 #: plugins/security-privacy/PageComponent.qml:175
 msgid "Messages on welcome screen"
 msgstr "ਸਵਾਗਤ ਸਕਰੀਨ ਤੇ ਸੁਨੇਹੇ"
+
+#: plugins/security-privacy/PhoneLocking.qml:70
+msgctxt "Unlock with swipe"
+msgid "None"
+msgstr "ਕੋਈ ਨਹੀਂ"
 
 #: plugins/security-privacy/PhoneLocking.qml:71
 msgid "Passcode"
@@ -3740,25 +3767,6 @@ msgstr "ਓਹਲੇ"
 #, fuzzy
 #~ msgid "About"
 #~ msgstr "ਬਾਰੇ"
-
-#~ msgid "Apps that have requested access to your camera"
-#~ msgstr "ਐਪ ਜਿਹਨਾਂ ਨੇ ਤੁਹਾਡੇ ਕੈਮਰੇ ਲਈ ਪਹੁੰਚ ਦੀ ਬੇਨਤੀ ਕੀਤੀ"
-
-#, fuzzy
-#~ msgid "Apps that have requested access to your location"
-#~ msgstr "ਐਪ ਜਿਹਨਾਂ ਨੇ ਤੁਹਾਡੇ ਮਾਈਕ ਲਈ ਪਹੁੰਚ ਦੀ ਬੇਨਤੀ ਕੀਤੀ"
-
-#, fuzzy
-#~ msgid "Microphone"
-#~ msgstr "ਫ਼ੋਨ"
-
-#, fuzzy
-#~ msgid "Apps that have requested access to your microphone"
-#~ msgstr "ਐਪ ਜਿਹਨਾਂ ਨੇ ਤੁਹਾਡੇ ਮਾਈਕ ਲਈ ਪਹੁੰਚ ਦੀ ਬੇਨਤੀ ਕੀਤੀ"
-
-#~ msgctxt "Unlock with swipe"
-#~ msgid "None"
-#~ msgstr "ਕੋਈ ਨਹੀਂ"
 
 #~ msgid "Message received"
 #~ msgstr "ਸੁਨੇਹਾ ਮਿਲਿਆ"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-27 11:43+0000\n"
+"POT-Creation-Date: 2026-07-21 15:27+0000\n"
 "PO-Revision-Date: 2015-04-29 15:55+0000\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Interlingua <ia@li.org>\n"
@@ -19,11 +19,12 @@ msgstr ""
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 "X-Generator: Launchpad (build 17628)\n"
 
-#: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
+#: lomiri-system-settings.desktop.in:2 src/main.cpp:59
+#: src/qml/MainWindow.qml:165
 msgid "System Settings"
 msgstr "Preparationes del systema"
 
-#: lomiri-system-settings.desktop.in:5
+#: lomiri-system-settings.desktop.in:4
 msgid "Preferences;Settings;"
 msgstr "Preferentias;preparationes;"
 
@@ -664,6 +665,7 @@ msgid "Printer"
 msgstr "Impressor"
 
 #: plugins/bluetooth/DevicePage.qml:61
+#: plugins/security-privacy/AppAccess.qml:75
 msgid "Camera"
 msgstr "Apparato photographic"
 
@@ -1531,6 +1533,7 @@ msgstr ""
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
+#: plugins/security-privacy/AppAccess.qml:81
 #: plugins/security-privacy/Location.qml:34
 #: plugins/security-privacy/PageComponent.qml:199
 msgid "Location"
@@ -1764,6 +1767,25 @@ msgstr "permissiones"
 #, fuzzy
 msgid "Apps that you have granted access to:"
 msgstr "Le apps que tu ha accordate e  ha requirite accede a:"
+
+#: plugins/security-privacy/AppAccess.qml:76
+msgid "Apps that have requested access to your camera"
+msgstr "Apps que ha requirite accesso a tu apparato photographic"
+
+#: plugins/security-privacy/AppAccess.qml:82
+#, fuzzy
+msgid "Apps that have requested access to your location"
+msgstr "Apps que ha requirite accesso a tu microphono"
+
+#: plugins/security-privacy/AppAccess.qml:87
+#, fuzzy
+msgid "Microphone"
+msgstr "telephono"
+
+#: plugins/security-privacy/AppAccess.qml:88
+#, fuzzy
+msgid "Apps that have requested access to your microphone"
+msgstr "Apps que ha requirite accesso a tu microphono"
 
 #: plugins/security-privacy/AppAccess.qml:102
 #, qt-format
@@ -2172,6 +2194,11 @@ msgstr "Intimitate"
 #: plugins/security-privacy/PageComponent.qml:175
 msgid "Messages on welcome screen"
 msgstr "Messages sur le pagina de benvenita"
+
+#: plugins/security-privacy/PhoneLocking.qml:70
+msgctxt "Unlock with swipe"
+msgid "None"
+msgstr "Nulle"
 
 #: plugins/security-privacy/PhoneLocking.qml:71
 msgid "Passcode"
@@ -3763,25 +3790,6 @@ msgstr "celate"
 #, fuzzy
 #~ msgid "About"
 #~ msgstr "circa"
-
-#~ msgid "Apps that have requested access to your camera"
-#~ msgstr "Apps que ha requirite accesso a tu apparato photographic"
-
-#, fuzzy
-#~ msgid "Apps that have requested access to your location"
-#~ msgstr "Apps que ha requirite accesso a tu microphono"
-
-#, fuzzy
-#~ msgid "Microphone"
-#~ msgstr "telephono"
-
-#, fuzzy
-#~ msgid "Apps that have requested access to your microphone"
-#~ msgstr "Apps que ha requirite accesso a tu microphono"
-
-#~ msgctxt "Unlock with swipe"
-#~ msgid "None"
-#~ msgstr "Nulle"
 
 #~ msgid "Message received"
 #~ msgstr "Message recipite"

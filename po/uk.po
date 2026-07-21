@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-27 11:43+0000\n"
+"POT-Creation-Date: 2026-07-21 15:27+0000\n"
 "PO-Revision-Date: 2026-06-22 19:01+0000\n"
 "Last-Translator: Serhii Horichenko <serhii@horichenko.com>\n"
 "Language-Team: Ukrainian <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -22,11 +22,12 @@ msgstr ""
 "X-Generator: Weblate 2026.7.dev0\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:42+0000\n"
 
-#: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
+#: lomiri-system-settings.desktop.in:2 src/main.cpp:59
+#: src/qml/MainWindow.qml:165
 msgid "System Settings"
 msgstr "Параметри"
 
-#: lomiri-system-settings.desktop.in:5
+#: lomiri-system-settings.desktop.in:4
 msgid "Preferences;Settings;"
 msgstr "Налаштування;Параметри;"
 
@@ -646,6 +647,7 @@ msgid "Printer"
 msgstr "Принтер"
 
 #: plugins/bluetooth/DevicePage.qml:61
+#: plugins/security-privacy/AppAccess.qml:75
 msgid "Camera"
 msgstr "Камера"
 
@@ -1452,6 +1454,7 @@ msgstr "Додатково"
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
+#: plugins/security-privacy/AppAccess.qml:81
 #: plugins/security-privacy/Location.qml:34
 #: plugins/security-privacy/PageComponent.qml:199
 msgid "Location"
@@ -1670,6 +1673,25 @@ msgstr "Дозволи програм"
 #: plugins/security-privacy/AppAccess.qml:69
 msgid "Apps that you have granted access to:"
 msgstr "Програми, яким Ви надали доступ до:"
+
+#: plugins/security-privacy/AppAccess.qml:76
+#, fuzzy
+msgid "Apps that have requested access to your camera"
+msgstr "Застосунки, які надіслали запит щодо користування камерою\n"
+
+#: plugins/security-privacy/AppAccess.qml:82
+#, fuzzy
+msgid "Apps that have requested access to your location"
+msgstr "Застосунки, які надіслали доступ щодо користування мікрофоном\n"
+
+#: plugins/security-privacy/AppAccess.qml:87
+msgid "Microphone"
+msgstr "Мікрофон"
+
+#: plugins/security-privacy/AppAccess.qml:88
+#, fuzzy
+msgid "Apps that have requested access to your microphone"
+msgstr "Застосунки, які надіслали доступ щодо користування мікрофоном\n"
 
 #: plugins/security-privacy/AppAccess.qml:102
 #, qt-format
@@ -2053,6 +2075,11 @@ msgstr "Конфіденційність"
 #: plugins/security-privacy/PageComponent.qml:175
 msgid "Messages on welcome screen"
 msgstr "Повідомлення на екрані вітання"
+
+#: plugins/security-privacy/PhoneLocking.qml:70
+msgctxt "Unlock with swipe"
+msgid "None"
+msgstr "Нічого"
 
 #: plugins/security-privacy/PhoneLocking.qml:71
 msgid "Passcode"
@@ -3593,25 +3620,6 @@ msgstr "приховане"
 
 #~ msgid "About"
 #~ msgstr "Про програму"
-
-#, fuzzy
-#~ msgid "Apps that have requested access to your camera"
-#~ msgstr "Застосунки, які надіслали запит щодо користування камерою\n"
-
-#, fuzzy
-#~ msgid "Apps that have requested access to your location"
-#~ msgstr "Застосунки, які надіслали доступ щодо користування мікрофоном\n"
-
-#~ msgid "Microphone"
-#~ msgstr "Мікрофон"
-
-#, fuzzy
-#~ msgid "Apps that have requested access to your microphone"
-#~ msgstr "Застосунки, які надіслали доступ щодо користування мікрофоном\n"
-
-#~ msgctxt "Unlock with swipe"
-#~ msgid "None"
-#~ msgstr "Нічого"
 
 #~ msgid "Message received"
 #~ msgstr "Повідомлення отримано"

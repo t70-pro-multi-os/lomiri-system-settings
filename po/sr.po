@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-27 11:43+0000\n"
+"POT-Creation-Date: 2026-07-21 15:27+0000\n"
 "PO-Revision-Date: 2025-09-01 10:37+0000\n"
 "Last-Translator: Niko <nikomoto1@gmail.com>\n"
 "Language-Team: Serbian <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -21,11 +21,12 @@ msgstr ""
 "X-Generator: Weblate 5.13.1-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 
-#: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
+#: lomiri-system-settings.desktop.in:2 src/main.cpp:59
+#: src/qml/MainWindow.qml:165
 msgid "System Settings"
 msgstr "Подешавања система"
 
-#: lomiri-system-settings.desktop.in:5
+#: lomiri-system-settings.desktop.in:4
 msgid "Preferences;Settings;"
 msgstr "Поставке;Подешавања;"
 
@@ -664,6 +665,7 @@ msgid "Printer"
 msgstr "Штампач"
 
 #: plugins/bluetooth/DevicePage.qml:61
+#: plugins/security-privacy/AppAccess.qml:75
 msgid "Camera"
 msgstr "Камера"
 
@@ -1517,6 +1519,7 @@ msgstr ""
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
+#: plugins/security-privacy/AppAccess.qml:81
 #: plugins/security-privacy/Location.qml:34
 #: plugins/security-privacy/PageComponent.qml:199
 msgid "Location"
@@ -1748,6 +1751,25 @@ msgstr ""
 #, fuzzy
 msgid "Apps that you have granted access to:"
 msgstr "Програми за које сте дозволили или тражили приступ:"
+
+#: plugins/security-privacy/AppAccess.qml:76
+msgid "Apps that have requested access to your camera"
+msgstr "Програми који су тражили приступ вашој камери"
+
+#: plugins/security-privacy/AppAccess.qml:82
+#, fuzzy
+msgid "Apps that have requested access to your location"
+msgstr "Програми који су тражили приступ вашом микрофону"
+
+#: plugins/security-privacy/AppAccess.qml:87
+#, fuzzy
+msgid "Microphone"
+msgstr "телефон"
+
+#: plugins/security-privacy/AppAccess.qml:88
+#, fuzzy
+msgid "Apps that have requested access to your microphone"
+msgstr "Програми који су тражили приступ вашом микрофону"
 
 #: plugins/security-privacy/AppAccess.qml:102
 #, qt-format
@@ -2154,6 +2176,11 @@ msgstr "Приватност"
 #: plugins/security-privacy/PageComponent.qml:175
 msgid "Messages on welcome screen"
 msgstr "Поруке као добродошлица"
+
+#: plugins/security-privacy/PhoneLocking.qml:70
+msgctxt "Unlock with swipe"
+msgid "None"
+msgstr "Ниједна"
 
 #: plugins/security-privacy/PhoneLocking.qml:71
 msgid "Passcode"
@@ -3804,25 +3831,6 @@ msgstr ""
 #, fuzzy
 #~ msgid "About"
 #~ msgstr "опис"
-
-#~ msgid "Apps that have requested access to your camera"
-#~ msgstr "Програми који су тражили приступ вашој камери"
-
-#, fuzzy
-#~ msgid "Apps that have requested access to your location"
-#~ msgstr "Програми који су тражили приступ вашом микрофону"
-
-#, fuzzy
-#~ msgid "Microphone"
-#~ msgstr "телефон"
-
-#, fuzzy
-#~ msgid "Apps that have requested access to your microphone"
-#~ msgstr "Програми који су тражили приступ вашом микрофону"
-
-#~ msgctxt "Unlock with swipe"
-#~ msgid "None"
-#~ msgstr "Ниједна"
 
 #~ msgid "Message received"
 #~ msgstr "Примљена порука"

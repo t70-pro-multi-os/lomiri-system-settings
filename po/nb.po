@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-27 11:43+0000\n"
+"POT-Creation-Date: 2026-07-21 15:27+0000\n"
 "PO-Revision-Date: 2026-06-22 19:01+0000\n"
 "Last-Translator: Ida Brenna <ida@larald.no>\n"
 "Language-Team: Norwegian Bokmål <https://hosted.weblate.org/projects/lomiri/"
@@ -19,11 +19,12 @@ msgstr ""
 "X-Generator: Weblate 2026.7.dev0\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 
-#: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
+#: lomiri-system-settings.desktop.in:2 src/main.cpp:59
+#: src/qml/MainWindow.qml:165
 msgid "System Settings"
 msgstr "Systeminnstillinger"
 
-#: lomiri-system-settings.desktop.in:5
+#: lomiri-system-settings.desktop.in:4
 msgid "Preferences;Settings;"
 msgstr "Brukervalg;Innstillinger;"
 
@@ -633,6 +634,7 @@ msgid "Printer"
 msgstr "Skriver"
 
 #: plugins/bluetooth/DevicePage.qml:61
+#: plugins/security-privacy/AppAccess.qml:75
 msgid "Camera"
 msgstr "Kamera"
 
@@ -1437,6 +1439,7 @@ msgstr "Valgfritt"
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
+#: plugins/security-privacy/AppAccess.qml:81
 #: plugins/security-privacy/Location.qml:34
 #: plugins/security-privacy/PageComponent.qml:199
 msgid "Location"
@@ -1655,6 +1658,22 @@ msgstr "Programtillatelser"
 #: plugins/security-privacy/AppAccess.qml:69
 msgid "Apps that you have granted access to:"
 msgstr "Programmer som har etterspurt og fått tilgang:"
+
+#: plugins/security-privacy/AppAccess.qml:76
+msgid "Apps that have requested access to your camera"
+msgstr "Programmer som har bedt om tilgang til kameraet"
+
+#: plugins/security-privacy/AppAccess.qml:82
+msgid "Apps that have requested access to your location"
+msgstr "Programmer som har bedt om tilgang til posisjonen"
+
+#: plugins/security-privacy/AppAccess.qml:87
+msgid "Microphone"
+msgstr "Mikrofon"
+
+#: plugins/security-privacy/AppAccess.qml:88
+msgid "Apps that have requested access to your microphone"
+msgstr "Programmer som har bedt om tilgang til mikrofonen"
 
 #: plugins/security-privacy/AppAccess.qml:102
 #, qt-format
@@ -2035,6 +2054,11 @@ msgstr "Personvern"
 msgid "Messages on welcome screen"
 msgstr "Meldinger på velkomstskjermen"
 
+#: plugins/security-privacy/PhoneLocking.qml:70
+msgctxt "Unlock with swipe"
+msgid "None"
+msgstr "Ingen"
+
 #: plugins/security-privacy/PhoneLocking.qml:71
 msgid "Passcode"
 msgstr "Kode"
@@ -2049,7 +2073,8 @@ msgstr "Fingeravtrykk"
 
 #: plugins/security-privacy/PhoneLocking.qml:107
 msgid "Fingerprint can only be used with passcode or password unlock method"
-msgstr "Fingeravtrykk kan kun brukes når opplåsing med kode eller passord er på"
+msgstr ""
+"Fingeravtrykk kan kun brukes når opplåsing med kode eller passord er på"
 
 #: plugins/security-privacy/PhoneLocking.qml:152
 msgid "Sleep locks immediately"
@@ -3563,22 +3588,6 @@ msgstr "skjult"
 
 #~ msgid "About"
 #~ msgstr "Om"
-
-#~ msgid "Apps that have requested access to your camera"
-#~ msgstr "Programmer som har bedt om tilgang til kameraet"
-
-#~ msgid "Apps that have requested access to your location"
-#~ msgstr "Programmer som har bedt om tilgang til posisjonen"
-
-#~ msgid "Microphone"
-#~ msgstr "Mikrofon"
-
-#~ msgid "Apps that have requested access to your microphone"
-#~ msgstr "Programmer som har bedt om tilgang til mikrofonen"
-
-#~ msgctxt "Unlock with swipe"
-#~ msgid "None"
-#~ msgstr "Ingen"
 
 #~ msgid "Message received"
 #~ msgstr "Melding mottatt"

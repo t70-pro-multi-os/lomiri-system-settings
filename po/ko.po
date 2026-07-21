@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-27 11:43+0000\n"
+"POT-Creation-Date: 2026-07-21 15:27+0000\n"
 "PO-Revision-Date: 2024-05-16 17:56+0000\n"
 "Last-Translator: Daniel Soohan Park <soobak0313@outlook.com>\n"
 "Language-Team: Korean <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -20,11 +20,12 @@ msgstr ""
 "X-Generator: Weblate 5.6-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 
-#: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
+#: lomiri-system-settings.desktop.in:2 src/main.cpp:59
+#: src/qml/MainWindow.qml:165
 msgid "System Settings"
 msgstr "시스템 설정"
 
-#: lomiri-system-settings.desktop.in:5
+#: lomiri-system-settings.desktop.in:4
 msgid "Preferences;Settings;"
 msgstr "기본;설정;"
 
@@ -631,6 +632,7 @@ msgid "Printer"
 msgstr "프린터"
 
 #: plugins/bluetooth/DevicePage.qml:61
+#: plugins/security-privacy/AppAccess.qml:75
 msgid "Camera"
 msgstr "카메라"
 
@@ -1438,6 +1440,7 @@ msgstr "선택"
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
+#: plugins/security-privacy/AppAccess.qml:81
 #: plugins/security-privacy/Location.qml:34
 #: plugins/security-privacy/PageComponent.qml:199
 msgid "Location"
@@ -1657,6 +1660,25 @@ msgstr "권한"
 #, fuzzy
 msgid "Apps that you have granted access to:"
 msgstr "다음 항목에 접근하려 하였고 사용자가 허가한 프로그램:"
+
+#: plugins/security-privacy/AppAccess.qml:76
+msgid "Apps that have requested access to your camera"
+msgstr "카메라에 접근하려 하는 프로그램"
+
+#: plugins/security-privacy/AppAccess.qml:82
+#, fuzzy
+msgid "Apps that have requested access to your location"
+msgstr "마이크에 접력하려 하는 프로그램"
+
+#: plugins/security-privacy/AppAccess.qml:87
+#, fuzzy
+msgid "Microphone"
+msgstr "휴대 전화"
+
+#: plugins/security-privacy/AppAccess.qml:88
+#, fuzzy
+msgid "Apps that have requested access to your microphone"
+msgstr "마이크에 접력하려 하는 프로그램"
 
 #: plugins/security-privacy/AppAccess.qml:102
 #, qt-format
@@ -2063,6 +2085,11 @@ msgstr "사생활 보호"
 #: plugins/security-privacy/PageComponent.qml:175
 msgid "Messages on welcome screen"
 msgstr "환영 스크린 문구"
+
+#: plugins/security-privacy/PhoneLocking.qml:70
+msgctxt "Unlock with swipe"
+msgid "None"
+msgstr "사용 안함"
 
 #: plugins/security-privacy/PhoneLocking.qml:71
 msgid "Passcode"
@@ -3638,25 +3665,6 @@ msgstr "숨기기"
 
 #~ msgid "About"
 #~ msgstr "정보"
-
-#~ msgid "Apps that have requested access to your camera"
-#~ msgstr "카메라에 접근하려 하는 프로그램"
-
-#, fuzzy
-#~ msgid "Apps that have requested access to your location"
-#~ msgstr "마이크에 접력하려 하는 프로그램"
-
-#, fuzzy
-#~ msgid "Microphone"
-#~ msgstr "휴대 전화"
-
-#, fuzzy
-#~ msgid "Apps that have requested access to your microphone"
-#~ msgstr "마이크에 접력하려 하는 프로그램"
-
-#~ msgctxt "Unlock with swipe"
-#~ msgid "None"
-#~ msgstr "사용 안함"
 
 #~ msgid "Message received"
 #~ msgstr "메세지를 수신했습니다."

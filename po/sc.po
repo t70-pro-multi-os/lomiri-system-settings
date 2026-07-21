@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-27 11:43+0000\n"
+"POT-Creation-Date: 2026-07-21 15:27+0000\n"
 "PO-Revision-Date: 2020-10-26 22:41+0000\n"
 "Last-Translator: Adria <adriamartinmor@gmail.com>\n"
 "Language-Team: Sardinian <https://translate.ubports.com/projects/ubports/"
@@ -20,11 +20,12 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 3.11.3\n"
 
-#: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
+#: lomiri-system-settings.desktop.in:2 src/main.cpp:59
+#: src/qml/MainWindow.qml:165
 msgid "System Settings"
 msgstr "Cunfiguratzione"
 
-#: lomiri-system-settings.desktop.in:5
+#: lomiri-system-settings.desktop.in:4
 msgid "Preferences;Settings;"
 msgstr "Preferèntzias;Cunfiguratzione;"
 
@@ -666,6 +667,7 @@ msgid "Printer"
 msgstr "Imprentadora"
 
 #: plugins/bluetooth/DevicePage.qml:61
+#: plugins/security-privacy/AppAccess.qml:75
 msgid "Camera"
 msgstr "Fotocàmera"
 
@@ -1501,6 +1503,7 @@ msgstr "Optzionale"
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
+#: plugins/security-privacy/AppAccess.qml:81
 #: plugins/security-privacy/Location.qml:34
 #: plugins/security-privacy/PageComponent.qml:199
 msgid "Location"
@@ -1719,6 +1722,22 @@ msgstr "Permissos de s'aplicatzione"
 #: plugins/security-privacy/AppAccess.qml:69
 msgid "Apps that you have granted access to:"
 msgstr "Aplicatziones a is chi as cunsentidu de atzèdere:"
+
+#: plugins/security-privacy/AppAccess.qml:76
+msgid "Apps that have requested access to your camera"
+msgstr "Aplicatziones chi ant pedidu s'atzessu a sa fotocàmera"
+
+#: plugins/security-privacy/AppAccess.qml:82
+msgid "Apps that have requested access to your location"
+msgstr "Aplicatziones chi ant pedidu s'atzessu a sa positzione"
+
+#: plugins/security-privacy/AppAccess.qml:87
+msgid "Microphone"
+msgstr "Micròfonu"
+
+#: plugins/security-privacy/AppAccess.qml:88
+msgid "Apps that have requested access to your microphone"
+msgstr "Aplicatziones chi ant pedidu s'atzessu a su micròfonu"
 
 #: plugins/security-privacy/AppAccess.qml:102
 #, qt-format
@@ -2130,6 +2149,11 @@ msgstr "Riservadesa"
 #: plugins/security-privacy/PageComponent.qml:175
 msgid "Messages on welcome screen"
 msgstr "Messàgios in s'ischermu de benebènnidu"
+
+#: plugins/security-privacy/PhoneLocking.qml:70
+msgctxt "Unlock with swipe"
+msgid "None"
+msgstr "Perunu"
 
 #: plugins/security-privacy/PhoneLocking.qml:71
 msgid "Passcode"
@@ -3709,22 +3733,6 @@ msgstr "cuadu"
 
 #~ msgid "About"
 #~ msgstr "Informatziones"
-
-#~ msgid "Apps that have requested access to your camera"
-#~ msgstr "Aplicatziones chi ant pedidu s'atzessu a sa fotocàmera"
-
-#~ msgid "Apps that have requested access to your location"
-#~ msgstr "Aplicatziones chi ant pedidu s'atzessu a sa positzione"
-
-#~ msgid "Microphone"
-#~ msgstr "Micròfonu"
-
-#~ msgid "Apps that have requested access to your microphone"
-#~ msgstr "Aplicatziones chi ant pedidu s'atzessu a su micròfonu"
-
-#~ msgctxt "Unlock with swipe"
-#~ msgid "None"
-#~ msgstr "Perunu"
 
 #~ msgid "Message received"
 #~ msgstr "Messàgiu retzidu"

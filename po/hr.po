@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-27 11:43+0000\n"
+"POT-Creation-Date: 2026-07-21 15:27+0000\n"
 "PO-Revision-Date: 2025-11-01 16:05+0000\n"
 "Last-Translator: Milo Ivir <mail@milotype.de>\n"
 "Language-Team: Croatian <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -21,11 +21,12 @@ msgstr ""
 "X-Generator: Weblate 5.14.1-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 
-#: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
+#: lomiri-system-settings.desktop.in:2 src/main.cpp:59
+#: src/qml/MainWindow.qml:165
 msgid "System Settings"
 msgstr "Postavke sustava"
 
-#: lomiri-system-settings.desktop.in:5
+#: lomiri-system-settings.desktop.in:4
 msgid "Preferences;Settings;"
 msgstr "Osobitosti;Postavke;"
 
@@ -644,6 +645,7 @@ msgid "Printer"
 msgstr "Pisač"
 
 #: plugins/bluetooth/DevicePage.qml:61
+#: plugins/security-privacy/AppAccess.qml:75
 msgid "Camera"
 msgstr "Kamera"
 
@@ -1447,6 +1449,7 @@ msgstr "Opcionalno"
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
+#: plugins/security-privacy/AppAccess.qml:81
 #: plugins/security-privacy/Location.qml:34
 #: plugins/security-privacy/PageComponent.qml:199
 msgid "Location"
@@ -1664,6 +1667,29 @@ msgstr "Dozvole za aplikacije"
 
 #: plugins/security-privacy/AppAccess.qml:69
 msgid "Apps that you have granted access to:"
+msgstr "Aplikacije kojima ste odobrili pristup:"
+
+#: plugins/security-privacy/AppAccess.qml:76
+#, fuzzy
+#| msgid "Apps that you have granted access to:"
+msgid "Apps that have requested access to your camera"
+msgstr "Aplikacije kojima ste odobrili pristup:"
+
+#: plugins/security-privacy/AppAccess.qml:82
+#, fuzzy
+#| msgid "Apps that you have granted access to:"
+msgid "Apps that have requested access to your location"
+msgstr "Aplikacije kojima ste odobrili pristup:"
+
+#: plugins/security-privacy/AppAccess.qml:87
+#, fuzzy
+msgid "Microphone"
+msgstr "Zaključaj telefon"
+
+#: plugins/security-privacy/AppAccess.qml:88
+#, fuzzy
+#| msgid "Apps that you have granted access to:"
+msgid "Apps that have requested access to your microphone"
 msgstr "Aplikacije kojima ste odobrili pristup:"
 
 #: plugins/security-privacy/AppAccess.qml:102
@@ -2045,6 +2071,13 @@ msgstr "Privatnost"
 #: plugins/security-privacy/PageComponent.qml:175
 msgid "Messages on welcome screen"
 msgstr "Poruke na uvodnom ekranu"
+
+#: plugins/security-privacy/PhoneLocking.qml:70
+#, fuzzy
+#| msgid "None"
+msgctxt "Unlock with swipe"
+msgid "None"
+msgstr "Ništa"
 
 #: plugins/security-privacy/PhoneLocking.qml:71
 msgid "Passcode"
@@ -3577,10 +3610,6 @@ msgstr "skriveno"
 #, fuzzy
 #~ msgid "Custom Ringtone"
 #~ msgstr "Melodija"
-
-#, fuzzy
-#~ msgid "Microphone"
-#~ msgstr "Zaključaj telefon"
 
 #~ msgid "Message received"
 #~ msgstr "Poruka primljena"

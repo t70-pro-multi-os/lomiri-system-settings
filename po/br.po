@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-27 11:43+0000\n"
+"POT-Creation-Date: 2026-07-21 15:27+0000\n"
 "PO-Revision-Date: 2014-10-20 06:38+0000\n"
 "Last-Translator: Fohanno Thierry <thierry.fohanno@ofis-bzh.org>\n"
 "Language-Team: Breton <br@li.org>\n"
@@ -19,11 +19,12 @@ msgstr ""
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 "X-Generator: Launchpad (build 17628)\n"
 
-#: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
+#: lomiri-system-settings.desktop.in:2 src/main.cpp:59
+#: src/qml/MainWindow.qml:165
 msgid "System Settings"
 msgstr "Arventennoù ar reizhiad"
 
-#: lomiri-system-settings.desktop.in:5
+#: lomiri-system-settings.desktop.in:4
 msgid "Preferences;Settings;"
 msgstr "Penndibaboù;Arventennoù;"
 
@@ -667,6 +668,7 @@ msgid "Printer"
 msgstr "Moullerez"
 
 #: plugins/bluetooth/DevicePage.qml:61
+#: plugins/security-privacy/AppAccess.qml:75
 msgid "Camera"
 msgstr "Kamera"
 
@@ -1538,6 +1540,7 @@ msgstr ""
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
+#: plugins/security-privacy/AppAccess.qml:81
 #: plugins/security-privacy/Location.qml:34
 #: plugins/security-privacy/PageComponent.qml:199
 msgid "Location"
@@ -1771,6 +1774,25 @@ msgstr "aotreoù"
 #, fuzzy
 msgid "Apps that you have granted access to:"
 msgstr "Arloadoù ho peus aotreet hag o deus goulennet mont da :"
+
+#: plugins/security-privacy/AppAccess.qml:76
+msgid "Apps that have requested access to your camera"
+msgstr "Arloadoù o deus goulennet mont d'ho kamera"
+
+#: plugins/security-privacy/AppAccess.qml:82
+#, fuzzy
+msgid "Apps that have requested access to your location"
+msgstr "Arloadoù o deus goulennet mont d'ho mikro"
+
+#: plugins/security-privacy/AppAccess.qml:87
+#, fuzzy
+msgid "Microphone"
+msgstr "pellgomzer"
+
+#: plugins/security-privacy/AppAccess.qml:88
+#, fuzzy
+msgid "Apps that have requested access to your microphone"
+msgstr "Arloadoù o deus goulennet mont d'ho mikro"
 
 #: plugins/security-privacy/AppAccess.qml:102
 #, qt-format
@@ -2181,6 +2203,11 @@ msgstr "Buhez prevez"
 #: plugins/security-privacy/PageComponent.qml:175
 msgid "Messages on welcome screen"
 msgstr "Kemennadennoù war ar skramm degemer"
+
+#: plugins/security-privacy/PhoneLocking.qml:70
+msgctxt "Unlock with swipe"
+msgid "None"
+msgstr "Hini ebet"
 
 #: plugins/security-privacy/PhoneLocking.qml:71
 msgid "Passcode"
@@ -3774,25 +3801,6 @@ msgstr "kuzhet"
 #, fuzzy
 #~ msgid "About"
 #~ msgstr "diwar-benn"
-
-#~ msgid "Apps that have requested access to your camera"
-#~ msgstr "Arloadoù o deus goulennet mont d'ho kamera"
-
-#, fuzzy
-#~ msgid "Apps that have requested access to your location"
-#~ msgstr "Arloadoù o deus goulennet mont d'ho mikro"
-
-#, fuzzy
-#~ msgid "Microphone"
-#~ msgstr "pellgomzer"
-
-#, fuzzy
-#~ msgid "Apps that have requested access to your microphone"
-#~ msgstr "Arloadoù o deus goulennet mont d'ho mikro"
-
-#~ msgctxt "Unlock with swipe"
-#~ msgid "None"
-#~ msgstr "Hini ebet"
 
 #~ msgid "Message received"
 #~ msgstr "Kemennadenn resevet"

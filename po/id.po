@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-27 11:43+0000\n"
+"POT-Creation-Date: 2026-07-21 15:27+0000\n"
 "PO-Revision-Date: 2025-03-18 00:19+0000\n"
 "Last-Translator: Wachid Adi Nugroho <wachidadinugroho.maya@gmail.com>\n"
 "Language-Team: Indonesian <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -20,11 +20,12 @@ msgstr ""
 "X-Generator: Weblate 5.11-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
-#: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
+#: lomiri-system-settings.desktop.in:2 src/main.cpp:59
+#: src/qml/MainWindow.qml:165
 msgid "System Settings"
 msgstr "Pengaturan Sistem"
 
-#: lomiri-system-settings.desktop.in:5
+#: lomiri-system-settings.desktop.in:4
 msgid "Preferences;Settings;"
 msgstr "Preferensi;Pengaturan;"
 
@@ -644,6 +645,7 @@ msgid "Printer"
 msgstr "Printer"
 
 #: plugins/bluetooth/DevicePage.qml:61
+#: plugins/security-privacy/AppAccess.qml:75
 msgid "Camera"
 msgstr "Kamera"
 
@@ -1460,6 +1462,7 @@ msgstr "Opsional"
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
+#: plugins/security-privacy/AppAccess.qml:81
 #: plugins/security-privacy/Location.qml:34
 #: plugins/security-privacy/PageComponent.qml:199
 msgid "Location"
@@ -1678,6 +1681,22 @@ msgstr "Izin aplikasi"
 #: plugins/security-privacy/AppAccess.qml:69
 msgid "Apps that you have granted access to:"
 msgstr "Aplikasi yang Anda beri akses ke:"
+
+#: plugins/security-privacy/AppAccess.qml:76
+msgid "Apps that have requested access to your camera"
+msgstr "Aplikasi yang meminta permintaan akses ke kamera Anda"
+
+#: plugins/security-privacy/AppAccess.qml:82
+msgid "Apps that have requested access to your location"
+msgstr "Aplikasi yang meminta permintaan akses ke lokasi Anda"
+
+#: plugins/security-privacy/AppAccess.qml:87
+msgid "Microphone"
+msgstr "Mikrofon"
+
+#: plugins/security-privacy/AppAccess.qml:88
+msgid "Apps that have requested access to your microphone"
+msgstr "Aplikasi yang meminta permintaan akses ke mikrofon Anda"
 
 #: plugins/security-privacy/AppAccess.qml:102
 #, qt-format
@@ -2085,6 +2104,11 @@ msgstr "Privasi"
 #: plugins/security-privacy/PageComponent.qml:175
 msgid "Messages on welcome screen"
 msgstr "Pesan pada layar selamat datang"
+
+#: plugins/security-privacy/PhoneLocking.qml:70
+msgctxt "Unlock with swipe"
+msgid "None"
+msgstr "Tidak ada"
 
 #: plugins/security-privacy/PhoneLocking.qml:71
 msgid "Passcode"
@@ -3736,22 +3760,6 @@ msgstr ""
 
 #~ msgid "About"
 #~ msgstr "Tentang"
-
-#~ msgid "Apps that have requested access to your camera"
-#~ msgstr "Aplikasi yang meminta permintaan akses ke kamera Anda"
-
-#~ msgid "Apps that have requested access to your location"
-#~ msgstr "Aplikasi yang meminta permintaan akses ke lokasi Anda"
-
-#~ msgid "Microphone"
-#~ msgstr "Mikrofon"
-
-#~ msgid "Apps that have requested access to your microphone"
-#~ msgstr "Aplikasi yang meminta permintaan akses ke mikrofon Anda"
-
-#~ msgctxt "Unlock with swipe"
-#~ msgid "None"
-#~ msgstr "Tidak ada"
 
 #~ msgid "Message received"
 #~ msgstr "Pesan diterima"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-27 11:43+0000\n"
+"POT-Creation-Date: 2026-07-21 15:27+0000\n"
 "PO-Revision-Date: 2026-05-29 20:43+0000\n"
 "Last-Translator: Daniel Frost <one@frostinfo.de>\n"
 "Language-Team: German <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -20,11 +20,12 @@ msgstr ""
 "X-Generator: Weblate 2026.6.dev0\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
-#: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
+#: lomiri-system-settings.desktop.in:2 src/main.cpp:59
+#: src/qml/MainWindow.qml:165
 msgid "System Settings"
 msgstr "Systemeinstellungen"
 
-#: lomiri-system-settings.desktop.in:5
+#: lomiri-system-settings.desktop.in:4
 msgid "Preferences;Settings;"
 msgstr "Einstellungen;"
 
@@ -640,6 +641,7 @@ msgid "Printer"
 msgstr "Drucker"
 
 #: plugins/bluetooth/DevicePage.qml:61
+#: plugins/security-privacy/AppAccess.qml:75
 msgid "Camera"
 msgstr "Kamera"
 
@@ -878,8 +880,8 @@ msgstr "Bildschirmausschnitt-Editor"
 #: plugins/gestures/PageComponent.qml:181
 msgid "Allow editing screenshots when pressing Vol+ & Vol-."
 msgstr ""
-"Erlaubt das Editieren von Bildschirmausschnitten nach Drücken von Vol+ & Vol-"
-"."
+"Erlaubt das Editieren von Bildschirmausschnitten nach Drücken von Vol+ & "
+"Vol-."
 
 #: plugins/hotspot/HotspotSetup.qml:61
 msgid "Change Hotspot Setup"
@@ -1453,6 +1455,7 @@ msgstr "Optional"
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
+#: plugins/security-privacy/AppAccess.qml:81
 #: plugins/security-privacy/Location.qml:34
 #: plugins/security-privacy/PageComponent.qml:199
 msgid "Location"
@@ -1671,6 +1674,22 @@ msgstr "App-Berechtigungen"
 #: plugins/security-privacy/AppAccess.qml:69
 msgid "Apps that you have granted access to:"
 msgstr "Apps, denen Sie Zugriff gewährt haben:"
+
+#: plugins/security-privacy/AppAccess.qml:76
+msgid "Apps that have requested access to your camera"
+msgstr "Apps, die Zugriff auf die Kamera angefordert haben"
+
+#: plugins/security-privacy/AppAccess.qml:82
+msgid "Apps that have requested access to your location"
+msgstr "Apps, die Zugriff auf Ihren Standort angefordert haben"
+
+#: plugins/security-privacy/AppAccess.qml:87
+msgid "Microphone"
+msgstr "Mikrofon"
+
+#: plugins/security-privacy/AppAccess.qml:88
+msgid "Apps that have requested access to your microphone"
+msgstr "Apps, die Zugriff auf das Mikrofon angefordert haben"
 
 #: plugins/security-privacy/AppAccess.qml:102
 #, qt-format
@@ -2053,6 +2072,11 @@ msgstr "Datenschutz"
 #: plugins/security-privacy/PageComponent.qml:175
 msgid "Messages on welcome screen"
 msgstr "Nachrichten auf dem Startbildschirm"
+
+#: plugins/security-privacy/PhoneLocking.qml:70
+msgctxt "Unlock with swipe"
+msgid "None"
+msgstr "Keine"
 
 #: plugins/security-privacy/PhoneLocking.qml:71
 msgid "Passcode"
@@ -3587,22 +3611,6 @@ msgstr "verborgen"
 
 #~ msgid "About"
 #~ msgstr "Über"
-
-#~ msgid "Apps that have requested access to your camera"
-#~ msgstr "Apps, die Zugriff auf die Kamera angefordert haben"
-
-#~ msgid "Apps that have requested access to your location"
-#~ msgstr "Apps, die Zugriff auf Ihren Standort angefordert haben"
-
-#~ msgid "Microphone"
-#~ msgstr "Mikrofon"
-
-#~ msgid "Apps that have requested access to your microphone"
-#~ msgstr "Apps, die Zugriff auf das Mikrofon angefordert haben"
-
-#~ msgctxt "Unlock with swipe"
-#~ msgid "None"
-#~ msgstr "Keine"
 
 #~ msgid "Message received"
 #~ msgstr "Nachricht empfangen"

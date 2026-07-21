@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-27 11:43+0000\n"
+"POT-Creation-Date: 2026-07-21 15:27+0000\n"
 "PO-Revision-Date: 2020-12-18 15:26+0000\n"
 "Last-Translator: Enkli Ylli <eylli@yahoo.com>\n"
 "Language-Team: Albanian <https://translate.ubports.com/projects/ubports/"
@@ -20,11 +20,12 @@ msgstr ""
 "X-Generator: Weblate 3.11.3\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:39+0000\n"
 
-#: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
+#: lomiri-system-settings.desktop.in:2 src/main.cpp:59
+#: src/qml/MainWindow.qml:165
 msgid "System Settings"
 msgstr "Parametrat e Sistemit"
 
-#: lomiri-system-settings.desktop.in:5
+#: lomiri-system-settings.desktop.in:4
 msgid "Preferences;Settings;"
 msgstr "Preferencat;Parametrat;"
 
@@ -658,6 +659,7 @@ msgid "Printer"
 msgstr "Printeri"
 
 #: plugins/bluetooth/DevicePage.qml:61
+#: plugins/security-privacy/AppAccess.qml:75
 msgid "Camera"
 msgstr "Kamera"
 
@@ -1488,6 +1490,7 @@ msgstr "Dëshirushëm"
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
+#: plugins/security-privacy/AppAccess.qml:81
 #: plugins/security-privacy/Location.qml:34
 #: plugins/security-privacy/PageComponent.qml:199
 msgid "Location"
@@ -1706,6 +1709,22 @@ msgstr "Lejet e aplikacioneve"
 #: plugins/security-privacy/AppAccess.qml:69
 msgid "Apps that you have granted access to:"
 msgstr "Aplikacionet që keni dhënë qasje në:"
+
+#: plugins/security-privacy/AppAccess.qml:76
+msgid "Apps that have requested access to your camera"
+msgstr "Aplikacionet që kanë kërkuar qasje në Kameren tuaj"
+
+#: plugins/security-privacy/AppAccess.qml:82
+msgid "Apps that have requested access to your location"
+msgstr "Aplikacionet që kanë kërkuar qasje në vendndodhjen tënde"
+
+#: plugins/security-privacy/AppAccess.qml:87
+msgid "Microphone"
+msgstr "Mikrofoni"
+
+#: plugins/security-privacy/AppAccess.qml:88
+msgid "Apps that have requested access to your microphone"
+msgstr "Aplikacionet që kanë kërkuar qasje në mikrofonin tënd"
 
 #: plugins/security-privacy/AppAccess.qml:102
 #, qt-format
@@ -2113,6 +2132,11 @@ msgstr "Privatësia"
 #: plugins/security-privacy/PageComponent.qml:175
 msgid "Messages on welcome screen"
 msgstr "Mesazhet në ekranin e mirëseardhjes"
+
+#: plugins/security-privacy/PhoneLocking.qml:70
+msgctxt "Unlock with swipe"
+msgid "None"
+msgstr "Asnjë"
 
 #: plugins/security-privacy/PhoneLocking.qml:71
 msgid "Passcode"
@@ -3688,22 +3712,6 @@ msgstr "i fshehur"
 
 #~ msgid "About"
 #~ msgstr "Mbi"
-
-#~ msgid "Apps that have requested access to your camera"
-#~ msgstr "Aplikacionet që kanë kërkuar qasje në Kameren tuaj"
-
-#~ msgid "Apps that have requested access to your location"
-#~ msgstr "Aplikacionet që kanë kërkuar qasje në vendndodhjen tënde"
-
-#~ msgid "Microphone"
-#~ msgstr "Mikrofoni"
-
-#~ msgid "Apps that have requested access to your microphone"
-#~ msgstr "Aplikacionet që kanë kërkuar qasje në mikrofonin tënd"
-
-#~ msgctxt "Unlock with swipe"
-#~ msgid "None"
-#~ msgstr "Asnjë"
 
 #~ msgid "Message received"
 #~ msgstr "Mesazhi u pranua"

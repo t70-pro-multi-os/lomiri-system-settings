@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-27 11:43+0000\n"
+"POT-Creation-Date: 2026-07-21 15:27+0000\n"
 "PO-Revision-Date: 2025-11-10 12:51+0000\n"
 "Last-Translator: Wenwen Luo <wenwenluo130@gmail.com>\n"
 "Language-Team: Chinese (Simplified Han script) <https://hosted.weblate.org/"
@@ -20,11 +20,12 @@ msgstr ""
 "X-Generator: Weblate 5.15-dev\n"
 "X-Launchpad-Export-Date: 2015-07-24 05:41+0000\n"
 
-#: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
+#: lomiri-system-settings.desktop.in:2 src/main.cpp:59
+#: src/qml/MainWindow.qml:165
 msgid "System Settings"
 msgstr "系统设置"
 
-#: lomiri-system-settings.desktop.in:5
+#: lomiri-system-settings.desktop.in:4
 msgid "Preferences;Settings;"
 msgstr "首选项;设置;"
 
@@ -628,6 +629,7 @@ msgid "Printer"
 msgstr "打印机"
 
 #: plugins/bluetooth/DevicePage.qml:61
+#: plugins/security-privacy/AppAccess.qml:75
 msgid "Camera"
 msgstr "相机"
 
@@ -1428,6 +1430,7 @@ msgstr "可选"
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
+#: plugins/security-privacy/AppAccess.qml:81
 #: plugins/security-privacy/Location.qml:34
 #: plugins/security-privacy/PageComponent.qml:199
 msgid "Location"
@@ -1642,6 +1645,22 @@ msgstr "应用权限"
 #: plugins/security-privacy/AppAccess.qml:69
 msgid "Apps that you have granted access to:"
 msgstr "已通过授权访问的应用程序："
+
+#: plugins/security-privacy/AppAccess.qml:76
+msgid "Apps that have requested access to your camera"
+msgstr "请求使用手机上相机的应用程序"
+
+#: plugins/security-privacy/AppAccess.qml:82
+msgid "Apps that have requested access to your location"
+msgstr "请求访问位置的应用程序"
+
+#: plugins/security-privacy/AppAccess.qml:87
+msgid "Microphone"
+msgstr "麦克风"
+
+#: plugins/security-privacy/AppAccess.qml:88
+msgid "Apps that have requested access to your microphone"
+msgstr "已请求使用手机上麦克风的应用程序"
 
 #: plugins/security-privacy/AppAccess.qml:102
 #, qt-format
@@ -2011,6 +2030,11 @@ msgstr "隐私设置"
 #: plugins/security-privacy/PageComponent.qml:175
 msgid "Messages on welcome screen"
 msgstr "欢迎界面上显示消息"
+
+#: plugins/security-privacy/PhoneLocking.qml:70
+msgctxt "Unlock with swipe"
+msgid "None"
+msgstr "无安全保护"
 
 #: plugins/security-privacy/PhoneLocking.qml:71
 msgid "Passcode"
@@ -3564,22 +3588,6 @@ msgstr "隐藏"
 
 #~ msgid "About"
 #~ msgstr "关于"
-
-#~ msgid "Apps that have requested access to your camera"
-#~ msgstr "请求使用手机上相机的应用程序"
-
-#~ msgid "Apps that have requested access to your location"
-#~ msgstr "请求访问位置的应用程序"
-
-#~ msgid "Microphone"
-#~ msgstr "麦克风"
-
-#~ msgid "Apps that have requested access to your microphone"
-#~ msgstr "已请求使用手机上麦克风的应用程序"
-
-#~ msgctxt "Unlock with swipe"
-#~ msgid "None"
-#~ msgstr "无安全保护"
 
 #~ msgid "Message received"
 #~ msgstr "收到短信时"

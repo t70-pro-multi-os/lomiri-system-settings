@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-27 11:43+0000\n"
+"POT-Creation-Date: 2026-07-21 15:27+0000\n"
 "PO-Revision-Date: 2023-10-23 15:06+0000\n"
 "Last-Translator: Lundrin <berenyi.vilmos@tutanota.com>\n"
 "Language-Team: Hungarian <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -20,11 +20,12 @@ msgstr ""
 "X-Generator: Weblate 5.1.1-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
-#: lomiri-system-settings.desktop.in:3 src/qml/MainWindow.qml:165
+#: lomiri-system-settings.desktop.in:2 src/main.cpp:59
+#: src/qml/MainWindow.qml:165
 msgid "System Settings"
 msgstr "Rendszerbeállítások"
 
-#: lomiri-system-settings.desktop.in:5
+#: lomiri-system-settings.desktop.in:4
 msgid "Preferences;Settings;"
 msgstr "Tulajdonságok;Beállítások;"
 
@@ -644,6 +645,7 @@ msgid "Printer"
 msgstr "Nyomtató"
 
 #: plugins/bluetooth/DevicePage.qml:61
+#: plugins/security-privacy/AppAccess.qml:75
 msgid "Camera"
 msgstr "Kamera"
 
@@ -1513,6 +1515,7 @@ msgstr ""
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
+#: plugins/security-privacy/AppAccess.qml:81
 #: plugins/security-privacy/Location.qml:34
 #: plugins/security-privacy/PageComponent.qml:199
 msgid "Location"
@@ -1744,6 +1747,22 @@ msgstr "Alkalmazás engedélyek"
 #: plugins/security-privacy/AppAccess.qml:69
 msgid "Apps that you have granted access to:"
 msgstr "Alkalmazások amelyek hozzáférést kaptak a következőkhöz:"
+
+#: plugins/security-privacy/AppAccess.qml:76
+msgid "Apps that have requested access to your camera"
+msgstr "Alkalmazások amelyek hozzáférhetnek a kamerához"
+
+#: plugins/security-privacy/AppAccess.qml:82
+msgid "Apps that have requested access to your location"
+msgstr "Alkalmazások, melyek hozzáférést kértek a helyadatokhoz"
+
+#: plugins/security-privacy/AppAccess.qml:87
+msgid "Microphone"
+msgstr "Mikrofon"
+
+#: plugins/security-privacy/AppAccess.qml:88
+msgid "Apps that have requested access to your microphone"
+msgstr "Alkalmazások, melyek hozzáférést kértek a mikrofonhoz"
 
 #: plugins/security-privacy/AppAccess.qml:102
 #, qt-format
@@ -2124,6 +2143,11 @@ msgstr "Adatvédelem"
 #: plugins/security-privacy/PageComponent.qml:175
 msgid "Messages on welcome screen"
 msgstr "Üzenetek az üdvözlő képernyőn"
+
+#: plugins/security-privacy/PhoneLocking.qml:70
+msgctxt "Unlock with swipe"
+msgid "None"
+msgstr "Nincs"
 
 #: plugins/security-privacy/PhoneLocking.qml:71
 msgid "Passcode"
@@ -3715,22 +3739,6 @@ msgstr "rejtett"
 
 #~ msgid "About"
 #~ msgstr "Bővebben"
-
-#~ msgid "Apps that have requested access to your camera"
-#~ msgstr "Alkalmazások amelyek hozzáférhetnek a kamerához"
-
-#~ msgid "Apps that have requested access to your location"
-#~ msgstr "Alkalmazások, melyek hozzáférést kértek a helyadatokhoz"
-
-#~ msgid "Microphone"
-#~ msgstr "Mikrofon"
-
-#~ msgid "Apps that have requested access to your microphone"
-#~ msgstr "Alkalmazások, melyek hozzáférést kértek a mikrofonhoz"
-
-#~ msgctxt "Unlock with swipe"
-#~ msgid "None"
-#~ msgstr "Nincs"
 
 #~ msgid "Message received"
 #~ msgstr "Üzenet érkezett"
