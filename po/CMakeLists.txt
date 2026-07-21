@@ -45,7 +45,11 @@ add_custom_target(${POT_FILE} ALL
                           --c++
                           --qt
                           --add-comments=TRANSLATORS
-                          --keyword=_ --keyword=tr --keyword=tr:1,2
+                          --keyword=_
+                          --keyword=tr
+                          --keyword=tr:1,2
+                          --keyword=ctr:1c,2
+                          --keyword=QT_TR_NOOP
                           --package-name='${PROJECT_NAME}'
                           --copyright-holder='Canonical Ltd.'
                           --join-existing
