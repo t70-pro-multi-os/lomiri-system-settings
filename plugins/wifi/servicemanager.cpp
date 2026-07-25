@@ -70,9 +70,13 @@ ServiceManager::~ServiceManager()
 
 bool ServiceManager::isSupported()
 {
-    const auto distro_id = std::string(g_get_os_info("ID"));
-    const auto distro_variant = std::string(g_get_os_info("VARIANT_ID"));
-    return (distro_id == "ubuntu" && distro_variant == "touch");
+    const char *distro_id = g_get_os_info("ID");
+    const char *distro_variant = g_get_os_info("VARIANT_ID");
+    if (distro_variant == NULL) {
+        return false;
+    } else {
+        return (std::string(distro_id) == "ubuntu" && std::string(distro_variant) == "touch");
+    }
 }
 
 void ServiceManager::enableAvahi()
