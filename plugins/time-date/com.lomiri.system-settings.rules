@@ -1,0 +1,16 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-FileCopyrightText: 2012 Matthias Clasen
+// SPDX-FileCopyrightText: 2026 Jeremy Bícha
+// Adapted from https://gitlab.gnome.org/GNOME/gnome-control-center/-/blob/main/panels/common/gnome-control-center.rules.in
+
+polkit.addRule(function(action, subject) {
+	if ((action.id == "org.freedesktop.timedate1.set-time" ||
+	     action.id == "org.freedesktop.timedate1.set-timezone" ||
+	     action.id == "org.freedesktop.timedate1.set-local-rtc" ||
+	     action.id == "org.freedesktop.timedate1.set-ntp") &&
+	    subject.local &&
+	    subject.active &&
+            (subject.isInGroup ("sudo") || subject.isInGroup ("wheel"))) {
+		    return polkit.Result.YES;
+	    }
+});

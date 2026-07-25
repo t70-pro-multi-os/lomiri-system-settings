@@ -21,3 +21,5 @@ install(FILES qmldir DESTINATION ${PLUG_DIR})
 install(FILES ${QML_SOURCES} DESTINATION ${PLUGIN_QML_DIR}/time-date)
 
 install(FILES time-date.settings DESTINATION ${PLUGIN_MANIFEST_DIR})
+
+install(FILES com.lomiri.system-settings.rules DESTINATION "${CMAKE_INSTALL_DATADIR}/polkit-1/rules.d")
