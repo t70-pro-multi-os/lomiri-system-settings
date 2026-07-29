@@ -25,12 +25,12 @@ PrintingHelper::PrintingHelper(QObject *parent) : QObject(parent)
 {
     // Display a setup screen on Ubuntu Touch, should CUPS not already be installed
     bool cupsViaSnap = false;
-    const auto distro_id = std::string(g_get_os_info("ID"));
-    const auto distro_variant = std::string(g_get_os_info("VARIANT_ID"));
-    qDebug() << "Distribution:" << QString::fromStdString(distro_id)
-                                << QString::fromStdString(distro_variant);
-    if (distro_id == "ubuntu" && distro_variant == "touch") {
-        cupsViaSnap = true;
+    const char *distro_id = g_get_os_info("ID");
+    const char *distro_variant = g_get_os_info("VARIANT_ID");
+    if (distro_variant != NULL) {
+        if (std::string(distro_id) == "ubuntu" && std::string(distro_variant) == "touch") {
+            cupsViaSnap = true;
+        }
     }
 
     this->m_useCupsSnap = cupsViaSnap;
