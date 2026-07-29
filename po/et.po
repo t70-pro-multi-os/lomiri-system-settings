@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-07-21 15:27+0000\n"
-"PO-Revision-Date: 2026-05-28 09:51+0000\n"
+"PO-Revision-Date: 2026-07-30 20:42+0000\n"
 "Last-Translator: Priit Jõerüüt <jrthwlate@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Estonian <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings/et/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.6.dev0\n"
+"X-Generator: Weblate 2026.8.dev0\n"
 
 #: lomiri-system-settings.desktop.in:2 src/main.cpp:59
 #: src/qml/MainWindow.qml:165
@@ -1663,28 +1663,20 @@ msgid "Apps that you have granted access to:"
 msgstr "Rakendused, millele sa oled loa andnud:"
 
 #: plugins/security-privacy/AppAccess.qml:76
-#, fuzzy
-#| msgid "Apps that you have granted access to:"
 msgid "Apps that have requested access to your camera"
-msgstr "Rakendused, millele sa oled loa andnud:"
+msgstr "Rakendused, mis on küsinud luba sinu kaamera kasutamiseks"
 
 #: plugins/security-privacy/AppAccess.qml:82
-#, fuzzy
-#| msgid "Apps that you have granted access to:"
 msgid "Apps that have requested access to your location"
-msgstr "Rakendused, millele sa oled loa andnud:"
+msgstr "Rakendused, mis on küsinud luba sinu asukoha tuvastamiseks"
 
 #: plugins/security-privacy/AppAccess.qml:87
-#, fuzzy
-#| msgid "phone"
 msgid "Microphone"
-msgstr "telefon"
+msgstr "Mikrofon"
 
 #: plugins/security-privacy/AppAccess.qml:88
-#, fuzzy
-#| msgid "Apps that you have granted access to:"
 msgid "Apps that have requested access to your microphone"
-msgstr "Rakendused, millele sa oled loa andnud:"
+msgstr "Rakendused, mis on küsinud luba sinu mikrofoni kasutamiseks"
 
 #: plugins/security-privacy/AppAccess.qml:102
 #, qt-format
@@ -2039,8 +2031,6 @@ msgid "Messages on welcome screen"
 msgstr "Sõnumid avavaates"
 
 #: plugins/security-privacy/PhoneLocking.qml:70
-#, fuzzy
-#| msgid "None"
 msgctxt "Unlock with swipe"
 msgid "None"
 msgstr "Puudub"
