@@ -4,6 +4,10 @@ VERSION 1.4.0
 SOVERSION 1
 )
 
+target_include_directories(LomiriSystemSettings PUBLIC
+    $<BUILD_INTERFACE:${PROJECT_SOURCE_DIR}/lib>
+    $<INSTALL_INTERFACE:${CMAKE_INSTALL_INCLUDEDIR}>)
+
 target_link_libraries(LomiriSystemSettings Qt5::Core Qt5::Gui Qt5::Quick Qt5::Qml)
 
 install(TARGETS LomiriSystemSettings LIBRARY DESTINATION ${LIBDIR})
