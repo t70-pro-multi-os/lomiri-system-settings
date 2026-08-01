@@ -21,7 +21,6 @@ import QtTest 1.0
 import Lomiri.Components 1.3
 import Lomiri.Components.Popups 1.3
 import Lomiri.SystemSettings.Wifi 1.0
-import Lomiri.Settings.Test 0.1
 
 import WifiSource 1.0
 
@@ -34,7 +33,7 @@ Item {
         id: otherNetworkDialog
     }
 
-    LSTTestCase {
+    TestCase {
         name: "OtherNetworkTest"
         when: windowShown
 
@@ -47,9 +46,9 @@ Item {
         function cleanup() {
             if (instance) {
                 instance.destroy();
-                tryCompareFunction(function () {
-                    return !!findChild(testRoot, "otherNetworkDialog");
-                }, false);
+                tryVerify(function () {
+                    return !findChild(testRoot, "otherNetworkDialog");
+                });
             }
         }
 

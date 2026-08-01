@@ -18,7 +18,6 @@
 
 import QtQuick 2.12
 import QtTest 1.0
-import Lomiri.Settings.Test 0.1
 
 import Source 1.0
 import Lomiri.SystemSettings.Launcher 1.0
@@ -37,7 +36,7 @@ Item {
         }
     }
 
-    LSTTestCase {
+    TestCase {
         name: "LauncherPageComponent"
         when: windowShown
 
@@ -52,13 +51,13 @@ Item {
         }
 
         function get_gsettings_plugin() {
-            return findInvisibleChild(instance, "lomiriSettings");
+            return findChild(instance, "lomiriSettings");
         }
 
         function test_no_desktop_mode_label_necessary() {
             /* I.e. There's no large screen available */
             var label = findChild(instance, "largeScreenLabel");
-            LauncherPanelPlugin.setScreenGeometry(0, 0, 0, largeScreen, 100);
+            LauncherPanelPlugin.setScreenGeometry(0, 0, 0, 100, 100);
             LauncherPanelPlugin.setScreens(1);
             verify(!label.visible);
         }

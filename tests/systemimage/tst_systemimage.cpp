@@ -17,7 +17,7 @@
  */
 
 #include "systemimage.h"
-#include "mocks/system-image-dbus/fakesystemimagedbus.h"
+#include "fakesystemimagedbus.h"
 
 #include <libqtdbusmock/MethodCall.h>
 
