@@ -95,3 +95,13 @@ QString SystemInfo::prettyName()
     }
     return str;
 }
+
+bool SystemInfo::supportsRebootToRecovery()
+{
+#ifdef ENABLE_DEVICEINFO
+    DeviceInfo info;
+    return info.get("supportsRebootToRecovery", "false") == "true";
+#else
+    return false;
+#endif
+}

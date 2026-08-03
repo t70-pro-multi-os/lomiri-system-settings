@@ -266,7 +266,7 @@ ItemPage {
             SettingsListItems.SingleValueProgression {
                 objectName: "devmodeItem"
                 text: i18n.tr("Developer mode")
-                visible: !isSnap && UsbConfig.developerModeCapable || showAllUI
+                visible: !isSnap && (UsbConfig.developerModeCapable || SystemInfo.supportsRebootToRecovery) || showAllUI
                 onClicked: pageStack.addPageToNextColumn(root, Qt.resolvedUrl("DevMode.qml"))
             }
         }
