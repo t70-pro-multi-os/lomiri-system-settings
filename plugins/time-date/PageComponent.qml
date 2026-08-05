@@ -67,20 +67,6 @@ ItemPage {
             anchors.left: parent.left
             anchors.right: parent.right
 
-            SettingsItemTitle { text: i18n.tr ("Time zone:") }
-
-            SettingsListItems.SingleValueProgression {
-                objectName: "timeZone"
-                id: timeZone
-                text: timeDatePanel.timeZoneName
-                value: getUTCOffset()
-                onClicked: pageStack.addPageToNextColumn(root,
-                    Qt.resolvedUrl("ChooseTimeZone.qml"), {
-                        timeDatePanel: timeDatePanel
-                    }
-                )
-            }
-
             SettingsItemTitle {
                 text: i18n.tr ("Set the time and date:")
             }
@@ -137,6 +123,20 @@ ItemPage {
                                     timeDatePanel.setTime(newDate.getTime() * 1000)
                     })
                 }
+            }
+
+            SettingsItemTitle { text: i18n.tr ("Time zone:") }
+
+            SettingsListItems.SingleValueProgression {
+                objectName: "timeZone"
+                id: timeZone
+                text: timeDatePanel.timeZoneName
+                value: getUTCOffset()
+                onClicked: pageStack.addPageToNextColumn(root,
+                    Qt.resolvedUrl("ChooseTimeZone.qml"), {
+                        timeDatePanel: timeDatePanel
+                    }
+                )
             }
 
             SettingsItemTitle {
