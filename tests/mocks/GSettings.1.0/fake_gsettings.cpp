@@ -75,6 +75,32 @@ void GSettingsControllerQml::setLauncherWidth(uint val)
     }
 }
 
+double GSettingsControllerQml::sideStageWidth() const
+{
+    return m_sideStageWidth;
+}
+
+void GSettingsControllerQml::setSideStageWidth(double val)
+{
+    if (val != m_sideStageWidth) {
+        m_sideStageWidth = val;
+        Q_EMIT sideStageWidthChanged();
+    }
+}
+
+double GSettingsControllerQml::indicatorMenuWidth() const
+{
+    return m_indicatorMenuWidth;
+}
+
+void GSettingsControllerQml::setIndicatorMenuWidth(double val)
+{
+    if (val != m_indicatorMenuWidth) {
+        m_indicatorMenuWidth = val;
+        Q_EMIT indicatorMenuWidthChanged();
+    }
+}
+
 void GSettingsControllerQml::setAutohideLauncher(bool val)
 {
     if (val != m_autohideLauncher) {
@@ -120,6 +146,20 @@ void GSettingsSchemaQml::setPath(const QByteArray &path) {
     m_path = path;
 }
 
+void GSettingsSchemaQml::reset(const QString &keyName) {
+    if (m_id != "com.lomiri.Shell") {
+        return;
+    }
+
+    if (keyName == QStringLiteral("launcherWidth")) {
+        GSettingsControllerQml::instance()->setLauncherWidth(8);
+    } else if (keyName == QStringLiteral("sideStageWidth")) {
+        GSettingsControllerQml::instance()->setSideStageWidth(1.0);
+    } else if (keyName == QStringLiteral("indicatorMenuWidth")) {
+        GSettingsControllerQml::instance()->setIndicatorMenuWidth(1.0);
+    }
+}
+
 GSettingsQml::GSettingsQml(QObject *parent)
     : QObject(parent),
       m_valid(false)
@@ -145,12 +185,18 @@ void GSettingsQml::componentComplete()
             this, &GSettingsQml::autohideLauncherChanged);
     connect(GSettingsControllerQml::instance(), &GSettingsControllerQml::launcherWidthChanged,
             this, &GSettingsQml::launcherWidthChanged);
+    connect(GSettingsControllerQml::instance(), &GSettingsControllerQml::sideStageWidthChanged,
+            this, &GSettingsQml::sideStageWidthChanged);
+    connect(GSettingsControllerQml::instance(), &GSettingsControllerQml::indicatorMenuWidthChanged,
+            this, &GSettingsQml::indicatorMenuWidthChanged);
     connect(GSettingsControllerQml::instance(), &GSettingsControllerQml::enableWorkspaceChanged,
             this, &GSettingsQml::enableWorkspaceChanged);
 
     Q_EMIT autoBrightnessChanged();
     Q_EMIT autohideLauncherChanged();
     Q_EMIT launcherWidthChanged();
+    Q_EMIT sideStageWidthChanged();
+    Q_EMIT indicatorMenuWidthChanged();
     Q_EMIT enableWorkspaceChanged();
 }
 
@@ -184,6 +230,24 @@ QVariant GSettingsQml::launcherWidth() const
     }
 }
 
+QVariant GSettingsQml::sideStageWidth() const
+{
+    if (m_valid && m_schema->id() == "com.lomiri.Shell") {
+        return GSettingsControllerQml::instance()->sideStageWidth();
+    } else {
+        return QVariant();
+    }
+}
+
+QVariant GSettingsQml::indicatorMenuWidth() const
+{
+    if (m_valid && m_schema->id() == "com.lomiri.Shell") {
+        return GSettingsControllerQml::instance()->indicatorMenuWidth();
+    } else {
+        return QVariant();
+    }
+}
+
 QVariant GSettingsQml::autohideLauncher() const
 {
     if (m_valid && m_schema->id() == "com.lomiri.Shell") {
@@ -207,6 +271,20 @@ void GSettingsQml::setLauncherWidth(const QVariant &val)
 {
     if (m_valid && m_schema->id() == "com.lomiri.Shell") {
         GSettingsControllerQml::instance()->setLauncherWidth(val.toUInt());
+    }
+}
+
+void GSettingsQml::setSideStageWidth(const QVariant &val)
+{
+    if (m_valid && m_schema->id() == "com.lomiri.Shell") {
+        GSettingsControllerQml::instance()->setSideStageWidth(val.toUInt());
+    }
+}
+
+void GSettingsQml::setIndicatorMenuWidth(const QVariant &val)
+{
+    if (m_valid && m_schema->id() == "com.lomiri.Shell") {
+        GSettingsControllerQml::instance()->setIndicatorMenuWidth(val.toUInt());
     }
 }
 
