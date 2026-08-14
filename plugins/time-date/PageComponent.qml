@@ -29,7 +29,7 @@ import GSettings 1.0
 
 ItemPage {
     id: root
-    title: i18n.tr("Time and Date")
+    title: i18n.tr("Date & Time")
     objectName: "timeDatePage"
     flickable: scrollWidget
 

@@ -1,6 +1,6 @@
 {
     "icon": "preferences-system-time-symbolic",
-    "name": "Time and Date",
+    "name": "Date & Time",
     "translations": "lomiri-system-settings",
     "category": "system",
     "priority": 3,
