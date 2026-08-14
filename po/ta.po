@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-07-21 15:27+0000\n"
-"PO-Revision-Date: 2026-04-17 21:00+0000\n"
+"PO-Revision-Date: 2026-08-14 12:52+0000\n"
 "Last-Translator: Alagirisamy Rengaraj <radhaalagirisamy@gmail.com>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings/ta/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.17.1-dev\n"
+"X-Generator: Weblate 2026.9.dev0\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 
 #: lomiri-system-settings.desktop.in:2 src/main.cpp:59
@@ -160,7 +160,7 @@ msgstr "கணினியால் பயன்படுத்தப்பட�
 
 #: plugins/about/Storage.qml:125
 msgid "Videos"
-msgstr "ஒளித்தோற்றங்கள்"
+msgstr "காணொலிகள்"
 
 #: plugins/about/Storage.qml:126
 msgid "Audio"
@@ -566,7 +566,7 @@ msgstr "குறியீட்டை உறுதி செய்க"
 #: plugins/brightness/WifiDisplays.qml:184 plugins/wifi/AccessPoint.qml:51
 #: plugins/wifi/StandardMenuItem.qml:31
 msgid "Connected"
-msgstr "இணந்தது"
+msgstr "இணைக்கப்பட்டது"
 
 #: plugins/bluetooth/DevicePage.qml:38 plugins/bluetooth/PageComponent.qml:304
 msgid "Connecting…"
@@ -578,7 +578,7 @@ msgstr "இணைப்பைத் துண்டிக்கிறது…"
 
 #: plugins/bluetooth/DevicePage.qml:40 plugins/bluetooth/PageComponent.qml:336
 msgid "Disconnected"
-msgstr "இணைப்புத் துண்டிக்கப்பட்டது"
+msgstr "துண்டிக்கப்பட்டது"
 
 #: plugins/bluetooth/DevicePage.qml:41 plugins/wifi/Common.qml:96
 msgid "Unknown"
@@ -647,7 +647,7 @@ msgstr "கைக்கடிகாரம்"
 
 #: plugins/bluetooth/DevicePage.qml:63
 msgid "Other"
-msgstr "மற்றவை"
+msgstr "மற்ற"
 
 #: plugins/bluetooth/DevicePage.qml:69
 msgid "Excellent"
@@ -808,7 +808,7 @@ msgstr "இணைந்த திரை:"
 
 #: plugins/brightness/WifiDisplays.qml:140
 msgid "Connecting"
-msgstr "இணைக்கின்றது"
+msgstr "இணைக்கிறது"
 
 #: plugins/brightness/WifiDisplays.qml:158
 msgid "Use another display:"
@@ -869,11 +869,11 @@ msgstr ""
 
 #: plugins/gestures/PageComponent.qml:162
 msgid "Screenshot editor"
-msgstr ""
+msgstr "திரைக்காட்சி தொகுப்பாளர்"
 
 #: plugins/gestures/PageComponent.qml:181
 msgid "Allow editing screenshots when pressing Vol+ & Vol-."
-msgstr ""
+msgstr "ஒலி + & ஒலி -அழுத்தும் பொழுதுதிரைப்பிடிப்பை திருத்த அனுமதி."
 
 #: plugins/hotspot/HotspotSetup.qml:61
 msgid "Change Hotspot Setup"
@@ -898,7 +898,7 @@ msgstr "கடவுச்சொல் தேவை (பரிந்துரை
 #: plugins/hotspot/HotspotSetup.qml:197 plugins/wifi/NetworkDetails.qml:87
 #: plugins/wifi/NetworkDetailsBrief.qml:76 plugins/wifi/OtherNetwork.qml:847
 msgid "Show password"
-msgstr "கடவுச்சொல் காட்டு"
+msgstr "கடவுச்சொல் காண்க"
 
 #: plugins/hotspot/HotspotSetup.qml:219
 msgid "Starting the hotspot will turn on Wi-Fi."
@@ -960,7 +960,7 @@ msgstr "மொழியை காட்டு"
 #: plugins/printing/AddPrinterDetails.qml:44
 #: plugins/security-privacy/PincodePrompts.qml:22
 msgid "Back"
-msgstr "பின்னே"
+msgstr "பின்செல்"
 
 #: plugins/language/DisplayLanguage.qml:66
 msgid "Confirm"
@@ -1494,7 +1494,7 @@ msgstr "கண்டுபிடிக்கப்பட்ட அச்சு�
 
 #: plugins/printing/PageComponent.qml:169
 msgid "Delete"
-msgstr "அகற்று"
+msgstr "நீக்கு"
 
 #: plugins/printing/PageComponent.qml:182
 #: plugins/printing/printer-sub-pages/Policies.qml:50
@@ -1662,28 +1662,20 @@ msgid "Apps that you have granted access to:"
 msgstr "நீங்கள் அணுகிய பயன்பாடுகள்:"
 
 #: plugins/security-privacy/AppAccess.qml:76
-#, fuzzy
-#| msgid "Apps that you have granted access to:"
 msgid "Apps that have requested access to your camera"
-msgstr "நீங்கள் அணுகிய பயன்பாடுகள்:"
+msgstr "உங்கள் ஒளிப்படக்கருவி அணுகல் கோரிய செயலிகள்"
 
 #: plugins/security-privacy/AppAccess.qml:82
-#, fuzzy
-#| msgid "Apps that you have granted access to:"
 msgid "Apps that have requested access to your location"
-msgstr "நீங்கள் அணுகிய பயன்பாடுகள்:"
+msgstr "உங்கள் இருப்பிடம் அணுகல் கோரிய செயலிகள்"
 
 #: plugins/security-privacy/AppAccess.qml:87
-#, fuzzy
-#| msgid "phone"
 msgid "Microphone"
-msgstr "தொலைபேசி"
+msgstr "ஒலிவாங்கி"
 
 #: plugins/security-privacy/AppAccess.qml:88
-#, fuzzy
-#| msgid "Apps that you have granted access to:"
 msgid "Apps that have requested access to your microphone"
-msgstr "நீங்கள் அணுகிய பயன்பாடுகள்:"
+msgstr "உங்கள் ஒலிவாங்கி அணுகல் கோரிய செயலிகள்"
 
 #: plugins/security-privacy/AppAccess.qml:102
 #, qt-format
@@ -1789,6 +1781,8 @@ msgid ""
 "• Encryption requires a PIN or passphrase to be set. Please set a PIN or "
 "passphrase before continuing."
 msgstr ""
+"மறைகுறியாக்கத்திற்கு தேவை தன்மறை அடையாள எண்(தமஅஎ) அல்லது கடவுச்சொற்றொடர் "
+"அமைத்தல்.தொடரும்முன் தயவு செய்து தன்மறை அடையாள எண்(தமஅஎ) அல்லது கடவுச்சொற்றொடர் அமைக்கவும்."
 
 #: plugins/security-privacy/Encryption.qml:201
 msgid ""
@@ -2177,7 +2171,7 @@ msgstr "முந்தைய சிம் முள் உள்ளிடவு
 
 #: plugins/security-privacy/SimPin.qml:333
 msgid "Unlock"
-msgstr "திறப்பு"
+msgstr "பூட்டைத் திற"
 
 #: plugins/security-privacy/SimPin.qml:333
 msgid "Lock"
@@ -2777,10 +2771,8 @@ msgid "Remember password"
 msgstr "கடவுச்சொல்லை நினைவில் கொள்ளுங்கள்"
 
 #: plugins/wifi/PageComponent.qml:75
-#, fuzzy
-#| msgid "General settings"
 msgid "Advanced settings"
-msgstr "பொது அமைப்புகள்"
+msgstr "முன்னேறிய அமைப்புகள்"
 
 #: plugins/wifi/PageComponent.qml:157
 msgid "Connect to hidden network…"
@@ -2808,7 +2800,7 @@ msgstr "ஒளிபுகா"
 
 #: src/qml/MainWindow.qml:198
 msgid "Search"
-msgstr "தெடுக"
+msgstr "தேடுக"
 
 #: src/qml/MainWindow.qml:251
 msgid "Personal"
