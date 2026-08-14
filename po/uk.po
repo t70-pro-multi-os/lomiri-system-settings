@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-21 15:27+0000\n"
+"POT-Creation-Date: 2026-08-14 13:17+0000\n"
 "PO-Revision-Date: 2026-06-22 19:01+0000\n"
 "Last-Translator: Serhii Horichenko <serhii@horichenko.com>\n"
 "Language-Team: Ukrainian <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -22,12 +22,12 @@ msgstr ""
 "X-Generator: Weblate 2026.7.dev0\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:42+0000\n"
 
-#: lomiri-system-settings.desktop.in:2 src/main.cpp:59
+#: lomiri-system-settings.desktop.in:3 src/main.cpp:59
 #: src/qml/MainWindow.qml:165
 msgid "System Settings"
 msgstr "Параметри"
 
-#: lomiri-system-settings.desktop.in:4
+#: lomiri-system-settings.desktop.in:5
 msgid "Preferences;Settings;"
 msgstr "Налаштування;Параметри;"
 
@@ -2344,12 +2344,12 @@ msgid "Set the time zone:"
 msgstr "Встановити часовий пояс:"
 
 #: plugins/time-date/ChooseTimeZone.qml:51
-#: plugins/time-date/PageComponent.qml:91
+#: plugins/time-date/PageComponent.qml:77
 msgid "Automatically"
 msgstr "Автоматично"
 
 #: plugins/time-date/ChooseTimeZone.qml:51
-#: plugins/time-date/PageComponent.qml:91
+#: plugins/time-date/PageComponent.qml:77
 msgid "Manually"
 msgstr "Вручну"
 
@@ -2363,16 +2363,16 @@ msgstr "Немає відповідного місця"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
 #: plugins/time-date/PageComponent.qml:32 plugin-strings.generated.js:316
-msgid "Time and Date"
-msgstr "Час і дата"
+msgid "Date & Time"
+msgstr ""
 
-#: plugins/time-date/PageComponent.qml:70
-msgid "Time zone:"
-msgstr "Часовий пояс:"
-
-#: plugins/time-date/PageComponent.qml:85
+#: plugins/time-date/PageComponent.qml:71
 msgid "Set the time and date:"
 msgstr "Встановити час і дату:"
+
+#: plugins/time-date/PageComponent.qml:128
+msgid "Time zone:"
+msgstr "Часовий пояс:"
 
 #: plugins/time-date/PageComponent.qml:143
 msgid "Show in indicator:"
@@ -2629,12 +2629,11 @@ msgid "Gateway"
 msgstr "Мережевий шлюз"
 
 #: plugins/wifi/OtherNetwork.qml:116
-#, qt-format
-msgid "%1 will be filled with the SSID of the wifi network"
-msgid_plural "Connect to %1"
-msgstr[0] "%1 буде заповнено SSID мережі Wi-Fi"
-msgstr[1] "Підключення до %1"
-msgstr[2] "Підключення до %1"
+#, fuzzy, qt-format
+#| msgid "Connect to Wi‑Fi"
+msgctxt "%1 will be filled with the SSID of the wifi network"
+msgid "Connect to %1"
+msgstr "З’єднатися із Wi‑Fi"
 
 #: plugins/wifi/OtherNetwork.qml:117
 msgid "Connect to Hidden Network"
@@ -3597,6 +3596,16 @@ msgstr "wifi"
 msgid "hidden"
 msgstr "приховане"
 
+#~ msgid "Time and Date"
+#~ msgstr "Час і дата"
+
+#, qt-format
+#~ msgid "%1 will be filled with the SSID of the wifi network"
+#~ msgid_plural "Connect to %1"
+#~ msgstr[0] "%1 буде заповнено SSID мережі Wi-Fi"
+#~ msgstr[1] "Підключення до %1"
+#~ msgstr[2] "Підключення до %1"
+
 #~ msgid "Biometrics:"
 #~ msgstr "Біометрія:"
 
@@ -3623,9 +3632,6 @@ msgstr "приховане"
 
 #~ msgid "Message received"
 #~ msgstr "Повідомлення отримано"
-
-#~ msgid "Connect to Wi‑Fi"
-#~ msgstr "З’єднатися із Wi‑Fi"
 
 #~ msgid "Remove image"
 #~ msgstr "Вилучити образ"

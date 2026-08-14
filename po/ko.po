@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-21 15:27+0000\n"
+"POT-Creation-Date: 2026-08-14 13:17+0000\n"
 "PO-Revision-Date: 2024-05-16 17:56+0000\n"
 "Last-Translator: Daniel Soohan Park <soobak0313@outlook.com>\n"
 "Language-Team: Korean <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -20,12 +20,12 @@ msgstr ""
 "X-Generator: Weblate 5.6-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 
-#: lomiri-system-settings.desktop.in:2 src/main.cpp:59
+#: lomiri-system-settings.desktop.in:3 src/main.cpp:59
 #: src/qml/MainWindow.qml:165
 msgid "System Settings"
 msgstr "시스템 설정"
 
-#: lomiri-system-settings.desktop.in:4
+#: lomiri-system-settings.desktop.in:5
 msgid "Preferences;Settings;"
 msgstr "기본;설정;"
 
@@ -2368,12 +2368,12 @@ msgid "Set the time zone:"
 msgstr "시간대 설정:"
 
 #: plugins/time-date/ChooseTimeZone.qml:51
-#: plugins/time-date/PageComponent.qml:91
+#: plugins/time-date/PageComponent.qml:77
 msgid "Automatically"
 msgstr "자동"
 
 #: plugins/time-date/ChooseTimeZone.qml:51
-#: plugins/time-date/PageComponent.qml:91
+#: plugins/time-date/PageComponent.qml:77
 msgid "Manually"
 msgstr "수동"
 
@@ -2387,16 +2387,16 @@ msgstr "맞는 장소가 없습니다"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
 #: plugins/time-date/PageComponent.qml:32 plugin-strings.generated.js:316
-msgid "Time and Date"
-msgstr "시간 및 날짜"
+msgid "Date & Time"
+msgstr ""
 
-#: plugins/time-date/PageComponent.qml:70
-msgid "Time zone:"
-msgstr "시간대:"
-
-#: plugins/time-date/PageComponent.qml:85
+#: plugins/time-date/PageComponent.qml:71
 msgid "Set the time and date:"
 msgstr "시간과 날짜 설정:"
+
+#: plugins/time-date/PageComponent.qml:128
+msgid "Time zone:"
+msgstr "시간대:"
 
 #: plugins/time-date/PageComponent.qml:143
 #, fuzzy
@@ -2649,10 +2649,11 @@ msgid "Gateway"
 msgstr ""
 
 #: plugins/wifi/OtherNetwork.qml:116
-#, qt-format
-msgid "%1 will be filled with the SSID of the wifi network"
-msgid_plural "Connect to %1"
-msgstr[0] ""
+#, fuzzy, qt-format
+#| msgid "Connect to Wi‑Fi"
+msgctxt "%1 will be filled with the SSID of the wifi network"
+msgid "Connect to %1"
+msgstr "와이파이에 연결"
 
 #: plugins/wifi/OtherNetwork.qml:117
 msgid "Connect to Hidden Network"
@@ -3651,6 +3652,9 @@ msgstr "Wi-Fi"
 msgid "hidden"
 msgstr "숨기기"
 
+#~ msgid "Time and Date"
+#~ msgstr "시간 및 날짜"
+
 #~ msgid "Connect another device:"
 #~ msgstr "다른 장치에 연결하기:"
 
@@ -3668,9 +3672,6 @@ msgstr "숨기기"
 
 #~ msgid "Message received"
 #~ msgstr "메세지를 수신했습니다."
-
-#~ msgid "Connect to Wi‑Fi"
-#~ msgstr "와이파이에 연결"
 
 #~ msgid "Remove image"
 #~ msgstr "이미지 제거"

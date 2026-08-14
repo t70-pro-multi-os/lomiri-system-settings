@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-21 15:27+0000\n"
+"POT-Creation-Date: 2026-08-14 13:17+0000\n"
 "PO-Revision-Date: 2015-02-06 06:23+0000\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Occitan (post 1500) <oc@li.org>\n"
@@ -19,12 +19,12 @@ msgstr ""
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 "X-Generator: Launchpad (build 17628)\n"
 
-#: lomiri-system-settings.desktop.in:2 src/main.cpp:59
+#: lomiri-system-settings.desktop.in:3 src/main.cpp:59
 #: src/qml/MainWindow.qml:165
 msgid "System Settings"
 msgstr "Paramètres del sistèma"
 
-#: lomiri-system-settings.desktop.in:4
+#: lomiri-system-settings.desktop.in:5
 msgid "Preferences;Settings;"
 msgstr "Preferéncias;Paramètres;Reglatges;"
 
@@ -2335,12 +2335,12 @@ msgid "Set the time zone:"
 msgstr ""
 
 #: plugins/time-date/ChooseTimeZone.qml:51
-#: plugins/time-date/PageComponent.qml:91
+#: plugins/time-date/PageComponent.qml:77
 msgid "Automatically"
 msgstr "Automaticament"
 
 #: plugins/time-date/ChooseTimeZone.qml:51
-#: plugins/time-date/PageComponent.qml:91
+#: plugins/time-date/PageComponent.qml:77
 msgid "Manually"
 msgstr "Manualament"
 
@@ -2354,16 +2354,16 @@ msgstr ""
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
 #: plugins/time-date/PageComponent.qml:32 plugin-strings.generated.js:316
-msgid "Time and Date"
-msgstr "Ora & data"
+msgid "Date & Time"
+msgstr ""
 
-#: plugins/time-date/PageComponent.qml:70
-msgid "Time zone:"
-msgstr "Fus orari :"
-
-#: plugins/time-date/PageComponent.qml:85
+#: plugins/time-date/PageComponent.qml:71
 msgid "Set the time and date:"
 msgstr ""
+
+#: plugins/time-date/PageComponent.qml:128
+msgid "Time zone:"
+msgstr "Fus orari :"
 
 #: plugins/time-date/PageComponent.qml:143
 msgid "Show in indicator:"
@@ -2616,11 +2616,11 @@ msgid "Gateway"
 msgstr ""
 
 #: plugins/wifi/OtherNetwork.qml:116
-#, qt-format
-msgid "%1 will be filled with the SSID of the wifi network"
-msgid_plural "Connect to %1"
-msgstr[0] ""
-msgstr[1] ""
+#, fuzzy, qt-format
+#| msgid "Connect"
+msgctxt "%1 will be filled with the SSID of the wifi network"
+msgid "Connect to %1"
+msgstr "Se connectar"
 
 #: plugins/wifi/OtherNetwork.qml:117
 msgid "Connect to Hidden Network"
@@ -3651,6 +3651,9 @@ msgstr "WiFi"
 #: plugin-strings.generated.js:372
 msgid "hidden"
 msgstr "amagat"
+
+#~ msgid "Time and Date"
+#~ msgstr "Ora & data"
 
 #, fuzzy
 #~ msgid "Custom Ringtone"

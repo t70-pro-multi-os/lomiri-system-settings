@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-21 15:27+0000\n"
+"POT-Creation-Date: 2026-08-14 13:17+0000\n"
 "PO-Revision-Date: 2025-06-28 18:47+0000\n"
 "Last-Translator: Capsia Tech <oyqddksr@emlhub.com>\n"
 "Language-Team: Slovenian <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -21,12 +21,12 @@ msgstr ""
 "X-Generator: Weblate 5.13-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 
-#: lomiri-system-settings.desktop.in:2 src/main.cpp:59
+#: lomiri-system-settings.desktop.in:3 src/main.cpp:59
 #: src/qml/MainWindow.qml:165
 msgid "System Settings"
 msgstr "Sistemske nastavitve"
 
-#: lomiri-system-settings.desktop.in:4
+#: lomiri-system-settings.desktop.in:5
 msgid "Preferences;Settings;"
 msgstr "Možnosti;Nastavitve;"
 
@@ -2499,12 +2499,12 @@ msgid "Set the time zone:"
 msgstr "Nastavi časovni pas:"
 
 #: plugins/time-date/ChooseTimeZone.qml:51
-#: plugins/time-date/PageComponent.qml:91
+#: plugins/time-date/PageComponent.qml:77
 msgid "Automatically"
 msgstr "Samodejno"
 
 #: plugins/time-date/ChooseTimeZone.qml:51
-#: plugins/time-date/PageComponent.qml:91
+#: plugins/time-date/PageComponent.qml:77
 msgid "Manually"
 msgstr "Ročno"
 
@@ -2518,16 +2518,16 @@ msgstr "Kraja ni mogoče najti"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
 #: plugins/time-date/PageComponent.qml:32 plugin-strings.generated.js:316
-msgid "Time and Date"
-msgstr "Ura in datum"
+msgid "Date & Time"
+msgstr ""
 
-#: plugins/time-date/PageComponent.qml:70
-msgid "Time zone:"
-msgstr "Časovni pas:"
-
-#: plugins/time-date/PageComponent.qml:85
+#: plugins/time-date/PageComponent.qml:71
 msgid "Set the time and date:"
 msgstr "Nastavi čas in datum:"
+
+#: plugins/time-date/PageComponent.qml:128
+msgid "Time zone:"
+msgstr "Časovni pas:"
 
 #: plugins/time-date/PageComponent.qml:143
 msgid "Show in indicator:"
@@ -2786,13 +2786,11 @@ msgid "Gateway"
 msgstr ""
 
 #: plugins/wifi/OtherNetwork.qml:116
-#, qt-format
-msgid "%1 will be filled with the SSID of the wifi network"
-msgid_plural "Connect to %1"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+#, fuzzy, qt-format
+#| msgid "Connect to Wi‑Fi"
+msgctxt "%1 will be filled with the SSID of the wifi network"
+msgid "Connect to %1"
+msgstr "Poveži se z Wi-Fi-jem"
 
 #: plugins/wifi/OtherNetwork.qml:117
 msgid "Connect to Hidden Network"
@@ -3792,6 +3790,9 @@ msgstr "WiFi"
 msgid "hidden"
 msgstr "skrito"
 
+#~ msgid "Time and Date"
+#~ msgstr "Ura in datum"
+
 #~ msgid "Connect another device:"
 #~ msgstr "Poveži drugo napravo:"
 
@@ -3807,9 +3808,6 @@ msgstr "skrito"
 
 #~ msgid "Message received"
 #~ msgstr "Sporočilo je bilo prejeto"
-
-#~ msgid "Connect to Wi‑Fi"
-#~ msgstr "Poveži se z Wi-Fi-jem"
 
 #~ msgid "Remove image"
 #~ msgstr "Odstrani sliko"

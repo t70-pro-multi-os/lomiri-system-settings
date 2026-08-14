@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-21 15:27+0000\n"
+"POT-Creation-Date: 2026-08-14 13:17+0000\n"
 "PO-Revision-Date: 2025-06-20 15:43+0000\n"
 "Last-Translator: Øjvind Fritjof Arnfred <fritjof@mencagli-arnfred.dk>\n"
 "Language-Team: Danish <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -25,12 +25,12 @@ msgstr ""
 "X-Generator: Weblate 5.13-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
-#: lomiri-system-settings.desktop.in:2 src/main.cpp:59
+#: lomiri-system-settings.desktop.in:3 src/main.cpp:59
 #: src/qml/MainWindow.qml:165
 msgid "System Settings"
 msgstr "Systemindstillinger"
 
-#: lomiri-system-settings.desktop.in:4
+#: lomiri-system-settings.desktop.in:5
 msgid "Preferences;Settings;"
 msgstr "Indstillinger;Opsætning;"
 
@@ -2424,12 +2424,12 @@ msgid "Set the time zone:"
 msgstr "Angiv tidszonen:"
 
 #: plugins/time-date/ChooseTimeZone.qml:51
-#: plugins/time-date/PageComponent.qml:91
+#: plugins/time-date/PageComponent.qml:77
 msgid "Automatically"
 msgstr "Automatisk"
 
 #: plugins/time-date/ChooseTimeZone.qml:51
-#: plugins/time-date/PageComponent.qml:91
+#: plugins/time-date/PageComponent.qml:77
 msgid "Manually"
 msgstr "Manuelt"
 
@@ -2443,16 +2443,16 @@ msgstr "Intet sted matcher"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
 #: plugins/time-date/PageComponent.qml:32 plugin-strings.generated.js:316
-msgid "Time and Date"
-msgstr "Dato & klokkeslæt"
+msgid "Date & Time"
+msgstr ""
 
-#: plugins/time-date/PageComponent.qml:70
-msgid "Time zone:"
-msgstr "Tidszone:"
-
-#: plugins/time-date/PageComponent.qml:85
+#: plugins/time-date/PageComponent.qml:71
 msgid "Set the time and date:"
 msgstr "Angiv dato og klokkeslæt:"
+
+#: plugins/time-date/PageComponent.qml:128
+msgid "Time zone:"
+msgstr "Tidszone:"
 
 #: plugins/time-date/PageComponent.qml:143
 msgid "Show in indicator:"
@@ -2710,11 +2710,11 @@ msgid "Gateway"
 msgstr ""
 
 #: plugins/wifi/OtherNetwork.qml:116
-#, qt-format
-msgid "%1 will be filled with the SSID of the wifi network"
-msgid_plural "Connect to %1"
-msgstr[0] ""
-msgstr[1] ""
+#, fuzzy, qt-format
+#| msgid "Connect to Wi‑Fi"
+msgctxt "%1 will be filled with the SSID of the wifi network"
+msgid "Connect to %1"
+msgstr "Forbind til WiFi"
 
 #: plugins/wifi/OtherNetwork.qml:117
 msgid "Connect to Hidden Network"
@@ -3789,6 +3789,9 @@ msgstr "WiFi"
 msgid "hidden"
 msgstr ""
 
+#~ msgid "Time and Date"
+#~ msgstr "Dato & klokkeslæt"
+
 #~ msgid "Connect another device:"
 #~ msgstr "Forbind endnu en enhed:"
 
@@ -3803,9 +3806,6 @@ msgstr ""
 
 #~ msgid "Message received"
 #~ msgstr "Meddelelse modtaget"
-
-#~ msgid "Connect to Wi‑Fi"
-#~ msgstr "Forbind til WiFi"
 
 #~ msgid "Remove image"
 #~ msgstr "Fjern billede"

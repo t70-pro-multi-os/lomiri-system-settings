@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-21 15:27+0000\n"
+"POT-Creation-Date: 2026-08-14 13:17+0000\n"
 "PO-Revision-Date: 2014-10-20 19:38+0000\n"
 "Last-Translator: GunChleoc <Unknown>\n"
 "Language-Team: Fòram na Gàidhlig\n"
@@ -21,12 +21,12 @@ msgstr ""
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 "X-Generator: Launchpad (build 17628)\n"
 
-#: lomiri-system-settings.desktop.in:2 src/main.cpp:59
+#: lomiri-system-settings.desktop.in:3 src/main.cpp:59
 #: src/qml/MainWindow.qml:165
 msgid "System Settings"
 msgstr "Roghainnean an t-siostaim"
 
-#: lomiri-system-settings.desktop.in:4
+#: lomiri-system-settings.desktop.in:5
 msgid "Preferences;Settings;"
 msgstr "Preferences;Settings;Roghainnean;"
 
@@ -2522,12 +2522,12 @@ msgid "Set the time zone:"
 msgstr "Suidhich an roinn-tìde:"
 
 #: plugins/time-date/ChooseTimeZone.qml:51
-#: plugins/time-date/PageComponent.qml:91
+#: plugins/time-date/PageComponent.qml:77
 msgid "Automatically"
 msgstr "Gu fèin-obrachail"
 
 #: plugins/time-date/ChooseTimeZone.qml:51
-#: plugins/time-date/PageComponent.qml:91
+#: plugins/time-date/PageComponent.qml:77
 msgid "Manually"
 msgstr "A làimh"
 
@@ -2541,16 +2541,16 @@ msgstr "Chan eil àite mar sin againn"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
 #: plugins/time-date/PageComponent.qml:32 plugin-strings.generated.js:316
-msgid "Time and Date"
-msgstr "An t-àm ⁊ ceann-là"
+msgid "Date & Time"
+msgstr ""
 
-#: plugins/time-date/PageComponent.qml:70
-msgid "Time zone:"
-msgstr "Roinn-tìde:"
-
-#: plugins/time-date/PageComponent.qml:85
+#: plugins/time-date/PageComponent.qml:71
 msgid "Set the time and date:"
 msgstr "Suidhich an t-àm agus an ceann-là:"
+
+#: plugins/time-date/PageComponent.qml:128
+msgid "Time zone:"
+msgstr "Roinn-tìde:"
 
 #: plugins/time-date/PageComponent.qml:143
 msgid "Show in indicator:"
@@ -2811,13 +2811,11 @@ msgid "Gateway"
 msgstr ""
 
 #: plugins/wifi/OtherNetwork.qml:116
-#, qt-format
-msgid "%1 will be filled with the SSID of the wifi network"
-msgid_plural "Connect to %1"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+#, fuzzy, qt-format
+#| msgid "Connect to Wi‑Fi"
+msgctxt "%1 will be filled with the SSID of the wifi network"
+msgid "Connect to %1"
+msgstr "Ceangail ri Wi-Fi"
 
 #: plugins/wifi/OtherNetwork.qml:117
 msgid "Connect to Hidden Network"
@@ -3814,6 +3812,9 @@ msgstr "WiFi"
 msgid "hidden"
 msgstr "hidden;falaichte"
 
+#~ msgid "Time and Date"
+#~ msgstr "An t-àm ⁊ ceann-là"
+
 #~ msgid "Connect another device:"
 #~ msgstr "Ceangail uidheam eile:"
 
@@ -3830,9 +3831,6 @@ msgstr "hidden;falaichte"
 
 #~ msgid "Message received"
 #~ msgstr "Teachdaireachd air fhaighinn"
-
-#~ msgid "Connect to Wi‑Fi"
-#~ msgstr "Ceangail ri Wi-Fi"
 
 #~ msgid "Remove image"
 #~ msgstr "Thoir an dealbh air falbh"

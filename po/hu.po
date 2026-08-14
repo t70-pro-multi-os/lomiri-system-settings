@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-21 15:27+0000\n"
+"POT-Creation-Date: 2026-08-14 13:17+0000\n"
 "PO-Revision-Date: 2023-10-23 15:06+0000\n"
 "Last-Translator: Lundrin <berenyi.vilmos@tutanota.com>\n"
 "Language-Team: Hungarian <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -20,12 +20,12 @@ msgstr ""
 "X-Generator: Weblate 5.1.1-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
-#: lomiri-system-settings.desktop.in:2 src/main.cpp:59
+#: lomiri-system-settings.desktop.in:3 src/main.cpp:59
 #: src/qml/MainWindow.qml:165
 msgid "System Settings"
 msgstr "Rendszerbeállítások"
 
-#: lomiri-system-settings.desktop.in:4
+#: lomiri-system-settings.desktop.in:5
 msgid "Preferences;Settings;"
 msgstr "Tulajdonságok;Beállítások;"
 
@@ -2429,12 +2429,12 @@ msgid "Set the time zone:"
 msgstr "Időzóna beállítása:"
 
 #: plugins/time-date/ChooseTimeZone.qml:51
-#: plugins/time-date/PageComponent.qml:91
+#: plugins/time-date/PageComponent.qml:77
 msgid "Automatically"
 msgstr "Automatikusan"
 
 #: plugins/time-date/ChooseTimeZone.qml:51
-#: plugins/time-date/PageComponent.qml:91
+#: plugins/time-date/PageComponent.qml:77
 msgid "Manually"
 msgstr "Kézzel"
 
@@ -2448,16 +2448,16 @@ msgstr "Nincs találat"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
 #: plugins/time-date/PageComponent.qml:32 plugin-strings.generated.js:316
-msgid "Time and Date"
-msgstr "Idő és dátum"
+msgid "Date & Time"
+msgstr ""
 
-#: plugins/time-date/PageComponent.qml:70
-msgid "Time zone:"
-msgstr "Időzóna:"
-
-#: plugins/time-date/PageComponent.qml:85
+#: plugins/time-date/PageComponent.qml:71
 msgid "Set the time and date:"
 msgstr "Dátum és idő beállítása:"
+
+#: plugins/time-date/PageComponent.qml:128
+msgid "Time zone:"
+msgstr "Időzóna:"
 
 #: plugins/time-date/PageComponent.qml:143
 #, fuzzy
@@ -2718,11 +2718,11 @@ msgid "Gateway"
 msgstr ""
 
 #: plugins/wifi/OtherNetwork.qml:116
-#, qt-format
-msgid "%1 will be filled with the SSID of the wifi network"
-msgid_plural "Connect to %1"
-msgstr[0] ""
-msgstr[1] ""
+#, fuzzy, qt-format
+#| msgid "Connect to Wi‑Fi"
+msgctxt "%1 will be filled with the SSID of the wifi network"
+msgid "Connect to %1"
+msgstr "Csatlakozás Wi-Fi hálózathoz"
 
 #: plugins/wifi/OtherNetwork.qml:117
 msgid "Connect to Hidden Network"
@@ -3718,6 +3718,9 @@ msgstr "WiFi"
 msgid "hidden"
 msgstr "rejtett"
 
+#~ msgid "Time and Date"
+#~ msgstr "Idő és dátum"
+
 #~ msgid "Biometrics:"
 #~ msgstr "Biometrikus:"
 
@@ -3742,9 +3745,6 @@ msgstr "rejtett"
 
 #~ msgid "Message received"
 #~ msgstr "Üzenet érkezett"
-
-#~ msgid "Connect to Wi‑Fi"
-#~ msgstr "Csatlakozás Wi-Fi hálózathoz"
 
 #~ msgid "Remove image"
 #~ msgstr "Kép eltávolítása"

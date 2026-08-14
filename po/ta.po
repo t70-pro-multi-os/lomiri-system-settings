@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-21 15:27+0000\n"
+"POT-Creation-Date: 2026-08-14 13:17+0000\n"
 "PO-Revision-Date: 2026-08-14 12:52+0000\n"
 "Last-Translator: Alagirisamy Rengaraj <radhaalagirisamy@gmail.com>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -20,12 +20,12 @@ msgstr ""
 "X-Generator: Weblate 2026.9.dev0\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 
-#: lomiri-system-settings.desktop.in:2 src/main.cpp:59
+#: lomiri-system-settings.desktop.in:3 src/main.cpp:59
 #: src/qml/MainWindow.qml:165
 msgid "System Settings"
 msgstr "கணினி அமைப்புகள்"
 
-#: lomiri-system-settings.desktop.in:4
+#: lomiri-system-settings.desktop.in:5
 msgid "Preferences;Settings;"
 msgstr "விருப்பங்கள்;அமைப்புகள்;"
 
@@ -1782,7 +1782,8 @@ msgid ""
 "passphrase before continuing."
 msgstr ""
 "மறைகுறியாக்கத்திற்கு தேவை தன்மறை அடையாள எண்(தமஅஎ) அல்லது கடவுச்சொற்றொடர் "
-"அமைத்தல்.தொடரும்முன் தயவு செய்து தன்மறை அடையாள எண்(தமஅஎ) அல்லது கடவுச்சொற்றொடர் அமைக்கவும்."
+"அமைத்தல்.தொடரும்முன் தயவு செய்து தன்மறை அடையாள எண்(தமஅஎ) அல்லது கடவுச்சொற்றொடர் "
+"அமைக்கவும்."
 
 #: plugins/security-privacy/Encryption.qml:201
 msgid ""
@@ -2318,12 +2319,12 @@ msgid "Set the time zone:"
 msgstr "நேர மண்டலத்தை அமை:"
 
 #: plugins/time-date/ChooseTimeZone.qml:51
-#: plugins/time-date/PageComponent.qml:91
+#: plugins/time-date/PageComponent.qml:77
 msgid "Automatically"
 msgstr "தன்னிச்சையாக"
 
 #: plugins/time-date/ChooseTimeZone.qml:51
-#: plugins/time-date/PageComponent.qml:91
+#: plugins/time-date/PageComponent.qml:77
 msgid "Manually"
 msgstr "கைமுறையாக"
 
@@ -2337,16 +2338,16 @@ msgstr "பொருந்திய இடங்கள் காணவில�
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
 #: plugins/time-date/PageComponent.qml:32 plugin-strings.generated.js:316
-msgid "Time and Date"
-msgstr "நேரம் மற்றும் தேதி"
+msgid "Date & Time"
+msgstr ""
 
-#: plugins/time-date/PageComponent.qml:70
-msgid "Time zone:"
-msgstr "நேரம் மண்டலம்:"
-
-#: plugins/time-date/PageComponent.qml:85
+#: plugins/time-date/PageComponent.qml:71
 msgid "Set the time and date:"
 msgstr "நேரம் மற்றும் தேதியை அமை:"
+
+#: plugins/time-date/PageComponent.qml:128
+msgid "Time zone:"
+msgstr "நேரம் மண்டலம்:"
 
 #: plugins/time-date/PageComponent.qml:143
 msgid "Show in indicator:"
@@ -2598,11 +2599,11 @@ msgid "Gateway"
 msgstr "நுழைவாயில்"
 
 #: plugins/wifi/OtherNetwork.qml:116
-#, qt-format
-msgid "%1 will be filled with the SSID of the wifi network"
-msgid_plural "Connect to %1"
-msgstr[0] "வைஃபை நெட்வொர்க்கின் எச்எச்ஐடி உடன் %1 நிரப்பப்படும்"
-msgstr[1] "%1 உடன் இணை"
+#, fuzzy, qt-format
+#| msgid "Connect"
+msgctxt "%1 will be filled with the SSID of the wifi network"
+msgid "Connect to %1"
+msgstr "இணைக்கவும்"
 
 #: plugins/wifi/OtherNetwork.qml:117
 msgid "Connect to Hidden Network"
@@ -3563,6 +3564,15 @@ msgstr "வைஃபை"
 #: plugin-strings.generated.js:372
 msgid "hidden"
 msgstr "மறைக்கப்பட்ட"
+
+#~ msgid "Time and Date"
+#~ msgstr "நேரம் மற்றும் தேதி"
+
+#, qt-format
+#~ msgid "%1 will be filled with the SSID of the wifi network"
+#~ msgid_plural "Connect to %1"
+#~ msgstr[0] "வைஃபை நெட்வொர்க்கின் எச்எச்ஐடி உடன் %1 நிரப்பப்படும்"
+#~ msgstr[1] "%1 உடன் இணை"
 
 #~ msgid "Biometrics:"
 #~ msgstr "பயோமெட்ரிக்ச்:"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-21 15:27+0000\n"
+"POT-Creation-Date: 2026-08-14 13:17+0000\n"
 "PO-Revision-Date: 2026-08-14 12:52+0000\n"
 "Last-Translator: Satyaakam Goswami <satyaakam@gmail.com>\n"
 "Language-Team: Hindi <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -20,12 +20,12 @@ msgstr ""
 "X-Generator: Weblate 2026.9.dev0\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
-#: lomiri-system-settings.desktop.in:2 src/main.cpp:59
+#: lomiri-system-settings.desktop.in:3 src/main.cpp:59
 #: src/qml/MainWindow.qml:165
 msgid "System Settings"
 msgstr "सिस्टम सेटिंग"
 
-#: lomiri-system-settings.desktop.in:4
+#: lomiri-system-settings.desktop.in:5
 msgid "Preferences;Settings;"
 msgstr "पसंद;प्रणाली;"
 
@@ -2320,12 +2320,12 @@ msgid "Set the time zone:"
 msgstr "समय क्षेत्र सेट करें:"
 
 #: plugins/time-date/ChooseTimeZone.qml:51
-#: plugins/time-date/PageComponent.qml:91
+#: plugins/time-date/PageComponent.qml:77
 msgid "Automatically"
 msgstr "अवश्यमा"
 
 #: plugins/time-date/ChooseTimeZone.qml:51
-#: plugins/time-date/PageComponent.qml:91
+#: plugins/time-date/PageComponent.qml:77
 msgid "Manually"
 msgstr "विधिनुसार"
 
@@ -2339,16 +2339,16 @@ msgstr "No matching place (अप्रत्यक्ष स्थान)"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
 #: plugins/time-date/PageComponent.qml:32 plugin-strings.generated.js:316
-msgid "Time and Date"
-msgstr "समय व दिनांक"
+msgid "Date & Time"
+msgstr ""
 
-#: plugins/time-date/PageComponent.qml:70
-msgid "Time zone:"
-msgstr "समय क्षेत्र:"
-
-#: plugins/time-date/PageComponent.qml:85
+#: plugins/time-date/PageComponent.qml:71
 msgid "Set the time and date:"
 msgstr "समय और तारीख सेट करें:"
+
+#: plugins/time-date/PageComponent.qml:128
+msgid "Time zone:"
+msgstr "समय क्षेत्र:"
 
 #: plugins/time-date/PageComponent.qml:143
 msgid "Show in indicator:"
@@ -2597,11 +2597,11 @@ msgid "Gateway"
 msgstr "प्रवेशद्वार"
 
 #: plugins/wifi/OtherNetwork.qml:116
-#, qt-format
-msgid "%1 will be filled with the SSID of the wifi network"
-msgid_plural "Connect to %1"
-msgstr[0] "%1 में वाईफाई नेटवर्क का SSID भरा जाएगा"
-msgstr[1] "%1 से कनेक्ट करें"
+#, fuzzy, qt-format
+#| msgid "Connect"
+msgctxt "%1 will be filled with the SSID of the wifi network"
+msgid "Connect to %1"
+msgstr "जुड़"
 
 #: plugins/wifi/OtherNetwork.qml:117
 msgid "Connect to Hidden Network"
@@ -3562,6 +3562,15 @@ msgstr "वाईफ़ी"
 #: plugin-strings.generated.js:372
 msgid "hidden"
 msgstr "मुश्किल"
+
+#~ msgid "Time and Date"
+#~ msgstr "समय व दिनांक"
+
+#, qt-format
+#~ msgid "%1 will be filled with the SSID of the wifi network"
+#~ msgid_plural "Connect to %1"
+#~ msgstr[0] "%1 में वाईफाई नेटवर्क का SSID भरा जाएगा"
+#~ msgstr[1] "%1 से कनेक्ट करें"
 
 #~ msgid "Biometrics:"
 #~ msgstr "आयोगीयता:"

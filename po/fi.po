@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-21 15:27+0000\n"
+"POT-Creation-Date: 2026-08-14 13:17+0000\n"
 "PO-Revision-Date: 2026-06-08 07:01+0000\n"
 "Last-Translator: Jiri Grönroos <jiri.gronroos@iki.fi>\n"
 "Language-Team: Finnish <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -20,12 +20,12 @@ msgstr ""
 "X-Generator: Weblate 2026.6\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
-#: lomiri-system-settings.desktop.in:2 src/main.cpp:59
+#: lomiri-system-settings.desktop.in:3 src/main.cpp:59
 #: src/qml/MainWindow.qml:165
 msgid "System Settings"
 msgstr "Järjestelmän asetukset"
 
-#: lomiri-system-settings.desktop.in:4
+#: lomiri-system-settings.desktop.in:5
 msgid "Preferences;Settings;"
 msgstr "Preferences;Settings;Ominaisuudet;Asetukset;Valinnat;"
 
@@ -2321,12 +2321,12 @@ msgid "Set the time zone:"
 msgstr "Aseta aikavyöhyke:"
 
 #: plugins/time-date/ChooseTimeZone.qml:51
-#: plugins/time-date/PageComponent.qml:91
+#: plugins/time-date/PageComponent.qml:77
 msgid "Automatically"
 msgstr "Automaattisesti"
 
 #: plugins/time-date/ChooseTimeZone.qml:51
-#: plugins/time-date/PageComponent.qml:91
+#: plugins/time-date/PageComponent.qml:77
 msgid "Manually"
 msgstr "Käsin"
 
@@ -2340,16 +2340,16 @@ msgstr "Ei vastaavaa paikkaa"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
 #: plugins/time-date/PageComponent.qml:32 plugin-strings.generated.js:316
-msgid "Time and Date"
-msgstr "Aika ja päiväys"
+msgid "Date & Time"
+msgstr ""
 
-#: plugins/time-date/PageComponent.qml:70
-msgid "Time zone:"
-msgstr "Aikavyöhyke:"
-
-#: plugins/time-date/PageComponent.qml:85
+#: plugins/time-date/PageComponent.qml:71
 msgid "Set the time and date:"
 msgstr "Aseta aika ja päivä:"
+
+#: plugins/time-date/PageComponent.qml:128
+msgid "Time zone:"
+msgstr "Aikavyöhyke:"
 
 #: plugins/time-date/PageComponent.qml:143
 msgid "Show in indicator:"
@@ -2601,11 +2601,11 @@ msgid "Gateway"
 msgstr "Yhdyskäytävä"
 
 #: plugins/wifi/OtherNetwork.qml:116
-#, qt-format
-msgid "%1 will be filled with the SSID of the wifi network"
-msgid_plural "Connect to %1"
-msgstr[0] "%1 täytetään wifi-verkon SSID:llä"
-msgstr[1] "Yhdistä verkkoon %1"
+#, fuzzy, qt-format
+#| msgid "Connect to Wi‑Fi"
+msgctxt "%1 will be filled with the SSID of the wifi network"
+msgid "Connect to %1"
+msgstr "Yhdistä wifi-verkkoon"
 
 #: plugins/wifi/OtherNetwork.qml:117
 msgid "Connect to Hidden Network"
@@ -3567,6 +3567,15 @@ msgstr "WiFi"
 msgid "hidden"
 msgstr "piilotettu"
 
+#~ msgid "Time and Date"
+#~ msgstr "Aika ja päiväys"
+
+#, qt-format
+#~ msgid "%1 will be filled with the SSID of the wifi network"
+#~ msgid_plural "Connect to %1"
+#~ msgstr[0] "%1 täytetään wifi-verkon SSID:llä"
+#~ msgstr[1] "Yhdistä verkkoon %1"
+
 #~ msgid "Biometrics:"
 #~ msgstr "Biometriikka:"
 
@@ -3593,9 +3602,6 @@ msgstr "piilotettu"
 
 #~ msgid "Message received"
 #~ msgstr "Viesti vastaanotettu"
-
-#~ msgid "Connect to Wi‑Fi"
-#~ msgstr "Yhdistä wifi-verkkoon"
 
 #~ msgid "Remove image"
 #~ msgstr "Poista kuva"

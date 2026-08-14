@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-21 15:27+0000\n"
+"POT-Creation-Date: 2026-08-14 13:17+0000\n"
 "PO-Revision-Date: 2014-10-19 01:58+0000\n"
 "Last-Translator: Gheyret T.Kenji <Unknown>\n"
 "Language-Team: Uyghur Computer Science Association <UKIJ@yahoogroups.com>\n"
@@ -19,12 +19,12 @@ msgstr ""
 "X-Launchpad-Export-Date: 2015-07-16 05:42+0000\n"
 "X-Generator: Launchpad (build 17628)\n"
 
-#: lomiri-system-settings.desktop.in:2 src/main.cpp:59
+#: lomiri-system-settings.desktop.in:3 src/main.cpp:59
 #: src/qml/MainWindow.qml:165
 msgid "System Settings"
 msgstr "سىستېما تەڭشەكلىرى"
 
-#: lomiri-system-settings.desktop.in:4
+#: lomiri-system-settings.desktop.in:5
 msgid "Preferences;Settings;"
 msgstr "Preferences;Settings;مايىللىق;تەڭشەكلەر;"
 
@@ -2477,12 +2477,12 @@ msgid "Set the time zone:"
 msgstr "ۋاقىت رايونىنى بەلگىلەش:"
 
 #: plugins/time-date/ChooseTimeZone.qml:51
-#: plugins/time-date/PageComponent.qml:91
+#: plugins/time-date/PageComponent.qml:77
 msgid "Automatically"
 msgstr "ئاپتوماتىك"
 
 #: plugins/time-date/ChooseTimeZone.qml:51
-#: plugins/time-date/PageComponent.qml:91
+#: plugins/time-date/PageComponent.qml:77
 msgid "Manually"
 msgstr "قولدا"
 
@@ -2496,16 +2496,16 @@ msgstr "ماس ئورۇن يوق"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
 #: plugins/time-date/PageComponent.qml:32 plugin-strings.generated.js:316
-msgid "Time and Date"
-msgstr "ۋاقىت ۋە چېسلا"
+msgid "Date & Time"
+msgstr ""
 
-#: plugins/time-date/PageComponent.qml:70
-msgid "Time zone:"
-msgstr "ۋاقىت رايونى:"
-
-#: plugins/time-date/PageComponent.qml:85
+#: plugins/time-date/PageComponent.qml:71
 msgid "Set the time and date:"
 msgstr "ۋاقىت ۋە چېسلا بەلگىلەش:"
+
+#: plugins/time-date/PageComponent.qml:128
+msgid "Time zone:"
+msgstr "ۋاقىت رايونى:"
 
 #: plugins/time-date/PageComponent.qml:143
 msgid "Show in indicator:"
@@ -2764,10 +2764,11 @@ msgid "Gateway"
 msgstr ""
 
 #: plugins/wifi/OtherNetwork.qml:116
-#, qt-format
-msgid "%1 will be filled with the SSID of the wifi network"
-msgid_plural "Connect to %1"
-msgstr[0] ""
+#, fuzzy, qt-format
+#| msgid "Connect to Wi‑Fi"
+msgctxt "%1 will be filled with the SSID of the wifi network"
+msgid "Connect to %1"
+msgstr "سىمسىز تورغا(Wi-Fi) باغلان"
 
 #: plugins/wifi/OtherNetwork.qml:117
 msgid "Connect to Hidden Network"
@@ -3764,6 +3765,9 @@ msgstr "سىمسىز تور(WiFi)"
 msgid "hidden"
 msgstr "يوشۇرۇن"
 
+#~ msgid "Time and Date"
+#~ msgstr "ۋاقىت ۋە چېسلا"
+
 #~ msgid "Connect another device:"
 #~ msgstr "باشقا ئۈسكۈنىگە باغلىنالمىدى:"
 
@@ -3780,9 +3784,6 @@ msgstr "يوشۇرۇن"
 
 #~ msgid "Message received"
 #~ msgstr "ئۇچۇر كەلدى"
-
-#~ msgid "Connect to Wi‑Fi"
-#~ msgstr "سىمسىز تورغا(Wi-Fi) باغلان"
 
 #~ msgid "Remove image"
 #~ msgstr "سۈرەت چىقىرىۋەت"

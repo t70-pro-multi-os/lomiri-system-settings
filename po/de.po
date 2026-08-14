@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-21 15:27+0000\n"
+"POT-Creation-Date: 2026-08-14 13:17+0000\n"
 "PO-Revision-Date: 2026-05-29 20:43+0000\n"
 "Last-Translator: Daniel Frost <one@frostinfo.de>\n"
 "Language-Team: German <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -20,12 +20,12 @@ msgstr ""
 "X-Generator: Weblate 2026.6.dev0\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
-#: lomiri-system-settings.desktop.in:2 src/main.cpp:59
+#: lomiri-system-settings.desktop.in:3 src/main.cpp:59
 #: src/qml/MainWindow.qml:165
 msgid "System Settings"
 msgstr "Systemeinstellungen"
 
-#: lomiri-system-settings.desktop.in:4
+#: lomiri-system-settings.desktop.in:5
 msgid "Preferences;Settings;"
 msgstr "Einstellungen;"
 
@@ -2340,12 +2340,12 @@ msgid "Set the time zone:"
 msgstr "Stellen Sie die Zeitzone ein:"
 
 #: plugins/time-date/ChooseTimeZone.qml:51
-#: plugins/time-date/PageComponent.qml:91
+#: plugins/time-date/PageComponent.qml:77
 msgid "Automatically"
 msgstr "Automatisch"
 
 #: plugins/time-date/ChooseTimeZone.qml:51
-#: plugins/time-date/PageComponent.qml:91
+#: plugins/time-date/PageComponent.qml:77
 msgid "Manually"
 msgstr "Manuell"
 
@@ -2359,16 +2359,16 @@ msgstr "Kein übereinstimmender Ort"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
 #: plugins/time-date/PageComponent.qml:32 plugin-strings.generated.js:316
-msgid "Time and Date"
-msgstr "Zeit und Datum"
+msgid "Date & Time"
+msgstr ""
 
-#: plugins/time-date/PageComponent.qml:70
-msgid "Time zone:"
-msgstr "Zeitzone:"
-
-#: plugins/time-date/PageComponent.qml:85
+#: plugins/time-date/PageComponent.qml:71
 msgid "Set the time and date:"
 msgstr "Uhrzeit und Datum einstellen:"
+
+#: plugins/time-date/PageComponent.qml:128
+msgid "Time zone:"
+msgstr "Zeitzone:"
 
 #: plugins/time-date/PageComponent.qml:143
 msgid "Show in indicator:"
@@ -2622,11 +2622,11 @@ msgid "Gateway"
 msgstr "Gateway"
 
 #: plugins/wifi/OtherNetwork.qml:116
-#, qt-format
-msgid "%1 will be filled with the SSID of the wifi network"
-msgid_plural "Connect to %1"
-msgstr[0] "%1 wird mit der SSID des WLAN-Netzwerks gefüllt"
-msgstr[1] "Mit %1 verbinden"
+#, fuzzy, qt-format
+#| msgid "Connect to Wi‑Fi"
+msgctxt "%1 will be filled with the SSID of the wifi network"
+msgid "Connect to %1"
+msgstr "Mit WLAN verbinden"
 
 #: plugins/wifi/OtherNetwork.qml:117
 msgid "Connect to Hidden Network"
@@ -3588,6 +3588,15 @@ msgstr "W-Lan"
 msgid "hidden"
 msgstr "verborgen"
 
+#~ msgid "Time and Date"
+#~ msgstr "Zeit und Datum"
+
+#, qt-format
+#~ msgid "%1 will be filled with the SSID of the wifi network"
+#~ msgid_plural "Connect to %1"
+#~ msgstr[0] "%1 wird mit der SSID des WLAN-Netzwerks gefüllt"
+#~ msgstr[1] "Mit %1 verbinden"
+
 #~ msgid "Biometrics:"
 #~ msgstr "Biometrie:"
 
@@ -3614,9 +3623,6 @@ msgstr "verborgen"
 
 #~ msgid "Message received"
 #~ msgstr "Nachricht empfangen"
-
-#~ msgid "Connect to Wi‑Fi"
-#~ msgstr "Mit WLAN verbinden"
 
 #~ msgid "Remove image"
 #~ msgstr "Bild entfernen"

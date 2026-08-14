@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-21 15:27+0000\n"
+"POT-Creation-Date: 2026-08-14 13:17+0000\n"
 "PO-Revision-Date: 2015-03-11 04:49+0000\n"
 "Last-Translator: Gursharnjit_Singh <ubuntuser13@gmail.com>\n"
 "Language-Team: pa-l10n  Owner:Amanpreet Alam\n"
@@ -19,12 +19,12 @@ msgstr ""
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 "X-Generator: Launchpad (build 17628)\n"
 
-#: lomiri-system-settings.desktop.in:2 src/main.cpp:59
+#: lomiri-system-settings.desktop.in:3 src/main.cpp:59
 #: src/qml/MainWindow.qml:165
 msgid "System Settings"
 msgstr "ਸਿਸਟਮ ਸੈਟਿੰਗ"
 
-#: lomiri-system-settings.desktop.in:4
+#: lomiri-system-settings.desktop.in:5
 msgid "Preferences;Settings;"
 msgstr "ਮੇਰੀ ਪਸੰਦ;ਸੈਟਿੰਗ;"
 
@@ -2467,12 +2467,12 @@ msgid "Set the time zone:"
 msgstr "ਸਮਾਂ-ਖੇਤਰ ਦਿਉ:"
 
 #: plugins/time-date/ChooseTimeZone.qml:51
-#: plugins/time-date/PageComponent.qml:91
+#: plugins/time-date/PageComponent.qml:77
 msgid "Automatically"
 msgstr "ਸਵੈ-ਚਾਲਿਤ"
 
 #: plugins/time-date/ChooseTimeZone.qml:51
-#: plugins/time-date/PageComponent.qml:91
+#: plugins/time-date/PageComponent.qml:77
 msgid "Manually"
 msgstr "ਖੁਦ"
 
@@ -2486,16 +2486,16 @@ msgstr "ਕੋਈ ਮੇਲ ਵਾਲੀ ਥਾਂ ਨਹੀਂ"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
 #: plugins/time-date/PageComponent.qml:32 plugin-strings.generated.js:316
-msgid "Time and Date"
-msgstr "ਸਮਾਂ ਤੇ ਮਿਤੀ"
+msgid "Date & Time"
+msgstr ""
 
-#: plugins/time-date/PageComponent.qml:70
-msgid "Time zone:"
-msgstr "ਸਮਾਂ-ਖੇਤਰ:"
-
-#: plugins/time-date/PageComponent.qml:85
+#: plugins/time-date/PageComponent.qml:71
 msgid "Set the time and date:"
 msgstr "ਸਮਾਂ ਅਤੇ ਮਿਤੀ ਸੈੱਟ ਕਰੋ:"
+
+#: plugins/time-date/PageComponent.qml:128
+msgid "Time zone:"
+msgstr "ਸਮਾਂ-ਖੇਤਰ:"
 
 #: plugins/time-date/PageComponent.qml:143
 msgid "Show in indicator:"
@@ -2753,11 +2753,11 @@ msgid "Gateway"
 msgstr ""
 
 #: plugins/wifi/OtherNetwork.qml:116
-#, qt-format
-msgid "%1 will be filled with the SSID of the wifi network"
-msgid_plural "Connect to %1"
-msgstr[0] ""
-msgstr[1] ""
+#, fuzzy, qt-format
+#| msgid "Connect to Wi‑Fi"
+msgctxt "%1 will be filled with the SSID of the wifi network"
+msgid "Connect to %1"
+msgstr "ਵਾਈ-ਫ਼ਾਈ ਨਾਲ ਕੁਨੇਕਟ ਹੋਵੋ"
 
 #: plugins/wifi/OtherNetwork.qml:117
 msgid "Connect to Hidden Network"
@@ -3754,6 +3754,9 @@ msgstr "ਵਾਈ-ਫ਼ਾਈ"
 msgid "hidden"
 msgstr "ਓਹਲੇ"
 
+#~ msgid "Time and Date"
+#~ msgstr "ਸਮਾਂ ਤੇ ਮਿਤੀ"
+
 #~ msgid "Connect another device:"
 #~ msgstr "ਦੂਜੇ ਜੰਤਰ ਨਾਲ ਕੁਨੇਕਟ:"
 
@@ -3770,9 +3773,6 @@ msgstr "ਓਹਲੇ"
 
 #~ msgid "Message received"
 #~ msgstr "ਸੁਨੇਹਾ ਮਿਲਿਆ"
-
-#~ msgid "Connect to Wi‑Fi"
-#~ msgstr "ਵਾਈ-ਫ਼ਾਈ ਨਾਲ ਕੁਨੇਕਟ ਹੋਵੋ"
 
 #~ msgid "Remove image"
 #~ msgstr "ਤਸਵੀਰ ਹਟਾਓ"
