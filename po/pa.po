@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-14 13:17+0000\n"
+"POT-Creation-Date: 2026-08-17 14:28+0200\n"
 "PO-Revision-Date: 2015-03-11 04:49+0000\n"
 "Last-Translator: Gursharnjit_Singh <ubuntuser13@gmail.com>\n"
 "Language-Team: pa-l10n  Owner:Amanpreet Alam\n"
@@ -19,12 +19,12 @@ msgstr ""
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 "X-Generator: Launchpad (build 17628)\n"
 
-#: lomiri-system-settings.desktop.in:3 src/main.cpp:59
+#: lomiri-system-settings.desktop.in:2 src/main.cpp:59
 #: src/qml/MainWindow.qml:165
 msgid "System Settings"
 msgstr "ਸਿਸਟਮ ਸੈਟਿੰਗ"
 
-#: lomiri-system-settings.desktop.in:5
+#: lomiri-system-settings.desktop.in:4
 msgid "Preferences;Settings;"
 msgstr "ਮੇਰੀ ਪਸੰਦ;ਸੈਟਿੰਗ;"
 
@@ -1439,9 +1439,8 @@ msgstr ""
 
 #: plugins/notifications/PageComponent.qml:91
 #: plugins/notifications/PageComponent.qml:181
-#, fuzzy
-msgid "Applications:"
-msgstr "ਵੱਡੇ ਅੱਖਰ"
+msgid "Apps:"
+msgstr ""
 
 #: plugins/notifications/PageComponent.qml:113
 #, fuzzy
@@ -3753,6 +3752,10 @@ msgstr "ਵਾਈ-ਫ਼ਾਈ"
 #: plugin-strings.generated.js:372
 msgid "hidden"
 msgstr "ਓਹਲੇ"
+
+#, fuzzy
+#~ msgid "Applications:"
+#~ msgstr "ਵੱਡੇ ਅੱਖਰ"
 
 #~ msgid "Time and Date"
 #~ msgstr "ਸਮਾਂ ਤੇ ਮਿਤੀ"

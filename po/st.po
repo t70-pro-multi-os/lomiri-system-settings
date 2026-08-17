@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-14 13:17+0000\n"
+"POT-Creation-Date: 2026-08-17 14:28+0200\n"
 "PO-Revision-Date: 2014-02-13 13:59+0000\n"
 "Last-Translator: Pitso Mofokeng <pitso3000@gmail.com>\n"
 "Language-Team: Sotho, Southern <st@li.org>\n"
@@ -19,12 +19,12 @@ msgstr ""
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 "X-Generator: Launchpad (build 17628)\n"
 
-#: lomiri-system-settings.desktop.in:3 src/main.cpp:59
+#: lomiri-system-settings.desktop.in:2 src/main.cpp:59
 #: src/qml/MainWindow.qml:165
 msgid "System Settings"
 msgstr ""
 
-#: lomiri-system-settings.desktop.in:5
+#: lomiri-system-settings.desktop.in:4
 msgid "Preferences;Settings;"
 msgstr ""
 
@@ -1355,9 +1355,8 @@ msgstr ""
 
 #: plugins/notifications/PageComponent.qml:91
 #: plugins/notifications/PageComponent.qml:181
-#, fuzzy
-msgid "Applications:"
-msgstr "Mongolo iketsahallang"
+msgid "Apps:"
+msgstr ""
 
 #: plugins/notifications/PageComponent.qml:113
 msgid ""
@@ -3530,3 +3529,7 @@ msgstr ""
 #: plugin-strings.generated.js:372
 msgid "hidden"
 msgstr ""
+
+#, fuzzy
+#~ msgid "Applications:"
+#~ msgstr "Mongolo iketsahallang"

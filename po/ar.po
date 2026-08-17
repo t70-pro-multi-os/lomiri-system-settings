@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-14 13:17+0000\n"
+"POT-Creation-Date: 2026-08-17 14:28+0200\n"
 "PO-Revision-Date: 2023-07-20 12:03+0000\n"
 "Last-Translator: abidin toumi <abidin24@disroot.org>\n"
 "Language-Team: Arabic <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -21,12 +21,12 @@ msgstr ""
 "X-Generator: Weblate 5.0-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:39+0000\n"
 
-#: lomiri-system-settings.desktop.in:3 src/main.cpp:59
+#: lomiri-system-settings.desktop.in:2 src/main.cpp:59
 #: src/qml/MainWindow.qml:165
 msgid "System Settings"
 msgstr "إعدادات النظام"
 
-#: lomiri-system-settings.desktop.in:5
+#: lomiri-system-settings.desktop.in:4
 msgid "Preferences;Settings;"
 msgstr "خيارات;إعدادات;"
 
@@ -1417,8 +1417,8 @@ msgstr "تطبيقات تنبه عبر الاهتزاز:"
 
 #: plugins/notifications/PageComponent.qml:91
 #: plugins/notifications/PageComponent.qml:181
-msgid "Applications:"
-msgstr "التطبيقات:"
+msgid "Apps:"
+msgstr ""
 
 #: plugins/notifications/PageComponent.qml:113
 msgid ""
@@ -3704,6 +3704,9 @@ msgstr "واي فاي"
 #: plugin-strings.generated.js:372
 msgid "hidden"
 msgstr "مخفي"
+
+#~ msgid "Applications:"
+#~ msgstr "التطبيقات:"
 
 #~ msgid "Time and Date"
 #~ msgstr "الوقت والتاريخ"

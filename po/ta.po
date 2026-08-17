@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-14 13:17+0000\n"
+"POT-Creation-Date: 2026-08-17 14:28+0200\n"
 "PO-Revision-Date: 2026-08-14 12:52+0000\n"
 "Last-Translator: Alagirisamy Rengaraj <radhaalagirisamy@gmail.com>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -20,12 +20,12 @@ msgstr ""
 "X-Generator: Weblate 2026.9.dev0\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 
-#: lomiri-system-settings.desktop.in:3 src/main.cpp:59
+#: lomiri-system-settings.desktop.in:2 src/main.cpp:59
 #: src/qml/MainWindow.qml:165
 msgid "System Settings"
 msgstr "கணினி அமைப்புகள்"
 
-#: lomiri-system-settings.desktop.in:5
+#: lomiri-system-settings.desktop.in:4
 msgid "Preferences;Settings;"
 msgstr "விருப்பங்கள்;அமைப்புகள்;"
 
@@ -1368,8 +1368,8 @@ msgstr "அதிர்வுகளுடன் அறிவிக்கும�
 
 #: plugins/notifications/PageComponent.qml:91
 #: plugins/notifications/PageComponent.qml:181
-msgid "Applications:"
-msgstr "விண்ணப்பங்கள்:"
+msgid "Apps:"
+msgstr ""
 
 #: plugins/notifications/PageComponent.qml:113
 msgid ""
@@ -3564,6 +3564,9 @@ msgstr "வைஃபை"
 #: plugin-strings.generated.js:372
 msgid "hidden"
 msgstr "மறைக்கப்பட்ட"
+
+#~ msgid "Applications:"
+#~ msgstr "விண்ணப்பங்கள்:"
 
 #~ msgid "Time and Date"
 #~ msgstr "நேரம் மற்றும் தேதி"

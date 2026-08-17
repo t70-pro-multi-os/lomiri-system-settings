@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-14 13:17+0000\n"
+"POT-Creation-Date: 2026-08-17 14:28+0200\n"
 "PO-Revision-Date: 2024-07-15 08:09+0000\n"
 "Last-Translator: Ricky From Hong Kong <lamricky11@hotmail.com>\n"
 "Language-Team: Chinese (Traditional, Hong Kong) <https://hosted.weblate.org/"
@@ -20,12 +20,12 @@ msgstr ""
 "X-Generator: Weblate 5.7-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:42+0000\n"
 
-#: lomiri-system-settings.desktop.in:3 src/main.cpp:59
+#: lomiri-system-settings.desktop.in:2 src/main.cpp:59
 #: src/qml/MainWindow.qml:165
 msgid "System Settings"
 msgstr "系統設定"
 
-#: lomiri-system-settings.desktop.in:5
+#: lomiri-system-settings.desktop.in:4
 msgid "Preferences;Settings;"
 msgstr ""
 
@@ -1390,9 +1390,8 @@ msgstr ""
 
 #: plugins/notifications/PageComponent.qml:91
 #: plugins/notifications/PageComponent.qml:181
-#, fuzzy
-msgid "Applications:"
-msgstr "位置"
+msgid "Apps:"
+msgstr ""
 
 #: plugins/notifications/PageComponent.qml:113
 msgid ""
@@ -3719,6 +3718,10 @@ msgstr ""
 #: plugin-strings.generated.js:372
 msgid "hidden"
 msgstr ""
+
+#, fuzzy
+#~ msgid "Applications:"
+#~ msgstr "位置"
 
 #~ msgid "Time and Date"
 #~ msgstr "時間與日期"

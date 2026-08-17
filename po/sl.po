@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-14 13:17+0000\n"
+"POT-Creation-Date: 2026-08-17 14:28+0200\n"
 "PO-Revision-Date: 2025-06-28 18:47+0000\n"
 "Last-Translator: Capsia Tech <oyqddksr@emlhub.com>\n"
 "Language-Team: Slovenian <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -21,12 +21,12 @@ msgstr ""
 "X-Generator: Weblate 5.13-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 
-#: lomiri-system-settings.desktop.in:3 src/main.cpp:59
+#: lomiri-system-settings.desktop.in:2 src/main.cpp:59
 #: src/qml/MainWindow.qml:165
 msgid "System Settings"
 msgstr "Sistemske nastavitve"
 
-#: lomiri-system-settings.desktop.in:5
+#: lomiri-system-settings.desktop.in:4
 msgid "Preferences;Settings;"
 msgstr "Možnosti;Nastavitve;"
 
@@ -1463,9 +1463,8 @@ msgstr ""
 
 #: plugins/notifications/PageComponent.qml:91
 #: plugins/notifications/PageComponent.qml:181
-#, fuzzy
-msgid "Applications:"
-msgstr "velike začetnice"
+msgid "Apps:"
+msgstr ""
 
 #: plugins/notifications/PageComponent.qml:113
 #, fuzzy
@@ -3789,6 +3788,10 @@ msgstr "WiFi"
 #: plugin-strings.generated.js:372
 msgid "hidden"
 msgstr "skrito"
+
+#, fuzzy
+#~ msgid "Applications:"
+#~ msgstr "velike začetnice"
 
 #~ msgid "Time and Date"
 #~ msgstr "Ura in datum"
