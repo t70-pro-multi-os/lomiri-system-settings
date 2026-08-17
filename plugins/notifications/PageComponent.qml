@@ -88,7 +88,7 @@ ItemPage {
                 onClicked: pageStack.addPageToNextColumn(root, Qt.resolvedUrl("CellBroadcast.qml"));
             }
             SettingsItemTitle {
-                text: i18n.tr("Applications:")
+                text: i18n.tr("Apps:")
             }
 
             ListView {
@@ -178,7 +178,7 @@ ItemPage {
 
                     ListItem {
                         ListItemLayout {
-                            title.text: i18n.tr("Applications:")
+                            title.text: i18n.tr("Apps:")
                             title.color: theme.palette.normal.backgroundSecondaryText
                         }
                     }
