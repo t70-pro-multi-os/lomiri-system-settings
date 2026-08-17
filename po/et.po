@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-17 14:28+0200\n"
-"PO-Revision-Date: 2026-07-30 20:42+0000\n"
+"PO-Revision-Date: 2026-08-21 09:42+0000\n"
 "Last-Translator: Priit Jõerüüt <jrthwlate@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Estonian <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings/et/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.8.dev0\n"
+"X-Generator: Weblate 2026.9.dev0\n"
 
 #: lomiri-system-settings.desktop.in:2 src/main.cpp:59
 #: src/qml/MainWindow.qml:165
@@ -2576,11 +2576,10 @@ msgid "Gateway"
 msgstr "Lüüs"
 
 #: plugins/wifi/OtherNetwork.qml:116
-#, fuzzy, qt-format
-#| msgid "Connect"
+#, qt-format
 msgctxt "%1 will be filled with the SSID of the wifi network"
 msgid "Connect to %1"
-msgstr "Ühenda"
+msgstr "Ühenda võrguga: %1"
 
 #: plugins/wifi/OtherNetwork.qml:117
 msgid "Connect to Hidden Network"
