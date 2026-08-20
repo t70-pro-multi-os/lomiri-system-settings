@@ -9,7 +9,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-17 14:28+0200\n"
 "PO-Revision-Date: 2026-08-21 09:41+0000\n"
-"Last-Translator: Milan Korecky <milan.korecky@gmail.com>\n"
+"Last-Translator: Jozef Mlich <jmlich83@gmail.com>\n"
 "Language-Team: Czech <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings/cs/>\n"
 "Language: cs\n"
@@ -2316,7 +2316,7 @@ msgstr "Pomocí tlačítka \"+\" importujte nový zvuk"
 
 #: plugins/sound/SoundSelector.qml:294
 msgid "Choose from"
-msgstr "Vybrat z"
+msgstr "Vybrat partnera"
 
 #: plugins/time-date/ChooseTimeZone.qml:30
 msgid "Time zone"
