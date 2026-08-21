@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-17 14:28+0200\n"
-"PO-Revision-Date: 2026-08-21 11:10+0000\n"
+"PO-Revision-Date: 2026-08-22 15:23+0000\n"
 "Last-Translator: Alagirisamy Rengaraj <radhaalagirisamy@gmail.com>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings/ta/>\n"
@@ -1369,7 +1369,7 @@ msgstr "அதிர்வுகளுடன் அறிவிக்கும�
 #: plugins/notifications/PageComponent.qml:91
 #: plugins/notifications/PageComponent.qml:181
 msgid "Apps:"
-msgstr ""
+msgstr "செயலிகள்:"
 
 #: plugins/notifications/PageComponent.qml:113
 msgid ""
@@ -2339,7 +2339,7 @@ msgstr "பொருந்திய இடங்கள் காணவில�
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
 #: plugins/time-date/PageComponent.qml:32 plugin-strings.generated.js:316
 msgid "Date & Time"
-msgstr ""
+msgstr "நாளும் பொழுதும்"
 
 #: plugins/time-date/PageComponent.qml:71
 msgid "Set the time and date:"
