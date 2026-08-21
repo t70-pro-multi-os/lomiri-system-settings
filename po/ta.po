@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-17 14:28+0200\n"
-"PO-Revision-Date: 2026-08-14 12:52+0000\n"
+"PO-Revision-Date: 2026-08-21 11:10+0000\n"
 "Last-Translator: Alagirisamy Rengaraj <radhaalagirisamy@gmail.com>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings/ta/>\n"
@@ -2599,11 +2599,10 @@ msgid "Gateway"
 msgstr "நுழைவாயில்"
 
 #: plugins/wifi/OtherNetwork.qml:116
-#, fuzzy, qt-format
-#| msgid "Connect"
+#, qt-format
 msgctxt "%1 will be filled with the SSID of the wifi network"
 msgid "Connect to %1"
-msgstr "இணைக்கவும்"
+msgstr "%1 உடன் இணைக்கவும்"
 
 #: plugins/wifi/OtherNetwork.qml:117
 msgid "Connect to Hidden Network"
