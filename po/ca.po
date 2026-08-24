@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-17 14:28+0200\n"
-"PO-Revision-Date: 2026-07-04 19:01+0000\n"
+"PO-Revision-Date: 2026-08-25 08:27+0000\n"
 "Last-Translator: Walter Garcia-Fontes <walter.garcia@upf.edu>\n"
 "Language-Team: Catalan <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings/ca/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.7.1.dev0\n"
+"X-Generator: Weblate 2026.9.dev0\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
 #: lomiri-system-settings.desktop.in:2 src/main.cpp:59
@@ -1380,7 +1380,7 @@ msgstr "Aplicacions que notifiquen amb vibracions:"
 #: plugins/notifications/PageComponent.qml:91
 #: plugins/notifications/PageComponent.qml:181
 msgid "Apps:"
-msgstr ""
+msgstr "Apps:"
 
 #: plugins/notifications/PageComponent.qml:113
 msgid ""
@@ -2364,7 +2364,7 @@ msgstr "No hi ha cap lloc concordant"
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
 #: plugins/time-date/PageComponent.qml:32 plugin-strings.generated.js:316
 msgid "Date & Time"
-msgstr ""
+msgstr "Data i hora"
 
 #: plugins/time-date/PageComponent.qml:71
 msgid "Set the time and date:"
@@ -2626,11 +2626,10 @@ msgid "Gateway"
 msgstr "Passaport"
 
 #: plugins/wifi/OtherNetwork.qml:116
-#, fuzzy, qt-format
-#| msgid "Connect to Wi‑Fi"
+#, qt-format
 msgctxt "%1 will be filled with the SSID of the wifi network"
 msgid "Connect to %1"
-msgstr "Connecta't a la Wi-Fi"
+msgstr "Connecta a %1"
 
 #: plugins/wifi/OtherNetwork.qml:117
 msgid "Connect to Hidden Network"
