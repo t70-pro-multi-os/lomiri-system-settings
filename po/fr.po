@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-17 14:28+0200\n"
-"PO-Revision-Date: 2026-08-21 09:41+0000\n"
+"PO-Revision-Date: 2026-08-26 08:13+0000\n"
 "Last-Translator: libermax <libremax@protonmail.com>\n"
 "Language-Team: French <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings/fr/>\n"
@@ -1386,7 +1386,7 @@ msgstr "Applications qui signalent les notifications en vibrant :"
 #: plugins/notifications/PageComponent.qml:91
 #: plugins/notifications/PageComponent.qml:181
 msgid "Apps:"
-msgstr ""
+msgstr "Applications :"
 
 #: plugins/notifications/PageComponent.qml:113
 msgid ""
@@ -2373,7 +2373,7 @@ msgstr "Aucun lieu ne correspond"
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
 #: plugins/time-date/PageComponent.qml:32 plugin-strings.generated.js:316
 msgid "Date & Time"
-msgstr ""
+msgstr "Date et heure"
 
 #: plugins/time-date/PageComponent.qml:71
 msgid "Set the time and date:"
@@ -2635,11 +2635,10 @@ msgid "Gateway"
 msgstr "Passerelle"
 
 #: plugins/wifi/OtherNetwork.qml:116
-#, fuzzy, qt-format
-#| msgid "Connect to Wi‑Fi"
+#, qt-format
 msgctxt "%1 will be filled with the SSID of the wifi network"
 msgid "Connect to %1"
-msgstr "Connecter au Wi-Fi"
+msgstr "Connecter à %1"
 
 #: plugins/wifi/OtherNetwork.qml:117
 msgid "Connect to Hidden Network"
