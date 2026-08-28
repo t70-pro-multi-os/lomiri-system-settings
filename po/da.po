@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-17 14:28+0200\n"
-"PO-Revision-Date: 2026-08-28 08:13+0000\n"
+"PO-Revision-Date: 2026-08-28 22:13+0000\n"
 "Last-Translator: Lars Christensen <lars910@murena.io>\n"
 "Language-Team: Danish <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings/da/>\n"
@@ -72,10 +72,8 @@ msgstr "Beklager, denne licens kunne ikke vises."
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugins/about/PageComponent.qml:33 plugin-strings.generated.js:2
-#, fuzzy
-#| msgid "System"
 msgid "System information"
-msgstr "System"
+msgstr "Systemoplysninger"
 
 #: plugins/about/PageComponent.qml:118
 msgid "Serial"
@@ -83,7 +81,7 @@ msgstr "Serienummer"
 
 #: plugins/about/PageComponent.qml:126
 msgid "Press to show"
-msgstr ""
+msgstr "Tryk for at vise"
 
 # "othernetwork" -> "intet", men "phonelocking" -> "ingen".  Der bliver fejl uanset hvad
 #: plugins/about/PageComponent.qml:135 plugins/about/PageComponent.qml:136
@@ -100,21 +98,21 @@ msgstr "Ingen"
 
 #: plugins/about/PageComponent.qml:156
 msgid "Wi-Fi address"
-msgstr ""
+msgstr "Wi-Fi-adresse"
 
 #: plugins/about/PageComponent.qml:164
 msgid "Bluetooth address"
-msgstr ""
+msgstr "Bluetooth-adresse"
 
 #: plugins/about/PageComponent.qml:175 plugins/about/Storage.qml:31
 msgid "Storage"
-msgstr "Lager"
+msgstr "Lagerplads"
 
 #. TRANSLATORS: that's the free disk space, indicated in the most appropriate storage unit
 #: plugins/about/PageComponent.qml:177
 #, qt-format
 msgid "%1 free"
-msgstr ""
+msgstr "%1 ledig"
 
 #: plugins/about/PageComponent.qml:184
 msgid "Software:"
@@ -142,7 +140,7 @@ msgstr "Tjek efter opdateringer"
 
 #: plugins/about/PageComponent.qml:249
 msgid "Legal:"
-msgstr "Legalt:"
+msgstr "Juridisk:"
 
 #: plugins/about/PageComponent.qml:254 plugins/about/Software.qml:11
 msgid "Software licenses"
@@ -150,7 +148,7 @@ msgstr "Softwarelicenser"
 
 #: plugins/about/PageComponent.qml:261
 msgid "Regulatory info"
-msgstr "Regulationsinfo"
+msgstr "Lovgivningsmæssige oplysninger"
 
 #: plugins/about/PageComponent.qml:268
 msgid "Developer mode"
@@ -158,19 +156,15 @@ msgstr "Udviklertilstand"
 
 #: plugins/about/Storage.qml:43
 msgid "Scanning"
-msgstr ""
+msgstr "Scanner"
 
 #: plugins/about/Storage.qml:123
-#, fuzzy
-#| msgid "System Settings"
 msgid "System Reserved"
-msgstr "Systemindstillinger"
+msgstr "Reserveret til systemet"
 
 #: plugins/about/Storage.qml:124
-#, fuzzy
-#| msgid "Used by apps"
 msgid "Used by system"
-msgstr "Bruges af apps"
+msgstr "Brugt af systemet"
 
 #: plugins/about/Storage.qml:125
 msgid "Videos"
@@ -194,11 +188,11 @@ msgstr "Hentede filer"
 
 #: plugins/about/Storage.qml:130
 msgid "Waydroid"
-msgstr ""
+msgstr "Waydroid"
 
 #: plugins/about/Storage.qml:131
 msgid "Libertine"
-msgstr ""
+msgstr "Libertine"
 
 #: plugins/about/Storage.qml:132
 msgid "Other files"
@@ -227,7 +221,7 @@ msgstr "Efter størrelse"
 #: plugins/about/Storage.qml:274 plugins/battery/PageComponent.qml:103
 #: plugins/battery/PageComponent.qml:284
 msgid "N/A"
-msgstr "-"
+msgstr "Ikke tilgængelig"
 
 #: plugins/about/Version.qml:33
 msgid "OS Build Details"
@@ -235,7 +229,7 @@ msgstr "OS-build-detaljer"
 
 #: plugins/about/Version.qml:60
 msgid "OS update channel"
-msgstr ""
+msgstr "OS-opdateringskanal"
 
 #: plugins/about/Version.qml:67
 msgid "OS build number"
@@ -243,26 +237,25 @@ msgstr "OS-build-nummer"
 
 #: plugins/about/Version.qml:74
 msgid "Kernel"
-msgstr ""
+msgstr "Kerne"
 
 #: plugins/about/Version.qml:80
 msgid "Build ABI"
-msgstr ""
+msgstr "Build ABI"
 
 # aftrykspartition?
 #: plugins/about/Version.qml:86
-#, fuzzy
 msgid "UBports Image part"
-msgstr "Ubuntu-billedpart"
+msgstr "UBports-billeddel"
 
 #: plugins/about/Version.qml:94
 msgid "Ubuntu build description"
-msgstr "Ubuntu-build-beskrivelse"
+msgstr "Ubuntu-buildbeskrivelse"
 
 # aftrykspartition?
 #: plugins/about/Version.qml:100
 msgid "Device Image part"
-msgstr "Enhedsbilledpart"
+msgstr "Enhedsbilleddel"
 
 #: plugins/about/Version.qml:107
 msgid "Device build description"
@@ -275,7 +268,7 @@ msgstr "Tilpasningsbilledpart"
 
 #: plugins/about/click.cpp:134
 msgid "Unknown title"
-msgstr ""
+msgstr "Ukendt titel"
 
 #: plugins/background/Components/AddRemove.qml:43
 #: plugins/bluetooth/ConfirmPasskeyDialog.qml:49
@@ -293,85 +286,75 @@ msgstr ""
 #: plugins/security-privacy/SimPin.qml:317 plugins/time-date/TimePicker.qml:76
 #: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:915
 msgid "Cancel"
-msgstr "Annullér"
+msgstr "Annuller"
 
 #: plugins/background/Components/AddRemove.qml:54
 #: plugins/background/Components/AddRemove.qml:69
 msgid "No images selected"
-msgstr ""
+msgstr "Ingen billeder er valgt"
 
 #: plugins/background/Components/AddRemove.qml:72
 #, qt-format
 msgid "Remove %1 image"
 msgid_plural "Remove %1 images"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Fjern %1 billede"
+msgstr[1] "Fjern %1 billeder"
 
 #: plugins/background/Components/AddRemove.qml:87
 msgid "Add an image…"
-msgstr ""
+msgstr "Tilføj et billede…"
 
 #: plugins/background/Components/AddRemove.qml:97
 msgid "Remove images…"
-msgstr ""
+msgstr "Fjern billeder…"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugins/background/MainPage.qml:37 plugin-strings.generated.js:40
-#, fuzzy
-#| msgid "Background"
 msgid "Background & Appearance"
-msgstr "Baggrund"
+msgstr "Baggrund & Udseende"
 
 #: plugins/background/MainPage.qml:103
-#, fuzzy
-#| msgid "Reset all system settings"
 msgid "Global theme settings:"
-msgstr "Nulstil alle systemindstillinger"
+msgstr "Globale temaindstillinger:"
 
 #: plugins/background/MainPage.qml:107
-#, fuzzy
 msgid "Enable dark mode for the environment"
-msgstr "Kan detekteres"
+msgstr "Aktiver mørk tilstand for miljøet"
 
 #: plugins/background/MainPage.qml:118
-#, fuzzy
 msgid "Enable dark mode for apps"
-msgstr "Kan detekteres"
+msgstr "Aktiver mørk tilstand for apps"
 
 #: plugins/background/MainPage.qml:127
-#, fuzzy
 msgid ""
 "Note: You may have to restart the applications for the change to take effect."
-msgstr "Telefonen skal genstartes for at systemopdateringen kan installeres."
+msgstr ""
+"Bemærk: Du skal muligvis genstarte programmerne for at ændringen træder i "
+"kraft."
 
 #: plugins/background/MainPage.qml:133
 msgid "Visual effects:"
-msgstr ""
+msgstr "Visuelle effekter:"
 
 #: plugins/background/MainPage.qml:137
 msgid "Enable blur effects"
-msgstr ""
+msgstr "Aktiver sløringseffekter"
 
 #: plugins/background/MainPage.qml:146
-#, fuzzy
-#| msgid "background"
 msgid "Background image:"
-msgstr "baggrund"
+msgstr "Baggrundsbillede:"
 
 #: plugins/background/MainPage.qml:157
-#, fuzzy
-#| msgid "System"
 msgid "System art"
-msgstr "System"
+msgstr "Systemgrafik"
 
 #: plugins/background/MainPage.qml:171
 msgid "Custom"
 msgstr "Brugertilpasset"
 
 #: plugins/background/MainPage.qml:231
-#, fuzzy
 msgid "Choose application"
-msgstr "Vælg adgangsfrase"
+msgstr "Vælg program"
 
 #: plugins/background/Preview.qml:54
 msgid "Preview"
@@ -385,11 +368,11 @@ msgstr "Vælg"
 
 #: plugins/background/WallpaperGrid.qml:265
 msgid "Not possible"
-msgstr ""
+msgstr "Ikke muligt"
 
 #: plugins/background/WallpaperGrid.qml:267
 msgid "The currently active background image cannot be deleted!"
-msgstr ""
+msgstr "Det aktuelt aktive baggrundsbillede kan ikke slettes!"
 
 #: plugins/background/WallpaperGrid.qml:270
 #: plugins/brightness/WifiDisplaysAlert.qml:38
@@ -458,38 +441,38 @@ msgstr "Fuldt opladet"
 
 #: plugins/battery/PageComponent.qml:301
 msgid "Show battery percentage in indicator"
-msgstr ""
+msgstr "Vis batteriprocent i indikatoren"
 
 #: plugins/battery/PageComponent.qml:313
 msgid "Show charging information on lock screen"
-msgstr ""
+msgstr "Vis opladningsoplysninger på låseskærmen"
 
 #: plugins/battery/PageComponent.qml:317
 msgid "Ways to reduce battery use:"
-msgstr "Måder at reducere batteriforbrug på:"
+msgstr "Sådan reducerer du batteriforbruget:"
 
 #: plugins/battery/PageComponent.qml:321
 msgid "Display brightness"
-msgstr ""
+msgstr "Skærmens lysstyrke"
 
 #: plugins/battery/PageComponent.qml:346
 #: plugins/security-privacy/PhoneLocking.qml:115
 msgid "Lock when idle"
-msgstr "Lås når ledig"
+msgstr "Lås ved inaktivitet"
 
 #: plugins/battery/PageComponent.qml:346
 #: plugins/security-privacy/PhoneLocking.qml:116
 msgid "Sleep when idle"
-msgstr "Hvil når ledig"
+msgstr "Gå i dvale ved inaktivitet"
 
 #. TRANSLATORS: %1 is the number of seconds
 #: plugins/battery/PageComponent.qml:354
 #: plugins/security-privacy/PhoneLocking.qml:124
-#, fuzzy, qt-format
+#, qt-format
 msgid "After %1 second"
 msgid_plural "After %1 seconds"
-msgstr[0] "Efter %1 minut"
-msgstr[1] "Efter %1 minutter"
+msgstr[0] "Efter %1 sekund"
+msgstr[1] "Efter %1 sekunder"
 
 #. TRANSLATORS: %1 is the number of minutes
 #: plugins/battery/PageComponent.qml:358 plugins/battery/PageComponent.qml:366
@@ -507,9 +490,8 @@ msgstr[1] "Efter %1 minutter"
 
 #. TRANSLATORS: “Wi-Fi used for hotspot” is hidden.
 #: plugins/battery/PageComponent.qml:397
-#, fuzzy
 msgid "Wi-Fi used for hotspot"
-msgstr "Wi-Fi-adgangspunkt"
+msgstr "Wi-Fi brugt til hotspot"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
 #: plugins/battery/PageComponent.qml:397 plugins/wifi/PageComponent.qml:28
@@ -524,56 +506,51 @@ msgid "Bluetooth"
 msgstr "Bluetooth"
 
 #: plugins/battery/SleepValues.qml:68
-#, fuzzy
 msgid "Lock the device when it's not in use:"
-msgstr "Lås telefonen når den ikke er i brug:"
+msgstr "Lås enheden, når den ikke er i brug:"
 
 #: plugins/battery/SleepValues.qml:69
-#, fuzzy
 msgid "Put the device to sleep when it is not in use:"
-msgstr "Sæt telefonen i hviletilstand når den ikke er i brug:"
+msgstr "Sæt enheden i dvale, når den ikke er i brug:"
 
 #. TRANSLATORS: %1 is the number of seconds
 #: plugins/battery/SleepValues.qml:81
-#, fuzzy, qt-format
+#, qt-format
 msgid "After %1 seconds"
 msgid_plural "After %1 seconds"
-msgstr[0] "Efter %1 minut"
-msgstr[1] "Efter %1 minutter"
+msgstr[0] "Efter %1 sekunder"
+msgstr[1] "Efter %1 sekunder"
 
 #: plugins/battery/SleepValues.qml:133
-#, fuzzy
 msgid ""
 "Shorter times are more secure. Device won't lock during calls or video "
 "playback."
 msgstr ""
-"Kortere tider er mere sikre. Telefonen vil ikke låse under opkald eller "
+"Kortere tidsintervaller er mere sikre. Enheden låses ikke under opkald eller "
 "videoafspilning."
 
 #: plugins/battery/SleepValues.qml:133
-#, fuzzy
 msgid "Device won’t sleep during calls or video playback."
-msgstr "Telefonen vil ikke gå i hvile under opkald eller videoafspilning."
+msgstr "Enheden går ikke i dvale under opkald eller videoafspilning."
 
 #: plugins/bluetooth/AuthorizationRequestDialog.qml:26
-#, fuzzy
 msgid "Bluetooth Pairing Authorization Request"
-msgstr "Bluetooth-pardannelsesforespørgsel"
+msgstr "Anmodning om godkendelse af Bluetooth-parring"
 
 #. TRANSLATORS: %1 is the name of the bluetooth device which requires authorization
 #: plugins/bluetooth/AuthorizationRequestDialog.qml:34
 #, qt-format
 msgid ""
 "The device %1 wants to pair with this device. Do you want to allow this?"
-msgstr ""
+msgstr "Enheden %1 vil parre med denne enhed. Vil du tillade dette?"
 
 #: plugins/bluetooth/AuthorizationRequestDialog.qml:39
 msgid "Allow"
-msgstr ""
+msgstr "Tillad"
 
 #: plugins/bluetooth/AuthorizationRequestDialog.qml:46
 msgid "Refuse"
-msgstr ""
+msgstr "Afvis"
 
 #: plugins/bluetooth/ConfirmPasskeyDialog.qml:28
 #: plugins/bluetooth/DisplayPasskeyDialog.qml:26
@@ -581,13 +558,13 @@ msgstr ""
 #: plugins/bluetooth/ProvidePasskeyDialog.qml:28
 #: plugins/bluetooth/ProvidePinCodeDialog.qml:28
 msgid "Bluetooth Pairing Request"
-msgstr "Bluetooth-pardannelsesforespørgsel"
+msgstr "Anmodning om Bluetooth-parring"
 
 #. TRANSLATORS: %1 is the name of the bluetooth device being paired
 #: plugins/bluetooth/ConfirmPasskeyDialog.qml:37
 #, qt-format
 msgid "Please confirm that the PIN displayed on '%1' matches this one"
-msgstr "Bekræft venligst at PIN-koden som vises på \"%1\" er lig denne"
+msgstr "Bekræft, at den PIN-kode, der vises på »%1«, er den samme som denne"
 
 #: plugins/bluetooth/ConfirmPasskeyDialog.qml:57
 msgid "Confirm PIN"
@@ -599,19 +576,19 @@ msgstr "Bekræft PIN"
 #: plugins/brightness/WifiDisplays.qml:184 plugins/wifi/AccessPoint.qml:51
 #: plugins/wifi/StandardMenuItem.qml:31
 msgid "Connected"
-msgstr "Forbundet"
+msgstr "Tilsluttet"
 
 #: plugins/bluetooth/DevicePage.qml:38 plugins/bluetooth/PageComponent.qml:304
 msgid "Connecting…"
-msgstr ""
+msgstr "Opretter forbindelse…"
 
 #: plugins/bluetooth/DevicePage.qml:39
 msgid "Disconnecting…"
-msgstr ""
+msgstr "Afbryder forbindelsen…"
 
 #: plugins/bluetooth/DevicePage.qml:40 plugins/bluetooth/PageComponent.qml:336
 msgid "Disconnected"
-msgstr ""
+msgstr "Afbrudt"
 
 #: plugins/bluetooth/DevicePage.qml:41 plugins/wifi/Common.qml:96
 msgid "Unknown"
@@ -651,7 +628,7 @@ msgstr "Anden lyd"
 
 #: plugins/bluetooth/DevicePage.qml:56
 msgid "Joypad"
-msgstr "Joypad"
+msgstr "Spilcontroller"
 
 #: plugins/bluetooth/DevicePage.qml:57
 msgid "Keyboard"
@@ -659,7 +636,7 @@ msgstr "Tastatur"
 
 #: plugins/bluetooth/DevicePage.qml:58
 msgid "Tablet"
-msgstr "Tavle-pc"
+msgstr "Tablet"
 
 #: plugins/bluetooth/DevicePage.qml:59 plugins/mouse/Connected.qml:48
 msgid "Mouse"
@@ -676,7 +653,7 @@ msgstr "Kamera"
 
 #: plugins/bluetooth/DevicePage.qml:62
 msgid "Watch"
-msgstr ""
+msgstr "Ur"
 
 #: plugins/bluetooth/DevicePage.qml:63
 msgid "Other"
@@ -706,7 +683,7 @@ msgstr "Navn"
 
 #: plugins/bluetooth/DevicePage.qml:113
 msgid "Type"
-msgstr "Skriv"
+msgstr "Type"
 
 #: plugins/bluetooth/DevicePage.qml:124
 #: plugins/printing/printer-sub-pages/Status.qml:26
@@ -724,7 +701,7 @@ msgstr "Signalstyrke"
 
 #: plugins/bluetooth/DevicePage.qml:137
 msgid "Connect automatically when detected:"
-msgstr ""
+msgstr "Opret forbindelse automatisk, når den registreres:"
 
 #: plugins/bluetooth/DevicePage.qml:154
 msgid "Disconnect"
@@ -736,39 +713,34 @@ msgstr "Forbind"
 
 #: plugins/bluetooth/DevicePage.qml:176
 msgid "Forget this device"
-msgstr ""
+msgstr "Glem denne enhed"
 
 #. TRANSLATORS: %1 is the name of the bluetooth device being paired
 #: plugins/bluetooth/DisplayPasskeyDialog.qml:35
 #: plugins/bluetooth/DisplayPinCodeDialog.qml:34
 #, qt-format
 msgid "Please enter the following PIN on %1 and press “Enter” on the keyboard:"
-msgstr ""
+msgstr "Indtast følgende PIN-kode på %1, og tryk på »Enter« på tastaturet:"
 
 #: plugins/bluetooth/PageComponent.qml:275
 msgid "Discoverable"
-msgstr "Kan detekteres"
+msgstr "Synlig"
 
 #: plugins/bluetooth/PageComponent.qml:275
 msgid "Not discoverable"
-msgstr "Kan ikke detekteres"
+msgstr "Ikke synlig"
 
 #: plugins/bluetooth/PageComponent.qml:283
-#, fuzzy
-#| msgid "Connected devices:"
 msgid "Paired devices:"
-msgstr "Forbundne enheder:"
+msgstr "Parrede enheder:"
 
 #: plugins/bluetooth/PageComponent.qml:350
-#, fuzzy
-#| msgid "Connected devices:"
 msgid "Available devices:"
-msgstr "Forbundne enheder:"
+msgstr "Tilgængelige enheder:"
 
 #: plugins/bluetooth/PageComponent.qml:360
-#, fuzzy
 msgid "Searching…"
-msgstr "Søg"
+msgstr "Søger…"
 
 #: plugins/bluetooth/PageComponent.qml:393
 msgid "None detected"
