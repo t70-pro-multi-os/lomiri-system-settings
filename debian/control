@@ -80,7 +80,7 @@ Depends:
  liblomirisystemsettings1 (= ${binary:Version}),
  lomiri-indicator-network,
  lomiri-keyboard-data,
- lomiri-schemas (>= 0.1.10~),
+ lomiri-schemas (>= 0.1.12~),
  python3,
  python3-dbus,
  python3-gi,

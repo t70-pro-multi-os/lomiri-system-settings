@@ -22,10 +22,12 @@
 
 import QtQuick 2.12
 import Qt.labs.folderlistmodel 1.0
+import GSettings 1.0
 import SystemSettings 1.0
 import SystemSettings.ListItems 1.0 as SettingsListItems
 import Lomiri.Components 1.3
 import Lomiri.SystemSettings.SecurityPrivacy 1.0
+import Lomiri.SystemSettings.StorageAbout 1.0
 import Lomiri.SystemSettings.Usb 1.0
 
 ItemPage {
@@ -36,6 +38,11 @@ ItemPage {
 
     LomiriSecurityPrivacyPanel {
         id: securityPrivacy
+    }
+
+    GSettings {
+        id: lomiriSettings
+        schema.id: "com.lomiri.Shell"
     }
 
     onActiveChanged: devModeSwitch.checked = UsbConfig.adbEnabled
@@ -82,12 +89,22 @@ ItemPage {
             }
 
             SettingsListItems.Standard {
+                visible: UsbConfig.developerModeCapable
                 enabled: securityPrivacy.securityType !== LomiriSecurityPrivacyPanel.Swipe
                 text: i18n.tr("Developer Mode")
                 Switch {
                     id: devModeSwitch
                     checked: UsbConfig.adbEnabled
                     onClicked: UsbConfig.adbEnabled = checked
+                }
+            }
+
+            SettingsListItems.Standard {
+                visible: SystemInfo.supportsRebootToRecovery
+                text: i18n.tr("Show Restart to Recovery in the power dialog")
+                Switch {
+                    checked: lomiriSettings.enableRebootToRecovery === true
+                    onClicked: lomiriSettings.enableRebootToRecovery = checked
                 }
             }
 
