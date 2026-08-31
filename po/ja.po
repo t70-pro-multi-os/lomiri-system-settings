@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-17 14:28+0200\n"
-"PO-Revision-Date: 2026-05-27 11:44+0000\n"
-"Last-Translator: Hosted Weblate user 151872 <653989kou@gmail.com>\n"
+"PO-Revision-Date: 2026-09-01 18:01+0000\n"
+"Last-Translator: \"M.Sugahara\" <equaaqua@hotmail.com>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings/ja/>\n"
 "Language: ja\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.6.dev0\n"
+"X-Generator: Weblate 2026.9.dev0\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
 #: lomiri-system-settings.desktop.in:2 src/main.cpp:59
@@ -557,7 +557,7 @@ msgstr "PINを確認"
 #: plugins/brightness/WifiDisplays.qml:184 plugins/wifi/AccessPoint.qml:51
 #: plugins/wifi/StandardMenuItem.qml:31
 msgid "Connected"
-msgstr "接続済み"
+msgstr "接続しました"
 
 #: plugins/bluetooth/DevicePage.qml:38 plugins/bluetooth/PageComponent.qml:304
 msgid "Connecting…"
@@ -569,7 +569,7 @@ msgstr "切断しています…"
 
 #: plugins/bluetooth/DevicePage.qml:40 plugins/bluetooth/PageComponent.qml:336
 msgid "Disconnected"
-msgstr "未接続"
+msgstr "切断しました"
 
 #: plugins/bluetooth/DevicePage.qml:41 plugins/wifi/Common.qml:96
 msgid "Unknown"
@@ -801,7 +801,7 @@ msgstr "接続済みのディスプレイ："
 
 #: plugins/brightness/WifiDisplays.qml:140
 msgid "Connecting"
-msgstr "接続しています"
+msgstr "接続中"
 
 #: plugins/brightness/WifiDisplays.qml:158
 msgid "Use another display:"
