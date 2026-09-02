@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-17 14:28+0200\n"
-"PO-Revision-Date: 2026-08-21 09:42+0000\n"
+"PO-Revision-Date: 2026-09-06 12:14+0000\n"
 "Last-Translator: Priit Jõerüüt <jrthwlate@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Estonian <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings/et/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.9.dev0\n"
+"X-Generator: Weblate 2026.9.1.dev0\n"
 
 #: lomiri-system-settings.desktop.in:2 src/main.cpp:59
 #: src/qml/MainWindow.qml:165
@@ -1246,67 +1246,67 @@ msgstr "NFC / lähiväljaside"
 #: plugins/notifications/CellBroadcast.qml:47
 #: plugins/notifications/PageComponent.qml:80
 msgid "Emergency Broadcast"
-msgstr ""
+msgstr "Häireteade"
 
 #: plugins/notifications/CellBroadcast.qml:125
 msgid "Cell Broadcast is not available"
-msgstr ""
+msgstr "Mobiilsidepõhine välkteavitus pole saadaval"
 
 #: plugins/notifications/CellBroadcast.qml:157
 msgid "Cell Broadcast Enabled"
-msgstr ""
+msgstr "Mobiilsidepõhine välkteavitus on kasutusel"
 
 #: plugins/notifications/CellBroadcast.qml:157
 msgid "Cell Broadcast Disabled"
-msgstr ""
+msgstr "Mobiilsidepõhine välkteavitus pole kasutusel"
 
 #: plugins/notifications/CellBroadcast.qml:167
 msgid "Alerts:"
-msgstr ""
+msgstr "Häireteated:"
 
 #: plugins/notifications/CellBroadcast.qml:173
 msgid "Receive emergency notifications"
-msgstr ""
+msgstr "Luba vastu võtta häire- ja ohuteavitusi"
 
 #: plugins/notifications/CellBroadcast.qml:186
 msgid "Extreme threats"
-msgstr ""
+msgstr "Äärmuslik oht"
 
 #: plugins/notifications/CellBroadcast.qml:187
 msgid "Extreme threats to life and property"
-msgstr ""
+msgstr "Äärmuslik oht elule ja varale"
 
 #: plugins/notifications/CellBroadcast.qml:200
 msgid "Severe threats"
-msgstr ""
+msgstr "Tõsine oht"
 
 #: plugins/notifications/CellBroadcast.qml:201
 msgid "Severe threats to life and property"
-msgstr ""
+msgstr "Tõsine oht elule ja varale"
 
 #: plugins/notifications/CellBroadcast.qml:214
 msgid "AMBER Alerts"
-msgstr ""
+msgstr "AMBER-häireteated"
 
 #: plugins/notifications/CellBroadcast.qml:215
 msgid "Child abduction emergency bulletins"
-msgstr ""
+msgstr "Lasterööviga seotud häireteated"
 
 #: plugins/notifications/CellBroadcast.qml:228
 msgid "Public safety messages"
-msgstr ""
+msgstr "Avalikud ohuteated"
 
 #: plugins/notifications/CellBroadcast.qml:229
 msgid "Recommended actions to save life and property"
-msgstr ""
+msgstr "Soovitatud tegevused elu ja vara kaitseks"
 
 #: plugins/notifications/CellBroadcast.qml:242
 msgid "Tests"
-msgstr ""
+msgstr "Testid"
 
 #: plugins/notifications/CellBroadcast.qml:243
 msgid "Tests alerts"
-msgstr ""
+msgstr "Testhäired"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugins/notifications/ClickAppNotifications.qml:62
@@ -1370,7 +1370,7 @@ msgstr "Rakendused, mis teavitavad värinaga:"
 #: plugins/notifications/PageComponent.qml:91
 #: plugins/notifications/PageComponent.qml:181
 msgid "Apps:"
-msgstr ""
+msgstr "Rakendused:"
 
 #: plugins/notifications/PageComponent.qml:113
 msgid ""
@@ -1727,21 +1727,27 @@ msgid ""
 "Migration failed. Please make available space by removing old files and try "
 "again."
 msgstr ""
+"Kolimine ei õnnestunud. Palun lisa vaba andmeruumi (näoteks eemaldades vanad "
+"failid) ja proovi uuesti."
 
 #: plugins/security-privacy/Encryption.qml:65
 msgid ""
 "Disabling autologin failed. Please report this incident to the developers."
 msgstr ""
+"Automaatse sisselogimise väljalülitamine ei õnnestunud. Palun teata sellest "
+"juhtumist arendajatele."
 
 #: plugins/security-privacy/Encryption.qml:67
 msgid ""
 "Cleanup failed. This might indicate that migration has succeeded. Please "
 "reboot the device."
 msgstr ""
+"Andmete puhastamine ei õnnestunud. See võib tähendada, et kolimine on "
+"õnnestunud. Palun käivita nutiseade uuesti."
 
 #: plugins/security-privacy/Encryption.qml:69
 msgid "Ending phase failed. Please reboot the device manually."
-msgstr ""
+msgstr "Lõppfaas ei õnnestunud. Palun käivita nutiseade käsitsi."
 
 #: plugins/security-privacy/Encryption.qml:72 plugins/wifi/Common.qml:36
 msgid "Unknown error"
@@ -1772,24 +1778,32 @@ msgid ""
 "• Encryption protects against access to phone data when the phone is "
 "connected to a PC or other device."
 msgstr ""
+"• Krüptimine kaitseb telefoni andmeid juurdepääsu eest, kui telefon on "
+"ühendatud arvutiga või mõne muu seadmega."
 
 #: plugins/security-privacy/Encryption.qml:194
 msgid ""
 "• Encryption requires a PIN or passphrase to be set. Please set a PIN or "
 "passphrase before continuing."
 msgstr ""
+"• Krüptimine eeldab, et seadistatud on PIN-kood või salafraas. Ennejätkamist "
+"palun seadista PIN-kood või salafraas."
 
 #: plugins/security-privacy/Encryption.qml:201
 msgid ""
 "• This device generation doesn't support encryption and container "
 "technologies with user data access at the same time. "
 msgstr ""
+"• See nutiseadme põlvkond ei toeta krüptimist ja konteinerilahendusi, mis "
+"kasutavad samaaegset ligipääsu andmetele. "
 
 #: plugins/security-privacy/Encryption.qml:209
 msgid ""
 "• Data will be migrated to encrypted storage. The device needs some free "
 "space for this migration. "
 msgstr ""
+"• Andmed kolitakse krüptitud andmeruumi. Selle jaoks on nutiseadmes vajalik "
+"mingu maht vaba andmeruumi. "
 
 #: plugins/security-privacy/Encryption.qml:217
 msgid "Encrypt device"
@@ -1840,36 +1854,50 @@ msgid ""
 "Uses GPS to detect your rough location. When off, GPS turns off to save "
 "battery."
 msgstr ""
+"Kasutab GPS-i sinu ligikaudse asukoha tuvastamiseks. Kui funktsionaalsus on "
+"välja lülitatud, lülitatakse GPS aku säästmiseks välja."
 
 #: plugins/security-privacy/Location.qml:214
 msgid ""
 "Uses Wi-Fi and GPS to detect your rough location. Turning off location "
 "detection saves battery."
 msgstr ""
+"Kasutab WiFi-t ja GPS-i sinu ligikaudse asukoha tuvastamiseks. "
+"Asukohatuvastuse väljalülitamine säästab akut."
 
 #: plugins/security-privacy/Location.qml:216
 msgid ""
 "Uses Wi-Fi (currently off) and GPS to detect your rough location. Turning "
 "off location detection saves battery."
 msgstr ""
+"Kasutab WiFi-t (hetkel väljalülitatud) ja GPS-i sinu ligikaudse asukoha "
+"tuvastamiseks. Asukohatuvastuse väljalülitamine säästab akut."
 
 #: plugins/security-privacy/Location.qml:218
 msgid ""
 "Uses Wi-Fi, cell tower locations, and GPS to detect your rough location. "
 "Turning off location detection saves battery."
 msgstr ""
+"Kasutab WiFi-t, mobiilivõrgu jaamade asukohti ja GPS-i sinu ligikaudse "
+"asukoha tuvastamiseks. Asukohatuvastuse väljalülitamine säästab akut."
 
 #: plugins/security-privacy/Location.qml:220
 msgid ""
 "Uses Wi-Fi, cell tower locations (no current cellular connection), and GPS "
 "to detect your rough location. Turning off location detection saves battery."
 msgstr ""
+"Kasutab WiFi-t, mobiilside mastide asukohti (ilma aktiivse "
+"mobiilsideühenduseta) ja GPS-i, et määrata kindlaks sinu ligikaudne asukoht. "
+"Asukoha määramise väljalülitamine säästab akut."
 
 #: plugins/security-privacy/Location.qml:222
 msgid ""
 "Uses Wi-Fi (currently off), cell tower locations, and GPS to detect your "
 "rough location. Turning off location detection saves battery."
 msgstr ""
+"Kasutab WiFi-t (hetkel lülitatud välja), mobiilside mastide asukohti ja GPS-"
+"i, et määrata kindlaks sinu ligikaudne asukoht. Asukoha määramise "
+"väljalülitamine säästab akut."
 
 #: plugins/security-privacy/Location.qml:224
 msgid ""
@@ -1877,6 +1905,9 @@ msgid ""
 "connection), and GPS to detect your rough location. Turning off location "
 "detection saves battery."
 msgstr ""
+"Kasutab WiFi-t, mobiilside mastide asukohti (hetkel pole aktiivset "
+"mobiilsideühendust) ja GPS-i, et määrata kindlaks sinu ligikaudne asukoht. "
+"Asukoha määramise väljalülitamine säästab akut."
 
 #: plugins/security-privacy/Location.qml:231
 msgid "Let apps access this location:"
@@ -2316,7 +2347,7 @@ msgstr "Sellist kohta ei leidu"
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
 #: plugins/time-date/PageComponent.qml:32 plugin-strings.generated.js:316
 msgid "Date & Time"
-msgstr ""
+msgstr "Kuupäev ja kellaaeg"
 
 #: plugins/time-date/PageComponent.qml:71
 msgid "Set the time and date:"
