@@ -203,7 +203,7 @@ QDir Background::getCopiedSystemBackgroundFolder()
 
 QDir Background::getContentHubFolder()
 {
-    return QStandardPaths::writableLocation(QStandardPaths::DataLocation) + "/Pictures";
+    return QStandardPaths::writableLocation(QStandardPaths::AppDataLocation) + "/Pictures";
 }
 
 QStringList Background::systemArt()
