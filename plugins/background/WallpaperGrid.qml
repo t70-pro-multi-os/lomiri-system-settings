@@ -66,7 +66,7 @@ Column {
     }
 
     // if collapsed, reduce height to that of the header
-    height: state === "" ? childrenRect.height : header.height
+    height: state === "" ? implicitHeight : header.height
     clip: true
     visible: bgmodel.length > 0 || isCustom
     state: holdsCurrent ? "" : "collapsed"
