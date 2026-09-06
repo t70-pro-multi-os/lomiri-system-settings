@@ -201,7 +201,7 @@ bool ItemModelSortProxy::filterAcceptsRow(
     case ItemModel::KeywordRole:
         keywords = data.value<QStringList>();
 
-        foreach (const QString& s, keywords)
+        for (const QString &s : keywords)
             if (g_str_match_string (pattern, s.toStdString().c_str(), TRUE)) {
                 ret = true;
                 goto out;

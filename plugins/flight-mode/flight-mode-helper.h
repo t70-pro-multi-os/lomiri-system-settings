@@ -40,7 +40,7 @@ public:
 
     bool inFlightMode();
 
-signals:
+Q_SIGNALS:
     void inFlightModeChanged();
 
 private:

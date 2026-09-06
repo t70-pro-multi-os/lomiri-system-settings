@@ -125,14 +125,14 @@ void Background::updateCustomBackgrounds()
         // So scan the copied backgrounds.
         QFileInfoList copyList = getCopiedSystemBackgroundFolder().entryInfoList(QDir::Files | QDir::NoSymLinks);
         QDir systemDir = QDir(qgetenv("SNAP") + SYSTEM_BACKGROUND_DIR);
-        foreach (QFileInfo f, copyList) {
+        for (const QFileInfo &f : copyList) {
             if (!systemDir.exists(f.fileName()))
                 tmpList << f;
         }
     }
     if (!tmpList.isEmpty())
     {
-        foreach (QFileInfo f, tmpList)
+        for (const QFileInfo &f : tmpList)
             m_customBackgrounds.append(QUrl::fromLocalFile(f.absoluteFilePath()).toString());
     }
     Q_EMIT customBackgroundsChanged();
@@ -230,7 +230,7 @@ void Background::updateSystemArt()
     dir.setFilter(QDir::Files | QDir::NoSymLinks);
     dir.setSorting(QDir::Name);
     QFileInfoList tmpList = dir.entryInfoList();
-    foreach (QFileInfo f, tmpList)
+    for (const QFileInfo &f : tmpList)
     {
         QString absPath = f.absoluteFilePath();
 
