@@ -69,9 +69,9 @@ ItemPage {
         });
     }
 
-    RegExpValidator {
+    RegularExpressionValidator {
         id: passcodeValidator
-        regExp: /\d{4,}/
+        regularExpression: /\d{4,}/
     }
 
     Component {

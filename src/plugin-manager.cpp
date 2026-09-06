@@ -194,9 +194,9 @@ void PluginManager::setFilter(const QString &filter)
     while (it.hasNext()) {
         it.next();
         if (filter.isEmpty())
-            it.value()->setFilterRegExp("");
+            it.value()->setFilterRegularExpression("");
         else
-            it.value()->setFilterRegExp(filter);
+            it.value()->setFilterRegularExpression(filter);
     }
     m_filter = filter;
     Q_EMIT (filterChanged());
