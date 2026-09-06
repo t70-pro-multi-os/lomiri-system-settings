@@ -189,9 +189,9 @@ MainView {
                     id: searchField
                     objectName: "searchField"
                     anchors {
-                        left: parent.left
-                        right: parent.right
-                        verticalCenter: parent.verticalCenter
+                        left: parent ? parent.left : undefined
+                        right: parent ? parent.right : undefined
+                        verticalCenter: parent ? parent.verticalCenter : undefined
                     }
                     inputMethodHints: Qt.ImhNoPredictiveText
                     onDisplayTextChanged: pluginManager.filter = displayText
