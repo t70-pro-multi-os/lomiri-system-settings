@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-17 14:28+0200\n"
-"PO-Revision-Date: 2022-12-21 08:47+0000\n"
-"Last-Translator: Denham McLaren <denhamrock@gmail.com>\n"
+"PO-Revision-Date: 2026-09-07 15:16+0000\n"
+"Last-Translator: Bean Bag <monsterbag293@gmail.com>\n"
 "Language-Team: English (Australia) <https://hosted.weblate.org/projects/"
 "lomiri/lomiri-system-settings/en_AU/>\n"
 "Language: en_AU\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.15.1-dev\n"
+"X-Generator: Weblate 2026.9.1.dev0\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:42+0000\n"
 
 #: lomiri-system-settings.desktop.in:2 src/main.cpp:59
@@ -63,10 +63,8 @@ msgstr "Sorry, this license could not be displayed."
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugins/about/PageComponent.qml:33 plugin-strings.generated.js:2
-#, fuzzy
-#| msgid "System"
 msgid "System information"
-msgstr "System"
+msgstr "System information"
 
 #: plugins/about/PageComponent.qml:118
 msgid "Serial"
@@ -74,7 +72,7 @@ msgstr "Serial"
 
 #: plugins/about/PageComponent.qml:126
 msgid "Press to show"
-msgstr ""
+msgstr "Press to show"
 
 #: plugins/about/PageComponent.qml:135 plugins/about/PageComponent.qml:136
 #: plugins/about/PageComponent.qml:147 plugins/bluetooth/DevicePage.qml:73
@@ -151,16 +149,12 @@ msgid "Scanning"
 msgstr "Scanning"
 
 #: plugins/about/Storage.qml:123
-#, fuzzy
-#| msgid "System Settings"
 msgid "System Reserved"
-msgstr "System Settings"
+msgstr "System Reserved"
 
 #: plugins/about/Storage.qml:124
-#, fuzzy
-#| msgid "Used by apps"
 msgid "Used by system"
-msgstr "Used by apps"
+msgstr "Used by system"
 
 #: plugins/about/Storage.qml:125
 msgid "Videos"
@@ -176,19 +170,19 @@ msgstr "Pictures"
 
 #: plugins/about/Storage.qml:128
 msgid "Documents"
-msgstr ""
+msgstr "Documents"
 
 #: plugins/about/Storage.qml:129
 msgid "Downloads"
-msgstr ""
+msgstr "Downloads"
 
 #: plugins/about/Storage.qml:130
 msgid "Waydroid"
-msgstr ""
+msgstr "Waydroid"
 
 #: plugins/about/Storage.qml:131
 msgid "Libertine"
-msgstr ""
+msgstr "Libertine"
 
 #: plugins/about/Storage.qml:132
 msgid "Other files"
@@ -225,7 +219,7 @@ msgstr "OS Build Details"
 
 #: plugins/about/Version.qml:60
 msgid "OS update channel"
-msgstr ""
+msgstr "OS update channel"
 
 #: plugins/about/Version.qml:67
 msgid "OS build number"
@@ -233,11 +227,11 @@ msgstr "OS build number"
 
 #: plugins/about/Version.qml:74
 msgid "Kernel"
-msgstr ""
+msgstr "Kernel"
 
 #: plugins/about/Version.qml:80
 msgid "Build ABI"
-msgstr ""
+msgstr "Build ABI"
 
 #: plugins/about/Version.qml:86
 msgid "UBports Image part"
@@ -303,65 +297,50 @@ msgstr "Remove images…"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugins/background/MainPage.qml:37 plugin-strings.generated.js:40
-#, fuzzy
-#| msgid "Background"
 msgid "Background & Appearance"
-msgstr "Background"
+msgstr "Background & Appearance"
 
 #: plugins/background/MainPage.qml:103
-#, fuzzy
-#| msgid "Reset all system settings"
 msgid "Global theme settings:"
-msgstr "Reset all system settings"
+msgstr "Global theme settings:"
 
 #: plugins/background/MainPage.qml:107
-#, fuzzy
-#| msgid "Enabled"
 msgid "Enable dark mode for the environment"
-msgstr "Enabled"
+msgstr "Enabled dark mode for the environment"
 
 #: plugins/background/MainPage.qml:118
-#, fuzzy
-#| msgid "Enabled"
 msgid "Enable dark mode for apps"
-msgstr "Enabled"
+msgstr "Enable dark mode for apps"
 
 #: plugins/background/MainPage.qml:127
-#, fuzzy
-#| msgid "The device needs to restart for changes to take effect."
 msgid ""
 "Note: You may have to restart the applications for the change to take effect."
-msgstr "The device needs to restart for changes to take effect."
+msgstr ""
+"Note: You may have to restart the applications for the change to take effect."
 
 #: plugins/background/MainPage.qml:133
 msgid "Visual effects:"
-msgstr ""
+msgstr "Visual effects:"
 
 #: plugins/background/MainPage.qml:137
 msgid "Enable blur effects"
-msgstr ""
+msgstr "Enable blur effects"
 
 #: plugins/background/MainPage.qml:146
-#, fuzzy
-#| msgid "background"
 msgid "Background image:"
-msgstr "background"
+msgstr "Background image:"
 
 #: plugins/background/MainPage.qml:157
-#, fuzzy
-#| msgid "System"
 msgid "System art"
-msgstr "System"
+msgstr "System art"
 
 #: plugins/background/MainPage.qml:171
 msgid "Custom"
 msgstr "Custom"
 
 #: plugins/background/MainPage.qml:231
-#, fuzzy
-#| msgid "Choose a connection"
 msgid "Choose application"
-msgstr "Choose a connection"
+msgstr "Choose application"
 
 #: plugins/background/Preview.qml:54
 msgid "Preview"
@@ -375,11 +354,11 @@ msgstr "Set"
 
 #: plugins/background/WallpaperGrid.qml:265
 msgid "Not possible"
-msgstr ""
+msgstr "Not possible"
 
 #: plugins/background/WallpaperGrid.qml:267
 msgid "The currently active background image cannot be deleted!"
-msgstr ""
+msgstr "The currently active background image cannot be deleted!"
 
 #: plugins/background/WallpaperGrid.qml:270
 #: plugins/brightness/WifiDisplaysAlert.qml:38
@@ -448,11 +427,11 @@ msgstr "Fully charged"
 
 #: plugins/battery/PageComponent.qml:301
 msgid "Show battery percentage in indicator"
-msgstr ""
+msgstr "Show battery percentage in indicator"
 
 #: plugins/battery/PageComponent.qml:313
 msgid "Show charging information on lock screen"
-msgstr ""
+msgstr "Show charging information on lock screen"
 
 #: plugins/battery/PageComponent.qml:317
 msgid "Ways to reduce battery use:"
@@ -740,16 +719,12 @@ msgid "Not discoverable"
 msgstr "Not discoverable"
 
 #: plugins/bluetooth/PageComponent.qml:283
-#, fuzzy
-#| msgid "Connected devices:"
 msgid "Paired devices:"
-msgstr "Connected devices:"
+msgstr "Paired devices:"
 
 #: plugins/bluetooth/PageComponent.qml:350
-#, fuzzy
-#| msgid "Connected devices:"
 msgid "Available devices:"
-msgstr "Connected devices:"
+msgstr "Available devices:"
 
 #: plugins/bluetooth/PageComponent.qml:360
 msgid "Searching…"
@@ -783,10 +758,8 @@ msgid "Brightness"
 msgstr "Brightness"
 
 #: plugins/brightness/PageComponent.qml:88
-#, fuzzy
-#| msgid "Display brightness"
 msgid "Display brightness:"
-msgstr "Display brightness"
+msgstr "Display brightness:"
 
 #: plugins/brightness/PageComponent.qml:126
 msgid "Adjust automatically"
@@ -797,10 +770,8 @@ msgid "Brightens and dims the display to suit the surroundings."
 msgstr "Brightens and dims the display to suit the surroundings."
 
 #: plugins/brightness/PageComponent.qml:148
-#, fuzzy
-#| msgid "display"
 msgid "Display:"
-msgstr "display"
+msgstr "Display:"
 
 #: plugins/brightness/PageComponent.qml:154
 msgid "External display"
@@ -861,51 +832,46 @@ msgid "Example"
 msgstr "Example"
 
 #: plugins/example/PageComponent.qml:37
-#, fuzzy
-#| msgid "Example"
 msgid "Example Text"
-msgstr "Example"
+msgstr "Example Text"
 
 #. TRANSLATORS: This is a keyword or name for the gestures plugin which is used while searching
 #: plugins/gestures/PageComponent.qml:29 plugin-strings.generated.js:132
-#, fuzzy
-#| msgid "Pictures"
 msgid "Gestures"
-msgstr "Pictures"
+msgstr "Gestures"
 
 #: plugins/gestures/PageComponent.qml:58
-#, fuzzy
-#| msgid "Tap to click"
 msgid "Tap to wake"
-msgstr "Tap to click"
+msgstr "Tap to wake"
 
 #: plugins/gestures/PageComponent.qml:78
 msgid "Double-tap anywhere on the screen to wake device."
-msgstr ""
+msgstr "Double-tap anywhere on the screen to wake device."
 
 #: plugins/gestures/PageComponent.qml:92
 msgid "Edge drag areas width:"
-msgstr ""
+msgstr "Edge drag areas width:"
 
 #: plugins/gestures/PageComponent.qml:106
-#, fuzzy, qt-format
-#| msgid "Current layouts:"
+#, qt-format
 msgid "Current value: %1"
-msgstr "Current layouts:"
+msgstr "Current value: %1"
 
 #: plugins/gestures/PageComponent.qml:152
 msgid ""
 "With a higher value, the swipe area at the edges to trigger an action is "
 "wider. The default value is 2."
 msgstr ""
+"With a higher value, the swipe area at the edges to trigger an action is "
+"wider. The default value is 2."
 
 #: plugins/gestures/PageComponent.qml:162
 msgid "Screenshot editor"
-msgstr ""
+msgstr "Screenshot editor"
 
 #: plugins/gestures/PageComponent.qml:181
 msgid "Allow editing screenshots when pressing Vol+ & Vol-."
-msgstr ""
+msgstr "Allow editing screenshots when pressing Vol+ & Vol-."
 
 #: plugins/hotspot/HotspotSetup.qml:61
 msgid "Change Hotspot Setup"
@@ -924,10 +890,8 @@ msgid "Choose a name"
 msgstr "Choose a name"
 
 #: plugins/hotspot/HotspotSetup.qml:166
-#, fuzzy
-#| msgid "Require a password (recommended):"
 msgid "Require a password (recommended)"
-msgstr "Require a password (recommended):"
+msgstr "Require a password (recommended)"
 
 #: plugins/hotspot/HotspotSetup.qml:197 plugins/wifi/NetworkDetails.qml:87
 #: plugins/wifi/NetworkDetailsBrief.qml:76 plugins/wifi/OtherNetwork.qml:847
@@ -1110,7 +1074,7 @@ msgstr "Inserts a period when you tap Space twice."
 
 #: plugins/language/PageComponent.qml:298
 msgid "Key magnifier"
-msgstr ""
+msgstr "Key magnifier"
 
 #: plugins/language/PageComponent.qml:309 plugins/sound/PageComponent.qml:330
 msgid "Keyboard sound"
@@ -1150,22 +1114,20 @@ msgstr "All languages available:"
 
 #. TRANSLATORS: This is a keyword or name for the launcher plugin which is used while searching
 #: plugins/launcher/PageComponent.qml:32 plugin-strings.generated.js:170
-#, fuzzy
-#| msgid "Reset Launcher"
 msgid "Desktop & Launcher"
-msgstr "Reset Launcher"
+msgstr "Desktop & Launcher"
 
 #: plugins/launcher/PageComponent.qml:67
 msgid "On desktop mode:"
-msgstr ""
+msgstr "On desktop mode:"
 
 #: plugins/launcher/PageComponent.qml:75
 msgid "Enable workspaces"
-msgstr ""
+msgstr "Enable workspaces"
 
 #: plugins/launcher/PageComponent.qml:76
 msgid "Support for multiple virtual workspaces"
-msgstr ""
+msgstr "Support for multiple virtual workspaces"
 
 #: plugins/launcher/PageComponent.qml:90
 msgid "Always show the launcher"
@@ -1275,79 +1237,73 @@ msgstr "Double-clicked"
 #: plugins/nfc/PageComponent.qml:29 plugins/nfc/PageComponent.qml:47
 #: plugin-strings.generated.js:190
 msgid "NFC"
-msgstr ""
+msgstr "NFC"
 
 #: plugins/notifications/CellBroadcast.qml:30
 #: plugins/notifications/CellBroadcast.qml:47
 #: plugins/notifications/PageComponent.qml:80
 msgid "Emergency Broadcast"
-msgstr ""
+msgstr "Emergency Broadcast"
 
 #: plugins/notifications/CellBroadcast.qml:125
-#, fuzzy
-#| msgid "The supplicant is now available"
 msgid "Cell Broadcast is not available"
-msgstr "The supplicant is now available"
+msgstr "Cell Broadcast is not available"
 
 #: plugins/notifications/CellBroadcast.qml:157
 msgid "Cell Broadcast Enabled"
-msgstr ""
+msgstr "Cell Broadcast Enabled"
 
 #: plugins/notifications/CellBroadcast.qml:157
 msgid "Cell Broadcast Disabled"
-msgstr ""
+msgstr "Cell Broadcast Disabled"
 
 #: plugins/notifications/CellBroadcast.qml:167
-#, fuzzy
-#| msgid "alerts"
 msgid "Alerts:"
-msgstr "alerts"
+msgstr "Alerts:"
 
 #: plugins/notifications/CellBroadcast.qml:173
 msgid "Receive emergency notifications"
-msgstr ""
+msgstr "Receive emergency notifications"
 
 #: plugins/notifications/CellBroadcast.qml:186
 msgid "Extreme threats"
-msgstr ""
+msgstr "Extreme threats"
 
 #: plugins/notifications/CellBroadcast.qml:187
 msgid "Extreme threats to life and property"
-msgstr ""
+msgstr "Extreme threats to life and property"
 
 #: plugins/notifications/CellBroadcast.qml:200
 msgid "Severe threats"
-msgstr ""
+msgstr "Severe threats"
 
 #: plugins/notifications/CellBroadcast.qml:201
 msgid "Severe threats to life and property"
-msgstr ""
+msgstr "Severe threats to life and property"
 
 #: plugins/notifications/CellBroadcast.qml:214
 msgid "AMBER Alerts"
-msgstr ""
+msgstr "AMBER Alerts"
 
 #: plugins/notifications/CellBroadcast.qml:215
 msgid "Child abduction emergency bulletins"
-msgstr ""
+msgstr "Child abduction emergency bulletins"
 
 #: plugins/notifications/CellBroadcast.qml:228
 msgid "Public safety messages"
-msgstr ""
+msgstr "Public safety messages"
 
 #: plugins/notifications/CellBroadcast.qml:229
 msgid "Recommended actions to save life and property"
-msgstr ""
+msgstr "Recommended actions to save life and property"
 
 #: plugins/notifications/CellBroadcast.qml:242
 msgid "Tests"
-msgstr ""
+msgstr "Tests"
 
 #: plugins/notifications/CellBroadcast.qml:243
-#, fuzzy
-#| msgid "alerts"
 msgid "Tests alerts"
-msgstr "alerts"
+msgstr "Tests alerts"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugins/notifications/ClickAppNotifications.qml:62
@@ -1411,7 +1367,7 @@ msgstr "Apps that notify with vibrations:"
 #: plugins/notifications/PageComponent.qml:91
 #: plugins/notifications/PageComponent.qml:181
 msgid "Apps:"
-msgstr ""
+msgstr "Apps:"
 
 #: plugins/notifications/PageComponent.qml:113
 msgid ""
@@ -1739,7 +1695,7 @@ msgstr "Online Accounts…"
 #: plugins/security-privacy/Encryption.qml:33
 #: plugins/security-privacy/PageComponent.qml:161
 msgid "Encryption (Experimental)"
-msgstr ""
+msgstr "Encryption (Experimental)"
 
 #: plugins/security-privacy/Encryption.qml:33
 #: plugins/security-privacy/Encryption.qml:98
@@ -1749,38 +1705,45 @@ msgstr "Encryption"
 
 #: plugins/security-privacy/Encryption.qml:57
 msgid "Setup failed, please try again later."
-msgstr ""
+msgstr "Setup failed, please try again later."
 
 #: plugins/security-privacy/Encryption.qml:59
 msgid ""
 "Storage is low. Please make available space by removing unnecessary files "
 "and try again."
 msgstr ""
+"Storage is low. Please make available space by removing unnecessary files "
+"and try again."
 
 #: plugins/security-privacy/Encryption.qml:61
 msgid "Encryption failed. Please try again later."
-msgstr ""
+msgstr "Encryption failed. Please try again later."
 
 #: plugins/security-privacy/Encryption.qml:63
 msgid ""
 "Migration failed. Please make available space by removing old files and try "
 "again."
 msgstr ""
+"Migration failed. Please make available space by removing old files and try "
+"again."
 
 #: plugins/security-privacy/Encryption.qml:65
 msgid ""
 "Disabling autologin failed. Please report this incident to the developers."
 msgstr ""
+"Disabling autologin failed. Please report this incident to the developers."
 
 #: plugins/security-privacy/Encryption.qml:67
 msgid ""
 "Cleanup failed. This might indicate that migration has succeeded. Please "
 "reboot the device."
 msgstr ""
+"Cleanup failed. This might indicate that migration has succeeded. Please "
+"reboot the device."
 
 #: plugins/security-privacy/Encryption.qml:69
 msgid "Ending phase failed. Please reboot the device manually."
-msgstr ""
+msgstr "Ending phase failed. Please reboot the device manually."
 
 #: plugins/security-privacy/Encryption.qml:72 plugins/wifi/Common.qml:36
 msgid "Unknown error"
@@ -1788,67 +1751,63 @@ msgstr "Unknown error"
 
 #: plugins/security-privacy/Encryption.qml:82
 msgid "Error"
-msgstr ""
+msgstr "Error"
 
 #: plugins/security-privacy/Encryption.qml:99
 msgid "Encrypting device, please don't close this window."
-msgstr ""
+msgstr "Encrypting device, please don't close this window."
 
 #: plugins/security-privacy/Encryption.qml:100
 msgid "Please enter your PIN or password to continue"
-msgstr ""
+msgstr "Please enter your PIN or password to continue"
 
 #: plugins/security-privacy/Encryption.qml:124
-#, fuzzy
-#| msgid "Show password"
 msgid "PIN or password"
-msgstr "Show password"
+msgstr "PIN or password"
 
 #: plugins/security-privacy/Encryption.qml:182
 msgid "About encryption on your device:"
-msgstr ""
+msgstr "About encryption on your device:"
 
 #: plugins/security-privacy/Encryption.qml:187
-#, fuzzy
-#| msgid ""
-#| "Encryption protects against access to phone data when the phone is "
-#| "connected to a PC or other device."
 msgid ""
 "• Encryption protects against access to phone data when the phone is "
 "connected to a PC or other device."
 msgstr ""
-"Encryption protects against access to phone data when the phone is connected "
-"to a PC or other device."
+"• Encryption protects against access to phone data when the phone is "
+"connected to a PC or other device."
 
 #: plugins/security-privacy/Encryption.qml:194
 msgid ""
 "• Encryption requires a PIN or passphrase to be set. Please set a PIN or "
 "passphrase before continuing."
 msgstr ""
+"• Encryption requires a PIN or passphrase to be set. Please set a PIN or "
+"passphrase before continuing."
 
 #: plugins/security-privacy/Encryption.qml:201
 msgid ""
 "• This device generation doesn't support encryption and container "
 "technologies with user data access at the same time. "
 msgstr ""
+"• This device generation doesn't support encryption and container "
+"technologies with user data access at the same time. "
 
 #: plugins/security-privacy/Encryption.qml:209
 msgid ""
 "• Data will be migrated to encrypted storage. The device needs some free "
 "space for this migration. "
 msgstr ""
+"• Data will be migrated to encrypted storage. The device needs some free "
+"space for this migration. "
 
 #: plugins/security-privacy/Encryption.qml:217
-#, fuzzy
-#| msgid "Encryption"
 msgid "Encrypt device"
-msgstr "Encryption"
+msgstr "Encrypt device"
 
 #: plugins/security-privacy/Encryption.qml:231
-#, fuzzy
-#| msgid "Encryption"
 msgid "Encryption is enabled."
-msgstr "Encryption"
+msgstr "Encryption is enabled."
 
 #: plugins/security-privacy/Location.qml:96
 msgid "Let the device detect your location:"
@@ -1893,78 +1852,52 @@ msgstr ""
 "battery."
 
 #: plugins/security-privacy/Location.qml:214
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi and GPS to detect your rough location. Turning off location "
-#| "detection saves battery."
 msgid ""
 "Uses Wi-Fi and GPS to detect your rough location. Turning off location "
 "detection saves battery."
 msgstr ""
-"Uses WiFi and GPS to detect your rough location. Turning off location "
+"Uses Wi-Fi and GPS to detect your rough location. Turning off location "
 "detection saves battery."
 
 #: plugins/security-privacy/Location.qml:216
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi (currently off) and GPS to detect your rough location. Turning "
-#| "off location detection saves battery."
 msgid ""
 "Uses Wi-Fi (currently off) and GPS to detect your rough location. Turning "
 "off location detection saves battery."
 msgstr ""
-"Uses WiFi (currently off) and GPS to detect your rough location. Turning off "
-"location detection saves battery."
+"Uses Wi-Fi (currently off) and GPS to detect your rough location. Turning "
+"off location detection saves battery."
 
 #: plugins/security-privacy/Location.qml:218
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi, cell tower locations, and GPS to detect your rough location. "
-#| "Turning off location detection saves battery."
 msgid ""
 "Uses Wi-Fi, cell tower locations, and GPS to detect your rough location. "
 "Turning off location detection saves battery."
 msgstr ""
-"Uses WiFi, mobile tower locations, and GPS to detect your rough location. "
+"Uses Wi-Fi, cell tower locations, and GPS to detect your rough location. "
 "Turning off location detection saves battery."
 
 #: plugins/security-privacy/Location.qml:220
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi, cell tower locations (no current cellular connection), and GPS "
-#| "to detect your rough location. Turning off location detection saves "
-#| "battery."
 msgid ""
 "Uses Wi-Fi, cell tower locations (no current cellular connection), and GPS "
 "to detect your rough location. Turning off location detection saves battery."
 msgstr ""
-"Uses WiFi, mobile tower locations (no current mobile connection), and GPS to "
-"detect your rough location. Turning off location detection saves battery."
+"Uses Wi-Fi, cell tower locations (no current cellular connection), and GPS "
+"to detect your rough location. Turning off location detection saves battery."
 
 #: plugins/security-privacy/Location.qml:222
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi (currently off), cell tower locations, and GPS to detect your "
-#| "rough location. Turning off location detection saves battery."
 msgid ""
 "Uses Wi-Fi (currently off), cell tower locations, and GPS to detect your "
 "rough location. Turning off location detection saves battery."
 msgstr ""
-"Uses WiFi (currently off), mobile tower locations, and GPS to detect your "
+"Uses Wi-Fi (currently off), cell tower locations, and GPS to detect your "
 "rough location. Turning off location detection saves battery."
 
 #: plugins/security-privacy/Location.qml:224
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi (currently off), cell tower locations (no current cellular "
-#| "connection), and GPS to detect your rough location. Turning off location "
-#| "detection saves battery."
 msgid ""
 "Uses Wi-Fi (currently off), cell tower locations (no current cellular "
 "connection), and GPS to detect your rough location. Turning off location "
 "detection saves battery."
 msgstr ""
-"Uses WiFi (currently off), mobile tower locations (no current mobile "
+"Uses Wi-Fi (currently off), cell tower locations (no current cellular "
 "connection), and GPS to detect your rough location. Turning off location "
 "detection saves battery."
 
@@ -2037,22 +1970,22 @@ msgstr "Unset"
 #: plugins/security-privacy/LockSecurity.qml:432
 #: plugins/security-privacy/PincodePrompts.qml:55
 msgid "Keyboard prompt"
-msgstr ""
+msgstr "Keyboard prompt"
 
 #: plugins/security-privacy/LockSecurity.qml:432
 #: plugins/security-privacy/PincodePrompts.qml:55
 msgid "Default keyboard input"
-msgstr ""
+msgstr "Default keyboard input"
 
 #: plugins/security-privacy/LockSecurity.qml:433
 #: plugins/security-privacy/PincodePrompts.qml:56
 msgid "Circle pattern"
-msgstr ""
+msgstr "Circle pattern"
 
 #: plugins/security-privacy/LockSecurity.qml:433
 #: plugins/security-privacy/PincodePrompts.qml:56
 msgid "Click or swipe on digits to unlock"
-msgstr ""
+msgstr "Click or swipe on digits to unlock"
 
 #: plugins/security-privacy/LockSecurity.qml:456
 #: plugins/security-privacy/PhoneLocking.qml:66
@@ -2064,21 +1997,17 @@ msgid "Swipe (no security)"
 msgstr "Swipe (no security)"
 
 #: plugins/security-privacy/LockSecurity.qml:466
-#, fuzzy
-#| msgid "Passcode"
 msgid "Passcode..."
-msgstr "Passcode"
+msgstr "Passcode..."
 
 #: plugins/security-privacy/LockSecurity.qml:467
-#, fuzzy
-#| msgid "Passphrase"
 msgid "Passphrase..."
-msgstr "Passphrase"
+msgstr "Passphrase..."
 
 #: plugins/security-privacy/LockSecurity.qml:524
 #: plugins/security-privacy/PincodePrompts.qml:78
 msgid "Select pin code prompt:"
-msgstr ""
+msgstr "Select pin code prompt:"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugins/security-privacy/PageComponent.qml:39
@@ -2143,37 +2072,31 @@ msgstr "Fingerprint"
 
 #: plugins/security-privacy/PhoneLocking.qml:107
 msgid "Fingerprint can only be used with passcode or password unlock method"
-msgstr ""
+msgstr "Fingerprint can only be used with passcode or password unlock method"
 
 #: plugins/security-privacy/PhoneLocking.qml:152
 msgid "Sleep locks immediately"
 msgstr "Sleep locks immediately"
 
 #: plugins/security-privacy/PhoneLocking.qml:158
-#, fuzzy
-#| msgid "When locked, allow:"
 msgid "When locked:"
-msgstr "When locked, allow:"
+msgstr "When locked:"
 
 #: plugins/security-privacy/PhoneLocking.qml:163
 msgid "Stats on welcome screen"
 msgstr "Stats on welcome screen"
 
 #: plugins/security-privacy/PhoneLocking.qml:174
-#, fuzzy
-#| msgid "Launcher"
 msgid "Allow Launcher"
-msgstr "Launcher"
+msgstr "Allow Launcher"
 
 #: plugins/security-privacy/PhoneLocking.qml:188
-#, fuzzy
-#| msgid "Notifications and quick settings"
 msgid "Allow quick settings"
-msgstr "Notifications and quick settings"
+msgstr "Allow quick settings"
 
 #: plugins/security-privacy/PhoneLocking.qml:202
 msgid "Hide notifications content"
-msgstr ""
+msgstr "Hide notifications content"
 
 #: plugins/security-privacy/PhoneLocking.qml:217
 msgid "Turn on lock security to restrict access when the device is locked."
@@ -2185,14 +2108,12 @@ msgstr "Other apps and functions will prompt you to unlock."
 
 #: plugins/security-privacy/PincodePrompts.qml:12
 #: plugins/security-privacy/PincodePrompts.qml:17
-#, fuzzy
-#| msgid "4-digit passcode"
 msgid "Digits passcode"
-msgstr "4-digit passcode"
+msgstr "Digits passcode"
 
 #: plugins/security-privacy/PincodePrompts.qml:29
 msgid "edit"
-msgstr ""
+msgstr "edit"
 
 #: plugins/security-privacy/SimPin.qml:47
 msgid "Change SIM PIN"
@@ -2310,10 +2231,8 @@ msgid "Silent Mode"
 msgstr "Silent Mode"
 
 #: plugins/sound/PageComponent.qml:119
-#, fuzzy
-#| msgid "Ringer:"
 msgid "Ringer volume:"
-msgstr "Ringer:"
+msgstr "Ringer volume:"
 
 #: plugins/sound/PageComponent.qml:161
 msgid "High volume can damage your hearing."
@@ -2344,10 +2263,8 @@ msgid "Messages:"
 msgstr "Messages:"
 
 #: plugins/sound/PageComponent.qml:247 plugins/sound/PageComponent.qml:254
-#, fuzzy
-#| msgid "Vibrate with message sound"
 msgid "Message sound"
-msgstr "Vibrate with message sound"
+msgstr "Message sound"
 
 #: plugins/sound/PageComponent.qml:279
 msgid "Vibrate with message sound"
@@ -2355,13 +2272,11 @@ msgstr "Vibrate with message sound"
 
 #: plugins/sound/PageComponent.qml:298
 msgid "Calendar reminder sound:"
-msgstr ""
+msgstr "Calendar reminder sound:"
 
 #: plugins/sound/PageComponent.qml:305 plugins/sound/PageComponent.qml:312
-#, fuzzy
-#| msgid "Keyboard sound"
 msgid "Calendar sound"
-msgstr "Keyboard sound"
+msgstr "Calendar sound"
 
 #: plugins/sound/PageComponent.qml:326
 msgid "Other sounds:"
@@ -2376,20 +2291,16 @@ msgid "Other vibrations"
 msgstr "Other vibrations"
 
 #: plugins/sound/SoundSelector.qml:105
-#, fuzzy
-#| msgid "Other sounds:"
 msgid "System sounds"
-msgstr "Other sounds:"
+msgstr "System sounds"
 
 #: plugins/sound/SoundSelector.qml:105
-#, fuzzy
-#| msgid "Vibrate with message sound"
 msgid "Custom sounds"
-msgstr "Vibrate with message sound"
+msgstr "Custom sounds"
 
 #: plugins/sound/SoundSelector.qml:189
 msgid "Use the \"+\" button to import new sound"
-msgstr ""
+msgstr "Use the \"+\" button to import new sound"
 
 #: plugins/sound/SoundSelector.qml:294
 msgid "Choose from"
@@ -2424,7 +2335,7 @@ msgstr "No matching place"
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
 #: plugins/time-date/PageComponent.qml:32 plugin-strings.generated.js:316
 msgid "Date & Time"
-msgstr ""
+msgstr "Date & Time"
 
 #: plugins/time-date/PageComponent.qml:71
 msgid "Set the time and date:"
@@ -2436,23 +2347,23 @@ msgstr "Time zone:"
 
 #: plugins/time-date/PageComponent.qml:143
 msgid "Show in indicator:"
-msgstr ""
+msgstr "Show in indicator:"
 
 #: plugins/time-date/PageComponent.qml:149
 msgid "Calendar"
-msgstr ""
+msgstr "Calendar"
 
 #: plugins/time-date/PageComponent.qml:164
 msgid "Show week numbers"
-msgstr ""
+msgstr "Show week numbers"
 
 #: plugins/time-date/PageComponent.qml:181
 msgid "Events"
-msgstr ""
+msgstr "Events"
 
 #: plugins/time-date/PageComponent.qml:196
 msgid "Include alarms"
-msgstr ""
+msgstr "Include alarms"
 
 #: plugins/time-date/TimePicker.qml:26
 msgid "Set time & date"
@@ -2469,29 +2380,23 @@ msgstr "Date"
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugins/usb/PageComponent.qml:10 plugin-strings.generated.js:326
 msgid "USB"
-msgstr ""
+msgstr "USB"
 
 #: plugins/usb/PageComponent.qml:30
-#, fuzzy
-#| msgid "Used for:"
 msgid "Use USB for:"
-msgstr "Used for:"
+msgstr "Use USB for:"
 
 #: plugins/usb/PageComponent.qml:34
-#, fuzzy
-#| msgid "Charging now"
 msgid "Charging only"
-msgstr "Charging now"
+msgstr "Charging only"
 
 #: plugins/usb/PageComponent.qml:35
 msgid "File transfer"
-msgstr ""
+msgstr "File transfer"
 
 #: plugins/usb/PageComponent.qml:36
-#, fuzzy
-#| msgid "tethering"
 msgid "USB tethering"
-msgstr "tethering"
+msgstr "USB tethering"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugins/vpn/PageComponent.qml:31 plugin-strings.generated.js:340
@@ -2683,18 +2588,17 @@ msgstr "IP address"
 
 #: plugins/wifi/NetworkDetailsBrief.qml:95
 msgid "Netmask"
-msgstr ""
+msgstr "Netmask"
 
 #: plugins/wifi/NetworkDetailsBrief.qml:101
 msgid "Gateway"
-msgstr ""
+msgstr "Gateway"
 
 #: plugins/wifi/OtherNetwork.qml:116
-#, fuzzy, qt-format
-#| msgid "Connect to Wi‑Fi"
+#, qt-format
 msgctxt "%1 will be filled with the SSID of the wifi network"
 msgid "Connect to %1"
-msgstr "Connect to Wi‑Fi"
+msgstr "Connect to %1"
 
 #: plugins/wifi/OtherNetwork.qml:117
 msgid "Connect to Hidden Network"
@@ -2729,16 +2633,12 @@ msgid "LEAP"
 msgstr "LEAP"
 
 #: plugins/wifi/OtherNetwork.qml:348
-#, fuzzy
-#| msgid "Personal"
 msgid "WPA3 Personal"
-msgstr "Personal"
+msgstr "WPA3 Personal"
 
 #: plugins/wifi/OtherNetwork.qml:357
-#, fuzzy
-#| msgid "This network is insecure."
 msgid "This network is insecure!"
-msgstr "This network is insecure."
+msgstr "This network is insecure!"
 
 #: plugins/wifi/OtherNetwork.qml:363
 msgid "Authentication"
@@ -2867,10 +2767,8 @@ msgid "Remember password"
 msgstr "Remember password"
 
 #: plugins/wifi/PageComponent.qml:75
-#, fuzzy
-#| msgid "General settings"
 msgid "Advanced settings"
-msgstr "General settings"
+msgstr "Advanced settings"
 
 #: plugins/wifi/PageComponent.qml:157
 msgid "Connect to hidden network…"
@@ -2915,10 +2813,8 @@ msgstr "about"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:6
-#, fuzzy
-#| msgid "System"
 msgid "system"
-msgstr "System"
+msgstr "system"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
@@ -3013,10 +2909,8 @@ msgstr "appearance"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:44
-#, fuzzy
-#| msgid "Dash background"
 msgid "background"
-msgstr "Dash background"
+msgstr "background"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:46
@@ -3046,12 +2940,12 @@ msgstr "image"
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:56
 msgid "theme"
-msgstr ""
+msgstr "theme"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:58
 msgid "dark"
-msgstr ""
+msgstr "dark"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
 #: plugin-strings.generated.js:62
@@ -3229,10 +3123,8 @@ msgstr "network"
 
 #. TRANSLATORS: This is a keyword or name for the gestures plugin which is used while searching
 #: plugin-strings.generated.js:134
-#, fuzzy
-#| msgid "Pictures"
 msgid "gestures"
-msgstr "Pictures"
+msgstr "gestures"
 
 #. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
 #: plugin-strings.generated.js:140
@@ -3334,24 +3226,22 @@ msgstr "input"
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugin-strings.generated.js:192
 msgid "nfc"
-msgstr ""
+msgstr "nfc"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugin-strings.generated.js:194
 msgid "near"
-msgstr ""
+msgstr "near"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugin-strings.generated.js:196
 msgid "field"
-msgstr ""
+msgstr "field"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugin-strings.generated.js:198
-#, fuzzy
-#| msgid "Authentication"
 msgid "communication"
-msgstr "Authentication"
+msgstr "communication"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:204
@@ -3371,8 +3261,6 @@ msgstr "authorise"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:210
-#, fuzzy
-#| msgid "alerts"
 msgid "alerts"
 msgstr "alerts"
 
@@ -3614,31 +3502,27 @@ msgstr "timezone"
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:328
 msgid "usb"
-msgstr ""
+msgstr "usb"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:330
 msgid "adb"
-msgstr ""
+msgstr "adb"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:332
-#, fuzzy
-#| msgid "tap"
 msgid "mtp"
-msgstr "tap"
+msgstr "mtp"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:334
 msgid "rndis"
-msgstr ""
+msgstr "rndis"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:336
-#, fuzzy
-#| msgid "charge"
 msgid "charging"
-msgstr "charge"
+msgstr "charging"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugin-strings.generated.js:348
