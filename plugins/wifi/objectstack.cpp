@@ -17,53 +17,53 @@
  *      Nick Dedekind <nick.dedekind@canonical.com>
  */
 
-#include "unitymenumodelstack.h"
+#include "objectstack.h"
 
-UnityMenuModelStack::UnityMenuModelStack(QObject *parent):
+ObjectStack::ObjectStack(QObject *parent):
     QObject(parent)
 {
 }
 
-UnityMenuModelStack::~UnityMenuModelStack()
+ObjectStack::~ObjectStack()
 {
 }
 
-AyatanaMenuModel *UnityMenuModelStack::head() const
+QObject *ObjectStack::head() const
 {
-    return !m_menuModels.isEmpty() ? m_menuModels.first() : nullptr;
+    return !m_objects.isEmpty() ? m_objects.first() : nullptr;
 }
 
-void UnityMenuModelStack::setHead(AyatanaMenuModel *model)
+void ObjectStack::setHead(QObject *object)
 {
-    if (head() != model) {
-        m_menuModels.clear();
-        push(model);
-        Q_EMIT headChanged(model);
+    if (head() != object) {
+        m_objects.clear();
+        push(object);
+        Q_EMIT headChanged(object);
     }
 }
 
-AyatanaMenuModel *UnityMenuModelStack::tail() const
+QObject *ObjectStack::tail() const
 {
-    return !m_menuModels.isEmpty() ? m_menuModels.last() : nullptr;
+    return !m_objects.isEmpty() ? m_objects.last() : nullptr;
 }
 
-void UnityMenuModelStack::push(AyatanaMenuModel *model)
+void ObjectStack::push(QObject *object)
 {
-    m_menuModels << model;
-    Q_EMIT tailChanged(model);
+    m_objects << object;
+    Q_EMIT tailChanged(object);
 }
 
-AyatanaMenuModel *UnityMenuModelStack::pop()
+QObject *ObjectStack::pop()
 {
-    if (m_menuModels.isEmpty()) {
+    if (m_objects.isEmpty()) {
         return nullptr;
     }
-    AyatanaMenuModel *model = m_menuModels.takeLast();
+    QObject *object = m_objects.takeLast();
 
     Q_EMIT tailChanged(tail());
-    if (m_menuModels.isEmpty()) {
+    if (m_objects.isEmpty()) {
         Q_EMIT headChanged(nullptr);
     }
 
-    return model;
+    return object;
 }

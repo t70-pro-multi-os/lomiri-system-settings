@@ -25,7 +25,7 @@ add_library(LomiriWifiPanel MODULE
   certhandler.cpp
   plugin.cpp
   previousnetworkmodel.cpp
-  unitymenumodelstack.cpp
+  objectstack.cpp
   wifidbushelper.cpp
   networkproperties.cpp
   servicemanager.cpp
@@ -35,7 +35,7 @@ add_library(LomiriWifiPanel MODULE
   nm_settings_connection_proxy.h
   plugin.h
   previousnetworkmodel.h
-  unitymenumodelstack.h
+  objectstack.h
   wifidbushelper.h
   networkproperties.h
   servicemanager.h
