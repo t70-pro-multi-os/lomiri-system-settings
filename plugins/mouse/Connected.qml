@@ -79,7 +79,7 @@ Column {
                     serverProperty: "serverValue"
                     maximumWaitBufferInterval: 16
                     
-                    onSyncTriggered: backend.mouseCursorSpeed = value
+                    onSyncTriggered: (value) => backend.mouseCursorSpeed = value
                 }
             }
         }
@@ -115,7 +115,7 @@ Column {
                     serverProperty: "serverValue"
                     maximumWaitBufferInterval: 16
                     
-                    onSyncTriggered: backend.mouseScrollSpeed = value
+                    onSyncTriggered: (value) => backend.mouseScrollSpeed = value
                 }
             }
         }
@@ -151,7 +151,7 @@ Column {
                     serverProperty: "serverValue"
                     maximumWaitBufferInterval: 16
                     
-                    onSyncTriggered: backend.mouseDoubleClickSpeed = value
+                    onSyncTriggered: (value) => backend.mouseDoubleClickSpeed = value
                 }
             }
         }
@@ -245,7 +245,7 @@ Column {
                     serverProperty: "serverValue"
                     maximumWaitBufferInterval: 16
                     
-                    onSyncTriggered: backend.touchpadCursorSpeed = value
+                    onSyncTriggered: (value) => backend.touchpadCursorSpeed = value
                 }
             }
         }
@@ -281,7 +281,7 @@ Column {
                     serverProperty: "serverValue"
                     maximumWaitBufferInterval: 16
                     
-                    onSyncTriggered: backend.touchpadScrollSpeed = value
+                    onSyncTriggered: (value) => backend.touchpadScrollSpeed = value
                 }
             }
         }
@@ -318,7 +318,7 @@ Column {
                     serverProperty: "serverValue"
                     maximumWaitBufferInterval: 16
                     
-                    onSyncTriggered: backend.touchpadDoubleClickSpeed = value
+                    onSyncTriggered: (value) => backend.touchpadDoubleClickSpeed = value
                 }
             }
         }

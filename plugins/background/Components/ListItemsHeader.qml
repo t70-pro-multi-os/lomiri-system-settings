@@ -65,6 +65,6 @@ Item {
 
     MouseArea {
         anchors.fill: parent
-        onClicked: parent.clicked(mouse)
+        onClicked: (mouse) => parent.clicked(mouse)
     }
 }

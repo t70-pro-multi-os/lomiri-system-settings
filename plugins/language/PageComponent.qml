@@ -81,7 +81,7 @@ ItemPage {
         id: displayLanguage
 
         DisplayLanguage {
-            onLanguageChanged: {
+            onLanguageChanged: function(newLanguage, oldLanguage) {
                 PopupUtils.open(rebootNecessaryNotification, root, {
                     revertTo: oldLanguage
                 })
@@ -103,7 +103,7 @@ ItemPage {
             onReboot: {
                 plugin.reboot();
             }
-            onRevert: {
+            onRevert: function(to) {
                 plugin.currentLanguage = to;
                 i18n.language = plugin.languageCodes[to]
             }
@@ -346,7 +346,7 @@ ItemPage {
                     serverProperty: "serverValue"
                     maximumWaitBufferInterval: 16
 
-                    onSyncTriggered: settings.opacity = value
+                    onSyncTriggered: (value) => settings.opacity = value
                 }
             }
         }

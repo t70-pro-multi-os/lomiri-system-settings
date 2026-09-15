@@ -134,7 +134,7 @@ ItemPage {
                                 serverTarget: dragSensitivity
                                 serverProperty: "sliderValue"
 
-                                onSyncTriggered: shellGsetting.edgeDragWidth = Math.round(value);
+                                onSyncTriggered: (value) => shellGsetting.edgeDragWidth = Math.round(value)
                             }
                             // apply the current value once the component has finished initial loading
                             Component.onCompleted: value = shellGsetting.edgeDragWidth

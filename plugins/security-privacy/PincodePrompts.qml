@@ -88,7 +88,7 @@ ItemPage {
                     text: name
                     subText: description
                 }
-                onDelegateClicked: {
+                onDelegateClicked: function(index) {
                     if (index === selectedIndex) {
                         return; // nothing to do
                     }

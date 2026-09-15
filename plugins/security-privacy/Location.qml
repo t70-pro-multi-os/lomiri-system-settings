@@ -127,7 +127,7 @@ ItemPage {
                     if (useLocation && !useHere) return 0;
                     if (useHere && useLocation) return 1;
                 }
-                onDelegateClicked: {
+                onDelegateClicked: function(index) {
                     activate(model.get(index).key);
                 }
             }
@@ -152,7 +152,7 @@ ItemPage {
                         wrapMode: Text.WordWrap
                         verticalAlignment: Text.AlignVCenter
                         height: contentHeight + units.gu(4)
-                        onLinkActivated: {
+                        onLinkActivated: function(link) {
                             pageStack.addPageToNextColumn(locationPage, Qt.resolvedUrl(link))
                         }
                         onLineLaidOut: {

@@ -69,7 +69,7 @@ ItemPage {
                             model: [i18n.tr("Vibrate as normal"),
                                     i18n.tr("Don't vibrate")]
 
-                            onDelegateClicked: {
+                            onDelegateClicked: function(index) {
                                 if (index === 0) {
                                     GeneralNotificationSettings.vibrateInSilentMode = true
                                 } else {

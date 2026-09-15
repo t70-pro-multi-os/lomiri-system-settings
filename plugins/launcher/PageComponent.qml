@@ -153,7 +153,7 @@ ItemPage {
                         serverProperty: "serverValue"
                         maximumWaitBufferInterval: 16
 
-                        onSyncTriggered: lomiriSettings.launcherWidth = value
+                        onSyncTriggered: (value) => lomiriSettings.launcherWidth = value
                     }
                 }
             }
