@@ -57,6 +57,10 @@ void deviceChanged(UpClient *client,
 #endif
     {
         GPtrArray *devices = up_client_get_devices2 (client);
+        if (!devices) {
+            item->setVisibility(false);
+            return;
+        }
         item->setVisibility (devices->len > 0);
         g_ptr_array_unref (devices);
     }
