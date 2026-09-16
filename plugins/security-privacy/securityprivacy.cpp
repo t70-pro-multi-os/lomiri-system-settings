@@ -44,7 +44,9 @@
 
 #include <fcntl.h>
 
+#ifdef ENABLE_DEVICEINFO
 #include <deviceinfo/deviceinfo.h>
+#endif
 
 #include "commandrunner.h"
 #include "questionaire.h"
@@ -467,11 +469,12 @@ void SecurityPrivacy::signalEncryptionErrorOccurred(EncryptionErrorReason reason
 
 bool SecurityPrivacy::supportsFileSystemEncryption()
 {
+#ifdef ENABLE_DEVICEINFO
     DeviceInfo deviceInfo;
-    if (deviceInfo.get("FilesystemEncryption", "false") != "true")
-        return false;
-
-    return true;
+    return deviceInfo.get("FilesystemEncryption", "false") == "true";
+#else
+    return false;
+#endif
 }
 
 bool SecurityPrivacy::encryptionIsSetUp() {
