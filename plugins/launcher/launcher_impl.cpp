@@ -18,46 +18,29 @@
 
 #include "launcher_impl.h"
 
-#include <QApplication>
 #include <QGuiApplication>
-#if QT_VERSION >= QT_VERSION_CHECK(5, 15, 0)
 #include <QScreen>
-#endif
 
 LauncherPanelPluginImpl::LauncherPanelPluginImpl(QObject *parent)
     : LauncherPanelPlugin(parent)
 {
-    auto app = (QApplication*) QGuiApplication::instance();
-    m_desktopWidget = app->desktop();
-    connect(m_desktopWidget, SIGNAL(screenCountChanged(int)),
-            this, SIGNAL(screensChanged(int)));
-}
-
-LauncherPanelPluginImpl::~LauncherPanelPluginImpl()
-{
-    disconnect(m_desktopWidget, SIGNAL(screenCountChanged(int)),
-               this, SIGNAL(screensChanged(int)));
+    connect(qApp, &QGuiApplication::screenAdded,
+            this, [this]() { Q_EMIT screensChanged(screens()); });
+    connect(qApp, &QGuiApplication::screenRemoved,
+            this, [this]() { Q_EMIT screensChanged(screens()); });
 }
 
 QRect LauncherPanelPluginImpl::screenGeometry(const int &screen) const
 {
-#if QT_VERSION < QT_VERSION_CHECK(5, 15, 0)
-    return m_desktopWidget->screenGeometry(screen);
-#else
-    return QGuiApplication::screens().at(screen)->geometry(); ;
-#endif
+    return QGuiApplication::screens().at(screen)->geometry();
 }
 
 int LauncherPanelPluginImpl::getCurrentScreenNumber() const
 {
-    return m_desktopWidget->screenNumber(m_desktopWidget);
+    return QGuiApplication::screens().indexOf(QGuiApplication::primaryScreen());
 }
 
 int LauncherPanelPluginImpl::screens() const
 {
-#if QT_VERSION < QT_VERSION_CHECK(5, 15, 0)
-    return m_desktopWidget->screenCount();
-#else
-     return QGuiApplication::screens().count();
-#endif
+    return QGuiApplication::screens().count();
 }
