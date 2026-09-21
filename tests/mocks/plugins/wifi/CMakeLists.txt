@@ -13,4 +13,4 @@ target_link_libraries(fakenetworkmanager PUBLIC
     ${QTDBUSTEST_LIBRARIES}
 )
 target_compile_definitions(fakenetworkmanager PRIVATE
-    NETWORK_MANAGER_TEMPLATE="${CMAKE_SOURCE_DIR}/tests/autopilot/lomiri_system_settings/tests/networkmanager.py")
+    NETWORK_MANAGER_TEMPLATE="${CMAKE_SOURCE_DIR}/tests/mock-extra/networkmanager.py")

@@ -13,4 +13,4 @@ target_link_libraries(fakesystemimagedbus PUBLIC
     ${QTDBUSTEST_LIBRARIES}
 )
 target_compile_definitions(fakesystemimagedbus PRIVATE
-    SYSTEM_IMAGE_DBUS_TEMPLATE="${CMAKE_SOURCE_DIR}/tests/autopilot/lomiri_system_settings/tests/systemimage.py")
+    SYSTEM_IMAGE_DBUS_TEMPLATE="${CMAKE_SOURCE_DIR}/tests/mock-extra/systemimage.py")
