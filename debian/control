@@ -33,7 +33,7 @@ Build-Depends:
  libtrust-store-dev,
  libudev-dev,
  libupower-glib-dev,
- lomiri-schemas (>= 0.1.12~),
+ lomiri-schemas (>= 0.1.13~),
  pkgconf,
  python3-all:any,
  python3-dbus (>= 0.30.2) <!nocheck>,

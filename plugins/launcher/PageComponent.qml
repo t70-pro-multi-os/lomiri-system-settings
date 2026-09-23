@@ -157,6 +157,126 @@ ItemPage {
                 }
             }
 
+            Label {
+                anchors {
+                    left: parent.left
+                    right: parent.right
+                    margins: units.gu(2)
+                }
+                text: i18n.tr("Side stage width:")
+                height: units.gu(6)
+                verticalAlignment: Text.AlignVCenter
+            }
+
+            ListItem {
+
+                Button {
+                    id: sideStageWidthResetButton
+                    objectName: "sideStageWidthResetButton"
+                    anchors.verticalCenter: parent.verticalCenter
+                    anchors.left: parent.left
+                    anchors.leftMargin: units.gu(2)
+                    width: height
+                    color: "transparent"
+
+                    action: Action {
+                        iconName: "reset"
+                        onTriggered: {
+                            lomiriSettings.schema.reset("sideStageWidth")
+                            sideStageWidth.value = lomiriSettings.sideStageWidth
+                        }
+                    }
+                }
+
+                Slider {
+                    id: sideStageWidth
+                    objectName: "sideStageWidth"
+                    function formatValue(v) { return v.toFixed(2) }
+                    minimumValue: 0.75
+                    maximumValue: 2.25
+                    value: lomiriSettings.sideStageWidth
+                    live: true
+
+                    anchors {
+                        verticalCenter: parent.verticalCenter
+                        left: sideStageWidthResetButton.right
+                        right: parent.right
+                        margins: units.gu(2)
+                    }
+
+                    property real serverValue: lomiriSettings.sideStageWidth
+                    LSC.ServerPropertySynchroniser {
+                        userTarget: sideStageWidth
+                        userProperty: "value"
+                        serverTarget: sideStageWidth
+                        serverProperty: "serverValue"
+                        maximumWaitBufferInterval: 16
+
+                        onSyncTriggered: lomiriSettings.sideStageWidth = value
+                    }
+                }
+            }
+
+            Label {
+                anchors {
+                    left: parent.left
+                    right: parent.right
+                    margins: units.gu(2)
+                }
+                text: i18n.tr("Indicator menu width:")
+                height: units.gu(6)
+                verticalAlignment: Text.AlignVCenter
+            }
+
+            ListItem {
+
+                Button {
+                    id: indicatorMenuWidthResetButton
+                    objectName: "indicatorMenuWidthResetButton"
+                    anchors.verticalCenter: parent.verticalCenter
+                    anchors.left: parent.left
+                    anchors.leftMargin: units.gu(2)
+                    width: height
+                    color: "transparent"
+
+                    action: Action {
+                        iconName: "reset"
+                        onTriggered: {
+                            lomiriSettings.schema.reset("indicatorMenuWidth")
+                            indicatorMenuWidth.value = lomiriSettings.indicatorMenuWidth
+                        }
+                    }
+                }
+
+                Slider {
+                    id: indicatorMenuWidth
+                    objectName: "indicatorMenuWidth"
+                    function formatValue(v) { return v.toFixed(2) }
+                    minimumValue: 0.75
+                    maximumValue: 2.25
+                    value: lomiriSettings.indicatorMenuWidth
+                    live: true
+
+                    anchors {
+                        verticalCenter: parent.verticalCenter
+                        left: indicatorMenuWidthResetButton.right
+                        right: parent.right
+                        margins: units.gu(2)
+                    }
+
+                    property real serverValue: lomiriSettings.indicatorMenuWidth
+                    LSC.ServerPropertySynchroniser {
+                        userTarget: indicatorMenuWidth
+                        userProperty: "value"
+                        serverTarget: indicatorMenuWidth
+                        serverProperty: "serverValue"
+                        maximumWaitBufferInterval: 16
+
+                        onSyncTriggered: lomiriSettings.indicatorMenuWidth = value
+                    }
+                }
+            }
+
             Button {
                 id: resetLauncherHomeButton
                 objectName: "resetLauncher"

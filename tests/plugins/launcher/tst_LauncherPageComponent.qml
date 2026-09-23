@@ -125,5 +125,31 @@ Item {
             gsettings.launcherWidth = 10;
             tryCompare(slider, "value", gsettings.launcherWidth);
         }
+
+        function test_side_stage_width_slider() {
+            var gsettings = get_gsettings_plugin();
+            var slider = findChild(instance, "sideStageWidth");
+            compare(slider.value, gsettings.sideStageWidth);
+
+            gsettings.sideStageWidth = 1.5;
+            tryCompare(slider, "value", gsettings.sideStageWidth);
+
+            var reset = findChild(instance, "sideStageWidthResetButton");
+            reset.action.trigger();
+            tryCompare(slider, "value", 1);
+        }
+
+        function test_indicator_menu_width_slider() {
+            var gsettings = get_gsettings_plugin();
+            var slider = findChild(instance, "indicatorMenuWidth");
+            compare(slider.value, gsettings.indicatorMenuWidth);
+
+            gsettings.indicatorMenuWidth = 1.5;
+            tryCompare(slider, "value", gsettings.indicatorMenuWidth);
+
+            var reset = findChild(instance, "indicatorMenuWidthResetButton");
+            reset.action.trigger();
+            tryCompare(slider, "value", 1);
+        }
     }
 }
