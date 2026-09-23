@@ -111,6 +111,7 @@ ItemPage {
             }
 
             ListItem {
+                contentItem.clip: false
 
                 Button {
                     id: widthResetButton
