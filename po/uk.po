@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-17 14:28+0200\n"
+"POT-Creation-Date: 2026-09-24 18:25+0000\n"
 "PO-Revision-Date: 2026-06-22 19:01+0000\n"
 "Last-Translator: Serhii Horichenko <serhii@horichenko.com>\n"
 "Language-Team: Ukrainian <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -41,11 +41,11 @@ msgid "Can't pause current request (can't contact service)"
 msgstr ""
 "Не вдалося призупинити поточний запит (не вдалося з’єднатися зі службою)"
 
-#: plugins/about/DevMode.qml:34 plugins/about/DevMode.qml:86
+#: plugins/about/DevMode.qml:36 plugins/about/DevMode.qml:94
 msgid "Developer Mode"
 msgstr "Режим розробника"
 
-#: plugins/about/DevMode.qml:79
+#: plugins/about/DevMode.qml:86
 msgid ""
 "In Developer Mode, anyone can access, change or delete anything on this "
 "device by connecting it to another device."
@@ -54,12 +54,16 @@ msgstr ""
 "що на цьому пристрої, під'єднавши його до іншого пристрою."
 
 #: plugins/about/DevMode.qml:104
+msgid "Show Restart to Recovery in the power dialog"
+msgstr ""
+
+#: plugins/about/DevMode.qml:121
 msgid "You need a passcode or passphrase set to use Developer Mode."
 msgstr ""
 "Щоб скористатися режимо розробника, вам слід встановити код-пароль або "
 "просто пароль."
 
-#: plugins/about/DevMode.qml:111 plugins/security-privacy/LockSecurity.qml:36
+#: plugins/about/DevMode.qml:128 plugins/security-privacy/LockSecurity.qml:36
 msgid "Lock security"
 msgstr "Захист блокування"
 
@@ -1157,7 +1161,17 @@ msgstr "Відео та повноекранні ігри можуть її ти
 msgid "Icon size:"
 msgstr "Розмір піктограм:"
 
-#: plugins/launcher/PageComponent.qml:163 plugins/reset/PageComponent.qml:76
+#: plugins/launcher/PageComponent.qml:167
+#, fuzzy
+#| msgid "Edge drag areas width:"
+msgid "Side stage width:"
+msgstr "Ширина зони перетягування країв:"
+
+#: plugins/launcher/PageComponent.qml:227
+msgid "Indicator menu width:"
+msgstr ""
+
+#: plugins/launcher/PageComponent.qml:284 plugins/reset/PageComponent.qml:76
 #: plugins/reset/ResetLauncherHome.qml:44
 msgid "Reset Launcher"
 msgstr "Скинути засіб запуску"

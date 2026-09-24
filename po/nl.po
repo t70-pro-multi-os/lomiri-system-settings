@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-17 14:28+0200\n"
+"POT-Creation-Date: 2026-09-24 18:25+0000\n"
 "PO-Revision-Date: 2026-08-22 15:23+0000\n"
 "Last-Translator: Heimen Stoffels <vistausss@fastmail.com>\n"
 "Language-Team: Dutch <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -37,11 +37,11 @@ msgstr "Kan huidig verzoek niet afbreken (geen contact met dienst)"
 msgid "Can't pause current request (can't contact service)"
 msgstr "Kan huidig verzoek niet onderbreken (geen contact met dienst)"
 
-#: plugins/about/DevMode.qml:34 plugins/about/DevMode.qml:86
+#: plugins/about/DevMode.qml:36 plugins/about/DevMode.qml:94
 msgid "Developer Mode"
 msgstr "Ontwikkelaarsmodus"
 
-#: plugins/about/DevMode.qml:79
+#: plugins/about/DevMode.qml:86
 msgid ""
 "In Developer Mode, anyone can access, change or delete anything on this "
 "device by connecting it to another device."
@@ -51,12 +51,16 @@ msgstr ""
 "ander apparaat."
 
 #: plugins/about/DevMode.qml:104
+msgid "Show Restart to Recovery in the power dialog"
+msgstr ""
+
+#: plugins/about/DevMode.qml:121
 msgid "You need a passcode or passphrase set to use Developer Mode."
 msgstr ""
 "Stel een toegangscode of wachtwoordzin in om de ontwikkelaarsmodus in te "
 "schakelen."
 
-#: plugins/about/DevMode.qml:111 plugins/security-privacy/LockSecurity.qml:36
+#: plugins/about/DevMode.qml:128 plugins/security-privacy/LockSecurity.qml:36
 msgid "Lock security"
 msgstr "Ontgrendelbeveiliging"
 
@@ -1147,7 +1151,17 @@ msgstr ""
 msgid "Icon size:"
 msgstr "Pictogramgrootte:"
 
-#: plugins/launcher/PageComponent.qml:163 plugins/reset/PageComponent.qml:76
+#: plugins/launcher/PageComponent.qml:167
+#, fuzzy
+#| msgid "Edge drag areas width:"
+msgid "Side stage width:"
+msgstr "Breedte van sleeprand:"
+
+#: plugins/launcher/PageComponent.qml:227
+msgid "Indicator menu width:"
+msgstr ""
+
+#: plugins/launcher/PageComponent.qml:284 plugins/reset/PageComponent.qml:76
 #: plugins/reset/ResetLauncherHome.qml:44
 msgid "Reset Launcher"
 msgstr "Starter opnieuw instellen"

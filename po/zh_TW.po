@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-17 14:28+0200\n"
+"POT-Creation-Date: 2026-09-24 18:25+0000\n"
 "PO-Revision-Date: 2021-02-21 01:01+0000\n"
 "Last-Translator: louies0623 <louies0623@gmail.com>\n"
 "Language-Team: Chinese (Traditional) <https://translate.ubports.com/projects/"
@@ -37,11 +37,11 @@ msgstr "無法取消目前的請求 (無法聯繫服務)"
 msgid "Can't pause current request (can't contact service)"
 msgstr "無法暫停目前的請求 (無法聯繫服務)"
 
-#: plugins/about/DevMode.qml:34 plugins/about/DevMode.qml:86
+#: plugins/about/DevMode.qml:36 plugins/about/DevMode.qml:94
 msgid "Developer Mode"
 msgstr "開發人員模式"
 
-#: plugins/about/DevMode.qml:79
+#: plugins/about/DevMode.qml:86
 msgid ""
 "In Developer Mode, anyone can access, change or delete anything on this "
 "device by connecting it to another device."
@@ -50,10 +50,14 @@ msgstr ""
 "或刪除任何東西。"
 
 #: plugins/about/DevMode.qml:104
+msgid "Show Restart to Recovery in the power dialog"
+msgstr ""
+
+#: plugins/about/DevMode.qml:121
 msgid "You need a passcode or passphrase set to use Developer Mode."
 msgstr "您需要設定 PIN 密碼或密碼才能使用「開發人員模式」。"
 
-#: plugins/about/DevMode.qml:111 plugins/security-privacy/LockSecurity.qml:36
+#: plugins/about/DevMode.qml:128 plugins/security-privacy/LockSecurity.qml:36
 msgid "Lock security"
 msgstr "安全鎖"
 
@@ -1166,7 +1170,15 @@ msgstr "全螢幕遊戲和影片可能會暫時隱藏它。"
 msgid "Icon size:"
 msgstr "圖示大小:"
 
-#: plugins/launcher/PageComponent.qml:163 plugins/reset/PageComponent.qml:76
+#: plugins/launcher/PageComponent.qml:167
+msgid "Side stage width:"
+msgstr ""
+
+#: plugins/launcher/PageComponent.qml:227
+msgid "Indicator menu width:"
+msgstr ""
+
+#: plugins/launcher/PageComponent.qml:284 plugins/reset/PageComponent.qml:76
 #: plugins/reset/ResetLauncherHome.qml:44
 msgid "Reset Launcher"
 msgstr "重設啟動欄"

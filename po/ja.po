@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-17 14:28+0200\n"
+"POT-Creation-Date: 2026-09-24 18:25+0000\n"
 "PO-Revision-Date: 2026-09-01 18:01+0000\n"
 "Last-Translator: \"M.Sugahara\" <equaaqua@hotmail.com>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -38,11 +38,11 @@ msgstr ""
 msgid "Can't pause current request (can't contact service)"
 msgstr "現在のリクエストを一時停止できません（サービスに連絡できません）"
 
-#: plugins/about/DevMode.qml:34 plugins/about/DevMode.qml:86
+#: plugins/about/DevMode.qml:36 plugins/about/DevMode.qml:94
 msgid "Developer Mode"
 msgstr "開発者モード"
 
-#: plugins/about/DevMode.qml:79
+#: plugins/about/DevMode.qml:86
 msgid ""
 "In Developer Mode, anyone can access, change or delete anything on this "
 "device by connecting it to another device."
@@ -51,12 +51,16 @@ msgstr ""
 "ス、変更、削除ができます。"
 
 #: plugins/about/DevMode.qml:104
+msgid "Show Restart to Recovery in the power dialog"
+msgstr ""
+
+#: plugins/about/DevMode.qml:121
 msgid "You need a passcode or passphrase set to use Developer Mode."
 msgstr ""
 "開発者モードを使用するには、パスコードまたはパスフレーズを設定する必要があり"
 "ます。"
 
-#: plugins/about/DevMode.qml:111 plugins/security-privacy/LockSecurity.qml:36
+#: plugins/about/DevMode.qml:128 plugins/security-privacy/LockSecurity.qml:36
 msgid "Lock security"
 msgstr "ロックとセキュリティ"
 
@@ -1138,7 +1142,17 @@ msgstr "動画や全画面のゲームの一部は Launcher を一時的に隠�
 msgid "Icon size:"
 msgstr "アイコンサイズ:"
 
-#: plugins/launcher/PageComponent.qml:163 plugins/reset/PageComponent.qml:76
+#: plugins/launcher/PageComponent.qml:167
+#, fuzzy
+#| msgid "Edge drag areas width:"
+msgid "Side stage width:"
+msgstr "エッジドラッグエリアの幅："
+
+#: plugins/launcher/PageComponent.qml:227
+msgid "Indicator menu width:"
+msgstr ""
+
+#: plugins/launcher/PageComponent.qml:284 plugins/reset/PageComponent.qml:76
 #: plugins/reset/ResetLauncherHome.qml:44
 msgid "Reset Launcher"
 msgstr "Launcherの初期化"

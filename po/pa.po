@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-17 14:28+0200\n"
+"POT-Creation-Date: 2026-09-24 18:25+0000\n"
 "PO-Revision-Date: 2015-03-11 04:49+0000\n"
 "Last-Translator: Gursharnjit_Singh <ubuntuser13@gmail.com>\n"
 "Language-Team: pa-l10n  Owner:Amanpreet Alam\n"
@@ -36,11 +36,11 @@ msgstr "ਮੌਜੂਦਾ ਬੇਨਤੀ ਰੱਦ ਨਹੀਂ ਕਰ ਸਕ�
 msgid "Can't pause current request (can't contact service)"
 msgstr "ਮੌਜੂਦਾ ਬੇਨਤੀ ਤੇ ਵਿਰਾਮ ਨਹੀਂ ਲਗਾ ਸਕਦਾ (ਸੇਵਾ ਨੂੰ ਸੰਪਰਕ ਨਹੀਂ ਕਰ ਸਕਦਾ)"
 
-#: plugins/about/DevMode.qml:34 plugins/about/DevMode.qml:86
+#: plugins/about/DevMode.qml:36 plugins/about/DevMode.qml:94
 msgid "Developer Mode"
 msgstr "ਡਿਵੈਲਪਰ ਮੋਡ"
 
-#: plugins/about/DevMode.qml:79
+#: plugins/about/DevMode.qml:86
 #, fuzzy
 msgid ""
 "In Developer Mode, anyone can access, change or delete anything on this "
@@ -50,10 +50,14 @@ msgstr ""
 "ਹਟਾ ਸਕਦਾ ਹੈ।"
 
 #: plugins/about/DevMode.qml:104
+msgid "Show Restart to Recovery in the power dialog"
+msgstr ""
+
+#: plugins/about/DevMode.qml:121
 msgid "You need a passcode or passphrase set to use Developer Mode."
 msgstr "ਡਿਵੈਲਪਰ ਮੋਡ ਦੀ ਵਰਤੋਂ ਲਈ ਤੁਹਾਨੂੰ ਪਾਸਕੋਡ ਜਾਂ ਵਾਕ ਦੀ ਲੋੜ ਪਵੇਗੀ।"
 
-#: plugins/about/DevMode.qml:111 plugins/security-privacy/LockSecurity.qml:36
+#: plugins/about/DevMode.qml:128 plugins/security-privacy/LockSecurity.qml:36
 msgid "Lock security"
 msgstr "ਲਾਕ ਸੁਰੱਖਿਆ"
 
@@ -1202,7 +1206,15 @@ msgstr ""
 msgid "Icon size:"
 msgstr ""
 
-#: plugins/launcher/PageComponent.qml:163 plugins/reset/PageComponent.qml:76
+#: plugins/launcher/PageComponent.qml:167
+msgid "Side stage width:"
+msgstr ""
+
+#: plugins/launcher/PageComponent.qml:227
+msgid "Indicator menu width:"
+msgstr ""
+
+#: plugins/launcher/PageComponent.qml:284 plugins/reset/PageComponent.qml:76
 #: plugins/reset/ResetLauncherHome.qml:44
 msgid "Reset Launcher"
 msgstr "ਲਾਂਚਰ ਮੁੜ-ਸੈੱਟ ਕਰੋ"

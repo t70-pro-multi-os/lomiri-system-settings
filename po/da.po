@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-17 14:28+0200\n"
+"POT-Creation-Date: 2026-09-24 18:25+0000\n"
 "PO-Revision-Date: 2026-08-28 22:13+0000\n"
 "Last-Translator: Lars Christensen <lars910@murena.io>\n"
 "Language-Team: Danish <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -45,11 +45,11 @@ msgstr ""
 "Den aktuelle forespørgsel kan ikke sættes på pause (kan ikke få forbindelse "
 "til tjenesten)"
 
-#: plugins/about/DevMode.qml:34 plugins/about/DevMode.qml:86
+#: plugins/about/DevMode.qml:36 plugins/about/DevMode.qml:94
 msgid "Developer Mode"
 msgstr "Udviklertilstand"
 
-#: plugins/about/DevMode.qml:79
+#: plugins/about/DevMode.qml:86
 msgid ""
 "In Developer Mode, anyone can access, change or delete anything on this "
 "device by connecting it to another device."
@@ -58,11 +58,15 @@ msgstr ""
 "enhed ved at forbinde den til en anden enhed."
 
 #: plugins/about/DevMode.qml:104
+msgid "Show Restart to Recovery in the power dialog"
+msgstr ""
+
+#: plugins/about/DevMode.qml:121
 msgid "You need a passcode or passphrase set to use Developer Mode."
 msgstr ""
 "Du skal have indstillet en adgangskode for at kunne bruge udviklertilstand."
 
-#: plugins/about/DevMode.qml:111 plugins/security-privacy/LockSecurity.qml:36
+#: plugins/about/DevMode.qml:128 plugins/security-privacy/LockSecurity.qml:36
 msgid "Lock security"
 msgstr "Låsesikkerhed"
 
@@ -1177,7 +1181,15 @@ msgstr "Videoer og spil i fuld-skærm kan skjule den midlertidigt."
 msgid "Icon size:"
 msgstr "Ikonstørrelse:"
 
-#: plugins/launcher/PageComponent.qml:163 plugins/reset/PageComponent.qml:76
+#: plugins/launcher/PageComponent.qml:167
+msgid "Side stage width:"
+msgstr ""
+
+#: plugins/launcher/PageComponent.qml:227
+msgid "Indicator menu width:"
+msgstr ""
+
+#: plugins/launcher/PageComponent.qml:284 plugins/reset/PageComponent.qml:76
 #: plugins/reset/ResetLauncherHome.qml:44
 msgid "Reset Launcher"
 msgstr ""

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-17 14:28+0200\n"
+"POT-Creation-Date: 2026-09-24 18:25+0000\n"
 "PO-Revision-Date: 2026-09-24 18:26+0000\n"
 "Last-Translator: Alagirisamy Rengaraj <radhaalagirisamy@gmail.com>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -37,11 +37,11 @@ msgstr "தற்போதைய கோரிக்கையை ரத்து 
 msgid "Can't pause current request (can't contact service)"
 msgstr "தற்போதைய கோரிக்கையை இடைநிறுத்த முடியாது (சேவையைத் தொடர்பு கொள்ள முடியாது)"
 
-#: plugins/about/DevMode.qml:34 plugins/about/DevMode.qml:86
+#: plugins/about/DevMode.qml:36 plugins/about/DevMode.qml:94
 msgid "Developer Mode"
 msgstr "'மேம்பாட்டாளர்' முறை"
 
-#: plugins/about/DevMode.qml:79
+#: plugins/about/DevMode.qml:86
 msgid ""
 "In Developer Mode, anyone can access, change or delete anything on this "
 "device by connecting it to another device."
@@ -50,12 +50,16 @@ msgstr ""
 "எதையும் அனுகவோ, மாற்றவோ, அழிக்கவோ முடியும்."
 
 #: plugins/about/DevMode.qml:104
+msgid "Show Restart to Recovery in the power dialog"
+msgstr ""
+
+#: plugins/about/DevMode.qml:121
 msgid "You need a passcode or passphrase set to use Developer Mode."
 msgstr ""
 "'மேம்பாட்டாளர்' முறையை பயன்படுத்த, நீங்கள் கடவுக்குறியீட்டையோ அல்லது கடவுச்சொல்லையோ "
 "அமைக்க வேண்டும்."
 
-#: plugins/about/DevMode.qml:111 plugins/security-privacy/LockSecurity.qml:36
+#: plugins/about/DevMode.qml:128 plugins/security-privacy/LockSecurity.qml:36
 msgid "Lock security"
 msgstr "பூட்டுப் பாதுகாப்பு"
 
@@ -1143,7 +1147,17 @@ msgstr "வீடியோக்கள் மற்றும் முழுத�
 msgid "Icon size:"
 msgstr "படவுரு அளவு:"
 
-#: plugins/launcher/PageComponent.qml:163 plugins/reset/PageComponent.qml:76
+#: plugins/launcher/PageComponent.qml:167
+#, fuzzy
+#| msgid "Edge drag areas width:"
+msgid "Side stage width:"
+msgstr "விளிம்பு இழுவை பகுதிகள் அகலம்:"
+
+#: plugins/launcher/PageComponent.qml:227
+msgid "Indicator menu width:"
+msgstr ""
+
+#: plugins/launcher/PageComponent.qml:284 plugins/reset/PageComponent.qml:76
 #: plugins/reset/ResetLauncherHome.qml:44
 msgid "Reset Launcher"
 msgstr "துவக்கியை மீட்டமை"
