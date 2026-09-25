@@ -50,14 +50,6 @@ else
 endif
 endif
 
-override_dh_install:
-	cd tests/autopilot; \
-	set -ex; for python in $(shell py3versions -r); do \
-		$$python setup.py install --root=$(CURDIR)/debian/tmp --install-layout=deb; \
-	done; \
-	cd $(CURDIR)
-	dh_install -X'*.pyc'
-
 override_dh_makeshlibs:
 	dh_makeshlibs -Xusr/lib/$(DEB_HOST_MULTIARCH)/ubuntu-system-settings
 
@@ -77,4 +69,4 @@ override_dh_gencontrol:
 DH_MIGRATIONS = $(shell dpkg-vendor --derives-from Ubuntu && echo "--with migrations")
 
 %:
-	dh $@ --with python3 $(DH_MIGRATIONS)
+	dh $@ $(DH_MIGRATIONS)
