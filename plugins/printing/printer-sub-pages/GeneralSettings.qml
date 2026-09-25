@@ -31,7 +31,7 @@ Column {
         id: description
         text: i18n.tr("Description")
         field.text: printer.description
-        onFieldTextChanged: printer.description = fieldText
+        onFieldTextChanged: (fieldText) => printer.description = fieldText
     }
 
     ListItems.ValueSelector {

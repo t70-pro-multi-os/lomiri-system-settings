@@ -11,7 +11,7 @@
 #include <QFile>
 
 
-QString appPath = QStandardPaths::writableLocation(QStandardPaths::DataLocation);
+QString appPath = QStandardPaths::writableLocation(QStandardPaths::AppDataLocation);
 #define CERTS_PATH appPath +"/wifi/ssl/certs/"
 #define KEYS_PATH  appPath +"/wifi/ssl/private/"
 #define PACS_PATH  appPath +"/wifi/ssl/pac/"

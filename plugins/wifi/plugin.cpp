@@ -19,7 +19,7 @@
 
 #include <QtQml>
 #include <QtQml/QQmlContext>
-#include "unitymenumodelstack.h"
+#include "objectstack.h"
 #include "wifidbushelper.h"
 #include "previousnetworkmodel.h"
 #include "certhandler.h"
@@ -45,7 +45,7 @@ QObject* dbusProvider(QQmlEngine* engine, QJSEngine* /* scriptEngine */)
 void BackendPlugin::registerTypes(const char *uri)
 {
     Q_ASSERT(uri == QLatin1String("Lomiri.SystemSettings.Wifi"));
-    qmlRegisterType<UnityMenuModelStack>(uri, 1, 0, "UnityMenuModelStack");
+    qmlRegisterType<ObjectStack>(uri, 1, 0, "ObjectStack");
     qmlRegisterSingletonType<WifiDbusHelper>(uri, 1, 0, "DbusHelper", dbusProvider);
     qmlRegisterType<PreviousNetworkModel>(uri, 1, 0, "PreviousNetworkModel");
     qmlRegisterType<CertificateListModel>(uri, 1, 0, "CertificateListModel");

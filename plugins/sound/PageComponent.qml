@@ -150,7 +150,7 @@ ItemPage {
                         serverProperty: "serverValue"
                         maximumWaitBufferInterval: 16
 
-                        onSyncTriggered: soundActionGroup.volume.updateState(value);
+                        onSyncTriggered: (value) => soundActionGroup.volume.updateState(value)
                     }
                 }
 

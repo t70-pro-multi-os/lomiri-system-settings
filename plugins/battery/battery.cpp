@@ -57,6 +57,9 @@ void BatteryBackend::choosePrimaryDevice() {
 
     client = up_client_new();
 
+    if (!client)
+        return;
+
 #if !UP_CHECK_VERSION(0, 99, 0)
     gboolean returnIsOk;
 
@@ -67,6 +70,9 @@ void BatteryBackend::choosePrimaryDevice() {
 #endif
 
     devices = up_client_get_devices2(client);
+
+    if (!devices)
+        return;
 
     for (uint i=0; i < devices->len; i++) {
         UpDevice *device;

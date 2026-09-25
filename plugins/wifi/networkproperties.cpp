@@ -19,7 +19,7 @@ void NetworkPropertiesModel::setIpAddress(const QStringList &ipAddress)
 {
     if (m_ipAddress != ipAddress) {
         m_ipAddress = ipAddress;
-        emit ipAddressChanged();
+        Q_EMIT ipAddressChanged();
     }
 }
 
@@ -32,7 +32,7 @@ void NetworkPropertiesModel::setNetmask(const QString &netmask)
 {
     if (m_netmask != netmask) {
         m_netmask = netmask;
-        emit netmaskChanged();
+        Q_EMIT netmaskChanged();
     }
 }
 
@@ -45,7 +45,7 @@ void NetworkPropertiesModel::setGateway(const QString &gateway)
 {
     if (m_gateway != gateway) {
         m_gateway = gateway;
-        emit gatewayChanged();
+        Q_EMIT gatewayChanged();
     }
 }
 
@@ -58,6 +58,6 @@ void NetworkPropertiesModel::setPassword(const QString &password)
 {
     if (m_password != password) {
         m_password = password;
-        emit passwordChanged();
+        Q_EMIT passwordChanged();
     }
 }

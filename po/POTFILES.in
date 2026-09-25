@@ -288,12 +288,12 @@ plugins/wifi/networkproperties.h
 plugins/wifi/nm_manager_proxy.h
 plugins/wifi/nm_settings_connection_proxy.h
 plugins/wifi/nm_settings_proxy.h
+plugins/wifi/objectstack.cpp
+plugins/wifi/objectstack.h
 plugins/wifi/plugin.cpp
 plugins/wifi/plugin.h
 plugins/wifi/previousnetworkmodel.cpp
 plugins/wifi/previousnetworkmodel.h
-plugins/wifi/unitymenumodelstack.cpp
-plugins/wifi/unitymenumodelstack.h
 plugins/wifi/wifidbushelper.cpp
 plugins/wifi/wifidbushelper.h
 src/SystemSettings/IconWithFallback.qml

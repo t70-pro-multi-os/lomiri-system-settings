@@ -65,7 +65,7 @@ Sound::Sound(QObject *parent) :
     mSystemNotificationPaths = getAbsolutePaths(QStringLiteral(NOTIFICATION_RELATIVE_PATH));
 
     // custom paths
-    mCustomRingtonePath = QString(QStandardPaths::writableLocation(QStandardPaths::DataLocation) + "/Music");
+    mCustomRingtonePath = QString(QStandardPaths::writableLocation(QStandardPaths::AppDataLocation) + "/Music");
     mCustomNotificationPath = mCustomRingtonePath + "/Message";
     mCustomCalendarPath = mCustomRingtonePath + "/Calendar";
 

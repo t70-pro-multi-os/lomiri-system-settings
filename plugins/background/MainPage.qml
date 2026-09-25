@@ -156,7 +156,7 @@ ItemPage {
                 backgroundPanel: backgroundPanel
                 title: i18n.tr("System art")
                 current: welcomeBackground
-                onSelected: preview({ uri: uri })
+                onSelected: (uri) => preview({ uri: uri })
             }
             ListItem.ThinDivider { }
 
@@ -172,7 +172,7 @@ ItemPage {
                 current: welcomeBackground
                 editable: true
                 isCustom: true
-                onSelected: preview({ uri: uri })
+                onSelected: (uri) => preview({ uri: uri })
             }
             ListItem.Divider { }
         }

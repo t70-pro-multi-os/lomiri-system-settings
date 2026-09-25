@@ -235,7 +235,7 @@ ItemPage {
                 text: i18n.tr("Filter drivers")
                 enabled: fieldsColumn.enabled
                 visible: driverSelector.selectedIndex == 0
-                onFieldTextChanged: Printers.driverFilter = fieldText
+                onFieldTextChanged: (fieldText) => Printers.driverFilter = fieldText
             }
 
             ScrollView {

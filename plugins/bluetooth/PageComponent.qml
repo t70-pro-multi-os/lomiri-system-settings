@@ -66,7 +66,7 @@ ItemPage {
     LomiriBluetoothPanel {
         id: backend
 
-        onDevicePairingDone: {
+        onDevicePairingDone: function(device) {
             console.log("Got pairing status notification for device " + device.address)
 
             if (device != root.currentDevice)

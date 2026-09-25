@@ -115,7 +115,7 @@ ItemPage {
                 }
                 wrapMode: Text.Wrap
                 linkColor: Theme.palette.normal.backgroundText
-                onLinkActivated: {
+                onLinkActivated: function(link) {
                     Qt.openUrlExternally(link)
                 }
             }

@@ -115,7 +115,7 @@ ItemPage {
                             30).arg(30),
                     i18n.tr("Never")]
                 expanded: true
-                onDelegateClicked: {
+                onDelegateClicked: function(index) {
                     if (root.usePowerd) {
                         powerSettings.activityTimeout = root.idleValues[index]
                         // ensure dimTimeout is 10 seconds less than activityTimeout

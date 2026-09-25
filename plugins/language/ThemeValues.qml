@@ -65,7 +65,7 @@ ItemPage {
                 }
                 model: themeModel
                 expanded: true
-                onDelegateClicked: {
+                onDelegateClicked: function(index) {
                     settings.theme = themeModel[index].value
                     highlightWhenPressed: false
                 }

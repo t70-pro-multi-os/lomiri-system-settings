@@ -39,7 +39,7 @@ SettingsListItems.Icon {
             serverTarget: helper
             serverProperty: "inFlightMode"
 
-            onSyncTriggered: helper.setFlightMode(value)
+            onSyncTriggered: (value) => helper.setFlightMode(value)
         }
 
         FlightMode.Helper {

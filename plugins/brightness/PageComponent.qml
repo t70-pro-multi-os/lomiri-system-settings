@@ -110,7 +110,7 @@ ItemPage {
                     serverProperty: "serverValue"
                     maximumWaitBufferInterval: 16
 
-                    onSyncTriggered: indicatorPower.brightness.updateState(value / 100.0)
+                    onSyncTriggered: (value) => indicatorPower.brightness.updateState(value / 100.0)
                 }
 
                 /* Disables interaction with the slider when auto-brightness is enabled.

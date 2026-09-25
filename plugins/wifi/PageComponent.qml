@@ -40,7 +40,7 @@ ItemPage {
             menuStack.head = menuModel;
         }
     }
-    UnityMenuModelStack {
+    ObjectStack {
         id: menuStack
     }
     MenuItemFactory {

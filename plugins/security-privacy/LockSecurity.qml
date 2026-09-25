@@ -69,9 +69,9 @@ ItemPage {
         });
     }
 
-    RegExpValidator {
+    RegularExpressionValidator {
         id: passcodeValidator
-        regExp: /\d{4,}/
+        regularExpression: /\d{4,}/
     }
 
     Component {
@@ -484,7 +484,7 @@ ItemPage {
                     }
                 }
                 selectedIndex: model.findIndex(element => element.method === securityPrivacy.securityType)
-                onDelegateClicked: {
+                onDelegateClicked: function(index) {
                     const requestedMethod = model[index].method
                     openDialog(requestedMethod)
                 }
@@ -536,7 +536,7 @@ ItemPage {
                         text: name
                         subText: description
                     }
-                    onDelegateClicked: {
+                    onDelegateClicked: function(index) {
                         if (index === selectedIndex) {
                             return; // nothing to do
                         }
