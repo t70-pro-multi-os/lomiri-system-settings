@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-24 18:25+0000\n"
-"PO-Revision-Date: 2026-09-24 18:26+0000\n"
+"PO-Revision-Date: 2026-10-01 19:51+0000\n"
 "Last-Translator: Alagirisamy Rengaraj <radhaalagirisamy@gmail.com>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings/ta/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.10.dev0\n"
+"X-Generator: Weblate 2026.10\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 
 #: lomiri-system-settings.desktop.in:2 src/main.cpp:59
@@ -46,12 +46,12 @@ msgid ""
 "In Developer Mode, anyone can access, change or delete anything on this "
 "device by connecting it to another device."
 msgstr ""
-"'மேம்பாட்டாளர்' முறையில், இந்த சாதனத்தை மற்றொரு சாதனத்துடன் இணத்து, இதிலிருக்கும் "
-"எதையும் அனுகவோ, மாற்றவோ, அழிக்கவோ முடியும்."
+"'மேம்பாட்டாளர்' முறையில், இந்த சாதனத்தை மற்றொரு சாதனத்துடன் இணைத்து, இதிலிருக்கும் எதையும் "
+"அணுகவோ, மாற்றவோ, அழிக்கவோ முடியும்."
 
 #: plugins/about/DevMode.qml:104
 msgid "Show Restart to Recovery in the power dialog"
-msgstr ""
+msgstr "ஆற்றல் உரையாடலில் மீட்புக்கு மீள்துவக்கத்தைக் காட்டு"
 
 #: plugins/about/DevMode.qml:121
 msgid "You need a passcode or passphrase set to use Developer Mode."
@@ -70,11 +70,11 @@ msgstr "மன்னிக்கவும், இந்த உரிமத்த
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugins/about/PageComponent.qml:33 plugin-strings.generated.js:2
 msgid "System information"
-msgstr "கணினி செய்தி"
+msgstr "கணினித் தகவல்"
 
 #: plugins/about/PageComponent.qml:118
 msgid "Serial"
-msgstr "தொடர்"
+msgstr "வரிசை எண்"
 
 #: plugins/about/PageComponent.qml:126
 msgid "Press to show"
@@ -98,17 +98,17 @@ msgstr "அருகலை முகவரி"
 
 #: plugins/about/PageComponent.qml:164
 msgid "Bluetooth address"
-msgstr "ப்ளூடூத் முகவரி"
+msgstr "நீலப்பல் முகவரி"
 
 #: plugins/about/PageComponent.qml:175 plugins/about/Storage.qml:31
 msgid "Storage"
-msgstr "சேமிப்பகம்"
+msgstr "சேமிப்பு"
 
 #. TRANSLATORS: that's the free disk space, indicated in the most appropriate storage unit
 #: plugins/about/PageComponent.qml:177
 #, qt-format
 msgid "%1 free"
-msgstr "%1 மீதமுள்ளது"
+msgstr "%1 மீதி இடம்"
 
 #: plugins/about/PageComponent.qml:184
 msgid "Software:"
@@ -132,7 +132,7 @@ msgstr "எப்போதுமில்லை"
 
 #: plugins/about/PageComponent.qml:218
 msgid "Check for updates"
-msgstr "புதுப்பிக்க வேண்டியதை சரிபார்"
+msgstr "புதுப்பிப்புகளைத் தேடு"
 
 #: plugins/about/PageComponent.qml:249
 msgid "Legal:"
@@ -156,7 +156,7 @@ msgstr "ஆய்கிறது"
 
 #: plugins/about/Storage.qml:123
 msgid "System Reserved"
-msgstr "கணினி பாதுகாக்கப்பட்டுள்ளது"
+msgstr "கணினிக்கு ஒதுக்கப்பட்டுள்ளது"
 
 #: plugins/about/Storage.qml:124
 msgid "Used by system"
@@ -184,7 +184,7 @@ msgstr "பதிவிறக்கங்கள்"
 
 #: plugins/about/Storage.qml:130
 msgid "Waydroid"
-msgstr "ஆன்பெட்டி"
+msgstr "வேடிராய்டு"
 
 #: plugins/about/Storage.qml:131
 msgid "Libertine"
@@ -196,15 +196,15 @@ msgstr "மற்ற கோப்புகள்"
 
 #: plugins/about/Storage.qml:133
 msgid "Used by apps"
-msgstr "பயன்பாடுகளால் பயன்படுத்தப்படுகிறது"
+msgstr "செயலிகளால் பயன்படுத்தப்படுகிறது"
 
 #: plugins/about/Storage.qml:191
 msgid "Total storage"
-msgstr "மொத்த சேமிப்பகம்"
+msgstr "மொத்த சேமிப்பு"
 
 #: plugins/about/Storage.qml:215
 msgid "Free space"
-msgstr "காலியான இடம்"
+msgstr "காலி இடம்"
 
 #: plugins/about/Storage.qml:229
 msgid "By name"
@@ -225,7 +225,7 @@ msgstr "இயங்குதளக் கட்டுமான விவரங�
 
 #: plugins/about/Version.qml:60
 msgid "OS update channel"
-msgstr "OS புதுப்பிப்பு சேனல்"
+msgstr "இயங்குதளம் புதுப்பிப்பு தடம்"
 
 #: plugins/about/Version.qml:67
 msgid "OS build number"
@@ -233,15 +233,15 @@ msgstr "இயங்குதளக் கட்டுமான எண்"
 
 #: plugins/about/Version.qml:74
 msgid "Kernel"
-msgstr "கர்னல்"
+msgstr "மையக்கரு"
 
 #: plugins/about/Version.qml:80
 msgid "Build ABI"
-msgstr "அபி உருவாக்கு"
+msgstr "கட்டுமானம் ABI"
 
 #: plugins/about/Version.qml:86
 msgid "UBports Image part"
-msgstr "UBports படிமப் பகுதி"
+msgstr "உபுண்டுதுறைகள் படிமப் பகுதி"
 
 #: plugins/about/Version.qml:94
 msgid "Ubuntu build description"
@@ -249,11 +249,11 @@ msgstr "உபுண்டு கட்டுமான விரிவுரை"
 
 #: plugins/about/Version.qml:100
 msgid "Device Image part"
-msgstr "சாதனப் படிமப் பகுதி"
+msgstr "சாதனம் படிமப் பகுதி"
 
 #: plugins/about/Version.qml:107
 msgid "Device build description"
-msgstr "சாதனசக் கட்டுமான விரிவுரை"
+msgstr "சாதனம் கட்டுமான விரிவுரை"
 
 #: plugins/about/Version.qml:114
 msgid "Customization Image part"
@@ -312,18 +312,18 @@ msgstr "உலகளாவிய கருப்பொருள் அமைப�
 
 #: plugins/background/MainPage.qml:107
 msgid "Enable dark mode for the environment"
-msgstr "சுற்றுச்சூழலுக்கு இருண்ட பயன்முறையை இயக்கவும்"
+msgstr "சுற்றுச்சூழலுக்கு அடர்முறையை இயக்கவும்"
 
 #: plugins/background/MainPage.qml:118
 msgid "Enable dark mode for apps"
-msgstr "பயன்பாடுகளுக்கான இருண்ட பயன்முறையை இயக்கவும்"
+msgstr "செயலிகளுக்கு அடர்முறையை இயக்கவும்"
 
 #: plugins/background/MainPage.qml:127
 msgid ""
 "Note: You may have to restart the applications for the change to take effect."
 msgstr ""
-"குறிப்பு: மாற்றம் நடைமுறைக்கு வருவதற்கான விண்ணப்பங்களை நீங்கள் மறுதொடக்கம் செய்ய "
-"வேண்டியிருக்கும்."
+"குறிப்பு: மாற்றம் நடைமுறைக்கு வருவதற்கு செயலிகளை நீங்கள் மறுதொடக்கம் செய்ய "
+"வேண்டியதிருக்கும்."
 
 #: plugins/background/MainPage.qml:133
 msgid "Visual effects:"
@@ -331,7 +331,7 @@ msgstr "காட்சி விளைவுகள்:"
 
 #: plugins/background/MainPage.qml:137
 msgid "Enable blur effects"
-msgstr "மங்கலான விளைவுகளை இயக்கவும்"
+msgstr "மங்கலாக்கும் விளைவுகளை இயக்கவும்"
 
 #: plugins/background/MainPage.qml:146
 msgid "Background image:"
@@ -347,7 +347,7 @@ msgstr "தனிப்பயன்"
 
 #: plugins/background/MainPage.qml:231
 msgid "Choose application"
-msgstr "பயன்பாட்டைத் தேர்வுசெய்க"
+msgstr "செயலியைத் தேர்வுசெய்க"
 
 #: plugins/background/Preview.qml:54
 msgid "Preview"
@@ -357,7 +357,7 @@ msgstr "முன்பார்வை"
 #: plugins/security-privacy/LockSecurity.qml:363
 #: plugins/time-date/TimePicker.qml:85
 msgid "Set"
-msgstr "அமைக்க"
+msgstr "அமை"
 
 #: plugins/background/WallpaperGrid.qml:265
 msgid "Not possible"
@@ -404,7 +404,7 @@ msgstr[1] "%1 மணி நேரங்களுக்கு முன்"
 
 #: plugins/battery/PageComponent.qml:100
 msgid "Charge level"
-msgstr "மின்கல அளவு"
+msgstr "மின்னேற்றம் அளவு"
 
 #. TRANSLATORS: %1 refers to a percentage that indicates the charging level of the battery
 #: plugins/battery/PageComponent.qml:108
@@ -426,37 +426,37 @@ msgstr "இப்போது மின்னேற்றுகிறது"
 
 #: plugins/battery/PageComponent.qml:272
 msgid "Last full charge"
-msgstr "இறுதியான முழு மின்கலம்"
+msgstr "இறுதி முழு மின்னேற்றம்"
 
 #: plugins/battery/PageComponent.qml:274
 msgid "Fully charged"
-msgstr "முழு மின்கலமும் மின்னேற்றப்பட்டது"
+msgstr "முழுவதும் மின்னேற்றப்பட்டது"
 
 #: plugins/battery/PageComponent.qml:301
 msgid "Show battery percentage in indicator"
-msgstr "காட்டியில் பேட்டரி சதவீதத்தைக் காட்டு"
+msgstr "குறிகாட்டியில் மின்கலம் சதவீதம் காட்டு"
 
 #: plugins/battery/PageComponent.qml:313
 msgid "Show charging information on lock screen"
-msgstr "பூட்டுத் திரையில் சார்சிங் தகவல்களைக் காட்டு"
+msgstr "பூட்டுத் திரையில் மின்னேற்றத் தகவல் காட்டு"
 
 #: plugins/battery/PageComponent.qml:317
 msgid "Ways to reduce battery use:"
-msgstr "மின்கலப் பயன்பாட்டடை குறைப்பதற்க்கான வழிகள்:"
+msgstr "மின்கலப் பயன்பாட்டை குறைப்பதற்கான வழிகள்:"
 
 #: plugins/battery/PageComponent.qml:321
 msgid "Display brightness"
-msgstr "ஒளியளவு"
+msgstr "காட்சி வெளிச்சம்"
 
 #: plugins/battery/PageComponent.qml:346
 #: plugins/security-privacy/PhoneLocking.qml:115
 msgid "Lock when idle"
-msgstr "வேலையற்ற நிலையில் பூட்டுக"
+msgstr "செயலற்ற நிலையில் பூட்டுக"
 
 #: plugins/battery/PageComponent.qml:346
 #: plugins/security-privacy/PhoneLocking.qml:116
 msgid "Sleep when idle"
-msgstr "வேலையற்ற நிலையில் உறங்குக"
+msgstr "செயலற்ற நிலையில் உறங்குக"
 
 #. TRANSLATORS: %1 is the number of seconds
 #: plugins/battery/PageComponent.qml:354
@@ -464,8 +464,8 @@ msgstr "வேலையற்ற நிலையில் உறங்குக"
 #, qt-format
 msgid "After %1 second"
 msgid_plural "After %1 seconds"
-msgstr[0] "%1 நிமிடத்திற்கு பிறகு"
-msgstr[1] "%1 நிமிடங்களுக்கு பிறகு"
+msgstr[0] "%1 வினாடிக்குப் பின்னர்"
+msgstr[1] "%1 வினாடிகளுக்குப் பின்னர்"
 
 #. TRANSLATORS: %1 is the number of minutes
 #: plugins/battery/PageComponent.qml:358 plugins/battery/PageComponent.qml:366
@@ -496,39 +496,40 @@ msgstr "அருகலை"
 #: plugins/battery/PageComponent.qml:433 plugins/bluetooth/PageComponent.qml:35
 #: plugins/bluetooth/PageComponent.qml:258 plugin-strings.generated.js:76
 msgid "Bluetooth"
-msgstr "ப்ளூடூத்"
+msgstr "நீலப்பல்"
 
 #: plugins/battery/SleepValues.qml:68
 msgid "Lock the device when it's not in use:"
-msgstr "தொலைப்பேசி, பயன்பாட்டில் இல்லாதபோது பூட்டு:"
+msgstr "தொலைபேசி பயன்பாட்டில் இல்லாதபோது பூட்டு:"
 
 #: plugins/battery/SleepValues.qml:69
 msgid "Put the device to sleep when it is not in use:"
-msgstr "தொலைப்பேசி, பயன்பாட்டில் இல்லாதபோது உறங்கச்செய்:"
+msgstr "தொலைபேசி பயன்பாட்டில் இல்லாதபோது உறங்கச்செய்:"
 
 #. TRANSLATORS: %1 is the number of seconds
 #: plugins/battery/SleepValues.qml:81
 #, qt-format
 msgid "After %1 seconds"
 msgid_plural "After %1 seconds"
-msgstr[0] "%1 வினாடிக்குப் பிறகு"
-msgstr[1] "%1 வினாடிகளுக்குப் பிறகு"
+msgstr[0] "%1 வினாடிக்குப் பின்னர்"
+msgstr[1] "%1 வினாடிகளுக்குப் பின்னர்"
 
 #: plugins/battery/SleepValues.qml:133
 msgid ""
 "Shorter times are more secure. Device won't lock during calls or video "
 "playback."
 msgstr ""
-"குறைவான நேரங்களே அதிகப் பாதுகாப்பானது. படம் பார்க்கும்பொழுதோ அல்லது அழைப்பிலிருக்கும் "
+"குறைவான நேரங்களே அதிகப் பாதுகாப்பானது. காணொலி பார்க்கும்பொழுதோ அல்லது அழைப்பிலிருக்கும் "
 "பொழுதோ சாதனம் பூட்டப்படாது."
 
 #: plugins/battery/SleepValues.qml:133
 msgid "Device won’t sleep during calls or video playback."
-msgstr "சாதனம் அழைப்பிலிருக்கும் பொழுதோ அல்லது படம் பார்க்கும் பொழுதோ உறங்காது."
+msgstr ""
+"சாதனம் அழைப்பிலிருக்கும் பொழுதோ அல்லது காணொலி பார்க்கும் பொழுதோ உறங்காது."
 
 #: plugins/bluetooth/AuthorizationRequestDialog.qml:26
 msgid "Bluetooth Pairing Authorization Request"
-msgstr "ப்ளூடூத் இணைப்பிற்கான அதிகாரக்கோரிக்கை"
+msgstr "நீலப்பல் இணைப்பிற்கான அதிகாரம் வழங்கல் கோரிக்கை"
 
 #. TRANSLATORS: %1 is the name of the bluetooth device which requires authorization
 #: plugins/bluetooth/AuthorizationRequestDialog.qml:34
@@ -551,7 +552,7 @@ msgstr "மறுத்துவிடு"
 #: plugins/bluetooth/ProvidePasskeyDialog.qml:28
 #: plugins/bluetooth/ProvidePinCodeDialog.qml:28
 msgid "Bluetooth Pairing Request"
-msgstr "ப்ளூடூத் இணைப்பிற்கான கோரிக்கை"
+msgstr "நீலப்பல் இணைப்பிற்கான கோரிக்கை"
 
 #. TRANSLATORS: %1 is the name of the bluetooth device being paired
 #: plugins/bluetooth/ConfirmPasskeyDialog.qml:37
@@ -602,27 +603,27 @@ msgstr "இணக்கி (Modem)"
 
 #: plugins/bluetooth/DevicePage.qml:51 src/qml/MainWindow.qml:246
 msgid "Network"
-msgstr "இணைப்பு"
+msgstr "பிணையம்"
 
 #: plugins/bluetooth/DevicePage.qml:52
 msgid "Headset"
-msgstr "காதொலிப்பான்"
+msgstr "தலைமாட்டு பேச்சுக் கருவி"
 
 #: plugins/bluetooth/DevicePage.qml:53
 msgid "Headphones"
-msgstr "காதொலிப்பான்கள்"
+msgstr "தலைமாட்டு தொலைபேசி"
 
 #: plugins/bluetooth/DevicePage.qml:54
 msgid "Video"
-msgstr "காணொளி"
+msgstr "காணொலி"
 
 #: plugins/bluetooth/DevicePage.qml:55
 msgid "Other Audio"
-msgstr "மற்ற ஓலிகள்"
+msgstr "மற்ற ஒலிகள்"
 
 #: plugins/bluetooth/DevicePage.qml:56
 msgid "Joypad"
-msgstr "சாய்பாட்"
+msgstr "கட்டுப்பாட்டு சாதனம்"
 
 #: plugins/bluetooth/DevicePage.qml:57
 msgid "Keyboard"
@@ -630,7 +631,7 @@ msgstr "விசைப்பலகை"
 
 #: plugins/bluetooth/DevicePage.qml:58
 msgid "Tablet"
-msgstr "வரைப்பட்டிகை (Tablet)"
+msgstr "கைக்கணினி"
 
 #: plugins/bluetooth/DevicePage.qml:59 plugins/mouse/Connected.qml:48
 msgid "Mouse"
@@ -643,7 +644,7 @@ msgstr "அச்சுப்பொறி"
 #: plugins/bluetooth/DevicePage.qml:61
 #: plugins/security-privacy/AppAccess.qml:75
 msgid "Camera"
-msgstr "ஒளிப்படக் கருவி"
+msgstr "ஒளிப்படக்கருவி"
 
 #: plugins/bluetooth/DevicePage.qml:62
 msgid "Watch"
@@ -659,7 +660,7 @@ msgstr "மிகச்சிறந்த"
 
 #: plugins/bluetooth/DevicePage.qml:70
 msgid "Good"
-msgstr "நன்றான"
+msgstr "நன்று"
 
 #: plugins/bluetooth/DevicePage.qml:71
 msgid "Fair"
@@ -682,7 +683,7 @@ msgstr "வகை"
 #: plugins/bluetooth/DevicePage.qml:124
 #: plugins/printing/printer-sub-pages/Status.qml:26
 msgid "Status"
-msgstr "நிலைப்பாடு"
+msgstr "நிலை"
 
 #: plugins/bluetooth/DevicePage.qml:128
 #: plugins/printing/printer-sub-pages/Status.qml:78
@@ -691,7 +692,7 @@ msgstr "முகவரி"
 
 #: plugins/bluetooth/DevicePage.qml:132
 msgid "Signal Strength"
-msgstr "சமிக்கையின் வலிமை"
+msgstr "சமிக்ஞையின் வலிமை"
 
 #: plugins/bluetooth/DevicePage.qml:137
 msgid "Connect automatically when detected:"
@@ -714,7 +715,7 @@ msgstr "இந்தச் சாதனத்தை மறக்கவும்"
 #: plugins/bluetooth/DisplayPinCodeDialog.qml:34
 #, qt-format
 msgid "Please enter the following PIN on %1 and press “Enter” on the keyboard:"
-msgstr "பின்வரும் குறியீடை %1-ல் உள்ளிட்டு, \"Enter\" விசையைத் தட்டுக:"
+msgstr "பின்வரும் த அ எ குறியீடை %1-ல் உள்ளிட்டு, \"உள்நுழை\" விசையைத் தட்டுக:"
 
 #: plugins/bluetooth/PageComponent.qml:275
 msgid "Discoverable"
@@ -726,7 +727,7 @@ msgstr "கண்டுபிடிக்க முடியாத"
 
 #: plugins/bluetooth/PageComponent.qml:283
 msgid "Paired devices:"
-msgstr "இணை சாதனங்கள்:"
+msgstr "இணைத்த சாதனங்கள்:"
 
 #: plugins/bluetooth/PageComponent.qml:350
 msgid "Available devices:"
@@ -734,7 +735,7 @@ msgstr "கிடைக்கும் சாதனங்கள்:"
 
 #: plugins/bluetooth/PageComponent.qml:360
 msgid "Searching…"
-msgstr "தெடுகின்றது…"
+msgstr "தேடுகின்றது…"
 
 #: plugins/bluetooth/PageComponent.qml:393
 msgid "None detected"
@@ -744,36 +745,37 @@ msgstr "எதுவும் கண்டறியப்படவில்ல�
 #: plugins/bluetooth/ProvidePinCodeDialog.qml:36
 #, qt-format
 msgid "PIN for '%1'"
-msgstr "'%1'-ற்கான குறியீட்டு எண்"
+msgstr "'%1'-ற்கான த அ எ குறியீட்டு எண்"
 
 #: plugins/bluetooth/ProvidePasskeyDialog.qml:62
 #: plugins/bluetooth/ProvidePinCodeDialog.qml:63
 msgid "Pair"
-msgstr "இணை"
+msgstr "இணை சேர்"
 
 #: plugins/brightness/PageComponent.qml:35
 #: plugins/brightness/plugin/brightness-plugin.cpp:67
 msgid "Brightness & Display"
-msgstr "ஒளிர்வளவு & திரை"
+msgstr "வெளிச்சம் & காட்சி"
 
 #. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
 #: plugins/brightness/PageComponent.qml:35
 #: plugins/brightness/plugin/brightness-plugin.cpp:65
 #: plugin-strings.generated.js:100
 msgid "Brightness"
-msgstr "ஒளிர்வளவு"
+msgstr "வெளிச்சம்"
 
 #: plugins/brightness/PageComponent.qml:88
 msgid "Display brightness:"
-msgstr "பிரகாசத்தைக் காண்பி:"
+msgstr "காட்சி வெளிச்சம்:"
 
 #: plugins/brightness/PageComponent.qml:126
 msgid "Adjust automatically"
-msgstr "தானாகவே ஒழுங்குபடுத்து"
+msgstr "தானாகவே தகவமை"
 
 #: plugins/brightness/PageComponent.qml:141
 msgid "Brightens and dims the display to suit the surroundings."
-msgstr "சுற்றுச் சூழலலிற்கேற்றவாரு திரையை ஒளிர மற்றும் மழுங்கச் செய்யும்."
+msgstr ""
+"சுற்றுச் சூழலுக்கு ஏற்றவாறு காட்சியை வெளிச்சமாக மற்றும் மங்கலாகச் செய்யும்."
 
 #: plugins/brightness/PageComponent.qml:148
 msgid "Display:"
@@ -781,34 +783,34 @@ msgstr "காட்சி:"
 
 #: plugins/brightness/PageComponent.qml:154
 msgid "External display"
-msgstr "வெளிப்புறத் திரை"
+msgstr "வெளிப்புறக் காட்சித்திரை"
 
 #: plugins/brightness/PageComponent.qml:171
 msgid "Wireless display"
-msgstr "அருகலைத் திரை"
+msgstr "அருகலை காட்சித் திரை"
 
 #: plugins/brightness/PageComponent.qml:174
 #: plugins/hotspot/PageComponent.qml:155
 msgid "Wi-Fi is off"
-msgstr "வைஃபை முடக்கப்பட்டுள்ளது"
+msgstr "அருகலை அணைக்கப்பட்டுள்ளது"
 
 #: plugins/brightness/PageComponent.qml:175
 #: plugins/brightness/WifiDisplays.qml:140
 #: plugins/brightness/WifiDisplays.qml:184
 msgid "Not connected"
-msgstr "இணைப்பிலில்லை"
+msgstr "இணைக்கப்படவில்லை"
 
 #: plugins/brightness/WifiDisplays.qml:27
 msgid "Wireless Display"
-msgstr "அருகலைத் திரை"
+msgstr "அருகலை காட்சித்திரை"
 
 #: plugins/brightness/WifiDisplays.qml:112
 msgid "No displays detected"
-msgstr "எந்தத் திரையும் கண்டறியப்படவில்லை"
+msgstr "எந்த காட்சித்திரையும் கண்டறியப்படவில்லை"
 
 #: plugins/brightness/WifiDisplays.qml:125
 msgid "Connected display:"
-msgstr "இணைந்த திரை:"
+msgstr "இணைக்கப்பட்ட காட்சித் திரை:"
 
 #: plugins/brightness/WifiDisplays.qml:140
 msgid "Connecting"
@@ -816,21 +818,21 @@ msgstr "இணைக்கிறது"
 
 #: plugins/brightness/WifiDisplays.qml:158
 msgid "Use another display:"
-msgstr "வேறு திரையைப் பயன்படுத்துக:"
+msgstr "வேறு காட்சித்திரையைப் பயன்படுத்துக:"
 
 #: plugins/brightness/WifiDisplays.qml:158
 msgid "Choose a display:"
-msgstr "திரையைத் தேர்வுசெய்க:"
+msgstr "ஒரு காட்சித்திரையைத் தேர்வுசெய்க:"
 
 #: plugins/brightness/WifiDisplaysAlert.qml:32
 #, qt-format
 msgid "This device failed to connect to %1."
-msgstr "%1 சாதனத்துடன் இணைக்க இயலவில்லை."
+msgstr "%1 உடன் இணைக்க இந்த சாதனம் தோல்வியுற்றது."
 
 #: plugins/brightness/WifiDisplaysAlert.qml:34
 #, qt-format
 msgid "There was an unknown error connecting to %1."
-msgstr "%1 இணைக்கும்பொழுது தெறியாத பிழை ஏற்பட்டுவிட்டது."
+msgstr "%1 உடன் இணைக்கையில் ஒரு தெரியாத பிழை ஏற்பட்டது."
 
 #. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
 #: plugins/example/PageComponent.qml:28 plugin-strings.generated.js:112
@@ -848,11 +850,11 @@ msgstr "சைகைகள்"
 
 #: plugins/gestures/PageComponent.qml:58
 msgid "Tap to wake"
-msgstr "எழுந்திருக்க தட்டவும்"
+msgstr "விழித்திட தட்டவும்"
 
 #: plugins/gestures/PageComponent.qml:78
 msgid "Double-tap anywhere on the screen to wake device."
-msgstr "சாதனத்தை எழுப்ப திரையில் எங்கும் இருமுறை தட்டவும்."
+msgstr "சாதனம் விழித்திட திரையில் எங்காவது இருமுறை தட்டவும்."
 
 #: plugins/gestures/PageComponent.qml:92
 msgid "Edge drag areas width:"
@@ -868,28 +870,28 @@ msgid ""
 "With a higher value, the swipe area at the edges to trigger an action is "
 "wider. The default value is 2."
 msgstr ""
-"அதிக மதிப்புடன், ஒரு செயலைத் தூண்டுவதற்கு விளிம்புகளில் ச்வைப் பகுதி அகலமானது. "
-"இயல்புநிலை மதிப்பு 2."
+"அதிக மதிப்பு , ஒரு செயலைத் தூண்டுவதற்கு விளிம்புகளில் தேய்க்கும் பகுதி அகலமாகும். இயல்பு "
+"மதிப்பு 2."
 
 #: plugins/gestures/PageComponent.qml:162
 msgid "Screenshot editor"
-msgstr "திரைக்காட்சி தொகுப்பாளர்"
+msgstr "திரைப்பிடிப்பு திருத்தி"
 
 #: plugins/gestures/PageComponent.qml:181
 msgid "Allow editing screenshots when pressing Vol+ & Vol-."
-msgstr "ஒலி + & ஒலி -அழுத்தும் பொழுதுதிரைப்பிடிப்பை திருத்த அனுமதி."
+msgstr "ஒலி + & ஒலி - அழுத்தும் பொழுது திரைப்பிடிப்பை திருத்த அனுமதி."
 
 #: plugins/hotspot/HotspotSetup.qml:61
 msgid "Change Hotspot Setup"
-msgstr "ஆட்ச்பாட் அமைப்பை மாற்றவும்"
+msgstr "பகிரலை அமைப்பை மாற்றவும்"
 
 #: plugins/hotspot/HotspotSetup.qml:61
 msgid "Set Up Hotspot"
-msgstr "ஆட்ச்பாட்டை அமைக்கவும்"
+msgstr "பகிரலை அமைக்கவும்"
 
 #: plugins/hotspot/HotspotSetup.qml:145
 msgid "Hotspot name"
-msgstr "ஆட்ச்பாட் பெயர்"
+msgstr "பகிரலை பெயர்"
 
 #: plugins/hotspot/HotspotSetup.qml:146
 msgid "Choose a name"
@@ -902,11 +904,11 @@ msgstr "கடவுச்சொல் தேவை (பரிந்துரை
 #: plugins/hotspot/HotspotSetup.qml:197 plugins/wifi/NetworkDetails.qml:87
 #: plugins/wifi/NetworkDetailsBrief.qml:76 plugins/wifi/OtherNetwork.qml:847
 msgid "Show password"
-msgstr "கடவுச்சொல் காண்க"
+msgstr "கடவுச்சொல் காட்டு"
 
 #: plugins/hotspot/HotspotSetup.qml:219
 msgid "Starting the hotspot will turn on Wi-Fi."
-msgstr "ஆட்ச்பாட் தொடங்குவது வைஃபை இயக்கும்."
+msgstr "பகிரலை துவக்குவது அருகலையை இயக்கும்."
 
 #: plugins/hotspot/HotspotSetup.qml:249
 #: plugins/security-privacy/LockSecurity.qml:361
@@ -929,7 +931,7 @@ msgid ""
 "When hotspot is on, other devices can use your cellular data connection over "
 "Wi-Fi. Normal data charges apply."
 msgstr ""
-"ஆட்ச்பாட் இயக்கத்தில் இருக்கும்போது, பிற சாதனங்கள் உங்கள் செல்லுலார் தரவு இணைப்பை வைஃபை "
+"பகிரலை இயக்கத்தில் இருக்கும்போது, பிற சாதனங்கள் உங்கள் அலைபேசி தரவு இணைப்பை அருகலை "
 "வழியாக பயன்படுத்தலாம். சாதாரண தரவு கட்டணங்கள் பொருந்தும்."
 
 #: plugins/hotspot/PageComponent.qml:115
@@ -937,8 +939,8 @@ msgid ""
 "Other devices can use your cellular data connection over the Wi-Fi network. "
 "Normal data charges apply."
 msgstr ""
-"பிற சாதனங்கள் உங்கள் செல்லுலார் தரவு இணைப்பை வைஃபை நெட்வொர்க்கில் பயன்படுத்தலாம். சாதாரண "
-"தரவு கட்டணங்கள் பொருந்தும்."
+"பிற சாதனங்கள் உங்கள் அலைபேசி தரவு இணைப்பை அருகலை பிணையத்தில் பயன்படுத்தலாம். சாதாரண தரவு "
+"கட்டணங்கள் பொருந்தும்."
 
 #: plugins/hotspot/PageComponent.qml:124
 msgid "Change Password/Setup…"
@@ -946,19 +948,19 @@ msgstr "கடவுச்சொல்/அமைப்பை மாற்றவ�
 
 #: plugins/hotspot/PageComponent.qml:124
 msgid "Set Up Hotspot…"
-msgstr "ஆட்ச்பாட்டை அமைக்கவும்…"
+msgstr "பகிரலை அமைக்கவும்…"
 
 #: plugins/hotspot/PageComponent.qml:156
 msgid "In order to create a hotspot, you need to turn Wi-Fi on."
-msgstr "ஒரு ஆட்ச்பாட்டை உருவாக்க, நீங்கள் வைஃபை இயக்க வேண்டும்."
+msgstr "ஒரு பகிரலை உருவாக்க, நீங்கள் அருகலையை இயக்க வேண்டும்."
 
 #: plugins/hotspot/PageComponent.qml:160
 msgid "Turn on Wi-Fi"
-msgstr "வைஃபை இயக்கவும்"
+msgstr "அருகலையை இயக்கவும்"
 
 #: plugins/language/DisplayLanguage.qml:51
 msgid "Display language"
-msgstr "மொழியை காட்டு"
+msgstr "காட்சி மொழி"
 
 #: plugins/language/DisplayLanguage.qml:55
 #: plugins/printing/AddPrinterDetails.qml:44
@@ -977,7 +979,7 @@ msgstr "விசைப்பலகை அமைப்புகள்"
 
 #: plugins/language/KeyboardLayouts.qml:49
 msgid "Current layouts:"
-msgstr "தற்போதைய அமைப்புகள்:"
+msgstr "நடப்பு அமைப்புகள்:"
 
 #: plugins/language/KeyboardLayouts.qml:49
 msgid "All layouts available:"
@@ -990,7 +992,7 @@ msgstr "மொழி & உரை"
 
 #: plugins/language/PageComponent.qml:141
 msgid "Display language…"
-msgstr "மொழியைக் காண்பி…"
+msgstr "காட்சி மொழி…"
 
 #: plugins/language/PageComponent.qml:157
 msgid "Enable on-screen keyboard"
@@ -998,7 +1000,7 @@ msgstr "திரை விசைப்பலகையை இயக்கவு�
 
 #: plugins/language/PageComponent.qml:169
 msgid "On-screen keyboard"
-msgstr "ஆன்-ச்கிரீன் விசைப்பலகை"
+msgstr "திரை விசைப்பலகை"
 
 #: plugins/language/PageComponent.qml:180
 msgid "External keyboard"
@@ -1014,7 +1016,7 @@ msgstr "சுரு இருள்"
 
 #: plugins/language/PageComponent.qml:193
 msgid "Suru Black"
-msgstr "பெறுநர் b ck"
+msgstr "சுரு கருப்பு"
 
 #: plugins/language/PageComponent.qml:194
 msgid "Just White"
@@ -1030,19 +1032,19 @@ msgstr "வெறும் சாம்பல்"
 
 #: plugins/language/PageComponent.qml:197
 msgid "Bordered White"
-msgstr "எல்லை வெள்ளை"
+msgstr "எல்லையிட்ட வெள்ளை"
 
 #: plugins/language/PageComponent.qml:198
 msgid "Bordered Black"
-msgstr "எல்லை கருப்பு"
+msgstr "எல்லையிட்ட கருப்பு"
 
 #: plugins/language/PageComponent.qml:199
 msgid "Bordered Grey"
-msgstr "எல்லை சாம்பல்"
+msgstr "எல்லையிட்ட சாம்பல்"
 
 #: plugins/language/PageComponent.qml:202
 msgid "On-screen keyboard theme"
-msgstr "ஆன்-ச்கிரீன் விசைப்பலகை கருப்பொருள்"
+msgstr "திரை விசைப்பலகை கருப்பொருள்"
 
 #: plugins/language/PageComponent.qml:203
 msgid "Keyboard theme"
@@ -1056,7 +1058,7 @@ msgstr "சொல்திருத்தம்"
 
 #: plugins/language/PageComponent.qml:236
 msgid "Auto correction"
-msgstr "வாகன திருத்தம்"
+msgstr "தன்னிச்சையான திருத்தம்"
 
 #: plugins/language/PageComponent.qml:247
 msgid "Word suggestions"
@@ -1068,19 +1070,21 @@ msgstr "தானாக பெரிய எழுத்தாக்குதல�
 
 #: plugins/language/PageComponent.qml:272
 msgid "Turns on Shift to capitalize the first letter of each sentence."
-msgstr "ஒவ்வொரு வாக்கியத்தின் முதல் எழுத்தை பெரிய எழுத்தாக்க Shift விசையை இயக்கவும்."
+msgstr ""
+"ஒவ்வொரு வாக்கியத்தின் முதல் எழுத்தை பெரிய எழுத்தாக்க மாற்று( Shift) விசையை இயக்கவும்."
 
 #: plugins/language/PageComponent.qml:279
 msgid "Auto punctuation"
-msgstr "ஆட்டோ நிறுத்தற்குறி"
+msgstr "தன்னிச்சையான நிறுத்தற்குறி"
 
 #: plugins/language/PageComponent.qml:291
 msgid "Inserts a period when you tap Space twice."
-msgstr "நீங்கள் இடத்தை இரண்டு முறை தட்டும்போது ஒரு காலத்தை செருகவும்."
+msgstr ""
+"நீங்கள் இடைவெளி(Space) விசையை இரண்டு முறை தட்டும்போது ஒரு காற்புள்ளி இடும்."
 
 #: plugins/language/PageComponent.qml:298
 msgid "Key magnifier"
-msgstr "முக்கிய உருப்பெருக்கி"
+msgstr "முதன்மை உருப்பெருக்கி"
 
 #: plugins/language/PageComponent.qml:309 plugins/sound/PageComponent.qml:330
 msgid "Keyboard sound"
@@ -1100,15 +1104,15 @@ msgstr "வன்பொருள் விசைப்பலகை"
 
 #: plugins/language/PageHardwareKeyboard.qml:63
 msgid "Layouts and other sources"
-msgstr "தளவமைப்புகள் மற்றும் பிற ஆதாரங்கள்"
+msgstr "தளவமைப்புகள் மற்றும் பிற மூலங்கள்"
 
 #: plugins/language/RebootNecessary.qml:34
 msgid "The device needs to restart for changes to take effect."
-msgstr "மாற்றங்கள் நடைமுறைக்கு வருவதற்கு சாதனம் மறுதொடக்கம் செய்ய வேண்டும்."
+msgstr "மாற்றங்கள் நடைமுறைக்கு வருவதற்கு சாதனம் மீள்துவக்கம் செய்ய வேண்டும்."
 
 #: plugins/language/RebootNecessary.qml:38
 msgid "Restart Now"
-msgstr "இப்போது மறுதொடக்கம் செய்யுங்கள்"
+msgstr "இப்போது மீள்துவக்கு"
 
 #: plugins/language/SpellChecking.qml:64
 msgid "Current spelling languages:"
@@ -1121,11 +1125,11 @@ msgstr "அனைத்து மொழிகளும் இருக்க�
 #. TRANSLATORS: This is a keyword or name for the launcher plugin which is used while searching
 #: plugins/launcher/PageComponent.qml:32 plugin-strings.generated.js:170
 msgid "Desktop & Launcher"
-msgstr "டெச்க்டாப் & லாஞ்சர்"
+msgstr "மேசைக்கணினி & துவக்கி"
 
 #: plugins/launcher/PageComponent.qml:67
 msgid "On desktop mode:"
-msgstr "டெச்க்டாப் பயன்முறையில்:"
+msgstr "மேசைக்கணினி முறையில்:"
 
 #: plugins/launcher/PageComponent.qml:75
 msgid "Enable workspaces"
@@ -1133,29 +1137,28 @@ msgstr "பணியிடங்களை இயக்கவும்"
 
 #: plugins/launcher/PageComponent.qml:76
 msgid "Support for multiple virtual workspaces"
-msgstr "பல மெய்நிகர் பணியிடங்களுக்கான உதவி"
+msgstr "பல மெய்நிகர் பணியிடங்களுக்கு ஆதரவு"
 
 #: plugins/launcher/PageComponent.qml:90
 msgid "Always show the launcher"
-msgstr "எப்போதும் துவக்கியைக் காட்டுங்கள்"
+msgstr "எப்போதும் துவக்கியைக் காட்டவும்"
 
 #: plugins/launcher/PageComponent.qml:91
 msgid "Videos and full-screen games may hide it temporarily."
-msgstr "வீடியோக்கள் மற்றும் முழுத் திரை விளையாட்டுகள் அதை தற்காலிகமாக மறைக்கக்கூடும்."
+msgstr ""
+"காணொலிகள் மற்றும் முழுத் திரை விளையாட்டுகள் அதை தற்காலிகமாக மறைக்கக்கூடும்."
 
 #: plugins/launcher/PageComponent.qml:108
 msgid "Icon size:"
-msgstr "படவுரு அளவு:"
+msgstr "சின்னம் அளவு:"
 
 #: plugins/launcher/PageComponent.qml:167
-#, fuzzy
-#| msgid "Edge drag areas width:"
 msgid "Side stage width:"
-msgstr "விளிம்பு இழுவை பகுதிகள் அகலம்:"
+msgstr "பக்க மேடை அகலம்:"
 
 #: plugins/launcher/PageComponent.qml:227
 msgid "Indicator menu width:"
-msgstr ""
+msgstr "குறியீடு பட்டியல் அகலம்:"
 
 #: plugins/launcher/PageComponent.qml:284 plugins/reset/PageComponent.qml:76
 #: plugins/reset/ResetLauncherHome.qml:44
@@ -1164,31 +1167,31 @@ msgstr "துவக்கியை மீட்டமை"
 
 #: plugins/mouse/Connected.qml:62 plugins/mouse/Connected.qml:228
 msgid "Cursor speed:"
-msgstr "கர்சர் வேகம்:"
+msgstr "நிலைகாட்டி வேகம்:"
 
 #: plugins/mouse/Connected.qml:98
 msgid "Wheel scrolling speed:"
-msgstr "சக்கர ச்க்ரோலிங் வேகம்:"
+msgstr "சக்கர உருட்டல் வேகம்:"
 
 #: plugins/mouse/Connected.qml:134 plugins/mouse/Connected.qml:301
 msgid "Double-click speed:"
-msgstr "விரைவு இருமுறை சொடுக்கு செய்யவும்:"
+msgstr "இரட்டைச்சொடுக்கு வேகம் :"
 
 #: plugins/mouse/Connected.qml:168 plugins/mouse/Connected.qml:335
 msgid "Test double-click:"
-msgstr "இரட்டை சொடுக்கு செய்யவும்:"
+msgstr "இரட்டைச் சொடுக்கு சோதிக்கவும்:"
 
 #: plugins/mouse/Connected.qml:214
 msgid "Touchpad"
-msgstr "டச்பேட்"
+msgstr "தொடுபலகை"
 
 #: plugins/mouse/Connected.qml:264
 msgid "Finger scrolling speed:"
-msgstr "விரல் ச்க்ரோலிங் வேகம்:"
+msgstr "விரல் உருட்டல் வேகம்:"
 
 #: plugins/mouse/Connected.qml:389
 msgid "Tap to click"
-msgstr "சொடுக்கு செய்ய தட்டவும்"
+msgstr "சொடுக்க தட்டவும்"
 
 #: plugins/mouse/Connected.qml:403
 msgid "Scroll with two fingers"
@@ -1196,11 +1199,11 @@ msgstr "இரண்டு விரல்களால் உருட்டவ�
 
 #: plugins/mouse/Connected.qml:410
 msgid "Ignore touchpad when:"
-msgstr "எப்போது டச்பேட்டை புறக்கணிக்கவும்:"
+msgstr "எப்போது தொடுபலகையை புறக்கணிக்க:"
 
 #: plugins/mouse/Connected.qml:432
 msgid "Typing"
-msgstr "தட்டச்சு"
+msgstr "அச்சுதட்டல்"
 
 #: plugins/mouse/Connected.qml:446
 msgid "A mouse is connected"
@@ -1212,22 +1215,23 @@ msgid ""
 "Bluetooth device isn’t detected, make sure it is turned on and its batteries "
 "are charged."
 msgstr ""
-"யூ.எச்.பி வழியாக சுட்டி அல்லது டச்பேட்டை இணைக்கவும் அல்லது ஊடலை சாதனத்தைப் "
-"பயன்படுத்தவும். ஊடலை சாதனம் கண்டறியப்படாவிட்டால், அது இயக்கப்பட்டிருப்பதை உறுதிசெய்து அதன் "
-"பேட்டரிகள் சார்ச் செய்யப்படுகின்றன."
+"உ.தொ.பா (USB )வழியாக சுட்டி அல்லது தொடுபலகை இணைக்கவும் அல்லது நீலப்பல் சாதனத்தைப் "
+"பயன்படுத்தவும்.நீலப்பல் சாதனம் கண்டறியப்படாவிட்டால், அது இயக்கப்பட்டிருப்பதையும் மற்றும் மின்கலம் "
+"மின்னேற்றப்பட்டுள்ளதையும் உறுதி செய்யவும்."
 
 #: plugins/mouse/None.qml:36
 msgid ""
 "You need to use a Bluetooth mouse or touchpad with this display. Make sure "
 "it is close to the device and its batteries are charged."
 msgstr ""
-"இந்த காட்சியுடன் நீங்கள் ஊடலை சுட்டி அல்லது டச்பேட் பயன்படுத்த வேண்டும். இது சாதனத்திற்கு "
-"நெருக்கமாக இருப்பதை உறுதிசெய்து, அதன் பேட்டரிகள் சார்ச் செய்யப்படுகின்றன."
+"இந்த காட்சித்திரையுடன் நீங்கள் நீலப்பல் சுட்டி அல்லது தொடுபலகை பயன்படுத்த வேண்டும். இது "
+"சாதனத்திற்கு நெருக்கமாக இருப்பதையும் மற்றும் அதன் மின்கலம் மின்னேற்றப்பட்டுள்ளதையும் உறுதி "
+"செய்யவும்."
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
 #: plugins/mouse/PageComponent.qml:29 plugin-strings.generated.js:176
 msgid "Mouse & Touchpad"
-msgstr "மவுச் & டச்பேட்"
+msgstr "சுட்டி & தொடுபலகை"
 
 #: plugins/mouse/PrimaryButtonSelector.qml:42
 msgid "Primary button:"
@@ -1247,31 +1251,31 @@ msgstr "போதுமான வேகத்தில் இல்லை"
 
 #: plugins/mouse/TapArea.qml:77
 msgid "Double-clicked"
-msgstr "இருமுறை சொடுக்கு செய்யப்பட்டது"
+msgstr "இருமுறை சொடுக்கப்பட்டது"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugins/nfc/PageComponent.qml:29 plugins/nfc/PageComponent.qml:47
 #: plugin-strings.generated.js:190
 msgid "NFC"
-msgstr "NFC"
+msgstr "அபுதொ(அருகு புலத் தொடர்பு)(NFC)"
 
 #: plugins/notifications/CellBroadcast.qml:30
 #: plugins/notifications/CellBroadcast.qml:47
 #: plugins/notifications/PageComponent.qml:80
 msgid "Emergency Broadcast"
-msgstr "அவசர ஒளிபரப்பு"
+msgstr "அவசர ஒலிபரப்பு"
 
 #: plugins/notifications/CellBroadcast.qml:125
 msgid "Cell Broadcast is not available"
-msgstr "செல் ஒளிபரப்பு கிடைக்கவில்லை"
+msgstr "அலைபேசி ஒலிபரப்பு கிடைக்கவில்லை"
 
 #: plugins/notifications/CellBroadcast.qml:157
 msgid "Cell Broadcast Enabled"
-msgstr "செல் ஒளிபரப்பு இயக்கப்பட்டது"
+msgstr "அலைபேசி ஒலிபரப்பு இயக்கப்பட்டது"
 
 #: plugins/notifications/CellBroadcast.qml:157
 msgid "Cell Broadcast Disabled"
-msgstr "செல் ஒளிபரப்பு முடக்கப்பட்டுள்ளது"
+msgstr "அலைபேசி ஒலிபரப்பு முடக்கப்பட்டுள்ளது"
 
 #: plugins/notifications/CellBroadcast.qml:167
 msgid "Alerts:"
@@ -1299,11 +1303,11 @@ msgstr "வாழ்க்கை மற்றும் சொத்துக்�
 
 #: plugins/notifications/CellBroadcast.qml:214
 msgid "AMBER Alerts"
-msgstr "அம்பர் எச்சரிக்கைகள்"
+msgstr "ஆம்பர் எச்சரிக்கைகள்"
 
 #: plugins/notifications/CellBroadcast.qml:215
 msgid "Child abduction emergency bulletins"
-msgstr "குழந்தை கடத்தல் அவசர புல்லட்டின்"
+msgstr "குழந்தை கடத்தல் அவசர செய்திஅறிக்கைகள்"
 
 #: plugins/notifications/CellBroadcast.qml:228
 msgid "Public safety messages"
@@ -1315,11 +1319,11 @@ msgstr "வாழ்க்கையையும் சொத்தையும�
 
 #: plugins/notifications/CellBroadcast.qml:242
 msgid "Tests"
-msgstr "தேர்வுகள்"
+msgstr "சோதனைகள்"
 
 #: plugins/notifications/CellBroadcast.qml:243
 msgid "Tests alerts"
-msgstr "சோதனைகள் விழிப்பூட்டல்கள்"
+msgstr "சோதனை விழிப்பூட்டல்கள்"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugins/notifications/ClickAppNotifications.qml:62
@@ -1329,7 +1333,7 @@ msgstr "அறிவிப்புகள்"
 
 #: plugins/notifications/ClickAppNotifications.qml:81
 msgid "Let this app alert me using:"
-msgstr "இந்த பயன்பாடு என்னைப் பயன்படுத்தி எச்சரிக்கையாக இருக்கட்டும்:"
+msgstr "இந்த செயலி இதை பயன்படுத்தி என்னை எச்சரிக்கட்டும்:"
 
 #: plugins/notifications/ClickAppNotifications.qml:91
 #: plugins/notifications/PageComponent.qml:215
@@ -1358,7 +1362,7 @@ msgstr "ஒலி"
 
 #: plugins/notifications/ClickAppsSoundsNotify.qml:44
 msgid "Apps that notify with sound:"
-msgstr "ஒலியுடன் அறிவிக்கும் பயன்பாடுகள்:"
+msgstr "ஒலியுடன் அறிவிக்கும் செயலிகள்:"
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:30
 msgid "Vibration"
@@ -1366,7 +1370,7 @@ msgstr "அதிர்வு"
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:50
 msgid "When in Silent mode:"
-msgstr "அமைதியான பயன்முறையில் இருக்கும்போது:"
+msgstr "அமைதிமுறையில் இருக்கும்போது:"
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:69
 msgid "Vibrate as normal"
@@ -1374,11 +1378,11 @@ msgstr "பொதுவாக அதிர்வு"
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:70
 msgid "Don't vibrate"
-msgstr "அதிர்வுறும்"
+msgstr "அதிரவேண்டாம்"
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:85
 msgid "Apps that notify with vibrations:"
-msgstr "அதிர்வுகளுடன் அறிவிக்கும் பயன்பாடுகள்:"
+msgstr "அதிர்வுகளுடன் அறிவிக்கும் செயலிகள்:"
 
 #: plugins/notifications/PageComponent.qml:91
 #: plugins/notifications/PageComponent.qml:181
@@ -1390,16 +1394,16 @@ msgid ""
 "Apps can alert you using sounds, vibrations, notification bubbles and the "
 "Notification list."
 msgstr ""
-"ஒலிகள், அதிர்வுகள், அறிவிப்பு குமிழ்கள் மற்றும் அறிவிப்பு பட்டியலைப் பயன்படுத்தி "
-"பயன்பாடுகள் உங்களை எச்சரிக்கலாம்."
+"ஒலிகள், அதிர்வுகள், அறிவிப்பு குமிழ்கள் மற்றும் அறிவிப்பு பட்டியலைப் பயன்படுத்தி செயலிகள் "
+"உங்களை எச்சரிக்கலாம்."
 
 #: plugins/notifications/PageComponent.qml:129
 msgid "Apps that notify with sound"
-msgstr "ஒலியுடன் அறிவிக்கும் பயன்பாடுகள்"
+msgstr "ஒலியுடன் அறிவிக்கும் செயலிகள்"
 
 #: plugins/notifications/PageComponent.qml:155
 msgid "Apps that notify with vibration"
-msgstr "அதிர்வுடன் அறிவிக்கும் பயன்பாடுகள்"
+msgstr "அதிர்வுடன் அறிவிக்கும் செயலிகள்"
 
 #: plugins/notifications/PageComponent.qml:210
 msgid "No notifications"
@@ -1412,11 +1416,11 @@ msgstr "குமிழ்கள்"
 #: plugins/printing/AddPrinter.qml:34 plugins/printing/AddPrinterDetails.qml:54
 #: plugins/printing/PageComponent.qml:39
 msgid "Add printer"
-msgstr "அச்சுப்பொறியைச் சேர்க்கவும்"
+msgstr "அச்சுப்பொறி சேர்க்கவும்"
 
 #: plugins/printing/AddPrinter.qml:65
 msgid "Enter URI"
-msgstr "யூரியை உள்ளிடவும்"
+msgstr "சீ.வ.அ (சீர் வளங்கள் அடையாளங் காட்டி) (URI)உள்ளிடவும்"
 
 #: plugins/printing/AddPrinter.qml:78
 msgid "Devices"
@@ -1446,12 +1450,12 @@ msgstr "அச்சுப்பொறி பெயர்"
 #: plugins/printing/printer-sub-pages/GeneralSettings.qml:32
 #: plugins/printing/printer-sub-pages/Status.qml:66
 msgid "Description"
-msgstr "விளக்கம்"
+msgstr "விரிவுரை"
 
 #: plugins/printing/AddPrinterDetails.qml:204
 #: plugins/printing/AddPrinterDetails.qml:211
 msgid "Optional"
-msgstr "விரும்பினால்"
+msgstr "விருப்பஉரிமை"
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
@@ -1459,7 +1463,7 @@ msgstr "விரும்பினால்"
 #: plugins/security-privacy/Location.qml:34
 #: plugins/security-privacy/PageComponent.qml:199
 msgid "Location"
-msgstr "அமைவிடம்"
+msgstr "இருப்பிடம்"
 
 #: plugins/printing/AddPrinterDetails.qml:219
 msgid "Driver"
@@ -1467,7 +1471,7 @@ msgstr "இயக்கி"
 
 #: plugins/printing/AddPrinterDetails.qml:225
 msgid "Choose driver"
-msgstr "இயக்கி தேர்வு செய்யவும்"
+msgstr "இயக்கியை தேர்வு செய்யவும்"
 
 #: plugins/printing/AddPrinterDetails.qml:227
 msgid "Select printer from database"
@@ -1475,7 +1479,7 @@ msgstr "தரவுத்தளத்திலிருந்து அச்�
 
 #: plugins/printing/AddPrinterDetails.qml:228
 msgid "Provide PPD file"
-msgstr "பிபிடி கோப்பை வழங்கவும்"
+msgstr "அச்சுப்பொறி விவரக்குறிப்பு(PPD) கோப்பை வழங்கவும்"
 
 #: plugins/printing/AddPrinterDetails.qml:235
 msgid "Filter drivers"
@@ -1483,7 +1487,7 @@ msgstr "இயக்கிகளை வடிகட்டவும்"
 
 #: plugins/printing/AddPrinterDetails.qml:304
 msgid "PPD file"
-msgstr "பிபிடி கோப்பு"
+msgstr "அச்சுப்பொறி விவரக்குறிப்பு(PPD) கோப்பு"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugins/printing/PageComponent.qml:33 plugin-strings.generated.js:236
@@ -1496,7 +1500,7 @@ msgstr "மேலாளர் அச்சுப்பொறி வேலைக�
 
 #: plugins/printing/PageComponent.qml:139
 msgid "Default printer"
-msgstr "இயல்புநிலை அச்சுப்பொறி"
+msgstr "இயல்பு அச்சுப்பொறி"
 
 #: plugins/printing/PageComponent.qml:140
 msgid "Configured printers"
@@ -1513,7 +1517,7 @@ msgstr "நீக்கு"
 #: plugins/printing/PageComponent.qml:182
 #: plugins/printing/printer-sub-pages/Policies.qml:50
 msgid "Set as Default"
-msgstr "இயல்புநிலையாக அமைக்கவும்"
+msgstr "இயல்பு ஆக அமைக்கவும்"
 
 #: plugins/printing/PageComponent.qml:223
 msgid "There are no printers configured yet."
@@ -1533,7 +1537,7 @@ msgstr "கொள்கைகள்"
 
 #: plugins/printing/Printer.qml:47
 msgid "Copies and pages"
-msgstr "பிரதிகள் மற்றும் பக்கங்கள்"
+msgstr "நகல்கள் மற்றும் பக்கங்கள்"
 
 #: plugins/printing/PrinterConnection.qml:67
 msgid "Host"
@@ -1549,7 +1553,7 @@ msgstr "காகித அளவு"
 
 #: plugins/printing/printer-sub-pages/GeneralSettings.qml:43
 msgid "Duplex"
-msgstr "டூப்ளக்ச்"
+msgstr "இருபுறம் அச்சிடுதல்"
 
 #: plugins/printing/printer-sub-pages/GeneralSettings.qml:59
 msgid "Color model"
@@ -1565,15 +1569,15 @@ msgstr "இயக்கப்பட்டது"
 
 #: plugins/printing/printer-sub-pages/Policies.qml:46
 msgid "Default"
-msgstr "இயல்புநிலை"
+msgstr "இயல்பு"
 
 #: plugins/printing/printer-sub-pages/Policies.qml:47
 msgid "This is the default printer."
-msgstr "இது இயல்புநிலை அச்சுப்பொறி."
+msgstr "இது இயல்பு அச்சுப்பொறி."
 
 #: plugins/printing/printer-sub-pages/Policies.qml:60
 msgid "Accepting jobs"
-msgstr "வேலைகளை ஏற்றுக்கொள்வது"
+msgstr "வேலைகள் ஏற்றுக்கொள்வது"
 
 #: plugins/printing/printer-sub-pages/Policies.qml:69
 msgid "Shared"
@@ -1593,7 +1597,7 @@ msgstr "செயலில்"
 
 #: plugins/printing/printer-sub-pages/Status.qml:36
 msgid "Stopped"
-msgstr "நின்றது"
+msgstr "நிறுத்தப்பட்டது"
 
 #. TRANSLATORS: %1 is the overall state of the printer, %2 is a more
 #. detailed message from the printer itself.
@@ -1616,7 +1620,7 @@ msgstr "அச்சு வேலைகளை நிர்வகிக்கவ�
 
 #: plugins/printing/printer-sub-pages/Status.qml:84
 msgid "Model"
-msgstr "மாதிரியுரு"
+msgstr "மாதிரி"
 
 #: plugins/printing/printer-sub-pages/Status.qml:85
 msgid "Local Raw Printer"
@@ -1636,7 +1640,7 @@ msgstr ""
 
 #: plugins/reset/EraseEverything.qml:44
 msgid "Erase & Reset Everything"
-msgstr "எல்லாவற்றையும் அழித்து மீட்டமைக்கவும்"
+msgstr "அனைத்தையும் அழிக்கவும் மற்றும் மீட்டமைக்கவும்"
 
 #: plugins/reset/PageComponent.qml:35
 msgid "Reset device"
@@ -1644,7 +1648,7 @@ msgstr "சாதனத்தை மீட்டமை"
 
 #: plugins/reset/PageComponent.qml:84 plugins/reset/ResetLauncherHome.qml:40
 msgid "The Launcher will be returned to its original contents."
-msgstr "துவக்கி அதன் அசல் உள்ளடக்கங்களுக்கு திருப்பித் தரப்படும்."
+msgstr "துவக்கி அதன் அசல் உள்ளடக்கங்களுக்கு திருப்பப்படும்."
 
 #: plugins/reset/PageComponent.qml:92
 msgid "Reset all system settings…"
@@ -1655,12 +1659,12 @@ msgid ""
 "The contents and layout of the launcher, and the filters in the home screen "
 "will be returned to their original settings."
 msgstr ""
-"தொடக்கத்தின் அமைப்பு மற்றும் உள்ளடக்கங்கள், மற்றும் முகப்பு திரையிலுள்ள வடிப்பான்கள் அதனுடைய "
-"உண்மை அமைப்புகளுக்கு திரும்பிவிடும்."
+"துவக்கியின் தளஅமைப்பு மற்றும் உள்ளடக்கங்கள், மற்றும் முகப்பு திரையிலுள்ள வடிப்பான்கள் அதனுடைய "
+"அசல் அமைப்புகளுக்கு திருப்பபடும்."
 
 #: plugins/reset/PageComponent.qml:108
 msgid "Erase & Reset All"
-msgstr "அனைத்தையும் அழித்து மீட்டமைக்கவும்"
+msgstr "அனைத்தையும் அழி மற்றும் மீட்டமை"
 
 #: plugins/reset/ResetAllSettings.qml:31
 msgid "Reset all system settings"
@@ -1669,19 +1673,19 @@ msgstr "அனைத்து கணினி அமைப்புகளைய�
 #: plugins/security-privacy/AppAccess.qml:29
 #: plugins/security-privacy/PageComponent.qml:218
 msgid "App permissions"
-msgstr "பயன்பாட்டு அனுமதிகள்"
+msgstr "செயலி அனுமதிகள்"
 
 #: plugins/security-privacy/AppAccess.qml:69
 msgid "Apps that you have granted access to:"
-msgstr "நீங்கள் அணுகிய பயன்பாடுகள்:"
+msgstr "அணுகலுக்கு நீங்கள் அனுமதிவழங்கிய செயலிகள்:"
 
 #: plugins/security-privacy/AppAccess.qml:76
 msgid "Apps that have requested access to your camera"
-msgstr "உங்கள் ஒளிப்படக்கருவி அணுகல் கோரிய செயலிகள்"
+msgstr "உங்கள் ஒளிப்படக்கருவிக்கு அணுகல் கோரிய செயலிகள்"
 
 #: plugins/security-privacy/AppAccess.qml:82
 msgid "Apps that have requested access to your location"
-msgstr "உங்கள் இருப்பிடம் அணுகல் கோரிய செயலிகள்"
+msgstr "உங்கள் இருப்பிடத்திற்கு அணுகல் கோரிய செயலிகள்"
 
 #: plugins/security-privacy/AppAccess.qml:87
 msgid "Microphone"
@@ -1689,7 +1693,7 @@ msgstr "ஒலிவாங்கி"
 
 #: plugins/security-privacy/AppAccess.qml:88
 msgid "Apps that have requested access to your microphone"
-msgstr "உங்கள் ஒலிவாங்கி அணுகல் கோரிய செயலிகள்"
+msgstr "உங்கள் ஒலிவாங்கிக்கு அணுகல் கோரிய செயலிகள்"
 
 #: plugins/security-privacy/AppAccess.qml:102
 #, qt-format
@@ -1702,7 +1706,7 @@ msgstr "0"
 
 #: plugins/security-privacy/AppAccess.qml:118
 msgid "Apps may also request access to online accounts."
-msgstr "பயன்பாடுகள் நிகழ்நிலை கணக்குகளுக்கான அணுகலைக் கோரலாம்."
+msgstr "செயலிகள் நிகழ்நிலை கணக்குகளுக்கான அணுகலைக் கோரலாம்."
 
 #: plugins/security-privacy/AppAccess.qml:123
 msgid "Online Accounts…"
@@ -1711,7 +1715,7 @@ msgstr "நிகழ்நிலை கணக்குகள்…"
 #: plugins/security-privacy/Encryption.qml:33
 #: plugins/security-privacy/PageComponent.qml:161
 msgid "Encryption (Experimental)"
-msgstr "குறியாக்கம் (பரிசோதனை)"
+msgstr "குறியாக்கம் (சோதனையில்)"
 
 #: plugins/security-privacy/Encryption.qml:33
 #: plugins/security-privacy/Encryption.qml:98
@@ -1721,29 +1725,33 @@ msgstr "குறியாக்கம்"
 
 #: plugins/security-privacy/Encryption.qml:57
 msgid "Setup failed, please try again later."
-msgstr "அமைவு தோல்வியடைந்தது, பிறகு முயற்சிக்கவும்."
+msgstr "அமைவு தோல்வியுற்றது, பின்னர் மீண்டும் முயற்சிக்கவும்."
 
 #: plugins/security-privacy/Encryption.qml:59
 msgid ""
 "Storage is low. Please make available space by removing unnecessary files "
 "and try again."
-msgstr "சேமிப்பு குறைவு. தேவையற்ற கோப்புகளை அகற்றி, மீண்டும் முயலவும்."
+msgstr ""
+"சேமிப்பிடம் குறைவு. தயவு செய்து தேவையற்ற கோப்புகளை அகற்றி இடம் ஏற்படுத்தி, மீண்டும் "
+"முயற்சிக்கவும்."
 
 #: plugins/security-privacy/Encryption.qml:61
 msgid "Encryption failed. Please try again later."
-msgstr "குறியாக்கம் தோல்வியடைந்தது. பிறகு முயற்சிக்கவும்."
+msgstr "குறியாக்கம் தோல்வியுற்றதுது.தயவு செய்து பின்னர் முயற்சிக்கவும்."
 
 #: plugins/security-privacy/Encryption.qml:63
 msgid ""
 "Migration failed. Please make available space by removing old files and try "
 "again."
-msgstr "இடம்பெயர்வு தோல்வியடைந்தது. பழைய கோப்புகளை அகற்றி, மீண்டும் முயலவும்."
+msgstr ""
+"இடம்பெயர்வு தோல்வியுற்றது.தயவு செய்து பழைய கோப்புகளை அகற்றி இடம் ஏற்படுத்தி, மீண்டும் "
+"முயற்சிக்கவும்."
 
 #: plugins/security-privacy/Encryption.qml:65
 msgid ""
 "Disabling autologin failed. Please report this incident to the developers."
 msgstr ""
-"தன்னியக்க உள்நுழைவை முடக்குவது தோல்வியடைந்தது. இந்த சம்பவத்தை டெவலப்பர்களிடம் "
+"தன்னியக்க உள்நுழைவு முடக்கம் தோல்வியுற்றது. தயவு செய்து இந்த நிகழ்வை மேம்பாட்டாளர்களிடம் "
 "தெரிவிக்கவும்."
 
 #: plugins/security-privacy/Encryption.qml:67
@@ -1760,7 +1768,7 @@ msgstr "முடிவு கட்டம் தோல்வியடைந்�
 
 #: plugins/security-privacy/Encryption.qml:72 plugins/wifi/Common.qml:36
 msgid "Unknown error"
-msgstr "தெறியாத பிழை"
+msgstr "தெரியாத பிழை"
 
 #: plugins/security-privacy/Encryption.qml:82
 msgid "Error"
@@ -1768,43 +1776,42 @@ msgstr "பிழை"
 
 #: plugins/security-privacy/Encryption.qml:99
 msgid "Encrypting device, please don't close this window."
-msgstr "என்க்ரிப்ட் செய்யும் சாதனம், இந்தச் சாளரத்தை மூட வேண்டாம்."
+msgstr "சாதனம் குறியாக்கம் செய்யப்படுகிறது, இந்தச் சாளரத்தை மூட வேண்டாம்."
 
 #: plugins/security-privacy/Encryption.qml:100
 msgid "Please enter your PIN or password to continue"
-msgstr "தொடர உங்கள் பின் அல்லது கடவுச்சொல்லை உள்ளிடவும்"
+msgstr "தொடர்வதற்கு தயவு செய்து உங்கள் த.அ.எ(PIN)அல்லது கடவுச்சொல்லை உள்ளிடவும்"
 
 #: plugins/security-privacy/Encryption.qml:124
 msgid "PIN or password"
-msgstr "பின் அல்லது கடவுச்சொல்"
+msgstr "த.அ.எ(PIN)அல்லது கடவுச்சொல்"
 
 #: plugins/security-privacy/Encryption.qml:182
 msgid "About encryption on your device:"
-msgstr "உங்கள் சாதனத்தில் என்க்ரிப்சன் பற்றி:"
+msgstr "உங்கள் சாதனத்தில் குறியாக்கம் பற்றி:"
 
 #: plugins/security-privacy/Encryption.qml:187
 msgid ""
 "• Encryption protects against access to phone data when the phone is "
 "connected to a PC or other device."
 msgstr ""
-"• PC அல்லது பிற சாதனத்துடன் ஃபோன் இணைக்கப்பட்டிருக்கும் போது, ஃபோன் தரவை "
-"அணுகுவதிலிருந்து குறியாக்கம் பாதுகாக்கிறது."
+"•தனது கணினி அல்லது பிற சாதனத்துடன் தொலைபேசி இணைக்கப்பட்டிருக்கும் போது,தொலைபேசியின் "
+"தரவை அணுகுவதிலிருந்து குறியாக்கம் பாதுகாக்கிறது."
 
 #: plugins/security-privacy/Encryption.qml:194
 msgid ""
 "• Encryption requires a PIN or passphrase to be set. Please set a PIN or "
 "passphrase before continuing."
 msgstr ""
-"மறைகுறியாக்கத்திற்கு தேவை தன்மறை அடையாள எண்(தமஅஎ) அல்லது கடவுச்சொற்றொடர் "
-"அமைத்தல்.தொடரும்முன் தயவு செய்து தன்மறை அடையாள எண்(தமஅஎ) அல்லது கடவுச்சொற்றொடர் "
-"அமைக்கவும்."
+"குறியாக்கத்திற்கு தேவை (த.அ.எ)அல்லது கடவுச்சொற்றொடர் அமைத்தல்.தொடரும்முன் தயவு செய்து தன் "
+"அடையாள எண்(தஅஎ) அல்லது கடவுச்சொற்றொடர் அமைக்கவும்."
 
 #: plugins/security-privacy/Encryption.qml:201
 msgid ""
 "• This device generation doesn't support encryption and container "
 "technologies with user data access at the same time. "
 msgstr ""
-"• ஒரே நேரத்தில் பயனர் தரவு அணுகலுடன் என்க்ரிப்சன் மற்றும் கண்டெய்னர் தொழில்நுட்பங்களை இந்தச் "
+"• ஒரே நேரத்தில் பயனர் தரவு அணுகலுடன் குறியாக்கம் மற்றும் பெட்டகம் தொழில்நுட்பங்களை இந்தச் "
 "சாதன உருவாக்கம் ஆதரிக்காது. "
 
 #: plugins/security-privacy/Encryption.qml:209
@@ -1812,8 +1819,8 @@ msgid ""
 "• Data will be migrated to encrypted storage. The device needs some free "
 "space for this migration. "
 msgstr ""
-"• என்க்ரிப்ட் செய்யப்பட்ட சேமிப்பகத்திற்கு தரவு நகர்த்தப்படும். இந்த இடமாற்றத்திற்கு "
-"சாதனத்திற்கு சிறிது இடம் தேவை. "
+"•குறியாக்கம் செய்யப்பட்ட சேமிப்பகத்திற்கு தரவு நகர்த்தப்படும். இந்த இடமாற்றத்திற்கு சாதனத்திற்கு "
+"சிறிது காலி இடம் தேவை. "
 
 #: plugins/security-privacy/Encryption.qml:217
 msgid "Encrypt device"
@@ -1833,7 +1840,7 @@ msgstr "சி.பி.எச் மட்டுமே பயன்படுத�
 
 #: plugins/security-privacy/Location.qml:176
 msgid "Using GPS"
-msgstr "சி.பி.எச் பயன்படுத்துதல்"
+msgstr "உ.நிகா.அ (உலக நிலைகாட்டும் அமைப்பு)(GPS) பயன்படுத்துதல்"
 
 #: plugins/security-privacy/Location.qml:188
 #, qt-format
@@ -1841,9 +1848,9 @@ msgid ""
 "Using GPS, anonymized Wi-Fi and cellular network info.<br>By selecting this "
 "option you accept the <a href='%1'>Nokia HERE terms and conditions</a>."
 msgstr ""
-"சி.பி.எச், அநாமதேய வைஃபை மற்றும் செல்லுலார் பிணையம் செய்தி ஆகியவற்றைப் பயன்படுத்தி."
-"<br>இந்த விருப்பத்தைத் தேர்ந்தெடுப்பதன் மூலம் நீங்கள் <a href = '%1'> நோக்கியா இங்கே "
-"விதிமுறைகள் மற்றும் நிபந்தனைகளை ஏற்றுக்கொள்கிறீர்கள்</a>."
+"உஂஇகா.அ, அநாமதேய அருகலை மற்றும் அலைபேசி பிணையம் தகவல் ஆகியவற்றைப் பயன்படுத்தி.<br>இந்த "
+"விருப்பத்தைத் தேர்ந்தெடுப்பதன் மூலம் நீங்கள் <a href = '%1'> நோக்கியா இங்கே விதிமுறைகள் "
+"மற்றும் நிபந்தனைகளை ஏற்றுக்கொள்கிறீர்கள்</a>."
 
 #: plugins/security-privacy/Location.qml:189
 #, qt-format
@@ -1851,7 +1858,7 @@ msgid ""
 "Using GPS and anonymized Wi-Fi info.<br>By selecting this option you accept "
 "the <a href='%1'>Nokia HERE terms and conditions</a>."
 msgstr ""
-"சி.பி.எச் மற்றும் அநாமதேய வைஃபை தகவலைப் பயன்படுத்துதல். <br> இந்த விருப்பத்தைத் "
+"உ.நிகா.அ மற்றும் அநாமதே அருகலை தகவலைப் பயன்படுத்துதல். <br> இந்த விருப்பத்தைத் "
 "தேர்ந்தெடுப்பதன் மூலம் நீங்கள் <a href = '%1'> நோக்கியா இங்கே விதிமுறைகள் மற்றும் "
 "நிபந்தனைகளை ஏற்றுக்கொள்கிறீர்கள் </a>."
 
@@ -1864,7 +1871,7 @@ msgid ""
 "Uses GPS to detect your rough location. When off, GPS turns off to save "
 "battery."
 msgstr ""
-"உங்களின் தோராயமான இடத்தை கண்டறிய ஜிபிஎஸ்யை பயன்படுத்துகிறது. ஜிபிஎஸ் முடக்கம் மின்கல "
+"உங்களின் தோராயமான இடத்தை கண்டறிய உஂநிகா.அ ஐ பயன்படுத்துகிறது. உஂநிகா.அ முடக்கம் மின்கல "
 "ஆயுளை நீட்டிக்கும்."
 
 #: plugins/security-privacy/Location.qml:214
@@ -1872,41 +1879,43 @@ msgid ""
 "Uses Wi-Fi and GPS to detect your rough location. Turning off location "
 "detection saves battery."
 msgstr ""
-"உங்கள் கடினமான இருப்பிடத்தைக் கண்டறிய வைஃபை மற்றும் சி.பி.எச். இருப்பிடக் கண்டறிதலை "
-"அணைப்பது பேட்டரியை சேமிக்கிறது."
+"உங்கள் தோராயமான இருப்பிடத்தைக் கண்டறிய அருகலை மற்றும் உ.நிகா.அ. இருப்பிடக் கண்டறிதலை "
+"அணைத்தல் மின்கலத்தை சேமிக்கிறது."
 
 #: plugins/security-privacy/Location.qml:216
 msgid ""
 "Uses Wi-Fi (currently off) and GPS to detect your rough location. Turning "
 "off location detection saves battery."
 msgstr ""
-"உங்கள் கடினமான இருப்பிடத்தைக் கண்டறிய வைஃபை (தற்போது முடக்கப்பட்டுள்ளது) மற்றும் "
-"சி.பி.எச். இருப்பிடக் கண்டறிதலை அணைப்பது பேட்டரியை சேமிக்கிறது."
+"உங்கள் தோராயமான இருப்பிடத்தைக் கண்டறிய அருகலை(தற்போது முடக்கப்பட்டுள்ளது) மற்றும் உ.நிகா.அ. "
+"இருப்பிடக் கண்டறிதலை அணைத்தல் மிந்கலத்தை சேமிக்கிறது."
 
 #: plugins/security-privacy/Location.qml:218
 msgid ""
 "Uses Wi-Fi, cell tower locations, and GPS to detect your rough location. "
 "Turning off location detection saves battery."
 msgstr ""
-"உங்கள் கடினமான இருப்பிடத்தைக் கண்டறிய வைஃபை, செல் டவர் இருப்பிடங்கள் மற்றும் சி.பி.எச் "
-"ஆகியவற்றைப் பயன்படுத்துகிறது. இருப்பிடக் கண்டறிதலை அணைப்பது பேட்டரியை சேமிக்கிறது."
+"உங்கள் தோராயமான இருப்பிடத்தைக் கண்டறிய அருகலை, அலைபேசி கோபுரம் இருப்பிடங்கள் மற்றும் "
+"உ.நிகா.அ ஆகியவற்றைப் பயன்படுத்துகிறது. இருப்பிடக் கண்டறிதலை அணைத்தல் மின்கலத்தை "
+"சேமிக்கிறது."
 
 #: plugins/security-privacy/Location.qml:220
 msgid ""
 "Uses Wi-Fi, cell tower locations (no current cellular connection), and GPS "
 "to detect your rough location. Turning off location detection saves battery."
 msgstr ""
-"உங்கள் கடினமான இருப்பிடத்தைக் கண்டறிய வைஃபை, செல் டவர் இருப்பிடங்கள் (தற்போதைய செல்லுலார் "
-"இணைப்பு இல்லை) மற்றும் சி.பி.எச். இருப்பிடக் கண்டறிதலை அணைப்பது பேட்டரியை சேமிக்கிறது."
+"உங்கள் தோராயமான இருப்பிடத்தைக் கண்டறிய அருகலை,அலைபேசி கோபுர இருப்பிடங்கள் "
+"(தற்போதையஅலைபேசி இணைப்பு இல்லை) மற்றும் உ.நிகா.அ. இருப்பிடக் கண்டறிதலை அணைத்தல் "
+"மின்கலத்தை சேமிக்கிறது."
 
 #: plugins/security-privacy/Location.qml:222
 msgid ""
 "Uses Wi-Fi (currently off), cell tower locations, and GPS to detect your "
 "rough location. Turning off location detection saves battery."
 msgstr ""
-"உங்கள் கடினமான இருப்பிடத்தைக் கண்டறிய வைஃபை (தற்போது முடக்கப்பட்டுள்ளது), செல் கோபுர "
-"இருப்பிடங்கள் மற்றும் சி.பி.எச் ஆகியவற்றைப் பயன்படுத்துகிறது. இருப்பிடக் கண்டறிதலை "
-"அணைப்பது பேட்டரியை சேமிக்கிறது."
+"உங்கள் தோராயமான இருப்பிடத்தைக் கண்டறிய அருகலை (தற்போது முடக்கப்பட்டுள்ளது), அலைபேசி கோபுர "
+"இருப்பிடங்கள் மற்றும் உ.நிகா.அ ஆகியவற்றைப் பயன்படுத்துகிறது. இருப்பிடக் கண்டறிதலை அணைத்தல் "
+"மின்கலத்தை சேமிக்கிறது."
 
 #: plugins/security-privacy/Location.qml:224
 msgid ""
@@ -1914,13 +1923,13 @@ msgid ""
 "connection), and GPS to detect your rough location. Turning off location "
 "detection saves battery."
 msgstr ""
-"உங்கள் கடினமான இருப்பிடத்தைக் கண்டறிய வைஃபை (தற்போது முடக்கப்பட்டுள்ளது), செல் கோபுர "
-"இருப்பிடங்கள் (தற்போதைய செல்லுலார் இணைப்பு இல்லை) மற்றும் சி.பி.எச். இருப்பிடக் கண்டறிதலை "
-"அணைப்பது பேட்டரியை சேமிக்கிறது."
+"உங்கள் தோராயமான இருப்பிடத்தைக் கண்டறியஅருகலை (தற்போது முடக்கப்பட்டுள்ளது), அலைபேசி கோபுர "
+"இருப்பிடங்கள் (தற்போதைய அலைபேசி இணைப்பு இல்லை) மற்றும்உ.நிகா.அ இருப்பிடக் கண்டறிதலை "
+"அணைத்தல் மின்கலத்தை சேமிக்கிறது."
 
 #: plugins/security-privacy/Location.qml:231
 msgid "Let apps access this location:"
-msgstr "பயன்பாடுகள் இந்த இடத்தை அணுக அனுமதிக்கின்றன:"
+msgstr "செயலிகள் இந்த இடத்தை அணுக அனுமதிக்கவும்:"
 
 #: plugins/security-privacy/Location.qml:254
 msgid "None requested"
@@ -1934,11 +1943,11 @@ msgstr "கடவுக்குறியீட்டை மாற்றவு�
 #: plugins/security-privacy/LockSecurity.qml:116
 #: plugins/security-privacy/LockSecurity.qml:500
 msgid "Change passphrase…"
-msgstr "கடவுச்சொல்லை மாற்று…"
+msgstr "கடவுச்சொற்றொடரை மாற்று…"
 
 #: plugins/security-privacy/LockSecurity.qml:123
 msgid "Switch to swipe"
-msgstr "தேய்த்தலுக்கு மாறு"
+msgstr "தேய்த்தலுக்கு மாறவும்"
 
 #: plugins/security-privacy/LockSecurity.qml:125
 msgid "Switch to passcode"
@@ -1946,15 +1955,15 @@ msgstr "கடவுக்குறியீட்டிற்கு மாற�
 
 #: plugins/security-privacy/LockSecurity.qml:127
 msgid "Switch to passphrase"
-msgstr "கடவுச்சொல்லுக்கு மாறு"
+msgstr "கடவுச்சொற்றொடருக்கு மாறவும்"
 
 #: plugins/security-privacy/LockSecurity.qml:136
 msgid "Existing passcode"
-msgstr "தற்போதுள்ள கடவுக்குறியீடு"
+msgstr "நடப்பில் உள்ள கடவுக்குறியீடு"
 
 #: plugins/security-privacy/LockSecurity.qml:138
 msgid "Existing passphrase"
-msgstr "ஏற்கனவேயுள்ள கடவுச்சொல்"
+msgstr "நடப்பில் உள்ள கடவுச்சொற்றொடர்"
 
 #: plugins/security-privacy/LockSecurity.qml:208
 msgid "Choose passcode"
@@ -1962,7 +1971,7 @@ msgstr "கடவுக்குறியீட்டைத் தேர்ந�
 
 #: plugins/security-privacy/LockSecurity.qml:210
 msgid "Choose passphrase"
-msgstr "கடவுச்சொல்லை தேர்வுச்செய்"
+msgstr "கடவுச்சொற்றொடரை தேர்வுசெய்"
 
 #: plugins/security-privacy/LockSecurity.qml:268
 msgid "Confirm passcode"
@@ -1970,7 +1979,7 @@ msgstr "கடவுக்குறியீட்டை உறுதிப்�
 
 #: plugins/security-privacy/LockSecurity.qml:270
 msgid "Confirm passphrase"
-msgstr "கடவுச்சொல்லை உறுதிப்படுத்து"
+msgstr "கடவுச்சொற்றொடரை உறுதிப்படுத்து"
 
 #: plugins/security-privacy/LockSecurity.qml:325
 msgid "Those passcodes don't match. Try again."
@@ -1978,7 +1987,7 @@ msgstr "அந்த கடவுக்குறியீடுகள் பொ�
 
 #: plugins/security-privacy/LockSecurity.qml:328
 msgid "Those passphrases don't match. Try again."
-msgstr "அந்த கடவுச்சொற்கள் பொருந்தவில்லை. மீண்டும் முயற்சி."
+msgstr "அந்த கடவுச்சொற்றொடர்கள் பொருந்தவில்லை. மீண்டும் முயற்சிக்கவும்."
 
 #: plugins/security-privacy/LockSecurity.qml:358
 msgid "Unset"
@@ -1987,31 +1996,31 @@ msgstr "அமைக்காத"
 #: plugins/security-privacy/LockSecurity.qml:432
 #: plugins/security-privacy/PincodePrompts.qml:55
 msgid "Keyboard prompt"
-msgstr "விசைப்பலகை வரியில்"
+msgstr "விசைப்பலகை தூண்டல்"
 
 #: plugins/security-privacy/LockSecurity.qml:432
 #: plugins/security-privacy/PincodePrompts.qml:55
 msgid "Default keyboard input"
-msgstr "இயல்புநிலை விசைப்பலகை உள்ளீடு"
+msgstr "இயல்பு விசைப்பலகை உள்ளிடு"
 
 #: plugins/security-privacy/LockSecurity.qml:433
 #: plugins/security-privacy/PincodePrompts.qml:56
 msgid "Circle pattern"
-msgstr "வட்ட முறை"
+msgstr "வட்ட வடிவமைப்பு"
 
 #: plugins/security-privacy/LockSecurity.qml:433
 #: plugins/security-privacy/PincodePrompts.qml:56
 msgid "Click or swipe on digits to unlock"
-msgstr "திறக்க இலக்கங்களைக் சொடுக்கு செய்யவும் அல்லது ச்வைப் செய்யவும்"
+msgstr "திறக்க, இலக்கங்களைக் சொடுக்கவும் அல்லது தேய்க்கவும்"
 
 #: plugins/security-privacy/LockSecurity.qml:456
 #: plugins/security-privacy/PhoneLocking.qml:66
 msgid "Unlock the device using:"
-msgstr "பயன்படுத்தி சாதனத்தைத் திறக்கவும்:"
+msgstr "பின்வருவனவற்றைப் பயன்படுத்தி சாதனத்தைத் திறக்கவும்:"
 
 #: plugins/security-privacy/LockSecurity.qml:465
 msgid "Swipe (no security)"
-msgstr "தேய் (பாதுகாப்பற்றது)"
+msgstr "தேய்த்தல் (பாதுகாப்பற்றது)"
 
 #: plugins/security-privacy/LockSecurity.qml:466
 msgid "Passcode..."
@@ -2019,12 +2028,12 @@ msgstr "கடவுக்குறியீடு ..."
 
 #: plugins/security-privacy/LockSecurity.qml:467
 msgid "Passphrase..."
-msgstr "கடவுச்சொல் ..."
+msgstr "கடவுச்சொற்றொடர் ..."
 
 #: plugins/security-privacy/LockSecurity.qml:524
 #: plugins/security-privacy/PincodePrompts.qml:78
 msgid "Select pin code prompt:"
-msgstr "முள் குறியீடு வரியில் தேர்ந்தெடுக்கவும்:"
+msgstr "த.அ.எ (PIN) குறியீடு தூண்டுதல் தேர்ந்தெடு:"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugins/security-privacy/PageComponent.qml:39
@@ -2046,14 +2055,14 @@ msgstr "பூட்டுதல் மற்றும் திறத்தல�
 #: plugins/security-privacy/SimPin.qml:36
 #: plugins/security-privacy/SimPin.qml:397
 msgid "SIM PIN"
-msgstr "சிம் PIN"
+msgstr "செறிவட்டை த அ எ( PIN)"
 
 #: plugins/security-privacy/PageComponent.qml:144
 #: plugins/security-privacy/PageComponent.qml:164
 #: plugins/security-privacy/PageComponent.qml:207
 #: plugins/security-privacy/PhoneLocking.qml:93
 msgid "On"
-msgstr "இயக்கு"
+msgstr "இணை"
 
 #: plugins/security-privacy/PageComponent.qml:148
 #: plugins/security-privacy/PageComponent.qml:164
@@ -2068,7 +2077,7 @@ msgstr "தனியுரிமை"
 
 #: plugins/security-privacy/PageComponent.qml:175
 msgid "Messages on welcome screen"
-msgstr "வரவேற்ப்பு திரை செய்திகள்"
+msgstr "வரவேற்பு திரையில் செய்திகள்"
 
 #: plugins/security-privacy/PhoneLocking.qml:70
 msgctxt "Unlock with swipe"
@@ -2081,7 +2090,7 @@ msgstr "கடவுக்குறியீடு"
 
 #: plugins/security-privacy/PhoneLocking.qml:72
 msgid "Passphrase"
-msgstr "கடவுச்சொல்"
+msgstr "கடவுச்சொல்தொடர்"
 
 #: plugins/security-privacy/PhoneLocking.qml:92
 msgid "Fingerprint"
@@ -2090,11 +2099,12 @@ msgstr "கைரேகை"
 #: plugins/security-privacy/PhoneLocking.qml:107
 msgid "Fingerprint can only be used with passcode or password unlock method"
 msgstr ""
-"கைரேகையை கடவுக்குறியீடு அல்லது கடவுச்சொல் திறத்தல் முறை மூலம் மட்டுமே பயன்படுத்த முடியும்"
+"கைரேகையை, கடவுக்குறியீடு அல்லது கடவுச்சொல் திறத்தல் முறை மூலம் மட்டுமே பயன்படுத்த "
+"முடியும்"
 
 #: plugins/security-privacy/PhoneLocking.qml:152
 msgid "Sleep locks immediately"
-msgstr "முடக்கம் உடனடியாக பூட்டிவிடுகிறது"
+msgstr "உறக்கம் உடனடியாக பூட்டிவிடுகிறது"
 
 #: plugins/security-privacy/PhoneLocking.qml:158
 msgid "When locked:"
@@ -2102,15 +2112,15 @@ msgstr "பூட்டப்படும் போது:"
 
 #: plugins/security-privacy/PhoneLocking.qml:163
 msgid "Stats on welcome screen"
-msgstr "முகப்பு திரையின் நிலைமை"
+msgstr "வரவேற்புத் திரையில் புள்ளிவிவரங்கள்"
 
 #: plugins/security-privacy/PhoneLocking.qml:174
 msgid "Allow Launcher"
-msgstr "லாஞ்சரை அனுமதிக்கவும்"
+msgstr "துவக்கியை அனுமதிக்கவும்"
 
 #: plugins/security-privacy/PhoneLocking.qml:188
 msgid "Allow quick settings"
-msgstr "விரைவான அமைப்புகளை அனுமதிக்கவும்"
+msgstr "விரைவு அமைப்புகளை அனுமதிக்கவும்"
 
 #: plugins/security-privacy/PhoneLocking.qml:202
 msgid "Hide notifications content"
@@ -2122,39 +2132,39 @@ msgstr "சாதனம் பூட்டப்படும்போது அ�
 
 #: plugins/security-privacy/PhoneLocking.qml:218
 msgid "Other apps and functions will prompt you to unlock."
-msgstr "பிற பயன்பாடுகள் மற்றும் செயல்பாடுகள் திறக்க உங்களைத் தூண்டும்."
+msgstr "பிறசெயலிகள் மற்றும் செயல்பாடுகள் உங்களைப் பூட்டைத் திறக்க தூண்டும்."
 
 #: plugins/security-privacy/PincodePrompts.qml:12
 #: plugins/security-privacy/PincodePrompts.qml:17
 msgid "Digits passcode"
-msgstr "பாச்ச்கோடு இலக்கங்கள்"
+msgstr "கடவுகுறியீடு இலக்கங்கள்"
 
 #: plugins/security-privacy/PincodePrompts.qml:29
 msgid "edit"
-msgstr "தொகு"
+msgstr "திருத்து"
 
 #: plugins/security-privacy/SimPin.qml:47
 msgid "Change SIM PIN"
-msgstr "சிம் முள் மாற்றவும்"
+msgstr "செறிவட்டை த அ எ( PIN)மாற்றவும்"
 
 #: plugins/security-privacy/SimPin.qml:52
 #: plugins/security-privacy/SimPin.qml:218
 #, qt-format
 msgid "Incorrect PIN. %1 attempt remaining."
 msgid_plural "Incorrect PIN. %1 attempts remaining."
-msgstr[0] "தவறான முள். %1 முயற்சி மீதமுள்ளது."
-msgstr[1] "தவறான முள். %1 முயற்சிகள் மீதமுள்ளவை."
+msgstr[0] "தவறான த அ எ. %1 முயற்சி மீதமுள்ளது."
+msgstr[1] "தவறான த அ எ. %1 முயற்சிகள் மீதமுள்ளவை."
 
 #: plugins/security-privacy/SimPin.qml:57
 #: plugins/security-privacy/SimPin.qml:119
 #: plugins/security-privacy/SimPin.qml:223
 #: plugins/security-privacy/SimPin.qml:296
 msgid "No more attempts allowed"
-msgstr "இனி முயற்சிகள் அனுமதிக்கப்படவில்லை"
+msgstr "இனி முயற்சிகளுக்கு அனுமதி இல்லை"
 
 #: plugins/security-privacy/SimPin.qml:92
 msgid "Current PIN:"
-msgstr "தற்போதைய முள்:"
+msgstr "நடப்பு த அ எ( PIN):"
 
 #: plugins/security-privacy/SimPin.qml:114
 #: plugins/security-privacy/SimPin.qml:291
@@ -2166,23 +2176,23 @@ msgstr[1] "%1 முயற்சிகள் அனுமதிக்கப்�
 
 #: plugins/security-privacy/SimPin.qml:134
 msgid "Choose new PIN:"
-msgstr "புதிய முள் தேர்வு செய்யவும்:"
+msgstr "புதிய த.அ.எ ( PIN)தேர்வு செய்யவும்:"
 
 #: plugins/security-privacy/SimPin.qml:145
 msgid "Confirm new PIN:"
-msgstr "புதிய முள் உறுதிப்படுத்தவும்:"
+msgstr "புதிய த.அ.எ (PIN) உறுதிப்படுத்தவும்:"
 
 #: plugins/security-privacy/SimPin.qml:167
 msgid "PINs don't match. Try again."
-msgstr "ஊசிகள் பொருந்தவில்லை. மீண்டும் முயற்சிக்கவும்."
+msgstr "த.அ.எ(PIN)பொருந்தவில்லை. மீண்டும் முயற்சிக்கவும்."
 
 #: plugins/security-privacy/SimPin.qml:212
 msgid "Enter SIM PIN"
-msgstr "சிம் முள் உள்ளிடவும்"
+msgstr "செறிவட்டை த.அ.எ (PIN) உள்ளிடவும்"
 
 #: plugins/security-privacy/SimPin.qml:213
 msgid "Enter Previous SIM PIN"
-msgstr "முந்தைய சிம் முள் உள்ளிடவும்"
+msgstr "முந்தைய செறிவட்டை த.அ.எ (PIN)உள்ளிடவும்"
 
 #: plugins/security-privacy/SimPin.qml:333
 msgid "Unlock"
@@ -2198,7 +2208,7 @@ msgstr "திறக்கப்பட்டது"
 
 #: plugins/security-privacy/SimPin.qml:415
 msgid "Change PIN…"
-msgstr "முள் மாற்றவும்…"
+msgstr "த.அ.எ(PIN) மாற்றவும்…"
 
 #: plugins/security-privacy/SimPin.qml:426
 msgid "Locked"
@@ -2213,12 +2223,13 @@ msgid ""
 "When a SIM PIN is set, it must be entered to access cellular services after "
 "restarting the device or swapping the SIM."
 msgstr ""
-"ஒரு சிம் முள் அமைக்கப்பட்டால், சாதனத்தை மறுதொடக்கம் செய்தபின் அல்லது சிம் மாற்றிய பின் "
-"செல்லுலார் சேவைகளை அணுக இது உள்ளிடப்பட வேண்டும்."
+"ஒரு செறிவட்டை த.அ.எ (PIN)அமைக்கப்பட்டால், சாதனத்தை மறுதொடக்கம் செய்தபின் அல்லது செறிவட்டை "
+"மாற்றிய பின் அலைபேசி சேவைகளை அணுக இது உள்ளிடப்பட வேண்டும்."
 
 #: plugins/security-privacy/SimPin.qml:448
 msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
-msgstr "தவறான முள் மறுநிகழ்வு நுழைவது சிம் நிரந்தரமாகப் பூட்டலாம்."
+msgstr ""
+"தவறான த.அ.எ(PIN)மீண்டும்,மீண்டும் உள்ளிட்டால் செறிவட்டை நிரந்தரமாகப் பூட்டலாம்."
 
 #: plugins/security-privacy/here-terms.qml:24
 msgid "Nokia HERE"
@@ -2246,11 +2257,11 @@ msgstr "அங்கீகார கிள்ளாக்கு கையாள�
 
 #: plugins/sound/PageComponent.qml:95
 msgid "Silent Mode"
-msgstr "அமைதியான பயன்முறை"
+msgstr "அமைதி முறை"
 
 #: plugins/sound/PageComponent.qml:119
 msgid "Ringer volume:"
-msgstr "ரிங்கர் தொகுதி:"
+msgstr "அழைப்பு ஒலிகள் தொகுதி:"
 
 #: plugins/sound/PageComponent.qml:161
 msgid "High volume can damage your hearing."
@@ -2266,15 +2277,15 @@ msgstr "அழைப்பொலி"
 
 #: plugins/sound/PageComponent.qml:204
 msgid "Vibrate on ring"
-msgstr "வளையத்தில் அதிர்வு"
+msgstr "அழைப்பின் போது அதிரவும்"
 
 #: plugins/sound/PageComponent.qml:218 plugins/sound/PageComponent.qml:293
 msgid "Vibrate in Silent Mode"
-msgstr "அமைதியான பயன்முறையில் அதிர்வு"
+msgstr "அமைதிமுறையில் அதிரவும்"
 
 #: plugins/sound/PageComponent.qml:231
 msgid "Dialpad tones"
-msgstr "அழைப்புத்தளத்தின் ஒளிகள்"
+msgstr "அழைப்புத்தள ஒலிகள்"
 
 #: plugins/sound/PageComponent.qml:240
 msgid "Messages:"
@@ -2290,19 +2301,19 @@ msgstr "செய்தி ஒலியுடன் அதிர்வு"
 
 #: plugins/sound/PageComponent.qml:298
 msgid "Calendar reminder sound:"
-msgstr "காலெண்டர் நினைவூட்டல் ஒலி:"
+msgstr "நாள்காட்டி நினைவூட்டல் ஒலி:"
 
 #: plugins/sound/PageComponent.qml:305 plugins/sound/PageComponent.qml:312
 msgid "Calendar sound"
-msgstr "காலண்டர் ஒலி"
+msgstr "நாள்காட்டி ஒலி"
 
 #: plugins/sound/PageComponent.qml:326
 msgid "Other sounds:"
-msgstr "மற்ற சத்தங்கள்:"
+msgstr "மற்ற ஒலிகள்:"
 
 #: plugins/sound/PageComponent.qml:349
 msgid "Lock sound"
-msgstr "சத்தத்தை பூட்டு"
+msgstr "ஒலியைப் பூட்டு"
 
 #: plugins/sound/PageComponent.qml:363
 msgid "Other vibrations"
@@ -2326,7 +2337,7 @@ msgstr "இங்கிருந்து தேர்வு செய்"
 
 #: plugins/time-date/ChooseTimeZone.qml:30
 msgid "Time zone"
-msgstr "நேர மண்டலம்"
+msgstr "நேரம் மண்டலம்"
 
 #: plugins/time-date/ChooseTimeZone.qml:50
 msgid "Set the time zone:"
@@ -2344,7 +2355,7 @@ msgstr "கைமுறையாக"
 
 #: plugins/time-date/ChooseTimeZone.qml:137
 msgid "Enter your current location."
-msgstr "உங்களுடைய இருப்படத்தை உள்ளிடு."
+msgstr "உங்களுடைய இருப்பிடத்தை உள்ளிடவும்."
 
 #: plugins/time-date/ChooseTimeZone.qml:138
 msgid "No matching place"
@@ -2365,11 +2376,11 @@ msgstr "நேரம் மண்டலம்:"
 
 #: plugins/time-date/PageComponent.qml:143
 msgid "Show in indicator:"
-msgstr "காட்டியில் காண்பி:"
+msgstr "குறிகாட்டியில் காட்டு:"
 
 #: plugins/time-date/PageComponent.qml:149
 msgid "Calendar"
-msgstr "நாட்காட்டி"
+msgstr "நாள்காட்டி"
 
 #: plugins/time-date/PageComponent.qml:164
 msgid "Show week numbers"
@@ -2381,7 +2392,7 @@ msgstr "நிகழ்வுகள்"
 
 #: plugins/time-date/PageComponent.qml:196
 msgid "Include alarms"
-msgstr "அலாரங்கள் சேர்க்கவும்"
+msgstr "எழுப்பொலிகள் சேர்க்கவும்"
 
 #: plugins/time-date/TimePicker.qml:26
 msgid "Set time & date"
@@ -2398,15 +2409,15 @@ msgstr "தேதி"
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugins/usb/PageComponent.qml:10 plugin-strings.generated.js:326
 msgid "USB"
-msgstr "யூ.எச்.பி"
+msgstr "சீ.தொ.பா(சீரான தொடர் பாதை)(USB)"
 
 #: plugins/usb/PageComponent.qml:30
 msgid "Use USB for:"
-msgstr "USB ஐப் பயன்படுத்தவும்:"
+msgstr "சீ.தொ.பா(USB) ஐ இதற்குபயன்படுத்தவும்:"
 
 #: plugins/usb/PageComponent.qml:34
 msgid "Charging only"
-msgstr "சார்ச் மட்டும்"
+msgstr "மின்னேற்றம் மட்டும்"
 
 #: plugins/usb/PageComponent.qml:35
 msgid "File transfer"
@@ -2414,7 +2425,7 @@ msgstr "கோப்பு பரிமாற்றம்"
 
 #: plugins/usb/PageComponent.qml:36
 msgid "USB tethering"
-msgstr "USB டெதரிங்"
+msgstr "சீ.தொ.பா(USB )இணையம்பகிர்தல்"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugins/vpn/PageComponent.qml:31 plugin-strings.generated.js:340
@@ -2426,20 +2437,20 @@ msgid ""
 "To add a VPN configuration, download its config file or configure it "
 "manually."
 msgstr ""
-"VPN உள்ளமைவைச் சேர்க்க, அதன் கட்டமைப்பு கோப்பை பதிவிறக்கம் செய்யுங்கள் அல்லது கைமுறையாக "
-"உள்ளமைக்கவும்."
+"மெ.த.பி(VPN)கட்டமைப்பை சேர்க்க, அதன் கட்டமைப்பு கோப்பை பதிவிறக்கம் செய்யவும் அல்லது "
+"கைமுறையாக கட்டமைக்கவும்."
 
 #: plugins/vpn/PageComponent.qml:82
 msgid "Add Manual Configuration…"
-msgstr "கையேடு உள்ளமைவைச் சேர்க்கவும்…"
+msgstr "கைமுறை கட்டமைப்பை சேர்க்கவும்…"
 
 #: plugins/vpn/PageComponent.qml:117
 msgid "VPN reconnection required."
-msgstr "VPN மறுதொடக்கம் தேவை."
+msgstr "மெ.த.பி(VPN)மறுஇணைப்பு தேவை."
 
 #: plugins/vpn/PageComponent.qml:118
 msgid "You need to reconnect for changes to have an effect."
-msgstr "மாற்றங்கள் ஒரு விளைவைக் கொண்டிருக்க நீங்கள் மீண்டும் இணைக்க வேண்டும்."
+msgstr "மாற்றங்கள் ஒரு விளைவை ஏற்படுத்த நீங்கள் மீண்டும் இணைக்க வேண்டும்."
 
 #: plugins/wifi/CertDialog.qml:22
 msgid "Add certificate?"
@@ -2455,7 +2466,7 @@ msgstr "பிஏசி கோப்பைச் சேர்க்கவா?"
 
 #: plugins/wifi/CertDialog.qml:36
 msgid "Content:"
-msgstr "திருப்தி:"
+msgstr "உள்ளடக்கம்:"
 
 #: plugins/wifi/CertDialog.qml:49
 msgid "No data available."
@@ -2479,17 +2490,18 @@ msgstr "சாதனம் இப்பொழுது நிர்வகி�
 
 #: plugins/wifi/Common.qml:44
 msgid "The device could not be readied for configuration"
-msgstr "சாதனத்தை உள்ளமைப்புக்கு ஆயத்தமாக்க இயலவில்லை"
+msgstr "சாதனத்தை கட்டமைப்புக்கு ஆயத்தமாக்க இயலவில்லை"
 
 #: plugins/wifi/Common.qml:46
 msgid ""
 "IP configuration could not be reserved (no available address, timeout, etc.)"
 msgstr ""
-"IP உள்ளமைவை சேமித்துவைக்க இயலவில்லை (முகவரி இல்லை, நேரம் கடந்துவிட்டநிலை போன்றவையால்)"
+"இ.நெ(IP )கட்டமைவை சேமித்துவைக்க இயலவில்லை (முகவரி இல்லை, நேரம் கடந்துவிட்டநிலை "
+"போன்றவையால்)"
 
 #: plugins/wifi/Common.qml:48
 msgid "The IP configuration is no longer valid"
-msgstr "IP உள்ளமைவு ஏற்கத்தக்கதாக இல்லை"
+msgstr "இ.நெ(IP)கட்டமைவு ஏற்கத்தக்கதாக இல்லை"
 
 #: plugins/wifi/Common.qml:50
 msgid "Your authentication details were incorrect"
@@ -2501,11 +2513,11 @@ msgstr "801.1X விண்ணப்பதாரர் துண்டிக்�
 
 #: plugins/wifi/Common.qml:54
 msgid "802.1X supplicant configuration failed"
-msgstr "802.1X விண்ணப்பதாரரின் உள்ளமைவு தோழ்வியுற்றது"
+msgstr "802.1X விண்ணப்பதாரரின் கட்டமைவு தோல்வியுற்றது"
 
 #: plugins/wifi/Common.qml:56
 msgid "802.1X supplicant failed"
-msgstr "802.1X விண்ணப்பதாரர் தோழ்வியடைந்தார்"
+msgstr "802.1X விண்ணப்பதாரர் தோல்வியுற்றார்"
 
 #: plugins/wifi/Common.qml:58
 msgid "802.1X supplicant took too long to authenticate"
@@ -2561,7 +2573,7 @@ msgstr "விண்ணப்பதாரர் இப்போது இரு�
 
 #: plugins/wifi/Common.qml:84
 msgid "The modem could not be found"
-msgstr "மோடத்தைக் கண்டுபிடிக்க முடியவில்லை"
+msgstr "இணக்கியை கண்டுபிடிக்க இயலவில்லை"
 
 #: plugins/wifi/Common.qml:86
 msgid "The Bluetooth connection failed or timed out"
@@ -2832,7 +2844,7 @@ msgstr "பற்றி"
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:6
 msgid "system"
-msgstr "முறைமை"
+msgstr "அமைப்பு"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
@@ -3006,17 +3018,17 @@ msgstr "இயக்கு"
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #: plugin-strings.generated.js:78
 msgid "bluetooth"
-msgstr "ஊடலை"
+msgstr "நீலப்பல்"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #: plugin-strings.generated.js:80
 msgid "headset"
-msgstr "எட்செட்"
+msgstr "தலைமாட்டு பேசுகருவி"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #: plugin-strings.generated.js:82
 msgid "pair"
-msgstr "பேரிக்காய்"
+msgstr "இணைசேர்"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #: plugin-strings.generated.js:86
@@ -3031,7 +3043,7 @@ msgstr "கார்"
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #: plugin-strings.generated.js:90
 msgid "handsfree"
-msgstr "ஏண்ட்ச்ஃப்ரீ"
+msgstr "கைவிடுதலை"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
@@ -3058,12 +3070,12 @@ msgstr "துண்டிக்கவும்"
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #: plugin-strings.generated.js:98
 msgid "stereo"
-msgstr "ச்டீரியோ"
+msgstr "இரட்டைத் தடஒலி(stereo)"
 
 #. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
 #: plugin-strings.generated.js:102
 msgid "brightness"
-msgstr "ஒளி"
+msgstr "வெளிச்சம்"
 
 #. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
@@ -3088,22 +3100,22 @@ msgstr "தானியங்கி"
 #. TRANSLATORS: This is a keyword or name for the brightness plugin which is used while searching
 #: plugin-strings.generated.js:110
 msgid "adjust"
-msgstr "சரிசெய்யவும்"
+msgstr "தகவமை"
 
 #. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
 #: plugin-strings.generated.js:114
 msgid "example"
-msgstr "உதாரணம்"
+msgstr "எடுத்துக்காட்டு"
 
 #. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
 #: plugin-strings.generated.js:116
 msgid "test"
-msgstr "தேர்வு"
+msgstr "சோதனை"
 
 #. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
 #: plugin-strings.generated.js:118
 msgid "sample"
-msgstr "மாதிரி"
+msgstr "பதம்"
 
 #. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
 #: plugin-strings.generated.js:120
@@ -3123,7 +3135,7 @@ msgstr "விமானம்"
 #. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
 #: plugin-strings.generated.js:126
 msgid "offline"
-msgstr "இணையமில்லாமல்"
+msgstr "அகல்நிலை"
 
 #. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
 #: plugin-strings.generated.js:128
@@ -3147,13 +3159,13 @@ msgstr "சைகைகள்"
 #. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
 #: plugin-strings.generated.js:140
 msgid "hotspot"
-msgstr "ஆட்ச்பாட்"
+msgstr "பகிரலை"
 
 #. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:142 plugin-strings.generated.js:338
 msgid "tethering"
-msgstr "டெதரிங்"
+msgstr "இணையம்பகிர்வு"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #: plugin-strings.generated.js:146
@@ -3169,7 +3181,7 @@ msgstr "விசைப்பலகை"
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #: plugin-strings.generated.js:150
 msgid "spellcheck"
-msgstr "எழுத்துப்பிழை"
+msgstr "பிழைதிருத்து"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #: plugin-strings.generated.js:154
@@ -3184,7 +3196,7 @@ msgstr "பரிந்துரைகள்"
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #: plugin-strings.generated.js:158
 msgid "capitalization"
-msgstr "மூலதனமயமாக்கல்"
+msgstr "முதல் எழுத்தை பெரியதாக்குதல்"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #: plugin-strings.generated.js:160
@@ -3194,7 +3206,7 @@ msgstr "நிறுத்தற்குறி"
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #: plugin-strings.generated.js:162
 msgid "layout"
-msgstr "மனையமைவு"
+msgstr "தளமைவு"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #: plugin-strings.generated.js:166
@@ -3219,7 +3231,7 @@ msgstr "சுட்டி"
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
 #: plugin-strings.generated.js:180
 msgid "touchpad"
-msgstr "டச்பேட்"
+msgstr "தொடுபலகை"
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
 #: plugin-strings.generated.js:182
@@ -3234,7 +3246,7 @@ msgstr "தொடு"
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
 #: plugin-strings.generated.js:186
 msgid "click"
-msgstr "சொடுக்குக"
+msgstr "சொடுக்கு"
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
 #: plugin-strings.generated.js:188
@@ -3244,7 +3256,7 @@ msgstr "உள்ளீடு"
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugin-strings.generated.js:192
 msgid "nfc"
-msgstr "என்எப்சி"
+msgstr "அ.பு.தொ(அண்மை புலதொடர்பு)(NFC)"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugin-strings.generated.js:194
@@ -3270,12 +3282,12 @@ msgstr "அறிவிப்புகள்"
 #. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
 #: plugin-strings.generated.js:206 plugin-strings.generated.js:234
 msgid "apps"
-msgstr "பயன்பாடுகள்"
+msgstr "செயலிகள்"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:208
 msgid "authorize"
-msgstr "ஏற்பு"
+msgstr "அதிகாரமளி"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:210
@@ -3290,27 +3302,27 @@ msgstr "அனுமதிகள்"
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:214
 msgid "badges"
-msgstr "பேட்ச்கள்"
+msgstr "அடையாள வில்லை"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:216
 msgid "facebook"
-msgstr "பேச்புக்"
+msgstr "முகநூல்"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:218
 msgid "twitter"
-msgstr "ட்விட்டர்"
+msgstr "கீச்சு"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:220
 msgid "flickr"
-msgstr "பிளிக்கர்"
+msgstr "மினுக்குதல்"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:222
 msgid "gmail"
-msgstr "சிமெயில்"
+msgstr "கூகுள். அஞ்சல்(gmail)"
 
 #. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
 #: plugin-strings.generated.js:224
@@ -3325,7 +3337,7 @@ msgstr "சுழற்சி"
 #. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
 #: plugin-strings.generated.js:228
 msgid "orientation"
-msgstr "நோக்குநிலை"
+msgstr "திசையமைவு"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:238
@@ -3345,12 +3357,12 @@ msgstr "அச்சிடுதல்"
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:244
 msgid "pdf"
-msgstr "பி.டி.எஃப்"
+msgstr "கை.ஆ.வ(pdf)"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:246
 msgid "ppd"
-msgstr "பிபிடி"
+msgstr "(ppd)"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:248
@@ -3370,12 +3382,12 @@ msgstr "நிறமாதிரி"
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:254
 msgid "greyscale"
-msgstr "கிரேச்கேல்"
+msgstr "சாம்பல்வண்ண அளவு"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:256
 msgid "color"
-msgstr "நிறம்"
+msgstr "வண்ணம்"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:258
@@ -3410,7 +3422,7 @@ msgstr "தொழிற்சாலை"
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
 #: plugin-strings.generated.js:270
 msgid "clear"
-msgstr "தெளிவான"
+msgstr "அழி"
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
 #: plugin-strings.generated.js:272
@@ -3435,7 +3447,7 @@ msgstr "செறிவட்டை"
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:284
 msgid "pin"
-msgstr "முள்"
+msgstr "த.அ.எ(PIN)"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:286
@@ -3450,17 +3462,17 @@ msgstr "கடவுச்சொல்"
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:290
 msgid "passphrase"
-msgstr "கடவுச்சொல்"
+msgstr "கடவுச்சொல்தொடர்"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:292
 msgid "swipe"
-msgstr "ச்வைப்"
+msgstr "தேய்த்தல்"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:294
 msgid "allow"
-msgstr "இசைவு"
+msgstr "அனுமதி"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:296
@@ -3475,22 +3487,22 @@ msgstr "ஒலி"
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
 #: plugin-strings.generated.js:302
 msgid "silent"
-msgstr "அமைதியாக"
+msgstr "அமைதி"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
 #: plugin-strings.generated.js:304
 msgid "ringtone"
-msgstr "ரிங்டோன்"
+msgstr "அழைப்பொலி"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
 #: plugin-strings.generated.js:306
 msgid "vibrate"
-msgstr "அதிர்வு"
+msgstr "அதிர்"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
 #: plugin-strings.generated.js:308
 msgid "dialpad"
-msgstr "டயல்பேட்"
+msgstr "அழைப்புத்தளம்"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
 #: plugin-strings.generated.js:310
@@ -3510,7 +3522,7 @@ msgstr "நேரம்"
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
 #: plugin-strings.generated.js:320
 msgid "date"
-msgstr "திகதி"
+msgstr "தேதி"
 
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
 #: plugin-strings.generated.js:322
@@ -3520,58 +3532,58 @@ msgstr "நேர மண்டலம்"
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:328
 msgid "usb"
-msgstr "யூ.எச்.பி"
+msgstr "உ.தொ.பா(USB)"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:330
 msgid "adb"
-msgstr "adb"
+msgstr "ஆ.பி.பா(ஆண்டிராய்டு பிழை திருத்த பாலம்)(ADB)"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:332
 msgid "mtp"
-msgstr "எம்டிபி"
+msgstr "ஊ.ப.நெ(MTP)"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:334
 msgid "rndis"
-msgstr "ஆர்என்டிசு"
+msgstr "தொ.பி.இ.இ.வி(தொலை பிணைய இயக்கி இடைமுக விவரக்குறிப்பு)(RNDIS)"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:336
 msgid "charging"
-msgstr "சார்சிங்"
+msgstr "மின்னேற்றுகிறது"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugin-strings.generated.js:348
 msgid "vpn"
-msgstr "விபிஎன்"
+msgstr "மெ.த.பி(VPN)"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugin-strings.generated.js:350
 msgid "openvpn"
-msgstr "OpenVpn"
+msgstr "திறந்த மெ.த.பி(OpenVpn)"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
 #: plugin-strings.generated.js:352 plugin-strings.generated.js:374
 msgid "ip"
-msgstr "ஐபி"
+msgstr "இ.நெ (இணைய நெறிமுறை)(IP)"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugin-strings.generated.js:356
 msgid "routing"
-msgstr "ரூட்டிங்"
+msgstr "வழிப்படுத்தல்(routing)"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
 #: plugin-strings.generated.js:364
 msgid "wifi"
-msgstr "வைஃபை"
+msgstr "அருகலை"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
 #: plugin-strings.generated.js:366
 msgid "WiFi"
-msgstr "வைஃபை"
+msgstr "அருகலை"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
 #: plugin-strings.generated.js:372
