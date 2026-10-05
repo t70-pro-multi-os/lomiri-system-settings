@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-24 18:25+0000\n"
-"PO-Revision-Date: 2026-10-04 07:18+0000\n"
+"PO-Revision-Date: 2026-10-05 09:55+0000\n"
 "Last-Translator: aimar orbe <aimar.orbe@ehu.eus>\n"
 "Language-Team: Basque <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings/eu/>\n"
@@ -51,7 +51,7 @@ msgstr ""
 
 #: plugins/about/DevMode.qml:104
 msgid "Show Restart to Recovery in the power dialog"
-msgstr ""
+msgstr "'Berreskuratzea'ra Berrabiarazi pizteko elkarrizketa-koadroan erakutsi"
 
 #: plugins/about/DevMode.qml:121
 msgid "You need a passcode or passphrase set to use Developer Mode."
@@ -154,16 +154,12 @@ msgid "Scanning"
 msgstr "Eskaneatzen"
 
 #: plugins/about/Storage.qml:123
-#, fuzzy
-#| msgid "System Settings"
 msgid "System Reserved"
-msgstr "Sistemaren ezarpenak"
+msgstr "Sistemak erreserbatua"
 
 #: plugins/about/Storage.qml:124
-#, fuzzy
-#| msgid "Used by apps"
 msgid "Used by system"
-msgstr "Aplikazioek erabilia"
+msgstr "Sistemak erabilia"
 
 #: plugins/about/Storage.qml:125
 msgid "Videos"
@@ -187,11 +183,11 @@ msgstr "Deskargak"
 
 #: plugins/about/Storage.qml:130
 msgid "Waydroid"
-msgstr ""
+msgstr "Waydroid"
 
 #: plugins/about/Storage.qml:131
 msgid "Libertine"
-msgstr ""
+msgstr "Libertine"
 
 #: plugins/about/Storage.qml:132
 msgid "Other files"
@@ -228,7 +224,7 @@ msgstr "SEaren eraikitze-xehetasunak"
 
 #: plugins/about/Version.qml:60
 msgid "OS update channel"
-msgstr ""
+msgstr "SE eguneratze-kanala"
 
 #: plugins/about/Version.qml:67
 msgid "OS build number"
@@ -236,11 +232,11 @@ msgstr "SEaren eraikitze-zenbakia"
 
 #: plugins/about/Version.qml:74
 msgid "Kernel"
-msgstr ""
+msgstr "Kernela"
 
 #: plugins/about/Version.qml:80
 msgid "Build ABI"
-msgstr ""
+msgstr "Eraikuntzaren ABIa"
 
 #: plugins/about/Version.qml:86
 msgid "UBports Image part"
@@ -306,57 +302,50 @@ msgstr "Kendu irudiak…"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugins/background/MainPage.qml:37 plugin-strings.generated.js:40
-#, fuzzy
-#| msgid "Background"
 msgid "Background & Appearance"
-msgstr "Atzeko planoa"
+msgstr "Atzeko planoa eta Itxura"
 
 #: plugins/background/MainPage.qml:103
 msgid "Global theme settings:"
 msgstr "Gai orokor ezarpenak:"
 
 #: plugins/background/MainPage.qml:107
-#, fuzzy
 msgid "Enable dark mode for the environment"
-msgstr "gaitu"
+msgstr "Ingurunearentzako modu iluna gaitu"
 
 #: plugins/background/MainPage.qml:118
-#, fuzzy
 msgid "Enable dark mode for apps"
-msgstr "gaitu"
+msgstr "Aplikazioentzako modu iluna gaitu"
 
 #: plugins/background/MainPage.qml:127
-#, fuzzy
 msgid ""
 "Note: You may have to restart the applications for the change to take effect."
-msgstr "Telefonoa berrabiarazi beharra dago aldaketak aplikatzeko."
+msgstr ""
+"Oharra: Baliteke telefonoa berrabiarazi beharra izatea aldaketa aplikatzeko."
 
 #: plugins/background/MainPage.qml:133
 msgid "Visual effects:"
-msgstr ""
+msgstr "Efektu bisualak:"
 
 #: plugins/background/MainPage.qml:137
 msgid "Enable blur effects"
-msgstr ""
+msgstr "Lausotze-efektuak gaitu"
 
 #: plugins/background/MainPage.qml:146
 msgid "Background image:"
 msgstr "Atzeko planoa:"
 
 #: plugins/background/MainPage.qml:157
-#, fuzzy
-#| msgid "System"
 msgid "System art"
-msgstr "Sistema"
+msgstr "Sistemaren diseinua"
 
 #: plugins/background/MainPage.qml:171
 msgid "Custom"
 msgstr "Pertsonalizatua"
 
 #: plugins/background/MainPage.qml:231
-#, fuzzy
 msgid "Choose application"
-msgstr "Aukeratu pasaesaldia"
+msgstr "Aplikazioa aukeratu"
 
 #: plugins/background/Preview.qml:54
 msgid "Preview"
@@ -370,11 +359,11 @@ msgstr "Ezarri"
 
 #: plugins/background/WallpaperGrid.qml:265
 msgid "Not possible"
-msgstr ""
+msgstr "Ez da posible"
 
 #: plugins/background/WallpaperGrid.qml:267
 msgid "The currently active background image cannot be deleted!"
-msgstr ""
+msgstr "Uneko atzeko planoko irudi aktiboa ezin da ezabatu!"
 
 #: plugins/background/WallpaperGrid.qml:270
 #: plugins/brightness/WifiDisplaysAlert.qml:38
@@ -443,7 +432,7 @@ msgstr "Erabat kargatuta"
 
 #: plugins/battery/PageComponent.qml:301
 msgid "Show battery percentage in indicator"
-msgstr ""
+msgstr "Bateriaren ehunekoa adierazlean erakutsi"
 
 #: plugins/battery/PageComponent.qml:313
 msgid "Show charging information on lock screen"
