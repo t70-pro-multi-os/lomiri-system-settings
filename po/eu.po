@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-24 18:25+0000\n"
-"PO-Revision-Date: 2026-10-05 09:55+0000\n"
+"PO-Revision-Date: 2026-10-09 09:20+0000\n"
 "Last-Translator: aimar orbe <aimar.orbe@ehu.eus>\n"
 "Language-Team: Basque <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings/eu/>\n"
@@ -436,7 +436,7 @@ msgstr "Bateriaren ehunekoa adierazlean erakutsi"
 
 #: plugins/battery/PageComponent.qml:313
 msgid "Show charging information on lock screen"
-msgstr ""
+msgstr "Erakutsi karga-informazioa blokeo-pantailan"
 
 #: plugins/battery/PageComponent.qml:317
 msgid "Ways to reduce battery use:"
@@ -683,9 +683,8 @@ msgstr "Egoera"
 
 #: plugins/bluetooth/DevicePage.qml:128
 #: plugins/printing/printer-sub-pages/Status.qml:78
-#, fuzzy
 msgid "Address"
-msgstr "helbidea"
+msgstr "Helbidea"
 
 #: plugins/bluetooth/DevicePage.qml:132
 msgid "Signal Strength"
@@ -723,16 +722,12 @@ msgid "Not discoverable"
 msgstr "Ez ikusgai"
 
 #: plugins/bluetooth/PageComponent.qml:283
-#, fuzzy
-#| msgid "Connected devices:"
 msgid "Paired devices:"
-msgstr "Konektatutako gailuak:"
+msgstr "Parekatutako gailuak:"
 
 #: plugins/bluetooth/PageComponent.qml:350
-#, fuzzy
-#| msgid "Connected devices:"
 msgid "Available devices:"
-msgstr "Konektatutako gailuak:"
+msgstr "Gailu erabilgarriak:"
 
 #: plugins/bluetooth/PageComponent.qml:360
 msgid "Searching…"
@@ -791,7 +786,6 @@ msgstr "Haririk gabeko pantaila"
 
 #: plugins/brightness/PageComponent.qml:174
 #: plugins/hotspot/PageComponent.qml:155
-#, fuzzy
 msgid "Wi-Fi is off"
 msgstr "Wi-Fia itzalita dago"
 
@@ -841,29 +835,25 @@ msgid "Example"
 msgstr "Adibidea"
 
 #: plugins/example/PageComponent.qml:37
-#, fuzzy
-#| msgid "Example"
 msgid "Example Text"
-msgstr "Adibidea"
+msgstr "Adibide Testua"
 
 #. TRANSLATORS: This is a keyword or name for the gestures plugin which is used while searching
 #: plugins/gestures/PageComponent.qml:29 plugin-strings.generated.js:132
-#, fuzzy
-#| msgid "Pictures"
 msgid "Gestures"
-msgstr "Irudiak"
+msgstr "Keinuak"
 
 #: plugins/gestures/PageComponent.qml:58
 msgid "Tap to wake"
-msgstr ""
+msgstr "Sakatu esnatzeko"
 
 #: plugins/gestures/PageComponent.qml:78
 msgid "Double-tap anywhere on the screen to wake device."
-msgstr ""
+msgstr "Sakatu bi aldiz pantailako edozein lekutan, gailua esnatzeko."
 
 #: plugins/gestures/PageComponent.qml:92
 msgid "Edge drag areas width:"
-msgstr ""
+msgstr "Ertzeko arrastatze-eremuen zabalera:"
 
 #: plugins/gestures/PageComponent.qml:106
 #, qt-format
@@ -875,14 +865,16 @@ msgid ""
 "With a higher value, the swipe area at the edges to trigger an action is "
 "wider. The default value is 2."
 msgstr ""
+"Balio handiagoa izanik, akzio bat aktibatzeko ertzetako arrastatze-eremua "
+"zabalagoa da. Balio lehenetsia 2 da."
 
 #: plugins/gestures/PageComponent.qml:162
 msgid "Screenshot editor"
-msgstr ""
+msgstr "Pantaila-argazkien editorea"
 
 #: plugins/gestures/PageComponent.qml:181
 msgid "Allow editing screenshots when pressing Vol+ & Vol-."
-msgstr ""
+msgstr "Onartu pantaila-irudiak editatzea Vol+ eta Vol- sakatzean."
 
 #: plugins/hotspot/HotspotSetup.qml:61
 msgid "Change Hotspot Setup"
@@ -958,7 +950,6 @@ msgid "In order to create a hotspot, you need to turn Wi-Fi on."
 msgstr "Sarbide puntua sortzeko, Wi-Fia piztu behar duzu."
 
 #: plugins/hotspot/PageComponent.qml:160
-#, fuzzy
 msgid "Turn on Wi-Fi"
 msgstr "Wi-Fia piztu"
 
@@ -1035,19 +1026,16 @@ msgid "Just Grey"
 msgstr "Just Grey"
 
 #: plugins/language/PageComponent.qml:197
-#, fuzzy
 msgid "Bordered White"
-msgstr "Bordered White"
+msgstr "Bordered White (Zuria ertzekin)"
 
 #: plugins/language/PageComponent.qml:198
-#, fuzzy
 msgid "Bordered Black"
-msgstr "Bordered Black"
+msgstr "Bordered Black (Beltza ertzekin)"
 
 #: plugins/language/PageComponent.qml:199
-#, fuzzy
 msgid "Bordered Grey"
-msgstr "Bordered Grey"
+msgstr "Bordered Grey (Grisa ertzekin)"
 
 #: plugins/language/PageComponent.qml:202
 msgid "On-screen keyboard theme"
@@ -1090,7 +1078,7 @@ msgstr "Puntu bat sartzen du bi aldiz hutsunea sakatzean."
 
 #: plugins/language/PageComponent.qml:298
 msgid "Key magnifier"
-msgstr ""
+msgstr "Hizki lupa"
 
 #: plugins/language/PageComponent.qml:309 plugins/sound/PageComponent.qml:330
 msgid "Keyboard sound"
@@ -1101,21 +1089,18 @@ msgid "Keyboard vibration"
 msgstr "Teklatuaren bibrazioa"
 
 #: plugins/language/PageComponent.qml:331
-#, fuzzy
 msgid "Keyboard opacity"
-msgstr "Teklatu-diseinuak"
+msgstr "Teklatuaren opakutasuna"
 
 #: plugins/language/PageHardwareKeyboard.qml:33
-#, fuzzy
 msgid "Hardware keyboard"
-msgstr "teklatua"
+msgstr "Teklatu fisikoa"
 
 #: plugins/language/PageHardwareKeyboard.qml:63
 msgid "Layouts and other sources"
-msgstr ""
+msgstr "Diseinuak eta beste iturri batzuk"
 
 #: plugins/language/RebootNecessary.qml:34
-#, fuzzy
 msgid "The device needs to restart for changes to take effect."
 msgstr "Telefonoa berrabiarazi beharra dago aldaketak aplikatzeko."
 
@@ -1133,34 +1118,32 @@ msgstr "Hizkuntza eskuragarriak:"
 
 #. TRANSLATORS: This is a keyword or name for the launcher plugin which is used while searching
 #: plugins/launcher/PageComponent.qml:32 plugin-strings.generated.js:170
-#, fuzzy
-#| msgid "Reset Launcher"
 msgid "Desktop & Launcher"
-msgstr "Leheneratu abiarazlea"
+msgstr "Mahaigaina eta Abiarazlea"
 
 #: plugins/launcher/PageComponent.qml:67
 msgid "On desktop mode:"
-msgstr ""
+msgstr "Mahaigain moduan:"
 
 #: plugins/launcher/PageComponent.qml:75
 msgid "Enable workspaces"
-msgstr ""
+msgstr "Lan-eremuak gaitu"
 
 #: plugins/launcher/PageComponent.qml:76
 msgid "Support for multiple virtual workspaces"
-msgstr ""
+msgstr "Hainbat lan-eremu birtualetarako euskarria"
 
 #: plugins/launcher/PageComponent.qml:90
 msgid "Always show the launcher"
-msgstr ""
+msgstr "Erakutsi beti abiarazlea"
 
 #: plugins/launcher/PageComponent.qml:91
 msgid "Videos and full-screen games may hide it temporarily."
-msgstr ""
+msgstr "Bideoek eta pantaila osoko jokoek aldi baterako ezkuta dezakete."
 
 #: plugins/launcher/PageComponent.qml:108
 msgid "Icon size:"
-msgstr ""
+msgstr "Ikono-tamaina:"
 
 #: plugins/launcher/PageComponent.qml:167
 msgid "Side stage width:"
@@ -1177,7 +1160,7 @@ msgstr "Leheneratu abiarazlea"
 
 #: plugins/mouse/Connected.qml:62 plugins/mouse/Connected.qml:228
 msgid "Cursor speed:"
-msgstr ""
+msgstr "Kurtsorearen abiadura:"
 
 #: plugins/mouse/Connected.qml:98
 msgid "Wheel scrolling speed:"
@@ -1185,15 +1168,15 @@ msgstr ""
 
 #: plugins/mouse/Connected.qml:134 plugins/mouse/Connected.qml:301
 msgid "Double-click speed:"
-msgstr ""
+msgstr "Klik bikoitzeko abiadura:"
 
 #: plugins/mouse/Connected.qml:168 plugins/mouse/Connected.qml:335
 msgid "Test double-click:"
-msgstr ""
+msgstr "Klik bikoitza frogatu:"
 
 #: plugins/mouse/Connected.qml:214
 msgid "Touchpad"
-msgstr ""
+msgstr "Touchpad-a"
 
 #: plugins/mouse/Connected.qml:264
 msgid "Finger scrolling speed:"
@@ -1201,11 +1184,11 @@ msgstr ""
 
 #: plugins/mouse/Connected.qml:389
 msgid "Tap to click"
-msgstr ""
+msgstr "Sakatu klik egiteko"
 
 #: plugins/mouse/Connected.qml:403
 msgid "Scroll with two fingers"
-msgstr ""
+msgstr "Hatz birekin mugitu"
 
 #: plugins/mouse/Connected.qml:410
 msgid "Ignore touchpad when:"
@@ -1213,12 +1196,11 @@ msgstr ""
 
 #: plugins/mouse/Connected.qml:432
 msgid "Typing"
-msgstr ""
+msgstr "Idazten"
 
 #: plugins/mouse/Connected.qml:446
-#, fuzzy
 msgid "A mouse is connected"
-msgstr "Deskonektatuta"
+msgstr "Sagu bat konektatuta dago"
 
 #: plugins/mouse/None.qml:34
 msgid ""
@@ -1226,65 +1208,66 @@ msgid ""
 "Bluetooth device isn’t detected, make sure it is turned on and its batteries "
 "are charged."
 msgstr ""
+"Konektatu sagu edo touchpad bat USB bidez, edo erabili Bluetooth gailu bat. "
+"Bluetooth gailurik detektatzen ez bada, ziurtatu piztuta dagoela eta "
+"bateriak kargatuta dituela."
 
 #: plugins/mouse/None.qml:36
 msgid ""
 "You need to use a Bluetooth mouse or touchpad with this display. Make sure "
 "it is close to the device and its batteries are charged."
 msgstr ""
+"Pantaila honekin Bluetooth sagu edo touchpad bat erabili behar duzu. "
+"Ziurtatu gailutik gertu dagoela eta bateriak kargatuta daudela."
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
 #: plugins/mouse/PageComponent.qml:29 plugin-strings.generated.js:176
 msgid "Mouse & Touchpad"
-msgstr ""
+msgstr "Sagua eta Touchpad-a"
 
 #: plugins/mouse/PrimaryButtonSelector.qml:42
 msgid "Primary button:"
-msgstr ""
+msgstr "Botoi nagusia:"
 
 #: plugins/mouse/PrimaryButtonSelector.qml:72
 msgid "Left"
-msgstr ""
+msgstr "Ezkerra"
 
 #: plugins/mouse/PrimaryButtonSelector.qml:89
-#, fuzzy
 msgid "Right"
-msgstr "hegaldi"
+msgstr "Eskuina"
 
 #: plugins/mouse/TapArea.qml:38
-#, fuzzy
 msgid "Not fast enough"
-msgstr "Ez da bidaltzen"
+msgstr "Ez behar bezain azkarra"
 
 #: plugins/mouse/TapArea.qml:77
 msgid "Double-clicked"
-msgstr ""
+msgstr "Klik bikoitza"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugins/nfc/PageComponent.qml:29 plugins/nfc/PageComponent.qml:47
 #: plugin-strings.generated.js:190
 msgid "NFC"
-msgstr ""
+msgstr "NFC"
 
 #: plugins/notifications/CellBroadcast.qml:30
 #: plugins/notifications/CellBroadcast.qml:47
 #: plugins/notifications/PageComponent.qml:80
 msgid "Emergency Broadcast"
-msgstr ""
+msgstr "Larrialdietako difusioa"
 
 #: plugins/notifications/CellBroadcast.qml:125
-#, fuzzy
-#| msgid "The supplicant is now available"
 msgid "Cell Broadcast is not available"
-msgstr "Eskatzailea orain erabilgarri dago"
+msgstr "Mugikor Difusioa ez dago erabilgarri"
 
 #: plugins/notifications/CellBroadcast.qml:157
 msgid "Cell Broadcast Enabled"
-msgstr ""
+msgstr "Mugikor Difusioa Aktibatuta"
 
 #: plugins/notifications/CellBroadcast.qml:157
 msgid "Cell Broadcast Disabled"
-msgstr ""
+msgstr "Mugikor Difusioa Desaktibatuta"
 
 #: plugins/notifications/CellBroadcast.qml:167
 msgid "Alerts:"
@@ -1292,49 +1275,47 @@ msgstr "Alertak:"
 
 #: plugins/notifications/CellBroadcast.qml:173
 msgid "Receive emergency notifications"
-msgstr ""
+msgstr "Larrialdi-jakinarazpenak jaso"
 
 #: plugins/notifications/CellBroadcast.qml:186
 msgid "Extreme threats"
-msgstr ""
+msgstr "Muturreko mehatxuak"
 
 #: plugins/notifications/CellBroadcast.qml:187
 msgid "Extreme threats to life and property"
-msgstr ""
+msgstr "Bizitza eta jabetzaren aurkako muturreko mehatxuak"
 
 #: plugins/notifications/CellBroadcast.qml:200
 msgid "Severe threats"
-msgstr ""
+msgstr "Mehatxu larriak"
 
 #: plugins/notifications/CellBroadcast.qml:201
 msgid "Severe threats to life and property"
-msgstr ""
+msgstr "Bizitzarako eta ondasunetarako mehatxu larriak"
 
 #: plugins/notifications/CellBroadcast.qml:214
 msgid "AMBER Alerts"
-msgstr ""
+msgstr "AMBER Alertak"
 
 #: plugins/notifications/CellBroadcast.qml:215
 msgid "Child abduction emergency bulletins"
-msgstr ""
+msgstr "Haur-bahiketen larrialdietako buletinak"
 
 #: plugins/notifications/CellBroadcast.qml:228
 msgid "Public safety messages"
-msgstr ""
+msgstr "Segurtasun publikoko mezuak"
 
 #: plugins/notifications/CellBroadcast.qml:229
 msgid "Recommended actions to save life and property"
-msgstr ""
+msgstr "Bizitza eta ondasunak salbatzeko gomendatutako ekintzak"
 
 #: plugins/notifications/CellBroadcast.qml:242
 msgid "Tests"
-msgstr ""
+msgstr "Frogak"
 
 #: plugins/notifications/CellBroadcast.qml:243
-#, fuzzy
-#| msgid "alerts"
 msgid "Tests alerts"
-msgstr "alertak"
+msgstr "Froga alertak"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugins/notifications/ClickAppNotifications.qml:62
@@ -1344,30 +1325,26 @@ msgstr "Jakinarazpenak"
 
 #: plugins/notifications/ClickAppNotifications.qml:81
 msgid "Let this app alert me using:"
-msgstr ""
+msgstr "Utzi aplikazio honek honela abisatzen:"
 
 #: plugins/notifications/ClickAppNotifications.qml:91
 #: plugins/notifications/PageComponent.qml:215
-#, fuzzy
 msgid "Sounds"
-msgstr "Soinua"
+msgstr "Soinuak"
 
 #: plugins/notifications/ClickAppNotifications.qml:114
 #: plugins/notifications/PageComponent.qml:218
-#, fuzzy
 msgid "Vibrations"
-msgstr "bibrazioa"
+msgstr "Bibrazioak"
 
 #: plugins/notifications/ClickAppNotifications.qml:137
-#, fuzzy
 msgid "Notification Bubbles"
-msgstr "Jakinarazpenak"
+msgstr "Jakinarazpen-burbuilak"
 
 #: plugins/notifications/ClickAppNotifications.qml:160
 #: plugins/notifications/PageComponent.qml:224
-#, fuzzy
 msgid "Notification List"
-msgstr "Jakinarazpenak"
+msgstr "Jakinarazpen-zerrendak"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
 #: plugins/notifications/ClickAppsSoundsNotify.qml:30
@@ -1377,106 +1354,95 @@ msgstr "Soinua"
 
 #: plugins/notifications/ClickAppsSoundsNotify.qml:44
 msgid "Apps that notify with sound:"
-msgstr ""
+msgstr "Soinuarekin jakinarazten duten aplikazioak:"
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:30
-#, fuzzy
 msgid "Vibration"
-msgstr "bibrazioa"
+msgstr "Bibrazioa"
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:50
 msgid "When in Silent mode:"
 msgstr "Isilik moduan dagoenean:"
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:69
-#, fuzzy
 msgid "Vibrate as normal"
-msgstr "Bibratu txirrinarekin"
+msgstr "Normal bibratu"
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:70
-#, fuzzy
 msgid "Don't vibrate"
-msgstr "bibratu"
+msgstr "Ez bibratu"
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:85
 msgid "Apps that notify with vibrations:"
-msgstr ""
+msgstr "Bibrazioekin jakinarazten duten aplikazioak:"
 
 #: plugins/notifications/PageComponent.qml:91
 #: plugins/notifications/PageComponent.qml:181
 msgid "Apps:"
-msgstr ""
+msgstr "Aplikazioak:"
 
 #: plugins/notifications/PageComponent.qml:113
-#, fuzzy
 msgid ""
 "Apps can alert you using sounds, vibrations, notification bubbles and the "
 "Notification list."
 msgstr ""
-"Hautatutako aplikazioek burbuila, soinu, bibrazio, eta jakinarazpen-"
-"zentroaren bidez ohartaraz zaitzakete."
+"Hautatutako aplikazioek soinu, bibrazio, eta jakinarazpen-burbuila eta -"
+"zerrenda erabiliz ohartaraz zaitzakete."
 
 #: plugins/notifications/PageComponent.qml:129
 msgid "Apps that notify with sound"
-msgstr ""
+msgstr "Soinuarekin jakinarazten duten aplikazioak"
 
 #: plugins/notifications/PageComponent.qml:155
 msgid "Apps that notify with vibration"
-msgstr ""
+msgstr "Bibrazioekin jakinarazten duten aplikazioak"
 
 #: plugins/notifications/PageComponent.qml:210
-#, fuzzy
 msgid "No notifications"
-msgstr "jakinarazpenak"
+msgstr "jakinarazpenik ez"
 
 #: plugins/notifications/PageComponent.qml:221
 msgid "Bubbles"
-msgstr ""
+msgstr "Burbuilak"
 
 #: plugins/printing/AddPrinter.qml:34 plugins/printing/AddPrinterDetails.qml:54
 #: plugins/printing/PageComponent.qml:39
-#, fuzzy
 msgid "Add printer"
-msgstr "Inprimagailua"
+msgstr "Inprimagailua gehitu"
 
 #: plugins/printing/AddPrinter.qml:65
-#, fuzzy
 msgid "Enter URI"
-msgstr "Sartu SIM PINa"
+msgstr "URIa sartu"
 
 #: plugins/printing/AddPrinter.qml:78
-#, fuzzy
 msgid "Devices"
-msgstr "Zerbitzuak"
+msgstr "Gailuak"
 
 #: plugins/printing/AddPrinter.qml:133
 msgid "No devices found."
-msgstr ""
+msgstr "Ez da gailurik aurkitu."
 
 #: plugins/printing/AddPrinterDetails.qml:37
 msgid "Describe printer"
-msgstr ""
+msgstr "Inprimagailua deskribatu"
 
 #: plugins/printing/AddPrinterDetails.qml:137
 msgid "Connection"
 msgstr "Konexioa"
 
 #: plugins/printing/AddPrinterDetails.qml:139
-#, fuzzy
 msgid "Choose a connection"
-msgstr "Aukeratu pasaesaldia"
+msgstr "Konexioa aukeratu"
 
 #: plugins/printing/AddPrinterDetails.qml:165
-#, fuzzy
 msgid "Printer name"
-msgstr "Inprimagailua"
+msgstr "Inprimagailuaren izena"
 
 #: plugins/printing/AddPrinterDetails.qml:202
 #: plugins/printing/printer-sub-pages/GeneralSettings.qml:32
 #: plugins/printing/printer-sub-pages/Status.qml:66
-#, fuzzy
 msgid "Description"
-msgstr "Zifratzea"
+msgstr "Deskribapena"
 
 #: plugins/printing/AddPrinterDetails.qml:204
 #: plugins/printing/AddPrinterDetails.qml:211
@@ -1493,7 +1459,7 @@ msgstr "Kokapena"
 
 #: plugins/printing/AddPrinterDetails.qml:219
 msgid "Driver"
-msgstr ""
+msgstr "Kontrolatzailea"
 
 #: plugins/printing/AddPrinterDetails.qml:225
 msgid "Choose driver"
@@ -3246,10 +3212,8 @@ msgstr "sarea"
 
 #. TRANSLATORS: This is a keyword or name for the gestures plugin which is used while searching
 #: plugin-strings.generated.js:134
-#, fuzzy
-#| msgid "Pictures"
 msgid "gestures"
-msgstr "Irudiak"
+msgstr "keinuak"
 
 #. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
 #: plugin-strings.generated.js:140
