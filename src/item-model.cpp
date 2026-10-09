@@ -195,7 +195,7 @@ bool ItemModelSortProxy::filterAcceptsRow(
     QModelIndex index = sourceModel()->index(source_row, 0, source_parent);
 
     QVariant data(sourceModel()->data(index, filterRole()));
-    pattern = g_strdup(filterRegularExpression().pattern().toStdString().c_str());
+    pattern = g_strdup(filterRegExp().pattern().toStdString().c_str());
 
     switch (filterRole()) {
     case ItemModel::KeywordRole:
