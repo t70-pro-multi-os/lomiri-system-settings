@@ -1,3 +1,10 @@
+lomiri-system-settings (1.5.0) unstable; urgency=medium
+
+  * Upstream-provided Debian package for lomiri-system-settings. See
+    upstream ChangeLog for recent changes.
+
+ -- UBports developers <developers@ubports.com>  Tue, 13 Oct 2026 11:55:16 +0200
+
 lomiri-system-settings (1.4.0) unstable; urgency=medium
 
   * Upstream-provided Debian package for lomiri-system-settings. See

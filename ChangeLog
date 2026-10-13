@@ -1,6 +1,435 @@
+2026-10-13 Mike Gabriel
+
+        * Release 1.5.0 (HEAD -> main, tag: 1.5.0)
+
+2026-10-12 Alagirisamy Rengaraj
+
+        * Translated using Weblate (Tamil) (db188440)
+
+2026-10-12 Mike Gabriel
+
+        * Merge branch 'revert-73e06e78' into 'main' (88bbd1d4)
+
+2026-10-09 Henrik Schnor
+
+        * Revert "Qt6: update RegExp -> RegularExpression" (9050ae0a)
+
+2026-10-07 aimar orbe
+
+        * Translated using Weblate (Basque) (aeb37d67)
+
+2026-10-05 aimar orbe
+
+        * Translated using Weblate (Basque) (91305eb1)
+
+2026-10-03 Ida Brenna
+
+        * Translated using Weblate (Norwegian Bokmål) (7c92398e)
+
+2026-10-03 aimar orbe
+
+        * Translated using Weblate (Basque) (aabb78cd)
+
+2026-09-24 Priit Jõerüüt
+
+        * Translated using Weblate (Estonian) (d10c4792)
+
+2026-09-30 Alagirisamy Rengaraj
+
+        * Translated using Weblate (Tamil) (3c26cbc6)
+
+2026-09-25 Heimen Stoffels
+
+        * Translated using Weblate (Dutch) (5e8ef28b)
+
+2026-10-01 aimar orbe
+
+        * Translated using Weblate (Basque) (940f9f47)
+
+2026-09-25 Mike Gabriel
+
+        * Merge branch 'personal/jbicha/bye-autopilot' into 'main' (8dd87e35)
+
+2026-09-19 Jeremy Bícha
+
+        * debian: Stop building lomiri-system-settings-autopilot (87bf6ca1)
+
+2026-09-21 Jeremy Bícha
+
+        * tests: Move additional mock files out of an autopilot directory
+          (b526a077)
+
+2026-09-19 Jeremy Bícha
+
+        * tests: remove autopilot tests (019a42f0)
+
+2026-09-25 Mike Gabriel
+
+        * Merge branch 'personal/henrikschnor/more-qt6-prep' into 'main'
+          (9d1fb9cc)
+
+2026-09-10 Henrik Schnor
+
+        * plugins/wifi: replace UnityMenuModelStack with generic ObjectStack
+          (0b3bb1da)
+
+2026-09-16 Henrik Schnor
+
+        * plugins/security-privacy: guard deviceinfo functionality (846b0d3e)
+        * plugins/launcher: use QGuiApplication for screen info (f3754951)
+        * plugins/bluetooth: remove QStringList declaration (ca79d0d7)
+        * plugins/battery: handle more errors (9429b8e6)
+
+2026-09-15 Henrik Schnor
+
+        * Qt6: use functions for QML signal handlers (3d4bfbc5)
+
+2026-09-06 Henrik Schnor
+
+        * Qt6: fix binding loop in WallpaperGrid.qml (10200791)
+        * Qt6: QML: avoid null warning in MainWindow.qml (48337b6f)
+        * Qt6: update RegExp -> RegularExpression (73e06e78)
+        * Qt6: update DataLocation -> AppDataLocation (68974198)
+        * Avoid lowercase Qt keywords (340ba9d7)
+
+2026-09-15 Henrik Schnor
+
+        * CMake: make targets available for pkgconfig dependencies (fa23d7d0)
+        * CMake: set CXX_STANDARD to C++17 (a56c7ca3)
+        * CMake: bump minimum version to 3.24 (3029fefb)
+
+2026-09-24 Hosted Weblate
+
+        * Update translation files (03004266)
+
+2026-09-24 Alagirisamy Rengaraj
+
+        * Translated using Weblate (Tamil) (7924624d)
+
+2026-09-24 Andi Chandler
+
+        * Translated using Weblate (English (United Kingdom)) (859f15d0)
+
+2026-09-24 Mike Gabriel
+
+        * po/lomiri-system-settings.pot: Update translation template
+          (bf7ca475)
+        * Merge branch 'fix-icon-size-value' into 'main' (7c1fc0ce)
+
+2026-09-23 henghonghor
+
+        * launcher: fix clipped icon size slider value bubble (6aea2e74)
+
+2026-09-23 Mike Gabriel
+
+        * Merge branch 'sidestage-indicator-width-settings' into 'main'
+          (930adb88)
+
+2026-09-08 azkali
+
+        * debian/control: Bump versioned D: on lomiri-schemas to >= 0.1.13~.
+          (69e0b192)
+
+2026-08-09 azkali
+
+        * launcher: Add side stage and indicator menu width settings
+          (878c5f34)
+
+2026-09-07 Bean Bag
+
+        * Translated using Weblate (English (Australia)) (ec928ad5)
+
+2026-09-22 Mike Gabriel
+
+        * Merge branch 'personal/jbicha/lomiri-keyboard-multiarch' into
+          'main' (7b57ed57)
+
+2026-09-22 Jeremy Bícha
+
+        * debian: Use multiarch path for lomiri-keyboard plugins (6d018e92)
+
+2026-09-02 Priit Jõerüüt
+
+        * Translated using Weblate (Estonian) (82ab822b)
+
+2026-09-05 Alagirisamy Rengaraj
+
+        * Translated using Weblate (Tamil) (56edc876)
+
+2026-08-31 M.Sugahara
+
+        * Translated using Weblate (Japanese) (7d6b6141)
+
+2026-08-30 Mike Gabriel
+
+        * Merge branch 'reboot-to-recovery' into 'main' (cdfb61eb)
+
+2026-08-20 azkali
+
+        * debian/control: Bump versioned D: on lomiri-schemas to >= 0.1.12~.
+          (364fb091)
+
+2026-08-03 azkali
+
+        * plugins/about: Add Restart to Recovery toggle to Developer Mode
+          (373cfc69)
+
+2026-08-29 bittin1ddc447d824349b2
+
+        * Translated using Weblate (Swedish) (9a1153fd)
+
+2026-08-30 vlerm
+
+        * Translated using Weblate (Portuguese (Brazil)) (adfa0cb2)
+
+2026-08-28 Lars Christensen
+
+        * Translated using Weblate (Danish) (30280aec)
+        * Translated using Weblate (Danish) (b8d2a9a2)
+
+2026-08-25 libermax
+
+        * Translated using Weblate (French) (3911ddb6)
+
+2026-08-24 Walter Garcia-Fontes
+
+        * Translated using Weblate (Catalan) (67f9aeea)
+
+2026-08-21 Alagirisamy Rengaraj
+
+        * Translated using Weblate (Tamil) (0ed062e8)
+
+2026-08-21 Roker2 (Dmitry Minko)
+
+        * Translated using Weblate (Russian) (d6ba20ff)
+
+2026-08-22 Heimen Stoffels
+
+        * Translated using Weblate (Dutch) (e5bc0bf9)
+
+2026-08-21 Alagirisamy Rengaraj
+
+        * Translated using Weblate (Tamil) (2697a7f7)
+
+2026-08-17 Priit Jõerüüt
+
+        * Translated using Weblate (Estonian) (d9d43acf)
+
+2026-08-20 Ida Brenna
+
+        * Translated using Weblate (Norwegian Bokmål) (70d15a08)
+
+2026-08-19 libermax
+
+        * Translated using Weblate (French) (7e45aba5)
+
+2026-08-20 Jozef Mlich
+
+        * Translated using Weblate (Czech) (4aa48992)
+
+2026-08-19 Milan Korecky
+
+        * Translated using Weblate (Czech) (03bc6a76)
+
+2026-08-20 Mike Gabriel
+
+        * Merge branch 'lomiri-schemas-cmake-dep' into 'main' (0a0bdfae)
+
+2026-08-20 azkali
+
+        * debian/control: Add versioned B-D: on lomiri-schemas (>= 0.1.12~).
+          (43fa5041)
+        * CMakeLists.txt: Add versioned dependency on lomiri-schemas
+          (>=0.1.12). (808f487f)
+
+2026-08-17 Hosted Weblate
+
+        * Update translation files (44bd3de2)
+
+2026-08-16 Ettore Atalan
+
+        * Translated using Weblate (German) (324dbfbb)
+
+2026-08-17 Mike Gabriel
+
+        * po/lomiri.pot (6f52f5e7)
+        * Merge branch 'personal/jbicha/apps' into 'main' (6a418c66)
+
+2026-08-05 Jeremy Bícha
+
+        * notifications: Apps not applications (4e1949b7)
+
+2026-08-14 Hosted Weblate
+
+        * Update translation files (1a9e1fcb)
+
+2026-08-14 Mike Gabriel
+
+        * po/lomiri-system-settings.pot: Update translation template
+          (bf424073)
+
+2026-08-14 Alagirisamy Rengaraj
+
+        * Translated using Weblate (Tamil) (612c9b1d)
+
+2026-08-10 Satyaakam Goswami
+
+        * Translated using Weblate (Hindi) (4fe91921)
+
+2026-08-14 Mike Gabriel
+
+        * Merge branch 'personal/jbicha/time-date-and' into 'main' (41d8234a)
+
+2026-08-05 Jeremy Bícha
+
+        * time-date: Change "Time and Date" to "Date & Time" (81d849b0)
+
+2026-08-08 Mike Gabriel
+
+        * Merge branch 'personal/peat-psuwit/ssid-will-be-filled' into 'main'
+          (acebea36)
+
+2026-08-08 Ratchanan Srirattanamet
+
+        * plugins/wifi: fix title for WPA2-Enterprise auth details dialog
+          (24f042d9)
+          Fixes: b65786a5da09 ("remove workaround, add
+          translators context and add exclamation mark")
+          Fixes:
+          6a1ceb08efed ("fix typo causing crashing translation")
+
+2026-08-06 Mike Gabriel
+
+        * Merge branch 'personal/jbicha/time-before-timezone' into 'main'
+          (e741b651)
+
+2026-08-05 Jeremy Bícha
+
+        * time-date: Move setting the time before setting the time zone
+          (9088aab7)
+
+2022-11-18 Jami Kettunen
+
+        * plugins/about: Migrate Anbox storage details to Waydroid (39b88787)
+
+2023-01-26 Jami Kettunen
+
+        * translations: Update "Anbox" -> "Waydroid" (b3847f97)
+
+2026-08-01 Ratchanan Srirattanamet
+
+        * Merge branch 'personal/henrikschnor/cmake-tests-cleanup' into
+          'main' (cf58f860)
+
+2026-07-22 Henrik Schnor
+
+        * debian: add cmake package config (9d59afe8)
+        * CMake: add cmake package config (da87bd9e)
+
+2026-07-30 Henrik Schnor
+
+        * CMake: remove global includes (da8beeba)
+
+2026-07-19 Henrik Schnor
+
+        * CMake: register qml tests with ctest (731e089b)
+        * mocks: add gsettings enableWorkspace property (a1d4be87)
+        * tests: remove Lomiri.Components dependency where possible
+          (f41f9fa8)
+        * tests: fix tst_LauncherPageComponent (b7ba273f)
+        * tests: remove dead test utils (ba3b3c21)
+        * CMake: build mocks as libraries (a5691fec)
+        * CMake: move tests into subdirectories (2b632916)
+
+2026-07-18 Henrik Schnor
+
+        * CMake: drop MODERN_PYTHON_DBUSMOCK option (48e0cae5)
+        * CMake: remove old coverage logic (2647bdb2)
+
+2026-07-21 Henrik Schnor
+
+        * Clean up .gitignore (1a047e3e)
+
+2026-07-29 Priit Jõerüüt
+
+        * Translated using Weblate (Estonian) (3774d00e)
+
+2026-07-30 Diego Siqueira
+
+        * Translated using Weblate (Portuguese (Brazil)) (e3e1ff34)
+
+2026-07-29 Mike Gabriel
+
+        * Merge branch 'personal/jbicha/1.4-crash-fix' into 'main' (6d86e9cf)
+
+2026-07-25 Jeremy Bícha
+
+        * Avoid undefined behavior when VARIANT_ID is not set (78b462ae)
+
+2026-07-21 Hosted Weblate
+
+        * Update translation files (f839bfde)
+
+2026-07-21 Mike Gabriel
+
+        * Merge branch 'personal/peat-psuwit/pot-missing-ctr' into 'main'
+          (e7fd8cd0)
+
+2026-07-21 Ratchanan Srirattanamet
+
+        * po/: update .pot file (b88c9dbb)
+        * po/CMakeLists.txt: fix missed translatable texts due to missed
+          --keyword (01bdb196)
+          Fixes: e9fa470e ("po/: Modernize
+          i18n.")
+          Fixes:
+          https://gitlab.com/ubports/development/core/lomiri-system-settings/-/work_items/411
+
+2026-07-08 Mike Gabriel
+
+        * Merge branch 'personal/OPNA2608/fix-printing-plugin-linkage' into
+          'main' (56138c5b)
+
+2026-07-07 OPNA2608
+
+        * plugins/printing/CMakeLists.txt: Fix typo in target_link_libraries
+          call (5ef1d19c)
+
+2026-07-03 Satyaakam Goswami
+
+        * Translated using Weblate (Hindi) (796bff1a)
+
+2026-06-27 Walter Garcia-Fontes
+
+        * Translated using Weblate (Catalan) (56e2ccdd)
+
+2026-06-22 phmqXPD
+
+        * Translated using Weblate (Vietnamese) (a1bee435)
+
+2026-06-16 Serhii Horichenko
+
+        * Translated using Weblate (Ukrainian) (6521fedb)
+
+2026-06-21 bittin1ddc447d824349b2
+
+        * Translated using Weblate (Swedish) (11549b14)
+
+2026-06-19 Heimen Stoffels
+
+        * Translated using Weblate (Dutch) (30451343)
+
+2026-06-21 Ida Brenna
+
+        * Translated using Weblate (Norwegian Bokmål) (d1c5edb0)
+
+2026-06-15 Adam Havelka
+
+        * Translated using Weblate (Czech) (27f045e9)
+
 2026-06-19 Mike Gabriel
 
-        * Release 1.4.0 (HEAD -> main, tag: 1.4.0)
+        * Release 1.4.0 (611f0bdf) (tag: 1.4.0)
 
 2026-06-13 Adam Havelka
 
