@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-24 18:25+0000\n"
-"PO-Revision-Date: 2026-10-09 09:20+0000\n"
-"Last-Translator: aimar orbe <aimar.orbe@ehu.eus>\n"
+"PO-Revision-Date: 2026-10-19 20:51+0000\n"
+"Last-Translator: aimar orbe <aimar@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Basque <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings/eu/>\n"
 "Language: eu\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.10.1.dev0\n"
+"X-Generator: Weblate 2026.11.dev0\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
 #: lomiri-system-settings.desktop.in:2 src/main.cpp:59
@@ -39,7 +39,7 @@ msgstr "Ezin da uneko eskaera pausatu (ezin da zerbitzuarekin kontaktatu)"
 
 #: plugins/about/DevMode.qml:36 plugins/about/DevMode.qml:94
 msgid "Developer Mode"
-msgstr "Garatzaile modua"
+msgstr "Garatzaile-modua"
 
 #: plugins/about/DevMode.qml:86
 msgid ""
@@ -147,7 +147,7 @@ msgstr "Erregulatze-informazioa"
 
 #: plugins/about/PageComponent.qml:268
 msgid "Developer mode"
-msgstr "Garatzaile modua"
+msgstr "Garatzaile-modua"
 
 #: plugins/about/Storage.qml:43
 msgid "Scanning"
@@ -355,7 +355,7 @@ msgstr "Aurreikusi"
 #: plugins/security-privacy/LockSecurity.qml:363
 #: plugins/time-date/TimePicker.qml:85
 msgid "Set"
-msgstr "Ezarri"
+msgstr "Zehaztu"
 
 #: plugins/background/WallpaperGrid.qml:265
 msgid "Not possible"
@@ -1147,11 +1147,11 @@ msgstr "Ikono-tamaina:"
 
 #: plugins/launcher/PageComponent.qml:167
 msgid "Side stage width:"
-msgstr ""
+msgstr "Alboko lerratze eremuren zabalera:"
 
 #: plugins/launcher/PageComponent.qml:227
 msgid "Indicator menu width:"
-msgstr ""
+msgstr "Adierazpen menuaren zabalera:"
 
 #: plugins/launcher/PageComponent.qml:284 plugins/reset/PageComponent.qml:76
 #: plugins/reset/ResetLauncherHome.qml:44
@@ -1164,7 +1164,7 @@ msgstr "Kurtsorearen abiadura:"
 
 #: plugins/mouse/Connected.qml:98
 msgid "Wheel scrolling speed:"
-msgstr ""
+msgstr "Gurpilaren korritze-abiadura:"
 
 #: plugins/mouse/Connected.qml:134 plugins/mouse/Connected.qml:301
 msgid "Double-click speed:"
@@ -1180,7 +1180,7 @@ msgstr "Touchpad-a"
 
 #: plugins/mouse/Connected.qml:264
 msgid "Finger scrolling speed:"
-msgstr ""
+msgstr "Hatzaren korritze-abiadura:"
 
 #: plugins/mouse/Connected.qml:389
 msgid "Tap to click"
@@ -1192,7 +1192,7 @@ msgstr "Hatz birekin mugitu"
 
 #: plugins/mouse/Connected.qml:410
 msgid "Ignore touchpad when:"
-msgstr ""
+msgstr "Hauetan ez hartu touchpad-a kontutan:"
 
 #: plugins/mouse/Connected.qml:432
 msgid "Typing"
@@ -1467,19 +1467,19 @@ msgstr "Kontrolatzailea aukeratu"
 
 #: plugins/printing/AddPrinterDetails.qml:227
 msgid "Select printer from database"
-msgstr ""
+msgstr "Datu-basetik inprimagailua hautatu"
 
 #: plugins/printing/AddPrinterDetails.qml:228
 msgid "Provide PPD file"
-msgstr ""
+msgstr "PPD fitxategia eman"
 
 #: plugins/printing/AddPrinterDetails.qml:235
 msgid "Filter drivers"
-msgstr ""
+msgstr "Kontrolatzaileak iragazi"
 
 #: plugins/printing/AddPrinterDetails.qml:304
 msgid "PPD file"
-msgstr ""
+msgstr "PPD fitxategia"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugins/printing/PageComponent.qml:33 plugin-strings.generated.js:236
@@ -1488,19 +1488,19 @@ msgstr "Inprimatzen"
 
 #: plugins/printing/PageComponent.qml:46
 msgid "Manager Printer Jobs"
-msgstr ""
+msgstr "Inprimaketa-lanen kudeatzailea"
 
 #: plugins/printing/PageComponent.qml:139
 msgid "Default printer"
-msgstr ""
+msgstr "Inprimagailu lehenetsia"
 
 #: plugins/printing/PageComponent.qml:140
 msgid "Configured printers"
-msgstr ""
+msgstr "Inprimagailu konfiguratuak"
 
 #: plugins/printing/PageComponent.qml:148
 msgid "Discovered printers"
-msgstr ""
+msgstr "Inprimagailu aurkituak"
 
 #: plugins/printing/PageComponent.qml:169
 msgid "Delete"
@@ -1509,34 +1509,31 @@ msgstr "Ezabatu"
 #: plugins/printing/PageComponent.qml:182
 #: plugins/printing/printer-sub-pages/Policies.qml:50
 msgid "Set as Default"
-msgstr ""
+msgstr "Lehenetsi gisa zehaztu"
 
 #: plugins/printing/PageComponent.qml:223
 msgid "There are no printers configured yet."
-msgstr ""
+msgstr "Oraindik ez dago inprimagailurik konfiguratuta."
 
 #: plugins/printing/Printer.qml:42
-#, fuzzy
 msgid "Printer status"
-msgstr "Inprimagailua"
+msgstr "Inprimagailuaren egoera"
 
 #: plugins/printing/Printer.qml:43
-#, fuzzy
 msgid "General settings"
-msgstr "Sistemaren ezarpenak"
+msgstr "Ezarpen orokorrak"
 
 #: plugins/printing/Printer.qml:44
 msgid "Policies"
-msgstr ""
+msgstr "Zuzentarauak"
 
 #: plugins/printing/Printer.qml:47
-#, fuzzy
 msgid "Copies and pages"
-msgstr "Ordua eta data"
+msgstr "Kopiak eta orrialdeak"
 
 #: plugins/printing/PrinterConnection.qml:67
 msgid "Host"
-msgstr ""
+msgstr "Ostalaria"
 
 #: plugins/printing/printer-sub-pages/CopiesAndPages.qml:26
 msgid "Copies"
@@ -1544,25 +1541,23 @@ msgstr "Kopiak"
 
 #: plugins/printing/printer-sub-pages/CopiesAndPages.qml:46
 msgid "Paper size"
-msgstr ""
+msgstr "Paper tamaina"
 
 #: plugins/printing/printer-sub-pages/GeneralSettings.qml:43
 msgid "Duplex"
-msgstr ""
+msgstr "Alde bietatik inprimatu"
 
 #: plugins/printing/printer-sub-pages/GeneralSettings.qml:59
-#, fuzzy
 msgid "Color model"
-msgstr "Garatzaile modua"
+msgstr "Kolore-eredua"
 
 #: plugins/printing/printer-sub-pages/GeneralSettings.qml:75
 msgid "Quality"
 msgstr "Kalitatea"
 
 #: plugins/printing/printer-sub-pages/Policies.qml:27
-#, fuzzy
 msgid "Enabled"
-msgstr "gaitu"
+msgstr "Gaitua"
 
 #: plugins/printing/printer-sub-pages/Policies.qml:46
 msgid "Default"
@@ -1570,15 +1565,15 @@ msgstr "Lehenetsia"
 
 #: plugins/printing/printer-sub-pages/Policies.qml:47
 msgid "This is the default printer."
-msgstr ""
+msgstr "Hau inprimagailu lehenetsia da."
 
 #: plugins/printing/printer-sub-pages/Policies.qml:60
 msgid "Accepting jobs"
-msgstr ""
+msgstr "Lanak onartzen"
 
 #: plugins/printing/printer-sub-pages/Policies.qml:69
 msgid "Shared"
-msgstr ""
+msgstr "Partekatua"
 
 #: plugins/printing/printer-sub-pages/Status.qml:30
 msgid "Idle"
@@ -1601,7 +1596,7 @@ msgstr "Gelditua"
 #: plugins/printing/printer-sub-pages/Status.qml:40
 #, qt-format
 msgid "%1 — %2"
-msgstr ""
+msgstr "%1 — %2"
 
 #: plugins/printing/printer-sub-pages/Status.qml:43
 msgid "No messages"
@@ -1609,42 +1604,39 @@ msgstr "Mezurik ez"
 
 #: plugins/printing/printer-sub-pages/Status.qml:48
 msgid "Jobs"
-msgstr ""
+msgstr "Lanak"
 
 #: plugins/printing/printer-sub-pages/Status.qml:53
 msgid "Manage Print Jobs"
-msgstr ""
+msgstr "Inprimaketa-lanak kudeatu"
 
 #: plugins/printing/printer-sub-pages/Status.qml:84
-#, fuzzy
 msgid "Model"
-msgstr "Modema"
+msgstr "Eredua"
 
 #: plugins/printing/printer-sub-pages/Status.qml:85
 msgid "Local Raw Printer"
-msgstr ""
+msgstr "Prozesatu gabeko inprimagailu lokala (Raw)"
 
 #: plugins/printing/printer-sub-pages/Status.qml:88
 msgid "Print test page"
-msgstr ""
+msgstr "Inprimatu proba-orria"
 
 #: plugins/reset/EraseEverything.qml:41 plugins/reset/PageComponent.qml:116
-#, fuzzy
 msgid ""
 "All documents, saved games, settings, and other items will be permanently "
 "deleted from this device."
 msgstr ""
-"Dokumentu, gordetako partida, ezarpen eta bestelako elementu guztiak behin "
-"betiko ezabatuko dira telefonotik."
+"Dokumentu, gordetako partida, ezarpen eta bestelako elementu guztiak gailu "
+"honetatik behin betiko ezabatuko dira."
 
 #: plugins/reset/EraseEverything.qml:44
 msgid "Erase & Reset Everything"
 msgstr "Ezabatu eta leheneratu guztia"
 
 #: plugins/reset/PageComponent.qml:35
-#, fuzzy
 msgid "Reset device"
-msgstr "gailua"
+msgstr "Gailua berrasieratu"
 
 #: plugins/reset/PageComponent.qml:84 plugins/reset/ResetLauncherHome.qml:40
 msgid "The Launcher will be returned to its original contents."
@@ -1663,9 +1655,8 @@ msgstr ""
 "jatorrizko ezarpenetara itzuliko dira."
 
 #: plugins/reset/PageComponent.qml:108
-#, fuzzy
 msgid "Erase & Reset All"
-msgstr "Ezabatu eta leheneratu guztia"
+msgstr "Ezabatu eta Berrezarri Dena"
 
 #: plugins/reset/ResetAllSettings.qml:31
 msgid "Reset all system settings"
@@ -1673,33 +1664,28 @@ msgstr "Berrezarri sistemaren ezarpen guztiak"
 
 #: plugins/security-privacy/AppAccess.qml:29
 #: plugins/security-privacy/PageComponent.qml:218
-#, fuzzy
 msgid "App permissions"
-msgstr "baimenak"
+msgstr "Aplikazioaren baimenak"
 
 #: plugins/security-privacy/AppAccess.qml:69
-#, fuzzy
 msgid "Apps that you have granted access to:"
-msgstr "Baimendu dituzun aplikazioak, eta hona sarbidea eskatu dutenak:"
+msgstr "Aplikazio hauei honako baimenak eman dizkiezu:"
 
 #: plugins/security-privacy/AppAccess.qml:76
 msgid "Apps that have requested access to your camera"
 msgstr "Kamerara sarbidea eskatu duten aplikazioak"
 
 #: plugins/security-privacy/AppAccess.qml:82
-#, fuzzy
 msgid "Apps that have requested access to your location"
-msgstr "Mikrora sarbidea eskatu duten aplikazioak"
+msgstr "Zure lokalizaziorako sarbidea eskatu duten aplikazioak"
 
 #: plugins/security-privacy/AppAccess.qml:87
-#, fuzzy
 msgid "Microphone"
-msgstr "telefonoa"
+msgstr "Mikrofonoa"
 
 #: plugins/security-privacy/AppAccess.qml:88
-#, fuzzy
 msgid "Apps that have requested access to your microphone"
-msgstr "Mikrora sarbidea eskatu duten aplikazioak"
+msgstr "Zure mikrofonorako sarbidea eskatu duten aplikazioak"
 
 #: plugins/security-privacy/AppAccess.qml:102
 #, qt-format
@@ -1716,12 +1702,12 @@ msgstr "Appek online kontuetara sarbidea ere eska dezakete."
 
 #: plugins/security-privacy/AppAccess.qml:123
 msgid "Online Accounts…"
-msgstr ""
+msgstr "Online kontuak…"
 
 #: plugins/security-privacy/Encryption.qml:33
 #: plugins/security-privacy/PageComponent.qml:161
 msgid "Encryption (Experimental)"
-msgstr ""
+msgstr "Zifratzea (Esperimentala)"
 
 #: plugins/security-privacy/Encryption.qml:33
 #: plugins/security-privacy/Encryption.qml:98
@@ -1731,38 +1717,46 @@ msgstr "Zifratzea"
 
 #: plugins/security-privacy/Encryption.qml:57
 msgid "Setup failed, please try again later."
-msgstr ""
+msgstr "Konfigurazioak huts egin du, mesedez, saiatu geroago."
 
 #: plugins/security-privacy/Encryption.qml:59
 msgid ""
 "Storage is low. Please make available space by removing unnecessary files "
 "and try again."
 msgstr ""
+"Biltegiratze leku gutxi dago. Mesedez, egin lekua beharrezkoak ez diren "
+"fitxategiak kenduz, eta saiatu berriro."
 
 #: plugins/security-privacy/Encryption.qml:61
 msgid "Encryption failed. Please try again later."
-msgstr ""
+msgstr "Zifratzeak huts egin du. Mesedez, saiatu geroago."
 
 #: plugins/security-privacy/Encryption.qml:63
 msgid ""
 "Migration failed. Please make available space by removing old files and try "
 "again."
 msgstr ""
+"Migrazioak huts egin du. Mesedez, egin lekua fitxategi zaharrak kenduz eta "
+"saiatu berriro."
 
 #: plugins/security-privacy/Encryption.qml:65
 msgid ""
 "Disabling autologin failed. Please report this incident to the developers."
 msgstr ""
+"Autologina desaktibatzeak huts egin du. Mesedez, jakinarazi gorabehera hori "
+"garatzaileei."
 
 #: plugins/security-privacy/Encryption.qml:67
 msgid ""
 "Cleanup failed. This might indicate that migration has succeeded. Please "
 "reboot the device."
 msgstr ""
+"Garbiketak huts egin du. Horrek, migrazioak arrakasta izan duela esan "
+"lezake. Mesedez, berrabiarazi gailua."
 
 #: plugins/security-privacy/Encryption.qml:69
 msgid "Ending phase failed. Please reboot the device manually."
-msgstr ""
+msgstr "Amaierako faseak huts egin du. Mesedez, gailua eskuz berrabiarazi."
 
 #: plugins/security-privacy/Encryption.qml:72 plugins/wifi/Common.qml:36
 msgid "Unknown error"
@@ -1770,61 +1764,59 @@ msgstr "Errore ezezaguna"
 
 #: plugins/security-privacy/Encryption.qml:82
 msgid "Error"
-msgstr ""
+msgstr "Akatsa"
 
 #: plugins/security-privacy/Encryption.qml:99
 msgid "Encrypting device, please don't close this window."
-msgstr ""
+msgstr "Gailua enkriptatzen, mesedez, ez itxi leiho hau."
 
 #: plugins/security-privacy/Encryption.qml:100
 msgid "Please enter your PIN or password to continue"
-msgstr ""
+msgstr "Mesedez, sartu zure PIN edo pasahitza jarraitzeko"
 
 #: plugins/security-privacy/Encryption.qml:124
-#, fuzzy
-#| msgid "Show password"
 msgid "PIN or password"
-msgstr "Erakutsi pasahitza"
+msgstr "PIN edo pasahitza"
 
 #: plugins/security-privacy/Encryption.qml:182
 msgid "About encryption on your device:"
-msgstr ""
+msgstr "Zure gailua enkriptatzeari buruz:"
 
 #: plugins/security-privacy/Encryption.qml:187
-#, fuzzy
-#| msgid ""
-#| "Encryption protects against access to phone data when the phone is "
-#| "connected to a PC or other device."
 msgid ""
 "• Encryption protects against access to phone data when the phone is "
 "connected to a PC or other device."
 msgstr ""
-"Zifratzeak telefonoko datuak atzitzea ekiditen du, telefonoa ordenagailu edo "
-"bestelako gailu batera konektatuta dagoenean."
+"• Zifratzeak, telefonoa ordenagailu edo bestelako gailu batera konektatuta "
+"dagoenean, telefonoko datuak atzitzea ekiditen du."
 
 #: plugins/security-privacy/Encryption.qml:194
 msgid ""
 "• Encryption requires a PIN or passphrase to be set. Please set a PIN or "
 "passphrase before continuing."
 msgstr ""
+"• Enkriptatzeak PIN edo pasaesaldi bat ezartzea eskatzen du. Mesedez, ezarri "
+"PIN edo pasaesaldi bat jarraitu aurretik."
 
 #: plugins/security-privacy/Encryption.qml:201
 msgid ""
 "• This device generation doesn't support encryption and container "
 "technologies with user data access at the same time. "
 msgstr ""
+"• Gailu-belaunaldi honek ez ditu enkriptatzea eta edukiontzien teknologiak "
+"erabiltzaileen datuen sarbidearekin aldi berean onartze: "
 
 #: plugins/security-privacy/Encryption.qml:209
 msgid ""
 "• Data will be migrated to encrypted storage. The device needs some free "
 "space for this migration. "
 msgstr ""
+"• Datuak enkriptatutako biltegiratzera migratuko dira. Gailuak leku librea "
+"behar du migrazio horretarako: "
 
 #: plugins/security-privacy/Encryption.qml:217
-#, fuzzy
-#| msgid "Encryption"
 msgid "Encrypt device"
-msgstr "Zifratzea"
+msgstr "Gailua zifratu"
 
 #: plugins/security-privacy/Encryption.qml:231
 msgid "Encryption is enabled."
@@ -1836,11 +1828,11 @@ msgstr "Gailuak zure kokapena detektatzea baimendu:"
 
 #: plugins/security-privacy/Location.qml:175
 msgid "Using GPS only (less accurate)"
-msgstr ""
+msgstr "GPSa bakarrik erabiliz (ez da hain zehatza)"
 
 #: plugins/security-privacy/Location.qml:176
 msgid "Using GPS"
-msgstr ""
+msgstr "GPSa erabili"
 
 #: plugins/security-privacy/Location.qml:188
 #, qt-format
@@ -1848,6 +1840,9 @@ msgid ""
 "Using GPS, anonymized Wi-Fi and cellular network info.<br>By selecting this "
 "option you accept the <a href='%1'>Nokia HERE terms and conditions</a>."
 msgstr ""
+"GPSa, WiFi anonimizatua eta sare zelularrari buruzko informazioa erabili.<br>"
+"Aukera hau hautatuz gero, <a href='%1'>Nokia HERE baldintzak</a>onartzen "
+"dituzu."
 
 #: plugins/security-privacy/Location.qml:189
 #, qt-format
@@ -1855,10 +1850,12 @@ msgid ""
 "Using GPS and anonymized Wi-Fi info.<br>By selecting this option you accept "
 "the <a href='%1'>Nokia HERE terms and conditions</a>."
 msgstr ""
+"GPSa eta WiFi anonimizatuen informazioa erabiltzen. <br>Aukera hau hautatuz "
+"gero, <a href='%1'>Nokia HERE baldintzak eta baldintzak onartzen dituzu.</a>."
 
 #: plugins/security-privacy/Location.qml:195
 msgid "Not at all"
-msgstr ""
+msgstr "Batere ez"
 
 #: plugins/security-privacy/Location.qml:212
 msgid ""
@@ -1869,98 +1866,70 @@ msgstr ""
 "ere itzaltzen da, bateria aurrezteko."
 
 #: plugins/security-privacy/Location.qml:214
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi and GPS to detect your rough location. Turning off location "
-#| "detection saves battery."
 msgid ""
 "Uses Wi-Fi and GPS to detect your rough location. Turning off location "
 "detection saves battery."
 msgstr ""
-"Wifia eta GPSa darabiltza zure gutxi gorabeherako kokapena detektatzeko. "
+"WiFia eta GPSa darabiltza zure gutxi gorabeherako kokapena detektatzeko. "
 "Kokapenaren detekzioa itzaliz bateria aurrezten da."
 
 #: plugins/security-privacy/Location.qml:216
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi (currently off) and GPS to detect your rough location. Turning "
-#| "off location detection saves battery."
 msgid ""
 "Uses Wi-Fi (currently off) and GPS to detect your rough location. Turning "
 "off location detection saves battery."
 msgstr ""
-"Wifia (une honetan itzalita) eta GPSa darabiltza zure gutxi gorabeherako "
+"WiFia (une honetan itzalita) eta GPSa darabiltza zure gutxi gorabeherako "
 "kokapena detektatzeko. Kokapenaren detekzioa itzaliz bateria aurrezten da."
 
 #: plugins/security-privacy/Location.qml:218
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi, cell tower locations, and GPS to detect your rough location. "
-#| "Turning off location detection saves battery."
 msgid ""
 "Uses Wi-Fi, cell tower locations, and GPS to detect your rough location. "
 "Turning off location detection saves battery."
 msgstr ""
-"Wifia, mugikorrentzako dorreen kokapena eta GPSa darabiltza zure gutxi "
+"WiFia, mugikorrentzako dorreen kokapena eta GPSa darabiltza zure gutxi "
 "gorabeherako kokapena detektatzeko. Kokapenaren detekzioa itzaliz bateria "
 "aurrezten da."
 
 #: plugins/security-privacy/Location.qml:220
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi, cell tower locations (no current cellular connection), and GPS "
-#| "to detect your rough location. Turning off location detection saves "
-#| "battery."
 msgid ""
 "Uses Wi-Fi, cell tower locations (no current cellular connection), and GPS "
 "to detect your rough location. Turning off location detection saves battery."
 msgstr ""
-"Wifia, mugikorrentzako dorreen kokapena (une honetan konexio gabe) eta GPSa "
+"WiFia, mugikorrentzako dorreen kokapena (une honetan konexio gabe) eta GPSa "
 "darabiltza zure gutxi gorabeherako kokapena detektatzeko. Kokapenaren "
 "detekzioa itzaliz bateria aurrezten da."
 
 #: plugins/security-privacy/Location.qml:222
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi (currently off), cell tower locations, and GPS to detect your "
-#| "rough location. Turning off location detection saves battery."
 msgid ""
 "Uses Wi-Fi (currently off), cell tower locations, and GPS to detect your "
 "rough location. Turning off location detection saves battery."
 msgstr ""
-"Wifia (une honetan itzalita), mugikorrentzako dorreen kokapena eta GPSa "
+"WiFia (une honetan itzalita), mugikorrentzako dorreen kokapena eta GPSa "
 "darabiltza zure gutxi gorabeherako kokapena detektatzeko. Kokapenaren "
 "detekzioa itzaliz bateria aurrezten da."
 
 #: plugins/security-privacy/Location.qml:224
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi (currently off), cell tower locations (no current cellular "
-#| "connection), and GPS to detect your rough location. Turning off location "
-#| "detection saves battery."
 msgid ""
 "Uses Wi-Fi (currently off), cell tower locations (no current cellular "
 "connection), and GPS to detect your rough location. Turning off location "
 "detection saves battery."
 msgstr ""
-"Wifia (une honetan itzalita), mugikorrentzako dorreen kokapena (une honetan "
+"WiFia (une honetan itzalita), mugikorrentzako dorreen kokapena (une honetan "
 "konexio gabe) eta GPSa darabiltza zure gutxi gorabeherako kokapena "
 "detektatzeko. Kokapenaren detekzioa itzaliz bateria aurrezten da."
 
 #: plugins/security-privacy/Location.qml:231
-#, fuzzy
 msgid "Let apps access this location:"
-msgstr "Baimendu kokapena atzitzea:"
+msgstr "Baimendu aplikazioei kokapen hau atzitzea:"
 
 #: plugins/security-privacy/Location.qml:254
-#, fuzzy
 msgid "None requested"
-msgstr "Ez da bat ere detektatu"
+msgstr "Ez da bat ere eskatu"
 
 #: plugins/security-privacy/LockSecurity.qml:114
 #: plugins/security-privacy/LockSecurity.qml:499
 msgid "Change passcode…"
-msgstr "Aldatu pasakodea…"
+msgstr "Pasakodea aldatu…"
 
 #: plugins/security-privacy/LockSecurity.qml:116
 #: plugins/security-privacy/LockSecurity.qml:500
@@ -2018,28 +1987,27 @@ msgstr "Desezarri"
 #: plugins/security-privacy/LockSecurity.qml:432
 #: plugins/security-privacy/PincodePrompts.qml:55
 msgid "Keyboard prompt"
-msgstr ""
+msgstr "Teklatuaren gonbitea"
 
 #: plugins/security-privacy/LockSecurity.qml:432
 #: plugins/security-privacy/PincodePrompts.qml:55
 msgid "Default keyboard input"
-msgstr ""
+msgstr "Teklatuaren sarrera lehenetsia"
 
 #: plugins/security-privacy/LockSecurity.qml:433
 #: plugins/security-privacy/PincodePrompts.qml:56
 msgid "Circle pattern"
-msgstr ""
+msgstr "Zirkulu-eredua"
 
 #: plugins/security-privacy/LockSecurity.qml:433
 #: plugins/security-privacy/PincodePrompts.qml:56
 msgid "Click or swipe on digits to unlock"
-msgstr ""
+msgstr "Egin klik edo lerratu digituen gainean desblokeatzeko"
 
 #: plugins/security-privacy/LockSecurity.qml:456
 #: plugins/security-privacy/PhoneLocking.qml:66
-#, fuzzy
 msgid "Unlock the device using:"
-msgstr "Telefonoa desblokeatzeko modua:"
+msgstr "Gailua hau erabiliz desblokeatu:"
 
 #: plugins/security-privacy/LockSecurity.qml:465
 msgid "Swipe (no security)"
@@ -2056,7 +2024,7 @@ msgstr "Pasaesaldia…"
 #: plugins/security-privacy/LockSecurity.qml:524
 #: plugins/security-privacy/PincodePrompts.qml:78
 msgid "Select pin code prompt:"
-msgstr ""
+msgstr "Hautatu pin kodearen oharra:"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugins/security-privacy/PageComponent.qml:39
@@ -2072,7 +2040,7 @@ msgstr "Segurtasuna"
 #: plugins/security-privacy/PageComponent.qml:131
 #: plugins/security-privacy/PhoneLocking.qml:33
 msgid "Locking and unlocking"
-msgstr ""
+msgstr "Blokeoa eta desblokeoa"
 
 #: plugins/security-privacy/PageComponent.qml:141
 #: plugins/security-privacy/SimPin.qml:36
@@ -2085,14 +2053,14 @@ msgstr "SIMaren PINa"
 #: plugins/security-privacy/PageComponent.qml:207
 #: plugins/security-privacy/PhoneLocking.qml:93
 msgid "On"
-msgstr "Gaituta"
+msgstr "Aktibo"
 
 #: plugins/security-privacy/PageComponent.qml:148
 #: plugins/security-privacy/PageComponent.qml:164
 #: plugins/security-privacy/PageComponent.qml:207
 #: plugins/security-privacy/PhoneLocking.qml:93
 msgid "Off"
-msgstr "Desgaituta"
+msgstr "Desaktibatuta"
 
 #: plugins/security-privacy/PageComponent.qml:171
 msgid "Privacy"
@@ -2117,47 +2085,42 @@ msgstr "Pasaesaldia"
 
 #: plugins/security-privacy/PhoneLocking.qml:92
 msgid "Fingerprint"
-msgstr ""
+msgstr "Hatz-marka"
 
 #: plugins/security-privacy/PhoneLocking.qml:107
 msgid "Fingerprint can only be used with passcode or password unlock method"
 msgstr ""
+"Hatz-marka pasakode edo pasahitz desblokeatze-metodoekin bakarrik erabil "
+"daiteke"
 
 #: plugins/security-privacy/PhoneLocking.qml:152
 msgid "Sleep locks immediately"
 msgstr "Esekitzean blokeatu berehala"
 
 #: plugins/security-privacy/PhoneLocking.qml:158
-#, fuzzy
-#| msgid "When locked, allow:"
 msgid "When locked:"
-msgstr "Blokeatuta dagoenean, onartu:"
+msgstr "Blokeatuta dagoenean:"
 
 #: plugins/security-privacy/PhoneLocking.qml:163
 msgid "Stats on welcome screen"
 msgstr "Estatistikak ongietorri-pantailan"
 
 #: plugins/security-privacy/PhoneLocking.qml:174
-#, fuzzy
-#| msgid "Launcher"
 msgid "Allow Launcher"
-msgstr "Abiarazlea"
+msgstr "Abiarazlea baimendu"
 
 #: plugins/security-privacy/PhoneLocking.qml:188
-#, fuzzy
-#| msgid "Notifications and quick settings"
 msgid "Allow quick settings"
-msgstr "Jakinarazpenak eta ezarpen bizkorrak"
+msgstr "Ezarpen bizkorrak baimendu"
 
 #: plugins/security-privacy/PhoneLocking.qml:202
 msgid "Hide notifications content"
-msgstr ""
+msgstr "Ezkutatu jakinarazpenen edukia"
 
 #: plugins/security-privacy/PhoneLocking.qml:217
-#, fuzzy
 msgid "Turn on lock security to restrict access when the device is locked."
 msgstr ""
-"Gaitu blokeoko segurtasuna, telefonoa blokeatuta egotean sarbidea murrizteko."
+"Gaitu blokeo-segurtasuna, telefonoa blokeatuta dagoenean sarbidea mugatzeko."
 
 #: plugins/security-privacy/PhoneLocking.qml:218
 msgid "Other apps and functions will prompt you to unlock."
@@ -2165,14 +2128,12 @@ msgstr "Beste aplikazio eta funtzioek desblokeatzeko eskatuko dute."
 
 #: plugins/security-privacy/PincodePrompts.qml:12
 #: plugins/security-privacy/PincodePrompts.qml:17
-#, fuzzy
-#| msgid "4-digit passcode"
 msgid "Digits passcode"
-msgstr "4 digituko pasakodea"
+msgstr "Sarbide-kodearen digituak"
 
 #: plugins/security-privacy/PincodePrompts.qml:29
 msgid "edit"
-msgstr ""
+msgstr "editatu"
 
 #: plugins/security-privacy/SimPin.qml:47
 msgid "Change SIM PIN"
@@ -2234,31 +2195,28 @@ msgid "Lock"
 msgstr "Blokeatu"
 
 #: plugins/security-privacy/SimPin.qml:412
-#, fuzzy
 msgid "Unlocked"
-msgstr "Desblokeatu"
+msgstr "Desblokeatuta"
 
 #: plugins/security-privacy/SimPin.qml:415
 msgid "Change PIN…"
 msgstr "PINa aldatu…"
 
 #: plugins/security-privacy/SimPin.qml:426
-#, fuzzy
 msgid "Locked"
-msgstr "Blokeatu"
+msgstr "Blokeatuta"
 
 #: plugins/security-privacy/SimPin.qml:430
 msgid "Unlock…"
 msgstr "Desblokeatu…"
 
 #: plugins/security-privacy/SimPin.qml:444
-#, fuzzy
 msgid ""
 "When a SIM PIN is set, it must be entered to access cellular services after "
 "restarting the device or swapping the SIM."
 msgstr ""
-"SIM PIN bat ezartzean, hura sartu beharra dago mugikorreko zerbitzuak "
-"erabili ahal izateko telefonoa berrabiaraztean edo SIMa trukatzean."
+"SIMeko PINa ezartzean, telefonoa berrabiarazi edo SIMa trukatu ondoren "
+"mugikorreko zerbitzuak erabiltzeko hura sartu beharra dago."
 
 #: plugins/security-privacy/SimPin.qml:448
 msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
@@ -2267,7 +2225,7 @@ msgstr ""
 
 #: plugins/security-privacy/here-terms.qml:24
 msgid "Nokia HERE"
-msgstr ""
+msgstr "Nokia HERE"
 
 #: plugins/security-privacy/securityprivacy.cpp:367
 msgid "Incorrect passcode. Try again."
@@ -2294,14 +2252,12 @@ msgid "Silent Mode"
 msgstr "Isileko modua"
 
 #: plugins/sound/PageComponent.qml:119
-#, fuzzy
-#| msgid "Ringer:"
 msgid "Ringer volume:"
-msgstr "Txirrina:"
+msgstr "Txirrinaren bolumena:"
 
 #: plugins/sound/PageComponent.qml:161
 msgid "High volume can damage your hearing."
-msgstr ""
+msgstr "Bolumen altuak entzumena kalte diezazuke."
 
 #: plugins/sound/PageComponent.qml:169
 msgid "Phone calls:"
@@ -2312,7 +2268,6 @@ msgid "Ringtone"
 msgstr "Dei-tonua"
 
 #: plugins/sound/PageComponent.qml:204
-#, fuzzy
 msgid "Vibrate on ring"
 msgstr "Bibratu txirrinarekin"
 
@@ -2329,10 +2284,8 @@ msgid "Messages:"
 msgstr "Mezuak:"
 
 #: plugins/sound/PageComponent.qml:247 plugins/sound/PageComponent.qml:254
-#, fuzzy
-#| msgid "Vibrate with message sound"
 msgid "Message sound"
-msgstr "Bibratu mezuaren soinuarekin"
+msgstr "Mezuaren soinua"
 
 #: plugins/sound/PageComponent.qml:279
 msgid "Vibrate with message sound"
@@ -2340,13 +2293,11 @@ msgstr "Bibratu mezuaren soinuarekin"
 
 #: plugins/sound/PageComponent.qml:298
 msgid "Calendar reminder sound:"
-msgstr ""
+msgstr "Egutegiaren gogorarazlearen soinua:"
 
 #: plugins/sound/PageComponent.qml:305 plugins/sound/PageComponent.qml:312
-#, fuzzy
-#| msgid "Keyboard sound"
 msgid "Calendar sound"
-msgstr "Teklatu-soinua"
+msgstr "Egutegiaren soinua"
 
 #: plugins/sound/PageComponent.qml:326
 msgid "Other sounds:"
@@ -2357,23 +2308,20 @@ msgid "Lock sound"
 msgstr "Blokeatze-soinua"
 
 #: plugins/sound/PageComponent.qml:363
-#, fuzzy
 msgid "Other vibrations"
-msgstr "bibrazioa"
+msgstr "Beste bibrazioak"
 
 #: plugins/sound/SoundSelector.qml:105
 msgid "System sounds"
 msgstr "Sistemaren soinuak"
 
 #: plugins/sound/SoundSelector.qml:105
-#, fuzzy
-#| msgid "Vibrate with message sound"
 msgid "Custom sounds"
-msgstr "Bibratu mezuaren soinuarekin"
+msgstr "Soinu pertsonalizatua"
 
 #: plugins/sound/SoundSelector.qml:189
 msgid "Use the \"+\" button to import new sound"
-msgstr ""
+msgstr "Erabili \"+\" botoia soinu berria inportatzeko"
 
 #: plugins/sound/SoundSelector.qml:294
 msgid "Choose from"
@@ -2408,7 +2356,7 @@ msgstr "Ez dago bat datorren lekurik"
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
 #: plugins/time-date/PageComponent.qml:32 plugin-strings.generated.js:316
 msgid "Date & Time"
-msgstr ""
+msgstr "Data eta Ordua"
 
 #: plugins/time-date/PageComponent.qml:71
 msgid "Set the time and date:"
@@ -2420,7 +2368,7 @@ msgstr "Ordu-zona:"
 
 #: plugins/time-date/PageComponent.qml:143
 msgid "Show in indicator:"
-msgstr ""
+msgstr "Erakutsi adierazlean:"
 
 #: plugins/time-date/PageComponent.qml:149
 msgid "Calendar"
@@ -2428,15 +2376,15 @@ msgstr "Egutegia"
 
 #: plugins/time-date/PageComponent.qml:164
 msgid "Show week numbers"
-msgstr ""
+msgstr "Aste-zenbakiak erakutsi"
 
 #: plugins/time-date/PageComponent.qml:181
 msgid "Events"
-msgstr ""
+msgstr "Gertaerak"
 
 #: plugins/time-date/PageComponent.qml:196
 msgid "Include alarms"
-msgstr ""
+msgstr "Alarmak sartu"
 
 #: plugins/time-date/TimePicker.qml:26
 msgid "Set time & date"
@@ -2453,26 +2401,23 @@ msgstr "Data"
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugins/usb/PageComponent.qml:10 plugin-strings.generated.js:326
 msgid "USB"
-msgstr ""
+msgstr "USB"
 
 #: plugins/usb/PageComponent.qml:30
-#, fuzzy
 msgid "Use USB for:"
-msgstr "Erabilia:"
+msgstr "Erabili USBa:"
 
 #: plugins/usb/PageComponent.qml:34
-#, fuzzy
-#| msgid "Charging now"
 msgid "Charging only"
-msgstr "Kargatzen"
+msgstr "Kargatzen bakarrik"
 
 #: plugins/usb/PageComponent.qml:35
 msgid "File transfer"
-msgstr ""
+msgstr "Fitxategi-transferentzia"
 
 #: plugins/usb/PageComponent.qml:36
 msgid "USB tethering"
-msgstr ""
+msgstr "USB tetheringa"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugins/vpn/PageComponent.qml:31 plugin-strings.generated.js:340
@@ -2484,31 +2429,32 @@ msgid ""
 "To add a VPN configuration, download its config file or configure it "
 "manually."
 msgstr ""
+"VPN konfigurazio bat gehitzeko, deskargatu konfigurazio-fitxategia edo "
+"konfiguratu eskuz."
 
 #: plugins/vpn/PageComponent.qml:82
 msgid "Add Manual Configuration…"
-msgstr ""
+msgstr "Eskuzko konfigurazioa gehitu…"
 
 #: plugins/vpn/PageComponent.qml:117
 msgid "VPN reconnection required."
 msgstr "Beharrezkoa da VPNa berriro konektatzea."
 
 #: plugins/vpn/PageComponent.qml:118
-#, fuzzy
 msgid "You need to reconnect for changes to have an effect."
-msgstr "Telefonoa berrabiarazi beharra dago aldaketak aplikatzeko."
+msgstr "Berriro konektatu behar duzu aldaketak aplikatzeko."
 
 #: plugins/wifi/CertDialog.qml:22
 msgid "Add certificate?"
-msgstr ""
+msgstr "Ziurtagiria gehitu?"
 
 #: plugins/wifi/CertDialog.qml:24
 msgid "Add key?"
-msgstr ""
+msgstr "Gakoa gehitu?"
 
 #: plugins/wifi/CertDialog.qml:26
 msgid "Add pac file?"
-msgstr ""
+msgstr "pac fitxategia gehitu?"
 
 #: plugins/wifi/CertDialog.qml:36
 msgid "Content:"
@@ -2655,9 +2601,8 @@ msgid "Password"
 msgstr "Pasahitza"
 
 #: plugins/wifi/NetworkDetails.qml:99 plugins/wifi/NetworkDetailsBrief.qml:108
-#, fuzzy
 msgid "Forget this network"
-msgstr "Ahaztu sarea"
+msgstr "Sare hau ahaztu"
 
 #: plugins/wifi/NetworkDetailsBrief.qml:89
 msgid "IP address"
@@ -2665,11 +2610,11 @@ msgstr "IP helbidea"
 
 #: plugins/wifi/NetworkDetailsBrief.qml:95
 msgid "Netmask"
-msgstr ""
+msgstr "Sare-maskara"
 
 #: plugins/wifi/NetworkDetailsBrief.qml:101
 msgid "Gateway"
-msgstr ""
+msgstr "Atebidea"
 
 #: plugins/wifi/OtherNetwork.qml:116
 #, qt-format
@@ -2687,16 +2632,15 @@ msgstr "Sarearen izena"
 
 #: plugins/wifi/OtherNetwork.qml:322
 msgid "SSID"
-msgstr ""
+msgstr "SSID"
 
 #: plugins/wifi/OtherNetwork.qml:343
 msgid "WPA & WPA2 Personal"
 msgstr "WPA eta WPA2 pertsonala"
 
 #: plugins/wifi/OtherNetwork.qml:344
-#, fuzzy
 msgid "WPA & WPA2 Enterprise"
-msgstr "WPA eta WPA2 pertsonala"
+msgstr "WPA eta WPA2 Enpresa"
 
 #: plugins/wifi/OtherNetwork.qml:345
 msgid "WEP"
@@ -2704,21 +2648,19 @@ msgstr "WEP"
 
 #: plugins/wifi/OtherNetwork.qml:346
 msgid "Dynamic WEP (802.1x)"
-msgstr ""
+msgstr "WEP dinamikoa (802.1x)"
 
 #: plugins/wifi/OtherNetwork.qml:347
 msgid "LEAP"
-msgstr ""
+msgstr "LEAP"
 
 #: plugins/wifi/OtherNetwork.qml:348
-#, fuzzy
-#| msgid "Personal"
 msgid "WPA3 Personal"
-msgstr "Pertsonala"
+msgstr "WPA3 Pertsonala"
 
 #: plugins/wifi/OtherNetwork.qml:357
 msgid "This network is insecure!"
-msgstr ""
+msgstr "Sare hau ez da segurua!"
 
 #: plugins/wifi/OtherNetwork.qml:363
 msgid "Authentication"
@@ -2726,11 +2668,11 @@ msgstr "Autentifikazioa"
 
 #: plugins/wifi/OtherNetwork.qml:388
 msgid "Inner authentication"
-msgstr ""
+msgstr "Barne-autentifikazioa"
 
 #: plugins/wifi/OtherNetwork.qml:421
 msgid "CA certificate"
-msgstr ""
+msgstr "CA ziurtagiria"
 
 #. TRANSLATORS: %1 is the name of a certificate file.
 #. The ellipsis indicates that the file name has been
@@ -2738,7 +2680,7 @@ msgstr ""
 #: plugins/wifi/OtherNetwork.qml:475
 #, qt-format
 msgid "%1…"
-msgstr ""
+msgstr "%1…"
 
 #: plugins/wifi/OtherNetwork.qml:483 plugins/wifi/OtherNetwork.qml:600
 #: plugins/wifi/certhandler.cpp:106 plugins/wifi/certhandler.cpp:141
@@ -2755,7 +2697,7 @@ msgstr "Aukeratu…"
 #: plugins/wifi/OtherNetwork.qml:490
 #, qt-format
 msgid "%1…, Exp.: %2"
-msgstr ""
+msgstr "%1…, Iraungi.:%2"
 
 #. TRANSLATORS: The first position is the name of
 #. the organization that has issued the certificate.
@@ -2764,19 +2706,19 @@ msgstr ""
 #: plugins/wifi/OtherNetwork.qml:498
 #, qt-format
 msgid "%1, Exp.: %2"
-msgstr ""
+msgstr "%1, Iraungi.:%2"
 
 #: plugins/wifi/OtherNetwork.qml:519
 msgid "Using certificates is recommended as it increases security."
-msgstr ""
+msgstr "Ziurtagiriak erabiltzea gomendagarria da segurtasuna handitzen baitu."
 
 #: plugins/wifi/OtherNetwork.qml:537
 msgid "Client certificate"
-msgstr ""
+msgstr "Bezeroaren ziurtagiria"
 
 #: plugins/wifi/OtherNetwork.qml:579
 msgid "User private key"
-msgstr ""
+msgstr "Erabiltzailearen gako pribatua"
 
 #. TRANSLATORS: The first position is the type of
 #. private key, second the key algorithm, and third the
@@ -2784,15 +2726,15 @@ msgstr ""
 #: plugins/wifi/OtherNetwork.qml:604
 #, qt-format
 msgid "%1, %2, %3 bit"
-msgstr ""
+msgstr "%1, %2, %3 bit"
 
 #: plugins/wifi/OtherNetwork.qml:647
 msgid "Pac file"
-msgstr ""
+msgstr "Pac fitxategia"
 
 #: plugins/wifi/OtherNetwork.qml:697
 msgid "Pac provisioning"
-msgstr ""
+msgstr "Pac horniketa"
 
 #: plugins/wifi/OtherNetwork.qml:711
 msgid "Disabled"
@@ -2800,20 +2742,19 @@ msgstr "Desgaitua"
 
 #: plugins/wifi/OtherNetwork.qml:712
 msgid "Anonymous"
-msgstr ""
+msgstr "Anonimoa"
 
 #: plugins/wifi/OtherNetwork.qml:713
 msgid "Authenticated"
-msgstr ""
+msgstr "Autentifikatua"
 
 #: plugins/wifi/OtherNetwork.qml:714
 msgid "Both"
-msgstr ""
+msgstr "Biak"
 
 #: plugins/wifi/OtherNetwork.qml:724
-#, fuzzy
 msgid "PEAP version"
-msgstr "bertsioa"
+msgstr "PEAP bertsioa"
 
 #: plugins/wifi/OtherNetwork.qml:738
 msgid "Version 0"
@@ -2824,17 +2765,16 @@ msgid "Version 1"
 msgstr "1 bertsioa"
 
 #: plugins/wifi/OtherNetwork.qml:740
-#, fuzzy
 msgid "Automatic"
-msgstr "automatikoa"
+msgstr "Automatikoa"
 
 #: plugins/wifi/OtherNetwork.qml:750
 msgid "Anonymous identity"
-msgstr ""
+msgstr "Nortasun anonimoa"
 
 #: plugins/wifi/OtherNetwork.qml:777
 msgid "Identity"
-msgstr ""
+msgstr "Nortasuna"
 
 #: plugins/wifi/OtherNetwork.qml:779
 msgid "Username"
@@ -2842,17 +2782,15 @@ msgstr "Erabiltzaile-izena"
 
 #: plugins/wifi/OtherNetwork.qml:809
 msgid "Private key password"
-msgstr ""
+msgstr "Gako pribatuaren pasahitza"
 
 #: plugins/wifi/OtherNetwork.qml:883
-#, fuzzy
 msgid "Remember password"
-msgstr "pasahitza"
+msgstr "Pasahitza gogoratu"
 
 #: plugins/wifi/PageComponent.qml:75
-#, fuzzy
 msgid "Advanced settings"
-msgstr "Sistemaren ezarpenak"
+msgstr "Ezarpen aurreratuak"
 
 #: plugins/wifi/PageComponent.qml:157
 msgid "Connect to hidden network…"
@@ -2867,17 +2805,16 @@ msgid "Clear"
 msgstr "Garbitu"
 
 #: plugins/wifi/certhandler.cpp:258
-#, fuzzy
 msgid "Private key"
-msgstr "Pribatutasuna"
+msgstr "Gako pribatua"
 
 #: plugins/wifi/certhandler.cpp:259
 msgid "Public key"
-msgstr ""
+msgstr "Gako publikoa"
 
 #: plugins/wifi/certhandler.cpp:264
 msgid "Opaque"
-msgstr ""
+msgstr "Opakoa"
 
 #: src/qml/MainWindow.qml:198
 msgid "Search"
@@ -2898,10 +2835,8 @@ msgstr "honi buruz"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:6
-#, fuzzy
-#| msgid "System"
 msgid "system"
-msgstr "Sistema"
+msgstr "sistema"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
@@ -2996,10 +2931,8 @@ msgstr "itxura"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:44
-#, fuzzy
-#| msgid "Dash background"
 msgid "background"
-msgstr "Atzeko planoa"
+msgstr "atzeko planoa"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:46
@@ -3029,12 +2962,12 @@ msgstr "marrazkia"
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:56
 msgid "theme"
-msgstr ""
+msgstr "gaia"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:58
 msgid "dark"
-msgstr ""
+msgstr "iluna"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
 #: plugin-strings.generated.js:62
@@ -3217,15 +3150,14 @@ msgstr "keinuak"
 
 #. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
 #: plugin-strings.generated.js:140
-#, fuzzy
 msgid "hotspot"
-msgstr "Wifigunea"
+msgstr "wifigunea"
 
 #. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:142 plugin-strings.generated.js:338
 msgid "tethering"
-msgstr ""
+msgstr "tetheringa"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #: plugin-strings.generated.js:146
@@ -3280,31 +3212,28 @@ msgstr "bibrazioa"
 
 #. TRANSLATORS: This is a keyword or name for the launcher plugin which is used while searching
 #: plugin-strings.generated.js:172
-#, fuzzy
 msgid "launcher"
-msgstr "Abiarazlea"
+msgstr "abiarazlea"
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
 #: plugin-strings.generated.js:178
-#, fuzzy
 msgid "mouse"
-msgstr "Sagua"
+msgstr "sagua"
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
 #: plugin-strings.generated.js:180
 msgid "touchpad"
-msgstr ""
+msgstr "touchpad-a"
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
 #: plugin-strings.generated.js:182
-#, fuzzy
 msgid "tap"
-msgstr "apn"
+msgstr "ikutu"
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
 #: plugin-strings.generated.js:184
 msgid "touch"
-msgstr ""
+msgstr "ukipena"
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
 #: plugin-strings.generated.js:186
@@ -3314,29 +3243,27 @@ msgstr "klik"
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
 #: plugin-strings.generated.js:188
 msgid "input"
-msgstr ""
+msgstr "sarrera"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugin-strings.generated.js:192
 msgid "nfc"
-msgstr ""
+msgstr "nfc"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugin-strings.generated.js:194
 msgid "near"
-msgstr ""
+msgstr "hurbil"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugin-strings.generated.js:196
 msgid "field"
-msgstr ""
+msgstr "eremua"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugin-strings.generated.js:198
-#, fuzzy
-#| msgid "Authentication"
 msgid "communication"
-msgstr "Autentifikazioa"
+msgstr "komunikazioa"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:204
@@ -3356,8 +3283,6 @@ msgstr "baimendu"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:210
-#, fuzzy
-#| msgid "alerts"
 msgid "alerts"
 msgstr "alertak"
 
@@ -3393,7 +3318,6 @@ msgstr "gmail"
 
 #. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
 #: plugin-strings.generated.js:224
-#, fuzzy
 msgid "Rotation Lock"
 msgstr "Orientazio-blokeoa"
 
@@ -3409,70 +3333,63 @@ msgstr "orientazioa"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:238
-#, fuzzy
 msgid "printer"
-msgstr "Inprimagailua"
+msgstr "inprimagailua"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:240
-#, fuzzy
 msgid "printers"
-msgstr "Inprimagailua"
+msgstr "inprimagailuak"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:242
-#, fuzzy
 msgid "printing"
-msgstr "itxarotea"
+msgstr "inprimatzen"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:244
 msgid "pdf"
-msgstr ""
+msgstr "pdf"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:246
 msgid "ppd"
-msgstr ""
+msgstr "ppd"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:248
 msgid "collate"
-msgstr ""
+msgstr "antolatu"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:250
-#, fuzzy
-#| msgid "Copies"
 msgid "copies"
-msgstr "Kopiak"
+msgstr "kopiak"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:252
-#, fuzzy
 msgid "colormodel"
-msgstr "Garatzaile modua"
+msgstr "kolore-eredua"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:254
 msgid "greyscale"
-msgstr ""
+msgstr "gris eskala"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:256
 msgid "color"
-msgstr ""
+msgstr "kolorea"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:258
 msgid "laser"
-msgstr ""
+msgstr "laserra"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:260
-#, fuzzy
 msgid "ink"
-msgstr "pin"
+msgstr "tinta"
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
 #: plugin-strings.generated.js:262
@@ -3607,41 +3524,37 @@ msgstr "ordu-zona"
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:328
 msgid "usb"
-msgstr ""
+msgstr "usb"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:330
 msgid "adb"
-msgstr ""
+msgstr "adb"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:332
-#, fuzzy
 msgid "mtp"
-msgstr "apn"
+msgstr "mtp"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:334
 msgid "rndis"
-msgstr ""
+msgstr "rndis"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:336
-#, fuzzy
-#| msgid "charge"
 msgid "charging"
-msgstr "kargatu"
+msgstr "kargatzen"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugin-strings.generated.js:348
-#, fuzzy
 msgid "vpn"
-msgstr "pin"
+msgstr "vpn"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugin-strings.generated.js:350
 msgid "openvpn"
-msgstr ""
+msgstr "openvpn"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
@@ -3651,10 +3564,8 @@ msgstr "ip"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugin-strings.generated.js:356
-#, fuzzy
-#| msgid "Printing"
 msgid "routing"
-msgstr "Inprimatzen"
+msgstr "bideratzea"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
 #: plugin-strings.generated.js:364
