@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-24 18:25+0000\n"
-"PO-Revision-Date: 2026-08-26 08:13+0000\n"
-"Last-Translator: libermax <libremax@protonmail.com>\n"
+"PO-Revision-Date: 2026-10-19 20:51+0000\n"
+"Last-Translator: Maxim Lopez <maximlopez@users.noreply.hosted.weblate.org>\n"
 "Language-Team: French <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings/fr/>\n"
 "Language: fr\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 2026.9.dev0\n"
+"X-Generator: Weblate 2026.11.dev0\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
 #: lomiri-system-settings.desktop.in:2 src/main.cpp:59
@@ -55,6 +55,8 @@ msgstr ""
 #: plugins/about/DevMode.qml:104
 msgid "Show Restart to Recovery in the power dialog"
 msgstr ""
+"Afficher « Redémarrer en mode de restoration» dans la boîte de dialogue "
+"d’alimentation"
 
 #: plugins/about/DevMode.qml:121
 msgid "You need a passcode or passphrase set to use Developer Mode."
@@ -1171,7 +1173,7 @@ msgstr "Largeur des zones de glissement sur les bords :"
 
 #: plugins/launcher/PageComponent.qml:227
 msgid "Indicator menu width:"
-msgstr ""
+msgstr "Largeur du menu des indicateurs :"
 
 #: plugins/launcher/PageComponent.qml:284 plugins/reset/PageComponent.qml:76
 #: plugins/reset/ResetLauncherHome.qml:44
