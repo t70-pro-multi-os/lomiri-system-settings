@@ -1,0 +1,3 @@
+debian/session-migrations/lomiri-system-settings-datahome-migration.sh
+debian/session-migrations/lomiri-system-settings-greeter-data-rename.sh
+debian/session-migrations/lomiri-system-settings-gsettings-schema-name-change.sh
