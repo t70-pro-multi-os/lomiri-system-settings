@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-24 18:25+0000\n"
-"PO-Revision-Date: 2026-10-12 20:09+0000\n"
+"PO-Revision-Date: 2026-10-19 20:51+0000\n"
 "Last-Translator: Alagirisamy Rengaraj "
 "<ahalyachinnasamy1967@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -280,7 +280,7 @@ msgstr "தெரியாத தலைப்பு"
 #: plugins/security-privacy/SimPin.qml:317 plugins/time-date/TimePicker.qml:76
 #: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:915
 msgid "Cancel"
-msgstr "தவிர்க்க"
+msgstr "நீக்கு"
 
 #: plugins/background/Components/AddRemove.qml:54
 #: plugins/background/Components/AddRemove.qml:69
@@ -358,7 +358,7 @@ msgstr "முன்பார்வை"
 #: plugins/security-privacy/LockSecurity.qml:363
 #: plugins/time-date/TimePicker.qml:85
 msgid "Set"
-msgstr "அமை"
+msgstr "அமைக்கவும்"
 
 #: plugins/background/WallpaperGrid.qml:265
 msgid "Not possible"
@@ -905,7 +905,7 @@ msgstr "கடவுச்சொல் தேவை (பரிந்துரை
 #: plugins/hotspot/HotspotSetup.qml:197 plugins/wifi/NetworkDetails.qml:87
 #: plugins/wifi/NetworkDetailsBrief.qml:76 plugins/wifi/OtherNetwork.qml:847
 msgid "Show password"
-msgstr "கடவுச்சொல் காட்டு"
+msgstr "கடவுச்சொல் காட்டவும்"
 
 #: plugins/hotspot/HotspotSetup.qml:219
 msgid "Starting the hotspot will turn on Wi-Fi."
@@ -919,7 +919,7 @@ msgstr "மாற்றுக"
 
 #: plugins/hotspot/HotspotSetup.qml:250
 msgid "Start"
-msgstr "தொடங்குக"
+msgstr "துவக்கு"
 
 #. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
 #: plugins/hotspot/PageComponent.qml:33 plugins/hotspot/PageComponent.qml:85
@@ -1009,7 +1009,7 @@ msgstr "வெளிப்புற விசைப்பலகை"
 
 #: plugins/language/PageComponent.qml:191
 msgid "Ambiance"
-msgstr "சூழ்நிலை"
+msgstr "சூழல்"
 
 #: plugins/language/PageComponent.qml:192
 msgid "Suru Dark"
@@ -1513,7 +1513,7 @@ msgstr "கண்டுபிடிக்கப்பட்ட அச்சு�
 
 #: plugins/printing/PageComponent.qml:169
 msgid "Delete"
-msgstr "நீக்கவும்"
+msgstr "நீக்குக"
 
 #: plugins/printing/PageComponent.qml:182
 #: plugins/printing/printer-sub-pages/Policies.qml:50
@@ -1566,7 +1566,7 @@ msgstr "தரம்"
 
 #: plugins/printing/printer-sub-pages/Policies.qml:27
 msgid "Enabled"
-msgstr "இயக்கப்பட்டது"
+msgstr "செயலாக்கப்பட்டது"
 
 #: plugins/printing/printer-sub-pages/Policies.qml:46
 msgid "Default"
@@ -2811,7 +2811,7 @@ msgstr "முந்தைய நெட்வொர்க்குகள்"
 
 #: plugins/wifi/RemoveBackground.qml:28
 msgid "Clear"
-msgstr "அழி"
+msgstr "அகற்று"
 
 #: plugins/wifi/certhandler.cpp:258
 msgid "Private key"
@@ -2827,7 +2827,7 @@ msgstr "ஒளிபுகா"
 
 #: src/qml/MainWindow.qml:198
 msgid "Search"
-msgstr "தேடுக"
+msgstr "தேடல்"
 
 #: src/qml/MainWindow.qml:251
 msgid "Personal"
@@ -2835,7 +2835,7 @@ msgstr "தனிப்பட்ட"
 
 #: src/qml/MainWindow.qml:256
 msgid "System"
-msgstr "மண்டலம்"
+msgstr "கணினி"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:4
