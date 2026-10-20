@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-24 18:25+0000\n"
-"PO-Revision-Date: 2026-10-19 20:51+0000\n"
+"PO-Revision-Date: 2026-10-22 21:58+0000\n"
 "Last-Translator: Alagirisamy Rengaraj "
 "<ahalyachinnasamy1967@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -280,7 +280,7 @@ msgstr "தெரியாத தலைப்பு"
 #: plugins/security-privacy/SimPin.qml:317 plugins/time-date/TimePicker.qml:76
 #: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:915
 msgid "Cancel"
-msgstr "நீக்கு"
+msgstr "தவிர்க்கவும்"
 
 #: plugins/background/Components/AddRemove.qml:54
 #: plugins/background/Components/AddRemove.qml:69
@@ -2475,7 +2475,7 @@ msgstr "தரவு எதுவும் கிடைக்கவில்ல�
 
 #: plugins/wifi/CertDialog.qml:74
 msgid "Save"
-msgstr "சேமி"
+msgstr "சேமிக்கவும்"
 
 #: plugins/wifi/Common.qml:38
 msgid "No reason given"
