@@ -1,7 +1,7 @@
-usr/include/LomiriSystemSettings/item-base.h
 usr/include/LomiriSystemSettings/ItemBase
-usr/include/LomiriSystemSettings/plugin-interface.h
 usr/include/LomiriSystemSettings/PluginInterface
+usr/include/LomiriSystemSettings/item-base.h
+usr/include/LomiriSystemSettings/plugin-interface.h
 usr/lib/*/cmake/LomiriSystemSettings/*.cmake
 usr/lib/*/libLomiriSystemSettings.so
 usr/lib/*/pkgconfig/LomiriSystemSettings.pc

@@ -1,16 +1,877 @@
-Format: http://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
-Upstream-Name: ubuntu-system-settings
-Upstream-Contact: Alberto Mardegan <alberto.mardegan@canonical.com>
-Source: https://launchpad.net/ubuntu-system-settings
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Source: https://gitlab.com/ubports/development/core/lomiri-system-settings
+Upstream-Name: lomiri-system-settings
 
-Files: *
-Copyright: 2013 Canonical Ltd.
+Files: lib/LomiriSystemSettings/debug.cpp
+ lib/LomiriSystemSettings/debug.h
+ lib/LomiriSystemSettings/item-base.cpp
+ lib/LomiriSystemSettings/item-base.h
+ lib/LomiriSystemSettings/plugin-interface.h
+ lib/LomiriSystemSettingsPrivate/accountsservice.cpp
+ lib/LomiriSystemSettingsPrivate/accountsservice.h
+ lib/LomiriSystemSettingsPrivate/i18n.cpp
+ lib/LomiriSystemSettingsPrivate/i18n.h
+ plugins/about/EntryComponent.qml
+ plugins/about/click.cpp
+ plugins/about/click.h
+ plugins/about/plugin.cpp
+ plugins/about/plugin.h
+ plugins/about/storageabout.h
+ plugins/background/Components/AddRemove.qml
+ plugins/background/Components/HighlightedOverlay.qml
+ plugins/background/Components/ListItemsHeader.qml
+ plugins/background/Components/OverlayImage.qml
+ plugins/background/Components/SelectedOverlay.qml
+ plugins/background/MainPage.qml
+ plugins/background/Preview.qml
+ plugins/background/WallpaperGrid.qml
+ plugins/background/background.cpp
+ plugins/background/background.h
+ plugins/background/plugin.cpp
+ plugins/background/plugin.h
+ plugins/background/utilities.js
+ plugins/battery/PageComponent.qml
+ plugins/battery/SleepValues.qml
+ plugins/battery/battery.cpp
+ plugins/battery/battery.h
+ plugins/battery/plugin.cpp
+ plugins/battery/plugin.h
+ plugins/battery/plugin/battery-plugin.cpp
+ plugins/battery/plugin/battery-plugin.h
+ plugins/bluetooth/AuthorizationRequestDialog.qml
+ plugins/bluetooth/ConfirmPasskeyDialog.qml
+ plugins/bluetooth/DevicePage.qml
+ plugins/bluetooth/DisplayPasskeyDialog.qml
+ plugins/bluetooth/DisplayPinCodeDialog.qml
+ plugins/bluetooth/PageComponent.qml
+ plugins/bluetooth/ProvidePasskeyDialog.qml
+ plugins/bluetooth/ProvidePinCodeDialog.qml
+ plugins/bluetooth/agent.cpp
+ plugins/bluetooth/agent.h
+ plugins/bluetooth/bluetooth.cpp
+ plugins/bluetooth/bluetooth.h
+ plugins/bluetooth/bluez_helper.h
+ plugins/bluetooth/dbus-shared.h
+ plugins/bluetooth/device.cpp
+ plugins/bluetooth/device.h
+ plugins/bluetooth/devicemodel.cpp
+ plugins/bluetooth/devicemodel.h
+ plugins/bluetooth/plugin.cpp
+ plugins/bluetooth/plugin.h
+ plugins/brightness/WifiDisplays.qml
+ plugins/brightness/WifiDisplaysAlert.qml
+ plugins/brightness/aethercast/aethercast_helper.h
+ plugins/brightness/aethercast/dbus-shared.h
+ plugins/brightness/aethercast/device.cpp
+ plugins/brightness/aethercast/device.h
+ plugins/brightness/aethercast/devicemodel.cpp
+ plugins/brightness/aethercast/devicemodel.h
+ plugins/brightness/aethercast/displays.cpp
+ plugins/brightness/aethercast/displays.h
+ plugins/brightness/brightness.cpp
+ plugins/brightness/brightness.h
+ plugins/brightness/plugin.cpp
+ plugins/brightness/plugin.h
+ plugins/brightness/plugin/brightness-plugin.cpp
+ plugins/brightness/plugin/brightness-plugin.h
+ plugins/example/PageComponent.qml
+ plugins/example/example-plugin.cpp
+ plugins/example/example-plugin.h
+ plugins/flight-mode/EntryComponent.qml
+ plugins/flight-mode/flight-mode-helper.cpp
+ plugins/flight-mode/flight-mode-helper.h
+ plugins/flight-mode/plugin.cpp
+ plugins/flight-mode/plugin.h
+ plugins/hotspot/HotspotSetup.qml
+ plugins/hotspot/PageComponent.qml
+ plugins/hotspot/plugin/hotspot-plugin.cpp
+ plugins/hotspot/plugin/hotspot-plugin.h
+ plugins/language/DisplayLanguage.qml
+ plugins/language/KeyboardLayoutItem.qml
+ plugins/language/KeyboardLayouts.qml
+ plugins/language/PageComponent.qml
+ plugins/language/PageHardwareKeyboard.qml
+ plugins/language/RebootNecessary.qml
+ plugins/language/SpellChecking.qml
+ plugins/language/SubsetView.qml
+ plugins/language/hardwarekeyboard-plugin.cpp
+ plugins/language/hardwarekeyboard-plugin.h
+ plugins/language/keyboard-layout.cpp
+ plugins/language/keyboard-layout.h
+ plugins/language/language-plugin.cpp
+ plugins/language/language-plugin.h
+ plugins/language/onscreenkeyboard-plugin.cpp
+ plugins/language/onscreenkeyboard-plugin.h
+ plugins/language/plugin.cpp
+ plugins/language/plugin.h
+ plugins/language/sessionservice.cpp
+ plugins/language/sessionservice.h
+ plugins/language/subset-model.cpp
+ plugins/language/subset-model.h
+ plugins/launcher/PageComponent.qml
+ plugins/launcher/launcher.h
+ plugins/launcher/launcher_impl.cpp
+ plugins/launcher/launcher_impl.h
+ plugins/launcher/plugin.cpp
+ plugins/launcher/plugin.h
+ plugins/launcher/plugin/launcher-plugin.cpp
+ plugins/launcher/plugin/launcher-plugin.h
+ plugins/mouse/Connected.qml
+ plugins/mouse/ItemTitle.qml
+ plugins/mouse/None.qml
+ plugins/mouse/PageComponent.qml
+ plugins/mouse/PrimaryButtonSelector.qml
+ plugins/mouse/SectionHeader.qml
+ plugins/mouse/TapArea.qml
+ plugins/mouse/mouse.cpp
+ plugins/mouse/mouse.h
+ plugins/mouse/plugin.cpp
+ plugins/mouse/plugin.h
+ plugins/notifications/ClickAppNotifications.qml
+ plugins/notifications/ClickAppsSoundsNotify.qml
+ plugins/notifications/ClickAppsVibrationsNotify.qml
+ plugins/notifications/PageComponent.qml
+ plugins/notifications/click_applications_model.cpp
+ plugins/notifications/click_applications_model.h
+ plugins/notifications/click_applications_notify_model.cpp
+ plugins/notifications/click_applications_notify_model.h
+ plugins/notifications/general_notification_settings.cpp
+ plugins/notifications/general_notification_settings.h
+ plugins/notifications/plugin.cpp
+ plugins/notifications/plugin.h
+ plugins/notifications/plugin/notifications-plugin.cpp
+ plugins/notifications/plugin/notifications-plugin.h
+ plugins/orientation-lock/EntryComponent.qml
+ plugins/printing/AddPrinter.qml
+ plugins/printing/AddPrinterDetails.qml
+ plugins/printing/PageComponent.qml
+ plugins/printing/PrinterConnection.qml
+ plugins/reset/EraseEverything.qml
+ plugins/reset/PageComponent.qml
+ plugins/reset/ResetAllSettings.qml
+ plugins/reset/ResetLauncherHome.qml
+ plugins/reset/plugin.cpp
+ plugins/reset/plugin.h
+ plugins/reset/reset.cpp
+ plugins/reset/reset.h
+ plugins/security-privacy/AppAccess.qml
+ plugins/security-privacy/AppAccessControl.qml
+ plugins/security-privacy/Location.qml
+ plugins/security-privacy/LockSecurity.qml
+ plugins/security-privacy/Ofono.qml
+ plugins/security-privacy/PageComponent.qml
+ plugins/security-privacy/PhoneLocking.qml
+ plugins/security-privacy/SimPin.qml
+ plugins/security-privacy/connectivity.cpp
+ plugins/security-privacy/connectivity.h
+ plugins/security-privacy/helper.cpp
+ plugins/security-privacy/here-terms.qml
+ plugins/security-privacy/plugin.cpp
+ plugins/security-privacy/plugin.h
+ plugins/security-privacy/polkitlistener.cpp
+ plugins/security-privacy/polkitlistener.h
+ plugins/security-privacy/securityprivacy.cpp
+ plugins/security-privacy/securityprivacy.h
+ plugins/security-privacy/trust-store-model.cpp
+ plugins/security-privacy/trust-store-model.h
+ plugins/sound/PageComponent.qml
+ plugins/sound/plugin.cpp
+ plugins/sound/plugin.h
+ plugins/sound/sound.cpp
+ plugins/sound/sound.h
+ plugins/sound/utilities.js
+ plugins/time-date/ChooseTimeZone.qml
+ plugins/time-date/PageComponent.qml
+ plugins/time-date/plugin.cpp
+ plugins/time-date/plugin.h
+ plugins/time-date/timedate.cpp
+ plugins/time-date/timedate.h
+ plugins/time-date/timezonelocationmodel.cpp
+ plugins/time-date/timezonelocationmodel.h
+ plugins/usb/CMakeLists.txt
+ plugins/usb/PageComponent.qml
+ plugins/usb/qmldir
+ plugins/usb/usb.settings
+ plugins/vpn/PageComponent.qml
+ plugins/wifi/AccessPoint.qml
+ plugins/wifi/BaseMenuItem.qml
+ plugins/wifi/Common.qml
+ plugins/wifi/DivMenuItem.qml
+ plugins/wifi/FramedMenuItem.qml
+ plugins/wifi/HLine.qml
+ plugins/wifi/IndicatorBase.qml
+ plugins/wifi/MenuItemFactory.qml
+ plugins/wifi/NetworkDetails.qml
+ plugins/wifi/NetworkDetailsBrief.qml
+ plugins/wifi/OtherNetwork.qml
+ plugins/wifi/PageComponent.qml
+ plugins/wifi/PreviousNetworks.qml
+ plugins/wifi/RemoveBackground.qml
+ plugins/wifi/SectionMenuItem.qml
+ plugins/wifi/StandardMenuItem.qml
+ plugins/wifi/SwitchMenuItem.qml
+ plugins/wifi/objectstack.cpp
+ plugins/wifi/objectstack.h
+ plugins/wifi/plugin.cpp
+ plugins/wifi/plugin.h
+ plugins/wifi/previousnetworkmodel.cpp
+ plugins/wifi/previousnetworkmodel.h
+ plugins/wifi/unitymenumodelstack.h
+ plugins/wifi/wifidbushelper.cpp
+ plugins/wifi/wifidbushelper.h
+ po/extractsettingsinfo
+ src/SystemSettings/ItemPage.qml
+ src/SystemSettings/ListItems/Icon.qml
+ src/SystemSettings/ListItems/IconProgression.qml
+ src/SystemSettings/ListItems/ProportionalShape.qml
+ src/SystemSettings/ListItems/SingleControl.qml
+ src/SystemSettings/ListItems/SingleValue.qml
+ src/SystemSettings/ListItems/SingleValueProgression.qml
+ src/SystemSettings/ListItems/Standard.qml
+ src/SystemSettings/ListItems/StandardProgression.qml
+ src/SystemSettings/SettingsItemTitle.qml
+ src/SystemSettings/USSAdaptivePageLayout.qml
+ src/debug.cpp
+ src/debug.h
+ src/item-model.cpp
+ src/item-model.h
+ src/main.cpp
+ src/plugin-manager.cpp
+ src/plugin-manager.h
+ src/plugin.cpp
+ src/plugin.h
+ src/qml/MainWindow.qml
+ src/qml/UncategorizedItemsView.qml
+ src/utils.cpp
+ src/utils.h
+ tests/arguments/tst_arguments.cpp
+ tests/mocks/GSettings.1.0/fake_gsettings.cpp
+ tests/mocks/GSettings.1.0/fake_gsettings.h
+ tests/mocks/GSettings.1.0/plugin.cpp
+ tests/mocks/GSettings.1.0/plugin.h
+ tests/mocks/Lomiri/Connectivity/MockNetworkingStatus.cpp
+ tests/mocks/Lomiri/Connectivity/MockNetworkingStatus.h
+ tests/mocks/Lomiri/Connectivity/plugin.cpp
+ tests/mocks/Lomiri/Connectivity/plugin.h
+ tests/mocks/Lomiri/SystemSettings/Launcher/MockLauncherPanelPlugin.cpp
+ tests/mocks/Lomiri/SystemSettings/Launcher/MockLauncherPanelPlugin.h
+ tests/mocks/Lomiri/SystemSettings/Launcher/plugin.cpp
+ tests/mocks/Lomiri/SystemSettings/Launcher/plugin.h
+ tests/mocks/Lomiri/SystemSettings/Notifications/MockClickApplicationsModel.cpp
+ tests/mocks/Lomiri/SystemSettings/Notifications/MockClickApplicationsModel.h
+ tests/mocks/Lomiri/SystemSettings/Notifications/MockClickApplicationsNotifyModel.cpp
+ tests/mocks/Lomiri/SystemSettings/Notifications/MockClickApplicationsNotifyModel.h
+ tests/mocks/Lomiri/SystemSettings/Notifications/plugin.cpp
+ tests/mocks/Lomiri/SystemSettings/Notifications/plugin.h
+ tests/mocks/Lomiri/SystemSettings/Wifi/MockCertHandler.cpp
+ tests/mocks/Lomiri/SystemSettings/Wifi/MockCertHandler.h
+ tests/mocks/Lomiri/SystemSettings/Wifi/MockDbusHelper.cpp
+ tests/mocks/Lomiri/SystemSettings/Wifi/MockDbusHelper.h
+ tests/mocks/Lomiri/SystemSettings/Wifi/plugin.cpp
+ tests/mocks/Lomiri/SystemSettings/Wifi/plugin.h
+ tests/mocks/QOfono/MockQOfono.cpp
+ tests/mocks/QOfono/MockQOfono.h
+ tests/mocks/QOfono/MockQOfonoManager.cpp
+ tests/mocks/QOfono/MockQOfonoManager.h
+ tests/mocks/QOfono/plugin.cpp
+ tests/mocks/QOfono/plugin.h
+ tests/mocks/QMenuModel/QDBusActionGroup.qml
+ tests/mocks/QMenuModel/actiondata.h
+ tests/mocks/QMenuModel/actionstateparser.cpp
+ tests/mocks/QMenuModel/actionstateparser.h
+ tests/mocks/QMenuModel/plugin.cpp
+ tests/mocks/QMenuModel/plugin.h
+ tests/mocks/SystemSettings/MockPluginManager.cpp
+ tests/mocks/SystemSettings/MockPluginManager.h
+ tests/mocks/SystemSettings/plugin.cpp
+ tests/mocks/SystemSettings/plugin.h
+ tests/mocks/plugins/wifi/fakenetworkmanager.cpp
+ tests/mocks/plugins/wifi/fakenetworkmanager.h
+ tests/mocks/system-image-dbus/fakesystemimagedbus.cpp
+ tests/mocks/system-image-dbus/fakesystemimagedbus.h
+ tests/plugin_manager/test-plugin.cpp
+ tests/plugin_manager/test-plugin.h
+ tests/plugin_manager/test-plugin2.cpp
+ tests/plugin_manager/test-plugin2.h
+ tests/plugin_manager/tst_plugins.cpp
+ tests/plugins/launcher/tst_LauncherPageComponent.qml
+ tests/plugins/main/tst_MainWindow.qml
+ tests/plugins/mouse/tst_mouse.qml
+ tests/plugins/notifications/tst_ClickAppsSoundsNotify.qml
+ tests/plugins/notifications/tst_ClickAppsVibrationsNotify.qml
+ tests/plugins/notifications/tst_PageComponent.qml
+ tests/plugins/notifications/tst_QmlTests.cpp
+ tests/plugins/wifi/tst_OtherNetwork.qml
+ tests/plugins/wifi/tst_wifidbushelper.cpp
+ tests/systemimage/tst_systemimage.cpp
+Copyright: 2012-2013, Canonical Ltd.
+  2013, Canonical Ltd.
+  2013-2014, Canonical Ltd.
+  2013-2015, Canonical Ltd.
+  2013-2016, Canonical Ltd.
+  2014, Canonical Ltd.
+  2014-2016, Canonical Ltd.
+  2015, Canonical Ltd.
+  2015-2016, Canonical Ltd.
+  2016, Canonical Ltd.
+  2017, Canonical Ltd.
 License: GPL-3
- On Debian systems, the complete text of the GNU General
- Public License version 3 can be found in `/usr/share/common-licenses/GPL-3'.
+
+Files: .gitignore
+ AUTHORS
+ CMakeLists.txt
+ ChangeLog
+ INSTALL
+ README.md
+ lib/CMakeLists.txt
+ lib/LomiriSystemSettings/CMakeLists.txt
+ lib/LomiriSystemSettings/ItemBase
+ lib/LomiriSystemSettings/LomiriSystemSettings.pc.in
+ lib/LomiriSystemSettings/LomiriSystemSettingsConfig.cmake.in
+ lib/LomiriSystemSettings/PluginInterface
+ lib/LomiriSystemSettingsPrivate/CMakeLists.txt
+ lomiri-system-settings.desktop.in.in
+ lomiri-system-settings.url-dispatcher
+ plugins/CMakeLists.txt
+ plugins/about/CMakeLists.txt
+ plugins/about/License.qml
+ plugins/about/Software.qml
+ plugins/about/StorageBar.qml
+ plugins/about/StorageItem.qml
+ plugins/about/about.settings
+ plugins/about/fakepkgslist.xml
+ plugins/about/qmldir
+ plugins/background/CMakeLists.txt
+ plugins/background/Components/CMakeLists.txt
+ plugins/background/Components/selected-overlay.png
+ plugins/background/Theme/CMakeLists.txt
+ plugins/background/Theme/qmldir
+ plugins/background/background.settings
+ plugins/background/bullet.png
+ plugins/background/chevron-down.png
+ plugins/background/chevron-up.png
+ plugins/background/import-image@18.png
+ plugins/background/qmldir
+ plugins/battery/CMakeLists.txt
+ plugins/battery/battery.settings
+ plugins/battery/plugin/CMakeLists.txt
+ plugins/battery/qmldir
+ plugins/bluetooth/CMakeLists.txt
+ plugins/bluetooth/bluetooth.settings
+ plugins/bluetooth/org.bluez.Adapter1.xml
+ plugins/bluetooth/org.bluez.Agent1.xml
+ plugins/bluetooth/org.bluez.AgentManager1.xml
+ plugins/bluetooth/org.bluez.Device1.xml
+ plugins/bluetooth/org.freedesktop.DBus.ObjectManager.xml
+ plugins/bluetooth/org.freedesktop.DBus.Properties.xml
+ plugins/bluetooth/qmldir
+ plugins/bluetooth/todo.txt
+ plugins/brightness/CMakeLists.txt
+ plugins/brightness/aethercast/org.aethercast.xml
+ plugins/brightness/brightness.settings
+ plugins/brightness/plugin/CMakeLists.txt
+ plugins/brightness/qmldir
+ plugins/example/CMakeLists.txt
+ plugins/example/example.settings
+ plugins/flight-mode/CMakeLists.txt
+ plugins/flight-mode/flight-mode.settings
+ plugins/flight-mode/qmldir
+ plugins/gestures/CMakeLists.txt
+ plugins/gestures/gestures.settings
+ plugins/gestures/qmldir.in
+ plugins/hotspot/CMakeLists.txt
+ plugins/hotspot/hotspot.settings
+ plugins/hotspot/plugin/CMakeLists.txt
+ plugins/hotspot/qmldir
+ plugins/language/CMakeLists.txt
+ plugins/language/language.settings
+ plugins/language/qmldir
+ plugins/launcher/CMakeLists.txt
+ plugins/launcher/launcher.settings
+ plugins/launcher/plugin/CMakeLists.txt
+ plugins/launcher/plugin/GuAccessor.qml
+ plugins/launcher/qmldir.in
+ plugins/mouse/CMakeLists.txt
+ plugins/mouse/mouse.settings
+ plugins/mouse/qmldir.in
+ plugins/nfc/CMakeLists.txt
+ plugins/nfc/nfc.settings
+ plugins/nfc/plugin/CMakeLists.txt
+ plugins/nfc/qmldir.in
+ plugins/notifications/CMakeLists.txt
+ plugins/notifications/notifications.settings
+ plugins/notifications/plugin/CMakeLists.txt
+ plugins/notifications/qmldir.in
+ plugins/orientation-lock/CMakeLists.txt
+ plugins/orientation-lock/orientation-lock.settings
+ plugins/printing/CMakeLists.txt
+ plugins/printing/plugin/CMakeLists.txt
+ plugins/printing/printing.settings
+ plugins/printing/qmldir.in
+ plugins/reset/CMakeLists.txt
+ plugins/reset/qmldir
+ plugins/reset/reset.settings
+ plugins/security-privacy/CMakeLists.txt
+ plugins/security-privacy/PincodePrompts.qml
+ plugins/security-privacy/qmldir
+ plugins/security-privacy/security-privacy.settings
+ plugins/security-privacy/sims.js
+ plugins/sound/CMakeLists.txt
+ plugins/sound/qmldir
+ plugins/sound/sound.settings
+ plugins/time-date/CMakeLists.txt
+ plugins/time-date/qmldir
+ plugins/time-date/time-date.settings
+ plugins/vpn/CMakeLists.txt
+ plugins/vpn/vpn.settings
+ plugins/wifi/CMakeLists.txt
+ plugins/wifi/CertDialog.qml
+ plugins/wifi/CertPicker.qml
+ plugins/wifi/certhandler.cpp
+ plugins/wifi/certhandler.h
+ plugins/wifi/networkproperties.cpp
+ plugins/wifi/networkproperties.h
+ plugins/wifi/nm-manager-introspection.xml
+ plugins/wifi/nm-settings-connection-introspection.xml
+ plugins/wifi/nm-settings-introspection.xml
+ plugins/wifi/qmldir.in
+ plugins/wifi/servicemanager.cpp
+ plugins/wifi/servicemanager.h
+ plugins/wifi/wifi.settings
+ po/CMakeLists.txt
+ po/LINGUAS
+ po/POTFILES.in
+ schema/CMakeLists.txt
+ schema/com.lomiri.lomiri-system-settings.gschema.xml
+ src/CMakeLists.txt
+ src/SystemSettings/CMakeLists.txt
+ src/SystemSettings/ListItems/CMakeLists.txt
+ src/SystemSettings/ListItems/qmldir
+ src/SystemSettings/qmldir
+ src/ui.qrc
+ src/url-map.ini
+ system-settings-app-splash.svg
+ system-settings.svg
+ tests/CMakeLists.txt
+ tests/arguments/CMakeLists.txt
+ tests/mocks/CMakeLists.txt
+ tests/mocks/GSettings.1.0/CMakeLists.txt
+ tests/mocks/GSettings.1.0/qmldir
+ tests/mocks/Lomiri/CMakeLists.txt
+ tests/mocks/Lomiri/Connectivity/CMakeLists.txt
+ tests/mocks/Lomiri/Connectivity/qmldir
+ tests/mocks/Lomiri/SystemSettings/CMakeLists.txt
+ tests/mocks/Lomiri/SystemSettings/Launcher/CMakeLists.txt
+ tests/mocks/Lomiri/SystemSettings/Launcher/qmldir
+ tests/mocks/Lomiri/SystemSettings/Notifications/CMakeLists.txt
+ tests/mocks/Lomiri/SystemSettings/Notifications/qmldir
+ tests/mocks/Lomiri/SystemSettings/Wifi/CMakeLists.txt
+ tests/mocks/Lomiri/SystemSettings/Wifi/MockNetworkPropertiesModel.cpp
+ tests/mocks/Lomiri/SystemSettings/Wifi/MockNetworkPropertiesModel.h
+ tests/mocks/Lomiri/SystemSettings/Wifi/qmldir
+ tests/mocks/QOfono/CMakeLists.txt
+ tests/mocks/QOfono/qmldir
+ tests/mocks/QMenuModel/CMakeLists.txt
+ tests/mocks/QMenuModel/qmldir
+ tests/mocks/SystemSettings/CMakeLists.txt
+ tests/mocks/SystemSettings/ListItems/qmldir
+ tests/mocks/SystemSettings/qmldir
+ tests/mocks/plugins/CMakeLists.txt
+ tests/mocks/plugins/wifi/CMakeLists.txt
+ tests/mocks/system-image-dbus/CMakeLists.txt
+ tests/plugin_manager/CMakeLists.txt
+ tests/plugin_manager/data/bluetooth.settings
+ tests/plugin_manager/data/brightness.settings
+ tests/plugin_manager/data/cellular.settings
+ tests/plugin_manager/data/phone.settings
+ tests/plugin_manager/data/wireless.settings
+ tests/plugins/CMakeLists.txt
+ tests/plugins/bluetooth/CMakeLists.txt
+ tests/plugins/launcher/CMakeLists.txt
+ tests/plugins/launcher/Source/qmldir
+ tests/plugins/main/CMakeLists.txt
+ tests/plugins/mouse/CMakeLists.txt
+ tests/plugins/mouse/Source/qmldir
+ tests/plugins/notifications/CMakeLists.txt
+ tests/plugins/notifications/NotificationsSource/qmldir
+ tests/plugins/security-privacy/CMakeLists.txt
+ tests/plugins/security-privacy/data/applications/Calendar.desktop
+ tests/plugins/security-privacy/data/applications/Gallery.desktop
+ tests/plugins/security-privacy/data/applications/MyApp.desktop
+ tests/plugins/wifi/CMakeLists.txt
+ tests/plugins/wifi/WifiSource/qmldir
+ tests/systemimage/CMakeLists.txt
+Copyright: 2013-2017, Canonical Ltd.
+  2020-2023, UBports Foundation
+License: GPL-3
+Comment:
+ No license headers in listed files.
+ .
+ Assuming copyright holdership and license from other code files.
+
+Files: po/lomiri-system-settings.pot
+ po/*.po
+Copyright: 2013, Rosetta Contributors and Canonical Ltd.
+  2013-2014, Rosetta Contributors and Canonical Ltd.
+  2014, Rosetta Contributors and Canonical Ltd.
+  2014, Icelandic translators of FOSS software
+  2015, Rosetta Contributors and Canonical Ltd.
+  YEAR, Canonical Ltd.
+License: GPL-3
+Comment:
+ Assuming same license as upstream code files.
+
+Files: plugins/bluetooth/bluez_adapter1.cpp
+ plugins/bluetooth/bluez_adapter1.h
+ plugins/bluetooth/bluez_agent1adaptor.cpp
+ plugins/bluetooth/bluez_agent1adaptor.h
+ plugins/bluetooth/bluez_agentmanager1.cpp
+ plugins/bluetooth/bluez_agentmanager1.h
+ plugins/bluetooth/bluez_device1.cpp
+ plugins/bluetooth/bluez_device1.h
+ plugins/bluetooth/freedesktop_objectmanager.cpp
+ plugins/bluetooth/freedesktop_objectmanager.h
+ plugins/bluetooth/freedesktop_properties.cpp
+ plugins/bluetooth/freedesktop_properties.h
+ plugins/brightness/aethercast/aethercast_device.cpp
+ plugins/brightness/aethercast/aethercast_device.h
+ plugins/brightness/aethercast/aethercast_manager.cpp
+ plugins/brightness/aethercast/aethercast_manager.h
+ plugins/brightness/aethercast/freedesktop_objectmanager.cpp
+ plugins/brightness/aethercast/freedesktop_objectmanager.h
+ plugins/brightness/aethercast/freedesktop_properties.cpp
+ plugins/brightness/aethercast/freedesktop_properties.h
+ plugins/flight-mode/urfkill-proxy.h
+ plugins/wifi/nm_manager_proxy.h
+ plugins/wifi/nm_settings_connection_proxy.h
+ plugins/wifi/nm_settings_proxy.h
+Copyright: 2013, Digia Plc and/or its subsidiary(-ies).
+  2015, Digia Plc and/or its subsidiary(-ies).
+License: GPL-3
+Comment:
+ Generated files.
+ .
+ Assuming same license for auto-generated files as for other
+ upstream code files.
+
+Files: plugins/printing/Printer.qml
+ plugins/printing/Setting.qml
+ plugins/printing/TextBoxListItem.qml
+ plugins/printing/printer-sub-pages/CopiesAndPages.qml
+ plugins/printing/printer-sub-pages/GeneralSettings.qml
+ plugins/printing/printer-sub-pages/Policies.qml
+ plugins/printing/printer-sub-pages/Status.qml
+ tests/mock-extra/__init__.py
+ tests/mocks/QMenuModel/dbus-enums.h
+ tests/plugins/bluetooth/fakebluez.cpp
+ tests/plugins/bluetooth/fakebluez.h
+ tests/plugins/bluetooth/tst_bluetooth.cpp
+ tests/plugins/bluetooth/tst_device.cpp
+ tests/plugins/bluetooth/tst_devicemodel.cpp
+ tests/plugins/security-privacy/tst_trust_store_model.cpp
+Copyright: 2012, Canonical Ltd.
+  2013, Canonical Ltd.
+  2013-2015, Canonical Ltd.
+  2017, Canonical Ltd.
+License: LGPL-3
+
+Files: plugins/background/Theme/plugin.cpp
+ plugins/background/Theme/plugin.h
+ plugins/background/Theme/theme.cpp
+ plugins/background/Theme/theme.h
+ plugins/gestures/PageComponent.qml
+ plugins/gestures/gestures_dbushelper.cpp
+ plugins/gestures/gestures_dbushelper.h
+ plugins/gestures/plugin.cpp
+ plugins/gestures/plugin.h
+ plugins/nfc/PageComponent.qml
+ plugins/nfc/nfcdbushelper.cpp
+ plugins/nfc/nfcdbushelper.h
+ plugins/nfc/plugin.cpp
+ plugins/nfc/plugin.h
+ plugins/notifications/CellBroadcast.qml
+ plugins/printing/CupsSetupDialog.qml
+ plugins/printing/plugin.cpp
+ plugins/printing/plugin.h
+ plugins/printing/plugin/printing-plugin.cpp
+ plugins/printing/plugin/printing-plugin.h
+ plugins/printing/printinghelper.cpp
+ plugins/printing/printinghelper.h
+ plugins/security-privacy/BioMetrics.qml
+ plugins/security-privacy/Encryption.qml
+ plugins/security-privacy/commandrunner.cpp
+ plugins/security-privacy/commandrunner.h
+ plugins/security-privacy/questionaire.cpp
+ plugins/security-privacy/questionaire.h
+ plugins/sound/SoundSelector.qml
+ plugins/usb/plugin.cpp
+ plugins/usb/plugin.h
+ plugins/usb/usb-config-helper.cpp
+ plugins/usb/usb-config-helper.h
+ plugins/wifi/AdvancedSettings.qml
+ src/SystemSettings/IconWithFallback.qml
+ src/SystemSettings/ListItems/Divider.qml
+ src/SystemSettings/ListItems/ThinDivider.qml
+ src/qml/AdaptiveContainer.qml
+ src/qml/EntryComponent.qml
+Copyright: 2020, UBports Foundation
+  2022, UBports Foundation
+  2023, UBports Foundation
+  2024, UBports Foundation
+  2025, UBports Foundation
+  2026, UBports Foundation
+License: GPL-3
+
+Files: plugins/about/DevMode.qml
+ plugins/about/PageComponent.qml
+ plugins/about/SingleValueStacked.qml
+ plugins/about/Storage.qml
+ plugins/about/Version.qml
+ plugins/nfc/plugin/nfc-plugin.cpp
+ plugins/nfc/plugin/nfc-plugin.h
+ src/qml/CategorySection.qml
+ src/qml/EntryComponentGrid.qml
+ src/qml/EntryComponentList.qml
+Copyright: 2013, Canonical Ltd.
+  2013-2016, Canonical Ltd.
+  2014, Canonical Ltd.
+  2015, Canonical Ltd.
+  2015-2016, Canonical Ltd.
+  2020, UBports Foundation
+License: GPL-3
+
+Files: lib/LomiriSystemSettingsPrivate/systemimage.cpp
+ lib/LomiriSystemSettingsPrivate/systemimage.h
+Copyright: 2013-2016, Canonical Ltd.
+  2018, The UBports project
+License: GPL-3
+
+Files: plugins/about/systeminfo.cpp
+ plugins/about/systeminfo.h
+Copyright: 2022, Guido Berhoerster <guido+ubports@berhoerster.name>
+License: GPL-3
+
+Files: plugins/brightness/PageComponent.qml
+Copyright: 2013-2014, Canonical Ltd.
+License: GPL-3
 
 Files: plugins/about/storageabout.cpp
-Copyright: 2013 Canonical Ltd., 2012 Digia Plc and/or its subsidiary(-ies).
+Copyright: 2012, Digia Plc and/or its subsidiary(-ies).
+  2013, Canonical Ltd.
 License: GPL-3
+
+Files: plugins/language/ThemeValues.qml
+Copyright: 2018, Kugi Eusebio
+License: GPL-3
+
+Files: plugins/time-date/TimePicker.qml
+Copyright: 2013, Michael Zanetti <michael_zanetti@gmx.net>
+License: GPL-3
+
+Files: plugins/reset/EntryComponent.qml
+Copyright: 2018, The UBports project
+License: GPL-3
+
+Files: tests/mock-extra/networkmanager.py
+ tests/mock-extra/systemimage.py
+Copyright: 2012 Canonical Ltd
+License: LGPL-3+
+
+Files: cmake/JoinPaths.cmake
+Copyright: 2020, Jan Tojnar
+License: Expat or CC0-1.0
+
+Files: debian/*
+Copyright: 2013-2017, Canonical Ltd.
+  2022-2024, Mike Gabriel <mike.gabriel@das-netzwerkteam.de>
+License: GPL-3
+
+License: CC0-1.0
+ Creative Commons Legal Code
+ .
+ CC0 1.0 Universal
+ .
+     CREATIVE COMMONS CORPORATION IS NOT A LAW FIRM AND DOES NOT PROVIDE
+     LEGAL SERVICES. DISTRIBUTION OF THIS DOCUMENT DOES NOT CREATE AN
+     ATTORNEY-CLIENT RELATIONSHIP. CREATIVE COMMONS PROVIDES THIS
+     INFORMATION ON AN "AS-IS" BASIS. CREATIVE COMMONS MAKES NO WARRANTIES
+     REGARDING THE USE OF THIS DOCUMENT OR THE INFORMATION OR WORKS
+     PROVIDED HEREUNDER, AND DISCLAIMS LIABILITY FOR DAMAGES RESULTING FROM
+     THE USE OF THIS DOCUMENT OR THE INFORMATION OR WORKS PROVIDED
+     HEREUNDER.
+ .
+ Statement of Purpose
+ .
+ The laws of most jurisdictions throughout the world automatically confer
+ exclusive Copyright and Related Rights (defined below) upon the creator
+ and subsequent owner(s) (each and all, an "owner") of an original work of
+ authorship and/or a database (each, a "Work").
+ .
+ Certain owners wish to permanently relinquish those rights to a Work for
+ the purpose of contributing to a commons of creative, cultural and
+ scientific works ("Commons") that the public can reliably and without fear
+ of later claims of infringement build upon, modify, incorporate in other
+ works, reuse and redistribute as freely as possible in any form whatsoever
+ and for any purposes, including without limitation commercial purposes.
+ These owners may contribute to the Commons to promote the ideal of a free
+ culture and the further production of creative, cultural and scientific
+ works, or to gain reputation or greater distribution for their Work in
+ part through the use and efforts of others.
+ .
+ For these and/or other purposes and motivations, and without any
+ expectation of additional consideration or compensation, the person
+ associating CC0 with a Work (the "Affirmer"), to the extent that he or she
+ is an owner of Copyright and Related Rights in the Work, voluntarily
+ elects to apply CC0 to the Work and publicly distribute the Work under its
+ terms, with knowledge of his or her Copyright and Related Rights in the
+ Work and the meaning and intended legal effect of CC0 on those rights.
+ .
+ 1. Copyright and Related Rights. A Work made available under CC0 may be
+ protected by copyright and related or neighboring rights ("Copyright and
+ Related Rights"). Copyright and Related Rights include, but are not
+ limited to, the following:
+ .
+   i. the right to reproduce, adapt, distribute, perform, display,
+      communicate, and translate a Work;
+  ii. moral rights retained by the original author(s) and/or performer(s);
+ iii. publicity and privacy rights pertaining to a person's image or
+      likeness depicted in a Work;
+  iv. rights protecting against unfair competition in regards to a Work,
+      subject to the limitations in paragraph 4(a), below;
+   v. rights protecting the extraction, dissemination, use and reuse of data
+      in a Work;
+  vi. database rights (such as those arising under Directive 96/9/EC of the
+      European Parliament and of the Council of 11 March 1996 on the legal
+      protection of databases, and under any national implementation
+      thereof, including any amended or successor version of such
+      directive); and
+ vii. other similar, equivalent or corresponding rights throughout the
+      world based on applicable law or treaty, and any national
+      implementations thereof.
+ .
+ 2. Waiver. To the greatest extent permitted by, but not in contravention
+ of, applicable law, Affirmer hereby overtly, fully, permanently,
+ irrevocably and unconditionally waives, abandons, and surrenders all of
+ Affirmer's Copyright and Related Rights and associated claims and causes
+ of action, whether now known or unknown (including existing as well as
+ future claims and causes of action), in the Work (i) in all territories
+ worldwide, (ii) for the maximum duration provided by applicable law or
+ treaty (including future time extensions), (iii) in any current or future
+ medium and for any number of copies, and (iv) for any purpose whatsoever,
+ including without limitation commercial, advertising or promotional
+ purposes (the "Waiver"). Affirmer makes the Waiver for the benefit of each
+ member of the public at large and to the detriment of Affirmer's heirs and
+ successors, fully intending that such Waiver shall not be subject to
+ revocation, rescission, cancellation, termination, or any other legal or
+ equitable action to disrupt the quiet enjoyment of the Work by the public
+ as contemplated by Affirmer's express Statement of Purpose.
+ .
+ 3. Public License Fallback. Should any part of the Waiver for any reason
+ be judged legally invalid or ineffective under applicable law, then the
+ Waiver shall be preserved to the maximum extent permitted taking into
+ account Affirmer's express Statement of Purpose. In addition, to the
+ extent the Waiver is so judged Affirmer hereby grants to each affected
+ person a royalty-free, non transferable, non sublicensable, non exclusive,
+ irrevocable and unconditional license to exercise Affirmer's Copyright and
+ Related Rights in the Work (i) in all territories worldwide, (ii) for the
+ maximum duration provided by applicable law or treaty (including future
+ time extensions), (iii) in any current or future medium and for any number
+ of copies, and (iv) for any purpose whatsoever, including without
+ limitation commercial, advertising or promotional purposes (the
+ "License"). The License shall be deemed effective as of the date CC0 was
+ applied by Affirmer to the Work. Should any part of the License for any
+ reason be judged legally invalid or ineffective under applicable law, such
+ partial invalidity or ineffectiveness shall not invalidate the remainder
+ of the License, and in such case Affirmer hereby affirms that he or she
+ will not (i) exercise any of his or her remaining Copyright and Related
+ Rights in the Work or (ii) assert any associated claims and causes of
+ action with respect to the Work, in either case contrary to Affirmer's
+ express Statement of Purpose.
+ .
+ 4. Limitations and Disclaimers.
+ .
+  a. No trademark or patent rights held by Affirmer are waived, abandoned,
+     surrendered, licensed or otherwise affected by this document.
+  b. Affirmer offers the Work as-is and makes no representations or
+     warranties of any kind concerning the Work, express, implied,
+     statutory or otherwise, including without limitation warranties of
+     title, merchantability, fitness for a particular purpose, non
+     infringement, or the absence of latent or other defects, accuracy, or
+     the present or absence of errors, whether or not discoverable, all to
+     the greatest extent permissible under applicable law.
+  c. Affirmer disclaims responsibility for clearing rights of other persons
+     that may apply to the Work or any use thereof, including without
+     limitation any person's Copyright and Related Rights in the Work.
+     Further, Affirmer disclaims responsibility for obtaining any necessary
+     consents, permissions or other rights required for any use of the
+     Work.
+  d. Affirmer understands and acknowledges that Creative Commons is not a
+     party to this document and has no duty or obligation with respect to
+     this CC0 or use of the Work.
+
+License: Expat
+ Permission is hereby granted, free of charge, to any person obtaining a
+ copy of this software and associated documentation files (the
+ "Software"), to deal in the Software without restriction, including
+ without limitation the rights to use, copy, modify, merge, publish,
+ distribute, sublicense, and/or sell copies of the Software, and to permit
+ persons to whom the Software is furnished to do so, subject to the
+ following conditions:
+ .
+ The above copyright notice and this permission notice shall be included
+ in all copies or substantial portions of the Software.
+ .
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+ OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+ MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+ IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+ CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+License: GPL-3
+ This library is free software; you can redistribute it and/or
+ modify it under the terms of the GNU General Public
+ License Version 3.0 as published by the Free Software Foundation.
+ .
+ This library is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ Lesser General Public License for more details.
+ .
  On Debian systems, the complete text of the GNU General
  Public License version 3 can be found in `/usr/share/common-licenses/GPL-3'.
+
+License: LGPL-3
+ This package is free software; you can redistribute it and/or
+ modify it under the terms of the GNU Lesser General Public
+ License as published by the Free Software Foundation, version 3 of
+ the License.
+ .
+ This package is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ Lesser General Public License for more details.
+ .
+ You should have received a copy of the GNU General Public License
+ along with this program. If not, see <http://www.gnu.org/licenses/>.
+ .
+ On Debian systems, the complete text of the GNU Lesser General
+ Public License can be found in /usr/share/common-licenses/LGPL-3.
+
+License: LGPL-3+
+ This package is free software; you can redistribute it and/or
+ modify it under the terms of the GNU Lesser General Public
+ License as published by the Free Software Foundation, version 3 of
+ the License, or (at your option) any later version.
+ .
+ This package is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ Lesser General Public License for more details.
+ .
+ You should have received a copy of the GNU General Public License
+ along with this program. If not, see <http://www.gnu.org/licenses/>.
+ .
+ On Debian systems, the complete text of the GNU Lesser General
+ Public License can be found in /usr/share/common-licenses/LGPL-3.

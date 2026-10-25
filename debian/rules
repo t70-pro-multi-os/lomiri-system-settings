@@ -1,72 +1,72 @@
 #!/usr/bin/make -f
 # -*- makefile -*-
 
-# Uncomment this to turn on verbose mode.
-export DH_VERBOSE=1
-export QT_SELECT=qt5
+export DEB_BUILD_MAINT_OPTIONS = hardening=+all
 
-DEB_HOST_ARCH := $(shell dpkg-architecture -qDEB_HOST_ARCH)
-# Skip tests on the archs they are known to be broken with current configuration
-# Ref.: https://bugs.launchpad.net/ubuntu/+source/qtdeclarative-opensource-src/+bug/1606927
-testskip_architectures := powerpc
+SOURCE_FORMAT = $(shell dpkg-source --print-format . | tr -d '3.0() ')
 
-include /usr/share/dpkg/buildflags.mk
-include /usr/share/dpkg/architecture.mk
+# Debian
+CONFIGURE_FLAGS = -DENABLE_UBUNTU_ACCOUNTSSERVICE=OFF
+CONFIGURE_FLAGS += -DDISTRIBUTOR_LOGO="/usr/share/icons/vendor/scalable/emblems/emblem-vendor.svg"
+CONFIGURE_FLAGS += -DDARK_MODE_DISTRIBUTOR_LOGO="/usr/share/icons/vendor/scalable/emblems/emblem-vendor.svg"
+FONT_PACKAGE = fonts-noto-core
+LOGO_PACKAGE = desktop-base
+PRINTING_PACKAGES = "cups, lomiri-printing-app"
 
-ifneq ($(DEB_BUILD_GNU_TYPE),$(DEB_HOST_GNU_TYPE))
-export DEB_BUILD_PROFILES := cross
+ifeq ($(shell dpkg-vendor --query vendor),Ubuntu)
+	CONFIGURE_FLAGS = -DENABLE_UBUNTU_ACCOUNTSSERVICE=ON
+ifneq ($(SOURCE_FORMAT), quilt)
+# Ubuntu Touch
+	CONFIGURE_FLAGS += -DDISTRIBUTOR_LOGO="/usr/share/ubuntutouch-artwork/ubuntu_touch_logo_light.svg"
+	CONFIGURE_FLAGS += -DDARK_MODE_DISTRIBUTOR_LOGO="/usr/share/ubuntutouch-artwork/ubuntu_touch_logo_dark.svg"
+	FONT_PACKAGE = fonts-ubuntu
+	LOGO_PACKAGE = "ubuntutouch-artwork"
+	PRINTING_PACKAGES = "qml-module-snapd2"
+else
+# Ubuntu that isn't Ubuntu Touch
+	CONFIGURE_FLAGS += -DDISTRIBUTOR_LOGO="/usr/share/pixmaps/ubuntu-logo-text.svg"
+	CONFIGURE_FLAGS += -DDARK_MODE_DISTRIBUTOR_LOGO="/usr/share/pixmaps/ubuntu-logo-text-dark.svg"
+	FONT_PACKAGE = fonts-noto-core
+	LOGO_PACKAGE = "base-files (>= 13ubuntu2)"
+	PRINTING_PACKAGES = "cups, lomiri-printing-app"
+endif
 endif
 
-CONFIGURE_FLAGS := -DENABLE_LIBDEVICEINFO=ON
-
-ifeq ($(shell dpkg-vendor --derives-from Ubuntu && echo yes),yes)
-	CONFIGURE_FLAGS += -DENABLE_UBUNTU_ACCOUNTSSERVICE=ON
+# Ubuntu 24.04 LTS
+DISTRO=$(shell lsb_release -sc)
+ifeq ($(DISTRO),noble)
+	CONFIGURE_FLAGS += -DDISTRIBUTOR_LOGO="/usr/share/pixmaps/ubuntu-logo-text.png"
+	CONFIGURE_FLAGS += -DDARK_MODE_DISTRIBUTOR_LOGO="/usr/share/pixmaps/ubuntu-logo-text-dark.png"
 endif
 
-ifneq (,$(findstring nocheck,$(DEB_BUILD_OPTIONS)))
-export CONFIGURE_FLAGS += -DENABLE_TESTS=OFF
-endif
-
-export HOME=$(CURDIR)/debian/build
+%:
+	dh $@
 
 override_dh_auto_configure:
 	dh_auto_configure -- \
+		-DENABLE_LIBDEVICEINFO=ON \
+		-DENABLE_TESTS=$(if $(filter nocheck,$(DEB_BUILD_OPTIONS)),OFF,ON) \
 		-DLOMIRI_KEYBOARD_PLUGIN_PATH="/usr/lib/$(DEB_HOST_MULTIARCH)/lomiri-keyboard/plugins" \
-		-DDISTRIBUTOR_LOGO="/usr/share/ubuntutouch-artwork/ubuntu_touch_logo_light.svg" \
-		-DDARK_MODE_DISTRIBUTOR_LOGO="/usr/share/ubuntutouch-artwork/ubuntu_touch_logo_dark.svg" \
 		$(CONFIGURE_FLAGS)
 
-override_dh_auto_clean:
-	dh_auto_clean
-	rm -rf $(BUILDHOME)
-
-override_dh_auto_test:
-	mkdir -p $(HOME)
-ifeq (,$(filter nocheck,$(DEB_BUILD_OPTIONS)))
-ifneq (,$(filter $(DEB_HOST_ARCH),$(testskip_architectures)))
-	-dh_auto_test
-else
-	dh_auto_test
-endif
-endif
-
 override_dh_makeshlibs:
-	dh_makeshlibs -Xusr/lib/$(DEB_HOST_MULTIARCH)/ubuntu-system-settings
+	dh_makeshlibs -Xusr/lib/$(DEB_HOST_MULTIARCH)/lomiri-system-settings
 
-override_dh_missing:
-	dh_missing --fail-missing
-
+# Debian's logo is in base-files, while Ubuntu's is in base-files
+override_dh_gencontrol:
 ifeq ($(shell dpkg-vendor --derives-from Ubuntu && echo yes),yes)
-SUBST_VAR := "-Vaccountsservice-ubuntu-schemas=accountsservice-ubuntu-schemas (>= 0.0.7)"
+	dh_gencontrol -- \
+		-Vaccountsservice-ubuntu-schemas='accountsservice-ubuntu-schemas (>= 0.0.7)' \
+		-Vfont:Depends=$(FONT_PACKAGE) \
+		-Vlogo:Depends=$(LOGO_PACKAGE)  \
+		-Vprinting:Depends=$(PRINTING_PACKAGES)
 else
-SUBST_VAR := -Vaccountsservice-ubuntu-schemas=
+	dh_gencontrol -- \
+		-Vaccountsservice-ubuntu-schemas= \
+		-Vfont:Depends=$(FONT_PACKAGE) \
+		-Vlogo:Depends=$(LOGO_PACKAGE) \
+		-Vprinting:Depends=$(PRINTING_PACKAGES)
 endif
 
-override_dh_gencontrol:
-	dh_gencontrol -- $(SUBST_VAR)
-
-# Add migrations add-on when build on Ubuntu where the original name is available.
-DH_MIGRATIONS = $(shell dpkg-vendor --derives-from Ubuntu && echo "--with migrations")
-
-%:
-	dh $@ $(DH_MIGRATIONS)
+get-orig-source:
+	uscan --noconf --force-download --rename --download-current-version --destdir=..
