@@ -9,8 +9,8 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-24 18:25+0000\n"
-"PO-Revision-Date: 2026-06-22 19:01+0000\n"
-"Last-Translator: Serhii Horichenko <serhii@horichenko.com>\n"
+"PO-Revision-Date: 2026-10-30 15:08+0000\n"
+"Last-Translator: Serhii H <serhii@horichenko.com>\n"
 "Language-Team: Ukrainian <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings/uk/>\n"
 "Language: uk\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.7.dev0\n"
+"X-Generator: Weblate 2026.11.dev0\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:42+0000\n"
 
 #: lomiri-system-settings.desktop.in:2 src/main.cpp:59
@@ -592,7 +592,7 @@ msgstr "Від’єднуємося…"
 
 #: plugins/bluetooth/DevicePage.qml:40 plugins/bluetooth/PageComponent.qml:336
 msgid "Disconnected"
-msgstr "Від’єднано"
+msgstr "Роз’єднано"
 
 #: plugins/bluetooth/DevicePage.qml:41 plugins/wifi/Common.qml:96
 msgid "Unknown"
