@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-24 18:25+0000\n"
-"PO-Revision-Date: 2026-10-22 21:58+0000\n"
+"PO-Revision-Date: 2026-11-02 15:51+0000\n"
 "Last-Translator: Alagirisamy Rengaraj "
 "<ahalyachinnasamy1967@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -1513,7 +1513,7 @@ msgstr "கண்டுபிடிக்கப்பட்ட அச்சு�
 
 #: plugins/printing/PageComponent.qml:169
 msgid "Delete"
-msgstr "நீக்குக"
+msgstr "நீக்கவும்"
 
 #: plugins/printing/PageComponent.qml:182
 #: plugins/printing/printer-sub-pages/Policies.qml:50
