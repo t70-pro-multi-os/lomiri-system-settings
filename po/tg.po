@@ -8,9 +8,8 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-24 18:25+0000\n"
-"PO-Revision-Date: 2026-11-02 15:51+0000\n"
-"Last-Translator: Khmelyauskas “JasonWalt Baba” Alexander "
-"<khmelyauskasalexander@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-11-06 02:31+0000\n"
+"Last-Translator: Daniel Frost <danfro@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Tajik <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings/tg/>\n"
 "Language: tg\n"
@@ -18,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.11.dev0\n"
+"X-Generator: Weblate 2026.11.2.dev0\n"
 
 #: lomiri-system-settings.desktop.in:2 src/main.cpp:59
 #: src/qml/MainWindow.qml:165
@@ -274,8 +273,9 @@ msgstr ""
 #: plugins/security-privacy/SimPin.qml:178
 #: plugins/security-privacy/SimPin.qml:317 plugins/time-date/TimePicker.qml:76
 #: plugins/wifi/CertDialog.qml:65 plugins/wifi/OtherNetwork.qml:915
+#, fuzzy
 msgid "Cancel"
-msgstr "Бекор кардан"
+msgstr "Cancel"
 
 #: plugins/background/Components/AddRemove.qml:54
 #: plugins/background/Components/AddRemove.qml:69
@@ -365,7 +365,7 @@ msgstr ""
 #: plugins/brightness/WifiDisplaysAlert.qml:38
 #: plugins/vpn/PageComponent.qml:123
 msgid "OK"
-msgstr "ДУРУСТ"
+msgstr ""
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
 #: plugins/battery/PageComponent.qml:35 plugin-strings.generated.js:60
@@ -424,7 +424,7 @@ msgstr ""
 
 #: plugins/battery/PageComponent.qml:274
 msgid "Fully charged"
-msgstr "Пурра пур шудааст"
+msgstr ""
 
 #: plugins/battery/PageComponent.qml:301
 msgid "Show battery percentage in indicator"
@@ -561,7 +561,7 @@ msgstr ""
 #: plugins/brightness/WifiDisplays.qml:184 plugins/wifi/AccessPoint.qml:51
 #: plugins/wifi/StandardMenuItem.qml:31
 msgid "Connected"
-msgstr "Пайваст"
+msgstr ""
 
 #: plugins/bluetooth/DevicePage.qml:38 plugins/bluetooth/PageComponent.qml:304
 msgid "Connecting…"
@@ -577,7 +577,7 @@ msgstr ""
 
 #: plugins/bluetooth/DevicePage.qml:41 plugins/wifi/Common.qml:96
 msgid "Unknown"
-msgstr "Номаълум"
+msgstr ""
 
 #: plugins/bluetooth/DevicePage.qml:47
 msgid "Computer"
@@ -891,7 +891,7 @@ msgstr ""
 #: plugins/hotspot/HotspotSetup.qml:197 plugins/wifi/NetworkDetails.qml:87
 #: plugins/wifi/NetworkDetailsBrief.qml:76 plugins/wifi/OtherNetwork.qml:847
 msgid "Show password"
-msgstr "Нишон додани парол"
+msgstr ""
 
 #: plugins/hotspot/HotspotSetup.qml:219
 msgid "Starting the hotspot will turn on Wi-Fi."
@@ -949,7 +949,7 @@ msgstr ""
 #: plugins/printing/AddPrinterDetails.qml:44
 #: plugins/security-privacy/PincodePrompts.qml:22
 msgid "Back"
-msgstr "Бозгашт"
+msgstr ""
 
 #: plugins/language/DisplayLanguage.qml:66
 msgid "Confirm"
@@ -1896,7 +1896,7 @@ msgstr ""
 
 #: plugins/security-privacy/LockSecurity.qml:208
 msgid "Choose passcode"
-msgstr "Рамзро интихоб кунед"
+msgstr ""
 
 #: plugins/security-privacy/LockSecurity.qml:210
 msgid "Choose passphrase"
@@ -1904,7 +1904,7 @@ msgstr ""
 
 #: plugins/security-privacy/LockSecurity.qml:268
 msgid "Confirm passcode"
-msgstr "Рамзро тасдиқ кунед"
+msgstr ""
 
 #: plugins/security-privacy/LockSecurity.qml:270
 msgid "Confirm passphrase"
@@ -2015,11 +2015,11 @@ msgstr ""
 
 #: plugins/security-privacy/PhoneLocking.qml:71
 msgid "Passcode"
-msgstr "Рамз"
+msgstr ""
 
 #: plugins/security-privacy/PhoneLocking.qml:72
 msgid "Passphrase"
-msgstr "Ибораи рамзӣ"
+msgstr ""
 
 #: plugins/security-privacy/PhoneLocking.qml:92
 msgid "Fingerprint"
@@ -2123,7 +2123,7 @@ msgstr ""
 
 #: plugins/security-privacy/SimPin.qml:333
 msgid "Unlock"
-msgstr "Кушодан"
+msgstr ""
 
 #: plugins/security-privacy/SimPin.qml:333
 msgid "Lock"
@@ -2705,6 +2705,7 @@ msgid "Identity"
 msgstr ""
 
 #: plugins/wifi/OtherNetwork.qml:779
+#, fuzzy
 msgid "Username"
 msgstr "Номи корбар"
 
