@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-24 18:25+0000\n"
-"PO-Revision-Date: 2026-11-09 20:55+0000\n"
-"Last-Translator: Grzegorz Szymaszek <gs@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-11-12 10:19+0000\n"
+"Last-Translator: Grzegorz Szymaszek <gszymaszek@short.pl>\n"
 "Language-Team: Polish <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings/pl/>\n"
 "Language: pl\n"
@@ -33,7 +33,7 @@ msgstr "Preferencje;Ustawienia;"
 #: lib/LomiriSystemSettingsPrivate/systemimage.cpp:231
 msgid "Can't cancel current request (can't contact service)"
 msgstr ""
-"Nie można anulować bieżącego żądania (nie można skontaktować się z serwerem)"
+"Nie można anulować bieżącego żądania (nie można skontaktować się z usługą)"
 
 #: lib/LomiriSystemSettingsPrivate/systemimage.cpp:244
 msgid "Can't pause current request (can't contact service)"
@@ -1018,39 +1018,39 @@ msgstr "Klawiatura zewnętrzna"
 
 #: plugins/language/PageComponent.qml:191
 msgid "Ambiance"
-msgstr "Ambiance"
+msgstr "Atmosfera"
 
 #: plugins/language/PageComponent.qml:192
 msgid "Suru Dark"
-msgstr "Suru Dark"
+msgstr "Ciemny Suru"
 
 #: plugins/language/PageComponent.qml:193
 msgid "Suru Black"
-msgstr "Suru Black"
+msgstr "Czarny Suru"
 
 #: plugins/language/PageComponent.qml:194
 msgid "Just White"
-msgstr "Biały"
+msgstr "Po prostu biały"
 
 #: plugins/language/PageComponent.qml:195
 msgid "Just Black"
-msgstr "Czarny"
+msgstr "Po prostu czarny"
 
 #: plugins/language/PageComponent.qml:196
 msgid "Just Grey"
-msgstr "Szary"
+msgstr "Po prostu szary"
 
 #: plugins/language/PageComponent.qml:197
 msgid "Bordered White"
-msgstr "Biały z obramowaniem"
+msgstr "Biały z obramowaniem"
 
 #: plugins/language/PageComponent.qml:198
 msgid "Bordered Black"
-msgstr "Czarny z obramowaniem"
+msgstr "Czarny z obramowaniem"
 
 #: plugins/language/PageComponent.qml:199
 msgid "Bordered Grey"
-msgstr "Szary z obramowaniem"
+msgstr "Szary z obramowaniem"
 
 #: plugins/language/PageComponent.qml:202
 msgid "On-screen keyboard theme"
@@ -1375,7 +1375,7 @@ msgstr "Aplikacje, które komunikują się z dźwiękiem:"
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:30
 msgid "Vibration"
-msgstr "Wibracje"
+msgstr "Wibracja"
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:50
 msgid "When in Silent mode:"
@@ -2242,7 +2242,7 @@ msgstr "Wpisywanie niepoprawnego kodu PIN może zablokować na stałe kartę SIM
 
 #: plugins/security-privacy/here-terms.qml:24
 msgid "Nokia HERE"
-msgstr "Nokia HERE"
+msgstr "Nokia Here"
 
 #: plugins/security-privacy/securityprivacy.cpp:367
 msgid "Incorrect passcode. Try again."
@@ -2751,7 +2751,7 @@ msgstr "Plik PAC"
 
 #: plugins/wifi/OtherNetwork.qml:697
 msgid "Pac provisioning"
-msgstr "Dostarczanie PAC"
+msgstr "Dostarczanie PAC‑a"
 
 #: plugins/wifi/OtherNetwork.qml:711
 msgid "Disabled"
@@ -2879,7 +2879,7 @@ msgstr "Numer"
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:16
 msgid "imei"
-msgstr "IMEI"
+msgstr "imei"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:18
@@ -2897,7 +2897,7 @@ msgstr "Adres"
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:22
 msgid "mac"
-msgstr "MAC"
+msgstr "mac"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:24
@@ -3225,7 +3225,7 @@ msgstr "Słowa"
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #: plugin-strings.generated.js:168
 msgid "vibration"
-msgstr "Wibracje"
+msgstr "wibracja"
 
 #. TRANSLATORS: This is a keyword or name for the launcher plugin which is used while searching
 #: plugin-strings.generated.js:172
@@ -3451,12 +3451,12 @@ msgstr "prywatność"
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:282
 msgid "sim"
-msgstr "SIM"
+msgstr "sim"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:284
 msgid "pin"
-msgstr "PIN"
+msgstr "pin"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:286
@@ -3506,7 +3506,7 @@ msgstr "Dźwięk dzwonka"
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
 #: plugin-strings.generated.js:306
 msgid "vibrate"
-msgstr "Wibracje"
+msgstr "wibruj"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
 #: plugin-strings.generated.js:308
