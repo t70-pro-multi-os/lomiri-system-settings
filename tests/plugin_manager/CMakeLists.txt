@@ -20,11 +20,12 @@ target_include_directories(tst_plugins PRIVATE
     ${GLIB_INCLUDE_DIRS}
 )
 target_compile_definitions(tst_plugins PRIVATE
-    MANIFEST_DIR="data"
     PLUGIN_MODULE_DIR="${CMAKE_CURRENT_BINARY_DIR}"
-    QML_DIR="${CMAKE_CURRENT_BINARY_DIR}")
+    QML_DIR="${CMAKE_CURRENT_BINARY_DIR}"
+    PLUGIN_MANIFEST_DIR="${CMAKE_CURRENT_SOURCE_DIR}/data"
+)
 target_link_libraries(tst_plugins Qt::Core Qt::Qml Qt::Test LomiriSystemSettings ${GLIB_LDFLAGS})
 add_test(tst_plugins tst_plugins)
 set_tests_properties(tst_plugins PROPERTIES ENVIRONMENT
-    "QT_QPA_PLATFORM=minimal;XDG_DATA_DIRS=${CMAKE_CURRENT_SOURCE_DIR}"
+    "QT_QPA_PLATFORM=minimal"
 )

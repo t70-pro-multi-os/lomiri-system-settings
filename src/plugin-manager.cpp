@@ -28,12 +28,9 @@
 #include <QProcessEnvironment>
 #include <QQmlContext>
 #include <QQmlEngine>
-#include <QStandardPaths>
 #include <QStringList>
 
 using namespace LomiriSystemSettings;
-
-static const QLatin1String baseDir{MANIFEST_DIR};
 
 namespace LomiriSystemSettings {
 
@@ -82,16 +79,16 @@ void PluginManagerPrivate::reload()
     Q_Q(PluginManager);
     clear();
 
-    /* Create a list of search paths (e.g. /usr/share, /usr/local/share) and
-     * append the baseDir. The reason for not using locateAll is that locateAll
-     * does not seem to work with a dir and file pattern, which means it will
-     * look for all .settings files, not just those in well-known locations. */
-    QStandardPaths::StandardLocation loc = QStandardPaths::GenericDataLocation;
+    const QString pluginManifestDir(QStringLiteral(PLUGIN_MANIFEST_DIR));
+
+    Q_ASSERT_X(!pluginManifestDir.isEmpty(),
+               __PRETTY_FUNCTION__,
+               "Plugin manifest directory has not been specified");
+
     QFileInfoList searchPaths;
-    Q_FOREACH(const QString &path, QStandardPaths::standardLocations(loc)) {
-        QDir dir(QStringLiteral("%1/%2").arg(path, baseDir), "*.settings");
-        searchPaths.append(dir.entryInfoList());
-    }
+
+    const QDir dir(pluginManifestDir, "*.settings");
+    searchPaths.append(dir.entryInfoList());
 
     /* Use an environment variable LSS_SHOW_ALL_UI to show unfinished / beta /
      * deferred components or panels */
@@ -110,6 +107,12 @@ void PluginManagerPrivate::reload()
         Plugin *plugin = new Plugin(fileInfo);
         QQmlEngine::setContextForObject(plugin, ctx);
         QMap<QString, Plugin*> &pluginList = m_plugins[plugin->category()];
+
+        Q_ASSERT_X(!pluginList.contains(fileInfo.baseName()),
+                   __PRETTY_FUNCTION__,
+                   QStringLiteral("Trying to load plugin '%1' but a plugin with the same name ('%2') has already been loaded")
+                       .arg(fileInfo.absoluteFilePath(), plugin->baseName()).toUtf8());
+
         if (showAll || !plugin->hideByDefault())
             pluginList.insert(fileInfo.baseName(), plugin);
     }

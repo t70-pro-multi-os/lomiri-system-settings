@@ -22,10 +22,10 @@
 #include "debug.h"
 
 #include <glib.h>
+#include <QDir>
 #include <QStandardPaths>
 #include <QUrlQuery>
 #include <QUrlQuery>
-
 
 typedef QPair<QString,QString> StringPair;
 
@@ -99,11 +99,10 @@ QString Utilities::mapUrl(const QString &source)
  */
 QString Utilities::getDestinationUrl(const QString &source)
 {
-    QString mapFile = QStandardPaths::locate(
-        QStandardPaths::GenericDataLocation,
-        QStringLiteral("%1/%2").arg(MANIFEST_DIR, "url-map.ini")
-    );
-    if (Q_UNLIKELY(mapFile.isEmpty())) {
+    const QDir mdir(QStringLiteral(PLUGIN_MANIFEST_DIR));
+    const QString mapFile = mdir.filePath(QStringLiteral("url-map.ini"));
+
+    if (!QFileInfo::exists(mapFile)) {
         qWarning() << "could not locate map file";
         return source;
     }
