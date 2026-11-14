@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-24 18:25+0000\n"
-"PO-Revision-Date: 2026-11-14 08:11+0000\n"
+"PO-Revision-Date: 2026-11-14 19:51+0000\n"
 "Last-Translator: Nikolai Sinyov "
 "<sprainbrains@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -2347,7 +2347,7 @@ msgstr "Пользовательский звук сообщения"
 
 #: plugins/sound/SoundSelector.qml:189
 msgid "Use the \"+\" button to import new sound"
-msgstr ""
+msgstr "Используйте кнопку «+» для импорта нового звука"
 
 #: plugins/sound/SoundSelector.qml:294
 msgid "Choose from"
@@ -2382,7 +2382,7 @@ msgstr "Нет подходящих результатов"
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
 #: plugins/time-date/PageComponent.qml:32 plugin-strings.generated.js:316
 msgid "Date & Time"
-msgstr ""
+msgstr "Дата и Время"
 
 #: plugins/time-date/PageComponent.qml:71
 msgid "Set the time and date:"
@@ -2393,29 +2393,24 @@ msgid "Time zone:"
 msgstr "Часовой пояс:"
 
 #: plugins/time-date/PageComponent.qml:143
-#, fuzzy
-#| msgid "Show battery percentage in indicator"
 msgid "Show in indicator:"
-msgstr "Показывать процент заряда в индикаторе"
+msgstr "Показывать в индикаторе:"
 
 #: plugins/time-date/PageComponent.qml:149
-#, fuzzy
 msgid "Calendar"
 msgstr "Календарь"
 
 #: plugins/time-date/PageComponent.qml:164
-#, fuzzy
 msgid "Show week numbers"
 msgstr "Показать номера недели"
 
 #: plugins/time-date/PageComponent.qml:181
-#, fuzzy
 msgid "Events"
 msgstr "События"
 
 #: plugins/time-date/PageComponent.qml:196
 msgid "Include alarms"
-msgstr ""
+msgstr "Показывать будильники"
 
 #: plugins/time-date/TimePicker.qml:26
 msgid "Set time & date"
@@ -2432,29 +2427,23 @@ msgstr "Дата"
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugins/usb/PageComponent.qml:10 plugin-strings.generated.js:326
 msgid "USB"
-msgstr ""
+msgstr "USB"
 
 #: plugins/usb/PageComponent.qml:30
-#, fuzzy
-#| msgid "Used for:"
 msgid "Use USB for:"
-msgstr "Используется:"
+msgstr "Использовать USB для:"
 
 #: plugins/usb/PageComponent.qml:34
-#, fuzzy
-#| msgid "Charging now"
 msgid "Charging only"
-msgstr "Заряжается"
+msgstr "Только зарядка"
 
 #: plugins/usb/PageComponent.qml:35
 msgid "File transfer"
-msgstr ""
+msgstr "Передача файлов"
 
 #: plugins/usb/PageComponent.qml:36
-#, fuzzy
-#| msgid "tethering"
 msgid "USB tethering"
-msgstr "раздача"
+msgstr "Раздача по USB"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugins/vpn/PageComponent.qml:31 plugin-strings.generated.js:340
