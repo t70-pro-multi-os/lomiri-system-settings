@@ -8,8 +8,9 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-24 18:25+0000\n"
-"PO-Revision-Date: 2026-08-22 15:23+0000\n"
-"Last-Translator: \"Roker2 (Dmitry Minko)\" <dimaminko2000@gmail.com>\n"
+"PO-Revision-Date: 2026-11-14 08:11+0000\n"
+"Last-Translator: Nikolai Sinyov "
+"<sprainbrains@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings/ru/>\n"
 "Language: ru\n"
@@ -18,7 +19,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.9.dev0\n"
+"X-Generator: Weblate 2026.12.dev0\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 
 #: lomiri-system-settings.desktop.in:2 src/main.cpp:59
@@ -52,7 +53,7 @@ msgstr ""
 
 #: plugins/about/DevMode.qml:104
 msgid "Show Restart to Recovery in the power dialog"
-msgstr ""
+msgstr "Отображать пункт «Перезагрузка в режим восстановления» в меню питания"
 
 #: plugins/about/DevMode.qml:121
 msgid "You need a passcode or passphrase set to use Developer Mode."
@@ -78,7 +79,6 @@ msgid "Serial"
 msgstr "Серийный номер"
 
 #: plugins/about/PageComponent.qml:126
-#, fuzzy
 msgid "Press to show"
 msgstr "Нажмите, чтобы показать"
 
@@ -580,7 +580,7 @@ msgstr "Подтвердите ПИН-код"
 #: plugins/brightness/WifiDisplays.qml:184 plugins/wifi/AccessPoint.qml:51
 #: plugins/wifi/StandardMenuItem.qml:31
 msgid "Connected"
-msgstr "Подключено"
+msgstr "Подключён"
 
 #: plugins/bluetooth/DevicePage.qml:38 plugins/bluetooth/PageComponent.qml:304
 msgid "Connecting…"
@@ -592,7 +592,7 @@ msgstr "Отключение…"
 
 #: plugins/bluetooth/DevicePage.qml:40 plugins/bluetooth/PageComponent.qml:336
 msgid "Disconnected"
-msgstr "Отключено"
+msgstr "Отключён"
 
 #: plugins/bluetooth/DevicePage.qml:41 plugins/wifi/Common.qml:96
 msgid "Unknown"
@@ -736,16 +736,12 @@ msgid "Not discoverable"
 msgstr "Скрытый"
 
 #: plugins/bluetooth/PageComponent.qml:283
-#, fuzzy
-#| msgid "Connected devices:"
 msgid "Paired devices:"
 msgstr "Подключённые устройства:"
 
 #: plugins/bluetooth/PageComponent.qml:350
-#, fuzzy
-#| msgid "Connected devices:"
 msgid "Available devices:"
-msgstr "Подключённые устройства:"
+msgstr "Доступные устройства:"
 
 #: plugins/bluetooth/PageComponent.qml:360
 msgid "Searching…"
@@ -853,10 +849,8 @@ msgid "Example"
 msgstr "Пример"
 
 #: plugins/example/PageComponent.qml:37
-#, fuzzy
-#| msgid "Example"
 msgid "Example Text"
-msgstr "Пример"
+msgstr "Пример текста"
 
 #. TRANSLATORS: This is a keyword or name for the gestures plugin which is used while searching
 #: plugins/gestures/PageComponent.qml:29 plugin-strings.generated.js:132
@@ -890,11 +884,13 @@ msgstr ""
 
 #: plugins/gestures/PageComponent.qml:162
 msgid "Screenshot editor"
-msgstr ""
+msgstr "Редактор скриншотов"
 
 #: plugins/gestures/PageComponent.qml:181
 msgid "Allow editing screenshots when pressing Vol+ & Vol-."
 msgstr ""
+"Разрешить редактирование скриншотов при нажатии кнопок «Громкость +» и «"
+"Громкость –»."
 
 #: plugins/hotspot/HotspotSetup.qml:61
 msgid "Change Hotspot Setup"
@@ -1143,7 +1139,7 @@ msgstr "Рабочий стол и лаунчер"
 
 #: plugins/launcher/PageComponent.qml:67
 msgid "On desktop mode:"
-msgstr ""
+msgstr "В режиме рабочего стола:"
 
 #: plugins/launcher/PageComponent.qml:75
 msgid "Enable workspaces"
@@ -1168,14 +1164,12 @@ msgid "Icon size:"
 msgstr "Размер иконки:"
 
 #: plugins/launcher/PageComponent.qml:167
-#, fuzzy
-#| msgid "Edge drag areas width:"
 msgid "Side stage width:"
-msgstr "Ширина зоны перетягивания края:"
+msgstr "Ширина боковой области:"
 
 #: plugins/launcher/PageComponent.qml:227
 msgid "Indicator menu width:"
-msgstr ""
+msgstr "Ширина индикатора меню:"
 
 #: plugins/launcher/PageComponent.qml:284 plugins/reset/PageComponent.qml:76
 #: plugins/reset/ResetLauncherHome.qml:44
@@ -1405,7 +1399,7 @@ msgstr "Приложения уведомляющие вибрацией:"
 #: plugins/notifications/PageComponent.qml:91
 #: plugins/notifications/PageComponent.qml:181
 msgid "Apps:"
-msgstr ""
+msgstr "Приложения:"
 
 #: plugins/notifications/PageComponent.qml:113
 msgid ""
@@ -1733,7 +1727,7 @@ msgstr "Сетевые учётные записи…"
 #: plugins/security-privacy/Encryption.qml:33
 #: plugins/security-privacy/PageComponent.qml:161
 msgid "Encryption (Experimental)"
-msgstr ""
+msgstr "Шифрование (Экспериментально)"
 
 #: plugins/security-privacy/Encryption.qml:33
 #: plugins/security-privacy/Encryption.qml:98
