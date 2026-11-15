@@ -6,6 +6,11 @@ set(HELPER_SOURCES
     polkitlistener.cpp
     helper.cpp
 )
+
+if(DEVICEINFO_FOUND)
+    add_definitions(-DENABLE_DEVICEINFO)
+endif()
+
 add_executable(LomiriSecurityPrivacyHelper ${HELPER_SOURCES})
 
 target_include_directories(LomiriSecurityPrivacyHelper PRIVATE
