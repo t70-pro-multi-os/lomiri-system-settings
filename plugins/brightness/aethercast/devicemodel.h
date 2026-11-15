@@ -87,8 +87,6 @@ private:
 private Q_SLOTS:
     void slotInterfacesAdded(const QDBusObjectPath &objectPath, InterfaceList ifacesAndProps);
     void slotInterfacesRemoved(const QDBusObjectPath &objectPath, const QStringList &interfaces);
-    void slotAdapterPropertiesChanged(const QString &interface, const QVariantMap &changedProperties,
-                                      const QStringList &invalidatedProperties);
     void slotRemoveFinished(QDBusPendingCallWatcher *call);
     void slotPropertyChanged(const QString &key, const QDBusVariant &value);
     void slotDeviceChanged();
