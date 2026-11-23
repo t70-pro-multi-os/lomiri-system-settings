@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-24 18:25+0000\n"
-"PO-Revision-Date: 2026-11-12 10:19+0000\n"
+"PO-Revision-Date: 2026-11-23 20:49+0000\n"
 "Last-Translator: Grzegorz Szymaszek <gszymaszek@short.pl>\n"
 "Language-Team: Polish <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings/pl/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
 "|| n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.11.2.dev0\n"
+"X-Generator: Weblate 2026.12.dev0\n"
 "X-Launchpad-Export-Date: 2015-07-21 05:34+0000\n"
 
 #: lomiri-system-settings.desktop.in:2 src/main.cpp:59
@@ -436,7 +436,7 @@ msgstr "Ostatnie pełne naładowanie"
 
 #: plugins/battery/PageComponent.qml:274
 msgid "Fully charged"
-msgstr "W pełni naładowane"
+msgstr "W pełni naładowane"
 
 #: plugins/battery/PageComponent.qml:301
 msgid "Show battery percentage in indicator"
@@ -1974,7 +1974,7 @@ msgstr "Aktualne hasło"
 
 #: plugins/security-privacy/LockSecurity.qml:208
 msgid "Choose passcode"
-msgstr "Wprowadź kod"
+msgstr "Wybierz kod"
 
 #: plugins/security-privacy/LockSecurity.qml:210
 msgid "Choose passphrase"
