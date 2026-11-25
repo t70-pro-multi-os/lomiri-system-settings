@@ -44,8 +44,6 @@ Item {
             }
 
             color: theme.palette.normal.foregroundText
-            font.family: "Ubuntu"
-            fontSize: "medium"
             elide: Text.ElideRight
             textFormat: Text.PlainText
             width: parent.width - image.width - image.leftMargin - anchors.leftMargin

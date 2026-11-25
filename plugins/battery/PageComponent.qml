@@ -138,7 +138,8 @@ ItemPage {
                     ctx.lineWidth = units.dp(2)
 
                     var fontHeight = FontUtils.sizeToPixels("small")
-                    ctx.font="%1px Ubuntu".arg(fontHeight)
+                    var family = Qt.application.font.family || "sans-serif"
+                    ctx.font = '%1px "%2"'.arg(fontHeight).arg(family)
 
                     ctx.translate(0, 1)
 
