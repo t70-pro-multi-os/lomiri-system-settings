@@ -62,6 +62,14 @@ ItemPage {
         schema.id: "org.ayatana.indicator.power"
     }
 
+    // Stay awake while charging: the setting and the session service that
+    // keeps the screen on come with lomiri-system-settings-extras; without
+    // it the schema is missing and the switch hidden.
+    GSettings {
+        id: extrasSettings
+        schema.id: "com.lomiri.system-settings-extras"
+    }
+
     LomiriSecurityPrivacyPanel {
         id: securityPrivacy
     }
@@ -381,6 +389,18 @@ ItemPage {
                     Qt.resolvedUrl("SleepValues.qml"),{
                         title: text, lockOnSuspend: lockOnSuspend })
                 visible: !isSnap || showAllUI
+            }
+
+            SettingsListItems.Standard {
+                objectName: "stayAwakeWhileCharging"
+                text: i18n.dtr("lomiri-system-settings-extras", "Stay awake while charging")
+                visible: extrasSettings.schema.isValid
+                Switch {
+                    property bool serverChecked: extrasSettings.stayAwakeWhileCharging === true
+                    onServerCheckedChanged: checked = serverChecked
+                    Component.onCompleted: checked = serverChecked
+                    onTriggered: extrasSettings.stayAwakeWhileCharging = checked
+                }
             }
 
             QDBusActionGroup {

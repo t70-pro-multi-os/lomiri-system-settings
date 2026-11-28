@@ -40,14 +40,37 @@ ItemPage {
     property bool hereInstalled: securityPrivacy.hereLicensePath !== "" && termsModel.count > 0
     property bool useHere: hereInstalled && securityPrivacy.hereEnabled
 
-    onUseLocationChanged: {
+    /* Network location: nearby Wi-Fi access points and cell towers looked up
+       at BeaconDB, through lomiri-location-service's "report Wi-Fi and cell
+       ids" state (T70.System's LocationServices, from
+       lomiri-system-settings-extras). Offered where HERE was, when HERE is
+       not installed. */
+    property var networkLocation: null
+    property bool networkInstalled: !hereInstalled && networkLocation !== null
+                                    && networkLocation.available
+    property bool useNetwork: networkInstalled && networkLocation.networkLocation
+
+    function syncSelection() {
         var newIndex;
         if (useLocation) {
-            newIndex = useHere ? 1 : 0;
+            newIndex = (useHere || useNetwork) ? 1 : 0;
         } else {
             newIndex = detection.model.count - 1;
         }
         detection.selectedIndex = newIndex;
+    }
+
+    onUseLocationChanged: syncSelection()
+    onUseNetworkChanged: syncSelection()
+    onNetworkInstalledChanged: optionsModel.createModel()
+
+    Component.onCompleted: {
+        try {
+            networkLocation = Qt.createQmlObject(
+                "import T70.System 1.0; LocationServices {}", locationPage, "NetworkLocation");
+        } catch (e) {
+            networkLocation = null;
+        }
     }
 
     onCanLocateChanged: {
@@ -107,13 +130,17 @@ ItemPage {
                         // turns OFF location detection
                         locationActionGroup.enabled.activate();
                     }
-                    if ( (key === 'gps' || key === 'here') && !usingLocation) {
+                    if ( (key === 'gps' || key === 'here' || key === 'network') && !usingLocation) {
                         // turns ON location detection
                         locationActionGroup.enabled.activate();
                     }
                     if (locationPage.hereInstalled) {
                         // toggles whether HERE is enabled
                         securityPrivacy.hereEnabled = key === 'here';
+                    }
+                    if (locationPage.networkInstalled && key !== 'none') {
+                        // toggles network location
+                        locationPage.networkLocation.setNetworkLocation(key === 'network');
                     }
                 }
                 property bool allow: selectedIndex !== (model.count - 1)
@@ -124,8 +151,8 @@ ItemPage {
                 selectedIndex: {
                     if (model.count === 0) return 0; // re-creating
                     if (useNone) return model.count - 1;
-                    if (useLocation && !useHere) return 0;
-                    if (useHere && useLocation) return 1;
+                    if (useLocation && (useHere || useNetwork)) return 1;
+                    return 0;
                 }
                 onDelegateClicked: function(index) {
                     activate(model.get(index).key);
@@ -171,7 +198,7 @@ ItemPage {
 
                     if (canLocate) {
                         optionsModel.append({
-                            name: hereInstalled ?
+                            name: (hereInstalled || networkInstalled) ?
                                 i18n.tr("Using GPS only (less accurate)") :
                                 i18n.tr("Using GPS"),
                             key: "gps"
@@ -188,6 +215,13 @@ ItemPage {
                                 i18n.tr("Using GPS, anonymized Wi-Fi and cellular network info.<br>By selecting this option you accept the <a href='%1'>Nokia HERE terms and conditions</a>.").arg("here-terms.qml") :
                                 i18n.tr("Using GPS and anonymized Wi-Fi info.<br>By selecting this option you accept the <a href='%1'>Nokia HERE terms and conditions</a>.").arg("here-terms.qml"),
                             key: "here"
+                        });
+                    } else if (networkInstalled) {
+                        optionsModel.append({
+                            name: NetworkingStatus.modemAvailable ?
+                                i18n.dtr("lomiri-system-settings-extras", "Using GPS, Wi-Fi and mobile network info (faster, also indoors).<br>Nearby Wi-Fi access points and cell towers are looked up at BeaconDB, only while an app asks for the location.") :
+                                i18n.dtr("lomiri-system-settings-extras", "Using GPS and Wi-Fi info (faster, also indoors).<br>Nearby Wi-Fi access points are looked up at BeaconDB, only while an app asks for the location."),
+                            key: "network"
                         });
                     }
 

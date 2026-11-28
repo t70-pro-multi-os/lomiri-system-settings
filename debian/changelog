@@ -1,3 +1,15 @@
+lomiri-system-settings (1.5.0+0~20261125122844.510+ubports26.04.1~1.gbpa544ab+t70pro1) resolute; urgency=medium
+
+  * Battery: "Stay awake while charging" switch under "Lock when idle",
+    Android's "Stay awake", with lomiri-system-settings-extras' setting and
+    session service (hidden without them).
+  * Location: "Using GPS, Wi-Fi and mobile network info" where the HERE
+    option was, from the network location provider (BeaconDB) through
+    lomiri-system-settings-extras' T70.System LocationServices, when HERE is
+    not installed.
+
+ -- lexia lim <limlexia@gmail.com>  Sat, 28 Nov 2026 22:50:00 +0900
+
 lomiri-system-settings (1.5.0) unstable; urgency=medium
 
   * Upstream-provided Debian package for lomiri-system-settings. See
