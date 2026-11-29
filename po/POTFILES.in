@@ -108,6 +108,8 @@ plugins/brightness/plugin.cpp
 plugins/brightness/plugin.h
 plugins/brightness/plugin/brightness-plugin.cpp
 plugins/brightness/plugin/brightness-plugin.h
+plugins/default-apps/ChooseApp.qml
+plugins/default-apps/PageComponent.qml
 plugins/developer/PageComponent.qml
 plugins/ethernet/PageComponent.qml
 plugins/ethernet/plugin/ethernet-plugin.cpp

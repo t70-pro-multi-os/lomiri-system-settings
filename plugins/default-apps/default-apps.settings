@@ -1,0 +1,20 @@
+{
+    "icon": "stock_application",
+    "name": "Default apps",
+    "translations": "lomiri-system-settings",
+    "category": "system",
+    "priority": 5,
+    "keywords": [
+        "default",
+        "apps",
+        "browser",
+        "email",
+        "phone",
+        "messages",
+        "maps",
+        "links"
+    ],
+    "has-dynamic-keywords": false,
+    "has-dynamic-visibility": false,
+    "page-component": "PageComponent.qml"
+}

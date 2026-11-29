@@ -4459,3 +4459,68 @@ msgstr "Tailscale"
 msgctxt "Tailscale state"
 msgid "Off"
 msgstr "꺼짐"
+
+#: plugins/default-apps/default-apps.settings
+#: plugins/default-apps/PageComponent.qml
+msgid "Default apps"
+msgstr "기본 앱"
+
+#: plugins/default-apps/PageComponent.qml
+msgid "Links and other addresses open with the app chosen here, from every app."
+msgstr "어느 앱에서든 링크와 주소는 여기서 고른 앱으로 열립니다."
+
+#: plugins/default-apps/PageComponent.qml
+msgid "The URL dispatcher does not offer default apps."
+msgstr "URL 디스패처가 기본 앱 기능을 제공하지 않습니다."
+
+#: plugins/default-apps/PageComponent.qml
+msgid "Browser"
+msgstr "브라우저"
+
+#: plugins/default-apps/PageComponent.qml
+msgid "Email"
+msgstr "이메일"
+
+#: plugins/default-apps/PageComponent.qml
+msgid "Phone calls"
+msgstr "전화"
+
+#: plugins/default-apps/PageComponent.qml
+msgid "Messages"
+msgstr "메시지"
+
+#: plugins/default-apps/PageComponent.qml
+msgid "Maps"
+msgstr "지도"
+
+#: plugins/default-apps/ChooseApp.qml
+msgid "Chosen by the system"
+msgstr "시스템이 고릅니다"
+
+#: plugins/default-apps/ChooseApp.qml
+msgid "No app can open these yet."
+msgstr "아직 이것을 열 수 있는 앱이 없습니다."
+
+#: plugins/default-apps/default-apps.settings
+msgid "default"
+msgstr "기본"
+
+#: plugins/default-apps/default-apps.settings
+msgid "browser"
+msgstr "브라우저"
+
+#: plugins/default-apps/default-apps.settings
+msgid "email"
+msgstr "이메일"
+
+#: plugins/default-apps/default-apps.settings
+msgid "messages"
+msgstr "메시지"
+
+#: plugins/default-apps/default-apps.settings
+msgid "maps"
+msgstr "지도"
+
+#: plugins/default-apps/default-apps.settings
+msgid "links"
+msgstr "링크"
