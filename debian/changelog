@@ -1,3 +1,12 @@
+lomiri-system-settings (1.5.0+0~20261129100033.512+ubports26.04.1~1.gbp0c0472+t70pro13) unstable; urgency=medium
+
+  * Language & Text: "External keyboard" and the switch that keeps the
+    on-screen keyboard with an external keyboard (now named for what it
+    does) are shown with or without a keyboard attached, as Android shows
+    them, so both can be set before the keyboard is connected.
+
+ -- lexia lim <limlexia@gmail.com>  Mon, 30 Nov 2026 08:59:44 +0900
+
 lomiri-system-settings (1.5.0+0~20261129100033.512+ubports26.04.1~1.gbp0c0472+t70pro12) unstable; urgency=medium
 
   * Merge upstream 0c0472 (the archive's gbp0c0472): the default system

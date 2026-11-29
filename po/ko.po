@@ -4815,3 +4815,7 @@ msgstr "키보드가 연결되지 않았을 때"
 #: plugins/language/PageComponent.qml
 msgid "Always show"
 msgstr "항상 표시"
+
+#: plugins/language/PageComponent.qml
+msgid "Show on-screen keyboard with an external keyboard"
+msgstr "외부 키보드가 있어도 화면 키보드 표시"

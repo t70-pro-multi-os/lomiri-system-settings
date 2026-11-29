@@ -160,9 +160,11 @@ ItemPage {
 
             ListItem.Divider {}
 
+            // Shown with or without a keyboard attached, as Android shows its
+            // "Use on-screen keyboard" and physical keyboard settings, so both
+            // can be set before the keyboard is connected.
             ListItem.Standard {
-                text: i18n.tr("Enable on-screen keyboard")
-                visible: lomiriSettings.oskSwitchVisible || showAllUI
+                text: i18n.tr("Show on-screen keyboard with an external keyboard")
 
                 control: Switch {
                     property bool serverChecked: lomiriSettings.alwaysShowOsk
@@ -204,7 +206,6 @@ ItemPage {
                 text: i18n.tr("External keyboard")
                 showDivider: false
                 onClicked: pageStack.addPageToNextColumn(root, Qt.resolvedUrl("PageHardwareKeyboard.qml"))
-                visible: externalKeyboardPresent || showAllUI
             }
 
             ListItem.Divider {}
