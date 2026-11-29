@@ -1,3 +1,12 @@
+lomiri-system-settings (1.5.0+0~20261129100033.512+ubports26.04.1~1.gbp0c0472+t70pro12) unstable; urgency=medium
+
+  * Merge upstream 0c0472 (the archive's gbp0c0472): the default system
+    font instead of explicit Ubuntu font references. The archive's newer
+    liblomirisystemsettings1 had made the phone and cellular plugins, built
+    against it, uninstallable with ours.
+
+ -- lexia lim <limlexia@gmail.com>  Mon, 30 Nov 2026 01:27:13 +0900
+
 lomiri-system-settings (1.5.0+0~20261129041658.511+ubports26.04.1~1.gbp9ef036+t70pro11) unstable; urgency=medium
 
   * Language & Text: "Keyboard button in the status bar", the choice for
