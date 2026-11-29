@@ -349,6 +349,152 @@ ItemPage {
                     onSyncTriggered: (value) => settings.opacity = value
                 }
             }
+
+            ListItem.Divider {
+            }
+
+            ListItem.Standard {
+                text: i18n.tr("Tablet layout")
+
+                control: Switch {
+                    property bool serverChecked: settings.tabletLayout
+                    onServerCheckedChanged: checked = serverChecked
+                    Component.onCompleted: checked = serverChecked
+                    onTriggered: settings.tabletLayout = checked
+                }
+            }
+
+            ListItem.Caption {
+                text: i18n.tr("On a tablet, backspace ends the first row, enter the second, and Shift is at both ends of the third, with keys to hide the keyboard and for symbols at the right.")
+            }
+
+            ListItem.ThinDivider {
+            }
+
+            ListItem.Standard {
+                text: i18n.tr("Number row")
+
+                control: Switch {
+                    property bool serverChecked: settings.numberRow
+                    onServerCheckedChanged: checked = serverChecked
+                    Component.onCompleted: checked = serverChecked
+                    onTriggered: settings.numberRow = checked
+                }
+            }
+
+            ListItem.Caption {
+                text: i18n.tr("Shows 1 to 0 above the letters. Long-press a digit for its symbol.")
+            }
+
+            ListItem.ThinDivider {
+            }
+
+            ListItem.Standard {
+                text: i18n.tr("Toolbar")
+
+                control: Switch {
+                    property bool serverChecked: settings.toolbar
+                    onServerCheckedChanged: checked = serverChecked
+                    Component.onCompleted: checked = serverChecked
+                    onTriggered: settings.toolbar = checked
+                }
+            }
+
+            ListItem.Caption {
+                text: i18n.tr("Shows settings, paste, the cursor pad, split and hide buttons above the keys when there are no word suggestions.")
+            }
+
+            ListItem.ThinDivider {
+            }
+
+            ListItem.Standard {
+                text: i18n.tr("Slide the space bar to move the cursor")
+
+                control: Switch {
+                    property bool serverChecked: settings.spaceSwipeCursor
+                    onServerCheckedChanged: checked = serverChecked
+                    Component.onCompleted: checked = serverChecked
+                    onTriggered: settings.spaceSwipeCursor = checked
+                }
+            }
+
+            ListItem.ThinDivider {
+            }
+
+            ListItem.Standard {
+                text: i18n.tr("Slide backspace to delete words")
+
+                control: Switch {
+                    property bool serverChecked: settings.backspaceSwipeDelete
+                    onServerCheckedChanged: checked = serverChecked
+                    Component.onCompleted: checked = serverChecked
+                    onTriggered: settings.backspaceSwipeDelete = checked
+                }
+            }
+
+            ListItem.Caption {
+                text: i18n.tr("Slide left from the backspace key to select words; lift to delete them.")
+            }
+
+            ListItem.ThinDivider {
+            }
+
+            ListItem.Standard {
+                text: i18n.tr("PC keys row")
+
+                control: Switch {
+                    property bool serverChecked: settings.commandKeys
+                    onServerCheckedChanged: checked = serverChecked
+                    Component.onCompleted: checked = serverChecked
+                    onTriggered: settings.commandKeys = checked
+                }
+            }
+
+            ListItem.Caption {
+                text: i18n.tr("Esc, Tab, Ctrl, Alt, Fn (F1 to F12), Home, End, Page Up, Page Down and the arrows above the keys.")
+            }
+
+            ListItem.ThinDivider {
+            }
+
+            ListItem.Standard {
+                text: i18n.tr("Split keyboard")
+
+                control: Switch {
+                    property bool serverChecked: settings.splitKeyboard
+                    onServerCheckedChanged: checked = serverChecked
+                    Component.onCompleted: checked = serverChecked
+                    onTriggered: settings.splitKeyboard = checked
+                }
+            }
+
+            ListItem.Caption {
+                text: i18n.tr("In landscape on a tablet, the keys split into a left and a right half for typing with both thumbs.")
+            }
+
+            Menus.SliderMenu {
+                text: i18n.tr("Keyboard height")
+
+                id: keyboardHeight
+                objectName: "keyboardHeight"
+                function formatValue(v) { return Math.round(v * 100) + " %" }
+                minimumValue: 0.6
+                maximumValue: 1.5
+                value: settings.heightScale
+                live: false
+
+                property real serverValue: settings.heightScale
+                LSC.ServerPropertySynchroniser {
+                    userTarget: keyboardHeight
+                    userProperty: "value"
+                    serverTarget: keyboardHeight
+                    serverProperty: "serverValue"
+                    maximumWaitBufferInterval: 16
+
+                    // Steps of 5 %.
+                    onSyncTriggered: (value) => settings.heightScale = Math.round(value * 20) / 20
+                }
+            }
         }
     }
 }
