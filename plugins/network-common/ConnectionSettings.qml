@@ -23,8 +23,8 @@ import Lomiri.SystemSettings.Network 1.0
 
 /* A network's settings, as Android's network details: its status while in
  * use, the password (Wi-Fi), connect automatically, metered, MAC address
- * privacy (Wi-Fi), IP settings and DNS servers. The switches and choices
- * take effect at once; IP and DNS addresses when saved. */
+ * privacy (Wi-Fi), IP settings, DNS servers and proxy. The switches and
+ * choices take effect at once; IP, DNS and proxy settings when saved. */
 Column {
     id: root
 
@@ -39,9 +39,10 @@ Column {
     readonly property bool isGsm: conn.type === "gsm"
     readonly property var status: conn.status
 
-    // The IP and DNS fields as edited, saved with Save.
+    // The IP, DNS and proxy fields as edited, saved with Save.
     property bool editStatic: false
     property bool editCustomDns: false
+    property string editProxy: "none"
     property bool edited: false
     property bool loading: false
 
@@ -63,6 +64,12 @@ Column {
             gatewayField.text = s.gateway;
             dns1Field.text = s.dns.length > 0 ? s.dns[0] : "";
             dns2Field.text = s.dns.length > 1 ? s.dns[1] : "";
+            editProxy = s.proxyMode;
+            proxySelector.selectedIndex = Math.max(0, ["none", "manual", "auto"].indexOf(s.proxyMode));
+            proxyHostField.text = s.proxyHost;
+            proxyPortField.text = s.proxyPort;
+            proxyExcludeField.text = s.proxyExclude.split(",").join(", ");
+            proxyPacField.text = s.proxyPac;
         }
         loading = false;
     }
@@ -77,6 +84,11 @@ Column {
         }
         values.dnsMode = (editStatic || editCustomDns) ? "custom" : "auto";
         values.dns = [dns1Field.text, dns2Field.text];
+        values.proxyMode = editProxy;
+        values.proxyHost = proxyHostField.text;
+        values.proxyPort = proxyPortField.text;
+        values.proxyExclude = proxyExcludeField.text;
+        values.proxyPac = proxyPacField.text;
         conn.apply(values);
     }
 
@@ -135,6 +147,16 @@ Column {
             return i18n.tr("Enter a valid DNS server address.");
         case "ipv6off":
             return i18n.tr("IPv6 is off for this network. Use IPv4 DNS servers.");
+        case "proxyHost":
+            return i18n.tr("Enter the proxy's host name or IP address, without http:// or a port.");
+        case "proxyPort":
+            return i18n.tr("Enter a proxy port from 1 to 65535.");
+        case "proxyExclude":
+            return i18n.tr("Enter the bypass list as example.com, *.example.com or 192.168.0.0/16, separated by commas.");
+        case "proxyPac":
+            return i18n.tr("Enter the PAC URL as http:// or https:// address.");
+        case "proxyCredentials":
+            return i18n.tr("Proxies with a user name and password are not supported.");
         default:
             return error;
         }
@@ -399,6 +421,83 @@ Column {
             width: parent.width
             placeholderText: "2606:4700:4700::1111"
             inputMethodHints: Qt.ImhNoAutoUppercase | Qt.ImhNoPredictiveText | Qt.ImhPreferNumbers
+            onTextChanged: if (!root.loading) root.edited = true
+        }
+    }
+
+    /* Proxy, as Android's: none, manual (host, port, bypass list) or a PAC
+       URL; lomiri-system-settings-extras' proxy service applies the one of
+       the network in use to apps. */
+
+    ListItems.ItemSelector {
+        id: proxySelector
+        objectName: "proxySettings"
+        text: i18n.tr("Proxy")
+        model: [i18n.ctr("proxy", "None"), i18n.tr("Manual"), i18n.tr("Proxy Auto-Config")]
+        delegate: OptionSelectorDelegate { text: modelData }
+        onDelegateClicked: function(index) {
+            root.editProxy = ["none", "manual", "auto"][index];
+            root.edited = true;
+        }
+    }
+
+    Column {
+        anchors { left: parent.left; right: parent.right; margins: units.gu(2) }
+        spacing: units.gu(1)
+        topPadding: units.gu(1)
+        bottomPadding: units.gu(1)
+        visible: root.editProxy !== "none"
+
+        Label {
+            visible: root.editProxy === "manual"
+            text: i18n.tr("Proxy hostname")
+        }
+        TextField {
+            id: proxyHostField
+            objectName: "proxyHostField"
+            visible: root.editProxy === "manual"
+            width: parent.width
+            placeholderText: "proxy.example.com"
+            inputMethodHints: Qt.ImhNoAutoUppercase | Qt.ImhNoPredictiveText | Qt.ImhUrlCharactersOnly
+            onTextChanged: if (!root.loading) root.edited = true
+        }
+        Label {
+            visible: root.editProxy === "manual"
+            text: i18n.tr("Proxy port")
+        }
+        TextField {
+            id: proxyPortField
+            objectName: "proxyPortField"
+            visible: root.editProxy === "manual"
+            width: parent.width
+            placeholderText: "8080"
+            inputMethodHints: Qt.ImhDigitsOnly
+            onTextChanged: if (!root.loading) root.edited = true
+        }
+        Label {
+            visible: root.editProxy === "manual"
+            text: i18n.tr("Bypass proxy for")
+        }
+        TextField {
+            id: proxyExcludeField
+            objectName: "proxyExcludeField"
+            visible: root.editProxy === "manual"
+            width: parent.width
+            placeholderText: "example.com, *.example.com, 192.168.0.0/16"
+            inputMethodHints: Qt.ImhNoAutoUppercase | Qt.ImhNoPredictiveText | Qt.ImhUrlCharactersOnly
+            onTextChanged: if (!root.loading) root.edited = true
+        }
+        Label {
+            visible: root.editProxy === "auto"
+            text: i18n.tr("PAC URL")
+        }
+        TextField {
+            id: proxyPacField
+            objectName: "proxyPacField"
+            visible: root.editProxy === "auto"
+            width: parent.width
+            placeholderText: "http://wpad.example.com/proxy.pac"
+            inputMethodHints: Qt.ImhNoAutoUppercase | Qt.ImhNoPredictiveText | Qt.ImhUrlCharactersOnly
             onTextChanged: if (!root.loading) root.edited = true
         }
     }

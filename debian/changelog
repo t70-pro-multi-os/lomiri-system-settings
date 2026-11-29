@@ -1,3 +1,18 @@
+lomiri-system-settings (1.5.0+0~20261125122844.510+ubports26.04.1~1.gbpa544ab+t70pro3) unstable; urgency=medium
+
+  * Network page: a Proxy section for each Wi-Fi network, the Ethernet
+    connection and mobile data, as Android's: none, manual (host, port,
+    bypass list) or a PAC URL, checked before saving (no scheme or port in
+    the host, ports 1 to 65535, bypass entries as example.com,
+    *.example.com or 10.0.0.0/8, http or https PAC URLs; proxies with a
+    user name and password are refused). A PAC URL goes to NetworkManager's
+    proxy setting (method auto, pac-url); a manual proxy, which
+    NetworkManager has no setting for, to the profile's user data
+    org.t70pro.proxy.{mode,host,port,exclude}. lomiri-system-settings-extras'
+    proxy service (0.8) applies the proxy of the network in use to apps.
+
+ -- lexia lim <limlexia@gmail.com>  Sun, 29 Nov 2026 13:30:00 +0900
+
 lomiri-system-settings (1.5.0+0~20261125122844.510+ubports26.04.1~1.gbpa544ab+t70pro2) unstable; urgency=medium
 
   * Default apps, as on Android: the browser, email, phone calls, messages

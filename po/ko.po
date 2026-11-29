@@ -3730,13 +3730,6 @@ msgstr "숨기기"
 #~ msgid "MMSC"
 #~ msgstr "MMSC"
 
-#~ msgid "Proxy"
-#~ msgstr "프록시"
-
-#, fuzzy
-#~ msgid "Proxy port"
-#~ msgstr "프록시"
-
 #, fuzzy
 #~ msgid "User name"
 #~ msgstr "사용자 이름"
@@ -4524,3 +4517,45 @@ msgstr "지도"
 #: plugins/default-apps/default-apps.settings
 msgid "links"
 msgstr "링크"
+msgid "Enter the proxy's host name or IP address, without http:// or a port."
+msgstr "프록시 호스트 이름이나 IP 주소를 http:// 와 포트 없이 입력하세요."
+
+msgid "Enter a proxy port from 1 to 65535."
+msgstr "프록시 포트를 1에서 65535 사이로 입력하세요."
+
+msgid "Enter the bypass list as example.com, *.example.com or 192.168.0.0/16, separated by commas."
+msgstr "프록시를 거치지 않을 주소를 example.com, *.example.com, 192.168.0.0/16 꼴로, 쉼표로 나눠 입력하세요."
+
+msgid "Enter the PAC URL as http:// or https:// address."
+msgstr "PAC URL을 http:// 나 https:// 주소로 입력하세요."
+
+msgid "Proxies with a user name and password are not supported."
+msgstr "사용자 이름과 비밀번호가 있는 프록시는 지원하지 않습니다."
+
+msgid "Proxy"
+msgstr "프록시"
+
+msgid "Manual"
+msgstr "수동"
+
+msgid "Proxy Auto-Config"
+msgstr "프록시 자동 구성"
+
+msgid "Proxy hostname"
+msgstr "프록시 호스트 이름"
+
+msgid "Proxy port"
+msgstr "프록시 포트"
+
+msgid "Bypass proxy for"
+msgstr "프록시 우회 대상"
+
+msgid "PAC URL"
+msgstr "PAC URL"
+
+msgid "proxy"
+msgstr "프록시"
+
+msgctxt "proxy"
+msgid "None"
+msgstr "없음"

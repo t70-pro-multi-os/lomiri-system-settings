@@ -24,7 +24,8 @@
 /* One NetworkManager connection profile (a saved Wi-Fi network, an Ethernet
  * profile, a mobile data connection) with the settings Android offers for a
  * network: connect automatically, metered, MAC address privacy (Wi-Fi), IP
- * settings (DHCP or static) and DNS servers (automatic or custom). Changes go
+ * settings (DHCP or static), DNS servers (automatic or custom) and the proxy
+ * (none, manual, or a PAC URL). Changes go
  * to NetworkManager (Settings.Connection.Update2, saved to disk); a network
  * in use takes them with Device.Reapply, or reconnects when Reapply cannot
  * take them (a new MAC address). */
@@ -47,7 +48,9 @@ class NetworkConnection : public QObject
     Q_PROPERTY(bool secured READ secured NOTIFY changed)
     // {autoconnect (bool), metered ("auto", "yes", "no"), mac ("random",
     // "device"; Wi-Fi), ipMethod ("dhcp", "static", "other"), address,
-    // prefix (int), gateway, dnsMode ("auto", "custom"), dns [servers]}
+    // prefix (int), gateway, dnsMode ("auto", "custom"), dns [servers],
+    // proxyMode ("none", "manual", "auto"), proxyHost, proxyPort,
+    // proxyExclude ("a.com,*.b.com"), proxyPac}
     Q_PROPERTY(QVariantMap settings READ settings NOTIFY settingsChanged)
     // The device's status while in use (NetworkClient::deviceStatus), else
     // empty.
