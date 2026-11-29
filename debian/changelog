@@ -1,3 +1,12 @@
+lomiri-system-settings (1.5.0+0~20261129041658.511+ubports26.04.1~1.gbp9ef036+t70pro11) unstable; urgency=medium
+
+  * Language & Text: "Keyboard button in the status bar", the choice for
+    Lomiri's button that brings the on-screen keyboard up for any window
+    (com.lomiri.Shell.OnScreenKeyboard summon-button): don't show, when no
+    keyboard is attached, always show.
+
+ -- lexia lim <limlexia@gmail.com>  Mon, 30 Nov 2026 00:20:22 +0900
+
 lomiri-system-settings (1.5.0+0~20261129041658.511+ubports26.04.1~1.gbp9ef036+t70pro10) unstable; urgency=medium
 
   * About: a Graphics row with the GPU as its kernel driver names it, as

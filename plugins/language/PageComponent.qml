@@ -121,6 +121,13 @@ ItemPage {
         schema.id: "com.lomiri.Shell"
     }
 
+    // The keyboard button in Lomiri's panel, which brings the on-screen
+    // keyboard up for the focused window, also one that never asks for it.
+    GSettings {
+        id: oskButtonSettings
+        schema.id: "com.lomiri.Shell.OnScreenKeyboard"
+    }
+
     Flickable {
         id: scrollWidget
         anchors.fill: parent
@@ -162,6 +169,23 @@ ItemPage {
                     onServerCheckedChanged: checked = serverChecked
                     Component.onCompleted: checked = serverChecked
                     onTriggered: lomiriSettings.alwaysShowOsk = checked
+                }
+            }
+
+            ListItem.ItemSelector {
+                id: oskButtonSelector
+                objectName: "oskSummonButton"
+                text: i18n.tr("Keyboard button in the status bar")
+                readonly property var values: ["never", "no-keyboard", "always"]
+                model: [
+                    i18n.tr("Don't show"),
+                    i18n.tr("When no keyboard is attached"),
+                    i18n.tr("Always show")
+                ]
+                expanded: false
+                selectedIndex: Math.max(0, values.indexOf(oskButtonSettings.summonButton))
+                onDelegateClicked: function(index) {
+                    oskButtonSettings.summonButton = values[index]
                 }
             }
 

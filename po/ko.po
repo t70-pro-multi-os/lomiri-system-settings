@@ -4799,3 +4799,19 @@ msgstr "저널"
 #: plugin-strings.generated.js
 msgid "recovery"
 msgstr "복구"
+
+#: plugins/language/PageComponent.qml
+msgid "Keyboard button in the status bar"
+msgstr "상태 표시줄의 키보드 버튼"
+
+#: plugins/language/PageComponent.qml
+msgid "Don't show"
+msgstr "표시 안 함"
+
+#: plugins/language/PageComponent.qml
+msgid "When no keyboard is attached"
+msgstr "키보드가 연결되지 않았을 때"
+
+#: plugins/language/PageComponent.qml
+msgid "Always show"
+msgstr "항상 표시"
