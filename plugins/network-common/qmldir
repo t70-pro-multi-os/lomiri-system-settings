@@ -3,3 +3,5 @@ plugin LomiriNetworkSettings
 ConnectionSettings 1.0 ConnectionSettings.qml
 ConnectionSettingsPage 1.0 ConnectionSettingsPage.qml
 MobileDataSettingsPage 1.0 MobileDataSettingsPage.qml
+WireGuardImportPage 1.0 WireGuardImportPage.qml
+WireGuardPage 1.0 WireGuardPage.qml

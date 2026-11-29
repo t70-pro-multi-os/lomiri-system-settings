@@ -50,7 +50,7 @@ public:
     // range, an Ethernet profile with the cable in).
     bool isAvailable(const QString &uuid) const;
 
-    // "wifi", "ethernet", "gsm" or "other".
+    // "wifi", "ethernet", "gsm", "wireguard" (profiles only) or "other".
     static QString kind(NMConnection *connection);
     static QString kind(NMDevice *device);
     // A profile's name as people know it: a Wi-Fi network's SSID, otherwise

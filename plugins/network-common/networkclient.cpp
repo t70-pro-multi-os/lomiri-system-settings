@@ -178,6 +178,8 @@ QString NetworkClient::kind(NMConnection *connection)
         return QStringLiteral("ethernet");
     if (g_strcmp0(type, NM_SETTING_GSM_SETTING_NAME) == 0)
         return QStringLiteral("gsm");
+    if (g_strcmp0(type, NM_SETTING_WIREGUARD_SETTING_NAME) == 0)
+        return QStringLiteral("wireguard");
     return QStringLiteral("other");
 }
 

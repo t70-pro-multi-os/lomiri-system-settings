@@ -175,6 +175,8 @@ plugins/mouse/plugin.h
 plugins/network-common/ConnectionSettings.qml
 plugins/network-common/ConnectionSettingsPage.qml
 plugins/network-common/MobileDataSettingsPage.qml
+plugins/network-common/WireGuardImportPage.qml
+plugins/network-common/WireGuardPage.qml
 plugins/nfc/PageComponent.qml
 plugins/nfc/nfcdbushelper.cpp
 plugins/nfc/nfcdbushelper.h

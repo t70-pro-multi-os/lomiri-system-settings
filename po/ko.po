@@ -2490,7 +2490,7 @@ msgstr "VPN 재연결이 필요합니다."
 
 #: plugins/vpn/PageComponent.qml:118
 msgid "You need to reconnect for changes to have an effect."
-msgstr "바뀐 내용을 적용하려면 전화를 다시 시작해야 합니다."
+msgstr "바뀐 내용을 적용하려면 다시 연결해야 합니다."
 
 #: plugins/wifi/CertDialog.qml:22
 msgid "Add certificate?"
@@ -4230,3 +4230,148 @@ msgstr "DNS"
 msgctxt "a network's last use"
 msgid "Never"
 msgstr "연결한 적 없음"
+
+msgid "Add WireGuard VPN"
+msgstr "WireGuard VPN 추가"
+
+msgid "Enter a name."
+msgstr "이름을 입력하세요."
+
+msgid "Enter or generate a valid private key."
+msgstr "올바른 비밀 키를 입력하거나 만드세요."
+
+msgid "Enter addresses as 10.0.0.2/32, separated by commas."
+msgstr "주소를 10.0.0.2/32 꼴로, 쉼표로 나눠 입력하세요."
+
+msgid "Enter a listen port from 1 to 65535, or leave it empty."
+msgstr "수신 포트를 1에서 65535 사이로 입력하거나 비워 두세요."
+
+msgid "Add a peer."
+msgstr "피어를 추가하세요."
+
+msgid "Enter the peer's public key."
+msgstr "피어의 공개 키를 입력하세요."
+
+msgid "Enter the endpoint as host:port."
+msgstr "엔드포인트를 호스트:포트 꼴로 입력하세요."
+
+msgid "Enter the allowed IPs as 0.0.0.0/0, separated by commas."
+msgstr "허용 IP를 0.0.0.0/0 꼴로, 쉼표로 나눠 입력하세요."
+
+msgid "Enter the keepalive in seconds, or leave it empty."
+msgstr "연결 유지 간격을 초 단위로 입력하거나 비워 두세요."
+
+msgid "Enter a valid preshared key, or leave it empty."
+msgstr "올바른 사전 공유 키를 입력하거나 비워 두세요."
+
+msgid "Could not read the saved keys. Try again."
+msgstr "저장된 키를 읽지 못했습니다. 다시 해 보세요."
+
+msgid "This VPN is no longer saved."
+msgstr "저장되어 있지 않은 VPN입니다."
+
+msgid "Home VPN"
+msgstr "집 VPN"
+
+msgid "Saved (unchanged)"
+msgstr "저장됨 (그대로 둠)"
+
+msgid "Required"
+msgstr "필수"
+
+msgid "Generate"
+msgstr "만들기"
+
+msgid "From the private key"
+msgstr "비밀 키에서 계산됨"
+
+msgid "Addresses"
+msgstr "주소"
+
+msgid "Listen port"
+msgstr "수신 포트"
+
+msgid "Peer %1"
+msgstr "피어 %1"
+
+msgid "Peer"
+msgstr "피어"
+
+msgid "Endpoint"
+msgstr "엔드포인트"
+
+msgid "Allowed IPs"
+msgstr "허용 IP"
+
+msgid "Persistent keepalive (seconds)"
+msgstr "연결 유지 간격(초)"
+
+msgid "Preshared key"
+msgstr "사전 공유 키"
+
+msgid "Remove peer"
+msgstr "피어 삭제"
+
+msgid "Add peer"
+msgstr "피어 추가"
+
+msgid "Delete this VPN"
+msgstr "이 VPN 삭제"
+
+msgid "Import WireGuard configuration"
+msgstr "WireGuard 설정 파일 가져오기"
+
+msgid "Choose the configuration file your VPN provider or server gave you."
+msgstr "VPN 제공자나 서버에서 받은 설정 파일을 고르세요."
+
+msgid "No WireGuard configuration files (.conf) in Downloads or Documents. Download the file your VPN provider or server gave you, or add the VPN by hand."
+msgstr "다운로드나 문서 폴더에 WireGuard 설정 파일(.conf)이 없습니다. VPN 제공자나 서버에서 받은 파일을 내려받거나, VPN을 직접 추가하세요."
+
+msgid "Could not read the file."
+msgstr "파일을 읽지 못했습니다."
+
+msgid "Could not import: %1"
+msgstr "가져오지 못했습니다: %1"
+
+msgid "Add WireGuard VPN…"
+msgstr "WireGuard VPN 추가…"
+
+msgid "Import WireGuard Configuration…"
+msgstr "WireGuard 설정 파일 가져오기…"
+
+msgid "Device name"
+msgstr "기기 이름"
+
+msgid "Tailscale addresses"
+msgstr "Tailscale 주소"
+
+msgid "Tailnet"
+msgstr "Tailnet"
+
+msgid "Log In to Tailscale…"
+msgstr "Tailscale에 로그인…"
+
+msgid "Could not get permission to control Tailscale."
+msgstr "Tailscale을 제어할 권한을 얻지 못했습니다."
+
+msgid "The Tailscale service is not running."
+msgstr "Tailscale 서비스가 실행 중이 아닙니다."
+
+msgid "Connected (%1)"
+msgstr "연결됨 (%1)"
+
+msgid "Not logged in"
+msgstr "로그인 안 됨"
+
+msgid "Waiting for the tailnet admin to approve this device"
+msgstr "tailnet 관리자가 이 기기를 승인하기를 기다리는 중"
+
+msgid "wireguard"
+msgstr "WireGuard"
+
+msgid "tailscale"
+msgstr "Tailscale"
+
+msgctxt "Tailscale state"
+msgid "Off"
+msgstr "꺼짐"

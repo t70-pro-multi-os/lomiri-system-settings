@@ -1,0 +1,13 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// The device's administrators (the sudo group, as phablet) may make
+// themselves tailscaled's operator from System Settings' VPN page, as
+// com.lomiri.system-settings.rules lets them set the time.
+
+polkit.addRule(function(action, subject) {
+	if (action.id == "com.lomiri.system-settings.tailscale-operator" &&
+	    subject.local &&
+	    subject.active &&
+	    (subject.isInGroup("sudo") || subject.isInGroup("wheel"))) {
+		return polkit.Result.YES;
+	}
+});

@@ -16,12 +16,15 @@
 
 #include "networkconnection.h"
 #include "networkmodels.h"
+#include "tailscale.h"
+#include "wireguard.h"
 
 #include <QtQml/QQmlExtensionPlugin>
 #include <QtQml/qqml.h>
 
-/* Lomiri.SystemSettings.Network: the network settings the Wi-Fi, Ethernet
- * and Cellular pages share (a network's settings page, saved networks). */
+/* Lomiri.SystemSettings.Network: the network settings the Wi-Fi, Ethernet,
+ * Cellular and VPN pages share (a network's settings page, saved networks,
+ * WireGuard, Tailscale). */
 class NetworkSettingsPlugin : public QQmlExtensionPlugin
 {
     Q_OBJECT
@@ -34,6 +37,8 @@ public:
         qmlRegisterType<NetworkConnection>(uri, 1, 0, "NetworkConnection");
         qmlRegisterType<ConnectionsModel>(uri, 1, 0, "ConnectionsModel");
         qmlRegisterType<NetworkDevices>(uri, 1, 0, "NetworkDevices");
+        qmlRegisterType<WireGuardEditor>(uri, 1, 0, "WireGuardEditor");
+        qmlRegisterType<Tailscale>(uri, 1, 0, "Tailscale");
     }
 };
 

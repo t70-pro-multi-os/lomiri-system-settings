@@ -1,0 +1,17 @@
+#!/bin/sh
+# SPDX-License-Identifier: GPL-3.0-only
+# Makes the user who asked through pkexec tailscaled's operator, so that
+# System Settings' VPN page can turn Tailscale on and off and log in without
+# root (`tailscale set --operator=<user>`). Polkit action:
+# com.lomiri.system-settings.tailscale-operator.
+set -eu
+[ -n "${PKEXEC_UID:-}" ] || { echo "tailscale-set-operator: run through pkexec" >&2; exit 2; }
+user=$(getent passwd "$PKEXEC_UID" | cut -d: -f1)
+[ -n "$user" ] || { echo "tailscale-set-operator: no user $PKEXEC_UID" >&2; exit 2; }
+for tailscale in /snap/bin/tailscale /usr/bin/tailscale /usr/sbin/tailscale; do
+    if [ -x "$tailscale" ]; then
+        exec "$tailscale" set --operator="$user"
+    fi
+done
+echo "tailscale-set-operator: tailscale is not installed" >&2
+exit 1
