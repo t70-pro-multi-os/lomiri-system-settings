@@ -1,3 +1,11 @@
+lomiri-system-settings (1.5.0+0~20261129041658.511+ubports26.04.1~1.gbp9ef036+t70pro4) unstable; urgency=medium
+
+  * On upstream main 9ef03659 (the archive's 1.5.0+0~20261129041658.511):
+    packages built against the archive's liblomirisystemsettings1 need at
+    least that version.
+
+ -- lexia lim <limlexia@gmail.com>  Sun, 29 Nov 2026 15:00:00 +0900
+
 lomiri-system-settings (1.5.0+0~20261125122844.510+ubports26.04.1~1.gbpa544ab+t70pro3) unstable; urgency=medium
 
   * Language & Text: the keyboard's settings (number row, toolbar, space
