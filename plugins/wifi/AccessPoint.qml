@@ -54,11 +54,12 @@ FramedMenuItem {
 
     progressionVisible: checked
     onClicked: {
-        if (checked) {
+        var uuid = checked ? wifibase.activeUuid(text) : "";
+        if (uuid !== "") {
+            // The network's status and settings (IP, DNS, metered, MAC).
             pageStack.addPageToNextColumn(wifibase,
-                Qt.resolvedUrl("NetworkDetailsBrief.qml"),
-                {networkName : text, accessPoint: accessPoint})
-        } else {
+                Qt.resolvedUrl("NetworkPage.qml"), { uuid: uuid })
+        } else if (!checked) {
             accessPoint.activate();
         }
     }

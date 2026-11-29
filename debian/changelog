@@ -1,5 +1,15 @@
 lomiri-system-settings (1.5.0+0~20261125122844.510+ubports26.04.1~1.gbpa544ab+t70pro2) unstable; urgency=medium
 
+  * Network settings per network, as on Android: one page for a Wi-Fi
+    network, the Ethernet connection or mobile data, with its status,
+    DHCP or static IP, automatic or custom DNS, metered, MAC randomization,
+    connect automatically and forget (NetworkManager, libnm; changes are
+    reapplied without reconnecting). All saved Wi-Fi networks are listed
+    in the Wi-Fi page. A new Ethernet page shows while NetworkManager
+    manages an Ethernet device.
+  * VPN: WireGuard connections (create, import a .conf, edit, on/off) and
+    Tailscale (status, on/off, log in; becoming its operator through
+    polkit).
   * Sound: the volume of media, calls, ringtones and notifications, and
     alarms in Android's 15 steps, where media plays (speaker, headphones,
     USB or Bluetooth), and the apps playing sound with a volume and a mute

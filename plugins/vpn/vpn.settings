@@ -10,6 +10,8 @@
         "disconnect",
         "vpn",
         "openvpn",
+        "wireguard",
+        "tailscale",
         "ip",
         "address",
         "routing"

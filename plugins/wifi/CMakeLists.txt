@@ -9,12 +9,11 @@ FramedMenuItem.qml
 HLine.qml
 IndicatorBase.qml
 MenuItemFactory.qml
-NetworkDetails.qml
-NetworkDetailsBrief.qml
+NetworkPage.qml
 OtherNetwork.qml
 PageComponent.qml
-PreviousNetworks.qml
 RemoveBackground.qml
+SavedNetworks.qml
 SectionMenuItem.qml
 StandardMenuItem.qml
 SwitchMenuItem.qml

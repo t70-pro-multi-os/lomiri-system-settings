@@ -1,0 +1,21 @@
+{
+    "icon": "network-wired",
+    "name": "Ethernet",
+    "plugin": "ethernet-plugin",
+    "translations": "lomiri-system-settings",
+    "category": "network",
+    "priority": 1,
+    "keywords": [
+        "network",
+        "ethernet",
+        "wired",
+        "cable",
+        "lan",
+        "ip",
+        "address",
+        "dns"
+    ],
+    "has-dynamic-keywords": false,
+    "has-dynamic-visibility": true,
+    "page-component": "PageComponent.qml"
+}

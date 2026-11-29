@@ -25,6 +25,8 @@ Build-Depends:
  libgnome-desktop-4-dev,
  libgsettings-qt-dev,
  libicu-dev,
+ libnm-dev,
+ libssl-dev,
  libpolkit-agent-1-dev,
  libpulse-dev,
  libqmenumodel-dev,

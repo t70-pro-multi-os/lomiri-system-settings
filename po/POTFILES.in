@@ -109,6 +109,8 @@ plugins/brightness/plugin.h
 plugins/brightness/plugin/brightness-plugin.cpp
 plugins/brightness/plugin/brightness-plugin.h
 plugins/developer/PageComponent.qml
+plugins/ethernet/PageComponent.qml
+plugins/ethernet/plugin/ethernet-plugin.cpp
 plugins/example/PageComponent.qml
 plugins/example/example-plugin.cpp
 plugins/example/example-plugin.h
@@ -170,6 +172,11 @@ plugins/mouse/mouse.cpp
 plugins/mouse/mouse.h
 plugins/mouse/plugin.cpp
 plugins/mouse/plugin.h
+plugins/network-common/ConnectionSettings.qml
+plugins/network-common/ConnectionSettingsPage.qml
+plugins/network-common/MobileDataSettingsPage.qml
+plugins/network-common/WireGuardImportPage.qml
+plugins/network-common/WireGuardPage.qml
 plugins/nfc/PageComponent.qml
 plugins/nfc/nfcdbushelper.cpp
 plugins/nfc/nfcdbushelper.h
@@ -273,12 +280,11 @@ plugins/wifi/FramedMenuItem.qml
 plugins/wifi/HLine.qml
 plugins/wifi/IndicatorBase.qml
 plugins/wifi/MenuItemFactory.qml
-plugins/wifi/NetworkDetails.qml
-plugins/wifi/NetworkDetailsBrief.qml
+plugins/wifi/NetworkPage.qml
 plugins/wifi/OtherNetwork.qml
 plugins/wifi/PageComponent.qml
-plugins/wifi/PreviousNetworks.qml
 plugins/wifi/RemoveBackground.qml
+plugins/wifi/SavedNetworks.qml
 plugins/wifi/SectionMenuItem.qml
 plugins/wifi/StandardMenuItem.qml
 plugins/wifi/SwitchMenuItem.qml
