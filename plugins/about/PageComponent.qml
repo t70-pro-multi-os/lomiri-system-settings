@@ -194,6 +194,14 @@ ItemPage {
                 onClicked: pageStack.addPageToNextColumn(root, Qt.resolvedUrl("Storage.qml"))
             }
 
+            SettingsListItems.SingleValue {
+                id: graphicsItem
+                objectName: "graphicsItem"
+                text: i18n.tr("Graphics")
+                value: SystemInfo.gpuName
+                visible: value
+            }
+
             SettingsItemTitle {
                 id: softwareItem
                 objectName: "softwareItem"

@@ -27,6 +27,7 @@ class SystemInfo : public QObject
     Q_PROPERTY(QString cpuArch READ cpuArch CONSTANT)
     Q_PROPERTY(QString kernelVersion READ kernelVersion CONSTANT)
     Q_PROPERTY(QString prettyName READ prettyName CONSTANT)
+    Q_PROPERTY(QString gpuName READ gpuName CONSTANT)
     Q_PROPERTY(bool supportsRebootToRecovery READ supportsRebootToRecovery CONSTANT)
 
 public:
@@ -36,5 +37,6 @@ public:
     QString cpuArch();
     QString kernelVersion();
     QString prettyName();
+    QString gpuName();
     bool supportsRebootToRecovery();
 };

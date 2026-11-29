@@ -98,6 +98,10 @@ msgstr ""
 msgid "Storage"
 msgstr ""
 
+#: plugins/about/PageComponent.qml
+msgid "Graphics"
+msgstr ""
+
 #. TRANSLATORS: that's the free disk space, indicated in the most appropriate storage unit
 #: plugins/about/PageComponent.qml:177
 #, qt-format

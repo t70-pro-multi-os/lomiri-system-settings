@@ -102,6 +102,10 @@ msgstr "블루투스 주소"
 msgid "Storage"
 msgstr "저장 공간"
 
+#: plugins/about/PageComponent.qml
+msgid "Graphics"
+msgstr "그래픽"
+
 #. TRANSLATORS: that's the free disk space, indicated in the most appropriate storage unit
 #: plugins/about/PageComponent.qml:177
 #, qt-format

@@ -1,3 +1,13 @@
+lomiri-system-settings (1.5.0+0~20261129041658.511+ubports26.04.1~1.gbp9ef036+t70pro10) unstable; urgency=medium
+
+  * About: a Graphics row with the GPU as its kernel driver names it, as
+    GNOME Settings' About shows. Mali GPUs use ARM's kbase driver, which is
+    not a DRM driver, so tools that look in /sys/class/drm find only the
+    display controller; kbase's gpuinfo gives "Mali-G57 2 cores ...", shown
+    as "Mali-G57 MC2". Adreno: KGSL's gpu_model. Korean: 그래픽.
+
+ -- lexia lim <limlexia@gmail.com>  Mon, 30 Nov 2026 00:14:16 +0900
+
 lomiri-system-settings (1.5.0+0~20261129041658.511+ubports26.04.1~1.gbp9ef036+t70pro9) unstable; urgency=medium
 
   * Korean: every string translated. The 68 fuzzy entries, which the build

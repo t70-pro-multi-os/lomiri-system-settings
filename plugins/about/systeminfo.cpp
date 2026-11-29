@@ -15,6 +15,8 @@
  *
  */
 
+#include <QFile>
+#include <QRegularExpression>
 #include <QSysInfo>
 #include <fstream>
 #include <memory>
@@ -94,6 +96,32 @@ QString SystemInfo::prettyName()
         }
     }
     return str;
+}
+
+// The GPU as its kernel driver names it. Mali GPUs on Android kernels use
+// ARM's kbase driver, which is not a DRM driver, so tools that look in
+// /sys/class/drm find only the display controller. kbase reports the GPU in
+// its gpuinfo attribute ("Mali-G57 2 cores r0p1 0x90930010"), shown as ARM
+// names the configuration ("Mali-G57 MC2"). Adreno: KGSL's gpu_model.
+static QString firstLine(const QString &path)
+{
+    QFile file(path);
+    if (!file.open(QIODevice::ReadOnly | QIODevice::Text))
+        return QString();
+    return QString::fromUtf8(file.readLine()).trimmed();
+}
+
+QString SystemInfo::gpuName()
+{
+    const QString mali = firstLine(QStringLiteral("/sys/class/misc/mali0/device/gpuinfo"));
+    if (!mali.isEmpty()) {
+        static const QRegularExpression cores(QStringLiteral("^(\\S+)\\s+(\\d+)\\s+cores?\\b"));
+        const QRegularExpressionMatch match = cores.match(mali);
+        if (match.hasMatch())
+            return QStringLiteral("%1 MC%2").arg(match.captured(1), match.captured(2));
+        return mali.section(QLatin1Char(' '), 0, 0);
+    }
+    return firstLine(QStringLiteral("/sys/class/kgsl/kgsl-3d0/gpu_model"));
 }
 
 bool SystemInfo::supportsRebootToRecovery()
