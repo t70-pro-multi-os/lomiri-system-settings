@@ -23,6 +23,7 @@
 #include <QtQml>
 #include <QtQml/QQmlContext>
 #include "sound.h"
+#include "pulsesound.h"
 
 
 void BackendPlugin::registerTypes(const char *uri)
@@ -30,6 +31,8 @@ void BackendPlugin::registerTypes(const char *uri)
     Q_ASSERT(uri == QLatin1String("Lomiri.SystemSettings.Sound"));
 
     qmlRegisterType<Sound>(uri, 1, 0, "LomiriSoundPanel");
+    qmlRegisterType<PulseSound>(uri, 1, 0, "PulseSound");
+    qmlRegisterUncreatableType<AppStreamsModel>(uri, 1, 0, "AppStreamsModel", "the apps property of PulseSound");
 }
 
 void BackendPlugin::initializeEngine(QQmlEngine *engine, const char *uri)

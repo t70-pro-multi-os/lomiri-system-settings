@@ -26,6 +26,7 @@ Build-Depends:
  libgsettings-qt-dev,
  libicu-dev,
  libpolkit-agent-1-dev,
+ libpulse-dev,
  libqmenumodel-dev,
  libqt5sql5-sqlite <!nocheck>,
  libqtdbusmock1-dev <!nocheck>,

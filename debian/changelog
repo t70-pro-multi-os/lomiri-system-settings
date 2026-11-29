@@ -1,3 +1,23 @@
+lomiri-system-settings (1.5.0+0~20261125122844.510+ubports26.04.1~1.gbpa544ab+t70pro2) unstable; urgency=medium
+
+  * Sound: the volume of media, calls, ringtones and notifications, and
+    alarms in Android's 15 steps, where media plays (speaker, headphones,
+    USB or Bluetooth), and the apps playing sound with a volume and a mute
+    button each (PulseAudio, libpulse with the GLib main loop); with the
+    sound menu keeping apps' own volumes (org.ayatana.indicator.sound
+    app-volumes), an app's volume is its share of its kind of sound and
+    stays for its next sounds. In place of lomiri-system-settings-extras'
+    Sound details page and of the ringer volume slider.
+  * Developer options, a new page in the list once the build number in
+    System information is tapped seven times, as on Android
+    (developer-options-enabled): Developer Mode (USB debugging), Restart to
+    Recovery in the power dialog (both from System information's Developer
+    mode page, which is gone) and kernel messages in the system log
+    (journald ReadKMsg, a drop-in a pkexec helper writes; polkit action
+    com.lomiri.system-settings.kernel-messages).
+
+ -- lexia lim <limlexia@gmail.com>  Sun, 29 Nov 2026 13:00:00 +0900
+
 lomiri-system-settings (1.5.0+0~20261125122844.510+ubports26.04.1~1.gbpa544ab+t70pro1) resolute; urgency=medium
 
   * Battery: "Stay awake while charging" switch under "Lock when idle",

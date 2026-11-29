@@ -1,0 +1,22 @@
+{
+    "plugin": "developer-plugin",
+    "icon": "terminal-app-symbolic",
+    "name": "Developer options",
+    "translations": "lomiri-system-settings",
+    "category": "system",
+    "priority": 9,
+    "keywords": [
+        "developer",
+        "debugging",
+        "usb",
+        "adb",
+        "kernel",
+        "log",
+        "dmesg",
+        "journal",
+        "recovery"
+    ],
+    "has-dynamic-keywords": false,
+    "has-dynamic-visibility": true,
+    "page-component": "PageComponent.qml"
+}

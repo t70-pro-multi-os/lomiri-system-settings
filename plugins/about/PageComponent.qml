@@ -17,6 +17,7 @@
  * with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
 
+import GSettings 1.0
 import QtQuick 2.12
 import QtSystemInfo 5.0
 import SystemSettings 1.0
@@ -54,6 +55,21 @@ ItemPage {
 
     NetworkInfo {
         id: wlinfo
+    }
+
+    GSettings {
+        id: settingsSettings
+        schema.id: "com.lomiri.lomiri-system-settings"
+    }
+
+    // The build number's taps count while they follow each other.
+    Timer {
+        id: messageTimer
+        interval: 3000
+        onTriggered: {
+            buildNumberItem.message = "";
+            buildNumberItem.taps = 0;
+        }
     }
 
     Flickable {
@@ -263,11 +279,34 @@ ItemPage {
                 onClicked: pageStack.addPageToNextColumn(root, regulatoryInfo.pageComponent)
             }
 
-            SettingsListItems.SingleValueProgression {
-                objectName: "devmodeItem"
-                text: i18n.tr("Developer mode")
-                visible: !isSnap && (UsbConfig.developerModeCapable || SystemInfo.supportsRebootToRecovery) || showAllUI
-                onClicked: pageStack.addPageToNextColumn(root, Qt.resolvedUrl("DevMode.qml"))
+            // Android's build number: tapped seven times, it puts Developer
+            // options (Developer Mode and more) in the list.
+            SettingsListItems.SingleValue {
+                id: buildNumberItem
+                objectName: "buildNumberItem"
+                visible: !isSnap || showAllUI
+                text: i18n.tr("Build number")
+                value: backendInfos.ubuntuBuildID || deviceInfos.version(DeviceInfo.Os)
+                layout.subtitle.text: message
+                property int taps: 0
+                property string message: ""
+
+                onClicked: {
+                    messageTimer.restart();
+                    if (settingsSettings.developerOptionsEnabled) {
+                        message = i18n.tr("Developer options are already on.");
+                        return;
+                    }
+                    taps++;
+                    var left = 7 - taps;
+                    if (left <= 0) {
+                        settingsSettings.developerOptionsEnabled = true;
+                        message = i18n.tr("Developer options are on. They are in System Settings' list now.");
+                    } else if (taps >= 3) {
+                        message = i18n.tr("%1 more tap to turn on developer options.",
+                                          "%1 more taps to turn on developer options.", left).arg(left);
+                    }
+                }
             }
         }
     }

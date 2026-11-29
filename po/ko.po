@@ -51,7 +51,7 @@ msgstr ""
 
 #: plugins/about/DevMode.qml:104
 msgid "Show Restart to Recovery in the power dialog"
-msgstr ""
+msgstr "전원 메뉴에 '복구 모드로 다시 시작' 표시"
 
 #: plugins/about/DevMode.qml:121
 msgid "You need a passcode or passphrase set to use Developer Mode."
@@ -4084,3 +4084,88 @@ msgstr "숨기기"
 
 #~ msgid "Tap to open the system updater."
 #~ msgstr "누르면 시스템 업데이트 도구를 엽니다."
+
+msgid "Speaker"
+msgstr "스피커"
+
+msgid "USB headphones"
+msgstr "USB 헤드폰"
+
+msgid "USB speaker"
+msgstr "USB 스피커"
+
+msgid "Media"
+msgstr "미디어"
+
+msgid "Calls"
+msgstr "통화"
+
+msgid "Ringtone and notifications"
+msgstr "벨소리와 알림"
+
+msgid "Alarms"
+msgstr "알람"
+
+msgid "Volume:"
+msgstr "음량:"
+
+msgid "The sound server is not running."
+msgstr "소리 서버가 실행 중이 아닙니다."
+
+msgid "Play media to:"
+msgstr "미디어 재생 위치:"
+
+msgid "Connect headphones, a USB audio device or a Bluetooth device to choose where media plays."
+msgstr "헤드폰, USB 오디오 장치나 블루투스 장치를 연결하면 미디어를 어디서 재생할지 고를 수 있습니다."
+
+msgid "Apps playing sound:"
+msgstr "소리를 내는 앱:"
+
+msgid "Paused"
+msgstr "일시 정지됨"
+
+msgid "No app is playing sound."
+msgstr "소리를 내는 앱이 없습니다."
+
+msgid "An app's volume is its share of the volume of its kind of sound above, and stays for the app's next sounds."
+msgstr "앱 음량은 위에서 정한 그 소리 종류 음량에 대한 비율이며, 그 앱이 다음에 내는 소리에도 그대로 적용됩니다."
+
+msgid "Developer options"
+msgstr "개발자 옵션"
+
+msgid "Use developer options"
+msgstr "개발자 옵션 사용"
+
+msgid "These settings are for development. In Developer Mode, anyone can access, change or delete anything on this device by connecting it to another device."
+msgstr "개발용 설정입니다. 개발자 모드에서는 이 기기를 다른 기기에 연결한 누구나 이 기기의 모든 것을 보고, 바꾸고, 지울 수 있습니다."
+
+msgid "Debugging:"
+msgstr "디버깅:"
+
+msgid "USB debugging (adb)"
+msgstr "USB 디버깅 (adb)"
+
+msgid "System log:"
+msgstr "시스템 로그:"
+
+msgid "Kernel messages in the system log"
+msgstr "시스템 로그에 커널 메시지 포함"
+
+msgid "The kernel's messages (dmesg) are kept with the others, for journalctl. The log grows faster."
+msgstr "커널 메시지(dmesg)를 다른 로그와 함께 남겨 journalctl 로 볼 수 있습니다. 로그가 더 빨리 늘어납니다."
+
+msgid "The setting could not be changed."
+msgstr "설정을 바꾸지 못했습니다."
+
+msgid "Build number"
+msgstr "빌드 번호"
+
+msgid "Developer options are already on."
+msgstr "개발자 옵션이 이미 켜져 있습니다."
+
+msgid "Developer options are on. They are in System Settings' list now."
+msgstr "개발자 옵션이 켜졌습니다. 이제 설정 목록에 있습니다."
+
+msgid "%1 more tap to turn on developer options."
+msgid_plural "%1 more taps to turn on developer options."
+msgstr[0] "%1번 더 누르면 개발자 옵션이 켜집니다."

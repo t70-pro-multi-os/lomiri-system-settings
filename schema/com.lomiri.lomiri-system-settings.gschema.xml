@@ -5,6 +5,11 @@
             <summary>Whether the applications should be sorted by name.</summary>
             <description>If true the applications are sorted by name, otherwise by disk size.</description>
         </key>
+        <key name="developer-options-enabled" type="b">
+            <default>false</default>
+            <summary>Whether Developer options are in the list</summary>
+            <description>Turned on by tapping the build number in System information seven times, as on Android, and off with the switch at the top of Developer options.</description>
+        </key>
         <key name="callforwarding-summaries" type="a{ss}">
             <summary>Call forwarding summaries</summary>
             <default>{}</default>

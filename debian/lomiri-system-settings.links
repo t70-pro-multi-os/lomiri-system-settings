@@ -1,0 +1,1 @@
+etc/writable/t70-kernel-messages.conf etc/systemd/journald.conf.d/t70-kernel-messages.conf

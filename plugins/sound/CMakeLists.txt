@@ -1,11 +1,15 @@
 set(QML_SOURCES
+    AppVolumes.qml
     PageComponent.qml
     SoundSelector.qml
 )
 
-add_library(LomiriSoundPanel MODULE plugin.h sound.h plugin.cpp sound.cpp
+pkg_check_modules(PULSE REQUIRED IMPORTED_TARGET libpulse libpulse-mainloop-glib)
+
+add_library(LomiriSoundPanel MODULE plugin.h sound.h pulsesound.h plugin.cpp sound.cpp pulsesound.cpp
 ${QML_SOURCES})
-target_link_libraries(LomiriSoundPanel LomiriSystemSettingsPrivate Qt5::Qml Qt5::Quick Qt5::DBus)
+target_link_libraries(LomiriSoundPanel LomiriSystemSettingsPrivate Qt5::Qml Qt5::Quick Qt5::DBus
+    PkgConfig::PULSE PkgConfig::GLIB PkgConfig::GIO)
 
 set(PLUG_DIR ${PLUGIN_PRIVATE_MODULE_DIR}/Lomiri/SystemSettings/Sound)
 install(TARGETS LomiriSoundPanel DESTINATION ${PLUG_DIR})

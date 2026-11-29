@@ -1,0 +1,12 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Settings > Developer options: the user of the device (an administrator,
+// local and active) changes them without a password, as the time and date
+// (com.lomiri.system-settings.rules).
+polkit.addRule(function(action, subject) {
+	if (action.id == "com.lomiri.system-settings.kernel-messages" &&
+	    subject.local &&
+	    subject.active &&
+	    (subject.isInGroup ("sudo") || subject.isInGroup ("wheel"))) {
+		return polkit.Result.YES;
+	}
+});

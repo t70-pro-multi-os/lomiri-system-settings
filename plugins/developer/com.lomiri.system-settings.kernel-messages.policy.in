@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE policyconfig PUBLIC
+ "-//freedesktop//DTD PolicyKit Policy Configuration 1.0//EN"
+ "http://www.freedesktop.org/standards/PolicyKit/1/policyconfig.dtd">
+<policyconfig>
+  <vendor>Lomiri System Settings</vendor>
+  <vendor_url>https://gitlab.com/ubports/development/core/lomiri-system-settings</vendor_url>
+
+  <!-- Settings > Developer options > Kernel messages in the system log -->
+  <action id="com.lomiri.system-settings.kernel-messages">
+    <description>Keep the kernel's messages in the system log or not</description>
+    <message>Authentication is required to change whether the system log keeps the kernel's messages</message>
+    <defaults>
+      <allow_any>no</allow_any>
+      <allow_inactive>no</allow_inactive>
+      <allow_active>auth_admin_keep</allow_active>
+    </defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">@KERNEL_MESSAGES_HELPER@</annotate>
+  </action>
+</policyconfig>

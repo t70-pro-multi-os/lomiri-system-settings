@@ -1,0 +1,35 @@
+#!/bin/sh
+# SPDX-License-Identifier: GPL-3.0-only
+# Settings > Developer options > Kernel messages in the system log:
+#   kernel-messages-helper on|off
+# Run as root by pkexec (polkit action com.lomiri.system-settings.kernel-messages).
+# Writes the journald drop-in that turns reading the kernel log buffer
+# (ReadKMsg) on or off and restarts journald to read it. The drop-in,
+# /etc/systemd/journald.conf.d/t70-kernel-messages.conf, comes after the
+# others (lxc-android-config.conf has ReadKMsg=no); the package ships it as
+# a link to /etc/writable, as Ubuntu Touch keeps the files of /etc that
+# change (hostname, timezone) where its read-only system image can write.
+set -eu
+case "${1:-}" in
+    on) value=yes ;;
+    off) value=no ;;
+    *) echo "usage: $0 on|off" >&2; exit 2 ;;
+esac
+dropin=/etc/systemd/journald.conf.d/t70-kernel-messages.conf
+if [ -L "$dropin" ]; then
+    file=$(readlink -m "$dropin")
+else
+    file=$dropin
+fi
+dir=$(dirname "$file")
+mkdir -p "$dir"
+tmp=$(mktemp "$dir/.t70-kernel-messages.XXXXXX")
+trap 'rm -f "$tmp"' EXIT
+printf '%s\n' \
+    "# Written by Settings > Developer options > Kernel messages in the system log." \
+    "[Journal]" \
+    "ReadKMsg=$value" > "$tmp"
+chmod 0644 "$tmp"
+mv -f "$tmp" "$file"
+trap - EXIT
+systemctl restart systemd-journald.service

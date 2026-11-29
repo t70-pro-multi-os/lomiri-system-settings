@@ -24,7 +24,6 @@ import Lomiri.Components 1.3
 import SystemSettings 1.0
 import SystemSettings.ListItems 1.0 as SettingsListItems
 import Lomiri.SystemSettings.Sound 1.0
-import Lomiri.Settings.Menus 0.1 as Menus
 import Lomiri.Settings.Components 0.1 as LSC
 import QMenuModel 1.0
 import Lomiri.Connectivity 1.0
@@ -40,6 +39,41 @@ ItemPage {
     flickable: scrollWidget
 
     LomiriSoundPanel { id: backendInfo }
+
+    // Where sound plays, the volume of each kind of sound and of each app
+    // playing (PulseAudio).
+    PulseSound { id: pulse }
+
+    QDBusActionGroup {
+        id: soundActionGroup
+        busType: DBus.SessionBus
+        busName: "org.ayatana.indicator.sound"
+        objectPath: "/org/ayatana/indicator/sound"
+
+        property variant silentMode: action("silent-mode")
+        property variant highVolume: action("high-volume")
+
+        Component.onCompleted: start()
+    }
+
+    function outputLabel(output) {
+        switch (output.kind) {
+        case "speaker": return i18n.tr("Speaker");
+        case "headphones": return i18n.tr("Headphones");
+        case "usb-headphones": return i18n.tr("USB headphones");
+        case "usb-speaker": return i18n.tr("USB speaker");
+        default: return output.description;
+        }
+    }
+
+    // Android's volume streams; ringtones and notifications share one in
+    // Ubuntu Touch (both play as "alert"), as on Android phones by default.
+    readonly property var roleVolumes: [
+        { role: "multimedia", label: i18n.tr("Media"), modem: false },
+        { role: "phone", label: i18n.tr("Calls"), modem: true },
+        { role: "alert", label: i18n.tr("Ringtone and notifications"), modem: false },
+        { role: "alarm", label: i18n.tr("Alarms"), modem: false }
+    ]
 
     GSettings {
         id: keyboardSettings
@@ -110,60 +144,117 @@ ItemPage {
                 }
             }
 
+            SettingsItemTitle {
+                text: i18n.tr("Volume:")
+            }
+
+            Repeater {
+                objectName: "roleVolumes"
+                model: root.roleVolumes
+                delegate: Column {
+                    anchors.left: parent.left
+                    anchors.right: parent.right
+                    visible: !modelData.modem || NetworkingStatus.modemAvailable
+                    readonly property string role: modelData.role
+
+                    SettingsListItems.Standard {
+                        text: modelData.label
+                        showDivider: false
+                        highlightWhenPressed: false
+                        Label {
+                            text: roleSlider.value.toFixed(0) + " / " + pulse.steps
+                        }
+                    }
+                    Item {
+                        anchors.left: parent.left
+                        anchors.right: parent.right
+                        height: roleSlider.height + units.gu(2)
+
+                        Slider {
+                            id: roleSlider
+                            objectName: "roleSlider_" + role
+                            anchors.left: parent.left
+                            anchors.right: parent.right
+                            anchors.margins: units.gu(2)
+                            anchors.verticalCenter: parent.verticalCenter
+                            minimumValue: 0
+                            maximumValue: pulse.steps
+                            live: false
+                            property bool known: false
+                            enabled: pulse.ready && known
+                            function formatValue(v) { return v.toFixed(0) }
+                            function sync() {
+                                var step = pulse.roleVolume(role);
+                                known = step >= 0;
+                                if (known)
+                                    value = step;
+                            }
+                            Component.onCompleted: sync()
+                            Connections {
+                                target: pulse
+                                function onRoleVolumesChanged() { roleSlider.sync() }
+                            }
+                            onValueChanged: {
+                                var step = Math.round(value);
+                                if (enabled && step !== pulse.roleVolume(role))
+                                    pulse.setRoleVolume(role, step);
+                            }
+                        }
+                    }
+                    SettingsListItems.ThinDivider {}
+                }
+            }
+
+            SettingsListItems.Standard {
+                id: highVolumeWarning
+                visible: soundActionGroup.highVolume.state == true
+                color: theme.palette.normal.negative
+                text: i18n.tr("High volume can damage your hearing.")
+            }
+
+            SettingsListItems.Standard {
+                visible: !pulse.ready
+                text: i18n.tr("The sound server is not running.")
+                highlightWhenPressed: false
+            }
+
+            SettingsItemTitle {
+                text: i18n.tr("Play media to:")
+            }
+
+            Repeater {
+                objectName: "outputs"
+                model: pulse.outputs
+                delegate: SettingsListItems.Standard {
+                    objectName: "output_" + index
+                    text: root.outputLabel(modelData)
+                    onClicked: pulse.selectOutput(modelData.id)
+                    Icon {
+                        name: "tick"
+                        width: units.gu(2)
+                        height: width
+                        visible: modelData.id === pulse.activeOutput
+                    }
+                }
+            }
+
+            SettingsListItems.Standard {
+                visible: pulse.ready && pulse.outputs.length <= 1
+                text: i18n.tr("Connect headphones, a USB audio device or a Bluetooth device to choose where media plays.")
+                layout.title.maximumLineCount: 3
+                layout.title.wrapMode: Text.WordWrap
+                highlightWhenPressed: false
+            }
+
+            AppVolumes {
+                pulse: pulse
+            }
+
             Column  {
                 anchors.left: parent.left
                 anchors.right: parent.right
                 visible: NetworkingStatus.modemAvailable
 
-                SettingsItemTitle {
-                    text: i18n.tr("Ringer volume:")
-                }
-
-                QDBusActionGroup {
-                    id: soundActionGroup
-                    busType: DBus.SessionBus
-                    busName: "org.ayatana.indicator.sound"
-                    objectPath: "/org/ayatana/indicator/sound"
-
-                    property variant volume: action("volume")
-                    property variant silentMode: action("silent-mode")
-                    property variant highVolume: action("high-volume")
-
-                    Component.onCompleted: start()
-                }
-
-                Menus.SliderMenu {
-                    id: volumeSlider
-                    objectName: "sliderMenu"
-                    enabled: soundActionGroup.volume.state != null
-                    minimumValue: 0.0
-                    maximumValue: 1.0
-                    minIcon: "image://theme/audio-volume-low-zero"
-                    maxIcon: "image://theme/audio-volume-high"
-
-                    property real serverValue: soundActionGroup.volume.state
-
-                    LSC.ServerPropertySynchroniser {
-                        userTarget: volumeSlider
-                        userProperty: "value"
-                        serverTarget: volumeSlider
-                        serverProperty: "serverValue"
-                        maximumWaitBufferInterval: 16
-
-                        onSyncTriggered: (value) => soundActionGroup.volume.updateState(value)
-                    }
-                }
-
-                SettingsListItems.Standard {
-                    id: highVolumeWarning
-                    visible: soundActionGroup.highVolume.state == true
-                    color: theme.palette.normal.negative
-                    text: i18n.tr("High volume can damage your hearing.")
-                    divider.visible: false
-                }
-
-                // with highVolumeWarning not visible there would be no divider -> enforce a divider here
-                SettingsListItems.Divider {}
 
                 SettingsItemTitle {
                     text: i18n.tr("Phone calls:")

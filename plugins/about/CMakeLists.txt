@@ -20,7 +20,6 @@ set(QML_SOURCES
     StorageBar.qml
     StorageItem.qml
     Version.qml
-    DevMode.qml
     fakepkgslist.xml
 )
 

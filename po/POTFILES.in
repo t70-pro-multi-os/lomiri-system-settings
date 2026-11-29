@@ -9,7 +9,6 @@ lib/LomiriSystemSettingsPrivate/i18n.cpp
 lib/LomiriSystemSettingsPrivate/i18n.h
 lib/LomiriSystemSettingsPrivate/systemimage.cpp
 lib/LomiriSystemSettingsPrivate/systemimage.h
-plugins/about/DevMode.qml
 plugins/about/EntryComponent.qml
 plugins/about/License.qml
 plugins/about/PageComponent.qml
@@ -109,6 +108,7 @@ plugins/brightness/plugin.cpp
 plugins/brightness/plugin.h
 plugins/brightness/plugin/brightness-plugin.cpp
 plugins/brightness/plugin/brightness-plugin.h
+plugins/developer/PageComponent.qml
 plugins/example/PageComponent.qml
 plugins/example/example-plugin.cpp
 plugins/example/example-plugin.h
@@ -240,6 +240,7 @@ plugins/security-privacy/securityprivacy.h
 plugins/security-privacy/sims.js
 plugins/security-privacy/trust-store-model.cpp
 plugins/security-privacy/trust-store-model.h
+plugins/sound/AppVolumes.qml
 plugins/sound/PageComponent.qml
 plugins/sound/SoundSelector.qml
 plugins/sound/plugin.cpp

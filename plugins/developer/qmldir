@@ -1,0 +1,2 @@
+module Lomiri.SystemSettings.Developer
+plugin LomiriDeveloperPanel
