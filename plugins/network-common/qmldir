@@ -1,7 +1,19 @@
 module Lomiri.SystemSettings.Network
 plugin LomiriNetworkSettings
+ButtonRow 1.0 ButtonRow.qml
 ConnectionSettings 1.0 ConnectionSettings.qml
 ConnectionSettingsPage 1.0 ConnectionSettingsPage.qml
+CopyRow 1.0 CopyRow.qml
+LogPage 1.0 LogPage.qml
 MobileDataSettingsPage 1.0 MobileDataSettingsPage.qml
+TailscaleAboutPage 1.0 TailscaleAboutPage.qml
+TailscaleAccountsPage 1.0 TailscaleAccountsPage.qml
+TailscaleDnsPage 1.0 TailscaleDnsPage.qml
+TailscaleExitNodePage 1.0 TailscaleExitNodePage.qml
+TailscaleLoginPage 1.0 TailscaleLoginPage.qml
+TailscalePage 1.0 TailscalePage.qml
+TailscalePeerPage 1.0 TailscalePeerPage.qml
+TailscaleSubnetsPage 1.0 TailscaleSubnetsPage.qml
 WireGuardImportPage 1.0 WireGuardImportPage.qml
 WireGuardPage 1.0 WireGuardPage.qml
+WireGuardQrScanPage 1.0 WireGuardQrScanPage.qml

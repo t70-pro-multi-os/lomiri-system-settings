@@ -1,1 +1,2 @@
 etc/writable/t70-kernel-messages.conf etc/systemd/journald.conf.d/t70-kernel-messages.conf
+usr/lib/systemd/user/lomiri-system-settings-tailscale-key-expiry.timer usr/lib/systemd/user/timers.target.wants/lomiri-system-settings-tailscale-key-expiry.timer

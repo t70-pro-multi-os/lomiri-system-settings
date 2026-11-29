@@ -1,0 +1,2 @@
+Suggested exit node: device3.tail0000.ts.net.
+To accept this suggestion, use `tailscale set --exit-node=device3.tail0000.ts.net.`.

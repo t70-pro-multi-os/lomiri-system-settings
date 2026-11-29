@@ -1,0 +1,44 @@
+#!/usr/bin/python3
+# SPDX-License-Identifier: GPL-3.0-only
+# Tells the user, with a notification, when this device's Tailscale key
+# expires within a week or has expired, as the Tailscale apps do ("Tailscale
+# sign-in expires soon"). Run daily by
+# lomiri-system-settings-tailscale-key-expiry.timer; quiet when Tailscale is
+# not installed, not logged in, or the key does not expire.
+import datetime
+import gettext
+import json
+import os
+import subprocess
+
+# The strings are in the translation template through tailscale.cpp.
+_ = gettext.translation("lomiri-system-settings", fallback=True).gettext
+
+cli = next((p for p in ("/snap/bin/tailscale", "/usr/bin/tailscale", "/usr/sbin/tailscale")
+            if os.access(p, os.X_OK)), None)
+if cli is None:
+    raise SystemExit(0)
+try:
+    status = json.loads(subprocess.run([cli, "status", "--json"], capture_output=True, timeout=30).stdout)
+except (OSError, ValueError, subprocess.TimeoutExpired):
+    raise SystemExit(0)
+expiry = (status.get("Self") or {}).get("KeyExpiry")
+if not expiry or expiry.startswith("0001-") or status.get("BackendState") not in ("Running", "Stopped"):
+    raise SystemExit(0)
+# Go's RFC 3339 with nanoseconds: keep seconds.
+when = datetime.datetime.fromisoformat(expiry[:19] + "+00:00")
+left = when - datetime.datetime.now(datetime.timezone.utc)
+if left > datetime.timedelta(days=7):
+    raise SystemExit(0)
+if left.total_seconds() <= 0:
+    title = _("Tailscale sign-in expired")
+    body = _("Log in again on the Tailscale page of System Settings to keep this device connected.")
+else:
+    days = max(1, left.days)
+    title = _("Tailscale sign-in expires soon")
+    body = _("Days left: %d. Reauthenticate on the Tailscale page of System Settings.") % days
+subprocess.run(["gdbus", "call", "--session", "--dest", "org.freedesktop.Notifications",
+                "--object-path", "/org/freedesktop/Notifications",
+                "--method", "org.freedesktop.Notifications.Notify",
+                "Tailscale", "0", "security-alert", title, body, "[]", "{}", "0"],
+               capture_output=True)

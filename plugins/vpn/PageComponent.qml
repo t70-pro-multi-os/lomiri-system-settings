@@ -35,6 +35,22 @@ ItemPage {
     flickable: scrollWidget
 
     property var diag
+    property string exportMessage: ""
+
+    // As the WireGuard apps' "Allow multiple simultaneous tunnels": off,
+    // turning one WireGuard VPN on turns the others off.
+    VpnPreferences {
+        id: vpnSettings
+    }
+
+    WireGuardExporter {
+        id: exporter
+        onExported: function(ok, path, error) {
+            root.exportMessage = ok ? i18n.tr("Saved to “%1”. It holds private keys: keep it safe.").arg(path)
+                               : error === "none" ? i18n.tr("No WireGuard VPNs to export.")
+                               : i18n.tr("Could not export: %1").arg(error);
+        }
+    }
 
     function openConnection(connection, isNew) {
         pageStack.addPageToNextColumn(root, vpnEditorDialog, {
@@ -99,6 +115,7 @@ ItemPage {
             }
 
             Repeater {
+                id: wgRepeater
                 model: wireguard
                 delegate: SettingsListItems.Standard {
                     id: wgItem
@@ -116,7 +133,16 @@ ItemPage {
                         id: wgSwitch
                         objectName: "wireguardSwitch_" + index
                         checked: wgItem.connection.state !== ""
-                        onTriggered: checked ? wgItem.connection.connectNow() : wgItem.connection.disconnectNow()
+                        onTriggered: {
+                            if (checked && !vpnSettings.multipleTunnels) {
+                                for (var i = 0; i < wgRepeater.count; i++) {
+                                    var other = wgRepeater.itemAt(i);
+                                    if (i !== index && other && other.connection.state !== "")
+                                        other.connection.disconnectNow();
+                                }
+                            }
+                            checked ? wgItem.connection.connectNow() : wgItem.connection.disconnectNow();
+                        }
                         Connections {
                             target: wgItem.connection
                             function onChanged() { wgSwitch.checked = wgItem.connection.state !== "" }
@@ -141,16 +167,64 @@ ItemPage {
                 }
             }
 
-            /* Tailscale, when installed (the tailscale snap). */
+            SettingsListItems.Standard {
+                objectName: "wireguardMultiple"
+                text: i18n.tr("Allow several WireGuard VPNs at once")
+                layout.subtitle.text: vpnSettings.multipleTunnels ? i18n.tr("Several WireGuard VPNs may be on at the same time.")
+                                                                 : i18n.tr("Turning one WireGuard VPN on turns the others off.")
+                layout.subtitle.maximumLineCount: 2
+                layout.subtitle.wrapMode: Text.WordWrap
+                Switch {
+                    objectName: "wireguardMultipleSwitch"
+                    checked: vpnSettings.multipleTunnels
+                    onTriggered: vpnSettings.multipleTunnels = checked
+                }
+            }
+
+            SettingsListItems.Standard {
+                objectName: "wireguardAllOff"
+                visible: wireguard.count > 0
+                text: i18n.tr("Turn All WireGuard VPNs Off")
+                onClicked: {
+                    for (var i = 0; i < wgRepeater.count; i++) {
+                        var item = wgRepeater.itemAt(i);
+                        if (item && item.connection.state !== "")
+                            item.connection.disconnectNow();
+                    }
+                }
+            }
+
+            SettingsListItems.StandardProgression {
+                objectName: "wireguardExportAll"
+                visible: wireguard.count > 0
+                text: i18n.tr("Export WireGuard VPNs to a Zip File")
+                layout.subtitle.text: root.exportMessage !== "" ? root.exportMessage : i18n.tr("Saved in Downloads")
+                layout.subtitle.maximumLineCount: 3
+                layout.subtitle.wrapMode: Text.WordWrap
+                enabled: !exporter.busy
+                progressionVisible: false
+                onClicked: exporter.exportAll()
+            }
+
+            SettingsListItems.StandardProgression {
+                objectName: "wireguardLog"
+                text: i18n.tr("WireGuard Log")
+                onClicked: pageStack.addPageToNextColumn(root, logPage,
+                                                         { unit: "NetworkManager.service", matches: ["wireguard", "wg"],
+                                                           fileName: "wireguard-log" })
+            }
+
+            /* Tailscale, when installed (the tailscale snap): its page has the
+               accounts, exit node, subnets, DNS, devices and settings. */
 
             Tailscale {
                 id: tailscale
-                onLoginUrl: function(url) { Qt.openUrlExternally(url) }
             }
 
             Timer {
                 interval: 5000
                 repeat: true
+                triggeredOnStart: true
                 running: tailscale.available && root.visible
                 onTriggered: tailscale.refresh()
             }
@@ -160,22 +234,31 @@ ItemPage {
                 text: "Tailscale"
             }
 
-            SettingsListItems.Standard {
+            SettingsListItems.StandardProgression {
                 objectName: "tailscale"
                 visible: tailscale.available
                 text: "Tailscale"
                 layout.subtitle.text: root.tailscaleState()
                 layout.subtitle.maximumLineCount: 2
+                layout.subtitle.wrapMode: Text.WordWrap
+                onClicked: pageStack.addPageToNextColumn(root, tailscalePage, { tailscale: tailscale })
 
                 ActivityIndicator {
                     running: tailscale.busy
                     visible: running
                 }
+                Icon {
+                    visible: (tailscale.info.health || []).length > 0
+                    width: units.gu(2.5)
+                    height: width
+                    name: "dialog-warning-symbolic"
+                    color: theme.palette.normal.activity
+                }
                 Switch {
                     id: tailscaleSwitch
                     objectName: "tailscaleSwitch"
                     enabled: !tailscale.busy && tailscale.state !== "" && tailscale.state !== "NeedsLogin"
-                             && tailscale.state !== "NeedsMachineAuth"
+                             && tailscale.state !== "NeedsMachineAuth" && tailscale.state !== "NoState"
                     checked: tailscale.state === "Running" || tailscale.state === "Starting"
                     onTriggered: tailscale.setRunning(checked)
                     Connections {
@@ -190,53 +273,22 @@ ItemPage {
                     }
                 }
             }
-
-            SettingsListItems.SingleValue {
-                visible: tailscale.available && tailscale.state === "Running" && tailscale.hostName !== ""
-                text: i18n.tr("Device name")
-                value: tailscale.hostName
-            }
-
-            SettingsListItems.SingleValue {
-                visible: tailscale.available && tailscale.state === "Running" && tailscale.addresses.length > 0
-                text: i18n.tr("Tailscale addresses")
-                value: tailscale.addresses.join(", ")
-            }
-
-            SettingsListItems.SingleValue {
-                visible: tailscale.available && tailscale.state === "Running" && tailscale.tailnet !== ""
-                text: i18n.tr("Tailnet")
-                value: tailscale.tailnet
-            }
-
-            ListItem.SingleControl {
-                visible: tailscale.available && tailscale.state === "NeedsLogin"
-                control: Button {
-                    objectName: "tailscaleLogin"
-                    text: i18n.tr("Log In to Tailscale…")
-                    enabled: !tailscale.busy
-                    onClicked: tailscale.login()
-                }
-            }
-
-            Label {
-                anchors { left: parent.left; right: parent.right; margins: units.gu(2) }
-                visible: tailscale.available && text !== ""
-                text: tailscale.error === "" ? ""
-                      : tailscale.error === "operator" ? i18n.tr("Could not get permission to control Tailscale.")
-                      : tailscale.error === "daemon" ? i18n.tr("The Tailscale service is not running.")
-                      : tailscale.error
-                color: theme.palette.normal.negative
-                wrapMode: Text.WordWrap
-            }
         }
     }
 
     function tailscaleState() {
+        if (tailscale.error === "operator")
+            return i18n.tr("Could not get permission to control Tailscale.");
         switch (tailscale.state) {
         case "Running":
-            return tailscale.addresses.length > 0
-                   ? i18n.tr("Connected (%1)").arg(tailscale.addresses[0]) : i18n.tr("Connected");
+            var exit = tailscale.prefs.autoExitNode ? i18n.tr("Best available") : "";
+            for (var i = 0; exit === "" && i < tailscale.peers.length; i++) {
+                if (tailscale.peers[i].exitNode)
+                    exit = tailscale.peers[i].name;
+            }
+            var ip = tailscale.self.ipv4 || "";
+            return exit !== "" ? i18n.tr("Connected, using exit node %1").arg(exit)
+                 : ip !== "" ? i18n.tr("Connected (%1)").arg(ip) : i18n.tr("Connected");
         case "Starting":
             return i18n.tr("Connecting…");
         case "Stopped":
@@ -253,6 +305,16 @@ ItemPage {
     Component {
         id: wireGuardPage
         WireGuardPage {}
+    }
+
+    Component {
+        id: tailscalePage
+        TailscalePage {}
+    }
+
+    Component {
+        id: logPage
+        LogPage {}
     }
 
     Component {

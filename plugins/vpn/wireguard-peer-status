@@ -1,0 +1,21 @@
+#!/bin/sh
+# SPDX-License-Identifier: GPL-3.0-only
+# A WireGuard tunnel's peers as System Settings shows them: per peer, its
+# public key, endpoint, latest handshake (seconds since the epoch) and the
+# bytes received and sent, tab-separated. `wg show <iface> dump` needs root;
+# the private key (its first line) and the preshared keys are left out.
+# Run through pkexec; polkit action com.lomiri.system-settings.wireguard-status.
+set -eu
+[ -n "${PKEXEC_UID:-}" ] || { echo "wireguard-peer-status: run through pkexec" >&2; exit 2; }
+iface=${1:-}
+case "$iface" in
+    "" | *[!A-Za-z0-9_.-]*) echo "wireguard-peer-status: no interface" >&2; exit 2 ;;
+esac
+[ "${#iface}" -le 15 ] || exit 2
+# WireGuard interfaces only.
+grep -qx DEVTYPE=wireguard "/sys/class/net/$iface/uevent" 2>/dev/null \
+    || { echo "wireguard-peer-status: $iface is not a WireGuard interface" >&2; exit 3; }
+command -v wg >/dev/null || { echo "wireguard-peer-status: wg is not installed" >&2; exit 4; }
+# dump, per peer: public-key preshared-key endpoint allowed-ips
+# latest-handshake transfer-rx transfer-tx persistent-keepalive
+wg show "$iface" dump | tail -n +2 | awk -F '\t' 'NF >= 7 { print $1 "\t" $3 "\t" $5 "\t" $6 "\t" $7 }'

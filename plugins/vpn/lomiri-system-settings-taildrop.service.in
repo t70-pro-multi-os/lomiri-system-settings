@@ -1,0 +1,10 @@
+[Unit]
+Description=Taildrop: receive files sent through Tailscale into Downloads
+
+[Service]
+ExecStart=@CMAKE_INSTALL_FULL_LIBEXECDIR@/lomiri-system-settings/tailscale-taildrop-receive
+Restart=on-failure
+RestartSec=30
+
+[Install]
+WantedBy=default.target

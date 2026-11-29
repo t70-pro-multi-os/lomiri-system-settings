@@ -1,0 +1,13 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// The device's administrators (the sudo group, as phablet) may see the
+// per-peer traffic and handshakes of WireGuard VPNs on the VPN page, as the
+// WireGuard apps show them; the helper prints no private or preshared keys.
+
+polkit.addRule(function(action, subject) {
+	if (action.id == "com.lomiri.system-settings.wireguard-status" &&
+	    subject.local &&
+	    subject.active &&
+	    (subject.isInGroup("sudo") || subject.isInGroup("wheel"))) {
+		return polkit.Result.YES;
+	}
+});

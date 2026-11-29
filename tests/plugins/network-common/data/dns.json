@@ -1,0 +1,33 @@
+{
+  "TailscaleDNS": true,
+  "CurrentTailnet": {
+    "MagicDNSEnabled": true,
+    "MagicDNSSuffix": "tail0000.ts.net",
+    "SelfDNSName": "device0.tail0000.ts.net."
+  },
+  "Resolvers": [
+    {
+      "Addr": "192.0.2.53"
+    },
+    {
+      "Addr": "1.1.1.1"
+    }
+  ],
+  "SplitDNSRoutes": {
+    "corp.example.com": [
+      {
+        "Addr": "192.0.2.54"
+      }
+    ]
+  },
+  "SearchDomains": [
+    "tail0000.ts.net"
+  ],
+  "SystemDNS": {
+    "Nameservers": [
+      "127.0.1.1"
+    ],
+    "SearchDomains": [],
+    "MatchDomains": []
+  }
+}

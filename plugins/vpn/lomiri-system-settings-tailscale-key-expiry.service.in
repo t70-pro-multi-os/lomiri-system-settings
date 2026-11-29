@@ -1,0 +1,6 @@
+[Unit]
+Description=Remind the user when the Tailscale key of this device expires
+
+[Service]
+Type=oneshot
+ExecStart=@CMAKE_INSTALL_FULL_LIBEXECDIR@/lomiri-system-settings/tailscale-key-expiry

@@ -19,11 +19,15 @@ import Lomiri.Components 1.3
 import SystemSettings 1.0
 import SystemSettings.ListItems 1.0 as SettingsListItems
 import Lomiri.SystemSettings.Network 1.0
+import "TailscaleTime.js" as T
 
-/* A WireGuard VPN, new or saved: name, the interface's keys, addresses, DNS
- * servers and listen port, and its peers (public key, endpoint, allowed IPs,
- * persistent keepalive, preshared key). Keys stay hidden; a saved key field
- * left empty keeps the saved key. */
+/* A WireGuard VPN, new or saved, as the WireGuard apps' tunnel editor and
+ * details: name, the interface's keys, addresses, DNS servers and search
+ * domains, listen port and MTU, connecting automatically, and its peers
+ * (public key, preshared key, allowed IPs with "exclude private IPs",
+ * endpoint, persistent keepalive); while connected, the traffic and latest
+ * handshake of each peer; exporting it as a wg-quick file. Keys stay hidden;
+ * a saved key field left empty keeps the saved key. */
 ItemPage {
     id: page
     objectName: "wireGuardPage"
@@ -37,6 +41,56 @@ ItemPage {
     title: editor.uuid === "" ? i18n.tr("Add WireGuard VPN")
                               : (editor.values.name !== undefined ? editor.values.name : "WireGuard")
     flickable: flick
+
+    // The public IPv4 networks: 0.0.0.0/0 without the private, loopback,
+    // link-local and multicast ranges, as the WireGuard apps' "Exclude
+    // private IPs" (wireguard-android's IPV4_PUBLIC_NETWORKS).
+    readonly property var publicNetworks: [
+        "0.0.0.0/5", "8.0.0.0/7", "11.0.0.0/8", "12.0.0.0/6", "16.0.0.0/4", "32.0.0.0/3",
+        "64.0.0.0/2", "128.0.0.0/3", "160.0.0.0/5", "168.0.0.0/6", "172.0.0.0/12",
+        "172.32.0.0/11", "172.64.0.0/10", "172.128.0.0/9", "173.0.0.0/8", "174.0.0.0/7",
+        "176.0.0.0/4", "192.0.0.0/9", "192.128.0.0/11", "192.160.0.0/13", "192.169.0.0/16",
+        "192.170.0.0/15", "192.172.0.0/14", "192.176.0.0/12", "192.192.0.0/10",
+        "193.0.0.0/8", "194.0.0.0/7", "196.0.0.0/6", "200.0.0.0/5", "208.0.0.0/4"
+    ]
+    property string exportedPath: ""
+
+    function splitList(text) {
+        return text.split(/[,\s]+/).filter(function(s) { return s !== ""; });
+    }
+
+    function excludesPrivate(text) {
+        var list = splitList(text);
+        return publicNetworks.every(function(n) { return list.indexOf(n) >= 0; });
+    }
+
+    function routesAll4(text) {
+        return splitList(text).indexOf("0.0.0.0/0") >= 0;
+    }
+
+    // Allowed IPs with the private ranges left out (the public networks and
+    // the tunnel's IPv4 DNS servers instead of 0.0.0.0/0), or back.
+    function withPrivateExcluded(text, exclude) {
+        var list = splitList(text);
+        var dns = splitList(dnsField.text).filter(function(d) { return /^\d+\.\d+\.\d+\.\d+$/.test(d); })
+                                         .map(function(d) { return d + "/32"; });
+        var drop = exclude ? ["0.0.0.0/0"] : publicNetworks.concat(dns);
+        list = list.filter(function(n) { return drop.indexOf(n) < 0; });
+        var add = exclude ? publicNetworks.concat(dns) : ["0.0.0.0/0"];
+        for (var i = 0; i < add.length; i++) {
+            if (list.indexOf(add[i]) < 0)
+                list.push(add[i]);
+        }
+        return list.join(", ");
+    }
+
+    function peerStatus(publicKey) {
+        for (var i = 0; i < status.peers.length; i++) {
+            if (status.peers[i].publicKey === publicKey)
+                return status.peers[i];
+        }
+        return null;
+    }
 
     function newPeer() {
         return { publicKey: "", endpoint: "", allowedIps: "0.0.0.0/0, ::/0", keepalive: "25",
@@ -63,7 +117,10 @@ ItemPage {
         nameField.text = v.name;
         addressesField.text = v.addresses;
         dnsField.text = v.dns;
+        searchField.text = v.dnsSearch || "";
         portField.text = v.listenPort > 0 ? String(v.listenPort) : "";
+        mtuField.text = v.mtu > 0 ? String(v.mtu) : "";
+        autoconnectSwitch.checked = v.autoconnect === true;
         publicKeyField.text = v.publicKey;
         var list = [];
         for (var j = 0; j < v.peers.length; j++) {
@@ -82,7 +139,8 @@ ItemPage {
                         allowedIps: peers[i].allowedIps, keepalive: peers[i].keepalive,
                         presharedKey: peers[i].presharedKey });
         editor.save({ name: nameField.text, privateKey: privateKeyField.text, addresses: addressesField.text,
-                      dns: dnsField.text, listenPort: portField.text, peers: list });
+                      dns: dnsField.text, dnsSearch: searchField.text, listenPort: portField.text,
+                      mtu: mtuField.text, autoconnect: autoconnectSwitch.checked, peers: list });
     }
 
     function errorText(error) {
@@ -99,6 +157,10 @@ ItemPage {
             return i18n.tr("Enter a valid DNS server address.");
         case "listenPort":
             return i18n.tr("Enter a listen port from 1 to 65535, or leave it empty.");
+        case "dnsSearch":
+            return i18n.tr("Enter search domains as example.com, separated by commas.");
+        case "mtu":
+            return i18n.tr("Enter an MTU from 576 to 65456, or leave it empty.");
         case "noPeer":
             return i18n.tr("Add a peer.");
         case "peerKey":
@@ -113,9 +175,10 @@ ItemPage {
             return i18n.tr("Enter a valid preshared key, or leave it empty.");
         case "secrets":
             return i18n.tr("Could not read the saved keys. Try again.");
-        case "file":
         case "gone":
             return i18n.tr("This VPN is no longer saved.");
+        case "file":
+            return i18n.tr("Could not write the file.");
         default:
             return error;
         }
@@ -137,6 +200,19 @@ ItemPage {
             if (ok)
                 pageStack.removePages(page);
         }
+    }
+
+    WireGuardStatus {
+        id: status
+        iface: conn.state === "connected" ? (editor.values.iface || "") : ""
+    }
+
+    Timer {
+        interval: 2000
+        repeat: true
+        triggeredOnStart: true
+        running: page.visible && status.iface !== ""
+        onTriggered: status.refresh()
     }
 
     Component.onCompleted: load()
@@ -189,12 +265,23 @@ ItemPage {
                 }
 
                 Label { text: i18n.tr("Public key") }
-                TextField {
-                    id: publicKeyField
-                    objectName: "wgPublicKey"
+                Row {
                     width: parent.width
-                    readOnly: true
-                    placeholderText: i18n.tr("From the private key")
+                    spacing: units.gu(1)
+                    TextField {
+                        id: publicKeyField
+                        objectName: "wgPublicKey"
+                        width: parent.width - copyKey.width - parent.spacing
+                        readOnly: true
+                        placeholderText: i18n.tr("From the private key")
+                    }
+                    Button {
+                        id: copyKey
+                        objectName: "wgCopyPublicKey"
+                        text: i18n.tr("Copy")
+                        enabled: publicKeyField.text !== ""
+                        onClicked: Clipboard.push(publicKeyField.text)
+                    }
                 }
 
                 Label { text: i18n.tr("Addresses") }
@@ -215,6 +302,15 @@ ItemPage {
                     inputMethodHints: Qt.ImhNoAutoUppercase | Qt.ImhNoPredictiveText
                 }
 
+                Label { text: i18n.tr("Search domains") }
+                TextField {
+                    id: searchField
+                    objectName: "wgDnsSearch"
+                    width: parent.width
+                    placeholderText: i18n.tr("Optional")
+                    inputMethodHints: Qt.ImhNoAutoUppercase | Qt.ImhNoPredictiveText
+                }
+
                 Label { text: i18n.tr("Listen port") }
                 TextField {
                     id: portField
@@ -223,6 +319,38 @@ ItemPage {
                     placeholderText: i18n.tr("Automatic")
                     inputMethodHints: Qt.ImhDigitsOnly
                 }
+
+                Label { text: i18n.tr("MTU") }
+                TextField {
+                    id: mtuField
+                    objectName: "wgMtu"
+                    width: parent.width
+                    placeholderText: i18n.tr("Automatic")
+                    inputMethodHints: Qt.ImhDigitsOnly
+                }
+            }
+
+            SettingsListItems.Standard {
+                objectName: "wgAutoconnect"
+                text: i18n.tr("Connect automatically")
+                layout.subtitle.text: i18n.tr("Turn this VPN on when the device starts or a network connects.")
+                layout.subtitle.maximumLineCount: 2
+                layout.subtitle.wrapMode: Text.WordWrap
+                Switch {
+                    id: autoconnectSwitch
+                    objectName: "wgAutoconnectSwitch"
+                }
+            }
+
+            SettingsItemTitle {
+                visible: status.iface !== ""
+                text: i18n.tr("Status")
+            }
+
+            SettingsListItems.SingleValue {
+                visible: status.iface !== ""
+                text: i18n.tr("Transfer")
+                value: i18n.tr("rx: %1, tx: %2").arg(T.bytes(status.rxBytes)).arg(T.bytes(status.txBytes))
             }
 
             Repeater {
@@ -261,12 +389,37 @@ ItemPage {
                         }
                         Label { text: i18n.tr("Allowed IPs") }
                         TextField {
+                            id: allowedField
                             objectName: "wgPeerAllowed_" + index
                             width: parent.width
                             text: peerItem.peer.allowedIps
                             placeholderText: "0.0.0.0/0, ::/0"
                             inputMethodHints: Qt.ImhNoAutoUppercase | Qt.ImhNoPredictiveText
                             onTextChanged: if (page.peers[index]) page.peers[index].allowedIps = text
+                        }
+                        Row {
+                            spacing: units.gu(1)
+                            visible: page.routesAll4(allowedField.text) || page.excludesPrivate(allowedField.text)
+                            CheckBox {
+                                id: excludeBox
+                                objectName: "wgExcludePrivate_" + index
+                                checked: page.excludesPrivate(allowedField.text)
+                                onTriggered: allowedField.text = page.withPrivateExcluded(allowedField.text, checked)
+                            }
+                            Label {
+                                anchors.verticalCenter: parent.verticalCenter
+                                text: i18n.tr("Exclude private IPs")
+                            }
+                        }
+                        Label {
+                            readonly property var st: page.peerStatus(peerItem.peer.publicKey)
+                            visible: st !== null
+                            width: parent.width
+                            text: st ? [i18n.tr("Latest handshake: %1").arg(st.latestHandshake > 0 ? T.ago(st.latestHandshake) : i18n.tr("never")),
+                                        i18n.tr("Transfer: rx: %1, tx: %2").arg(T.bytes(st.rxBytes)).arg(T.bytes(st.txBytes))].join("\n")
+                                     : ""
+                            wrapMode: Text.WordWrap
+                            color: theme.palette.normal.backgroundSecondaryText
                         }
                         Label { text: i18n.tr("Persistent keepalive (seconds)") }
                         TextField {
@@ -299,15 +452,12 @@ ItemPage {
                 }
             }
 
-            SettingsListItems.SingleControl {
-                Button {
-                    objectName: "wgAddPeer"
-                    text: i18n.tr("Add peer")
-                    anchors { left: parent.left; right: parent.right; margins: units.gu(2) }
-                    onClicked: {
-                        page.peers.push(page.newPeer());
-                        page.peersChanged();
-                    }
+            ButtonRow {
+                objectName: "wgAddPeer"
+                text: i18n.tr("Add peer")
+                onClicked: {
+                    page.peers.push(page.newPeer());
+                    page.peersChanged();
                 }
             }
 
@@ -319,26 +469,35 @@ ItemPage {
                 wrapMode: Text.WordWrap
             }
 
-            SettingsListItems.SingleControl {
-                Button {
-                    objectName: "wgSave"
-                    text: i18n.tr("Save")
-                    color: theme.palette.normal.positive
-                    enabled: !editor.busy
-                    anchors { left: parent.left; right: parent.right; margins: units.gu(2) }
-                    onClicked: page.save()
-                }
+            ButtonRow {
+                objectName: "wgSave"
+                text: i18n.tr("Save")
+                color: theme.palette.normal.positive
+                enabled: !editor.busy
+                onClicked: page.save()
             }
 
-            SettingsListItems.SingleControl {
+            ButtonRow {
                 visible: editor.uuid !== ""
-                Button {
-                    objectName: "wgDelete"
-                    text: i18n.tr("Delete this VPN")
-                    color: theme.palette.normal.negative
-                    anchors { left: parent.left; right: parent.right; margins: units.gu(2) }
-                    onClicked: conn.forget()
-                }
+                objectName: "wgExport"
+                text: i18n.tr("Export Configuration File")
+                enabled: editor.values.hasPrivateKey === true
+                onClicked: page.exportedPath = editor.exportConfig()
+            }
+
+            Label {
+                anchors { left: parent.left; right: parent.right; margins: units.gu(2) }
+                visible: page.exportedPath !== ""
+                text: i18n.tr("Saved to “%1”. It holds the private key: keep it safe.").arg(page.exportedPath)
+                wrapMode: Text.WrapAnywhere
+            }
+
+            ButtonRow {
+                visible: editor.uuid !== ""
+                objectName: "wgDelete"
+                text: i18n.tr("Delete this VPN")
+                color: theme.palette.normal.negative
+                onClicked: conn.forget()
             }
         }
     }

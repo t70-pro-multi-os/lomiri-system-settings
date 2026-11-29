@@ -1,0 +1,10 @@
+[Unit]
+Description=Daily check of the Tailscale key expiry of this device
+
+[Timer]
+OnStartupSec=10min
+OnUnitActiveSec=1d
+Persistent=true
+
+[Install]
+WantedBy=timers.target

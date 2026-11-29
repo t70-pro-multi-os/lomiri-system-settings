@@ -1,0 +1,16 @@
+[
+  {
+    "id": "0001",
+    "nickname": "home",
+    "tailnet": "headscale.example.com",
+    "account": "user1",
+    "selected": true
+  },
+  {
+    "id": "beef",
+    "nickname": "",
+    "tailnet": "example.org",
+    "account": "user9@example.org",
+    "selected": false
+  }
+]

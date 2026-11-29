@@ -1,3 +1,37 @@
+lomiri-system-settings (1.5.0+0~20261129041658.511+ubports26.04.1~1.gbp9ef036+t70pro7) unstable; urgency=medium
+
+  * VPN, Tailscale: a page of its own with what the Tailscale apps offer.
+    Accounts (profiles): switch, add (also on an alternate server such as
+    Headscale, or with an auth key), rename, reauthenticate, log out,
+    remove; the login page opens in the browser and is shown to copy.
+    The exit node: none, best available, the tailnet's nodes, Mullvad's by
+    country and city; LAN access; running as one. Subnets: used by default
+    on a new login, as in the Android app, with the tailnet's subnets listed
+    (and a note when one is a network the device is on); advertised routes
+    added, edited, deleted. DNS settings and status. This device's name
+    (editable) and addresses. The tailnet's devices, mine first, with
+    search; a device's addresses and MagicDNS name to copy, status,
+    connection, key expiry, routes, ping, use as exit node, and sending it a
+    file with Taildrop (Content Hub picker). Incoming connections (shields
+    up), Tailscale SSH, the web interface, receiving Taildrop files into
+    Downloads (a user service, with a notification per file), updates.
+    tailscaled's health warnings on the page. About and diagnostics:
+    version, control server, tailnet lock, network check, bug report ID.
+    A daily user timer reminds of the key expiring within a week.
+    Settings change with `tailscale set` and are read back from
+    `tailscale debug prefs`.
+  * VPN, WireGuard: MTU, DNS search domains, connecting automatically,
+    "Exclude private IPs", the public key to copy; while connected, the
+    traffic and, per peer, latest handshake and traffic (wg through pkexec,
+    keys left out; wireguard-tools); exporting a tunnel's .conf and all
+    tunnels to a zip in Downloads; importing zip archives, files from other
+    apps, and QR codes from the camera or a picture (zbar); one tunnel at a
+    time unless allowed otherwise; turning all off; NetworkManager's log of
+    them.
+  * Korean translations of all of it.
+
+ -- lexia lim <limlexia@gmail.com>  Sun, 29 Nov 2026 19:40:00 +0900
+
 lomiri-system-settings (1.5.0+0~20261129041658.511+ubports26.04.1~1.gbp9ef036+t70pro6) unstable; urgency=medium
 
   * Apps: Default apps is no longer in the main list; it is reached from

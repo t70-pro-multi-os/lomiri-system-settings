@@ -4615,3 +4615,684 @@ msgstr "프록시"
 msgctxt "proxy"
 msgid "None"
 msgstr "없음"
+
+# T70: the VPN page (Tailscale and WireGuard as their apps have them).
+
+msgid "Copied"
+msgstr "복사함"
+
+msgid "Log"
+msgstr "기록"
+
+msgid "Refresh"
+msgstr "새로 고침"
+
+msgid "Copy"
+msgstr "복사"
+
+msgid "Saved to “%1”"
+msgstr "“%1”에 저장함"
+
+msgid "Nothing in the log since the device started."
+msgstr "기기를 켠 뒤 남은 기록이 없습니다."
+
+msgid "About and diagnostics"
+msgstr "정보 및 진단"
+
+msgid "Version"
+msgstr "버전"
+
+msgid "Kept up to date by the Snap Store"
+msgstr "Snap 스토어가 최신으로 유지합니다"
+
+msgid "This device"
+msgstr "이 기기"
+
+msgid "MagicDNS name"
+msgstr "MagicDNS 이름"
+
+msgid "Tailscale IPv4 address"
+msgstr "Tailscale IPv4 주소"
+
+msgid "Tailscale IPv6 address"
+msgstr "Tailscale IPv6 주소"
+
+msgid "Key expiry"
+msgstr "키 만료"
+
+msgid "Does not expire"
+msgstr "만료되지 않음"
+
+msgid "Control server"
+msgstr "제어 서버"
+
+msgid "Health"
+msgstr "상태 점검"
+
+msgid "No issues found"
+msgstr "문제 없음"
+
+msgid "Tailscale is operating normally."
+msgstr "Tailscale이 정상적으로 작동하고 있습니다."
+
+msgid "Warning"
+msgstr "경고"
+
+msgid "Tailnet lock"
+msgstr "테일넷 잠금"
+
+msgid "Tailnet lock is enabled."
+msgstr "테일넷 잠금이 켜져 있습니다."
+
+msgid "Tailnet lock is not enabled."
+msgstr "테일넷 잠금이 꺼져 있습니다."
+
+msgid "Checking…"
+msgstr "확인하는 중…"
+
+msgid "This node has been signed by another device."
+msgstr "이 기기는 다른 기기의 서명을 받았습니다."
+
+msgid "This node has not been signed by another device."
+msgstr "이 기기는 다른 기기의 서명을 받지 않았습니다."
+
+msgid "This node is trusted to change the tailnet lock configuration."
+msgstr "이 기기는 테일넷 잠금 설정을 바꿀 수 있습니다."
+
+msgid "This node is not trusted to change the tailnet lock configuration."
+msgstr "이 기기는 테일넷 잠금 설정을 바꿀 수 없습니다."
+
+msgid "Node key"
+msgstr "노드 키"
+
+msgid "Tailnet lock key"
+msgstr "테일넷 잠금 키"
+
+msgid "Network check"
+msgstr "네트워크 점검"
+
+msgid "Check the Network"
+msgstr "네트워크 점검하기"
+
+msgid "Bug report"
+msgstr "버그 신고"
+
+msgid "To report a problem, give this identifier to the support of your tailnet. It helps find the event in the diagnostic logs, and shares no personal information."
+msgstr "문제를 신고할 때 이 식별 번호를 테일넷 지원 담당에게 알려 주세요. 진단 기록에서 해당 상황을 찾는 데 쓰이며, 개인 정보는 보내지 않습니다."
+
+msgid "Creating…"
+msgstr "만드는 중…"
+
+msgid "Create a Bug Report ID"
+msgstr "버그 신고 번호 만들기"
+
+msgid "Bug report ID"
+msgstr "버그 신고 번호"
+
+msgid "Accounts"
+msgstr "계정"
+
+msgid "%1 · server %2"
+msgstr "%1 · 서버 %2"
+
+msgid "No accounts on this device."
+msgstr "이 기기에 계정이 없습니다."
+
+msgid "Add Another Account…"
+msgstr "다른 계정 추가…"
+
+msgid "Reauthenticate"
+msgstr "다시 인증"
+
+msgid "Log Out"
+msgstr "로그아웃"
+
+msgid "The account in use."
+msgstr "사용 중인 계정입니다."
+
+msgid "Switch to This Account"
+msgstr "이 계정으로 전환"
+
+msgid "Nickname"
+msgstr "별명"
+
+msgid "Rename"
+msgstr "이름 바꾸기"
+
+msgid "Remove from This Device"
+msgstr "이 기기에서 지우기"
+
+msgid "Log out of Tailscale?"
+msgstr "Tailscale에서 로그아웃할까요?"
+
+msgid "This device disconnects, and its key expires. Logging in again makes it a new device of the tailnet."
+msgstr "이 기기의 연결이 끊기고 키가 만료됩니다. 다시 로그인하면 테일넷에 새 기기로 추가됩니다."
+
+msgid "DNS settings"
+msgstr "DNS 설정"
+
+msgid "Use Tailscale DNS"
+msgstr "Tailscale DNS 사용"
+
+msgid "Tailscale is not running. This device is using the system's DNS resolver."
+msgstr "Tailscale이 실행 중이 아닙니다. 이 기기는 시스템 DNS를 쓰고 있습니다."
+
+msgid "This device is using Tailscale to resolve DNS names."
+msgstr "이 기기는 Tailscale로 DNS 이름을 찾고 있습니다."
+
+msgid "This device is using the system DNS resolver."
+msgstr "이 기기는 시스템 DNS를 쓰고 있습니다."
+
+msgid "This device's name"
+msgstr "이 기기의 이름"
+
+msgid "Resolvers"
+msgstr "DNS 서버"
+
+msgid "Search domains"
+msgstr "검색 도메인"
+
+msgid "Split DNS"
+msgstr "분할 DNS"
+
+msgid "System DNS"
+msgstr "시스템 DNS"
+
+msgid "Exit node"
+msgstr "출구 노드"
+
+msgid "Best available"
+msgstr "가장 좋은 노드"
+
+msgid "Now: %1"
+msgstr "지금: %1"
+
+msgid "Picks the best exit node, and changes it as the network changes."
+msgstr "가장 좋은 출구 노드를 고르고, 네트워크가 바뀌면 다시 고릅니다."
+
+msgid "Exit nodes"
+msgstr "출구 노드"
+
+msgid "Mullvad exit nodes"
+msgstr "Mullvad 출구 노드"
+
+msgid "%1 city"
+msgid_plural "%1 cities"
+msgstr[0] "도시 %1곳"
+
+msgid "Offline"
+msgstr "오프라인"
+
+msgid "No device of this tailnet offers to be an exit node. Devices become exit nodes when they run as one and the tailnet admin approves them."
+msgstr "출구 노드를 제공하는 테일넷 기기가 없습니다. 기기에서 출구 노드로 실행하고 테일넷 관리자가 승인하면 출구 노드가 됩니다."
+
+msgid "Options"
+msgstr "옵션"
+
+msgid "Allow LAN access"
+msgstr "LAN 접근 허용"
+
+msgid "Reach the local network directly while using an exit node."
+msgstr "출구 노드를 쓰는 동안에도 로컬 네트워크에 바로 접근합니다."
+
+msgid "Run as exit node"
+msgstr "출구 노드로 실행"
+
+msgid "Other devices of the tailnet can route their internet traffic through this device. The tailnet admin may need to approve it."
+msgstr "테일넷의 다른 기기가 이 기기를 거쳐 인터넷에 연결할 수 있습니다. 테일넷 관리자의 승인이 필요할 수 있습니다."
+
+msgid "Let other devices of the tailnet route their internet traffic through this device."
+msgstr "테일넷의 다른 기기가 이 기기를 거쳐 인터넷에 연결하게 합니다."
+
+msgid "Run as exit node?"
+msgstr "출구 노드로 실행할까요?"
+
+msgid "Running an exit node uses much more battery. On a metered data plan, the traffic of other devices counts against it."
+msgstr "출구 노드로 실행하면 배터리를 훨씬 많이 씁니다. 데이터 요금제라면 다른 기기의 사용량도 이 기기 데이터로 계산됩니다."
+
+msgid "Run as Exit Node"
+msgstr "출구 노드로 실행"
+
+msgid "Add Account"
+msgstr "계정 추가"
+
+msgid "Log in to join your tailnet and connect your devices."
+msgstr "로그인해서 테일넷에 들어가고 기기를 연결하세요."
+
+msgid "Server"
+msgstr "서버"
+
+msgid "Leave it empty for Tailscale's own server, or enter the URL of an alternate server, such as a self-hosted Headscale server."
+msgstr "Tailscale 기본 서버를 쓰려면 비워 두세요. 직접 운영하는 Headscale 서버 같은 다른 서버를 쓰려면 주소를 입력하세요."
+
+msgid "Auth key (optional)"
+msgstr "인증 키 (선택)"
+
+msgid "With an auth key from the admin console, this device joins without logging in in the browser."
+msgstr "관리 콘솔에서 받은 인증 키가 있으면 브라우저 로그인 없이 바로 들어갑니다."
+
+msgid "Nickname (optional)"
+msgstr "별명 (선택)"
+
+msgid "Work"
+msgstr "회사"
+
+msgid "Use Tailscale subnets"
+msgstr "Tailscale 서브넷 사용"
+
+msgid "Reach the subnets other devices of the tailnet advertise."
+msgstr "테일넷의 다른 기기가 알리는 서브넷에 접근합니다."
+
+msgid "Log In"
+msgstr "로그인"
+
+msgid "Waiting for the login in the browser…"
+msgstr "브라우저에서 로그인하기를 기다리는 중…"
+
+msgid "Logging in…"
+msgstr "로그인하는 중…"
+
+msgid "Open the Login Page"
+msgstr "로그인 페이지 열기"
+
+msgid "Login page"
+msgstr "로그인 페이지"
+
+msgid "You can also open this address on another device, such as a computer, to log in."
+msgstr "이 주소를 컴퓨터 같은 다른 기기에서 열어 로그인해도 됩니다."
+
+msgid "%1 (offline)"
+msgstr "%1 (오프라인)"
+
+msgid "Connected, using exit node %1"
+msgstr "연결됨, 출구 노드 %1 사용 중"
+
+msgid "Log In…"
+msgstr "로그인…"
+
+msgid "This device runs as an exit node"
+msgstr "이 기기가 출구 노드로 실행 중"
+
+msgid "Route traffic according to your network's rules."
+msgstr "네트워크 규칙에 따라 트래픽을 보냅니다."
+
+msgid "Subnets in your tailnet: %1"
+msgstr "테일넷의 서브넷: %1"
+
+msgid "Subnet routing"
+msgstr "서브넷 라우팅"
+
+msgid "Advertising %1"
+msgstr "알리는 중: %1"
+
+msgid "Subnets of the tailnet, and advertising routes from this device"
+msgstr "테일넷의 서브넷 사용과 이 기기의 경로 알리기"
+
+msgid "Using Tailscale DNS"
+msgstr "Tailscale DNS 사용 중"
+
+msgid "Not using Tailscale DNS"
+msgstr "Tailscale DNS 사용 안 함"
+
+msgid "Search…"
+msgstr "검색…"
+
+msgid "My devices"
+msgstr "내 기기"
+
+msgid "Other users"
+msgstr "다른 사용자"
+
+msgid "Exit node in use"
+msgstr "사용 중인 출구 노드"
+
+msgid "No devices named %1."
+msgstr "%1(이)라는 기기가 없습니다."
+
+msgid "No other devices in this tailnet."
+msgstr "이 테일넷에 다른 기기가 없습니다."
+
+msgid "Settings"
+msgstr "설정"
+
+msgid "Allow incoming connections"
+msgstr "들어오는 연결 허용"
+
+msgid "When off, other devices cannot connect to this one (shields up)."
+msgstr "끄면 다른 기기가 이 기기에 연결할 수 없습니다(실드 업)."
+
+msgid "Tailscale SSH"
+msgstr "Tailscale SSH"
+
+msgid "Run an SSH server for the tailnet, as its access rules allow."
+msgstr "테일넷의 접근 규칙에 따라 SSH 서버를 실행합니다."
+
+msgid "Web interface"
+msgstr "웹 관리 화면"
+
+msgid "Manage this device from the tailnet in a browser, on port 5252."
+msgstr "테일넷의 브라우저에서 5252번 포트로 이 기기를 관리합니다."
+
+msgid "Receive files with Taildrop"
+msgstr "Taildrop으로 파일 받기"
+
+msgid "Files other devices send are saved in Downloads, with a notification."
+msgstr "다른 기기가 보낸 파일을 다운로드 폴더에 저장하고 알림으로 알려 줍니다."
+
+msgid "Updates"
+msgstr "업데이트"
+
+msgid "Tailscale is a snap: the Snap Store keeps it up to date."
+msgstr "Tailscale은 snap 패키지라 Snap 스토어가 최신으로 유지합니다."
+
+msgid "Update Tailscale automatically"
+msgstr "Tailscale 자동 업데이트"
+
+msgid "Version %1"
+msgstr "버전 %1"
+
+msgid "The name other devices of the tailnet see. Leave it empty to use the system's."
+msgstr "테일넷의 다른 기기에 보이는 이름입니다. 비워 두면 시스템 이름을 씁니다."
+
+msgid "Device"
+msgstr "기기"
+
+msgid "Direct connection"
+msgstr "직접 연결"
+
+msgid "Relayed connection (%1)"
+msgstr "중계 연결 (%1)"
+
+msgid "Relayed connection"
+msgstr "중계 연결"
+
+msgid "This device is offline."
+msgstr "이 기기는 오프라인입니다."
+
+msgid "This device cannot receive files."
+msgstr "이 기기는 파일을 받을 수 없습니다."
+
+msgid "Files can be sent only to your own devices."
+msgstr "파일은 내 기기에만 보낼 수 있습니다."
+
+msgid "The tailnet does not allow Taildrop."
+msgstr "테일넷에서 Taildrop을 허용하지 않습니다."
+
+msgid "This device cannot receive files now."
+msgstr "지금은 이 기기가 파일을 받을 수 없습니다."
+
+msgid "Could not send the file."
+msgstr "파일을 보내지 못했습니다."
+
+msgid "Owner"
+msgstr "소유자"
+
+msgid "Subnet routes"
+msgstr "서브넷 경로"
+
+msgid "In use"
+msgstr "사용 중"
+
+msgid "Available"
+msgstr "사용 가능"
+
+msgid "Stop Using as Exit Node"
+msgstr "출구 노드로 그만 쓰기"
+
+msgid "Use as Exit Node"
+msgstr "출구 노드로 쓰기"
+
+msgid "Ping"
+msgstr "핑"
+
+msgid "Stop"
+msgstr "중지"
+
+msgid "No reply"
+msgstr "응답 없음"
+
+msgid "Direct connection (%1)"
+msgstr "직접 연결 (%1)"
+
+msgid "Taildrop"
+msgstr "Taildrop"
+
+msgid "Send a File…"
+msgstr "파일 보내기…"
+
+msgid "Sending…"
+msgstr "보내는 중…"
+
+msgid "Sent."
+msgstr "보냈습니다."
+
+msgid "Send with Taildrop"
+msgstr "Taildrop으로 보내기"
+
+msgid "Route traffic according to your network's rules. Some networks require this to reach IP addresses that do not run Tailscale."
+msgstr "네트워크 규칙에 따라 트래픽을 보냅니다. Tailscale을 실행하지 않는 IP 주소에 접근하려면 이 설정이 필요한 네트워크도 있습니다."
+
+msgid "Subnets in your tailnet"
+msgstr "테일넷의 서브넷"
+
+msgid "Through %1. This device is on this network already; its traffic there goes through Tailscale while subnets are used."
+msgstr "%1 경유. 이 기기가 이미 이 네트워크에 있어서, 서브넷을 쓰는 동안에는 이 네트워크로 가는 트래픽도 Tailscale을 거칩니다."
+
+msgid "Through %1"
+msgstr "%1 경유"
+
+msgid "Run as subnet router"
+msgstr "서브넷 라우터로 실행"
+
+msgid "Advertise routes to devices that do not run Tailscale, to make them available in your tailnet. The tailnet admin may need to approve them."
+msgstr "Tailscale을 실행하지 않는 기기로 가는 경로를 알려 테일넷에서 쓸 수 있게 합니다. 테일넷 관리자의 승인이 필요할 수 있습니다."
+
+msgid "No advertised routes"
+msgstr "알리는 경로가 없습니다"
+
+msgid "Add Route…"
+msgstr "경로 추가…"
+
+msgid "Add route"
+msgstr "경로 추가"
+
+msgid "Edit route"
+msgstr "경로 편집"
+
+msgid "Enter an IPv4 or IPv6 route in CIDR format, such as 192.168.1.0/24."
+msgstr "IPv4나 IPv6 경로를 CIDR 형식으로 입력하세요. 예: 192.168.1.0/24"
+
+msgid "Invalid route"
+msgstr "잘못된 경로"
+
+msgid "Delete Route"
+msgstr "경로 삭제"
+
+msgid "%1 day ago"
+msgid_plural "%1 days ago"
+msgstr[0] "%1일 전"
+
+msgid "%1 month ago"
+msgid_plural "%1 months ago"
+msgstr[0] "%1개월 전"
+
+msgid "Expired"
+msgstr "만료됨"
+
+msgid "in under a minute"
+msgstr "1분 안에"
+
+msgid "in %1 minute"
+msgid_plural "in %1 minutes"
+msgstr[0] "%1분 후"
+
+msgid "in %1 hour"
+msgid_plural "in %1 hours"
+msgstr[0] "%1시간 후"
+
+msgid "in %1 day"
+msgid_plural "in %1 days"
+msgstr[0] "%1일 후"
+
+msgid "in %1 month"
+msgid_plural "in %1 months"
+msgstr[0] "%1개월 후"
+
+msgid "in %1 year"
+msgid_plural "in %1 years"
+msgstr[0] "%1년 후"
+
+msgid "%1 B"
+msgstr "%1 B"
+
+msgid "%1 KiB"
+msgstr "%1 KiB"
+
+msgid "%1 MiB"
+msgstr "%1 MiB"
+
+msgid "%1 GiB"
+msgstr "%1 GiB"
+
+msgid "%1 TiB"
+msgstr "%1 TiB"
+
+msgid "Web browser"
+msgstr "웹 브라우저"
+
+msgid "Online"
+msgstr "온라인"
+
+msgid "Last seen %1"
+msgstr "마지막 접속 %1"
+
+msgid "Imported %1 VPN."
+msgid_plural "Imported %1 VPNs."
+msgstr[0] "VPN %1개를 가져왔습니다."
+
+msgid "This is not a WireGuard configuration."
+msgstr "WireGuard 설정이 아닙니다."
+
+msgid "No QR code found in the picture."
+msgstr "사진에서 QR 코드를 찾지 못했습니다."
+
+msgid "The QR code is not a WireGuard configuration."
+msgstr "WireGuard 설정 QR 코드가 아닙니다."
+
+msgid "Scan a QR Code"
+msgstr "QR 코드 스캔"
+
+msgid "With the camera"
+msgstr "카메라로"
+
+msgid "QR Code in a Picture…"
+msgstr "사진 속 QR 코드…"
+
+msgid "From the gallery or another app"
+msgstr "갤러리나 다른 앱에서"
+
+msgid "Choose a File…"
+msgstr "파일 선택…"
+
+msgid "A .conf file or a .zip archive, from another app"
+msgstr "다른 앱에서 .conf 파일이나 .zip 압축 파일"
+
+msgid "Files on this device"
+msgstr "이 기기의 파일"
+
+msgid "No WireGuard configuration files (.conf) or archives (.zip) in Downloads or Documents. Download the file your VPN provider or server gave you, or add the VPN by hand."
+msgstr "다운로드나 문서 폴더에 WireGuard 설정 파일(.conf)이나 압축 파일(.zip)이 없습니다. VPN 업체나 서버에서 받은 파일을 내려받거나, 직접 입력해 추가하세요."
+
+msgid "Name the VPN"
+msgstr "VPN 이름 정하기"
+
+msgid "Enter search domains as example.com, separated by commas."
+msgstr "검색 도메인을 example.com 처럼 쉼표로 나눠 입력하세요."
+
+msgid "Enter an MTU from 576 to 65456, or leave it empty."
+msgstr "MTU는 576~65456 사이로 입력하거나 비워 두세요."
+
+msgid "Could not write the file."
+msgstr "파일을 저장하지 못했습니다."
+
+msgid "MTU"
+msgstr "MTU"
+
+msgid "Turn this VPN on when the device starts or a network connects."
+msgstr "기기가 켜지거나 네트워크에 연결되면 이 VPN을 켭니다."
+
+msgid "Transfer"
+msgstr "전송량"
+
+msgid "rx: %1, tx: %2"
+msgstr "받음: %1, 보냄: %2"
+
+msgid "Exclude private IPs"
+msgstr "사설 IP 제외"
+
+msgid "Latest handshake: %1"
+msgstr "마지막 핸드셰이크: %1"
+
+msgid "never"
+msgstr "없음"
+
+msgid "Transfer: rx: %1, tx: %2"
+msgstr "전송량: 받음 %1, 보냄 %2"
+
+msgid "Export Configuration File"
+msgstr "설정 파일 내보내기"
+
+msgid "Saved to “%1”. It holds the private key: keep it safe."
+msgstr "“%1”에 저장했습니다. 개인 키가 들어 있으니 안전하게 보관하세요."
+
+msgid "The camera is not available."
+msgstr "카메라를 쓸 수 없습니다."
+
+msgid "Point the camera at the QR code of the configuration. Tip: generate one with “qrencode -t ansiutf8 < tunnel.conf”."
+msgstr "설정의 QR 코드에 카메라를 맞추세요. 팁: “qrencode -t ansiutf8 < tunnel.conf”로 만들 수 있습니다."
+
+msgid "Saved to “%1”. It holds private keys: keep it safe."
+msgstr "“%1”에 저장했습니다. 개인 키가 들어 있으니 안전하게 보관하세요."
+
+msgid "No WireGuard VPNs to export."
+msgstr "내보낼 WireGuard VPN이 없습니다."
+
+msgid "Could not export: %1"
+msgstr "내보내지 못했습니다: %1"
+
+msgid "Allow several WireGuard VPNs at once"
+msgstr "WireGuard VPN 여러 개 동시 사용"
+
+msgid "Several WireGuard VPNs may be on at the same time."
+msgstr "WireGuard VPN 여러 개를 함께 켤 수 있습니다."
+
+msgid "Turning one WireGuard VPN on turns the others off."
+msgstr "WireGuard VPN 하나를 켜면 나머지는 꺼집니다."
+
+msgid "Turn All WireGuard VPNs Off"
+msgstr "WireGuard VPN 모두 끄기"
+
+msgid "Export WireGuard VPNs to a Zip File"
+msgstr "WireGuard VPN을 zip 파일로 내보내기"
+
+msgid "Saved in Downloads"
+msgstr "다운로드 폴더에 저장"
+
+msgid "WireGuard Log"
+msgstr "WireGuard 기록"
+
+msgid "File received with Taildrop"
+msgstr "Taildrop으로 파일을 받았습니다"
+
+msgid "Tailscale sign-in expired"
+msgstr "Tailscale 로그인이 만료되었습니다"
+
+msgid "Log in again on the Tailscale page of System Settings to keep this device connected."
+msgstr "이 기기의 연결을 유지하려면 시스템 설정의 Tailscale 페이지에서 다시 로그인하세요."
+
+msgid "Tailscale sign-in expires soon"
+msgstr "Tailscale 로그인이 곧 만료됩니다"
+
+#, c-format
+msgid "Days left: %d. Reauthenticate on the Tailscale page of System Settings."
+msgstr "남은 기간: %d일. 시스템 설정의 Tailscale 페이지에서 다시 인증하세요."

@@ -16,18 +16,23 @@
 
 #include "networkclient.h"
 #include "wireguard.h"
+#include "ziparchive.h"
 
 #include <sys/socket.h>
 
 #include <openssl/evp.h>
 
+#include <QDateTime>
 #include <QDir>
 #include <QFile>
 #include <QFileInfo>
 #include <QPointer>
 #include <QRegularExpression>
+#include <QSaveFile>
 #include <QSet>
+#include <QStandardPaths>
 #include <QTemporaryDir>
+#include <QUrl>
 
 #include <memory>
 
@@ -222,10 +227,18 @@ void WireGuardEditor::load()
         values[QStringLiteral("name")] = QString::fromUtf8(nm_connection_get_id(c));
         values[QStringLiteral("iface")] = QString::fromUtf8(nm_connection_get_interface_name(c));
         values[QStringLiteral("listenPort")] = int(nm_setting_wireguard_get_listen_port(s_wg));
+        values[QStringLiteral("mtu")] = int(nm_setting_wireguard_get_mtu(s_wg));
+        values[QStringLiteral("autoconnect")] =
+            bool(nm_setting_connection_get_autoconnect(nm_connection_get_setting_connection(c)));
         values[QStringLiteral("publicKey")] = QString();
         values[QStringLiteral("hasPrivateKey")] = false;
-        QStringList addresses, dns;
+        QStringList addresses, dns, search;
         for (NMSettingIPConfig *ip : {nm_connection_get_setting_ip4_config(c), nm_connection_get_setting_ip6_config(c)}) {
+            for (guint i = 0; ip && i < nm_setting_ip_config_get_num_dns_searches(ip); i++) {
+                const QString domain = QString::fromUtf8(nm_setting_ip_config_get_dns_search(ip, int(i)));
+                if (domain != QLatin1String("~") && !search.contains(domain))
+                    search << domain;
+            }
             for (guint i = 0; ip && i < nm_setting_ip_config_get_num_addresses(ip); i++) {
                 NMIPAddress *a = nm_setting_ip_config_get_address(ip, int(i));
                 addresses << QStringLiteral("%1/%2").arg(QString::fromUtf8(nm_ip_address_get_address(a)))
@@ -236,6 +249,7 @@ void WireGuardEditor::load()
         }
         values[QStringLiteral("addresses")] = addresses.join(QStringLiteral(", "));
         values[QStringLiteral("dns")] = dns.join(QStringLiteral(", "));
+        values[QStringLiteral("dnsSearch")] = search.join(QStringLiteral(", "));
         QVariantList peers;
         for (guint i = 0; i < nm_setting_wireguard_get_peers_len(s_wg); i++) {
             NMWireGuardPeer *peer = nm_setting_wireguard_get_peer(s_wg, i);
@@ -350,11 +364,26 @@ bool WireGuardEditor::save(const QVariantMap &values)
         if (!nm_utils_ipaddr_valid(AF_UNSPEC, d.toUtf8().constData()))
             return fail("dns");
     }
+    const QStringList search = splitList(values.value(QStringLiteral("dnsSearch")).toString());
+    static const QRegularExpression domainRe(QStringLiteral("^[A-Za-z0-9_]([A-Za-z0-9_-]*[A-Za-z0-9_])?"
+                                                            "(\\.[A-Za-z0-9_]([A-Za-z0-9_-]*[A-Za-z0-9_])?)*\\.?$"));
+    for (const QString &d : search) {
+        if (!domainRe.match(d).hasMatch())
+            return fail("dnsSearch");
+    }
     bool portOk = true;
     const QString portText = values.value(QStringLiteral("listenPort")).toString().trimmed();
     const int port = portText.isEmpty() ? 0 : portText.toInt(&portOk);
     if (!portOk || port < 0 || port > 65535)
         return fail("listenPort");
+    bool mtuOk = true;
+    const QString mtuText = values.value(QStringLiteral("mtu")).toString().trimmed();
+    const int mtu = mtuText.isEmpty() || mtuText == QLatin1String("0") ? 0 : mtuText.toInt(&mtuOk);
+    // WireGuard's own limits: IPv6 needs 1280; the kernel takes at most
+    // 65456 (64 KiB less the overhead).
+    if (!mtuOk || (mtu != 0 && (mtu < 576 || mtu > 65456)))
+        return fail("mtu");
+    const bool autoconnect = values.value(QStringLiteral("autoconnect")).toBool();
 
     const QVariantList peerValues = values.value(QStringLiteral("peers")).toList();
     if (peerValues.isEmpty())
@@ -447,7 +476,8 @@ bool WireGuardEditor::save(const QVariantMap &values)
                      nullptr);
         g_free(uuid);
     }
-    g_object_set(s_con, NM_SETTING_CONNECTION_ID, name.toUtf8().constData(), nullptr);
+    g_object_set(s_con, NM_SETTING_CONNECTION_ID, name.toUtf8().constData(),
+                 NM_SETTING_CONNECTION_AUTOCONNECT, autoconnect, nullptr);
 
     NMSettingWireGuard *s_wg = wireguardSetting(c);
     if (!s_wg) {
@@ -459,7 +489,7 @@ bool WireGuardEditor::save(const QVariantMap &values)
         key = secretString(m_secrets, NM_SETTING_WIREGUARD_PRIVATE_KEY);
     if (!key.isEmpty())
         g_object_set(s_wg, NM_SETTING_WIREGUARD_PRIVATE_KEY, key.toLatin1().constData(), nullptr);
-    g_object_set(s_wg, NM_SETTING_WIREGUARD_LISTEN_PORT, guint(port), nullptr);
+    g_object_set(s_wg, NM_SETTING_WIREGUARD_LISTEN_PORT, guint(port), NM_SETTING_WIREGUARD_MTU, guint(mtu), nullptr);
     nm_setting_wireguard_clear_peers(s_wg);
     for (NMWireGuardPeer *peer : peers)
         nm_setting_wireguard_append_peer(s_wg, peer);
@@ -498,6 +528,10 @@ bool WireGuardEditor::save(const QVariantMap &values)
                 nm_setting_ip_config_add_dns(s_ip, d.toUtf8().constData());
                 anyDns = true;
             }
+        }
+        if (any) {
+            for (const QString &d : search)
+                nm_setting_ip_config_add_dns_search(s_ip, d.toUtf8().constData());
         }
         if (anyDns)
             nm_setting_ip_config_add_dns_search(s_ip, "~");
@@ -561,66 +595,128 @@ bool WireGuardEditor::save(const QVariantMap &values)
     return true;
 }
 
-void WireGuardEditor::importFile(const QString &path)
+// Profiles to add one after another (an archive holds several).
+struct WireGuardEditor::Import {
+    QList<QPair<QString, QByteArray>> configs; // (name, wg-quick text)
+    QSet<QString> usedNames;                   // interface names taken meanwhile
+    int added = 0;
+    QString lastUuid;
+    QString error;
+};
+
+bool WireGuardEditor::isConfig(const QString &text) const
 {
-    NetworkClient *nc = NetworkClient::instance();
+    return text.contains(QLatin1String("[Interface]")) && text.contains(QLatin1String("PrivateKey"));
+}
+
+void WireGuardEditor::importFile(const QString &pathOrUrl)
+{
+    const QString path = pathOrUrl.startsWith(QLatin1String("file:")) ? QUrl(pathOrUrl).toLocalFile() : pathOrUrl;
     QFile file(path);
-    if (!nc->client() || !file.open(QIODevice::ReadOnly)) {
+    if (!NetworkClient::instance()->client() || !file.open(QIODevice::ReadOnly) || file.size() > (8 << 20)) {
         setError(QStringLiteral("file"));
-        Q_EMIT imported(false, error(), QString());
+        Q_EMIT imported(false, error(), QString(), 0);
         return;
     }
+    const QByteArray data = file.readAll();
+    auto job = std::make_shared<Import>();
+    if (data.startsWith("PK\x03\x04")) {
+        bool ok = false;
+        for (const ZipArchive::Entry &e : ZipArchive::read(data, &ok)) {
+            if (e.first.endsWith(QLatin1String(".conf"), Qt::CaseInsensitive) && isConfig(QString::fromUtf8(e.second)))
+                job->configs << qMakePair(QFileInfo(e.first).completeBaseName(), e.second);
+        }
+        if (job->configs.isEmpty()) {
+            setError(QStringLiteral("noConfig"));
+            Q_EMIT imported(false, error(), QString(), 0);
+            return;
+        }
+    } else {
+        job->configs << qMakePair(QFileInfo(path).completeBaseName(), data);
+    }
+    importNext(job);
+}
+
+void WireGuardEditor::importText(const QString &text, const QString &name)
+{
+    if (!NetworkClient::instance()->client() || !isConfig(text)) {
+        setError(QStringLiteral("noConfig"));
+        Q_EMIT imported(false, error(), QString(), 0);
+        return;
+    }
+    auto job = std::make_shared<Import>();
+    job->configs << qMakePair(name.trimmed(), text.toUtf8());
+    importNext(job);
+}
+
+void WireGuardEditor::importNext(std::shared_ptr<Import> job)
+{
+    NetworkClient *nc = NetworkClient::instance();
+    if (job->configs.isEmpty() || !nc->client()) {
+        setBusy(false);
+        const bool ok = job->added > 0 && job->error.isEmpty();
+        setError(job->error);
+        Q_EMIT imported(ok, job->error, job->lastUuid, job->added);
+        return;
+    }
+    const auto config = job->configs.takeFirst();
     // NetworkManager's importer names the interface after the file: a copy
     // named after a free interface name, whatever the file's own name.
     QTemporaryDir dir;
-    const QString ifname = freeInterfaceName();
+    QString ifname = freeInterfaceName();
+    for (int n = 0; job->usedNames.contains(ifname); n++)
+        ifname = QStringLiteral("wg%1").arg(n);
+    job->usedNames.insert(ifname);
     const QString copy = dir.path() + QLatin1Char('/') + ifname + QStringLiteral(".conf");
     QFile out(copy);
     if (!dir.isValid() || !out.open(QIODevice::WriteOnly)) {
-        setError(QStringLiteral("file"));
-        Q_EMIT imported(false, error(), QString());
+        job->error = QStringLiteral("file");
+        importNext(job);
         return;
     }
     out.setPermissions(QFileDevice::ReadOwner | QFileDevice::WriteOwner);
-    out.write(file.readAll());
+    out.write(config.second);
     out.close();
     GError *gerror = nullptr;
     NMConnection *c = nm_conn_wireguard_import(copy.toUtf8().constData(), &gerror);
     QFile::remove(copy);
     if (!c) {
-        setError(message(gerror));
+        job->error = message(gerror);
         g_clear_error(&gerror);
-        Q_EMIT imported(false, error(), QString());
+        importNext(job);
         return;
     }
     std::unique_ptr<NMConnection, decltype(&g_object_unref)> owner(c, g_object_unref);
-    QString name = QFileInfo(path).completeBaseName();
-    if (name.isEmpty())
-        name = ifname;
+    const QString name = config.first.isEmpty() ? ifname : config.first;
     g_object_set(nm_connection_get_setting_connection(c),
                  NM_SETTING_CONNECTION_ID, name.toUtf8().constData(),
                  NM_SETTING_CONNECTION_AUTOCONNECT, FALSE,
                  nullptr);
     setBusy(true);
     setError(QString());
+    struct Step {
+        QPointer<WireGuardEditor> self;
+        std::shared_ptr<Import> job;
+    };
     nm_client_add_connection2(
         nc->client(), nm_connection_to_dbus(c, NM_CONNECTION_SERIALIZE_ALL), NM_SETTINGS_ADD_CONNECTION2_FLAG_TO_DISK,
         nullptr, TRUE, nullptr,
         [](GObject *source, GAsyncResult *result, gpointer data) {
-            std::unique_ptr<Pending> p(static_cast<Pending *>(data));
+            std::unique_ptr<Step> step(static_cast<Step *>(data));
             GError *error = nullptr;
             NMRemoteConnection *added = nm_client_add_connection2_finish(NM_CLIENT(source), result, nullptr, &error);
-            const QString uuid = added ? QString::fromUtf8(nm_connection_get_uuid(NM_CONNECTION(added))) : QString();
-            if (added)
+            if (added) {
+                step->job->added++;
+                step->job->lastUuid = QString::fromUtf8(nm_connection_get_uuid(NM_CONNECTION(added)));
                 g_object_unref(added);
-            if (p->self) {
-                p->self->setBusy(false);
-                p->self->setError(uuid.isEmpty() ? message(error) : QString());
-                Q_EMIT p->self->imported(!uuid.isEmpty(), uuid.isEmpty() ? message(error) : QString(), uuid);
+            } else {
+                step->job->error = message(error);
             }
             g_clear_error(&error);
+            if (step->self)
+                step->self->importNext(step->job);
         },
-        new Pending{this, QString()});
+        new Step{this, job});
 }
 
 QStringList WireGuardEditor::configFiles() const
@@ -628,18 +724,310 @@ QStringList WireGuardEditor::configFiles() const
     QStringList found;
     const QString home = QDir::homePath();
     for (const QString &dir : {home + QStringLiteral("/Downloads"), home + QStringLiteral("/Documents"), home}) {
-        const QFileInfoList files = QDir(dir).entryInfoList({QStringLiteral("*.conf")}, QDir::Files | QDir::Readable,
-                                                            QDir::Time);
+        const QFileInfoList files = QDir(dir).entryInfoList({QStringLiteral("*.conf"), QStringLiteral("*.zip")},
+                                                            QDir::Files | QDir::Readable, QDir::Time);
         for (const QFileInfo &info : files) {
-            if (info.size() > 65536)
+            const bool zip = info.suffix().compare(QLatin1String("zip"), Qt::CaseInsensitive) == 0;
+            if (info.size() > (zip ? (8 << 20) : 65536))
                 continue;
             QFile f(info.filePath());
             if (!f.open(QIODevice::ReadOnly))
                 continue;
-            const QByteArray text = f.read(65536);
-            if (text.contains("[Interface]") && text.contains("PrivateKey"))
+            if (zip) {
+                bool ok = false;
+                for (const ZipArchive::Entry &e : ZipArchive::read(f.readAll(), &ok)) {
+                    if (e.first.endsWith(QLatin1String(".conf"), Qt::CaseInsensitive)
+                        && isConfig(QString::fromUtf8(e.second))) {
+                        found << info.filePath();
+                        break;
+                    }
+                }
+            } else if (isConfig(QString::fromUtf8(f.read(65536)))) {
                 found << info.filePath();
+            }
         }
     }
     return found;
+}
+
+namespace {
+
+QString downloadsDir()
+{
+    QString dir = QStandardPaths::writableLocation(QStandardPaths::DownloadLocation);
+    if (dir.isEmpty())
+        dir = QDir::homePath() + QStringLiteral("/Downloads");
+    QDir().mkpath(dir);
+    return dir;
+}
+
+// A file name of a profile's name: no slashes or leading dots.
+QString safeName(const QString &name)
+{
+    QString n = name;
+    n.replace(QRegularExpression(QStringLiteral("[/\\\\\\x00-\\x1f]")), QStringLiteral("_"));
+    while (n.startsWith(QLatin1Char('.')))
+        n.remove(0, 1);
+    return n.isEmpty() ? QStringLiteral("wireguard") : n.left(64);
+}
+
+QString freeFile(const QString &dir, const QString &base, const QString &suffix)
+{
+    QString path = dir + QLatin1Char('/') + base + suffix;
+    for (int n = 2; QFileInfo::exists(path); n++)
+        path = dir + QLatin1Char('/') + QStringLiteral("%1 (%2)%3").arg(base).arg(n).arg(suffix);
+    return path;
+}
+
+bool writePrivate(const QString &path, const QByteArray &data)
+{
+    QSaveFile f(path);
+    if (!f.open(QIODevice::WriteOnly))
+        return false;
+    f.setPermissions(QFileDevice::ReadOwner | QFileDevice::WriteOwner);
+    f.write(data);
+    return f.commit();
+}
+
+} // namespace
+
+QString wireGuardConfigText(NMConnection *c, GVariant *secrets)
+{
+    NMSettingWireGuard *s_wg = wireguardSetting(c);
+    if (!s_wg)
+        return QString();
+    QStringList lines;
+    lines << QStringLiteral("[Interface]");
+    const QString key = secretString(secrets, NM_SETTING_WIREGUARD_PRIVATE_KEY);
+    if (!key.isEmpty())
+        lines << QStringLiteral("PrivateKey = %1").arg(key);
+    QStringList addresses, dns;
+    for (NMSettingIPConfig *ip : {nm_connection_get_setting_ip4_config(c), nm_connection_get_setting_ip6_config(c)}) {
+        for (guint i = 0; ip && i < nm_setting_ip_config_get_num_addresses(ip); i++) {
+            NMIPAddress *a = nm_setting_ip_config_get_address(ip, int(i));
+            addresses << QStringLiteral("%1/%2").arg(QString::fromUtf8(nm_ip_address_get_address(a)))
+                                                .arg(nm_ip_address_get_prefix(a));
+        }
+        for (guint i = 0; ip && i < nm_setting_ip_config_get_num_dns(ip); i++)
+            dns << QString::fromUtf8(nm_setting_ip_config_get_dns(ip, int(i)));
+        for (guint i = 0; ip && i < nm_setting_ip_config_get_num_dns_searches(ip); i++) {
+            const QString d = QString::fromUtf8(nm_setting_ip_config_get_dns_search(ip, int(i)));
+            if (d != QLatin1String("~") && !dns.contains(d))
+                dns << d;
+        }
+    }
+    if (!addresses.isEmpty())
+        lines << QStringLiteral("Address = %1").arg(addresses.join(QStringLiteral(", ")));
+    if (!dns.isEmpty())
+        lines << QStringLiteral("DNS = %1").arg(dns.join(QStringLiteral(", ")));
+    if (nm_setting_wireguard_get_listen_port(s_wg))
+        lines << QStringLiteral("ListenPort = %1").arg(nm_setting_wireguard_get_listen_port(s_wg));
+    if (nm_setting_wireguard_get_mtu(s_wg))
+        lines << QStringLiteral("MTU = %1").arg(nm_setting_wireguard_get_mtu(s_wg));
+    for (guint i = 0; i < nm_setting_wireguard_get_peers_len(s_wg); i++) {
+        NMWireGuardPeer *peer = nm_setting_wireguard_get_peer(s_wg, i);
+        const QString pub = QString::fromUtf8(nm_wireguard_peer_get_public_key(peer));
+        lines << QString() << QStringLiteral("[Peer]") << QStringLiteral("PublicKey = %1").arg(pub);
+        const QString psk = savedPresharedKey(secrets, pub);
+        if (!psk.isEmpty())
+            lines << QStringLiteral("PresharedKey = %1").arg(psk);
+        QStringList allowed;
+        for (guint j = 0; j < nm_wireguard_peer_get_allowed_ips_len(peer); j++)
+            allowed << QString::fromUtf8(nm_wireguard_peer_get_allowed_ip(peer, j, nullptr));
+        if (!allowed.isEmpty())
+            lines << QStringLiteral("AllowedIPs = %1").arg(allowed.join(QStringLiteral(", ")));
+        const char *endpoint = nm_wireguard_peer_get_endpoint(peer);
+        if (endpoint && *endpoint)
+            lines << QStringLiteral("Endpoint = %1").arg(QString::fromUtf8(endpoint));
+        if (nm_wireguard_peer_get_persistent_keepalive(peer))
+            lines << QStringLiteral("PersistentKeepalive = %1").arg(nm_wireguard_peer_get_persistent_keepalive(peer));
+    }
+    return lines.join(QLatin1Char('\n')) + QLatin1Char('\n');
+}
+
+QString WireGuardEditor::exportConfig()
+{
+    NMRemoteConnection *remote = NetworkClient::instance()->connectionByUuid(m_uuid);
+    if (!remote || !m_secrets) {
+        setError(QStringLiteral("secrets"));
+        return QString();
+    }
+    const QString text = wireGuardConfigText(NM_CONNECTION(remote), m_secrets);
+    const QString path = freeFile(downloadsDir(), safeName(QString::fromUtf8(nm_connection_get_id(NM_CONNECTION(remote)))),
+                                  QStringLiteral(".conf"));
+    if (text.isEmpty() || !writePrivate(path, text.toUtf8())) {
+        setError(QStringLiteral("file"));
+        return QString();
+    }
+    setError(QString());
+    return path;
+}
+
+struct WireGuardExporter::Job {
+    QPointer<WireGuardExporter> self;
+    int pending = 0;
+    QList<ZipArchive::Entry> entries;
+    QSet<QString> names;
+    QString error;
+};
+
+WireGuardExporter::WireGuardExporter(QObject *parent)
+    : QObject(parent)
+{
+}
+
+void WireGuardExporter::exportAll()
+{
+    NetworkClient *nc = NetworkClient::instance();
+    if (m_busy || !nc->client())
+        return;
+    auto job = std::make_shared<Job>();
+    job->self = this;
+    QList<NMRemoteConnection *> profiles;
+    const GPtrArray *connections = nm_client_get_connections(nc->client());
+    for (guint i = 0; i < connections->len; i++) {
+        auto *remote = NM_REMOTE_CONNECTION(connections->pdata[i]);
+        if (wireguardSetting(NM_CONNECTION(remote)))
+            profiles << remote;
+    }
+    if (profiles.isEmpty()) {
+        Q_EMIT exported(false, QString(), QStringLiteral("none"));
+        return;
+    }
+    m_busy = true;
+    Q_EMIT busyChanged();
+    job->pending = profiles.size();
+    struct Step {
+        std::shared_ptr<Job> job;
+        NMRemoteConnection *remote;
+    };
+    for (NMRemoteConnection *remote : profiles) {
+        g_object_ref(remote);
+        nm_remote_connection_get_secrets_async(
+            remote, NM_SETTING_WIREGUARD_SETTING_NAME, nullptr,
+            [](GObject *source, GAsyncResult *result, gpointer data) {
+                std::unique_ptr<Step> step(static_cast<Step *>(data));
+                GError *error = nullptr;
+                GVariant *secrets = nm_remote_connection_get_secrets_finish(NM_REMOTE_CONNECTION(source), result, &error);
+                GVariant *wg = secrets ? g_variant_lookup_value(secrets, NM_SETTING_WIREGUARD_SETTING_NAME,
+                                                                G_VARIANT_TYPE_VARDICT) : nullptr;
+                Job &job = *step->job;
+                if (wg) {
+                    QString base = safeName(QString::fromUtf8(nm_connection_get_id(NM_CONNECTION(step->remote))));
+                    QString name = base;
+                    for (int n = 2; job.names.contains(name); n++)
+                        name = QStringLiteral("%1 (%2)").arg(base).arg(n);
+                    job.names.insert(name);
+                    job.entries << ZipArchive::Entry(name + QStringLiteral(".conf"),
+                                                     wireGuardConfigText(NM_CONNECTION(step->remote), wg).toUtf8());
+                    g_variant_unref(wg);
+                } else {
+                    job.error = message(error);
+                }
+                if (secrets)
+                    g_variant_unref(secrets);
+                g_clear_error(&error);
+                g_object_unref(step->remote);
+                if (--job.pending == 0 && job.self)
+                    job.self->finish(step->job);
+            },
+            new Step{job, remote});
+    }
+}
+
+void WireGuardExporter::finish(std::shared_ptr<Job> job)
+{
+    m_busy = false;
+    Q_EMIT busyChanged();
+    if (job->entries.isEmpty()) {
+        Q_EMIT exported(false, QString(), job->error.isEmpty() ? QStringLiteral("secrets") : job->error);
+        return;
+    }
+    const QString path = freeFile(downloadsDir(), QStringLiteral("wireguard-export"), QStringLiteral(".zip"));
+    if (!writePrivate(path, ZipArchive::write(job->entries))) {
+        Q_EMIT exported(false, QString(), QStringLiteral("file"));
+        return;
+    }
+    Q_EMIT exported(true, path, job->error);
+}
+
+#ifndef WIREGUARD_STATUS_HELPER
+#define WIREGUARD_STATUS_HELPER "/usr/libexec/lomiri-system-settings/wireguard-peer-status"
+#endif
+
+WireGuardStatus::WireGuardStatus(QObject *parent)
+    : QObject(parent)
+{
+}
+
+void WireGuardStatus::setIface(const QString &iface)
+{
+    if (iface == m_iface)
+        return;
+    m_iface = iface;
+    m_peers.clear();
+    m_rx = m_tx = 0;
+    m_detailed = false;
+    m_helperFailed = false;
+    Q_EMIT ifaceChanged();
+    Q_EMIT changed();
+}
+
+void WireGuardStatus::refresh()
+{
+    static const QRegularExpression valid(QStringLiteral("^[A-Za-z0-9_.-]{1,15}$"));
+    if (!valid.match(m_iface).hasMatch())
+        return;
+    auto readCounter = [this](const char *name) {
+        QFile f(QStringLiteral("/sys/class/net/%1/statistics/%2").arg(m_iface, QLatin1String(name)));
+        return f.open(QIODevice::ReadOnly) ? QString::fromLatin1(f.readAll()).trimmed().toDouble() : 0.0;
+    };
+    const double rx = readCounter("rx_bytes"), tx = readCounter("tx_bytes");
+    if (rx != m_rx || tx != m_tx) {
+        m_rx = rx;
+        m_tx = tx;
+        Q_EMIT changed();
+    }
+    // Asked for once a page is open; when polkit says no, the totals alone.
+    if (m_helperFailed || (m_process && m_process->state() != QProcess::NotRunning))
+        return;
+    auto process = new QProcess(this);
+    m_process = process;
+    QObject::connect(process, QOverload<int, QProcess::ExitStatus>::of(&QProcess::finished), this,
+                     [this, process](int code, QProcess::ExitStatus status) {
+        const QString output = QString::fromUtf8(process->readAllStandardOutput());
+        process->deleteLater();
+        if (status != QProcess::NormalExit || code != 0) {
+            // 126/127: pkexec refused or the helper is missing.
+            m_helperFailed = code == 126 || code == 127 || status != QProcess::NormalExit;
+            if (m_detailed) {
+                m_detailed = false;
+                Q_EMIT changed();
+            }
+            return;
+        }
+        QVariantList peers;
+        for (const QString &line : output.split(QLatin1Char('\n'), Qt::SkipEmptyParts)) {
+            const QStringList f = line.split(QLatin1Char('\t'));
+            if (f.size() < 5)
+                continue;
+            peers << QVariantMap{{QStringLiteral("publicKey"), f.at(0)},
+                                 {QStringLiteral("endpoint"), f.at(1) == QLatin1String("(none)") ? QString() : f.at(1)},
+                                 {QStringLiteral("latestHandshake"), f.at(2).toDouble()},
+                                 {QStringLiteral("rxBytes"), f.at(3).toDouble()},
+                                 {QStringLiteral("txBytes"), f.at(4).toDouble()}};
+        }
+        if (peers != m_peers || !m_detailed) {
+            m_peers = peers;
+            m_detailed = true;
+            Q_EMIT changed();
+        }
+    });
+    QObject::connect(process, &QProcess::errorOccurred, this, [this, process](QProcess::ProcessError error) {
+        if (error != QProcess::FailedToStart)
+            return;
+        process->deleteLater();
+        m_helperFailed = true;
+    });
+    process->start(QStringLiteral("pkexec"), {QStringLiteral(WIREGUARD_STATUS_HELPER), m_iface});
 }
