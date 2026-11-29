@@ -45,9 +45,14 @@ ItemPage {
             id: column
             width: flick.width
 
+            Item {
+                width: parent.width
+                height: units.gu(2)
+                visible: mobile.count === 0
+            }
+
             Label {
                 anchors { left: parent.left; right: parent.right; margins: units.gu(2) }
-                topPadding: units.gu(2)
                 visible: mobile.count === 0
                 text: i18n.tr("No mobile data connection. Insert a SIM card.")
                 wrapMode: Text.WordWrap

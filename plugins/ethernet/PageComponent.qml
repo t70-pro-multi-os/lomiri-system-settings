@@ -64,9 +64,14 @@ ItemPage {
             id: column
             width: flick.width
 
+            Item {
+                width: parent.width
+                height: units.gu(2)
+                visible: !adapters.present
+            }
+
             Label {
                 anchors { left: parent.left; right: parent.right; margins: units.gu(2) }
-                topPadding: units.gu(2)
                 visible: !adapters.present
                 text: i18n.tr("No Ethernet adapter is connected.")
                 wrapMode: Text.WordWrap

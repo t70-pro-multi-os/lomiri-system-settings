@@ -38,7 +38,15 @@ ItemPage {
         ConnectionSettings {
             id: settings
             width: flick.width
+            visible: settings.network.valid
             onForgotten: pageStack.removePages(page)
+        }
+
+        Label {
+            anchors { left: parent.left; right: parent.right; top: parent.top; margins: units.gu(2) }
+            visible: !settings.network.valid
+            text: i18n.tr("This network is no longer saved.")
+            wrapMode: Text.WordWrap
         }
     }
 }
