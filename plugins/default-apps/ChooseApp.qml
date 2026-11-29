@@ -41,7 +41,13 @@ ItemPage {
 
     function choose(desktopId) {
         backend.setDefault(kind.schemes, desktopId);
-        revision++;
+    }
+
+    /* The backend answers from what it knows and tells when the dispatcher
+       has answered the rest */
+    Connections {
+        target: chooser.backend
+        function onChanged() { chooser.revision++; }
     }
 
     ListView {

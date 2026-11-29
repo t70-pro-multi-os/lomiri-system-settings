@@ -43,7 +43,7 @@ ItemPage {
         onChanged: root.revision++
     }
 
-    onActiveChanged: if (active) revision++
+    onActiveChanged: if (active) backend.refresh()
 
     Flickable {
         id: scrollWidget
