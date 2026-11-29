@@ -218,6 +218,7 @@ plugins/notifications/plugin/notifications-plugin.h
 plugins/orientation-lock/EntryComponent.qml
 plugins/printing/AddPrinter.qml
 plugins/printing/AddPrinterDetails.qml
+plugins/printing/CupsSetupDialog.qml
 plugins/printing/PageComponent.qml
 plugins/printing/Printer.qml
 plugins/printing/PrinterConnection.qml
@@ -238,6 +239,7 @@ plugins/reset/reset.cpp
 plugins/reset/reset.h
 plugins/security-privacy/AppAccess.qml
 plugins/security-privacy/AppAccessControl.qml
+plugins/security-privacy/BioMetrics.qml
 plugins/security-privacy/Encryption.qml
 plugins/security-privacy/Location.qml
 plugins/security-privacy/LockSecurity.qml
@@ -287,6 +289,7 @@ plugins/usb/usb-config-helper.cpp
 plugins/usb/usb-config-helper.h
 plugins/vpn/PageComponent.qml
 plugins/wifi/AccessPoint.qml
+plugins/wifi/AdvancedSettings.qml
 plugins/wifi/BaseMenuItem.qml
 plugins/wifi/CertDialog.qml
 plugins/wifi/CertPicker.qml

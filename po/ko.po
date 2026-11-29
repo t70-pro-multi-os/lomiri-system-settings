@@ -55,11 +55,11 @@ msgstr "전원 메뉴에 '복구 모드로 다시 시작' 표시"
 
 #: plugins/about/DevMode.qml:121
 msgid "You need a passcode or passphrase set to use Developer Mode."
-msgstr "개발자 모드를 사용하려면 패스코드나 암호문이 필요합니다."
+msgstr "개발자 모드를 사용하려면 PIN 또는 비밀번호를 설정해야 합니다."
 
 #: plugins/about/DevMode.qml:128 plugins/security-privacy/LockSecurity.qml:36
 msgid "Lock security"
-msgstr "보안 잠금"
+msgstr "잠금 보안"
 
 #: plugins/about/License.qml:29
 msgid "Sorry, this license could not be displayed."
@@ -67,18 +67,16 @@ msgstr "죄송합니다. 이 라이선스는 표시할 수 없습니다."
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugins/about/PageComponent.qml:33 plugin-strings.generated.js:2
-#, fuzzy
-#| msgid "System art"
 msgid "System information"
-msgstr "시스템"
+msgstr "시스템 정보"
 
 #: plugins/about/PageComponent.qml:118
 msgid "Serial"
-msgstr "시리얼"
+msgstr "일련번호"
 
 #: plugins/about/PageComponent.qml:126
 msgid "Press to show"
-msgstr ""
+msgstr "눌러서 보기"
 
 #: plugins/about/PageComponent.qml:135 plugins/about/PageComponent.qml:136
 #: plugins/about/PageComponent.qml:147 plugins/bluetooth/DevicePage.qml:73
@@ -94,7 +92,7 @@ msgstr "없음"
 
 #: plugins/about/PageComponent.qml:156
 msgid "Wi-Fi address"
-msgstr "와이파이 주소"
+msgstr "Wi-Fi 주소"
 
 #: plugins/about/PageComponent.qml:164
 msgid "Bluetooth address"
@@ -152,7 +150,7 @@ msgstr "개발자 모드"
 
 #: plugins/about/Storage.qml:43
 msgid "Scanning"
-msgstr "스캔중"
+msgstr "계산 중"
 
 #: plugins/about/Storage.qml:123
 msgid "System Reserved"
@@ -192,11 +190,11 @@ msgstr "Libertine"
 
 #: plugins/about/Storage.qml:132
 msgid "Other files"
-msgstr "기타"
+msgstr "기타 파일"
 
 #: plugins/about/Storage.qml:133
 msgid "Used by apps"
-msgstr "애플리케이션"
+msgstr "앱"
 
 #: plugins/about/Storage.qml:191
 msgid "Total storage"
@@ -221,7 +219,7 @@ msgstr "없음"
 
 #: plugins/about/Version.qml:33
 msgid "OS Build Details"
-msgstr "우분투 빌드 정보"
+msgstr "OS 빌드 정보"
 
 #: plugins/about/Version.qml:60
 msgid "OS update channel"
@@ -229,7 +227,7 @@ msgstr "OS 업데이트 채널"
 
 #: plugins/about/Version.qml:67
 msgid "OS build number"
-msgstr "우분투 빌드 번호"
+msgstr "OS 빌드 번호"
 
 #: plugins/about/Version.qml:74
 msgid "Kernel"
@@ -237,27 +235,27 @@ msgstr "커널"
 
 #: plugins/about/Version.qml:80
 msgid "Build ABI"
-msgstr "ABI 설계"
+msgstr "빌드 ABI"
 
 #: plugins/about/Version.qml:86
 msgid "UBports Image part"
-msgstr "우분투 이미지"
+msgstr "UBports 이미지 부분"
 
 #: plugins/about/Version.qml:94
 msgid "Ubuntu build description"
-msgstr "우분투 빌드 정보"
+msgstr "Ubuntu 빌드 설명"
 
 #: plugins/about/Version.qml:100
 msgid "Device Image part"
-msgstr "장치 이미지"
+msgstr "기기 이미지 부분"
 
 #: plugins/about/Version.qml:107
 msgid "Device build description"
-msgstr "장치 빌드 정보"
+msgstr "기기 빌드 설명"
 
 #: plugins/about/Version.qml:114
 msgid "Customization Image part"
-msgstr "사용자화 이미지"
+msgstr "사용자 지정 이미지 부분"
 
 #: plugins/about/click.cpp:134
 msgid "Unknown title"
@@ -290,15 +288,15 @@ msgstr "선택한 이미지 없음"
 #, qt-format
 msgid "Remove %1 image"
 msgid_plural "Remove %1 images"
-msgstr[0] "%1 이미지 제거"
+msgstr[0] "이미지 %1개 제거"
 
 #: plugins/background/Components/AddRemove.qml:87
 msgid "Add an image…"
-msgstr "이미지 추가"
+msgstr "이미지 추가…"
 
 #: plugins/background/Components/AddRemove.qml:97
 msgid "Remove images…"
-msgstr "이미지 제거"
+msgstr "이미지 제거…"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugins/background/MainPage.qml:37 plugin-strings.generated.js:40
@@ -307,44 +305,40 @@ msgstr "배경 화면 및 모양"
 
 #: plugins/background/MainPage.qml:103
 msgid "Global theme settings:"
-msgstr "글로벌 테마 설정"
+msgstr "전체 테마 설정:"
 
 #: plugins/background/MainPage.qml:107
-#, fuzzy
-#| msgid "Enable dark mode"
 msgid "Enable dark mode for the environment"
-msgstr "다크모드"
+msgstr "시스템에 어두운 모드 사용"
 
 #: plugins/background/MainPage.qml:118
-#, fuzzy
-#| msgid "Enable dark mode"
 msgid "Enable dark mode for apps"
-msgstr "다크모드"
+msgstr "앱에 어두운 모드 사용"
 
 #: plugins/background/MainPage.qml:127
 msgid ""
 "Note: You may have to restart the applications for the change to take effect."
-msgstr "바뀐 내용을 적용하려면 앱을 재실행 해야 합니다."
+msgstr "참고: 변경 사항을 적용하려면 앱을 다시 시작해야 할 수 있습니다."
 
 #: plugins/background/MainPage.qml:133
 msgid "Visual effects:"
-msgstr "시각 효과"
+msgstr "시각 효과:"
 
 #: plugins/background/MainPage.qml:137
 msgid "Enable blur effects"
-msgstr "흐림 효과 활성화"
+msgstr "흐림 효과 사용"
 
 #: plugins/background/MainPage.qml:146
 msgid "Background image:"
-msgstr "배경 화면"
+msgstr "배경 이미지:"
 
 #: plugins/background/MainPage.qml:157
 msgid "System art"
-msgstr "시스템"
+msgstr "시스템 배경"
 
 #: plugins/background/MainPage.qml:171
 msgid "Custom"
-msgstr "사용자 정의"
+msgstr "사용자 지정"
 
 #: plugins/background/MainPage.qml:231
 msgid "Choose application"
@@ -362,11 +356,11 @@ msgstr "설정"
 
 #: plugins/background/WallpaperGrid.qml:265
 msgid "Not possible"
-msgstr "불가능"
+msgstr "할 수 없음"
 
 #: plugins/background/WallpaperGrid.qml:267
 msgid "The currently active background image cannot be deleted!"
-msgstr "배경화면으로 설정된 이미지는 제거할 수 없습니다."
+msgstr "지금 쓰고 있는 배경 이미지는 삭제할 수 없습니다!"
 
 #: plugins/background/WallpaperGrid.qml:270
 #: plugins/brightness/WifiDisplaysAlert.qml:38
@@ -384,25 +378,25 @@ msgstr "배터리"
 #, qt-format
 msgid "%1 second ago"
 msgid_plural "%1 seconds ago"
-msgstr[0] "%1 초 전"
+msgstr[0] "%1초 전"
 
 #. TRANSLATORS: %1 is the number of minutes
 #: plugins/battery/PageComponent.qml:49
 #, qt-format
 msgid "%1 minute ago"
 msgid_plural "%1 minutes ago"
-msgstr[0] "%1 분 전"
+msgstr[0] "%1분 전"
 
 #. TRANSLATORS: %1 is the number of hours
 #: plugins/battery/PageComponent.qml:52
 #, qt-format
 msgid "%1 hour ago"
 msgid_plural "%1 hours ago"
-msgstr[0] "%1 시간 전"
+msgstr[0] "%1시간 전"
 
 #: plugins/battery/PageComponent.qml:100
 msgid "Charge level"
-msgstr "충전 상태 단계"
+msgstr "배터리 잔량"
 
 #. TRANSLATORS: %1 refers to a percentage that indicates the charging level of the battery
 #: plugins/battery/PageComponent.qml:108
@@ -420,7 +414,7 @@ msgstr "오늘"
 
 #: plugins/battery/PageComponent.qml:270
 msgid "Charging now"
-msgstr "충전중"
+msgstr "충전 중"
 
 #: plugins/battery/PageComponent.qml:272
 msgid "Last full charge"
@@ -432,15 +426,15 @@ msgstr "충전 완료"
 
 #: plugins/battery/PageComponent.qml:301
 msgid "Show battery percentage in indicator"
-msgstr "인디게이터에 배터리 잔량 표시"
+msgstr "상태 표시줄에 배터리 잔량(%) 표시"
 
 #: plugins/battery/PageComponent.qml:313
 msgid "Show charging information on lock screen"
-msgstr "잠금화면에서 충전 상태 표시"
+msgstr "잠금 화면에 충전 정보 표시"
 
 #: plugins/battery/PageComponent.qml:317
 msgid "Ways to reduce battery use:"
-msgstr "배터리 사용량을 줄이는 방법"
+msgstr "배터리 사용량을 줄이는 방법:"
 
 #: plugins/battery/PageComponent.qml:321
 msgid "Display brightness"
@@ -449,12 +443,12 @@ msgstr "화면 밝기"
 #: plugins/battery/PageComponent.qml:346
 #: plugins/security-privacy/PhoneLocking.qml:115
 msgid "Lock when idle"
-msgstr "사용하지 않을때 잠금"
+msgstr "사용하지 않을 때 잠금"
 
 #: plugins/battery/PageComponent.qml:346
 #: plugins/security-privacy/PhoneLocking.qml:116
 msgid "Sleep when idle"
-msgstr "사용하지 않을때 잠자기"
+msgstr "사용하지 않을 때 절전"
 
 #. TRANSLATORS: %1 is the number of seconds
 #: plugins/battery/PageComponent.qml:354
@@ -475,12 +469,12 @@ msgstr[0] "%1초 후"
 #, qt-format
 msgid "After %1 minute"
 msgid_plural "After %1 minutes"
-msgstr[0] "%1 분 후"
+msgstr[0] "%1분 후"
 
 #. TRANSLATORS: “Wi-Fi used for hotspot” is hidden.
 #: plugins/battery/PageComponent.qml:397
 msgid "Wi-Fi used for hotspot"
-msgstr "Wi-Fi를 핫스팟으로 사용"
+msgstr "핫스팟에 Wi-Fi 사용 중"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
 #: plugins/battery/PageComponent.qml:397 plugins/wifi/PageComponent.qml:28
@@ -496,11 +490,11 @@ msgstr "블루투스"
 
 #: plugins/battery/SleepValues.qml:68
 msgid "Lock the device when it's not in use:"
-msgstr "휴대전화를 사용하지 않을때 잠금:"
+msgstr "기기를 사용하지 않을 때 잠금:"
 
 #: plugins/battery/SleepValues.qml:69
 msgid "Put the device to sleep when it is not in use:"
-msgstr "휴대전화를 사용하지 않을 때 잠자기 모드로 전환:"
+msgstr "기기를 사용하지 않을 때 절전:"
 
 #. TRANSLATORS: %1 is the number of seconds
 #: plugins/battery/SleepValues.qml:81
@@ -513,14 +507,11 @@ msgstr[0] "%1초 후"
 msgid ""
 "Shorter times are more secure. Device won't lock during calls or video "
 "playback."
-msgstr ""
-"시간이 짧을수록 더 안전합니다. 통화중이거나 동영상을 재생하고 있을 때는 휴대"
-"전화가 잠기지 않습니다."
+msgstr "시간이 짧을수록 더 안전합니다. 통화 중이거나 동영상을 재생할 때는 기기가 잠기지 않습니다."
 
 #: plugins/battery/SleepValues.qml:133
 msgid "Device won’t sleep during calls or video playback."
-msgstr ""
-"통화 중이거나 동영상을 재생하고 있을때에는 잠자기모드로 전환되지 않습니다."
+msgstr "통화 중이거나 동영상을 재생할 때는 절전 모드로 전환되지 않습니다."
 
 #: plugins/bluetooth/AuthorizationRequestDialog.qml:26
 msgid "Bluetooth Pairing Authorization Request"
@@ -531,7 +522,7 @@ msgstr "블루투스 페어링 권한 요청"
 #, qt-format
 msgid ""
 "The device %1 wants to pair with this device. Do you want to allow this?"
-msgstr "장치 %1이(가) 이 장치와 페어링하려고 합니다. 허용하시겠습니까?"
+msgstr "%1 기기가 이 기기와 페어링하려고 합니다. 허용할까요?"
 
 #: plugins/bluetooth/AuthorizationRequestDialog.qml:39
 msgid "Allow"
@@ -553,11 +544,11 @@ msgstr "블루투스 페어링 요청"
 #: plugins/bluetooth/ConfirmPasskeyDialog.qml:37
 #, qt-format
 msgid "Please confirm that the PIN displayed on '%1' matches this one"
-msgstr "'%1'에 표시된 개인 식별 번호와 같은지 확인해 주세요."
+msgstr "'%1'에 표시된 PIN이 이 PIN과 같은지 확인하세요"
 
 #: plugins/bluetooth/ConfirmPasskeyDialog.qml:57
 msgid "Confirm PIN"
-msgstr "개인 식별 번호 확인"
+msgstr "PIN 확인"
 
 #: plugins/bluetooth/DevicePage.qml:37 plugins/bluetooth/PageComponent.qml:304
 #: plugins/brightness/PageComponent.qml:175
@@ -577,7 +568,7 @@ msgstr "연결 해제 중…"
 
 #: plugins/bluetooth/DevicePage.qml:40 plugins/bluetooth/PageComponent.qml:336
 msgid "Disconnected"
-msgstr "연결 해제"
+msgstr "연결 끊김"
 
 #: plugins/bluetooth/DevicePage.qml:41 plugins/wifi/Common.qml:96
 msgid "Unknown"
@@ -609,11 +600,11 @@ msgstr "헤드폰"
 
 #: plugins/bluetooth/DevicePage.qml:54
 msgid "Video"
-msgstr "동영상"
+msgstr "비디오"
 
 #: plugins/bluetooth/DevicePage.qml:55
 msgid "Other Audio"
-msgstr "다른 음악"
+msgstr "기타 오디오"
 
 #: plugins/bluetooth/DevicePage.qml:56
 msgid "Joypad"
@@ -672,7 +663,7 @@ msgstr "이름"
 
 #: plugins/bluetooth/DevicePage.qml:113
 msgid "Type"
-msgstr "형식"
+msgstr "유형"
 
 #: plugins/bluetooth/DevicePage.qml:124
 #: plugins/printing/printer-sub-pages/Status.qml:26
@@ -702,7 +693,7 @@ msgstr "연결"
 
 #: plugins/bluetooth/DevicePage.qml:176
 msgid "Forget this device"
-msgstr "이 장치 잊기"
+msgstr "이 기기 등록 해제"
 
 #. TRANSLATORS: %1 is the name of the bluetooth device being paired
 #: plugins/bluetooth/DisplayPasskeyDialog.qml:35
@@ -713,35 +704,33 @@ msgstr "다음 PIN을 %1에 입력하고 키보드에서 'Enter'를 누르세요
 
 #: plugins/bluetooth/PageComponent.qml:275
 msgid "Discoverable"
-msgstr "검색할 수 있음"
+msgstr "다른 기기에서 검색 가능"
 
 #: plugins/bluetooth/PageComponent.qml:275
 msgid "Not discoverable"
-msgstr "검색할 수 없음"
+msgstr "다른 기기에서 검색 불가"
 
 #: plugins/bluetooth/PageComponent.qml:283
 msgid "Paired devices:"
-msgstr "등록된 장치:"
+msgstr "등록된 기기:"
 
 #: plugins/bluetooth/PageComponent.qml:350
-#, fuzzy
-#| msgid "Paired devices:"
 msgid "Available devices:"
-msgstr "등록된 장치:"
+msgstr "사용 가능한 기기:"
 
 #: plugins/bluetooth/PageComponent.qml:360
 msgid "Searching…"
-msgstr "검색중…"
+msgstr "검색 중…"
 
 #: plugins/bluetooth/PageComponent.qml:393
 msgid "None detected"
-msgstr "검색되지 않음"
+msgstr "발견된 기기 없음"
 
 #: plugins/bluetooth/ProvidePasskeyDialog.qml:36
 #: plugins/bluetooth/ProvidePinCodeDialog.qml:36
 #, qt-format
 msgid "PIN for '%1'"
-msgstr "'%1'의 PIN 번호"
+msgstr "'%1'의 PIN"
 
 #: plugins/bluetooth/ProvidePasskeyDialog.qml:62
 #: plugins/bluetooth/ProvidePinCodeDialog.qml:63
@@ -762,11 +751,11 @@ msgstr "밝기"
 
 #: plugins/brightness/PageComponent.qml:88
 msgid "Display brightness:"
-msgstr "화면 밝기"
+msgstr "화면 밝기:"
 
 #: plugins/brightness/PageComponent.qml:126
 msgid "Adjust automatically"
-msgstr "자동으로 조절하기"
+msgstr "자동 조절"
 
 #: plugins/brightness/PageComponent.qml:141
 msgid "Brightens and dims the display to suit the surroundings."
@@ -774,20 +763,20 @@ msgstr "주변 환경에 맞게 화면 밝기를 자동으로 조절합니다."
 
 #: plugins/brightness/PageComponent.qml:148
 msgid "Display:"
-msgstr "화면"
+msgstr "디스플레이:"
 
 #: plugins/brightness/PageComponent.qml:154
 msgid "External display"
-msgstr "외부 화면"
+msgstr "외부 디스플레이"
 
 #: plugins/brightness/PageComponent.qml:171
 msgid "Wireless display"
-msgstr "무선 화면"
+msgstr "무선 디스플레이"
 
 #: plugins/brightness/PageComponent.qml:174
 #: plugins/hotspot/PageComponent.qml:155
 msgid "Wi-Fi is off"
-msgstr "Wi-Fi가 꺼져있습니다"
+msgstr "Wi-Fi가 꺼져 있습니다"
 
 #: plugins/brightness/PageComponent.qml:175
 #: plugins/brightness/WifiDisplays.qml:140
@@ -797,15 +786,15 @@ msgstr "연결되지 않음"
 
 #: plugins/brightness/WifiDisplays.qml:27
 msgid "Wireless Display"
-msgstr "무선 화면"
+msgstr "무선 디스플레이"
 
 #: plugins/brightness/WifiDisplays.qml:112
 msgid "No displays detected"
-msgstr "검색되지 않음"
+msgstr "발견된 디스플레이 없음"
 
 #: plugins/brightness/WifiDisplays.qml:125
 msgid "Connected display:"
-msgstr "연결된 화면"
+msgstr "연결된 디스플레이:"
 
 #: plugins/brightness/WifiDisplays.qml:140
 msgid "Connecting"
@@ -813,7 +802,7 @@ msgstr "연결 중"
 
 #: plugins/brightness/WifiDisplays.qml:158
 msgid "Use another display:"
-msgstr "다른 장치 사용:"
+msgstr "다른 디스플레이 사용:"
 
 #: plugins/brightness/WifiDisplays.qml:158
 msgid "Choose a display:"
@@ -822,12 +811,12 @@ msgstr "화면 선택:"
 #: plugins/brightness/WifiDisplaysAlert.qml:32
 #, qt-format
 msgid "This device failed to connect to %1."
-msgstr "%1에 연결하는데 실패했습니다."
+msgstr "%1에 연결하지 못했습니다."
 
 #: plugins/brightness/WifiDisplaysAlert.qml:34
 #, qt-format
 msgid "There was an unknown error connecting to %1."
-msgstr "%1에 연결하는중 알 수 없는 오류가 발생했습니다."
+msgstr "%1에 연결하는 중 알 수 없는 오류가 발생했습니다."
 
 #. TRANSLATORS: This is a keyword or name for the example plugin which is used while searching
 #: plugins/example/PageComponent.qml:28 plugin-strings.generated.js:112
@@ -835,10 +824,8 @@ msgid "Example"
 msgstr "예시"
 
 #: plugins/example/PageComponent.qml:37
-#, fuzzy
-#| msgid "Example"
 msgid "Example Text"
-msgstr "예시"
+msgstr "예시 텍스트"
 
 #. TRANSLATORS: This is a keyword or name for the gestures plugin which is used while searching
 #: plugins/gestures/PageComponent.qml:29 plugin-strings.generated.js:132
@@ -847,15 +834,15 @@ msgstr "제스처"
 
 #: plugins/gestures/PageComponent.qml:58
 msgid "Tap to wake"
-msgstr "탭해 꺠우기"
+msgstr "두 번 눌러 화면 켜기"
 
 #: plugins/gestures/PageComponent.qml:78
 msgid "Double-tap anywhere on the screen to wake device."
-msgstr "화면을 두번 탭해 장치를 꺠웁니다."
+msgstr "화면 아무 곳이나 두 번 눌러 기기를 깨웁니다."
 
 #: plugins/gestures/PageComponent.qml:92
 msgid "Edge drag areas width:"
-msgstr "엣지 드래그 영역 너비"
+msgstr "가장자리 드래그 영역 너비:"
 
 #: plugins/gestures/PageComponent.qml:106
 #, qt-format
@@ -866,17 +853,15 @@ msgstr "현재 값: %1"
 msgid ""
 "With a higher value, the swipe area at the edges to trigger an action is "
 "wider. The default value is 2."
-msgstr ""
-"더 높은 값으로 설정하면, 액션을 트리거하기 위한 가장자리 스와이프 영역이 넓어"
-"집니다. 기본값은 2입니다."
+msgstr "값이 클수록 동작을 실행하는 가장자리 스와이프 영역이 넓어집니다. 기본값은 2입니다."
 
 #: plugins/gestures/PageComponent.qml:162
 msgid "Screenshot editor"
-msgstr ""
+msgstr "스크린샷 편집기"
 
 #: plugins/gestures/PageComponent.qml:181
 msgid "Allow editing screenshots when pressing Vol+ & Vol-."
-msgstr ""
+msgstr "음량 높이기와 낮추기를 함께 누르면 스크린샷을 편집할 수 있습니다."
 
 #: plugins/hotspot/HotspotSetup.qml:61
 msgid "Change Hotspot Setup"
@@ -901,7 +886,7 @@ msgstr "비밀번호 필요(권장)"
 #: plugins/hotspot/HotspotSetup.qml:197 plugins/wifi/NetworkDetails.qml:87
 #: plugins/wifi/NetworkDetailsBrief.qml:76 plugins/wifi/OtherNetwork.qml:847
 msgid "Show password"
-msgstr "암호 표시"
+msgstr "비밀번호 표시"
 
 #: plugins/hotspot/HotspotSetup.qml:219
 msgid "Starting the hotspot will turn on Wi-Fi."
@@ -911,7 +896,7 @@ msgstr "핫스팟을 시작하면 Wi-Fi가 켜집니다."
 #: plugins/security-privacy/LockSecurity.qml:361
 #: plugins/security-privacy/SimPin.qml:186
 msgid "Change"
-msgstr "바꾸기"
+msgstr "변경"
 
 #: plugins/hotspot/HotspotSetup.qml:250
 msgid "Start"
@@ -927,21 +912,17 @@ msgstr "핫스팟"
 msgid ""
 "When hotspot is on, other devices can use your cellular data connection over "
 "Wi-Fi. Normal data charges apply."
-msgstr ""
-"핫스팟을 사용하면 와이파이 연결을 이용해 이동 전화의 데이터 연결을 다른 장치"
-"가 사용할 수 있습니다. 일반 데이터 요금을 적용 받습니다."
+msgstr "핫스팟을 켜면 다른 기기가 Wi-Fi로 이 기기의 모바일 데이터 연결을 사용할 수 있습니다. 일반 데이터 요금이 적용됩니다."
 
 #: plugins/hotspot/PageComponent.qml:115
 msgid ""
 "Other devices can use your cellular data connection over the Wi-Fi network. "
 "Normal data charges apply."
-msgstr ""
-"와이파이 연결을 이용해 이동 전화의 데이터 연결을 다른 장치가 사용할 수 있습니"
-"다. 일반 데이터 요금을 적용 받습니다."
+msgstr "다른 기기가 Wi-Fi 네트워크로 이 기기의 모바일 데이터 연결을 사용할 수 있습니다. 일반 데이터 요금이 적용됩니다."
 
 #: plugins/hotspot/PageComponent.qml:124
 msgid "Change Password/Setup…"
-msgstr "비밀번호 바꾸기…"
+msgstr "비밀번호/설정 변경…"
 
 #: plugins/hotspot/PageComponent.qml:124
 msgid "Set Up Hotspot…"
@@ -985,23 +966,23 @@ msgstr "사용 가능한 레이아웃:"
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #: plugins/language/PageComponent.qml:37 plugin-strings.generated.js:144
 msgid "Language & Text"
-msgstr "언어 & 글"
+msgstr "언어 및 텍스트"
 
 #: plugins/language/PageComponent.qml:141
 msgid "Display language…"
-msgstr "표시 언어"
+msgstr "표시 언어…"
 
 #: plugins/language/PageComponent.qml:157
 msgid "Enable on-screen keyboard"
-msgstr "온스크린 키보드 활성화"
+msgstr "화면 키보드 사용"
 
 #: plugins/language/PageComponent.qml:169
 msgid "On-screen keyboard"
-msgstr "온스크린 키보드"
+msgstr "화면 키보드"
 
 #: plugins/language/PageComponent.qml:180
 msgid "External keyboard"
-msgstr "외장 키보드"
+msgstr "외부 키보드"
 
 #: plugins/language/PageComponent.qml:191
 msgid "Ambiance"
@@ -1041,7 +1022,7 @@ msgstr "테두리 회색"
 
 #: plugins/language/PageComponent.qml:202
 msgid "On-screen keyboard theme"
-msgstr "온스크린 키보드 테마"
+msgstr "화면 키보드 테마"
 
 #: plugins/language/PageComponent.qml:203
 msgid "Keyboard theme"
@@ -1063,23 +1044,23 @@ msgstr "단어 추천"
 
 #: plugins/language/PageComponent.qml:261
 msgid "Auto capitalization"
-msgstr "자동 대문자화"
+msgstr "자동 대문자"
 
 #: plugins/language/PageComponent.qml:272
 msgid "Turns on Shift to capitalize the first letter of each sentence."
-msgstr "문장의 첫 글자를 자동으로 대문자화합니다."
+msgstr "Shift를 켜서 문장의 첫 글자를 대문자로 씁니다."
 
 #: plugins/language/PageComponent.qml:279
 msgid "Auto punctuation"
-msgstr "자동 구두법"
+msgstr "자동 문장 부호"
 
 #: plugins/language/PageComponent.qml:291
 msgid "Inserts a period when you tap Space twice."
-msgstr "스페이스를 두번 누르면 마침표를 삽입합니다."
+msgstr "스페이스를 두 번 누르면 마침표를 넣습니다."
 
 #: plugins/language/PageComponent.qml:298
 msgid "Key magnifier"
-msgstr "키 확대기"
+msgstr "키 확대"
 
 #: plugins/language/PageComponent.qml:309 plugins/sound/PageComponent.qml:330
 msgid "Keyboard sound"
@@ -1091,7 +1072,7 @@ msgstr "키보드 진동"
 
 #: plugins/language/PageComponent.qml:331
 msgid "Keyboard opacity"
-msgstr "키보드 투명도"
+msgstr "키보드 불투명도"
 
 #: plugins/language/PageHardwareKeyboard.qml:33
 msgid "Hardware keyboard"
@@ -1099,7 +1080,7 @@ msgstr "하드웨어 키보드"
 
 #: plugins/language/PageHardwareKeyboard.qml:63
 msgid "Layouts and other sources"
-msgstr "레이아웃 및 기타 소스"
+msgstr "레이아웃 및 기타 입력 소스"
 
 #: plugins/language/RebootNecessary.qml:34
 msgid "The device needs to restart for changes to take effect."
@@ -1120,15 +1101,15 @@ msgstr "사용 가능한 언어:"
 #. TRANSLATORS: This is a keyword or name for the launcher plugin which is used while searching
 #: plugins/launcher/PageComponent.qml:32 plugin-strings.generated.js:170
 msgid "Desktop & Launcher"
-msgstr "데스크탑 및 런처"
+msgstr "데스크톱 및 런처"
 
 #: plugins/launcher/PageComponent.qml:67
 msgid "On desktop mode:"
-msgstr ""
+msgstr "데스크톱 모드에서:"
 
 #: plugins/launcher/PageComponent.qml:75
 msgid "Enable workspaces"
-msgstr "작업 공간 활성화"
+msgstr "작업 공간 사용"
 
 #: plugins/launcher/PageComponent.qml:76
 msgid "Support for multiple virtual workspaces"
@@ -1136,25 +1117,23 @@ msgstr "여러 가상 작업 공간 지원"
 
 #: plugins/launcher/PageComponent.qml:90
 msgid "Always show the launcher"
-msgstr "항상 런처 보이기"
+msgstr "항상 런처 표시"
 
 #: plugins/launcher/PageComponent.qml:91
 msgid "Videos and full-screen games may hide it temporarily."
-msgstr "동영상 및 전체 화면 게임에선 임시로 숨겨질 수 있습니다."
+msgstr "동영상이나 전체 화면 게임에서는 잠시 숨겨질 수 있습니다."
 
 #: plugins/launcher/PageComponent.qml:108
 msgid "Icon size:"
 msgstr "아이콘 크기:"
 
 #: plugins/launcher/PageComponent.qml:167
-#, fuzzy
-#| msgid "Edge drag areas width:"
 msgid "Side stage width:"
-msgstr "엣지 드래그 영역 너비"
+msgstr "사이드 스테이지 너비:"
 
 #: plugins/launcher/PageComponent.qml:227
 msgid "Indicator menu width:"
-msgstr ""
+msgstr "상태 표시줄 메뉴 너비:"
 
 #: plugins/launcher/PageComponent.qml:284 plugins/reset/PageComponent.qml:76
 #: plugins/reset/ResetLauncherHome.qml:44
@@ -1187,7 +1166,7 @@ msgstr "손가락 스크롤 속도:"
 
 #: plugins/mouse/Connected.qml:389
 msgid "Tap to click"
-msgstr "탭해 클릭"
+msgstr "탭하여 클릭"
 
 #: plugins/mouse/Connected.qml:403
 msgid "Scroll with two fingers"
@@ -1195,15 +1174,15 @@ msgstr "두 손가락으로 스크롤"
 
 #: plugins/mouse/Connected.qml:410
 msgid "Ignore touchpad when:"
-msgstr "터치패드를 무시할 경우:"
+msgstr "다음 경우 터치패드 무시:"
 
 #: plugins/mouse/Connected.qml:432
 msgid "Typing"
-msgstr "입력"
+msgstr "입력 중일 때"
 
 #: plugins/mouse/Connected.qml:446
 msgid "A mouse is connected"
-msgstr "마우스가 연결되었습니다"
+msgstr "마우스가 연결되어 있을 때"
 
 #: plugins/mouse/None.qml:34
 msgid ""
@@ -1246,7 +1225,7 @@ msgstr "충분히 빠르지 않음"
 
 #: plugins/mouse/TapArea.qml:77
 msgid "Double-clicked"
-msgstr "더블 클릭"
+msgstr "더블 클릭됨"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugins/nfc/PageComponent.qml:29 plugins/nfc/PageComponent.qml:47
@@ -1258,27 +1237,27 @@ msgstr "NFC"
 #: plugins/notifications/CellBroadcast.qml:47
 #: plugins/notifications/PageComponent.qml:80
 msgid "Emergency Broadcast"
-msgstr "재난 문자 방송"
+msgstr "긴급 재난 문자"
 
 #: plugins/notifications/CellBroadcast.qml:125
 msgid "Cell Broadcast is not available"
-msgstr "셀 방송을 사용할 수 없습니다"
+msgstr "긴급 재난 문자를 사용할 수 없습니다"
 
 #: plugins/notifications/CellBroadcast.qml:157
 msgid "Cell Broadcast Enabled"
-msgstr "셀 방송이 활성화되었습니다"
+msgstr "긴급 재난 문자 켜짐"
 
 #: plugins/notifications/CellBroadcast.qml:157
 msgid "Cell Broadcast Disabled"
-msgstr "셀 방송이 비활성화 되었습니다"
+msgstr "긴급 재난 문자 꺼짐"
 
 #: plugins/notifications/CellBroadcast.qml:167
 msgid "Alerts:"
-msgstr "경고:"
+msgstr "경보:"
 
 #: plugins/notifications/CellBroadcast.qml:173
 msgid "Receive emergency notifications"
-msgstr "재난 문자 방송 받기"
+msgstr "긴급 알림 받기"
 
 #: plugins/notifications/CellBroadcast.qml:186
 msgid "Extreme threats"
@@ -1298,7 +1277,7 @@ msgstr "생명과 재산에 대한 심각한 위협"
 
 #: plugins/notifications/CellBroadcast.qml:214
 msgid "AMBER Alerts"
-msgstr "엠버 경고"
+msgstr "앰버 경보"
 
 #: plugins/notifications/CellBroadcast.qml:215
 msgid "Child abduction emergency bulletins"
@@ -1318,7 +1297,7 @@ msgstr "테스트"
 
 #: plugins/notifications/CellBroadcast.qml:243
 msgid "Tests alerts"
-msgstr "테스트 경고"
+msgstr "테스트 경보"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugins/notifications/ClickAppNotifications.qml:62
@@ -1328,7 +1307,7 @@ msgstr "알림"
 
 #: plugins/notifications/ClickAppNotifications.qml:81
 msgid "Let this app alert me using:"
-msgstr "앱이 알림을 보내는 방식:"
+msgstr "이 앱의 알림 방식:"
 
 #: plugins/notifications/ClickAppNotifications.qml:91
 #: plugins/notifications/PageComponent.qml:215
@@ -1347,7 +1326,7 @@ msgstr "알림 풍선"
 #: plugins/notifications/ClickAppNotifications.qml:160
 #: plugins/notifications/PageComponent.qml:224
 msgid "Notification List"
-msgstr "알림 리스트"
+msgstr "알림 목록"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
 #: plugins/notifications/ClickAppsSoundsNotify.qml:30
@@ -1369,7 +1348,7 @@ msgstr "무음 모드에서:"
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:69
 msgid "Vibrate as normal"
-msgstr "평소와 같이"
+msgstr "평소처럼 진동"
 
 #: plugins/notifications/ClickAppsVibrationsNotify.qml:70
 msgid "Don't vibrate"
@@ -1382,15 +1361,13 @@ msgstr "진동으로 알림을 보내는 앱:"
 #: plugins/notifications/PageComponent.qml:91
 #: plugins/notifications/PageComponent.qml:181
 msgid "Apps:"
-msgstr ""
+msgstr "앱:"
 
 #: plugins/notifications/PageComponent.qml:113
 msgid ""
 "Apps can alert you using sounds, vibrations, notification bubbles and the "
 "Notification list."
-msgstr ""
-"앱은 소리, 진동, 알림 말풍선 및 알림 목록을 사용하여 알림을 전송할 수 있습니"
-"다."
+msgstr "앱은 소리, 진동, 알림 풍선, 알림 목록으로 알릴 수 있습니다."
 
 #: plugins/notifications/PageComponent.qml:129
 msgid "Apps that notify with sound"
@@ -1406,7 +1383,7 @@ msgstr "알림 없음"
 
 #: plugins/notifications/PageComponent.qml:221
 msgid "Bubbles"
-msgstr "알림창"
+msgstr "알림 풍선"
 
 #: plugins/printing/AddPrinter.qml:34 plugins/printing/AddPrinterDetails.qml:54
 #: plugins/printing/PageComponent.qml:39
@@ -1415,7 +1392,7 @@ msgstr "프린터 추가"
 
 #: plugins/printing/AddPrinter.qml:65
 msgid "Enter URI"
-msgstr "인터넷 식별자 입력"
+msgstr "URI 입력"
 
 #: plugins/printing/AddPrinter.qml:78
 msgid "Devices"
@@ -1450,7 +1427,7 @@ msgstr "설명"
 #: plugins/printing/AddPrinterDetails.qml:204
 #: plugins/printing/AddPrinterDetails.qml:211
 msgid "Optional"
-msgstr "선택"
+msgstr "선택 사항"
 
 #: plugins/printing/AddPrinterDetails.qml:209
 #: plugins/printing/printer-sub-pages/Status.qml:72
@@ -1470,15 +1447,15 @@ msgstr "드라이버 선택"
 
 #: plugins/printing/AddPrinterDetails.qml:227
 msgid "Select printer from database"
-msgstr "데이터 베이스에서 프린터 선택"
+msgstr "데이터베이스에서 프린터 선택"
 
 #: plugins/printing/AddPrinterDetails.qml:228
 msgid "Provide PPD file"
-msgstr "PPD 파일 불러오기"
+msgstr "PPD 파일 제공"
 
 #: plugins/printing/AddPrinterDetails.qml:235
 msgid "Filter drivers"
-msgstr "필터 드라이버"
+msgstr "드라이버 필터"
 
 #: plugins/printing/AddPrinterDetails.qml:304
 msgid "PPD file"
@@ -1487,11 +1464,11 @@ msgstr "PPD 파일"
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugins/printing/PageComponent.qml:33 plugin-strings.generated.js:236
 msgid "Printing"
-msgstr "프린트중"
+msgstr "인쇄"
 
 #: plugins/printing/PageComponent.qml:46
 msgid "Manager Printer Jobs"
-msgstr "프린터 작업 관리자"
+msgstr "인쇄 작업 관리"
 
 #: plugins/printing/PageComponent.qml:139
 msgid "Default printer"
@@ -1499,7 +1476,7 @@ msgstr "기본 프린터"
 
 #: plugins/printing/PageComponent.qml:140
 msgid "Configured printers"
-msgstr "프린터 설정"
+msgstr "설정된 프린터"
 
 #: plugins/printing/PageComponent.qml:148
 msgid "Discovered printers"
@@ -1532,7 +1509,7 @@ msgstr "정책"
 
 #: plugins/printing/Printer.qml:47
 msgid "Copies and pages"
-msgstr "복사본 및 페이지"
+msgstr "매수 및 페이지"
 
 #: plugins/printing/PrinterConnection.qml:67
 msgid "Host"
@@ -1540,7 +1517,7 @@ msgstr "호스트"
 
 #: plugins/printing/printer-sub-pages/CopiesAndPages.qml:26
 msgid "Copies"
-msgstr "복사본"
+msgstr "매수"
 
 #: plugins/printing/printer-sub-pages/CopiesAndPages.qml:46
 msgid "Paper size"
@@ -1548,7 +1525,7 @@ msgstr "용지 크기"
 
 #: plugins/printing/printer-sub-pages/GeneralSettings.qml:43
 msgid "Duplex"
-msgstr "앙면"
+msgstr "양면"
 
 #: plugins/printing/printer-sub-pages/GeneralSettings.qml:59
 msgid "Color model"
@@ -1556,11 +1533,11 @@ msgstr "색상 모델"
 
 #: plugins/printing/printer-sub-pages/GeneralSettings.qml:75
 msgid "Quality"
-msgstr "화질"
+msgstr "품질"
 
 #: plugins/printing/printer-sub-pages/Policies.qml:27
 msgid "Enabled"
-msgstr "활성화"
+msgstr "사용"
 
 #: plugins/printing/printer-sub-pages/Policies.qml:46
 msgid "Default"
@@ -1568,7 +1545,7 @@ msgstr "기본"
 
 #: plugins/printing/printer-sub-pages/Policies.qml:47
 msgid "This is the default printer."
-msgstr "기본 프린터 입니다."
+msgstr "기본 프린터입니다."
 
 #: plugins/printing/printer-sub-pages/Policies.qml:60
 msgid "Accepting jobs"
@@ -1580,7 +1557,7 @@ msgstr "공유됨"
 
 #: plugins/printing/printer-sub-pages/Status.qml:30
 msgid "Idle"
-msgstr "사용가능"
+msgstr "대기 중"
 
 #: plugins/printing/printer-sub-pages/Status.qml:32
 msgid "Aborted"
@@ -1607,19 +1584,19 @@ msgstr "메시지 없음"
 
 #: plugins/printing/printer-sub-pages/Status.qml:48
 msgid "Jobs"
-msgstr "작업 중"
+msgstr "작업"
 
 #: plugins/printing/printer-sub-pages/Status.qml:53
 msgid "Manage Print Jobs"
-msgstr "프린터 작업 관리"
+msgstr "인쇄 작업 관리"
 
 #: plugins/printing/printer-sub-pages/Status.qml:84
 msgid "Model"
-msgstr "모뎀"
+msgstr "모델"
 
 #: plugins/printing/printer-sub-pages/Status.qml:85
 msgid "Local Raw Printer"
-msgstr "로컬 원본 프린터"
+msgstr "로컬 원시 프린터"
 
 #: plugins/printing/printer-sub-pages/Status.qml:88
 msgid "Print test page"
@@ -1629,9 +1606,7 @@ msgstr "테스트 페이지 인쇄"
 msgid ""
 "All documents, saved games, settings, and other items will be permanently "
 "deleted from this device."
-msgstr ""
-"이 장치에서 모든 문서, 저장된 게임, 설정 및 기타 항목이 영구적으로 삭제됩니"
-"다."
+msgstr "이 기기에서 모든 문서, 저장된 게임, 설정 및 기타 항목이 영구적으로 삭제됩니다."
 
 #: plugins/reset/EraseEverything.qml:44
 msgid "Erase & Reset Everything"
@@ -1639,7 +1614,7 @@ msgstr "전부 지우고 초기화"
 
 #: plugins/reset/PageComponent.qml:35
 msgid "Reset device"
-msgstr "장치 초기화"
+msgstr "기기 초기화"
 
 #: plugins/reset/PageComponent.qml:84 plugins/reset/ResetLauncherHome.qml:40
 msgid "The Launcher will be returned to its original contents."
@@ -1653,8 +1628,7 @@ msgstr "모든 시스템 설정 초기화…"
 msgid ""
 "The contents and layout of the launcher, and the filters in the home screen "
 "will be returned to their original settings."
-msgstr ""
-"런쳐의 내용, 레이아웃, 그리고 홈화면 필터들이 모두 초기 설정으로 복원 됩니다."
+msgstr "런처의 내용과 배치, 홈 화면의 필터가 모두 처음 설정으로 돌아갑니다."
 
 #: plugins/reset/PageComponent.qml:108
 msgid "Erase & Reset All"
@@ -1666,33 +1640,28 @@ msgstr "모든 시스템 설정 초기화"
 
 #: plugins/security-privacy/AppAccess.qml:29
 #: plugins/security-privacy/PageComponent.qml:218
-#, fuzzy
 msgid "App permissions"
-msgstr "권한"
+msgstr "앱 권한"
 
 #: plugins/security-privacy/AppAccess.qml:69
-#, fuzzy
 msgid "Apps that you have granted access to:"
-msgstr "다음 항목에 접근하려 하였고 사용자가 허가한 프로그램:"
+msgstr "접근을 허용한 앱:"
 
 #: plugins/security-privacy/AppAccess.qml:76
 msgid "Apps that have requested access to your camera"
-msgstr "카메라에 접근하려 하는 프로그램"
+msgstr "카메라 접근을 요청한 앱"
 
 #: plugins/security-privacy/AppAccess.qml:82
-#, fuzzy
 msgid "Apps that have requested access to your location"
-msgstr "마이크에 접력하려 하는 프로그램"
+msgstr "위치 접근을 요청한 앱"
 
 #: plugins/security-privacy/AppAccess.qml:87
-#, fuzzy
 msgid "Microphone"
-msgstr "휴대 전화"
+msgstr "마이크"
 
 #: plugins/security-privacy/AppAccess.qml:88
-#, fuzzy
 msgid "Apps that have requested access to your microphone"
-msgstr "마이크에 접력하려 하는 프로그램"
+msgstr "마이크 접근을 요청한 앱"
 
 #: plugins/security-privacy/AppAccess.qml:102
 #, qt-format
@@ -1704,18 +1673,17 @@ msgid "0"
 msgstr "0"
 
 #: plugins/security-privacy/AppAccess.qml:118
-#, fuzzy
 msgid "Apps may also request access to online accounts."
-msgstr "마이크에 접력하려 하는 프로그램"
+msgstr "앱이 온라인 계정 접근을 요청할 수도 있습니다."
 
 #: plugins/security-privacy/AppAccess.qml:123
 msgid "Online Accounts…"
-msgstr ""
+msgstr "온라인 계정…"
 
 #: plugins/security-privacy/Encryption.qml:33
 #: plugins/security-privacy/PageComponent.qml:161
 msgid "Encryption (Experimental)"
-msgstr ""
+msgstr "암호화(실험 기능)"
 
 #: plugins/security-privacy/Encryption.qml:33
 #: plugins/security-privacy/Encryption.qml:98
@@ -1725,38 +1693,38 @@ msgstr "암호화"
 
 #: plugins/security-privacy/Encryption.qml:57
 msgid "Setup failed, please try again later."
-msgstr ""
+msgstr "설정하지 못했습니다. 나중에 다시 시도해 주세요."
 
 #: plugins/security-privacy/Encryption.qml:59
 msgid ""
 "Storage is low. Please make available space by removing unnecessary files "
 "and try again."
-msgstr ""
+msgstr "저장 공간이 부족합니다. 필요 없는 파일을 지워 공간을 확보한 뒤 다시 시도해 주세요."
 
 #: plugins/security-privacy/Encryption.qml:61
 msgid "Encryption failed. Please try again later."
-msgstr ""
+msgstr "암호화하지 못했습니다. 나중에 다시 시도해 주세요."
 
 #: plugins/security-privacy/Encryption.qml:63
 msgid ""
 "Migration failed. Please make available space by removing old files and try "
 "again."
-msgstr ""
+msgstr "옮기지 못했습니다. 오래된 파일을 지워 공간을 확보한 뒤 다시 시도해 주세요."
 
 #: plugins/security-privacy/Encryption.qml:65
 msgid ""
 "Disabling autologin failed. Please report this incident to the developers."
-msgstr ""
+msgstr "자동 로그인을 끄지 못했습니다. 개발자에게 이 문제를 알려 주세요."
 
 #: plugins/security-privacy/Encryption.qml:67
 msgid ""
 "Cleanup failed. This might indicate that migration has succeeded. Please "
 "reboot the device."
-msgstr ""
+msgstr "정리하지 못했습니다. 옮기기는 성공했을 수 있습니다. 기기를 다시 시작해 주세요."
 
 #: plugins/security-privacy/Encryption.qml:69
 msgid "Ending phase failed. Please reboot the device manually."
-msgstr ""
+msgstr "마무리 단계가 실패했습니다. 기기를 직접 다시 시작해 주세요."
 
 #: plugins/security-privacy/Encryption.qml:72 plugins/wifi/Common.qml:36
 msgid "Unknown error"
@@ -1764,246 +1732,190 @@ msgstr "알 수 없는 오류"
 
 #: plugins/security-privacy/Encryption.qml:82
 msgid "Error"
-msgstr ""
+msgstr "오류"
 
 #: plugins/security-privacy/Encryption.qml:99
 msgid "Encrypting device, please don't close this window."
-msgstr ""
+msgstr "기기를 암호화하는 중입니다. 이 창을 닫지 마세요."
 
 #: plugins/security-privacy/Encryption.qml:100
 msgid "Please enter your PIN or password to continue"
-msgstr ""
+msgstr "계속하려면 PIN 또는 비밀번호를 입력하세요"
 
 #: plugins/security-privacy/Encryption.qml:124
-#, fuzzy
-#| msgid "Show password"
 msgid "PIN or password"
-msgstr "암호 표시"
+msgstr "PIN 또는 비밀번호"
 
 #: plugins/security-privacy/Encryption.qml:182
 msgid "About encryption on your device:"
-msgstr ""
+msgstr "이 기기의 암호화 안내:"
 
 #: plugins/security-privacy/Encryption.qml:187
-#, fuzzy
-#| msgid ""
-#| "Encryption protects against access to phone data when the phone is "
-#| "connected to a PC or other device."
 msgid ""
 "• Encryption protects against access to phone data when the phone is "
 "connected to a PC or other device."
-msgstr ""
-"전화를 암호화하면 PC 또는 기타 장치에 전화를 연결했을 때 허가 없이 자료에 접"
-"근하려는 행위를 막을 수 있습니다."
+msgstr "• 암호화하면 기기를 PC 등에 연결했을 때 허가 없이 데이터에 접근하는 것을 막을 수 있습니다."
 
 #: plugins/security-privacy/Encryption.qml:194
 msgid ""
 "• Encryption requires a PIN or passphrase to be set. Please set a PIN or "
 "passphrase before continuing."
-msgstr ""
+msgstr "• 암호화하려면 PIN 또는 비밀번호가 설정되어 있어야 합니다. 계속하기 전에 PIN 또는 비밀번호를 설정해 주세요."
 
 #: plugins/security-privacy/Encryption.qml:201
 msgid ""
 "• This device generation doesn't support encryption and container "
 "technologies with user data access at the same time. "
-msgstr ""
+msgstr "• 이 세대의 기기는 암호화와, 사용자 데이터에 접근하는 컨테이너 기술을 동시에 지원하지 않습니다. "
 
 #: plugins/security-privacy/Encryption.qml:209
 msgid ""
 "• Data will be migrated to encrypted storage. The device needs some free "
 "space for this migration. "
-msgstr ""
+msgstr "• 데이터를 암호화된 저장소로 옮깁니다. 옮기려면 여유 공간이 조금 필요합니다. "
 
 #: plugins/security-privacy/Encryption.qml:217
-#, fuzzy
-#| msgid "Encryption"
 msgid "Encrypt device"
-msgstr "암호화"
+msgstr "기기 암호화"
 
 #: plugins/security-privacy/Encryption.qml:231
-#, fuzzy
-#| msgid "Encryption"
 msgid "Encryption is enabled."
-msgstr "암호화"
+msgstr "암호화가 켜져 있습니다."
 
 #: plugins/security-privacy/Location.qml:96
-#, fuzzy
 msgid "Let the device detect your location:"
-msgstr "마이크에 접력하려 하는 프로그램"
+msgstr "기기가 위치를 확인하는 방법:"
 
 #: plugins/security-privacy/Location.qml:175
 msgid "Using GPS only (less accurate)"
-msgstr ""
+msgstr "GPS만 사용(덜 정확함)"
 
 #: plugins/security-privacy/Location.qml:176
 msgid "Using GPS"
-msgstr ""
+msgstr "GPS 사용"
 
 #: plugins/security-privacy/Location.qml:188
 #, qt-format
 msgid ""
 "Using GPS, anonymized Wi-Fi and cellular network info.<br>By selecting this "
 "option you accept the <a href='%1'>Nokia HERE terms and conditions</a>."
-msgstr ""
+msgstr "GPS와 익명 처리된 Wi-Fi·모바일 네트워크 정보를 사용합니다.<br>이 옵션을 선택하면 <a href='%1'>Nokia HERE 이용 약관</a>에 동의하게 됩니다."
 
 #: plugins/security-privacy/Location.qml:189
 #, qt-format
 msgid ""
 "Using GPS and anonymized Wi-Fi info.<br>By selecting this option you accept "
 "the <a href='%1'>Nokia HERE terms and conditions</a>."
-msgstr ""
+msgstr "GPS와 익명 처리된 Wi-Fi 정보를 사용합니다.<br>이 옵션을 선택하면 <a href='%1'>Nokia HERE 이용 약관</a>에 동의하게 됩니다."
 
 #: plugins/security-privacy/Location.qml:195
 msgid "Not at all"
-msgstr ""
+msgstr "사용 안 함"
 
 #: plugins/security-privacy/Location.qml:212
 msgid ""
 "Uses GPS to detect your rough location. When off, GPS turns off to save "
 "battery."
-msgstr ""
-"GPS를 사용하여 대략적인 위치를 감지합니다. 이 설정을 해제하면 배터리를 절약하"
-"기 위해 GPS를 끕니다."
+msgstr "GPS로 대략적인 위치를 확인합니다. 끄면 배터리를 절약하기 위해 GPS가 꺼집니다."
 
 #: plugins/security-privacy/Location.qml:214
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi and GPS to detect your rough location. Turning off location "
-#| "detection saves battery."
 msgid ""
 "Uses Wi-Fi and GPS to detect your rough location. Turning off location "
 "detection saves battery."
-msgstr ""
-"Wi-Fi와 GPS를 사용하여 대략적인 위치를 감지합니다. 이 설정을 해제하면 배터리"
-"를 절약합니다."
+msgstr "Wi-Fi와 GPS로 대략적인 위치를 확인합니다. 위치 확인을 끄면 배터리가 절약됩니다."
 
 #: plugins/security-privacy/Location.qml:216
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi (currently off) and GPS to detect your rough location. Turning "
-#| "off location detection saves battery."
 msgid ""
 "Uses Wi-Fi (currently off) and GPS to detect your rough location. Turning "
 "off location detection saves battery."
-msgstr ""
-"Wi-Fi (현재 해제됨)와 GPS를 사용하여 대략적인 위치를 감지합니다. 이 설정을 해"
-"제하면 배터리가 절약됩니다."
+msgstr "Wi-Fi(현재 꺼짐)와 GPS로 대략적인 위치를 확인합니다. 위치 확인을 끄면 배터리가 절약됩니다."
 
 #: plugins/security-privacy/Location.qml:218
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi, cell tower locations, and GPS to detect your rough location. "
-#| "Turning off location detection saves battery."
 msgid ""
 "Uses Wi-Fi, cell tower locations, and GPS to detect your rough location. "
 "Turning off location detection saves battery."
-msgstr ""
-"Wi-Fi, 셀타워 위치, GPS를 사용하여 대략적인 위치를 감지합니다. 이 설정을 해제"
-"하면 배터리가 절약됩니다."
+msgstr "Wi-Fi, 기지국 위치, GPS로 대략적인 위치를 확인합니다. 위치 확인을 끄면 배터리가 절약됩니다."
 
 #: plugins/security-privacy/Location.qml:220
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi, cell tower locations (no current cellular connection), and GPS "
-#| "to detect your rough location. Turning off location detection saves "
-#| "battery."
 msgid ""
 "Uses Wi-Fi, cell tower locations (no current cellular connection), and GPS "
 "to detect your rough location. Turning off location detection saves battery."
-msgstr ""
-"Wi-Fi, 셀타워 위치 (현재 셀룰러 네트워크에 연결되지 않음), GPS를 사용하여 대"
-"략적인 위치를 감지합니다. 이 설정을 해제하면 배터리가 절약됩니다."
+msgstr "Wi-Fi, 기지국 위치(현재 모바일 네트워크에 연결되지 않음), GPS로 대략적인 위치를 확인합니다. 위치 확인을 끄면 배터리가 절약됩니다."
 
 #: plugins/security-privacy/Location.qml:222
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi (currently off), cell tower locations, and GPS to detect your "
-#| "rough location. Turning off location detection saves battery."
 msgid ""
 "Uses Wi-Fi (currently off), cell tower locations, and GPS to detect your "
 "rough location. Turning off location detection saves battery."
-msgstr ""
-"Wi-Fi (현재 해제됨), 셀타워 위치, GPS를 사용하여 대략적인 위치를 감지합니다. "
-"이 설정을 해제하면 배터리가 절약됩니다."
+msgstr "Wi-Fi(현재 꺼짐), 기지국 위치, GPS로 대략적인 위치를 확인합니다. 위치 확인을 끄면 배터리가 절약됩니다."
 
 #: plugins/security-privacy/Location.qml:224
-#, fuzzy
-#| msgid ""
-#| "Uses WiFi (currently off), cell tower locations (no current cellular "
-#| "connection), and GPS to detect your rough location. Turning off location "
-#| "detection saves battery."
 msgid ""
 "Uses Wi-Fi (currently off), cell tower locations (no current cellular "
 "connection), and GPS to detect your rough location. Turning off location "
 "detection saves battery."
-msgstr ""
-"Wi-Fi (현재 해제됨), 셀타워 위치 (현제 셀룰러 네트워크에 연결되지 않음), GPS"
-"를 사용하여 대략적인 위치를 감지합니다. 이 설정을 해제하면 배터리가 절약됩니"
-"다."
+msgstr "Wi-Fi(현재 꺼짐), 기지국 위치(현재 모바일 네트워크에 연결되지 않음), GPS로 대략적인 위치를 확인합니다. 위치 확인을 끄면 배터리가 절약됩니다."
 
 #: plugins/security-privacy/Location.qml:231
-#, fuzzy
 msgid "Let apps access this location:"
-msgstr "위치 정보에 접근 허용:"
+msgstr "이 위치에 접근할 수 있는 앱:"
 
 #: plugins/security-privacy/Location.qml:254
-#, fuzzy
 msgid "None requested"
-msgstr "검색되지 않음"
+msgstr "요청한 앱 없음"
 
 #: plugins/security-privacy/LockSecurity.qml:114
 #: plugins/security-privacy/LockSecurity.qml:499
 msgid "Change passcode…"
-msgstr "패스코드 바꾸기..."
+msgstr "PIN 변경…"
 
 #: plugins/security-privacy/LockSecurity.qml:116
 #: plugins/security-privacy/LockSecurity.qml:500
 msgid "Change passphrase…"
-msgstr "암호문 바꾸기.."
+msgstr "비밀번호 변경…"
 
 #: plugins/security-privacy/LockSecurity.qml:123
 msgid "Switch to swipe"
-msgstr "스와이프로 바꾸기"
+msgstr "밀기로 변경"
 
 #: plugins/security-privacy/LockSecurity.qml:125
 msgid "Switch to passcode"
-msgstr "패스코드로 바꾸기"
+msgstr "PIN으로 변경"
 
 #: plugins/security-privacy/LockSecurity.qml:127
 msgid "Switch to passphrase"
-msgstr "암호문으로 바꾸기"
+msgstr "비밀번호로 변경"
 
 #: plugins/security-privacy/LockSecurity.qml:136
 msgid "Existing passcode"
-msgstr "기존 패스코드"
+msgstr "현재 PIN"
 
 #: plugins/security-privacy/LockSecurity.qml:138
 msgid "Existing passphrase"
-msgstr "현재 암호문"
+msgstr "현재 비밀번호"
 
 #: plugins/security-privacy/LockSecurity.qml:208
 msgid "Choose passcode"
-msgstr "패스코드 선택"
+msgstr "PIN 입력"
 
 #: plugins/security-privacy/LockSecurity.qml:210
 msgid "Choose passphrase"
-msgstr "암호문 입력"
+msgstr "비밀번호 입력"
 
 #: plugins/security-privacy/LockSecurity.qml:268
 msgid "Confirm passcode"
-msgstr "패스코드 확인"
+msgstr "PIN 확인"
 
 #: plugins/security-privacy/LockSecurity.qml:270
 msgid "Confirm passphrase"
-msgstr "암호문 확인"
+msgstr "비밀번호 확인"
 
 #: plugins/security-privacy/LockSecurity.qml:325
 msgid "Those passcodes don't match. Try again."
-msgstr "패스코드가 일치하지 않습니다. 다시 시도해 주세요."
+msgstr "PIN이 일치하지 않습니다. 다시 시도하세요."
 
 #: plugins/security-privacy/LockSecurity.qml:328
 msgid "Those passphrases don't match. Try again."
-msgstr "입력한 암호문이 다릅니다. 다시 시도해 주세요."
+msgstr "비밀번호가 일치하지 않습니다. 다시 시도하세요."
 
 #: plugins/security-privacy/LockSecurity.qml:358
 msgid "Unset"
@@ -2012,55 +1924,50 @@ msgstr "해제"
 #: plugins/security-privacy/LockSecurity.qml:432
 #: plugins/security-privacy/PincodePrompts.qml:55
 msgid "Keyboard prompt"
-msgstr ""
+msgstr "키보드 입력"
 
 #: plugins/security-privacy/LockSecurity.qml:432
 #: plugins/security-privacy/PincodePrompts.qml:55
 msgid "Default keyboard input"
-msgstr ""
+msgstr "기본 키보드로 입력"
 
 #: plugins/security-privacy/LockSecurity.qml:433
 #: plugins/security-privacy/PincodePrompts.qml:56
 msgid "Circle pattern"
-msgstr ""
+msgstr "원형 패턴"
 
 #: plugins/security-privacy/LockSecurity.qml:433
 #: plugins/security-privacy/PincodePrompts.qml:56
 msgid "Click or swipe on digits to unlock"
-msgstr ""
+msgstr "숫자를 누르거나 밀어서 잠금 해제"
 
 #: plugins/security-privacy/LockSecurity.qml:456
 #: plugins/security-privacy/PhoneLocking.qml:66
-#, fuzzy
 msgid "Unlock the device using:"
-msgstr "다음을 이용하여 잠금 해제:"
+msgstr "잠금 해제 방법:"
 
 #: plugins/security-privacy/LockSecurity.qml:465
 msgid "Swipe (no security)"
-msgstr "스와이프 (보안 기능 없음)"
+msgstr "밀기(보안 없음)"
 
 #: plugins/security-privacy/LockSecurity.qml:466
-#, fuzzy
-#| msgid "Passcode"
 msgid "Passcode..."
-msgstr "패스코드"
+msgstr "PIN…"
 
 #: plugins/security-privacy/LockSecurity.qml:467
-#, fuzzy
-#| msgid "Passphrase"
 msgid "Passphrase..."
-msgstr "암호문"
+msgstr "비밀번호…"
 
 #: plugins/security-privacy/LockSecurity.qml:524
 #: plugins/security-privacy/PincodePrompts.qml:78
 msgid "Select pin code prompt:"
-msgstr ""
+msgstr "PIN 입력 방식 선택:"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugins/security-privacy/PageComponent.qml:39
 #: plugin-strings.generated.js:274
 msgid "Security & Privacy"
-msgstr "보안 & 사생활 보호"
+msgstr "보안 및 개인정보 보호"
 
 #: plugins/security-privacy/PageComponent.qml:125
 #: plugins/wifi/OtherNetwork.qml:331
@@ -2070,157 +1977,146 @@ msgstr "보안"
 #: plugins/security-privacy/PageComponent.qml:131
 #: plugins/security-privacy/PhoneLocking.qml:33
 msgid "Locking and unlocking"
-msgstr ""
+msgstr "잠금 및 잠금 해제"
 
 #: plugins/security-privacy/PageComponent.qml:141
 #: plugins/security-privacy/SimPin.qml:36
 #: plugins/security-privacy/SimPin.qml:397
 msgid "SIM PIN"
-msgstr "심카드 핀"
+msgstr "SIM PIN"
 
 #: plugins/security-privacy/PageComponent.qml:144
 #: plugins/security-privacy/PageComponent.qml:164
 #: plugins/security-privacy/PageComponent.qml:207
 #: plugins/security-privacy/PhoneLocking.qml:93
 msgid "On"
-msgstr "켜기"
+msgstr "켜짐"
 
 #: plugins/security-privacy/PageComponent.qml:148
 #: plugins/security-privacy/PageComponent.qml:164
 #: plugins/security-privacy/PageComponent.qml:207
 #: plugins/security-privacy/PhoneLocking.qml:93
 msgid "Off"
-msgstr "끄기"
+msgstr "꺼짐"
 
 #: plugins/security-privacy/PageComponent.qml:171
 msgid "Privacy"
-msgstr "사생활 보호"
+msgstr "개인정보 보호"
 
 #: plugins/security-privacy/PageComponent.qml:175
 msgid "Messages on welcome screen"
-msgstr "환영 스크린 문구"
+msgstr "잠금 화면의 메시지"
 
 #: plugins/security-privacy/PhoneLocking.qml:70
 msgctxt "Unlock with swipe"
 msgid "None"
-msgstr "사용 안함"
+msgstr "밀기"
 
 #: plugins/security-privacy/PhoneLocking.qml:71
 msgid "Passcode"
-msgstr "패스코드"
+msgstr "PIN"
 
 #: plugins/security-privacy/PhoneLocking.qml:72
 msgid "Passphrase"
-msgstr "암호문"
+msgstr "비밀번호"
 
 #: plugins/security-privacy/PhoneLocking.qml:92
 msgid "Fingerprint"
-msgstr ""
+msgstr "지문"
 
 #: plugins/security-privacy/PhoneLocking.qml:107
 msgid "Fingerprint can only be used with passcode or password unlock method"
-msgstr ""
+msgstr "지문은 PIN 또는 비밀번호 잠금 해제 방식과 함께만 쓸 수 있습니다"
 
 #: plugins/security-privacy/PhoneLocking.qml:152
 msgid "Sleep locks immediately"
-msgstr "잠자기 모드는 즉시 휴대 전화를 잠급니다."
+msgstr "절전 시 바로 잠금"
 
 #: plugins/security-privacy/PhoneLocking.qml:158
-#, fuzzy
-#| msgid "When locked, allow:"
 msgid "When locked:"
-msgstr "전화를 잠그었을 때 허용할 기능:다"
+msgstr "잠겨 있을 때:"
 
 #: plugins/security-privacy/PhoneLocking.qml:163
 msgid "Stats on welcome screen"
-msgstr "환영 스크린의 정보"
+msgstr "잠금 화면의 통계"
 
 #: plugins/security-privacy/PhoneLocking.qml:174
-#, fuzzy
-#| msgid "Launcher"
 msgid "Allow Launcher"
-msgstr "런처"
+msgstr "런처 허용"
 
 #: plugins/security-privacy/PhoneLocking.qml:188
-#, fuzzy
-#| msgid "Notifications and quick settings"
 msgid "Allow quick settings"
-msgstr "알림과 빠른 설정"
+msgstr "빠른 설정 허용"
 
 #: plugins/security-privacy/PhoneLocking.qml:202
 msgid "Hide notifications content"
-msgstr ""
+msgstr "알림 내용 숨기기"
 
 #: plugins/security-privacy/PhoneLocking.qml:217
-#, fuzzy
 msgid "Turn on lock security to restrict access when the device is locked."
-msgstr ""
-"잠근 화면 보안 기능을 사용하면 전화를 잠근 후 접근을 제한할 수 있습니다."
+msgstr "잠금 보안을 켜면 기기가 잠겨 있을 때 접근을 제한합니다."
 
 #: plugins/security-privacy/PhoneLocking.qml:218
 msgid "Other apps and functions will prompt you to unlock."
-msgstr "다른 프로그램과 기능을 사용하려 하면 잠금을 해제할 것을 알려줍니다."
+msgstr "다른 앱과 기능은 잠금을 해제하라고 요청합니다."
 
 #: plugins/security-privacy/PincodePrompts.qml:12
 #: plugins/security-privacy/PincodePrompts.qml:17
-#, fuzzy
-#| msgid "4-digit passcode"
 msgid "Digits passcode"
-msgstr "4자리 패스코드"
+msgstr "숫자 PIN"
 
 #: plugins/security-privacy/PincodePrompts.qml:29
 msgid "edit"
-msgstr ""
+msgstr "편집"
 
 #: plugins/security-privacy/SimPin.qml:47
 msgid "Change SIM PIN"
-msgstr "심 카드 개인 식별 번호 바꾸기"
+msgstr "SIM PIN 변경"
 
 #: plugins/security-privacy/SimPin.qml:52
 #: plugins/security-privacy/SimPin.qml:218
 #, qt-format
 msgid "Incorrect PIN. %1 attempt remaining."
 msgid_plural "Incorrect PIN. %1 attempts remaining."
-msgstr[0] "개인 식별 번호가 올바르지 않습니다. %1번 더 시도할 수 있습니다."
+msgstr[0] "PIN이 올바르지 않습니다. %1번 더 시도할 수 있습니다."
 
 #: plugins/security-privacy/SimPin.qml:57
 #: plugins/security-privacy/SimPin.qml:119
 #: plugins/security-privacy/SimPin.qml:223
 #: plugins/security-privacy/SimPin.qml:296
-#, fuzzy
 msgid "No more attempts allowed"
-msgstr "%1번 시도할 수 있습니다."
+msgstr "더 이상 시도할 수 없습니다"
 
 #: plugins/security-privacy/SimPin.qml:92
 msgid "Current PIN:"
-msgstr "현재 개인 식별 번호:"
+msgstr "현재 PIN:"
 
 #: plugins/security-privacy/SimPin.qml:114
 #: plugins/security-privacy/SimPin.qml:291
 #, qt-format
 msgid "%1 attempt allowed."
 msgid_plural "%1 attempts allowed."
-msgstr[0] "%1번 더 시도할 수 있습니다."
+msgstr[0] "%1번 시도할 수 있습니다."
 
 #: plugins/security-privacy/SimPin.qml:134
 msgid "Choose new PIN:"
-msgstr "새 개인 식별 번호 입력:"
+msgstr "새 PIN:"
 
 #: plugins/security-privacy/SimPin.qml:145
 msgid "Confirm new PIN:"
-msgstr "새 개인 식별 번호 확인:"
+msgstr "새 PIN 확인:"
 
 #: plugins/security-privacy/SimPin.qml:167
 msgid "PINs don't match. Try again."
-msgstr "개인 식별 번호가 일치하지 않습니다. 다시 시도해 주세요."
+msgstr "PIN이 일치하지 않습니다. 다시 시도하세요."
 
 #: plugins/security-privacy/SimPin.qml:212
 msgid "Enter SIM PIN"
-msgstr "심 카드의 개인 식별 번호 입력"
+msgstr "SIM PIN 입력"
 
 #: plugins/security-privacy/SimPin.qml:213
 msgid "Enter Previous SIM PIN"
-msgstr "이전 심 카드의 개인 식별 변호 입력"
+msgstr "이전 SIM PIN 입력"
 
 #: plugins/security-privacy/SimPin.qml:333
 msgid "Unlock"
@@ -2231,49 +2127,42 @@ msgid "Lock"
 msgstr "잠그기"
 
 #: plugins/security-privacy/SimPin.qml:412
-#, fuzzy
 msgid "Unlocked"
-msgstr "잠금 해제"
+msgstr "잠금 해제됨"
 
 #: plugins/security-privacy/SimPin.qml:415
 msgid "Change PIN…"
-msgstr "개인 식별 번호 바꾸기..."
+msgstr "PIN 변경…"
 
 #: plugins/security-privacy/SimPin.qml:426
-#, fuzzy
 msgid "Locked"
-msgstr "잠그기"
+msgstr "잠김"
 
 #: plugins/security-privacy/SimPin.qml:430
-#, fuzzy
 msgid "Unlock…"
-msgstr "잠금 해제"
+msgstr "잠금 해제…"
 
 #: plugins/security-privacy/SimPin.qml:444
-#, fuzzy
 msgid ""
 "When a SIM PIN is set, it must be entered to access cellular services after "
 "restarting the device or swapping the SIM."
-msgstr ""
-"심 카드에 개인 식별 번호를 입력하면 전화를 다시 시작하거나 심 카드를 바꾸었"
-"을 때 이 번호를 입력해야 휴대 전화 서비스를 다시 이용할 수 있습니다."
+msgstr "SIM PIN을 설정하면 기기를 다시 시작하거나 SIM을 바꾼 뒤 모바일 서비스를 쓰려면 PIN을 입력해야 합니다."
 
 #: plugins/security-privacy/SimPin.qml:448
 msgid "Entering an incorrect PIN repeatedly may lock the SIM permanently."
-msgstr ""
-"반복해서 올바르지 않은 개인 식별 번호를 입력하면 심 카드가 영원히 잠깁니다."
+msgstr "잘못된 PIN을 반복해서 입력하면 SIM이 영구적으로 잠길 수 있습니다."
 
 #: plugins/security-privacy/here-terms.qml:24
 msgid "Nokia HERE"
-msgstr ""
+msgstr "Nokia HERE"
 
 #: plugins/security-privacy/securityprivacy.cpp:367
 msgid "Incorrect passcode. Try again."
-msgstr "패스코드가 올바르지 않습니다. 다시 시도해 주세요."
+msgstr "PIN이 올바르지 않습니다. 다시 시도하세요."
 
 #: plugins/security-privacy/securityprivacy.cpp:369
 msgid "Incorrect passphrase. Try again."
-msgstr "암호문이 올바르지 않습니다. 다시 시도해 주세요."
+msgstr "비밀번호가 올바르지 않습니다. 다시 시도하세요."
 
 #: plugins/security-privacy/securityprivacy.cpp:372
 msgid "Could not set security mode"
@@ -2281,15 +2170,15 @@ msgstr "보안 모드를 설정할 수 없습니다."
 
 #: plugins/security-privacy/securityprivacy.cpp:395
 msgid "Could not set security display hint"
-msgstr "보안 힌트 화면을 설정할 수 없습니다."
+msgstr "보안 표시 힌트를 설정할 수 없습니다."
 
 #: plugins/security-privacy/securityprivacy.cpp:409
 msgid "Authentication token manipulation error"
-msgstr "인증 토근 수정 오류"
+msgstr "인증 토큰 조작 오류"
 
 #: plugins/sound/PageComponent.qml:95
 msgid "Silent Mode"
-msgstr "방해 금지 모드"
+msgstr "무음 모드"
 
 #: plugins/sound/PageComponent.qml:119
 msgid "Ringer volume:"
@@ -2297,7 +2186,7 @@ msgstr "벨소리 볼륨:"
 
 #: plugins/sound/PageComponent.qml:161
 msgid "High volume can damage your hearing."
-msgstr "높은 볼륨은 청력을 손상시킬 수 있습니다."
+msgstr "음량이 높으면 청력이 손상될 수 있습니다."
 
 #: plugins/sound/PageComponent.qml:169
 msgid "Phone calls:"
@@ -2309,15 +2198,15 @@ msgstr "벨소리"
 
 #: plugins/sound/PageComponent.qml:204
 msgid "Vibrate on ring"
-msgstr "전화 수신 시 진동하기"
+msgstr "전화 올 때 진동"
 
 #: plugins/sound/PageComponent.qml:218 plugins/sound/PageComponent.qml:293
 msgid "Vibrate in Silent Mode"
-msgstr "조용히 모드에서 진동하기"
+msgstr "무음 모드에서 진동"
 
 #: plugins/sound/PageComponent.qml:231
 msgid "Dialpad tones"
-msgstr "다이얼 소리"
+msgstr "다이얼패드 소리"
 
 #: plugins/sound/PageComponent.qml:240
 msgid "Messages:"
@@ -2325,21 +2214,19 @@ msgstr "메시지:"
 
 #: plugins/sound/PageComponent.qml:247 plugins/sound/PageComponent.qml:254
 msgid "Message sound"
-msgstr "메시지 소리"
+msgstr "메시지 알림음"
 
 #: plugins/sound/PageComponent.qml:279
 msgid "Vibrate with message sound"
-msgstr "메시지 도착음과 같이 진동하기"
+msgstr "메시지 알림음과 함께 진동"
 
 #: plugins/sound/PageComponent.qml:298
 msgid "Calendar reminder sound:"
-msgstr ""
+msgstr "캘린더 알림음:"
 
 #: plugins/sound/PageComponent.qml:305 plugins/sound/PageComponent.qml:312
-#, fuzzy
-#| msgid "Keyboard sound"
 msgid "Calendar sound"
-msgstr "키보드 소리"
+msgstr "캘린더 알림음"
 
 #: plugins/sound/PageComponent.qml:326
 msgid "Other sounds:"
@@ -2354,20 +2241,16 @@ msgid "Other vibrations"
 msgstr "기타 진동"
 
 #: plugins/sound/SoundSelector.qml:105
-#, fuzzy
-#| msgid "Other sounds:"
 msgid "System sounds"
-msgstr "기타 소리:"
+msgstr "시스템 소리"
 
 #: plugins/sound/SoundSelector.qml:105
-#, fuzzy
-#| msgid "Custom message sound"
 msgid "Custom sounds"
-msgstr "사용자 지정 메시지 소리"
+msgstr "사용자 지정 소리"
 
 #: plugins/sound/SoundSelector.qml:189
 msgid "Use the \"+\" button to import new sound"
-msgstr ""
+msgstr "\"+\" 버튼으로 새 소리를 가져오세요"
 
 #: plugins/sound/SoundSelector.qml:294
 msgid "Choose from"
@@ -2402,7 +2285,7 @@ msgstr "맞는 장소가 없습니다"
 #. TRANSLATORS: This is a keyword or name for the time-date plugin which is used while searching
 #: plugins/time-date/PageComponent.qml:32 plugin-strings.generated.js:316
 msgid "Date & Time"
-msgstr ""
+msgstr "날짜 및 시간"
 
 #: plugins/time-date/PageComponent.qml:71
 msgid "Set the time and date:"
@@ -2413,26 +2296,24 @@ msgid "Time zone:"
 msgstr "시간대:"
 
 #: plugins/time-date/PageComponent.qml:143
-#, fuzzy
-#| msgid "Show battery percentage in indicator"
 msgid "Show in indicator:"
-msgstr "인디게이터에 배터리 잔량 표시"
+msgstr "상태 표시줄에 표시:"
 
 #: plugins/time-date/PageComponent.qml:149
 msgid "Calendar"
-msgstr ""
+msgstr "캘린더"
 
 #: plugins/time-date/PageComponent.qml:164
 msgid "Show week numbers"
-msgstr ""
+msgstr "주 번호 표시"
 
 #: plugins/time-date/PageComponent.qml:181
 msgid "Events"
-msgstr ""
+msgstr "일정"
 
 #: plugins/time-date/PageComponent.qml:196
 msgid "Include alarms"
-msgstr ""
+msgstr "알람 포함"
 
 #: plugins/time-date/TimePicker.qml:26
 msgid "Set time & date"
@@ -2449,25 +2330,23 @@ msgstr "날짜"
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugins/usb/PageComponent.qml:10 plugin-strings.generated.js:326
 msgid "USB"
-msgstr ""
+msgstr "USB"
 
 #: plugins/usb/PageComponent.qml:30
 msgid "Use USB for:"
-msgstr ""
+msgstr "USB 사용 목적:"
 
 #: plugins/usb/PageComponent.qml:34
-#, fuzzy
-#| msgid "Charging now"
 msgid "Charging only"
-msgstr "충전중"
+msgstr "충전만"
 
 #: plugins/usb/PageComponent.qml:35
 msgid "File transfer"
-msgstr ""
+msgstr "파일 전송"
 
 #: plugins/usb/PageComponent.qml:36
 msgid "USB tethering"
-msgstr ""
+msgstr "USB 테더링"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugins/vpn/PageComponent.qml:31 plugin-strings.generated.js:340
@@ -2494,15 +2373,15 @@ msgstr "바뀐 내용을 적용하려면 다시 연결해야 합니다."
 
 #: plugins/wifi/CertDialog.qml:22
 msgid "Add certificate?"
-msgstr "인증서를 추가합니까?"
+msgstr "인증서를 추가할까요?"
 
 #: plugins/wifi/CertDialog.qml:24
 msgid "Add key?"
-msgstr "키를 추가합니까?"
+msgstr "키를 추가할까요?"
 
 #: plugins/wifi/CertDialog.qml:26
 msgid "Add pac file?"
-msgstr "pac파일을 추가 합니까?"
+msgstr "PAC 파일을 추가할까요?"
 
 #: plugins/wifi/CertDialog.qml:36
 msgid "Content:"
@@ -2547,7 +2426,7 @@ msgstr "인증 세부 정보가 잘못되었습니다"
 
 #: plugins/wifi/Common.qml:52
 msgid "802.1X supplicant disconnected"
-msgstr "802.1X 요청자 연경 해제"
+msgstr "802.1X 요청자 연결 끊김"
 
 #: plugins/wifi/Common.qml:54
 msgid "802.1X supplicant configuration failed"
@@ -2559,7 +2438,7 @@ msgstr "802.1X 요청자 실패"
 
 #: plugins/wifi/Common.qml:58
 msgid "802.1X supplicant took too long to authenticate"
-msgstr "802.1X 요청자 인증하는 데 너무 오랜 시간이 걸렸습니다"
+msgstr "802.1X 요청자 인증 시간이 너무 오래 걸렸습니다"
 
 #: plugins/wifi/Common.qml:60
 msgid "DHCP client failed to start"
@@ -2583,15 +2462,15 @@ msgstr "연결 공유 서비스 동작에 실패했습니다"
 
 #: plugins/wifi/Common.qml:70
 msgid "Necessary firmware for the device may be missing"
-msgstr "장치에 필요한 펌웨어가 누락될 수 있습니다"
+msgstr "장치에 필요한 펌웨어가 없을 수 있습니다"
 
 #: plugins/wifi/Common.qml:72
 msgid "The device was removed"
-msgstr "장치를 제거했습니다"
+msgstr "장치가 제거되었습니다"
 
 #: plugins/wifi/Common.qml:74
 msgid "NetworkManager went to sleep"
-msgstr "네트워크 관리자가 절전 모드에 들어갔습니다.\\"
+msgstr "NetworkManager가 절전 모드로 전환되었습니다"
 
 #: plugins/wifi/Common.qml:76
 msgid "The device's active connection disappeared"
@@ -2627,7 +2506,7 @@ msgstr "모뎀 관리자를 사용할 수 없습니다"
 
 #: plugins/wifi/Common.qml:92
 msgid "The Wi-Fi network could not be found"
-msgstr "와이파이 네트워크를 찾을 수 없습니다"
+msgstr "Wi-Fi 네트워크를 찾을 수 없습니다"
 
 #: plugins/wifi/Common.qml:94
 msgid "A secondary connection of the base connection failed"
@@ -2656,22 +2535,21 @@ msgstr "IP 주소"
 
 #: plugins/wifi/NetworkDetailsBrief.qml:95
 msgid "Netmask"
-msgstr ""
+msgstr "넷마스크"
 
 #: plugins/wifi/NetworkDetailsBrief.qml:101
 msgid "Gateway"
 msgstr "게이트웨이"
 
 #: plugins/wifi/OtherNetwork.qml:116
-#, fuzzy, qt-format
-#| msgid "Connect to Wi‑Fi"
+#, qt-format
 msgctxt "%1 will be filled with the SSID of the wifi network"
 msgid "Connect to %1"
-msgstr "와이파이에 연결"
+msgstr "%1에 연결"
 
 #: plugins/wifi/OtherNetwork.qml:117
 msgid "Connect to Hidden Network"
-msgstr "숨긴 네트워크에 연결"
+msgstr "숨겨진 네트워크에 연결"
 
 #: plugins/wifi/OtherNetwork.qml:309
 msgid "Network name"
@@ -2683,11 +2561,11 @@ msgstr "SSID"
 
 #: plugins/wifi/OtherNetwork.qml:343
 msgid "WPA & WPA2 Personal"
-msgstr "WPA-개인 또는 WPA2-개인"
+msgstr "WPA 및 WPA2 개인"
 
 #: plugins/wifi/OtherNetwork.qml:344
 msgid "WPA & WPA2 Enterprise"
-msgstr "WPA-개인 또는 WPA2-회사"
+msgstr "WPA 및 WPA2 엔터프라이즈"
 
 #: plugins/wifi/OtherNetwork.qml:345
 msgid "WEP"
@@ -2702,10 +2580,8 @@ msgid "LEAP"
 msgstr "LEAP"
 
 #: plugins/wifi/OtherNetwork.qml:348
-#, fuzzy
-#| msgid "Personal"
 msgid "WPA3 Personal"
-msgstr "개인"
+msgstr "WPA3 개인"
 
 #: plugins/wifi/OtherNetwork.qml:357
 msgid "This network is insecure!"
@@ -2755,11 +2631,11 @@ msgstr "%1…, 만료일: %2"
 #: plugins/wifi/OtherNetwork.qml:498
 #, qt-format
 msgid "%1, Exp.: %2"
-msgstr "%1…, 만료일: %2"
+msgstr "%1, 만료일: %2"
 
 #: plugins/wifi/OtherNetwork.qml:519
 msgid "Using certificates is recommended as it increases security."
-msgstr "인증서 사용은 보안을 높이기 때문에 권장됩니다."
+msgstr "보안이 강화되므로 인증서 사용을 권장합니다."
 
 #: plugins/wifi/OtherNetwork.qml:537
 msgid "Client certificate"
@@ -2767,7 +2643,7 @@ msgstr "클라이언트 인증서"
 
 #: plugins/wifi/OtherNetwork.qml:579
 msgid "User private key"
-msgstr "비밀 키 사용"
+msgstr "사용자 개인 키"
 
 #. TRANSLATORS: The first position is the type of
 #. private key, second the key algorithm, and third the
@@ -2799,7 +2675,7 @@ msgstr "인증됨"
 
 #: plugins/wifi/OtherNetwork.qml:714
 msgid "Both"
-msgstr "전부"
+msgstr "둘 다"
 
 #: plugins/wifi/OtherNetwork.qml:724
 msgid "PEAP version"
@@ -2819,11 +2695,11 @@ msgstr "자동"
 
 #: plugins/wifi/OtherNetwork.qml:750
 msgid "Anonymous identity"
-msgstr "익명 식별"
+msgstr "익명 ID"
 
 #: plugins/wifi/OtherNetwork.qml:777
 msgid "Identity"
-msgstr "식별"
+msgstr "ID"
 
 #: plugins/wifi/OtherNetwork.qml:779
 msgid "Username"
@@ -2831,11 +2707,11 @@ msgstr "사용자 이름"
 
 #: plugins/wifi/OtherNetwork.qml:809
 msgid "Private key password"
-msgstr "비밀 키 암호"
+msgstr "개인 키 비밀번호"
 
 #: plugins/wifi/OtherNetwork.qml:883
 msgid "Remember password"
-msgstr "암호 기억"
+msgstr "비밀번호 저장"
 
 #: plugins/wifi/PageComponent.qml:75
 msgid "Advanced settings"
@@ -2851,11 +2727,11 @@ msgstr "이전에 사용한 네트워크"
 
 #: plugins/wifi/RemoveBackground.qml:28
 msgid "Clear"
-msgstr "비우기"
+msgstr "지우기"
 
 #: plugins/wifi/certhandler.cpp:258
 msgid "Private key"
-msgstr "비밀 키"
+msgstr "개인 키"
 
 #: plugins/wifi/certhandler.cpp:259
 msgid "Public key"
@@ -2884,8 +2760,6 @@ msgstr "정보"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:6
-#, fuzzy
-#| msgid "System"
 msgid "system"
 msgstr "시스템"
 
@@ -2893,7 +2767,7 @@ msgstr "시스템"
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #: plugin-strings.generated.js:8 plugin-strings.generated.js:84
 msgid "device"
-msgstr "장치"
+msgstr "기기"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:10
@@ -2903,12 +2777,12 @@ msgstr "정보"
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:12
 msgid "phone"
-msgstr "휴대 전화"
+msgstr "휴대전화"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:14
 msgid "number"
-msgstr "숫자"
+msgstr "번호"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:16
@@ -2918,7 +2792,7 @@ msgstr "imei"
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:18
 msgid "serial"
-msgstr "시리얼"
+msgstr "일련번호"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
@@ -2962,7 +2836,7 @@ msgstr "디스크"
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:34
 msgid "space"
-msgstr "스페이스"
+msgstr "공간"
 
 #. TRANSLATORS: This is a keyword or name for the about plugin which is used while searching
 #: plugin-strings.generated.js:36
@@ -2982,7 +2856,6 @@ msgstr "모양"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:44
-#, fuzzy
 msgid "background"
 msgstr "배경"
 
@@ -3014,12 +2887,12 @@ msgstr "이미지"
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:56
 msgid "theme"
-msgstr ""
+msgstr "테마"
 
 #. TRANSLATORS: This is a keyword or name for the background plugin which is used while searching
 #: plugin-strings.generated.js:58
 msgid "dark"
-msgstr ""
+msgstr "어두운"
 
 #. TRANSLATORS: This is a keyword or name for the battery plugin which is used while searching
 #: plugin-strings.generated.js:62
@@ -3072,17 +2945,17 @@ msgstr "헤드셋"
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #: plugin-strings.generated.js:82
 msgid "pair"
-msgstr "페어"
+msgstr "페어링"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #: plugin-strings.generated.js:86
 msgid "discover"
-msgstr "발견"
+msgstr "검색"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #: plugin-strings.generated.js:88
 msgid "car"
-msgstr "차"
+msgstr "자동차"
 
 #. TRANSLATORS: This is a keyword or name for the bluetooth plugin which is used while searching
 #: plugin-strings.generated.js:90
@@ -3164,12 +3037,12 @@ msgstr "예제"
 #. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
 #: plugin-strings.generated.js:120
 msgid "Flight Mode"
-msgstr "비행 중 모드"
+msgstr "비행기 모드"
 
 #. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
 #: plugin-strings.generated.js:122
 msgid "flight"
-msgstr "비행 중"
+msgstr "비행"
 
 #. TRANSLATORS: This is a keyword or name for the flight-mode plugin which is used while searching
 #: plugin-strings.generated.js:124
@@ -3197,14 +3070,11 @@ msgstr "네트워크"
 
 #. TRANSLATORS: This is a keyword or name for the gestures plugin which is used while searching
 #: plugin-strings.generated.js:134
-#, fuzzy
-#| msgid "Pictures"
 msgid "gestures"
-msgstr "사진"
+msgstr "제스처"
 
 #. TRANSLATORS: This is a keyword or name for the hotspot plugin which is used while searching
 #: plugin-strings.generated.js:140
-#, fuzzy
 msgid "hotspot"
 msgstr "핫스팟"
 
@@ -3212,7 +3082,7 @@ msgstr "핫스팟"
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:142 plugin-strings.generated.js:338
 msgid "tethering"
-msgstr ""
+msgstr "테더링"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #: plugin-strings.generated.js:146
@@ -3228,32 +3098,32 @@ msgstr "키보드"
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #: plugin-strings.generated.js:150
 msgid "spellcheck"
-msgstr "철자 확인"
+msgstr "맞춤법"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #: plugin-strings.generated.js:154
 msgid "correct"
-msgstr "정정"
+msgstr "수정"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #: plugin-strings.generated.js:156
 msgid "suggestions"
-msgstr "제안"
+msgstr "추천"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #: plugin-strings.generated.js:158
 msgid "capitalization"
-msgstr "대문자 사용"
+msgstr "대문자"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #: plugin-strings.generated.js:160
 msgid "punctuation"
-msgstr "구두법"
+msgstr "문장 부호"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #: plugin-strings.generated.js:162
 msgid "layout"
-msgstr "배치"
+msgstr "레이아웃"
 
 #. TRANSLATORS: This is a keyword or name for the language plugin which is used while searching
 #: plugin-strings.generated.js:166
@@ -3267,66 +3137,58 @@ msgstr "진동"
 
 #. TRANSLATORS: This is a keyword or name for the launcher plugin which is used while searching
 #: plugin-strings.generated.js:172
-#, fuzzy
 msgid "launcher"
 msgstr "런처"
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
 #: plugin-strings.generated.js:178
-#, fuzzy
 msgid "mouse"
 msgstr "마우스"
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
 #: plugin-strings.generated.js:180
-#, fuzzy
-#| msgid "Touchpad"
 msgid "touchpad"
 msgstr "터치패드"
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
 #: plugin-strings.generated.js:182
-#, fuzzy
 msgid "tap"
-msgstr "apn"
+msgstr "탭"
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
 #: plugin-strings.generated.js:184
-#, fuzzy
-#| msgid "Touchpad"
 msgid "touch"
-msgstr "터치패드"
+msgstr "터치"
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
 #: plugin-strings.generated.js:186
 msgid "click"
-msgstr "누르기"
+msgstr "클릭"
 
 #. TRANSLATORS: This is a keyword or name for the mouse plugin which is used while searching
 #: plugin-strings.generated.js:188
 msgid "input"
-msgstr ""
+msgstr "입력"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugin-strings.generated.js:192
 msgid "nfc"
-msgstr ""
+msgstr "nfc"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugin-strings.generated.js:194
 msgid "near"
-msgstr ""
+msgstr "근거리"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugin-strings.generated.js:196
 msgid "field"
-msgstr ""
+msgstr "무선"
 
 #. TRANSLATORS: This is a keyword or name for the nfc plugin which is used while searching
 #: plugin-strings.generated.js:198
-#, fuzzy
 msgid "communication"
-msgstr "알림"
+msgstr "통신"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:204
@@ -3342,14 +3204,12 @@ msgstr "앱"
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:208
 msgid "authorize"
-msgstr "인증"
+msgstr "권한 부여"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:210
-#, fuzzy
-#| msgid "Alerts:"
 msgid "alerts"
-msgstr "경고:"
+msgstr "알림"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:212
@@ -3369,7 +3229,7 @@ msgstr "페이스북"
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:218
 msgid "twitter"
-msgstr "트워터"
+msgstr "트위터"
 
 #. TRANSLATORS: This is a keyword or name for the notifications plugin which is used while searching
 #: plugin-strings.generated.js:220
@@ -3383,9 +3243,8 @@ msgstr "지메일"
 
 #. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
 #: plugin-strings.generated.js:224
-#, fuzzy
 msgid "Rotation Lock"
-msgstr "화면 방향 잠금"
+msgstr "화면 회전 잠금"
 
 #. TRANSLATORS: This is a keyword or name for the orientation-lock plugin which is used while searching
 #: plugin-strings.generated.js:226
@@ -3399,73 +3258,63 @@ msgstr "방향"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:238
-#, fuzzy
 msgid "printer"
 msgstr "프린터"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:240
-#, fuzzy
 msgid "printers"
 msgstr "프린터"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:242
-#, fuzzy
 msgid "printing"
-msgstr "대기"
+msgstr "인쇄"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:244
 msgid "pdf"
-msgstr ""
+msgstr "pdf"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:246
-#, fuzzy
-#| msgid "Stopped"
 msgid "ppd"
-msgstr "멈춤"
+msgstr "ppd"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:248
 msgid "collate"
-msgstr ""
+msgstr "한 부씩 인쇄"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:250
-#, fuzzy
-#| msgid "Copies"
 msgid "copies"
-msgstr "복사본"
+msgstr "매수"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:252
-#, fuzzy
-#| msgid "Color model"
 msgid "colormodel"
 msgstr "색상 모델"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:254
 msgid "greyscale"
-msgstr ""
+msgstr "흑백"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:256
 msgid "color"
-msgstr ""
+msgstr "컬러"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:258
 msgid "laser"
-msgstr ""
+msgstr "레이저"
 
 #. TRANSLATORS: This is a keyword or name for the printing plugin which is used while searching
 #: plugin-strings.generated.js:260
-#, fuzzy
 msgid "ink"
-msgstr "핀"
+msgstr "잉크"
 
 #. TRANSLATORS: This is a keyword or name for the reset plugin which is used while searching
 #: plugin-strings.generated.js:262
@@ -3505,12 +3354,12 @@ msgstr "보안"
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:278
 msgid "privacy"
-msgstr "사생활 보호"
+msgstr "개인정보"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:282
 msgid "sim"
-msgstr "심"
+msgstr "유심"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:284
@@ -3525,7 +3374,7 @@ msgstr "코드"
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:288
 msgid "password"
-msgstr "암호"
+msgstr "비밀번호"
 
 #. TRANSLATORS: This is a keyword or name for the security-privacy plugin which is used while searching
 #: plugin-strings.generated.js:290
@@ -3555,12 +3404,12 @@ msgstr "소리"
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
 #: plugin-strings.generated.js:302
 msgid "silent"
-msgstr "음소거"
+msgstr "무음"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
 #: plugin-strings.generated.js:304
 msgid "ringtone"
-msgstr "신호음"
+msgstr "벨소리"
 
 #. TRANSLATORS: This is a keyword or name for the sound plugin which is used while searching
 #: plugin-strings.generated.js:306
@@ -3600,41 +3449,37 @@ msgstr "시간대"
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:328
 msgid "usb"
-msgstr ""
+msgstr "usb"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:330
 msgid "adb"
-msgstr ""
+msgstr "adb"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:332
-#, fuzzy
 msgid "mtp"
-msgstr "apn"
+msgstr "mtp"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:334
 msgid "rndis"
-msgstr ""
+msgstr "rndis"
 
 #. TRANSLATORS: This is a keyword or name for the usb plugin which is used while searching
 #: plugin-strings.generated.js:336
-#, fuzzy
-#| msgid "charge"
 msgid "charging"
 msgstr "충전"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugin-strings.generated.js:348
-#, fuzzy
 msgid "vpn"
-msgstr "핀"
+msgstr "vpn"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugin-strings.generated.js:350
 msgid "openvpn"
-msgstr ""
+msgstr "openvpn"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
@@ -3644,10 +3489,8 @@ msgstr "ip"
 
 #. TRANSLATORS: This is a keyword or name for the vpn plugin which is used while searching
 #: plugin-strings.generated.js:356
-#, fuzzy
-#| msgid "Printing"
 msgid "routing"
-msgstr "프린트중"
+msgstr "라우팅"
 
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
 #: plugin-strings.generated.js:364
@@ -3662,7 +3505,7 @@ msgstr "Wi-Fi"
 #. TRANSLATORS: This is a keyword or name for the wifi plugin which is used while searching
 #: plugin-strings.generated.js:372
 msgid "hidden"
-msgstr "숨기기"
+msgstr "숨김"
 
 #: plugins/language/PageComponent.qml
 msgid "Tablet layout"
@@ -3719,418 +3562,6 @@ msgstr "태블릿을 가로로 두면 키를 왼쪽과 오른쪽 반으로 나�
 #: plugins/language/PageComponent.qml
 msgid "Keyboard height"
 msgstr "키보드 높이"
-
-#~ msgid "Applications:"
-#~ msgstr "애플리게이션:"
-
-#~ msgid "Time and Date"
-#~ msgstr "시간 및 날짜"
-
-#~ msgid "Connect another device:"
-#~ msgstr "다른 장치에 연결하기:"
-
-#~ msgid "Connect a device:"
-#~ msgstr "장치 연결:"
-
-#~ msgid "On large screens:"
-#~ msgstr "큰 화면에서:"
-
-#~ msgid "Custom Ringtone"
-#~ msgstr "사용자 지정 벨소리"
-
-#~ msgid "About"
-#~ msgstr "정보"
-
-#~ msgid "Message received"
-#~ msgstr "메세지를 수신했습니다."
-
-#~ msgid "Remove image"
-#~ msgstr "이미지 제거"
-
-#, fuzzy
-#~ msgid "Unavailable"
-#~ msgstr "사용 가능한 업데이트"
-
-#~ msgid "Launcher"
-#~ msgstr "런처"
-
-#~ msgid "System;"
-#~ msgstr "System;시스템;"
-
-#~ msgid "Used by Ubuntu"
-#~ msgstr "우분투에 의해 사용됨"
-
-#~ msgid "Ubuntu Art"
-#~ msgstr "우분투 기본 배경화면"
-
-#~ msgid "Edit"
-#~ msgstr "편집"
-
-#, fuzzy
-#~ msgid "New APN"
-#~ msgstr "%1 APN"
-
-#, fuzzy
-#~ msgid "Internet and MMS"
-#~ msgstr "인터넷"
-
-#~ msgid "Internet"
-#~ msgstr "인터넷"
-
-#~ msgid "MMS"
-#~ msgstr "MMS"
-
-#~ msgid "APN"
-#~ msgstr "APN"
-
-#~ msgid "MMSC"
-#~ msgstr "MMSC"
-
-#, fuzzy
-#~ msgid "User name"
-#~ msgstr "사용자 이름"
-
-#, fuzzy
-#~ msgid "Enter username"
-#~ msgstr "암호문을 입력해주십시오."
-
-#, fuzzy
-#~ msgid "Enter password"
-#~ msgstr "암호문을 입력해주십시오."
-
-#, fuzzy
-#~ msgid "PAP only"
-#~ msgstr "전화만 사용"
-
-#, fuzzy
-#~ msgid "CHAP only"
-#~ msgstr "전화만 사용"
-
-#, fuzzy
-#~ msgid "Carrier & APN"
-#~ msgstr "통신사"
-
-#~ msgid "Carrier"
-#~ msgstr "통신사"
-
-#, fuzzy
-#~ msgid "Carriers & APNs"
-#~ msgstr "통신사"
-
-#, fuzzy
-#~ msgid "MMS APN"
-#~ msgstr "MMS APN:"
-
-#, fuzzy
-#~ msgid "Internet APN"
-#~ msgstr "인터넷 APN:"
-
-#, fuzzy
-#~ msgid "LTE APN"
-#~ msgstr "%1 APN"
-
-#, fuzzy
-#~ msgid "Reset All APN Settings…"
-#~ msgstr "APN 설정 초기화"
-
-#~ msgid "Reset APN Settings"
-#~ msgstr "APN 설정 초기화"
-
-#~ msgid "Are you sure that you want to Reset APN Settings?"
-#~ msgstr "정말 APN 설정을 초기화하시겠습니까?"
-
-#, fuzzy
-#~ msgid "Disable"
-#~ msgstr "사용 안 함"
-
-#, fuzzy, qt-format
-#~ msgid "Disconnect %1"
-#~ msgstr "연결 해제"
-
-#, fuzzy, qt-format
-#~ msgid "Disable %1"
-#~ msgstr "사용 안 함"
-
-#, fuzzy, qt-format
-#~ msgid "This disconnects %1."
-#~ msgstr "연결 해제"
-
-#~ msgid "Cellular"
-#~ msgstr "셀룰러 네트워크"
-
-#~ msgid "Call forwarding"
-#~ msgstr "착신전환"
-
-#, fuzzy
-#~ msgid "Forward incoming calls when:"
-#~ msgstr "전화를 걸 때 사용할 심 카드:"
-
-#, fuzzy
-#~ msgid "My phone is unreachable"
-#~ msgstr "모뎀 관리자를 사용할 수 없습니다."
-
-#, fuzzy
-#~ msgid "Please select a phone number"
-#~ msgstr "전화 번호"
-
-#, fuzzy
-#~ msgid "Numbers"
-#~ msgstr "숫자"
-
-#, fuzzy
-#~ msgid "All calls"
-#~ msgstr "통화"
-
-#, fuzzy
-#~ msgid "Some calls"
-#~ msgstr "전화 통화:"
-
-#~ msgid "Forward to"
-#~ msgstr "전달"
-
-#~ msgid "Enter a number"
-#~ msgstr "번호를 입력하세요"
-
-#~ msgid "Call waiting"
-#~ msgstr "통화 대기"
-
-#~ msgid ""
-#~ "Lets you answer or start a new call while on another call, and switch "
-#~ "between them"
-#~ msgstr ""
-#~ "통화 중에 다른 통화를 걸거나 받고, 통화 간 전환을 할 수 있도록 합니다."
-
-#~ msgid "Services"
-#~ msgstr "서비스"
-
-#, qt-format
-#~ msgid "Last called %1"
-#~ msgstr "마지막 통화 %1"
-
-#~ msgid "Call"
-#~ msgstr "전화"
-
-#, qt-format
-#~ msgid "%1 Services"
-#~ msgstr "%1 서비스"
-
-#~ msgid "SIM"
-#~ msgstr "심 (SIM) 카드"
-
-#~ msgid ""
-#~ "Uses WiFi and GPS to detect your rough location. Turning off location "
-#~ "detection saves battery."
-#~ msgstr ""
-#~ "Wi-Fi와 GPS를 사용하여 대략적인 위치를 감지합니다. 이 설정을 해제하면 배터"
-#~ "리를 절약합니다."
-
-#~ msgid ""
-#~ "Uses WiFi (currently off) and GPS to detect your rough location. Turning "
-#~ "off location detection saves battery."
-#~ msgstr ""
-#~ "Wi-Fi (현재 해제됨)와 GPS를 사용하여 대략적인 위치를 감지합니다. 이 설정"
-#~ "을 해제하면 배터리가 절약됩니다."
-
-#~ msgid ""
-#~ "Uses WiFi, cell tower locations, and GPS to detect your rough location. "
-#~ "Turning off location detection saves battery."
-#~ msgstr ""
-#~ "Wi-Fi, 셀타워 위치, GPS를 사용하여 대략적인 위치를 감지합니다. 이 설정을 "
-#~ "해제하면 배터리가 절약됩니다."
-
-#~ msgid ""
-#~ "Uses WiFi, cell tower locations (no current cellular connection), and GPS "
-#~ "to detect your rough location. Turning off location detection saves "
-#~ "battery."
-#~ msgstr ""
-#~ "Wi-Fi, 셀타워 위치 (현재 셀룰러 네트워크에 연결되지 않음), GPS를 사용하여 "
-#~ "대략적인 위치를 감지합니다. 이 설정을 해제하면 배터리가 절약됩니다."
-
-#~ msgid ""
-#~ "Uses WiFi (currently off), cell tower locations, and GPS to detect your "
-#~ "rough location. Turning off location detection saves battery."
-#~ msgstr ""
-#~ "Wi-Fi (현재 해제됨), 셀타워 위치, GPS를 사용하여 대략적인 위치를 감지합니"
-#~ "다. 이 설정을 해제하면 배터리가 절약됩니다."
-
-#~ msgid ""
-#~ "Uses WiFi (currently off), cell tower locations (no current cellular "
-#~ "connection), and GPS to detect your rough location. Turning off location "
-#~ "detection saves battery."
-#~ msgstr ""
-#~ "Wi-Fi (현재 해제됨), 셀타워 위치 (현제 셀룰러 네트워크에 연결되지 않음), "
-#~ "GPS를 사용하여 대략적인 위치를 감지합니다. 이 설정을 해제하면 배터리가 절"
-#~ "약됩니다."
-
-#~ msgid "4-digit passcode"
-#~ msgstr "4자리 패스코드"
-
-#~ msgid "Swipe (no security)… "
-#~ msgstr "스와이프 (보안 기능 없음)... "
-
-#~ msgid "4-digit passcode…"
-#~ msgstr "4자리 패스코드..."
-
-#~ msgid "Passphrase…"
-#~ msgstr "암호문..."
-
-#~ msgid "Phone and Internet"
-#~ msgstr "전화와 인터넷"
-
-#~ msgid "Phone only"
-#~ msgstr "전화만 사용"
-
-#~ msgid "When locked, allow:"
-#~ msgstr "전화를 잠그었을 때 허용할 기능:다"
-
-#~ msgid "Notifications and quick settings"
-#~ msgstr "알림과 빠른 설정"
-
-#~ msgid "Hour"
-#~ msgstr "시"
-
-#~ msgid "Minute"
-#~ msgstr "분"
-
-#~ msgid "Second"
-#~ msgstr "초"
-
-#~ msgid "Day"
-#~ msgstr "일"
-
-#~ msgid "Month"
-#~ msgstr "월"
-
-#~ msgid "Year"
-#~ msgstr "년"
-
-#, fuzzy
-#~ msgid "Cellular data"
-#~ msgstr "이동 통신 데이터:"
-
-#, fuzzy
-#~ msgid "No SIM detected"
-#~ msgstr "검색되지 않음"
-
-#, fuzzy
-#~ msgid "Insert a SIM, then restart the device."
-#~ msgstr "심 카드를 추가한 후 장치 다시 시작"
-
-#~ msgid "Data roaming"
-#~ msgstr "데이터 로밍"
-
-#~ msgid "Ask me each time"
-#~ msgstr "매번 묻기"
-
-#~ msgid "For outgoing calls, use:"
-#~ msgstr "전화를 걸 때 사용할 심 카드:"
-
-#~ msgid ""
-#~ "You can change the SIM for individual calls, or for contacts in the "
-#~ "address book."
-#~ msgstr ""
-#~ "통화를 할 때 마다 또는 주소록의 연락처에서 사용할 심 카드를 바꿀 수 있습니"
-#~ "다."
-
-#~ msgid "For messages, use:"
-#~ msgstr "메시지를 보낼 때 사용할 심 카드:"
-
-#~ msgid "Next"
-#~ msgstr "다음"
-
-#~ msgid "Data usage statistics"
-#~ msgstr "데이터 사용 통계"
-
-#~ msgid "Carriers"
-#~ msgstr "통신사"
-
-#, fuzzy
-#~ msgid "Connection type:"
-#~ msgstr "연결함"
-
-#~ msgid "2G only (saves battery)"
-#~ msgstr "2G 기능만(배터리 절약)"
-
-#~ msgid "2G/3G (faster)"
-#~ msgstr "2G/3G(빠름)"
-
-#~ msgid "2G/3G/4G (faster)"
-#~ msgstr "2G/3G/4G(빠름)"
-
-#~ msgid "Edit SIM Name"
-#~ msgstr "심 카드 이름 편집"
-
-#~ msgid "Cellular data:"
-#~ msgstr "이동 통신 데이터:"
-
-#~ msgid "Accessibility"
-#~ msgstr "접근성"
-
-#~ msgid "accessibility"
-#~ msgstr "접근성"
-
-#~ msgid "a11y"
-#~ msgstr "접근성"
-
-#~ msgid "cellular"
-#~ msgstr "셀룰러"
-
-#~ msgid "mobile"
-#~ msgstr "휴대 전화"
-
-#~ msgid "gsm"
-#~ msgstr "모바일 네트워크"
-
-#~ msgid "data"
-#~ msgstr "데이터"
-
-#~ msgid "carrier"
-#~ msgstr "통신사"
-
-#~ msgid "4g"
-#~ msgstr "4g"
-
-#~ msgid "3g"
-#~ msgstr "3g"
-
-#~ msgid "2g"
-#~ msgstr "2g"
-
-#~ msgid "lte"
-#~ msgstr "lte"
-
-#~ msgid "apn"
-#~ msgstr "apn"
-
-#~ msgid "roam"
-#~ msgstr "로밍"
-
-#~ msgid "services"
-#~ msgstr "서비스"
-
-#~ msgid "forwarding"
-#~ msgstr "포워딩"
-
-#~ msgid "waiting"
-#~ msgstr "대기"
-
-#~ msgid "call"
-#~ msgstr "통화"
-
-#~ msgid "shortcuts"
-#~ msgstr "바로 가기"
-
-#~ msgid "numbers"
-#~ msgstr "숫자"
-
-#~ msgid "Updates available"
-#~ msgstr "사용 가능한 업데이트"
-
-#~ msgid "There's an updated system image."
-#~ msgstr "시스템 이미지를 업데이트했습니다."
-
-#~ msgid "Tap to open the system updater."
-#~ msgstr "누르면 시스템 업데이트 도구를 엽니다."
 
 msgid "Speaker"
 msgstr "스피커"
@@ -4216,6 +3647,7 @@ msgstr "개발자 옵션이 켜졌습니다. 이제 설정 목록에 있습니�
 msgid "%1 more tap to turn on developer options."
 msgid_plural "%1 more taps to turn on developer options."
 msgstr[0] "%1번 더 누르면 개발자 옵션이 켜집니다."
+
 msgid "Weak"
 msgstr "약함"
 
@@ -4371,7 +3803,7 @@ msgid "Enter a name."
 msgstr "이름을 입력하세요."
 
 msgid "Enter or generate a valid private key."
-msgstr "올바른 비밀 키를 입력하거나 만드세요."
+msgstr "올바른 개인 키를 입력하거나 만드세요."
 
 msgid "Enter addresses as 10.0.0.2/32, separated by commas."
 msgstr "주소를 10.0.0.2/32 꼴로, 쉼표로 나눠 입력하세요."
@@ -4416,7 +3848,7 @@ msgid "Generate"
 msgstr "만들기"
 
 msgid "From the private key"
-msgstr "비밀 키에서 계산됨"
+msgstr "개인 키에서 계산됨"
 
 msgid "Addresses"
 msgstr "주소"
@@ -4479,7 +3911,7 @@ msgid "Tailscale addresses"
 msgstr "Tailscale 주소"
 
 msgid "Tailnet"
-msgstr "Tailnet"
+msgstr "테일넷"
 
 msgid "Log In to Tailscale…"
 msgstr "Tailscale에 로그인…"
@@ -4497,7 +3929,7 @@ msgid "Not logged in"
 msgstr "로그인 안 됨"
 
 msgid "Waiting for the tailnet admin to approve this device"
-msgstr "tailnet 관리자가 이 기기를 승인하기를 기다리는 중"
+msgstr "테일넷 관리자가 이 기기를 승인하기를 기다리는 중"
 
 msgid "wireguard"
 msgstr "WireGuard"
@@ -4573,6 +4005,7 @@ msgstr "지도"
 #: plugins/default-apps/default-apps.settings
 msgid "links"
 msgstr "링크"
+
 msgid "Enter the proxy's host name or IP address, without http:// or a port."
 msgstr "프록시 호스트 이름이나 IP 주소를 http:// 와 포트 없이 입력하세요."
 
@@ -5201,7 +4634,7 @@ msgid "Files on this device"
 msgstr "이 기기의 파일"
 
 msgid "No WireGuard configuration files (.conf) or archives (.zip) in Downloads or Documents. Download the file your VPN provider or server gave you, or add the VPN by hand."
-msgstr "다운로드나 문서 폴더에 WireGuard 설정 파일(.conf)이나 압축 파일(.zip)이 없습니다. VPN 업체나 서버에서 받은 파일을 내려받거나, 직접 입력해 추가하세요."
+msgstr "다운로드나 문서 폴더에 WireGuard 설정 파일(.conf)이나 압축 파일(.zip)이 없습니다. VPN 제공자나 서버에서 받은 파일을 내려받거나, VPN을 직접 추가하세요."
 
 msgid "Name the VPN"
 msgstr "VPN 이름 정하기"
@@ -5296,3 +4729,69 @@ msgstr "Tailscale 로그인이 곧 만료됩니다"
 #, c-format
 msgid "Days left: %d. Reauthenticate on the Tailscale page of System Settings."
 msgstr "남은 기간: %d일. 시스템 설정의 Tailscale 페이지에서 다시 인증하세요."
+
+#: plugins/printing/CupsSetupDialog.qml:60
+msgid "Install printing support"
+msgstr "인쇄 지원 설치"
+
+#: plugins/printing/CupsSetupDialog.qml:61
+msgid "To support printing, an optional component has to be installed."
+msgstr "인쇄하려면 추가 구성 요소를 설치해야 합니다."
+
+#: plugins/printing/CupsSetupDialog.qml:69
+msgid "Download & install"
+msgstr "다운로드 및 설치"
+
+#: plugins/printing/CupsSetupDialog.qml:90
+msgid "Not now"
+msgstr "나중에"
+
+#: plugins/printing/CupsSetupDialog.qml:99
+msgid "Error occured"
+msgstr "오류 발생"
+
+#: plugins/printing/CupsSetupDialog.qml:100
+msgid "Failed to activate printer support, please try again later."
+msgstr "인쇄 지원을 켜지 못했습니다. 나중에 다시 시도하세요."
+
+#: plugins/security-privacy/BioMetrics.qml:34
+msgid "Biometrics:"
+msgstr "생체 인식:"
+
+#: plugins/security-privacy/BioMetrics.qml:92
+msgid "No fingerprints set"
+msgstr "등록된 지문 없음"
+
+#: plugins/wifi/AdvancedSettings.qml:50
+msgid "Automatically discover network services"
+msgstr "네트워크 서비스 자동 검색"
+
+#. TRANSLATORS: This is a keyword or name for the developer plugin which is used while searching
+#: plugin-strings.generated.js
+msgid "debugging"
+msgstr "디버깅"
+
+#. TRANSLATORS: This is a keyword or name for the developer plugin which is used while searching
+#: plugin-strings.generated.js
+msgid "kernel"
+msgstr "커널"
+
+#. TRANSLATORS: This is a keyword or name for the developer plugin which is used while searching
+#: plugin-strings.generated.js
+msgid "log"
+msgstr "로그"
+
+#. TRANSLATORS: This is a keyword or name for the developer plugin which is used while searching
+#: plugin-strings.generated.js
+msgid "dmesg"
+msgstr "dmesg"
+
+#. TRANSLATORS: This is a keyword or name for the developer plugin which is used while searching
+#: plugin-strings.generated.js
+msgid "journal"
+msgstr "저널"
+
+#. TRANSLATORS: This is a keyword or name for the developer plugin which is used while searching
+#: plugin-strings.generated.js
+msgid "recovery"
+msgstr "복구"
