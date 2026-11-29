@@ -565,7 +565,7 @@ msgstr "개인 식별 번호 확인"
 #: plugins/brightness/WifiDisplays.qml:184 plugins/wifi/AccessPoint.qml:51
 #: plugins/wifi/StandardMenuItem.qml:31
 msgid "Connected"
-msgstr "연결함"
+msgstr "연결됨"
 
 #: plugins/bluetooth/DevicePage.qml:38 plugins/bluetooth/PageComponent.qml:304
 msgid "Connecting…"
@@ -698,7 +698,7 @@ msgstr "연결 해제"
 
 #: plugins/bluetooth/DevicePage.qml:154 plugins/wifi/OtherNetwork.qml:931
 msgid "Connect"
-msgstr "접속"
+msgstr "연결"
 
 #: plugins/bluetooth/DevicePage.qml:176
 msgid "Forget this device"
@@ -2648,7 +2648,7 @@ msgstr "비밀번호"
 
 #: plugins/wifi/NetworkDetails.qml:99 plugins/wifi/NetworkDetailsBrief.qml:108
 msgid "Forget this network"
-msgstr "네트워크를 저장하지 않기"
+msgstr "이 네트워크 삭제"
 
 #: plugins/wifi/NetworkDetailsBrief.qml:89
 msgid "IP address"
@@ -2660,7 +2660,7 @@ msgstr ""
 
 #: plugins/wifi/NetworkDetailsBrief.qml:101
 msgid "Gateway"
-msgstr ""
+msgstr "게이트웨이"
 
 #: plugins/wifi/OtherNetwork.qml:116
 #, fuzzy, qt-format
@@ -2838,10 +2838,8 @@ msgid "Remember password"
 msgstr "암호 기억"
 
 #: plugins/wifi/PageComponent.qml:75
-#, fuzzy
-#| msgid "General settings"
 msgid "Advanced settings"
-msgstr "기본 설정"
+msgstr "고급 설정"
 
 #: plugins/wifi/PageComponent.qml:157
 msgid "Connect to hidden network…"
@@ -4084,3 +4082,151 @@ msgstr "숨기기"
 
 #~ msgid "Tap to open the system updater."
 #~ msgstr "누르면 시스템 업데이트 도구를 엽니다."
+
+msgid "Weak"
+msgstr "약함"
+
+msgid "%1 (%2%)"
+msgstr "%1 (%2%)"
+
+msgid "2.4 GHz"
+msgstr "2.4GHz"
+
+msgid "5 GHz"
+msgstr "5GHz"
+
+msgid "6 GHz"
+msgstr "6GHz"
+
+msgid "Enhanced Open"
+msgstr "향상된 개방형"
+
+msgid "This network is no longer saved."
+msgstr "저장되어 있지 않은 네트워크입니다."
+
+msgid "Enter a valid IPv4 address."
+msgstr "올바른 IPv4 주소를 입력하세요."
+
+msgid "Enter a network prefix length from 1 to 32."
+msgstr "네트워크 접두어 길이를 1에서 32 사이로 입력하세요."
+
+msgid "Enter a valid gateway address."
+msgstr "올바른 게이트웨이 주소를 입력하세요."
+
+msgid "Enter a valid DNS server address."
+msgstr "올바른 DNS 서버 주소를 입력하세요."
+
+msgid "IPv6 is off for this network. Use IPv4 DNS servers."
+msgstr "이 네트워크는 IPv6가 꺼져 있습니다. IPv4 DNS 서버를 쓰세요."
+
+msgid "Signal strength"
+msgstr "신호 강도"
+
+msgid "Link speed"
+msgstr "연결 속도"
+
+msgid "%1 Mbps"
+msgstr "%1Mbps"
+
+msgid "Frequency"
+msgstr "주파수"
+
+msgid "IPv6 address"
+msgstr "IPv6 주소"
+
+msgid "DNS servers"
+msgstr "DNS 서버"
+
+msgid "MAC address"
+msgstr "MAC 주소"
+
+msgid "Connect automatically"
+msgstr "자동으로 연결"
+
+msgid "Metered"
+msgstr "데이터 전송량 제한"
+
+msgid "Detect automatically"
+msgstr "자동으로 감지"
+
+msgid "Treat as metered"
+msgstr "제한 네트워크로 취급"
+
+msgid "Treat as unmetered"
+msgstr "무제한 네트워크로 취급"
+
+msgid "Use randomized MAC"
+msgstr "무작위 MAC 사용"
+
+msgid "Use device MAC"
+msgstr "기기 MAC 사용"
+
+msgid "IP settings"
+msgstr "IP 설정"
+
+msgid "DHCP"
+msgstr "DHCP"
+
+msgid "Static"
+msgstr "고정"
+
+msgid "DNS"
+msgstr "DNS"
+
+msgid "Network prefix length"
+msgstr "네트워크 접두어 길이"
+
+msgid "DNS 1"
+msgstr "DNS 1"
+
+msgid "DNS 2"
+msgstr "DNS 2"
+
+msgid "Mobile data"
+msgstr "모바일 데이터"
+
+msgid "No mobile data connection. Insert a SIM card."
+msgstr "모바일 데이터 연결이 없습니다. SIM 카드를 넣으세요."
+
+msgid "Ethernet"
+msgstr "이더넷"
+
+msgid "Could not connect"
+msgstr "연결하지 못함"
+
+msgid "Cable unplugged"
+msgstr "케이블 연결 안 됨"
+
+msgid "No Ethernet adapter is connected."
+msgstr "연결된 이더넷 어댑터가 없습니다."
+
+msgid "Saved networks"
+msgstr "저장된 네트워크"
+
+msgid "No saved networks."
+msgstr "저장된 네트워크가 없습니다."
+
+msgid "In range"
+msgstr "범위 내"
+
+msgid "Not in range"
+msgstr "범위 밖"
+
+msgid "ethernet"
+msgstr "이더넷"
+
+msgid "wired"
+msgstr "유선"
+
+msgid "cable"
+msgstr "케이블"
+
+msgid "lan"
+msgstr "LAN"
+
+msgid "dns"
+msgstr "DNS"
+
+msgctxt "a network's last use"
+msgid "Never"
+msgstr "연결한 적 없음"

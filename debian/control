@@ -25,6 +25,7 @@ Build-Depends:
  libgnome-desktop-4-dev,
  libgsettings-qt-dev,
  libicu-dev,
+ libnm-dev,
  libpolkit-agent-1-dev,
  libqmenumodel-dev,
  libqt5sql5-sqlite <!nocheck>,

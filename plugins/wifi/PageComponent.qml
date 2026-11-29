@@ -20,6 +20,7 @@ import SystemSettings.ListItems 1.0 as SettingsListItems
 import Lomiri.Components 1.3
 import Lomiri.Components.Popups 1.3
 import Lomiri.SystemSettings.Wifi 1.0
+import Lomiri.SystemSettings.Network 1.0
 import QMenuModel 1.0
 
 ItemPage {
@@ -61,6 +62,25 @@ ItemPage {
 
     ServiceManager {
         id: serviceManager
+    }
+
+    NetworkDevices {
+        id: wifiDevices
+        type: "wifi"
+    }
+
+    // The saved network in use for a network name the menu shows connected.
+    function activeUuid(ssid) {
+        var devices = wifiDevices.devices;
+        for (var i = 0; i < devices.length; i++) {
+            if (devices[i].ssid === ssid && devices[i].connectionUuid !== "")
+                return devices[i].connectionUuid;
+        }
+        for (i = 0; i < devices.length; i++) {
+            if (devices[i].connectionUuid !== "")
+                return devices[i].connectionUuid;
+        }
+        return "";
     }
 
     header: PageHeader {
@@ -163,10 +183,10 @@ ItemPage {
             }
 
             SettingsListItems.StandardProgression {
-                objectName: "previousNetwork"
-                text: i18n.tr("Previous networks")
+                objectName: "savedNetworks"
+                text: i18n.tr("Saved networks")
                 onClicked: pageStack.addPageToNextColumn(wifibase,
-                    Qt.resolvedUrl("PreviousNetworks.qml"))
+                    Qt.resolvedUrl("SavedNetworks.qml"))
             }
 
             Loader {

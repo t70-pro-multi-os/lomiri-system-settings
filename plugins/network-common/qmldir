@@ -1,0 +1,5 @@
+module Lomiri.SystemSettings.Network
+plugin LomiriNetworkSettings
+ConnectionSettings 1.0 ConnectionSettings.qml
+ConnectionSettingsPage 1.0 ConnectionSettingsPage.qml
+MobileDataSettingsPage 1.0 MobileDataSettingsPage.qml
