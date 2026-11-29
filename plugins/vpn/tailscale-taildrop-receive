@@ -3,6 +3,9 @@
 # Taildrop: moves the files other devices send through Tailscale into
 # Downloads as they arrive (`tailscale file get --wait --loop`), renaming
 # rather than overwriting, and tells the user with a notification per file.
+# The Tailscale snap may write only to its own folder (it has no home plug),
+# so with the snap the files are received into $HOME/snap/tailscale/common/
+# Taildrop and moved to Downloads from here, outside the snap.
 # Run by lomiri-system-settings-taildrop.service, a user service that System
 # Settings' Tailscale page turns on and off.
 set -u
@@ -13,7 +16,11 @@ done
 [ -n "$tailscale" ] || { echo "tailscale-taildrop-receive: tailscale is not installed" >&2; exit 1; }
 dir=$(xdg-user-dir DOWNLOAD 2>/dev/null || true)
 if [ -z "$dir" ] || [ "$dir" = "$HOME" ]; then dir=$HOME/Downloads; fi
-mkdir -p "$dir"
+case "$tailscale" in
+    /snap/*) inbox=$HOME/snap/tailscale/common/Taildrop ;;
+    *) inbox=$dir ;;
+esac
+mkdir -p "$dir" "$inbox"
 export TEXTDOMAIN=lomiri-system-settings
 title=$(gettext "File received with Taildrop" 2>/dev/null) || title="File received with Taildrop"
 notify() {
@@ -22,15 +29,49 @@ notify() {
         --method org.freedesktop.Notifications.Notify \
         "Tailscale" 0 "save" "$title" "$1" "[]" "{}" 8000 >/dev/null 2>&1 || true
 }
+# unique <dir> <name>: <dir>/<name>, or "<stem> (n).<ext>" when that exists,
+# as `tailscale file get --conflict=rename` names them.
+unique() {
+    case "$2" in
+        ?*.*) stem=${2%.*}; ext=.${2##*.} ;;
+        *) stem=$2; ext= ;;
+    esac
+    path=$1/$2
+    i=1
+    while [ -e "$path" ]; do
+        path="$1/$stem ($i)$ext"
+        i=$((i + 1))
+    done
+    echo "$path"
+}
+# deliver <file>: a received file into Downloads.
+deliver() {
+    if [ "$inbox" = "$dir" ]; then
+        notify "$(basename "$1")"
+        return
+    fi
+    dest=$(unique "$dir" "$(basename "$1")")
+    if mv "$1" "$dest"; then
+        notify "$(basename "$dest")"
+    else
+        echo "tailscale-taildrop-receive: could not move $1 to $dir" >&2
+    fi
+}
 while :; do
+    # Files an earlier run received but did not move.
+    if [ "$inbox" != "$dir" ]; then
+        for f in "$inbox"/*; do
+            [ -f "$f" ] && deliver "$f"
+        done
+    fi
     # "wrote <name> as <path> (<size> bytes)" for each file.
-    "$tailscale" file get --wait --loop --verbose --conflict=rename "$dir" 2>&1 | while IFS= read -r line; do
+    "$tailscale" file get --wait --loop --verbose --conflict=rename "$inbox" 2>&1 | while IFS= read -r line; do
         echo "$line"
         case "$line" in
             "wrote "*" as "*)
                 file=${line#* as }
                 file=${file% (*}
-                notify "$(basename "$file")"
+                deliver "$file"
                 ;;
         esac
     done

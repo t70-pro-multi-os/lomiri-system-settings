@@ -1,3 +1,17 @@
+lomiri-system-settings (1.5.0+0~20261129041658.511+ubports26.04.1~1.gbp9ef036+t70pro8) unstable; urgency=medium
+
+  * Sound, Apps: apps named as the sound menu names them. The app
+    lomiri-app-launch started (APP_ID, kept when Chromium and Electron move
+    into a scope of their own), then confinement, application.id, the
+    binary and a desktop entry of its name or StartupWMClass. media-hub's
+    stream is named after the player playing ("Media" when none is) and
+    Waydroid's audio HAL is "Android (Waydroid)".
+  * VPN, Tailscale: Taildrop receives into the Tailscale snap's own folder
+    (it has no home plug, so it could not write to Downloads) and the files
+    are moved to Downloads from there, renamed rather than overwritten.
+
+ -- lexia lim <limlexia@gmail.com>  Sun, 29 Nov 2026 23:38:19 +0900
+
 lomiri-system-settings (1.5.0+0~20261129041658.511+ubports26.04.1~1.gbp9ef036+t70pro7) unstable; urgency=medium
 
   * VPN, Tailscale: a page of its own with what the Tailscale apps offer.

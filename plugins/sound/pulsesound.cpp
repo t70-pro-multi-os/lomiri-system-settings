@@ -16,7 +16,12 @@
 
 #include "pulsesound.h"
 
+#include <QDBusConnection>
+#include <QDBusConnectionInterface>
+#include <QDBusMessage>
+#include <QDBusVariant>
 #include <QDir>
+#include <QDirIterator>
 #include <QFile>
 #include <QFileInfo>
 #include <QStandardPaths>
@@ -27,6 +32,7 @@
 
 #include <gio/gio.h>
 #include <glib.h>
+#include <libintl.h>
 #include <pulse/context.h>
 #include <pulse/ext-stream-restore.h>
 #include <pulse/glib-mainloop.h>
@@ -152,6 +158,107 @@ QString desktopForProcess(const QByteArray &pid)
     return QString();
 }
 
+// APP_ID, which lomiri-app-launch gives every app it starts (a legacy app's
+// desktop file name, a click app's pkg_app_version). It stays when Chromium
+// moves itself into a systemd scope of its own.
+QString desktopForAppId(const QByteArray &pid)
+{
+    QFile file(QByteArray("/proc/") + pid + "/environ");
+    if (!file.open(QIODevice::ReadOnly))
+        return QString();
+    const QList<QByteArray> vars = file.readAll().split('\0');
+    for (const QByteArray &var : vars) {
+        if (var.startsWith("APP_ID="))
+            return locateDesktop(QString::fromUtf8(var.mid(7)));
+    }
+    return QString();
+}
+
+// A desktop entry named as the stream's application.name, or whose
+// StartupWMClass is its binary (Electron apps, AppImages).
+QString desktopByName(const QString &name, const QString &binary)
+{
+    for (const QString &dir : QStandardPaths::standardLocations(QStandardPaths::ApplicationsLocation)) {
+        QDirIterator it(dir, {QStringLiteral("*.desktop")}, QDir::Files);
+        while (it.hasNext()) {
+            const QString path = it.next();
+            GKeyFile *file = g_key_file_new();
+            QString found;
+            if (g_key_file_load_from_file(file, QFile::encodeName(path).constData(), G_KEY_FILE_NONE, nullptr)
+                && !g_key_file_get_boolean(file, "Desktop Entry", "NoDisplay", nullptr)) {
+                gchar *entryName = g_key_file_get_locale_string(file, "Desktop Entry", "Name", nullptr, nullptr);
+                gchar *wmClass = g_key_file_get_string(file, "Desktop Entry", "StartupWMClass", nullptr);
+                if ((!name.isEmpty() && entryName && QString::fromUtf8(entryName).compare(name, Qt::CaseInsensitive) == 0)
+                    || (!binary.isEmpty() && wmClass && QString::fromUtf8(wmClass).compare(binary, Qt::CaseInsensitive) == 0))
+                    found = path;
+                g_free(entryName);
+                g_free(wmClass);
+            }
+            g_key_file_free(file);
+            if (!found.isEmpty())
+                return found;
+        }
+    }
+    return QString();
+}
+
+// Android's sound reaches PulseAudio only from Waydroid's container: its
+// audio HAL, in Waydroid's LXC cgroup.
+bool isWaydroid(const char *pid, const char *appName, const QString &binary)
+{
+    if (appName && QString::fromUtf8(appName).contains(QLatin1String("waydroid"), Qt::CaseInsensitive))
+        return true;
+    if (binary == QLatin1String("audioserver") || binary.startsWith(QLatin1String("android.hardware.audio")))
+        return true;
+    if (pid) {
+        QFile file(QByteArray("/proc/") + pid + "/cgroup");
+        if (file.open(QIODevice::ReadOnly) && file.readAll().contains("waydroid"))
+            return true;
+    }
+    return false;
+}
+
+QVariant mprisProperty(const QString &service, const QString &interface, const QString &property)
+{
+    QDBusMessage call = QDBusMessage::createMethodCall(service, QStringLiteral("/org/mpris/MediaPlayer2"),
+                                                       QStringLiteral("org.freedesktop.DBus.Properties"),
+                                                       QStringLiteral("Get"));
+    call << interface << property;
+    const QDBusMessage reply = QDBusConnection::sessionBus().call(call, QDBus::Block, 200);
+    if (reply.type() != QDBusMessage::ReplyMessage || reply.arguments().isEmpty())
+        return QVariant();
+    return reply.arguments().first().value<QDBusVariant>().variant();
+}
+
+// media-hub plays for the apps that use its API and its stream does not say
+// for whom: named after the player playing, as the sound menu does (the
+// player's desktop entry), "Media" when none is.
+AppEntry mediaServiceEntry()
+{
+    AppEntry entry;
+    QDBusConnectionInterface *bus = QDBusConnection::sessionBus().interface();
+    const QStringList services = bus ? bus->registeredServiceNames().value() : QStringList();
+    for (const QString &service : services) {
+        if (!service.startsWith(QLatin1String("org.mpris.MediaPlayer2.")))
+            continue;
+        if (mprisProperty(service, QStringLiteral("org.mpris.MediaPlayer2.Player"),
+                          QStringLiteral("PlaybackStatus")).toString() != QLatin1String("Playing"))
+            continue;
+        const QString desktop = mprisProperty(service, QStringLiteral("org.mpris.MediaPlayer2"),
+                                              QStringLiteral("DesktopEntry")).toString();
+        if (readDesktopEntry(locateDesktop(desktop), &entry))
+            return entry;
+        entry.name = mprisProperty(service, QStringLiteral("org.mpris.MediaPlayer2"),
+                                   QStringLiteral("Identity")).toString();
+        if (!entry.name.isEmpty())
+            break;
+    }
+    if (entry.name.isEmpty())
+        entry.name = QString::fromUtf8(dgettext(nullptr, "Media"));
+    entry.icon = QStringLiteral("image://theme/audio-x-generic-symbolic");
+    return entry;
+}
+
 AppEntry describeApp(pa_proplist *props)
 {
     static QHash<QString, AppEntry> cache;
@@ -160,6 +267,11 @@ AppEntry describeApp(pa_proplist *props)
     const char *binary = pa_proplist_gets(props, PA_PROP_APPLICATION_PROCESS_BINARY);
     const char *appName = pa_proplist_gets(props, PA_PROP_APPLICATION_NAME);
     const char *iconName = pa_proplist_gets(props, PA_PROP_APPLICATION_ICON_NAME);
+    const QString binaryName = binary ? QFileInfo(QString::fromUtf8(binary)).fileName() : QString();
+
+    // Not kept: who it plays for changes with the player playing.
+    if (binaryName == QLatin1String("media-hub-server") || (appName && !strcmp(appName, "media-hub-server")))
+        return mediaServiceEntry();
 
     const QString key = QStringLiteral("%1|%2|%3|%4").arg(QString::fromUtf8(pid ? pid : ""),
                                                           QString::fromUtf8(appId ? appId : ""),
@@ -170,11 +282,25 @@ AppEntry describeApp(pa_proplist *props)
         return *cached;
 
     AppEntry entry;
-    bool found = pid && readDesktopEntry(desktopForProcess(QByteArray(pid)), &entry);
+    bool found = false;
+    if (isWaydroid(pid, appName, binaryName)) {
+        // Every Android app plays through Waydroid's one audio HAL.
+        readDesktopEntry(locateDesktop(QStringLiteral("Waydroid")), &entry);
+        entry.name = QStringLiteral("Android (Waydroid)");
+        found = true;
+    }
+    // The app lomiri-app-launch started, its confinement, its
+    // application.id, its binary, then a desktop entry of its name.
+    if (!found && pid)
+        found = readDesktopEntry(desktopForAppId(QByteArray(pid)), &entry);
+    if (!found && pid)
+        found = readDesktopEntry(desktopForProcess(QByteArray(pid)), &entry);
     if (!found && appId)
         found = readDesktopEntry(locateDesktop(QString::fromUtf8(appId)), &entry);
     if (!found && binary)
-        found = readDesktopEntry(locateDesktop(QFileInfo(QString::fromUtf8(binary)).fileName()), &entry);
+        found = readDesktopEntry(locateDesktop(binaryName), &entry);
+    if (!found && (appName || binary))
+        found = readDesktopEntry(desktopByName(QString::fromUtf8(appName ? appName : ""), binaryName), &entry);
     if (!found) {
         entry.name = QString::fromUtf8(appName ? appName : (binary ? binary : ""));
         entry.icon = iconName ? QStringLiteral("image://theme/") + QString::fromUtf8(iconName) : QString();
