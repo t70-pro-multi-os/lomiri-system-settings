@@ -16,7 +16,8 @@
         "disconnect",
         "hidden",
         "ip",
-        "address"
+        "address",
+        "proxy"
     ],
     "has-dynamic-keywords": false,
     "has-dynamic-visibility": false,

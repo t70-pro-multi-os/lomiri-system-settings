@@ -21,6 +21,8 @@
 
 #include <QDebug>
 #include <QPointer>
+#include <QRegularExpression>
+#include <QUrl>
 
 #include <memory>
 
@@ -31,6 +33,51 @@ enum Follow { Nothing = 0, Reapply = 1, Reconnect = 2 };
 QString message(GError *error)
 {
     return QString::fromUtf8(error && error->message ? error->message : "unknown error");
+}
+
+/* A manual proxy, which NetworkManager has no setting for, is kept in the
+ * profile's "user" setting (NetworkManager's data for applications);
+ * lomiri-system-settings-extras' proxy service applies it, and NetworkManager's
+ * own proxy setting (method auto, pac-url) for a PAC URL. */
+const char proxyModeKey[] = "org.t70pro.proxy.mode";
+const char proxyHostKey[] = "org.t70pro.proxy.host";
+const char proxyPortKey[] = "org.t70pro.proxy.port";
+const char proxyExcludeKey[] = "org.t70pro.proxy.exclude";
+
+const char *settingUserData(NMConnection *c, const char *key)
+{
+    NMSettingUser *s_user = NM_SETTING_USER(nm_connection_get_setting(c, NM_TYPE_SETTING_USER));
+    return s_user ? nm_setting_user_get_data(s_user, key) : nullptr;
+}
+
+// A host name or address for a proxy: no scheme, no user:password@, no port.
+bool isProxyHost(const QString &host)
+{
+    static const QRegularExpression name(QStringLiteral(
+        "^(?=.{1,253}$)([A-Za-z0-9]([A-Za-z0-9-]{0,61}[A-Za-z0-9])?)(\\.[A-Za-z0-9]([A-Za-z0-9-]{0,61}[A-Za-z0-9])?)*$"));
+    const QByteArray ip = host.toUtf8();
+    return name.match(host).hasMatch() || nm_utils_ipaddr_valid(AF_UNSPEC, ip.constData());
+}
+
+// An entry of the bypass list, as Android takes them: example.com,
+// *.example.com, .example.com, 192.168.1.1, 10.0.0.0/8, localhost.
+bool isProxyExclusion(const QString &entry)
+{
+    static const QRegularExpression pattern(QStringLiteral("^(\\*?\\.)?[A-Za-z0-9]([A-Za-z0-9.-]*[A-Za-z0-9])?$"));
+    if (pattern.match(entry).hasMatch())
+        return true;
+    const QStringList cidr = entry.split(QLatin1Char('/'));
+    if (cidr.size() > 2)
+        return false;
+    const QByteArray ip = cidr.at(0).toUtf8();
+    if (!nm_utils_ipaddr_valid(AF_UNSPEC, ip.constData()))
+        return false;
+    if (cidr.size() == 2) {
+        bool ok = false;
+        const int prefix = cidr.at(1).toInt(&ok);
+        return ok && prefix >= 0 && prefix <= (cidr.at(0).contains(QLatin1Char(':')) ? 128 : 32);
+    }
+    return true;
 }
 
 } // namespace
@@ -194,6 +241,16 @@ QVariantMap NetworkConnection::readSettings() const
     settings[QStringLiteral("dnsMode")] = (ignoreAuto || g_strcmp0(method, NM_SETTING_IP4_CONFIG_METHOD_MANUAL) == 0)
                                               && !servers.isEmpty()
                                               ? QStringLiteral("custom") : QStringLiteral("auto");
+
+    NMSettingProxy *s_proxy = nm_connection_get_setting_proxy(c);
+    const bool pac = s_proxy && nm_setting_proxy_get_method(s_proxy) == NM_SETTING_PROXY_METHOD_AUTO;
+    const bool manual = !pac && g_strcmp0(settingUserData(c, proxyModeKey), "manual") == 0;
+    settings[QStringLiteral("proxyMode")] = pac ? QStringLiteral("auto") : manual ? QStringLiteral("manual")
+                                                                               : QStringLiteral("none");
+    settings[QStringLiteral("proxyPac")] = pac ? QString::fromUtf8(nm_setting_proxy_get_pac_url(s_proxy)) : QString();
+    settings[QStringLiteral("proxyHost")] = QString::fromUtf8(settingUserData(c, proxyHostKey));
+    settings[QStringLiteral("proxyPort")] = QString::fromUtf8(settingUserData(c, proxyPortKey));
+    settings[QStringLiteral("proxyExclude")] = QString::fromUtf8(settingUserData(c, proxyExcludeKey));
     return settings;
 }
 
@@ -361,6 +418,90 @@ bool NetworkConnection::apply(const QVariantMap &values)
         g_object_set(s_ip4, NM_SETTING_IP_CONFIG_IGNORE_AUTO_DNS, gboolean(custom), nullptr);
         if (s_ip6 && !ipv6Off)
             g_object_set(s_ip6, NM_SETTING_IP_CONFIG_IGNORE_AUTO_DNS, gboolean(custom), nullptr);
+        follow = qMax(follow, int(Reapply));
+    }
+
+    if (values.contains(QStringLiteral("proxyMode"))) {
+        const QString mode = values.value(QStringLiteral("proxyMode")).toString();
+        const QString host = values.value(QStringLiteral("proxyHost")).toString().trimmed();
+        const QString portText = values.value(QStringLiteral("proxyPort")).toString().trimmed();
+        const QString pacText = values.value(QStringLiteral("proxyPac")).toString().trimmed();
+        QStringList exclude;
+        for (const QString &e : values.value(QStringLiteral("proxyExclude")).toString()
+                                    .split(QRegularExpression(QStringLiteral("[,\\s]+")), Qt::SkipEmptyParts))
+            exclude << e;
+        if (mode == QLatin1String("manual")) {
+            // A user name and password are not taken: they would be saved and
+            // passed to every app in the clear.
+            if (host.contains(QLatin1Char('@'))) {
+                setError(QStringLiteral("proxyCredentials"));
+                return false;
+            }
+            if (!isProxyHost(host)) {
+                setError(QStringLiteral("proxyHost"));
+                return false;
+            }
+            bool ok = false;
+            const int port = portText.toInt(&ok);
+            if (!ok || port < 1 || port > 65535) {
+                setError(QStringLiteral("proxyPort"));
+                return false;
+            }
+            for (const QString &e : exclude) {
+                if (!isProxyExclusion(e)) {
+                    setError(QStringLiteral("proxyExclude"));
+                    return false;
+                }
+            }
+        } else if (mode == QLatin1String("auto")) {
+            const QUrl url(pacText, QUrl::StrictMode);
+            if (!url.userInfo().isEmpty()) {
+                setError(QStringLiteral("proxyCredentials"));
+                return false;
+            }
+            if (!url.isValid() || url.host().isEmpty()
+                || (url.scheme() != QLatin1String("http") && url.scheme() != QLatin1String("https"))) {
+                setError(QStringLiteral("proxyPac"));
+                return false;
+            }
+        }
+
+        NMSettingProxy *s_proxy = nm_connection_get_setting_proxy(c);
+        if (!s_proxy) {
+            s_proxy = NM_SETTING_PROXY(nm_setting_proxy_new());
+            nm_connection_add_setting(c, NM_SETTING(s_proxy));
+        }
+        if (mode == QLatin1String("auto"))
+            g_object_set(s_proxy, NM_SETTING_PROXY_METHOD, int(NM_SETTING_PROXY_METHOD_AUTO),
+                         NM_SETTING_PROXY_PAC_URL, pacText.toUtf8().constData(), nullptr);
+        else
+            g_object_set(s_proxy, NM_SETTING_PROXY_METHOD, int(NM_SETTING_PROXY_METHOD_NONE),
+                         NM_SETTING_PROXY_PAC_URL, nullptr, nullptr);
+
+        NMSettingUser *s_user = NM_SETTING_USER(nm_connection_get_setting(c, NM_TYPE_SETTING_USER));
+        if (!s_user) {
+            s_user = NM_SETTING_USER(nm_setting_user_new());
+            nm_connection_add_setting(c, NM_SETTING(s_user));
+        }
+        const bool manual = mode == QLatin1String("manual");
+        const QByteArray portValue = QByteArray::number(portText.toInt());
+        const QByteArray excludeValue = exclude.join(QLatin1Char(',')).toUtf8();
+        const QByteArray hostValue = host.toUtf8();
+        GError *error = nullptr;
+        bool ok = nm_setting_user_set_data(s_user, proxyModeKey, manual ? "manual" : nullptr, &error)
+                  && nm_setting_user_set_data(s_user, proxyHostKey, manual ? hostValue.constData() : nullptr, &error)
+                  && nm_setting_user_set_data(s_user, proxyPortKey, manual ? portValue.constData() : nullptr, &error)
+                  && nm_setting_user_set_data(s_user, proxyExcludeKey,
+                                              manual && !exclude.isEmpty() ? excludeValue.constData() : nullptr,
+                                              &error);
+        if (!ok) {
+            setError(message(error));
+            g_clear_error(&error);
+            return false;
+        }
+        // No data left: no user setting either.
+        if (!nm_setting_user_get_keys(s_user, nullptr) || !*nm_setting_user_get_keys(s_user, nullptr))
+            nm_connection_remove_setting(c, NM_TYPE_SETTING_USER);
         follow = qMax(follow, int(Reapply));
     }
 
