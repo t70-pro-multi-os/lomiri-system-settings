@@ -604,12 +604,15 @@ void PulseSound::sinkInputInfoCallback(pa_context *c, const pa_sink_input_info *
         return;
     // Every app's stream, the short event sounds (a browser's notification
     // sound) too, for its app's volume to be set; not this page's own, nor a
-    // stream no app owns (a loopback of a module).
+    // stream no app owns (a loopback of a module), nor a call's (the call
+    // volume is the Calls volume above).
+    const char *role = pa_proplist_gets(info->proplist, PA_PROP_MEDIA_ROLE);
     const bool own = info->client == pa_context_get_index(c);
+    const bool call = role && !strcmp(role, "phone");
     const bool anonymous = info->client == PA_INVALID_INDEX
                            || (!pa_proplist_gets(info->proplist, PA_PROP_APPLICATION_NAME)
                                && !pa_proplist_gets(info->proplist, PA_PROP_APPLICATION_PROCESS_ID));
-    if (own || anonymous) {
+    if (own || call || anonymous) {
         self->m_apps->remove(info->index);
         return;
     }
