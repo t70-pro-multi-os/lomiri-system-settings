@@ -74,6 +74,7 @@ Depends:
  lomiri-keyboard (>= 1.2),
  lomiri-schemas (>= 0.1.13),
  lomiri-wallpapers,
+ pkexec,
  python3-gi,
  qml-module-gsettings1.0,
  qml-module-lomiri-components,

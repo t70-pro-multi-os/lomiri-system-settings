@@ -236,6 +236,10 @@ QStringList Plugin::keywords() const
 bool Plugin::isVisible() const
 {
     Q_D(const Plugin);
+    /* "hide-from-list": reached from another page (and through its
+     * settings:/// URL, which getByName still finds), not listed itself. */
+    if (d->m_data.value(QLatin1String("hide-from-list"), false).toBool())
+        return false;
     if (!d->m_data.value(keyVisibleIfFileExists).isNull()) {
         QFile KeyFile(d->m_data.value(keyVisibleIfFileExists).toString());
         if (!KeyFile.exists())

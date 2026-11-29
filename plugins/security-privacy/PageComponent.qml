@@ -56,6 +56,22 @@ ItemPage {
         return t;
     }
 
+    /* Apps (lomiri-system-settings-extras' app-permissions plugin) has the
+       trust-store permissions of every app, by app and by permission, so
+       App permissions opens it; AppAccess.qml when it is not installed. */
+    readonly property var appsPlugin: pluginManager ? pluginManager.getByName("app-permissions") : null
+
+    function openAppPermissions(options) {
+        if (appsPlugin) {
+            pageStack.addPageToNextColumn(root, appsPlugin.pageComponent,
+                                          { plugin: appsPlugin, pluginManager: pluginManager,
+                                            pluginOptions: options });
+        } else {
+            pageStack.addPageToNextColumn(root, Qt.resolvedUrl("AppAccess.qml"),
+                                          { pluginManager: pluginManager, pluginOptions: options });
+        }
+    }
+
     onPushedOntoStack: {
         var page;
         var opts = {
@@ -66,14 +82,14 @@ ItemPage {
                 page = Qt.resolvedUrl("Location.qml");
                 break;
             case 'permissions':
-                page = Qt.resolvedUrl("AppAccess.qml")
+                openAppPermissions(pluginOptions);
                 break;
             }
         } else if (pluginOptions && pluginOptions['service']) {
             // This whole else if branch will be removed once the
             // camera app asks for [1] as described in lp:1545733.
             // [1] settings:///system/permissions?service=camera
-            page = Qt.resolvedUrl("AppAccess.qml");
+            openAppPermissions(pluginOptions);
         }
         if (page) {
             pageStack.addPageToNextColumn(root, page, opts);
@@ -216,7 +232,7 @@ ItemPage {
 
             SettingsListItems.SingleValueProgression {
                 text: i18n.tr("App permissions")
-                onClicked: pageStack.addPageToNextColumn(root, Qt.resolvedUrl("AppAccess.qml"), {pluginManager: pluginManager})
+                onClicked: root.openAppPermissions(null)
             }
         }
     }

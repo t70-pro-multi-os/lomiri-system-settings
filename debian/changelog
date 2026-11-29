@@ -1,3 +1,19 @@
+lomiri-system-settings (1.5.0+0~20261129041658.511+ubports26.04.1~1.gbp9ef036+t70pro6) unstable; urgency=medium
+
+  * Apps: Default apps is no longer in the main list; it is reached from
+    Apps (lomiri-system-settings-extras) and through settings:///system/
+    default-apps. A new manifest key, "hide-from-list", keeps a plugin out of
+    the list while its page and URL still work.
+  * Security & privacy: App permissions opens Apps, which has the same
+    trust-store permissions by app and by permission (also for
+    ?subpage=permissions and ?service=…); AppAccess.qml stays the fallback
+    without lomiri-system-settings-extras.
+  * Depends on pkexec: the Tailscale operator helper and the Developer
+    options kernel log helper run through it; Ubuntu ships pkexec in its own
+    package, which the image lacked, so Tailscale could not be switched off.
+
+ -- lexia lim <limlexia@gmail.com>  Sun, 29 Nov 2026 16:40:00 +0900
+
 lomiri-system-settings (1.5.0+0~20261129041658.511+ubports26.04.1~1.gbp9ef036+t70pro5) unstable; urgency=medium
 
   * Default apps: the page asks the URL dispatcher without waiting and keeps
