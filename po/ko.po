@@ -4843,3 +4843,275 @@ msgstr "두 손가락으로 클릭"
 #: plugins/mouse/Connected.qml
 msgid "Click in the bottom-right corner"
 msgstr "오른쪽 아래 모서리 클릭"
+
+#: plugins/android/PageComponent.qml
+msgid "Android"
+msgstr "안드로이드"
+
+#: plugins/android/PageComponent.qml
+msgid "Starting…"
+msgstr "시작하는 중…"
+
+#: plugins/android/PageComponent.qml
+msgid "Stopping…"
+msgstr "끄는 중…"
+
+#: plugins/android/PageComponent.qml
+msgid "Switching display mode…"
+msgstr "화면 방식 바꾸는 중…"
+
+#: plugins/android/PageComponent.qml
+msgid "Updating the Android system…"
+msgstr "안드로이드 시스템 업데이트 중…"
+
+#: plugins/android/PageComponent.qml
+msgid "Resetting…"
+msgstr "초기화하는 중…"
+
+#: plugins/android/PageComponent.qml
+msgid "Saving the logs…"
+msgstr "기록 저장하는 중…"
+
+#: plugins/android/PageComponent.qml
+msgid "Clearing app data…"
+msgstr "앱 데이터 지우는 중…"
+
+#: plugins/android/PageComponent.qml
+msgid "Loading…"
+msgstr "불러오는 중…"
+
+#: plugins/android/PageComponent.qml
+msgid "Applying…"
+msgstr "적용하는 중…"
+
+#: plugins/android/PageComponent.qml
+msgid "Running"
+msgstr "실행 중"
+
+#: plugins/android/PageComponent.qml
+msgid "%1 MB"
+msgstr "%1MB"
+
+#: plugins/android/PageComponent.qml
+msgid "Android (Waydroid) is not set up on this device."
+msgstr "이 기기에 안드로이드(Waydroid)가 설정되어 있지 않습니다."
+
+#: plugins/android/PageComponent.qml
+msgid "State"
+msgstr "상태"
+
+#: plugins/android/PageComponent.qml
+msgid "Restart"
+msgstr "다시 시작"
+
+#: plugins/android/PageComponent.qml
+msgid "Some changes take effect when Android restarts."
+msgstr "일부 변경 사항은 안드로이드를 다시 시작하면 적용됩니다."
+
+#: plugins/android/PageComponent.qml
+msgid "Could not complete: %1"
+msgstr "완료하지 못했습니다: %1"
+
+#: plugins/android/PageComponent.qml
+msgid "not authorized"
+msgstr "권한이 없습니다"
+
+#: plugins/android/PageComponent.qml
+msgid "Logs saved to %1"
+msgstr "기록을 %1에 저장했습니다"
+
+#: plugins/android/PageComponent.qml
+msgid "Cleared the data of %1"
+msgstr "%1의 데이터를 지웠습니다"
+
+#: plugins/android/PageComponent.qml
+msgid "Android was reset. It sets itself up again on the next start."
+msgstr "안드로이드를 초기화했습니다. 다음에 시작할 때 처음부터 설정됩니다."
+
+#: plugins/android/PageComponent.qml
+msgid "Display"
+msgstr "화면"
+
+#: plugins/android/PageComponent.qml
+msgid "Show Android apps"
+msgstr "안드로이드 앱 보이기"
+
+#: plugins/android/PageComponent.qml
+msgid "Each app in its own window"
+msgstr "앱마다 창 하나씩"
+
+#: plugins/android/PageComponent.qml
+msgid "Whole Android screen in one window"
+msgstr "안드로이드 전체 화면을 창 하나로"
+
+#: plugins/android/PageComponent.qml
+msgid "Each app gets a window of its own. Back, Home and Recents are in the bar under it; Android's notifications appear with Ubuntu's."
+msgstr "앱마다 창이 따로 열립니다. 뒤로·홈·최근 앱 버튼은 창 아래 막대에 있고, 안드로이드 알림은 우분투 알림으로 표시됩니다."
+
+#: plugins/android/PageComponent.qml
+msgid "Android's own status bar, notification shade and navigation bar, as on an Android tablet."
+msgstr "안드로이드 태블릿처럼 안드로이드의 상태 표시줄, 알림창, 탐색 막대가 모두 보입니다."
+
+#: plugins/android/PageComponent.qml
+msgid "Navigation bar under app windows"
+msgstr "앱 창 아래 탐색 막대"
+
+#: plugins/android/PageComponent.qml
+msgid "Navigation"
+msgstr "탐색 방식"
+
+#: plugins/android/PageComponent.qml
+msgid "3-button navigation"
+msgstr "버튼 3개 탐색"
+
+#: plugins/android/PageComponent.qml
+msgid "Gesture navigation"
+msgstr "제스처 탐색"
+
+#: plugins/android/PageComponent.qml
+msgid "Display size"
+msgstr "화면 크기"
+
+#: plugins/android/PageComponent.qml
+msgid "Smallest"
+msgstr "가장 작게"
+
+#: plugins/android/PageComponent.qml
+msgid "Small"
+msgstr "작게"
+
+#: plugins/android/PageComponent.qml
+msgid "Large"
+msgstr "크게"
+
+#: plugins/android/PageComponent.qml
+msgid "Largest"
+msgstr "가장 크게"
+
+#: plugins/android/PageComponent.qml
+msgid "Hardware Android may use"
+msgstr "안드로이드가 쓸 수 있는 하드웨어"
+
+#: plugins/android/PageComponent.qml
+msgid "Turning Bluetooth on in Android pauses Ubuntu's Bluetooth until it is turned off there."
+msgstr "안드로이드에서 블루투스를 켜면, 안드로이드에서 끌 때까지 우분투 블루투스가 잠시 멈춥니다."
+
+#: plugins/android/PageComponent.qml
+msgid "USB devices"
+msgstr "USB 기기"
+
+#: plugins/android/PageComponent.qml
+msgid "Android apps may ask to use plugged-in USB devices."
+msgstr "안드로이드 앱이 꽂은 USB 기기를 쓰겠다고 요청할 수 있습니다."
+
+#: plugins/android/PageComponent.qml
+msgid "Android gets Ubuntu's location when an app asks for it."
+msgstr "앱이 위치를 요청하면 안드로이드가 우분투의 위치를 받습니다."
+
+#: plugins/android/PageComponent.qml
+msgid "Shared folders"
+msgstr "공유 폴더"
+
+#: plugins/android/PageComponent.qml
+msgid "Downloads, Documents, Pictures, Music, Videos and USB drives in Android's storage."
+msgstr "다운로드, 문서, 사진, 음악, 동영상 폴더와 USB 저장장치를 안드로이드 저장공간에서 볼 수 있습니다."
+
+#: plugins/android/PageComponent.qml
+msgid "Apps"
+msgstr "앱"
+
+#: plugins/android/PageComponent.qml
+msgid "Android apps in the app drawer"
+msgstr "앱 서랍에 안드로이드 앱 표시"
+
+#: plugins/android/PageComponent.qml
+msgid "App data"
+msgstr "앱 데이터"
+
+#: plugins/android/PageComponent.qml
+msgid "Android system"
+msgstr "안드로이드 시스템"
+
+#: plugins/android/PageComponent.qml
+msgid "System image"
+msgstr "시스템 이미지"
+
+#: plugins/android/PageComponent.qml
+msgid "Vendor image"
+msgstr "벤더 이미지"
+
+#: plugins/android/PageComponent.qml
+msgid "Up to date"
+msgstr "최신 버전"
+
+#: plugins/android/PageComponent.qml
+msgid "Update available"
+msgstr "업데이트 있음"
+
+#: plugins/android/PageComponent.qml
+msgid "Could not check"
+msgstr "확인하지 못함"
+
+#: plugins/android/PageComponent.qml
+msgid "No update channel"
+msgstr "업데이트 경로 없음"
+
+#: plugins/android/PageComponent.qml
+msgid "Update"
+msgstr "업데이트"
+
+#: plugins/android/PageComponent.qml
+msgid "Troubleshooting"
+msgstr "문제 해결"
+
+#: plugins/android/PageComponent.qml
+msgid "Save logs for a bug report"
+msgstr "버그 신고용 기록 저장"
+
+#: plugins/android/PageComponent.qml
+msgid "Reset Android"
+msgstr "안드로이드 초기화"
+
+#: plugins/android/PageComponent.qml
+msgid "Reset…"
+msgstr "초기화…"
+
+#: plugins/android/PageComponent.qml
+msgid "Update the Android system?"
+msgstr "안드로이드 시스템을 업데이트할까요?"
+
+#: plugins/android/PageComponent.qml
+msgid "Android stops, the new images (%1) are installed and Android starts again. Apps and their data stay."
+msgstr "안드로이드를 끄고 새 이미지(%1)를 설치한 뒤 다시 시작합니다. 앱과 앱 데이터는 그대로 남습니다."
+
+#: plugins/android/PageComponent.qml
+msgid "Reset Android?"
+msgstr "안드로이드를 초기화할까요?"
+
+#: plugins/android/PageComponent.qml
+msgid "All Android apps, their data and accounts are erased, and Android starts as new. Your Ubuntu files, including the shared folders, are not touched. This cannot be undone."
+msgstr "모든 안드로이드 앱과 데이터, 계정이 지워지고 안드로이드가 새로 시작합니다. 공유 폴더를 포함한 우분투 파일은 건드리지 않습니다. 되돌릴 수 없습니다."
+
+#: plugins/android/PageComponent.qml
+msgid "Erase everything"
+msgstr "모두 지우기"
+
+#: plugins/android/AppsPage.qml
+msgid "Clearing an app's data signs it out and removes its files and settings, as on Android."
+msgstr "앱 데이터를 지우면 안드로이드에서처럼 로그아웃되고 앱의 파일과 설정이 사라집니다."
+
+#: plugins/android/AppsPage.qml
+msgid "Start Android to see its apps."
+msgstr "앱 목록을 보려면 안드로이드를 시작하세요."
+
+#: plugins/android/AppsPage.qml
+msgid "Clear data"
+msgstr "데이터 지우기"
+
+#: plugins/android/AppsPage.qml
+msgid "Clear the data of %1?"
+msgstr "%1의 데이터를 지울까요?"
+
+#: plugins/android/AppsPage.qml
+msgid "Its files, settings and accounts are removed. This cannot be undone."
+msgstr "앱의 파일, 설정, 계정이 지워집니다. 되돌릴 수 없습니다."

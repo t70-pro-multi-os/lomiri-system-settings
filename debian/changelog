@@ -1,3 +1,18 @@
+lomiri-system-settings (1.5.0+0~20261129100033.512+ubports26.04.1~1.gbp0c0472+t70pro16) unstable; urgency=medium
+
+  * Android: a new page for Waydroid. State with start, stop and restart;
+    display mode (each app in its own window, or the whole Android screen
+    with its own status bar, notification shade and navigation bar); the
+    shell's navigation bar under app windows (com.lomiri.Shell.Android);
+    3-button or gesture navigation and display size for the whole screen;
+    Bluetooth, USB devices, location and shared folders; Android apps in
+    the app drawer; clearing an app's data; system and vendor image
+    versions with an update check and update; saving logs; resetting
+    Android. Root steps go through waydroid-manager-helper
+    (waydroid-packaging). Korean for the new strings.
+
+ -- lexia lim <limlexia@gmail.com>  Mon, 30 Nov 2026 22:28:39 +0900
+
 lomiri-system-settings (1.5.0+0~20261129100033.512+ubports26.04.1~1.gbp0c0472+t70pro15) unstable; urgency=medium
 
   * Bluetooth: a device is trusted as soon as it is paired, so it can

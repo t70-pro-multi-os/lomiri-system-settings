@@ -354,3 +354,5 @@ src/qml/MainWindow.qml
 src/qml/UncategorizedItemsView.qml
 src/utils.cpp
 src/utils.h
+plugins/android/AppsPage.qml
+plugins/android/PageComponent.qml

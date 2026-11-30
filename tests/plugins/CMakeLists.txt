@@ -1,3 +1,4 @@
+add_subdirectory(android)
 add_subdirectory(bluetooth)
 add_subdirectory(launcher)
 add_subdirectory(main)

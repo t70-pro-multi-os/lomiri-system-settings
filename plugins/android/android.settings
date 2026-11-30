@@ -1,0 +1,23 @@
+{
+    "icon": "waydroid",
+    "name": "Android",
+    "translations": "lomiri-system-settings",
+    "category": "system",
+    "priority": 4,
+    "form-factors": [
+        "phone",
+        "tablet"
+    ],
+    "keywords": [
+        "android",
+        "waydroid",
+        "apps",
+        "navigation",
+        "window",
+        "density"
+    ],
+    "has-dynamic-keywords": false,
+    "has-dynamic-visibility": false,
+    "visible-if-file-exists": "/usr/bin/waydroid",
+    "page-component": "PageComponent.qml"
+}
