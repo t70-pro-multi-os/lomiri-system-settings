@@ -66,6 +66,16 @@ void Mouse::slotChanged(QString interface,
             Q_EMIT touchpadTwoFingerScrollChanged();
         } else if (property == "TouchpadDisableWithMouse") {
             Q_EMIT touchpadDisableWithMouseChanged();
+        } else if (property == "MouseNaturalScroll") {
+            Q_EMIT mouseNaturalScrollChanged();
+        } else if (property == "MouseAcceleration") {
+            Q_EMIT mouseAccelerationChanged();
+        } else if (property == "TouchpadNaturalScroll") {
+            Q_EMIT touchpadNaturalScrollChanged();
+        } else if (property == "TouchpadEdgeScroll") {
+            Q_EMIT touchpadEdgeScrollChanged();
+        } else if (property == "TouchpadSecondaryClick") {
+            Q_EMIT touchpadSecondaryClickChanged();
         }
     }
 }
@@ -85,6 +95,11 @@ void Mouse::slotNameOwnerChanged()
     Q_EMIT touchpadTapToClickChanged();
     Q_EMIT touchpadTwoFingerScrollChanged();
     Q_EMIT touchpadDisableWithMouseChanged();
+    Q_EMIT mouseNaturalScrollChanged();
+    Q_EMIT mouseAccelerationChanged();
+    Q_EMIT touchpadNaturalScrollChanged();
+    Q_EMIT touchpadEdgeScrollChanged();
+    Q_EMIT touchpadSecondaryClickChanged();
 }
 
 const QString Mouse::getMousePrimaryButton ()
@@ -289,4 +304,89 @@ void Mouse::setTouchpadDisableWithMouse (bool enabled)
                                       "TouchpadDisableWithMouse",
                                       QVariant::fromValue(enabled));
     Q_EMIT (touchpadDisableWithMouseChanged());
+}
+
+bool Mouse::getMouseNaturalScroll ()
+{
+    return m_accountsService.getUserProperty(AS_INTERFACE,
+                                             "MouseNaturalScroll").toBool();
+}
+
+void Mouse::setMouseNaturalScroll (bool enabled)
+{
+    if (enabled == getMouseNaturalScroll())
+        return;
+
+    m_accountsService.setUserProperty(AS_INTERFACE,
+                                      "MouseNaturalScroll",
+                                      QVariant::fromValue(enabled));
+    Q_EMIT (mouseNaturalScrollChanged());
+}
+
+bool Mouse::getMouseAcceleration ()
+{
+    return m_accountsService.getUserProperty(AS_INTERFACE,
+                                             "MouseAcceleration").toBool();
+}
+
+void Mouse::setMouseAcceleration (bool enabled)
+{
+    if (enabled == getMouseAcceleration())
+        return;
+
+    m_accountsService.setUserProperty(AS_INTERFACE,
+                                      "MouseAcceleration",
+                                      QVariant::fromValue(enabled));
+    Q_EMIT (mouseAccelerationChanged());
+}
+
+bool Mouse::getTouchpadNaturalScroll ()
+{
+    return m_accountsService.getUserProperty(AS_INTERFACE,
+                                             "TouchpadNaturalScroll").toBool();
+}
+
+void Mouse::setTouchpadNaturalScroll (bool enabled)
+{
+    if (enabled == getTouchpadNaturalScroll())
+        return;
+
+    m_accountsService.setUserProperty(AS_INTERFACE,
+                                      "TouchpadNaturalScroll",
+                                      QVariant::fromValue(enabled));
+    Q_EMIT (touchpadNaturalScrollChanged());
+}
+
+bool Mouse::getTouchpadEdgeScroll ()
+{
+    return m_accountsService.getUserProperty(AS_INTERFACE,
+                                             "TouchpadEdgeScroll").toBool();
+}
+
+void Mouse::setTouchpadEdgeScroll (bool enabled)
+{
+    if (enabled == getTouchpadEdgeScroll())
+        return;
+
+    m_accountsService.setUserProperty(AS_INTERFACE,
+                                      "TouchpadEdgeScroll",
+                                      QVariant::fromValue(enabled));
+    Q_EMIT (touchpadEdgeScrollChanged());
+}
+
+const QString Mouse::getTouchpadSecondaryClick ()
+{
+    return m_accountsService.getUserProperty(AS_INTERFACE,
+                                             "TouchpadSecondaryClick").toString();
+}
+
+void Mouse::setTouchpadSecondaryClick (const QString value)
+{
+    if (value == getTouchpadSecondaryClick())
+        return;
+
+    m_accountsService.setUserProperty(AS_INTERFACE,
+                                      "TouchpadSecondaryClick",
+                                      QVariant::fromValue(value));
+    Q_EMIT (touchpadSecondaryClickChanged());
 }

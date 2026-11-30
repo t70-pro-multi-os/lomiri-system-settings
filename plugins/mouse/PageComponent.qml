@@ -42,22 +42,6 @@ ItemPage {
 
     property bool connected: miceModel.count > 0 || touchpadsModel.count > 0
 
-    states: [
-        State {
-            name: "none"
-            when: !connected
-            StateChangeScript {
-                script: loader.source = "None.qml"
-            }
-        },
-        State {
-            name: "mouseConnected"
-            StateChangeScript {
-                script: loader.setSource("Connected.qml", {})
-            }
-            when: connected
-        }
-    ]
 
     Flickable {
         id: scrollWidget
@@ -71,9 +55,12 @@ ItemPage {
 
         Column {
             anchors { left: parent.left; right: parent.right }
+            // The mouse and touchpad settings whether or not one is
+            // connected; each section says when its device is missing.
             Loader {
                 id: loader
-                anchors { left: parent.left; right: parent.right }
+                anchors { left: parent.left; right: parent.right }
+                source: "Connected.qml"
             }
         }
     }

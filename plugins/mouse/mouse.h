@@ -76,6 +76,26 @@ class Mouse: public QObject
                 READ getTouchpadDisableWithMouse
                 WRITE setTouchpadDisableWithMouse
                 NOTIFY touchpadDisableWithMouseChanged)
+    Q_PROPERTY (bool mouseNaturalScroll
+                READ getMouseNaturalScroll
+                WRITE setMouseNaturalScroll
+                NOTIFY mouseNaturalScrollChanged)
+    Q_PROPERTY (bool mouseAcceleration
+                READ getMouseAcceleration
+                WRITE setMouseAcceleration
+                NOTIFY mouseAccelerationChanged)
+    Q_PROPERTY (bool touchpadNaturalScroll
+                READ getTouchpadNaturalScroll
+                WRITE setTouchpadNaturalScroll
+                NOTIFY touchpadNaturalScrollChanged)
+    Q_PROPERTY (bool touchpadEdgeScroll
+                READ getTouchpadEdgeScroll
+                WRITE setTouchpadEdgeScroll
+                NOTIFY touchpadEdgeScrollChanged)
+    Q_PROPERTY (QString touchpadSecondaryClick
+                READ getTouchpadSecondaryClick
+                WRITE setTouchpadSecondaryClick
+                NOTIFY touchpadSecondaryClickChanged)
 
 public:
     explicit Mouse(QObject *parent = 0);
@@ -105,6 +125,16 @@ public:
     void setTouchpadTwoFingerScroll(bool);
     bool getTouchpadDisableWithMouse();
     void setTouchpadDisableWithMouse(bool);
+    bool getMouseNaturalScroll();
+    void setMouseNaturalScroll(bool);
+    bool getMouseAcceleration();
+    void setMouseAcceleration(bool);
+    bool getTouchpadNaturalScroll();
+    void setTouchpadNaturalScroll(bool);
+    bool getTouchpadEdgeScroll();
+    void setTouchpadEdgeScroll(bool);
+    const QString getTouchpadSecondaryClick();
+    void setTouchpadSecondaryClick(const QString);
 
 
 public Q_SLOTS:
@@ -124,6 +154,11 @@ Q_SIGNALS:
     void touchpadTapToClickChanged();
     void touchpadTwoFingerScrollChanged();
     void touchpadDisableWithMouseChanged();
+    void mouseNaturalScrollChanged();
+    void mouseAccelerationChanged();
+    void touchpadNaturalScrollChanged();
+    void touchpadEdgeScrollChanged();
+    void touchpadSecondaryClickChanged();
 
 private:
     LomiriSystemSettings::AccountsService m_accountsService;

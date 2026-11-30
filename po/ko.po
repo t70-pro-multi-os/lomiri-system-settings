@@ -4819,3 +4819,27 @@ msgstr "항상 표시"
 #: plugins/language/PageComponent.qml
 msgid "Show on-screen keyboard with an external keyboard"
 msgstr "외부 키보드가 있어도 화면 키보드 표시"
+
+#: plugins/mouse/Connected.qml
+msgid "Reverse scrolling"
+msgstr "스크롤 방향 반대로"
+
+#: plugins/mouse/Connected.qml
+msgid "Pointer acceleration"
+msgstr "포인터 가속"
+
+#: plugins/mouse/Connected.qml
+msgid "Scroll along the edge"
+msgstr "가장자리를 따라 스크롤"
+
+#: plugins/mouse/Connected.qml
+msgid "Secondary click:"
+msgstr "보조 클릭:"
+
+#: plugins/mouse/Connected.qml
+msgid "Click with two fingers"
+msgstr "두 손가락으로 클릭"
+
+#: plugins/mouse/Connected.qml
+msgid "Click in the bottom-right corner"
+msgstr "오른쪽 아래 모서리 클릭"

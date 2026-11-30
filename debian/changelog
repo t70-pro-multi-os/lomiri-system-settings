@@ -1,3 +1,16 @@
+lomiri-system-settings (1.5.0+0~20261129100033.512+ubports26.04.1~1.gbp0c0472+t70pro14) unstable; urgency=medium
+
+  * Mouse & Touchpad: reverse scrolling for the mouse and for the touchpad
+    ("Reverse scrolling", as Android has it), pointer acceleration for the
+    mouse, scrolling along the touchpad edge, and the touchpad secondary
+    click by two fingers or in the bottom-right corner (AccountsService
+    MouseNaturalScroll, MouseAcceleration, TouchpadNaturalScroll,
+    TouchpadEdgeScroll, TouchpadSecondaryClick; Lomiri passes them to the
+    system compositor). The page shows the mouse and touchpad settings with
+    nothing connected too, each section saying when its device is missing.
+
+ -- lexia lim <limlexia@gmail.com>  Mon, 30 Nov 2026 09:11:49 +0900
+
 lomiri-system-settings (1.5.0+0~20261129100033.512+ubports26.04.1~1.gbp0c0472+t70pro13) unstable; urgency=medium
 
   * Language & Text: "External keyboard" and the switch that keeps the

@@ -42,10 +42,24 @@ Column {
             left: parent.left
             right: parent.right
         }
-        visible: miceModel.count > 0
 
+        // Shown with no mouse connected too, as GNOME does, so the settings
+        // can be made before one is plugged in.
         SectionHeader {
             text: i18n.tr("Mouse")
+        }
+
+        Label {
+            anchors {
+                left: parent.left
+                right: parent.right
+                leftMargin: units.gu(2)
+                rightMargin: units.gu(2)
+            }
+            visible: miceModel.count === 0
+            text: i18n.tr("Not connected")
+            textSize: Label.Small
+            color: theme.palette.normal.backgroundSecondaryText
         }
 
         Column {
@@ -199,6 +213,46 @@ Column {
                 value: backend.mousePrimaryButton
             }
         }
+
+        Column {
+            anchors {
+                left: parent.left
+                right: parent.right
+                leftMargin: units.gu(2)
+                rightMargin: units.gu(2)
+            }
+            spacing: units.gu(1)
+            Row {
+                spacing: units.gu(1)
+                CheckBox {
+                    objectName: "mouseNaturalScroll"
+                    property bool serverChecked: backend.mouseNaturalScroll
+                    onServerCheckedChanged: checked = serverChecked
+                    Component.onCompleted: checked = serverChecked
+                    onTriggered: backend.mouseNaturalScroll = checked
+                }
+                Label {
+                    height: parent.height
+                    verticalAlignment: Text.AlignVCenter
+                    text: i18n.tr("Reverse scrolling")
+                }
+            }
+            Row {
+                spacing: units.gu(1)
+                CheckBox {
+                    objectName: "mouseAcceleration"
+                    property bool serverChecked: backend.mouseAcceleration
+                    onServerCheckedChanged: checked = serverChecked
+                    Component.onCompleted: checked = serverChecked
+                    onTriggered: backend.mouseAcceleration = checked
+                }
+                Label {
+                    height: parent.height
+                    verticalAlignment: Text.AlignVCenter
+                    text: i18n.tr("Pointer acceleration")
+                }
+            }
+        }
     }
 
     Column {
@@ -207,11 +261,23 @@ Column {
             right: parent.right
             topMargin: units.gu(2)
         }
-        visible: touchpadsModel.count > 0
         spacing: units.gu(0.1)
 
         SectionHeader {
             text: i18n.tr("Touchpad")
+        }
+
+        Label {
+            anchors {
+                left: parent.left
+                right: parent.right
+                leftMargin: units.gu(2)
+                rightMargin: units.gu(2)
+            }
+            visible: touchpadsModel.count === 0
+            text: i18n.tr("Not connected")
+            textSize: Label.Small
+            color: theme.palette.normal.backgroundSecondaryText
         }
 
         Column {
@@ -402,6 +468,53 @@ Column {
                     verticalAlignment: Text.AlignVCenter
                     text: i18n.tr("Scroll with two fingers")
                 }
+            }
+            Row {
+                spacing: units.gu(1)
+                CheckBox {
+                    objectName: "touchpadEdgeScroll"
+                    property bool serverChecked: backend.touchpadEdgeScroll
+                    onServerCheckedChanged: checked = serverChecked
+                    Component.onCompleted: checked = serverChecked
+                    onTriggered: backend.touchpadEdgeScroll = checked
+                }
+                Label {
+                    height: parent.height
+                    verticalAlignment: Text.AlignVCenter
+                    text: i18n.tr("Scroll along the edge")
+                }
+            }
+            Row {
+                spacing: units.gu(1)
+                CheckBox {
+                    objectName: "touchpadNaturalScroll"
+                    property bool serverChecked: backend.touchpadNaturalScroll
+                    onServerCheckedChanged: checked = serverChecked
+                    Component.onCompleted: checked = serverChecked
+                    onTriggered: backend.touchpadNaturalScroll = checked
+                }
+                Label {
+                    height: parent.height
+                    verticalAlignment: Text.AlignVCenter
+                    text: i18n.tr("Reverse scrolling")
+                }
+            }
+        }
+
+        ListItem.ItemSelector {
+            id: secondaryClickSelector
+            objectName: "touchpadSecondaryClick"
+            anchors.topMargin: units.gu(2)
+            text: i18n.tr("Secondary click:")
+            readonly property var values: ["two-finger", "corner"]
+            model: [
+                i18n.tr("Click with two fingers"),
+                i18n.tr("Click in the bottom-right corner")
+            ]
+            expanded: false
+            selectedIndex: Math.max(0, values.indexOf(backend.touchpadSecondaryClick))
+            onDelegateClicked: function(index) {
+                backend.touchpadSecondaryClick = values[index]
             }
         }
 
