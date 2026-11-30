@@ -1,3 +1,11 @@
+lomiri-system-settings (1.5.0+0~20261129100033.512+ubports26.04.1~1.gbp0c0472+t70pro15) unstable; urgency=medium
+
+  * Bluetooth: a device is trusted as soon as it is paired, so it can
+    connect again by itself without an agent authorizing it (it was trusted
+    only once it had connected from this page).
+
+ -- lexia lim <limlexia@gmail.com>  Mon, 30 Nov 2026 11:58:42 +0900
+
 lomiri-system-settings (1.5.0+0~20261129100033.512+ubports26.04.1~1.gbp0c0472+t70pro14) unstable; urgency=medium
 
   * Mouse & Touchpad: reverse scrolling for the mouse and for the touchpad

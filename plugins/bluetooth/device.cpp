@@ -159,6 +159,11 @@ void Device::pair()
                        << reply.error().message();
             updateConnection();
             success = false;
+        } else {
+            // A paired device may connect again by itself without an agent
+            // asking each time, as on Android and in GNOME; until now it was
+            // trusted only once it had connected from here.
+            makeTrusted(true);
         }
 
         m_isPairing = false;
