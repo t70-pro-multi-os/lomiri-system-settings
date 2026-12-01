@@ -29,7 +29,7 @@ class QNetworkAccessManager;
 
 /* User-level steps run "waydroid" (session, props, app list) as the user;
  * the few that need root go through pkexec waydroid-manager-helper
- * (waydroid-packaging, polkit org.t70pro.waydroid.*). Steps run one after
+ * (waydroid-packaging, polkit id.waydro.manager.*). Steps run one after
  * the other; the first failure stops the rest and sets lastError. */
 class WaydroidManager : public QObject
 {

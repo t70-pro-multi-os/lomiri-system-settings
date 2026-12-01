@@ -1,3 +1,29 @@
+lomiri-system-settings (1.5.0+0~20261129100033.512+ubports26.04.1~1.gbp0c0472+t70pro18) unstable; urgency=medium
+
+  * Named for what they are, not after one device:
+    - Developer options' journald drop-in is
+      /etc/systemd/journald.conf.d/system-settings-kernel-messages.conf, a
+      link to /etc/writable/system-settings-kernel-messages.conf (its name
+      still sorts after lxc-android-config.conf). A new static unit,
+      lomiri-system-settings-kernel-messages-migrate.service, runs
+      kernel-messages-helper migrate at start: the setting an earlier
+      version kept in /etc/writable under another name (recognised by the
+      helper's first line) moves to the new file, and journald is restarted
+      when it turns the kernel messages on, so the setting survives the
+      system update.
+    - Network details keep a manual proxy in the profile's user data as
+      com.lomiri.system-settings.proxy.mode, .host, .port and .exclude
+      (ProxyData). Keys an earlier version wrote under another namespace
+      are read while a profile has none of the current ones (by the
+      extras' proxy service too) and replaced by the current ones when the
+      network is saved. Test: tst-proxydata.
+    - Location imports Lomiri.SystemSettings.Extras.System, as
+      lomiri-system-settings-extras now names its module.
+    - The Android page's comments name the Waydroid helper's polkit
+      actions id.waydro.manager.*.
+
+ -- lexia lim <limlexia@gmail.com>  Tue, 01 Dec 2026 21:44:19 +0900
+
 lomiri-system-settings (1.5.0+0~20261129100033.512+ubports26.04.1~1.gbp0c0472+t70pro17) unstable; urgency=medium
 
   * Network details: a change to a profile NetworkManager keeps only in

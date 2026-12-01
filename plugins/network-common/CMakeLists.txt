@@ -31,6 +31,11 @@ add_library(TailscaleParse STATIC tailscaleparse.cpp tailscaleparse.h)
 set_target_properties(TailscaleParse PROPERTIES POSITION_INDEPENDENT_CODE ON)
 target_link_libraries(TailscaleParse Qt5::Core)
 
+# The manual proxy in a profile's user data, also for the tests.
+add_library(ProxyData STATIC proxydata.cpp proxydata.h)
+set_target_properties(ProxyData PROPERTIES POSITION_INDEPENDENT_CODE ON)
+target_link_libraries(ProxyData Qt5::Core PkgConfig::LIBNM)
+
 add_library(LomiriNetworkSettings MODULE
     logreader.cpp
     logreader.h
@@ -52,7 +57,7 @@ add_library(LomiriNetworkSettings MODULE
     ziparchive.h
     ${QML_SOURCES}
 )
-target_link_libraries(LomiriNetworkSettings Qt5::Qml Qt5::Gui Qt5::Network TailscaleParse
+target_link_libraries(LomiriNetworkSettings Qt5::Qml Qt5::Gui Qt5::Network TailscaleParse ProxyData
                       PkgConfig::LIBNM PkgConfig::LIBCRYPTO PkgConfig::ZLIB PkgConfig::ZBAR)
 target_compile_definitions(LomiriNetworkSettings PRIVATE
     TAILSCALE_HELPER="${CMAKE_INSTALL_FULL_LIBEXECDIR}/lomiri-system-settings/tailscale-set-operator"

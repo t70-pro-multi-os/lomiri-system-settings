@@ -22,3 +22,10 @@ install(FILES ${CMAKE_CURRENT_BINARY_DIR}/com.lomiri.system-settings.kernel-mess
     DESTINATION ${CMAKE_INSTALL_DATADIR}/polkit-1/actions)
 install(FILES com.lomiri.system-settings.developer.rules
     DESTINATION ${CMAKE_INSTALL_DATADIR}/polkit-1/rules.d)
+
+# At start: the setting an earlier version kept under another name moves to
+# the current drop-in's file.
+configure_file(lomiri-system-settings-kernel-messages-migrate.service.in
+    lomiri-system-settings-kernel-messages-migrate.service @ONLY)
+install(FILES ${CMAKE_CURRENT_BINARY_DIR}/lomiri-system-settings-kernel-messages-migrate.service
+    DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/systemd/system)

@@ -4053,7 +4053,7 @@ msgctxt "proxy"
 msgid "None"
 msgstr "없음"
 
-# T70: the VPN page (Tailscale and WireGuard as their apps have them).
+# The VPN page (Tailscale and WireGuard as their apps have them).
 
 msgid "Copied"
 msgstr "복사함"

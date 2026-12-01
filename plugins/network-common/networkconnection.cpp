@@ -16,6 +16,7 @@
 
 #include "networkclient.h"
 #include "networkconnection.h"
+#include "proxydata.h"
 
 #include <sys/socket.h>
 
@@ -36,19 +37,9 @@ QString message(GError *error)
 }
 
 /* A manual proxy, which NetworkManager has no setting for, is kept in the
- * profile's "user" setting (NetworkManager's data for applications);
- * lomiri-system-settings-extras' proxy service applies it, and NetworkManager's
- * own proxy setting (method auto, pac-url) for a PAC URL. */
-const char proxyModeKey[] = "org.t70pro.proxy.mode";
-const char proxyHostKey[] = "org.t70pro.proxy.host";
-const char proxyPortKey[] = "org.t70pro.proxy.port";
-const char proxyExcludeKey[] = "org.t70pro.proxy.exclude";
-
-const char *settingUserData(NMConnection *c, const char *key)
-{
-    NMSettingUser *s_user = NM_SETTING_USER(nm_connection_get_setting(c, NM_TYPE_SETTING_USER));
-    return s_user ? nm_setting_user_get_data(s_user, key) : nullptr;
-}
+ * profile's "user" setting (ProxyData); lomiri-system-settings-extras'
+ * proxy service applies it, and NetworkManager's own proxy setting (method
+ * auto, pac-url) for a PAC URL. */
 
 // A host name or address for a proxy: no scheme, no user:password@, no port.
 bool isProxyHost(const QString &host)
@@ -244,13 +235,14 @@ QVariantMap NetworkConnection::readSettings() const
 
     NMSettingProxy *s_proxy = nm_connection_get_setting_proxy(c);
     const bool pac = s_proxy && nm_setting_proxy_get_method(s_proxy) == NM_SETTING_PROXY_METHOD_AUTO;
-    const bool manual = !pac && g_strcmp0(settingUserData(c, proxyModeKey), "manual") == 0;
+    const ProxyData::Manual manualProxy = ProxyData::read(c);
+    const bool manual = !pac && manualProxy.set;
     settings[QStringLiteral("proxyMode")] = pac ? QStringLiteral("auto") : manual ? QStringLiteral("manual")
                                                                                : QStringLiteral("none");
     settings[QStringLiteral("proxyPac")] = pac ? QString::fromUtf8(nm_setting_proxy_get_pac_url(s_proxy)) : QString();
-    settings[QStringLiteral("proxyHost")] = QString::fromUtf8(settingUserData(c, proxyHostKey));
-    settings[QStringLiteral("proxyPort")] = QString::fromUtf8(settingUserData(c, proxyPortKey));
-    settings[QStringLiteral("proxyExclude")] = QString::fromUtf8(settingUserData(c, proxyExcludeKey));
+    settings[QStringLiteral("proxyHost")] = manualProxy.host;
+    settings[QStringLiteral("proxyPort")] = manualProxy.port;
+    settings[QStringLiteral("proxyExclude")] = manualProxy.exclude;
     return settings;
 }
 
@@ -478,30 +470,15 @@ bool NetworkConnection::apply(const QVariantMap &values)
             g_object_set(s_proxy, NM_SETTING_PROXY_METHOD, int(NM_SETTING_PROXY_METHOD_NONE),
                          NM_SETTING_PROXY_PAC_URL, nullptr, nullptr);
 
-        NMSettingUser *s_user = NM_SETTING_USER(nm_connection_get_setting(c, NM_TYPE_SETTING_USER));
-        if (!s_user) {
-            s_user = NM_SETTING_USER(nm_setting_user_new());
-            nm_connection_add_setting(c, NM_SETTING(s_user));
-        }
-        const bool manual = mode == QLatin1String("manual");
-        const QByteArray portValue = QByteArray::number(portText.toInt());
-        const QByteArray excludeValue = exclude.join(QLatin1Char(',')).toUtf8();
-        const QByteArray hostValue = host.toUtf8();
+        // The current keys only: keys an earlier version wrote go.
         GError *error = nullptr;
-        bool ok = nm_setting_user_set_data(s_user, proxyModeKey, manual ? "manual" : nullptr, &error)
-                  && nm_setting_user_set_data(s_user, proxyHostKey, manual ? hostValue.constData() : nullptr, &error)
-                  && nm_setting_user_set_data(s_user, proxyPortKey, manual ? portValue.constData() : nullptr, &error)
-                  && nm_setting_user_set_data(s_user, proxyExcludeKey,
-                                              manual && !exclude.isEmpty() ? excludeValue.constData() : nullptr,
-                                              &error);
-        if (!ok) {
+        if (!ProxyData::write(c, mode == QLatin1String("manual"), host.toUtf8(),
+                              QByteArray::number(portText.toInt()), exclude.join(QLatin1Char(',')).toUtf8(),
+                              &error)) {
             setError(message(error));
             g_clear_error(&error);
             return false;
         }
-        // No data left: no user setting either.
-        if (!nm_setting_user_get_keys(s_user, nullptr) || !*nm_setting_user_get_keys(s_user, nullptr))
-            nm_connection_remove_setting(c, NM_TYPE_SETTING_USER);
         follow = qMax(follow, int(Reapply));
     }
 

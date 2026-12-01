@@ -5,28 +5,65 @@
 # Run as root by pkexec (polkit action com.lomiri.system-settings.kernel-messages).
 # Writes the journald drop-in that turns reading the kernel log buffer
 # (ReadKMsg) on or off and restarts journald to read it. The drop-in,
-# /etc/systemd/journald.conf.d/t70-kernel-messages.conf, comes after the
-# others (lxc-android-config.conf has ReadKMsg=no); the package ships it as
-# a link to /etc/writable, as Ubuntu Touch keeps the files of /etc that
+# /etc/systemd/journald.conf.d/system-settings-kernel-messages.conf, comes
+# after the others (its name sorts after lxc-android-config.conf, which has
+# ReadKMsg=no, and after the system's other drop-ins); the package ships it
+# as a link to /etc/writable, as Ubuntu Touch keeps the files of /etc that
 # change (hostname, timezone) where its read-only system image can write.
+#
+#   kernel-messages-helper migrate
+# At start (lomiri-system-settings-kernel-messages-migrate.service), not
+# through pkexec: the setting an earlier version kept in the same folder
+# under another name (*-kernel-messages.conf starting with this helper's
+# first line) is moved to the drop-in's file, and journald restarted when
+# the setting has it read the kernel log.
 set -eu
-case "${1:-}" in
-    on) value=yes ;;
-    off) value=no ;;
-    *) echo "usage: $0 on|off" >&2; exit 2 ;;
-esac
-dropin=/etc/systemd/journald.conf.d/t70-kernel-messages.conf
+dropin=/etc/systemd/journald.conf.d/system-settings-kernel-messages.conf
+header="# Written by Settings > Developer options > Kernel messages in the system log."
 if [ -L "$dropin" ]; then
     file=$(readlink -m "$dropin")
 else
     file=$dropin
 fi
 dir=$(dirname "$file")
+
+migrate() {
+    moved=
+    for earlier in "$dir"/*-kernel-messages.conf; do
+        [ -f "$earlier" ] && [ ! -L "$earlier" ] && [ "$earlier" != "$file" ] || continue
+        [ "$(head -n 1 "$earlier")" = "$header" ] || continue
+        if [ -e "$file" ]; then
+            # The current file (or one moved already) wins.
+            rm -f "$earlier"
+        else
+            mv -f "$earlier" "$file"
+            moved=$earlier
+        fi
+    done
+    [ -n "$moved" ] || return 0
+    echo "kernel messages setting moved from $moved to $file"
+    if grep -qx "ReadKMsg=yes" "$file"; then
+        systemctl try-restart systemd-journald.service
+    fi
+}
+
+case "${1:-}" in
+    on) value=yes ;;
+    off) value=no ;;
+    migrate)
+        if [ -n "${PKEXEC_UID:-}" ]; then
+            echo "$0: migrate runs at start, not through pkexec" >&2
+            exit 2
+        fi
+        migrate
+        exit 0 ;;
+    *) echo "usage: $0 on|off" >&2; exit 2 ;;
+esac
 mkdir -p "$dir"
-tmp=$(mktemp "$dir/.t70-kernel-messages.XXXXXX")
+tmp=$(mktemp "$dir/.kernel-messages.XXXXXX")
 trap 'rm -f "$tmp"' EXIT
 printf '%s\n' \
-    "# Written by Settings > Developer options > Kernel messages in the system log." \
+    "$header" \
     "[Journal]" \
     "ReadKMsg=$value" > "$tmp"
 chmod 0644 "$tmp"

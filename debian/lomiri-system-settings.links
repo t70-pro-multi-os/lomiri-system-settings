@@ -1,2 +1,3 @@
-etc/writable/t70-kernel-messages.conf etc/systemd/journald.conf.d/t70-kernel-messages.conf
+etc/writable/system-settings-kernel-messages.conf etc/systemd/journald.conf.d/system-settings-kernel-messages.conf
+usr/lib/systemd/system/lomiri-system-settings-kernel-messages-migrate.service usr/lib/systemd/system/multi-user.target.wants/lomiri-system-settings-kernel-messages-migrate.service
 usr/lib/systemd/user/lomiri-system-settings-tailscale-key-expiry.timer usr/lib/systemd/user/timers.target.wants/lomiri-system-settings-tailscale-key-expiry.timer

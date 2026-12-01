@@ -1,0 +1,11 @@
+# Settings > Developer options > Kernel messages in the system log: the
+# setting an earlier version kept in /etc/writable under another name is
+# moved to the file of the current drop-in (kernel-messages-helper migrate),
+# so that it survives a system update. Static: linked into
+# multi-user.target.wants by the package.
+[Unit]
+Description=Move the kernel messages setting of Developer options to its current file
+
+[Service]
+Type=oneshot
+ExecStart=@KERNEL_MESSAGES_HELPER@ migrate

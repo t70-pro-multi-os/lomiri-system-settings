@@ -42,9 +42,9 @@ ItemPage {
 
     /* Network location: nearby Wi-Fi access points and cell towers looked up
        at BeaconDB, through lomiri-location-service's "report Wi-Fi and cell
-       ids" state (T70.System's LocationServices, from
-       lomiri-system-settings-extras). Offered where HERE was, when HERE is
-       not installed. */
+       ids" state (LocationServices of Lomiri.SystemSettings.Extras.System,
+       from lomiri-system-settings-extras). Offered where HERE was, when HERE
+       is not installed. */
     property var networkLocation: null
     property bool networkInstalled: !hereInstalled && networkLocation !== null
                                     && networkLocation.available
@@ -67,7 +67,7 @@ ItemPage {
     Component.onCompleted: {
         try {
             networkLocation = Qt.createQmlObject(
-                "import T70.System 1.0; LocationServices {}", locationPage, "NetworkLocation");
+                "import Lomiri.SystemSettings.Extras.System 1.0; LocationServices {}", locationPage, "NetworkLocation");
         } catch (e) {
             networkLocation = null;
         }
