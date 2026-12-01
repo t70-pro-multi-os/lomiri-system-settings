@@ -518,8 +518,19 @@ bool NetworkConnection::apply(const QVariantMap &values)
     auto pending = new Pending{this, follow, true};
     setBusy(true);
     setError(QString());
+    // A profile NetworkManager keeps only in memory stays there. oFono's
+    // plugin owns the mobile data connection (gsm, no APN: oFono's context
+    // holds it) and makes it again at each start; saved to disk it became
+    // /etc/netplan/90-NM-<uuid>.yaml, which netplan renders as a CDMA modem
+    // that hides the plugin's GSM one, and mobile data stopped working
+    // (11-30). Saved profiles (Wi-Fi, VPN, Ethernet) are still saved.
+    const bool inMemory = nm_remote_connection_get_unsaved(remote)
+                          || !nm_remote_connection_get_filename(remote)
+                          || nm_connection_is_type(c, NM_SETTING_GSM_SETTING_NAME)
+                          || nm_connection_is_type(c, NM_SETTING_CDMA_SETTING_NAME);
     nm_remote_connection_update2(
-        remote, dict, NM_SETTINGS_UPDATE2_FLAG_TO_DISK, nullptr, nullptr,
+        remote, dict, inMemory ? NM_SETTINGS_UPDATE2_FLAG_IN_MEMORY : NM_SETTINGS_UPDATE2_FLAG_TO_DISK,
+        nullptr, nullptr,
         [](GObject *source, GAsyncResult *result, gpointer data) {
             std::unique_ptr<Pending> p(static_cast<Pending *>(data));
             GError *error = nullptr;

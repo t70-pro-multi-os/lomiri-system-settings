@@ -1,3 +1,12 @@
+lomiri-system-settings (1.5.0+0~20261129100033.512+ubports26.04.1~1.gbp0c0472+t70pro17) unstable; urgency=medium
+
+  * Network details: a change to a profile NetworkManager keeps only in
+    memory (oFono's mobile data connection) is applied in memory, not saved.
+    Saved, it became a netplan modem without an APN, which netplan renders
+    as CDMA, and mobile data stopped working from the next start.
+
+ -- lexia lim <limlexia@gmail.com>  Tue, 01 Dec 2026 10:13:24 +0900
+
 lomiri-system-settings (1.5.0+0~20261129100033.512+ubports26.04.1~1.gbp0c0472+t70pro16) unstable; urgency=medium
 
   * Android: a new page for Waydroid. State with start, stop and restart;
