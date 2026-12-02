@@ -15,7 +15,9 @@
  *
  */
 
+#include <QDir>
 #include <QFile>
+#include <QFileInfo>
 #include <QRegularExpression>
 #include <QSysInfo>
 #include <fstream>
@@ -100,7 +102,7 @@ QString SystemInfo::prettyName()
 
 // The GPU as its kernel driver names it. Mali GPUs on Android kernels use
 // ARM's kbase driver, which is not a DRM driver, so tools that look in
-// /sys/class/drm find only the display controller. kbase reports the GPU in
+// /sys/class/drm can find only the display controller in that mode. kbase reports the GPU in
 // its gpuinfo attribute ("Mali-G57 2 cores r0p1 0x90930010"), shown as ARM
 // names the configuration ("Mali-G57 MC2"). Adreno: KGSL's gpu_model.
 static QString firstLine(const QString &path)
@@ -121,7 +123,23 @@ QString SystemInfo::gpuName()
             return QStringLiteral("%1 MC%2").arg(match.captured(1), match.captured(2));
         return mali.section(QLatin1Char(' '), 0, 0);
     }
-    return firstLine(QStringLiteral("/sys/class/kgsl/kgsl-3d0/gpu_model"));
+    const QString adreno = firstLine(QStringLiteral("/sys/class/kgsl/kgsl-3d0/gpu_model"));
+    if (!adreno.isEmpty())
+        return adreno;
+
+    const QDir drm(QStringLiteral("/sys/class/drm"));
+    for (const QString &node : drm.entryList({QStringLiteral("renderD*")}, QDir::Dirs)) {
+        const QString device = drm.filePath(node + QStringLiteral("/device"));
+        const QFileInfo driver(device + QStringLiteral("/driver"));
+        if (QFileInfo(driver.symLinkTarget()).fileName() != QStringLiteral("panfrost"))
+            continue;
+
+        QFile compatible(device + QStringLiteral("/of_node/compatible"));
+        if (compatible.open(QIODevice::ReadOnly) &&
+            compatible.readAll().split('\0').contains(QByteArrayLiteral("mediatek,mt6789-mali")))
+            return QStringLiteral("Mali-G57 (Panfrost)");
+    }
+    return QString();
 }
 
 bool SystemInfo::supportsRebootToRecovery()
